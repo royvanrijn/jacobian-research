@@ -530,7 +530,7 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state["GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC"]["state"], "open")
         self.assertEqual(state["GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL"]["state"], "open")
         dependencies = {
-            "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT": {height, cutoff, four, powers, shifts, both},
+            "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT": {height, cutoff, four, shifts, both},
             "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH": {powers, both},
             "EXT-ARITH-DUSART-PRIME-COUNT-LARGE": {shifts, both},
         }
@@ -540,6 +540,27 @@ class RetainedDependencyTests(unittest.TestCase):
                 self.assertEqual(state[key]["state"], "open" if key in lost else "proved",
                                  (source, key))
             self.assertEqual(state["ARITH-ERDOS366-ABC-HEIGHT"]["state"], "proved")
+
+    def test_full_order_mass_separates_field_inputs_and_rational_cofactor(self):
+        quantitative = "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
+        mass = "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS"
+        full = "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES"
+        growth = "ARITH-ERDOS364-FORCED-ORDER-GROWTH"
+        trace = "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX"
+        project = "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT"
+        triples = "EXT-ARITH-OPENAI-VARYING-FIELD-ABC-TRIPLES"
+        for missing in ((), (project,), (triples,), (project, triples)):
+            state = self.graph.evaluate({key: "open" for key in missing})
+            self.assertEqual(state[quantitative]["state"], "open" if project in missing else "proved")
+            for key in (mass, full, growth, trace):
+                self.assertEqual(state[key]["state"], "open" if len(missing) == 2 else "proved", key)
+            for key in ("ARITH-ERDOS977-COMMON-COFACTOR", "ARITH-ERDOS977-POWERS-BOTH-SIGNS",
+                        "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT"):
+                self.assertEqual(state[key]["state"], "proved", key)
+            for key in ("GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC",
+                        "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
+                        "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"):
+                self.assertEqual(state[key]["state"], "open", key)
 
     def test_unit_gap_cutoffs_and_noncube_bands_are_separate(self):
         fourth = "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68"

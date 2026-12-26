@@ -1,0 +1,25 @@
+Alpöge, Anonymous and Claude, number-field abc inequalities
+Andrew V. Sutherland's readable edition
+https://github.com/AndrewVSutherland/alpoge-anon-claude
+Commit d4095ece07abc1a29b3b774a14932f72dc158b13
+Project 13 tree d40e93e438ffa04848b72e1081cb70e186f9601d
+
+Git blob identities at this commit
+f884083a7f0cc62bb62c6f9f27515ddce9107414  projects/13-abc-number-fields/src/Statements/AbcInequalityFields.lean
+efb69ee1b2162ce3796e87b135765ddf4d481d8e  projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean
+20d2a00dfd46078c1c2c5af7388c06d5882b6e69  VERIFICATION.md
+
+The retained original statement comes from statements_only.tar.gz,
+7 December 2026, SHA-256
+8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796.
+The readable edition omits the placeholder theorem and leaves the
+definitions unchanged. PublishedStatementProof.definitions_agree and
+PublishedStatementProof.statement_eq_proof_type identify the definitions
+and the type by reflexivity. The third conjunct of
+PublishedStatementProof.theoremProved uses
+Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree.
+
+Sutherland's 16 December verification report records the successful
+build and comparisons, standard axioms, kernel checks, comparator and
+closure replay for AbcInequalityFieldsProved. These are upstream results.
+No local proof replay or formal verification of the deductions is claimed.

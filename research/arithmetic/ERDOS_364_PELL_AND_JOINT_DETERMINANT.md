@@ -148,7 +148,9 @@ give \(w\ge795\) and \(q\ge2^{127}-1\). If any exponent works,
 the least one is the odd squarefree limit of the order sweep,
 so there \(m=k\).
 
-The power-of-two existence question still requires proving
+The [growth bound for the order tests](ERDOS_977_FULL_ORDERS.md#forced-growth-in-the-two-order-tests)
+forces new prime factors once the largest factor of the running index is
+sufficiently large. The power-of-two existence question still requires proving
 non-stabilization or finding an admissible exponent.
 
 ## Prime orders for the Pell traces
@@ -351,7 +353,10 @@ done
 ~~~
 
 These lower bounds apply to all possible indices in each of the
-three fields. Whether any of the prime sweeps stabilizes is open.
+three fields. The [asymptotic growth bound](ERDOS_977_FULL_ORDERS.md#forced-growth-in-the-two-order-tests)
+also applies to these Pell tests. Its threshold has not been compared
+with the computed ranges. Whether any of the prime sweeps stabilizes
+is open here.
 
 ## Transfers from the preprint counting statements
 

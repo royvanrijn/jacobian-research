@@ -133,6 +133,11 @@ For the first inequality with the factor \(q\), group indices
 \(qh\le k<q(h+1)\) and use monotonicity of \(A\). The second inequality
 uses (1) and \((\cosh(Y/q)-1)/2=O_q(X^{1/q})\).
 
+The [joint kernel and trace estimate](ERDOS_936_977_SIMPLE_DIVISORS.md#the-kernel-and-trace-of-a-powerful-pair)
+gives \(\log A(Y)\le(24\log 2+o(1))Y/\log\log Y\). The
+[largest simple prime in the trace](ERDOS_977_FULL_ORDERS.md#a-trace-bound-for-every-consecutive-powerful-pair)
+also restricts the index of a pair in a given field.
+
 The forward problem is therefore to control the small periods
 \(L_D\log\epsilon_D\). For any fixed \(\delta>0\), kernels with
 \(R_D\ge D^\delta\) or \(\log\epsilon_D\ge D^\delta\) give a

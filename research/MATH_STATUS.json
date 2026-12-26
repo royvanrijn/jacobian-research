@@ -125086,6 +125086,23 @@
           "graph_scope_note": "An exact prime sweep through 10^8 for radicands 7, 4099215 and 39028039587479 forces respectively 58, 8 and 498 distinct prime divisors of any admissible index, with products of 353, 45 and 3423 decimal digits. The prime-cube lower counts are 23, 2 and 255. In the last field an admissible index would require at least 2^497 primes above 99680461 satisfying epsilon^(p-(D/p))=1 mod p^2."
         },
         {
+          "id": "ARITH-ERDOS364-FORCED-ORDER-GROWTH",
+          "title": "Forced growth of the power and Pell order products",
+          "state": "proved",
+          "scope": "In either #364 test let M=M_B, w=omega(M), Q the largest prime factor of M, W=b^(2M)-1 or T_M. For Q sufficiently large, primes above both B and Q forced by W number at least 2^w or 2^(w-1) respectively. Uniformly, log(M_W/M_B)>=(1-o(1)) log W as Q grows. No comparison to the finite sweep thresholds is asserted.",
+          "canonical_source": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
           "id": "ERDOS-137-SMALL-COEFFICIENT-TRIPLES",
           "title": "Uniform count for three repaired consecutive terms",
           "state": "proved",
@@ -126318,6 +126335,82 @@
           "review_status": "internal_only",
           "verification_note": "Written deduction from the replayed external log inequality with the indicated additional inputs. No formal check of the application.",
           "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+          "title": "A joint bound on the kernel and simple part of a Pell trace",
+          "state": "proved",
+          "scope": "Let m,m+1 be powerful, m(m+1)=D v^2 with D squarefree, T=2m+1, and S(T) the product of simple primes. Put E=log D+2 log(v/rad(v)). Then E and E+log(T/S(T)) are at most (24 log 2+o(1)) and (48 log 2+o(1)) times log T/log log log T respectively.",
+          "canonical_source": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT",
+          "title": "Explicit subpower growth of consecutive powerful pairs",
+          "state": "proved",
+          "scope": "As X,Y tend to infinity log N(X)<=(24 log 2+o(1)) log X/log log log X and log A(Y)<=(24 log 2+o(1)) Y/log log Y, for the pair and period counts of #365.",
+          "canonical_source": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "log N(X) for consecutive powerful pairs",
+              "domain": "As X tends to infinity.",
+              "sense": "upper",
+              "expression": "(24 log 2+o(1)) log X/log log log X",
+              "units": "natural logarithm"
+            },
+            {
+              "quantity": "log A(Y) for the Pell periods",
+              "domain": "As Y tends to infinity.",
+              "sense": "upper",
+              "expression": "(24 log 2+o(1)) Y/log log Y",
+              "units": "natural logarithm"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX",
+          "title": "Large simple primes in the trace by Pell index",
+          "state": "proved",
+          "scope": "For all sufficiently large m with m and m+1 powerful, let 2m+1=T_k for the fundamental unit of the kernel D of the pair. Then P_1(2m+1) >> phi(k)^2 log(2m+1)/k. A fixed upper bound on the ratio to log(2m+1) bounds k and the multiplier L_D.",
+          "canonical_source": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "largest simple prime of the pair trace",
+              "domain": "For all sufficiently large m with m,m+1 powerful and 2m+1=T_k.",
+              "sense": "lower",
+              "expression": "c phi(k)^2 log(2m+1)/k, absolute c>0",
+              "units": "prime"
+            }
+          ]
         },
         {
           "id": "ERDOS-364-NONFUNDAMENTAL-THETA-OVER-THREE",
@@ -142465,7 +142558,7 @@
           "id": "ARITH-ERDOS977-FACTORIAL-SHIFTS",
           "title": "Large simple primes in moving factorial shifts",
           "state": "proved",
-          "scope": "For fixed 0<=theta<1/2, uniformly over integers 0<|h|<=(n!)^theta, the largest prime dividing n!+h exactly once is at least (1-2 theta-O(1/log log log n)) n log n. If h has no prime divisor above n, the coefficient is 1-theta-O(1/log log log n) for fixed 0<=theta<1.",
+          "scope": "For fixed 0<=theta<1/2, uniformly over integers 0<|h|<=(n!)^theta, the largest prime dividing n!+h exactly once is at least (1-2 theta-O(1/log log n)) n log n. If h has no prime divisor above n, the coefficient is 1-theta-O(1/log log n) for fixed 0<=theta<1.",
           "canonical_source": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
           "checker": null,
           "artifact_hash": null,
@@ -142482,7 +142575,7 @@
               "quantity": "largest simple prime in n! plus or minus one",
               "domain": "Either sign, as n tends to infinity.",
               "sense": "lower",
-              "expression": "(1-O(1/log log log n)) n log n",
+              "expression": "(1-O(1/log log n)) n log n",
               "units": "prime"
             }
           ]
@@ -142491,7 +142584,7 @@
           "id": "ARITH-ERDOS977-COMMON-COFACTOR",
           "title": "Simultaneous simple primes at orders n/r and 2n/r",
           "state": "proved",
-          "scope": "Let L=log log n, J=log L. For an absolute C>1 and all large n, any 1<=s<=J/C coprime pairs a>b>=1 admit a common odd divisor r of n at most exp(CsL/J). In a^n-b^n and a^n+b^n respectively the odd simple primes with order d=n/r and 2n/r of a/b above phi(d)^2 log(a)/64 contribute at least phi(d) log(a)/4 in log mass. If phi(n)/n>=C/J, r=1 works for all pairs. This holds on a density-one set.",
+          "scope": "For L=log log n, some absolute C>1 and all large n, any 1<=s<=L/C coprime pairs a>b>=1 admit a common odd divisor r of n at most exp(Cs). In each of a^n-b^n and a^n+b^n the odd simple primes with order d=n/r and 2n/r respectively above phi(d)^2 log(a)/64 contribute at least phi(d) log(a)/4 in log mass. With the rational multiplier r=1 suffices for all pairs if phi(n)/n>=C/L, a density-one condition. The field route gives r=1 at every large n.",
           "canonical_source": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
           "checker": null,
           "artifact_hash": null,
@@ -142506,9 +142599,9 @@
           "bounds": [
             {
               "quantity": "common cofactor of the two orders",
-              "domain": "For all large n and 1<=s<=J/C coprime pairs, L=log log n and J=log L, for some absolute C>1.",
+              "domain": "For all large n and 1<=s<=L/C coprime pairs, L=log log n, via the rational multiplier with some absolute C>1.",
               "sense": "upper",
-              "expression": "r<=exp(CsL/J)",
+              "expression": "r<=exp(Cs)",
               "units": "integer"
             }
           ]
@@ -142517,7 +142610,7 @@
           "id": "ARITH-ERDOS977-POWERS-BOTH-SIGNS",
           "title": "Large simple prime divisors of sums and differences of powers",
           "state": "proved",
-          "scope": "Uniformly over coprime a>b>=1 the largest simple prime of a^n plus or minus b^n is >>_epsilon n^2 log(a)/(log n)^epsilon for every fixed epsilon>0 and sufficiently large n.",
+          "scope": "Uniformly over coprime integers a>b>=1 the largest simple prime of a^n plus or minus b^n is >> phi(n)^2 log a >> n^2 log(a)/(log log n)^2 for all sufficiently large n.",
           "canonical_source": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
           "checker": null,
           "artifact_hash": null,
@@ -142528,7 +142621,16 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
-          "dependency_coverage": "partial"
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "largest simple prime in sums and differences of powers",
+              "domain": "All large n and all coprime integers a>b>=1, either sign.",
+              "sense": "lower",
+              "expression": "c phi(n)^2 log a, absolute c>0",
+              "units": "prime"
+            }
+          ]
         },
         {
           "id": "ARITH-ERDOS977-SIMPLE-PRIME-LIMITS",
@@ -142580,6 +142682,66 @@
           "review_status": "internal_only",
           "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
           "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+          "title": "Simple primes of full order for rational bases and Pell units",
+          "state": "proved",
+          "scope": "For coprime integers a>b>=1 or an integral Pell unit epsilon=t+u sqrt(D)>1 of norm one, put h=log a or h=(log epsilon)/2. The log product of odd simple primes of Z_n away from n and the quadratic discriminant is (1+o(1)) phi(n) h uniformly as n grows. Every such prime has exact order n for a/b or epsilon.",
+          "canonical_source": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE",
+          "title": "Quantitative simple mass at the full order",
+          "state": "proved",
+          "scope": "With project 13, the relative error for the simple mass at full order is O(1/log log n), uniformly in the rational base or integral Pell unit of norm one.",
+          "canonical_source": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES",
+          "title": "Quadratic prime bounds at the exact order",
+          "state": "proved",
+          "scope": "Uniformly for large n the simple primes of Z_n above phi(n)^2 h/64 contribute at least phi(n) h/2 in log mass. Orders n and 2n give simple prime divisors of a^n-b^n and a^n+b^n. Order 4k gives simple prime divisors of the trace T_k of the Pell unit.",
+          "canonical_source": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "large simple prime at the full order",
+              "domain": "Uniformly for all sufficiently large n, in both rows of Theorem 1.",
+              "sense": "lower",
+              "expression": "p>phi(n)^2 h/64",
+              "units": "prime"
+            }
+          ]
         },
         {
           "id": "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER",
@@ -155798,7 +155960,7 @@
         {
           "node": "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
           "kind": "mathematical",
-          "question": "Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three.",
+          "question": "Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A sufficiently large largest prime factor of the running product would force at least 2^omega(M) new primes. The comparison with the computed range remains unresolved.",
           "source": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md"
         },
         {
@@ -155814,7 +155976,7 @@
           "node": "GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT"
         },
         {
-          "question": "Does the project 11 rational inequality imply that for every sufficiently large n some p exactly dividing 2^n-1 has ord_p(2)=n and p >> phi(n)^2? The common cofactor result permits r>1 when phi(n)/n is small.",
+          "question": "Can the project 11 rational inequality alone give p exactly dividing 2^n-1 with ord_p(2)=n and p >> phi(n)^2 for every sufficiently large n? Varying-field estimates supply such a prime. The remaining question is about the rational proof route.",
           "kind": "mathematical",
           "source": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
           "node": "GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC"
@@ -155844,7 +156006,7 @@
           "node": "GAP-ARITH-ERDOS942-LOGARITHMIC-RATE"
         },
         {
-          "question": "Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. The exact Pell-period formula reduces this to a polynomial count of small periods. Convergence of the rate sum would give a logarithmic asymptotic. The proved global power bound has exponent 12127/49920+epsilon.",
+          "question": "Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. The current explicit estimate is log N(X)<=(24 log 2+o(1)) log X/log log log X.",
           "source": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
           "kind": "mathematical",
           "node": "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
@@ -361662,7 +361824,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Pell descent and minimal repair"
           }
         ]
@@ -361680,7 +361842,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "The only maximizer of the pairwise bound"
           },
           {
@@ -361690,7 +361852,7 @@
           },
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Point count required on the surfaces"
           }
         ]
@@ -361708,7 +361870,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "A joint determinant in all dyadic boxes"
           }
         ]
@@ -361810,7 +361972,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Transfers from the preprint counting statements"
           }
         ]
@@ -361828,12 +361990,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Point count required on the surfaces"
           },
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Second determinant for surfaces with a curve projection"
           }
         ],
@@ -361853,7 +362015,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Opening problem and final paragraphs of Power-of-two centers and forced non-Wieferich primes"
           },
           {
@@ -361895,7 +362057,7 @@
         "id": "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
         "kind": "gap",
         "title": "Consecutive powerful triples centered at a power of two",
-        "scope": "Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three.",
+        "scope": "Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A sufficiently large largest prime factor of the running product would force at least 2^omega(M) new primes. The comparison with the computed range remains unresolved.",
         "status": "open",
         "topic": "arithmetic",
         "origin": "internal",
@@ -361904,12 +362066,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Opening problem and final paragraphs of Power-of-two centers and forced non-Wieferich primes"
           },
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Theorem (Cubic Wieferich burden for power-of-two centers)."
           },
           {
@@ -361924,7 +362086,7 @@
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Check the even-center case of (W), which suffices with the earlier finite bound to exclude stabilization. The full list computation and odd-center estimates are unnecessary here."
+        "next_action": "Make the threshold for growth in Theorem 3 of ERDOS_977_FULL_ORDERS.md explicit and compare it with a certified prime factor of a running product. Check the even-center case of (W), which suffices with the earlier finite bound to exclude stabilization. The full list computation and odd-center estimates are unnecessary here."
       },
       {
         "id": "SRC-ERDOS364-POWER-CENTER-ORDER-PROOF",
@@ -361939,7 +362101,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Proposition (Exact order criterion for a power center)."
           }
         ]
@@ -361957,7 +362119,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Theorem (Wieferich burden of a power-of-two counterexample)."
           },
           {
@@ -362293,7 +362455,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Point count required on the surfaces"
           }
         ],
@@ -362315,7 +362477,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Candidate application of fixed-quadratic square-product counts"
           }
         ],
@@ -362334,7 +362496,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "A divisibility bound on shared surfaces"
           }
         ]
@@ -362352,7 +362514,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Averaging the reduced lattice heights"
           }
         ]
@@ -362389,7 +362551,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Averaging the reduced lattice heights"
           }
         ]
@@ -362407,7 +362569,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Rational curves with controlled parametrizations"
           }
         ]
@@ -362515,7 +362677,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Pair-ratio separation and binomial components"
           }
         ]
@@ -362551,7 +362713,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Polynomial-height normalizations from candidate points"
           }
         ]
@@ -363611,7 +363773,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Second determinant for surfaces with a curve projection"
           }
         ]
@@ -366726,7 +366888,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Fixed fibers from a trace equation"
           }
         ]
@@ -366745,7 +366907,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Averaging over the cube kernel"
           }
         ]
@@ -366764,7 +366926,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Global bound from four estimates and Exact optimization"
           }
         ]
@@ -366957,16 +367119,16 @@
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. A subquarter power bound would be a partial result and does not imply this target.",
+        "scope": "Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. The current explicit estimate is log N(X)<=(24 log 2+o(1)) log X/log log log X.",
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Opening statement and the unrestricted polylogarithmic question"
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic limit and the remaining count"
           },
           {
@@ -366998,7 +367160,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Global bound from four estimates and Exact optimization"
           }
         ],
@@ -367850,7 +368012,7 @@
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Global bound from four estimates, source application"
           }
         ]
@@ -367868,7 +368030,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Averaging over the cube kernel"
           }
         ]
@@ -367886,7 +368048,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Global bound from four estimates and Exact optimization"
           }
         ]
@@ -369961,7 +370123,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Fixed fibers, Global bound, and Internal review of the subquarter argument"
           }
         ],
@@ -371954,7 +372116,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Exact count by Pell periods"
           }
         ]
@@ -371972,7 +372134,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Exact count by Pell periods"
           }
         ],
@@ -371993,7 +372155,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic limit and the remaining count"
           }
         ],
@@ -372014,7 +372176,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic asymptotic for kernels with small common divisor"
           }
         ],
@@ -372025,7 +372187,7 @@
       {
         "id": "GAP-ARITH-ERDOS365-POLYNOMIAL-PELL-PERIOD-COUNT",
         "title": "Polynomial count of squarefree kernels with small Pell period",
-        "scope": "Prove A(Y)=#{squarefree D>1: L_D log epsilon_D<=Y}=O(Y^C) for some fixed C>1, or refute every such bound. This is equivalent to the polylogarithmic count in Erdős #365. For any fixed delta>0 the part with R_D>=D^delta or log epsilon_D>=D^delta already has polynomial growth.",
+        "scope": "Prove A(Y)=#{squarefree D>1: L_D log epsilon_D<=Y}=O(Y^C) for some fixed C>1, or refute every such bound. This is equivalent to the polylogarithmic count in Erdős #365. For any fixed delta>0 the part with R_D>=D^delta or log epsilon_D>=D^delta already has polynomial growth. The general estimate is log A(Y)<=(24 log 2+o(1))Y/log log Y.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -372035,7 +372197,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic limit and the remaining count"
           }
         ],
@@ -372055,17 +372217,17 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic limit and the remaining count"
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (Larger small-unit range for the Pell rate)."
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (A summable range with subpower period multipliers)."
           }
         ],
@@ -372477,7 +372639,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic asymptotic for small fundamental units, equation (6)"
           }
         ],
@@ -372498,7 +372660,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Logarithmic asymptotic for small fundamental units, equation (5)"
           }
         ],
@@ -372519,7 +372681,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Counting with the square factors fixed, equation (9)"
           }
         ],
@@ -372540,7 +372702,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Weighted count and summation, including the three ranges for h"
           }
         ],
@@ -372561,7 +372723,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (Small-unit asymptotic with the square factors fixed)."
           }
         ],
@@ -372582,7 +372744,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Counting on the auxiliary equation"
           }
         ],
@@ -372603,7 +372765,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Larger small-unit range for the Pell rate, equations (365.L1)–(365.L3)"
           }
         ],
@@ -372624,7 +372786,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (Larger small-unit range for the Pell rate)."
           }
         ],
@@ -372645,7 +372807,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Dependence of the point count on the degree, equation (365.M3)"
           }
         ],
@@ -372666,7 +372828,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (A summable range with subpower period multipliers)."
           }
         ],
@@ -372687,7 +372849,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (Weighted estimate with larger square factors)."
           }
         ],
@@ -372708,7 +372870,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Theorem (Weighted tail for very small period multipliers)."
           }
         ],
@@ -372884,7 +373046,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Pell solutions on a fixed algebraic curve"
           }
         ]
@@ -372902,7 +373064,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Pell solutions on a fixed algebraic curve, local derivative calculation and the one- and two-pole bounds"
           }
         ],
@@ -372923,7 +373085,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Pell solutions on a fixed algebraic curve, equation (7)"
           }
         ],
@@ -372944,7 +373106,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
             "locator": "Pell solutions on a fixed algebraic curve, Corollary on first-pair Pell triples"
           }
         ],
@@ -390034,7 +390196,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-            "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+            "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
             "locator": "Corollary (Index bounds for three specified Pell fields)."
           },
           {
@@ -463274,7 +463436,7 @@
       {
         "id": "ARITH-ABC-RADICAL-LOG-LOSS",
         "title": "Logarithmic radical loss from the rational multiplier",
-        "scope": "For all sufficiently large n, primitive positive sums of height H and radical R satisfy log R >= log H - O((log H+n)/log log log n) with an absolute constant.",
+        "scope": "For all sufficiently large n, primitive positive sums of height H and radical R satisfy log R >= log H - O((log H+n)/log log n) with an absolute constant. At height H tending to infinity the relative loss is at most (12 log 2+o(1))/log log log H.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -463283,7 +463445,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-            "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+            "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
             "locator": "Lemma 2 (Loss in the logarithm)."
           }
         ],
@@ -463295,7 +463457,7 @@
       {
         "id": "ARITH-ERDOS977-FACTORIAL-SIMPLE-MASS",
         "title": "Simple primes above n in a shifted factorial",
-        "scope": "For F=n!, 0<|h|<=F and F+h>0, write g=gcd(F,h) and D for the product of primes above n dividing h. The log product of simple primes above n in F+h is at least log(F/g)-2 log D-O(log F/log log log n), uniformly.",
+        "scope": "For F=n!, 0<|h|<=F and F+h>0, write g=gcd(F,h) and D for the product of primes above n dividing h. The log product of simple primes above n in F+h is at least log(F/g)-2 log D-O(log F/log log n), uniformly.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -463304,7 +463466,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-            "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+            "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
             "locator": "Theorem 3 (Simple primes above the index)., (3)"
           }
         ],
@@ -463325,7 +463487,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-            "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+            "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
             "locator": "Lemma 4 (Totient sum)."
           }
         ],
@@ -463336,8 +463498,8 @@
       },
       {
         "id": "GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC",
-        "title": "A simple prime of full order with a quadratic totient bound",
-        "scope": "Does the project 11 rational inequality imply that for every sufficiently large n some p exactly dividing 2^n-1 has ord_p(2)=n and p >> phi(n)^2? The common cofactor result permits r>1 when phi(n)/n is small.",
+        "title": "Full order using only the rational multiplier",
+        "scope": "Can the project 11 rational inequality alone give p exactly dividing 2^n-1 with ord_p(2)=n and p >> phi(n)^2 for every sufficiently large n? Varying-field estimates supply such a prime. The remaining question is about the rational proof route.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -463346,14 +463508,85 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-            "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+            "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
             "locator": "Open question 8 (Prescribing the full order)."
           }
         ],
-        "endpoint_role": "active_goal",
-        "next_action": "In the range phi(n)/n<C/log log log n, bound the loss B_n in Phi_n(2,1) by phi(n) log(2)/4. A total bound across all factors does not imply this.",
+        "endpoint_role": "alternative_method",
+        "next_action": "When phi(n)/n<C/log log n, bound the repeated-factor loss B_n in Phi_n(2,1) by phi(n) log(2)/4 using rational inputs alone. The total loss now has the right order with an insufficient constant.",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT",
+        "title": "Quantitative number-field abc with unrestricted field degree",
+        "scope": "Project 13, third conjunct (F). For every integer j>=0, any number field E of absolute degree f and x in E other than 0 or 1, h(x)<=(1+1/(j+1)) R_E(x) + T_2(65536(j+2)) (Delta_E+(1+log f)^(2^(8192(j+2)))). Both height and radical are absolute and Delta_E is log root discriminant.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-statements/AbcInequalityFields.lean",
+            "sha256": "6a7762e74cba930f011831e75bb0176ffcc625e4c64b9029047aaa6ad92db4c9",
+            "locator": "AllDegreesForm.BoundedDegree.InequalityFixedDegree and Statement, third conjunct"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-project-13/FieldAbcRelease.txt",
+            "sha256": "06c686cf8fe5519e204ddf2a7d6550628616d6f318c9e830987c74f0c7a65c2d",
+            "locator": "Project 13 tree, proof entry and verification report"
+          },
+          {
+            "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+            "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+            "locator": "Two field inputs, (F)"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Inspected the original definitions, their match to the readable statement, the proof entry and the external verification report. The definition name includes BoundedDegree but the field quantifier is unrestricted. No local proof replay or formal verification of these applications.",
+        "citation": "Alpöge, Anonymous and Claude, project 13, PublishedStatementProof.theoremProved, third conjunct. Sutherland readable edition d4095ece07abc1a29b3b774a14932f72dc158b13."
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-VARYING-FIELD-ABC-TRIPLES",
+        "title": "Sharp higher abc for triples with the base field varying",
+        "scope": "OpenAI sharp_higher_abc with n=2, relative degree bound one, u=1, F=E varying. For every eta>0 a field-independent C_eta bounds the absolute tuple height of a nonzero-entry triple of sum zero by (1+eta) times its absolute radical plus C_eta f(1+Delta_E). The exceptional polynomial is one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+            "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+            "locator": "Two field inputs, application of sharp_higher_abc with both fields equal"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Inspected the theorem and definitions at the revision pinned in the square-full Lean project. Equal fields make the relative charge zero. This scope extends beyond the separate rational use. No new Lean build, proof replay or formalized application.",
+        "citation": "OpenAI math, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, SharpHigherAbc.lean, FieldTerms.lean and ProjectiveRadical.lean."
+      },
+      {
+        "id": "ARITH-ABC-FIELD-UNIFORM-TRIPLES",
+        "title": "Uniform height estimate for three marked points",
+        "scope": "For each eta>0, h_E(x)<=(1+eta)R_E(x)+C_eta f(1+Delta_E) for every number field E and x other than zero and one, with f the absolute degree and Delta_E the log root discriminant.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+            "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+            "locator": "Two field inputs, (V) from the tuple estimate"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
       },
       {
         "id": "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
@@ -646804,7 +647037,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Transfers from the preprint counting statements"
         }
       },
@@ -646820,7 +647053,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Transfers from the preprint counting statements"
         }
       },
@@ -646837,7 +647070,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Transferring the contact determinant to the pair count"
         }
       },
@@ -646851,7 +647084,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Pell descent and minimal repair"
         }
       },
@@ -646865,7 +647098,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "The only maximizer of the pairwise bound"
         }
       },
@@ -646879,7 +647112,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "A joint determinant in all dyadic boxes"
         }
       },
@@ -647449,7 +647682,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Point count required on the surfaces"
         }
       },
@@ -647471,7 +647704,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Point count required on the surfaces"
         }
       },
@@ -647487,7 +647720,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Averaging the reduced lattice heights"
         }
       },
@@ -647501,7 +647734,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Rational curves with controlled parametrizations"
         }
       },
@@ -648126,7 +648359,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Polynomial-height normalizations from candidate points"
         }
       },
@@ -650980,7 +651213,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Proposition (Exact order criterion for a power center)."
         },
         "dependency_coverage": "partial"
@@ -650995,7 +651228,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Theorem (Wieferich burden of a power-of-two counterexample)."
         },
         "dependency_coverage": "partial"
@@ -651011,7 +651244,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Theorem (Cubic Wieferich burden for power-of-two centers)."
         }
       },
@@ -652290,7 +652523,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Averaging over the cube kernel"
         },
         "dependency_coverage": "partial"
@@ -652689,7 +652922,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Fixed fibers from a trace equation"
         }
       },
@@ -652704,7 +652937,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Averaging over the cube kernel"
         }
       },
@@ -652719,7 +652952,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Global bound from four estimates and Exact optimization"
         }
       },
@@ -652733,7 +652966,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Equation (1), with delta=353/49920"
         }
       },
@@ -655732,7 +655965,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Exact count by Pell periods"
         }
       },
@@ -655746,7 +655979,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Logarithmic limit and the remaining count"
         }
       },
@@ -655761,7 +655994,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Logarithmic asymptotic for kernels with small common divisor"
         }
       },
@@ -655776,7 +656009,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Logarithmic limit and the remaining count"
         }
       },
@@ -656459,7 +656692,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Logarithmic asymptotic for small fundamental units, equation (6) and exponent calculation"
         }
       },
@@ -656474,7 +656707,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Logarithmic asymptotic for small fundamental units, summing the weighted dyadic tail"
         }
       },
@@ -656627,7 +656860,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Pell solutions on a fixed algebraic curve"
         }
       },
@@ -656642,7 +656875,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Pell solutions on a fixed algebraic curve"
         }
       },
@@ -656657,7 +656890,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Pell solutions on a fixed algebraic curve"
         }
       },
@@ -660507,7 +660740,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Weighted count and summation, including the three ranges for h"
         }
       },
@@ -660522,7 +660755,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Theorem (Small-unit asymptotic with the square factors fixed)."
         }
       },
@@ -660536,7 +660769,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Counting on the auxiliary equation"
         }
       },
@@ -660551,7 +660784,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Larger small-unit range for the Pell rate, equations (365.L1)–(365.L3)"
         }
       },
@@ -660566,7 +660799,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Theorem (Larger small-unit range for the Pell rate)."
         }
       },
@@ -660580,7 +660813,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Dependence of the point count on the degree, equation (365.M3)"
         }
       },
@@ -660596,7 +660829,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Theorem (A summable range with subpower period multipliers)."
         }
       },
@@ -660612,7 +660845,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Theorem (Weighted estimate with larger square factors)."
         }
       },
@@ -660627,7 +660860,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Theorem (Weighted tail for very small period multipliers)."
         }
       },
@@ -660642,7 +660875,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Counting with the square factors fixed, equation (9)"
         }
       },
@@ -665396,7 +665629,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Theorem (Least index from prime orders of a Pell trace)."
         },
         "dependency_coverage": "partial"
@@ -665410,7 +665643,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Theorem (Many primes are required by an admissible Pell index)."
         },
         "dependency_coverage": "partial"
@@ -665425,7 +665658,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "locator": "Corollary (Index bounds for three specified Pell fields)."
         },
         "dependency_coverage": "partial"
@@ -667377,7 +667610,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Proposition (Uniform joint fibers)."
         }
       },
@@ -667392,7 +667625,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Corollary (A logarithmic saving on the multiplier boundary)."
         }
       },
@@ -667407,7 +667640,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "locator": "Corollary (Polynomial quotient sector)."
         }
       },
@@ -737512,7 +737745,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Proposition 1 (Powerful values)."
         },
         "dependency_coverage": "partial"
@@ -737526,7 +737759,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Lemma 2 (Loss in the logarithm)."
         },
         "dependency_coverage": "partial"
@@ -737540,7 +737773,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Theorem 3 (Simple primes above the index)., (3)"
         },
         "dependency_coverage": "partial"
@@ -737555,7 +737788,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Theorem 3 (Simple primes above the index)., (4)"
         },
         "dependency_coverage": "partial"
@@ -737569,7 +737802,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Lemma 4 (Totient sum)."
         },
         "dependency_coverage": "partial"
@@ -737585,8 +737818,172 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Theorem 5 (A common cofactor)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-FIELD-UNIFORM-TRIPLES",
+        "premises": [
+          "EXT-ARITH-OPENAI-VARYING-FIELD-ABC-TRIPLES"
+        ],
+        "conclusion": "ARITH-ABC-FIELD-UNIFORM-TRIPLES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Two field inputs, (V) from the tuple estimate"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS977-FIELD-COST-VIA-PROJECT13",
+        "premises": [
+          "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT"
+        ],
+        "conclusion": "ARITH-ABC-FIELD-UNIFORM-TRIPLES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Two field inputs, (V) from (F)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+        "premises": [
+          "ARITH-ABC-RADICAL-LOG-LOSS"
+        ],
+        "conclusion": "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
+          "locator": "Proposition 9 (Joint loss in a pair). (10)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT",
+        "premises": [
+          "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+          "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
+          "locator": "Proposition 9 (Joint loss in a pair). (11)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+        "premises": [
+          "ARITH-ABC-FIELD-UNIFORM-TRIPLES",
+          "ARITH-ERDOS977-TOTIENT-SUM"
+        ],
+        "conclusion": "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Theorem 1 (Simple mass of full order). via (V)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE",
+        "premises": [
+          "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT",
+          "ARITH-ERDOS977-TOTIENT-SUM"
+        ],
+        "conclusion": "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Theorem 1 (Simple mass of full order). via (F)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS977-MASS-VIA-FIELD-RATE",
+        "premises": [
+          "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
+        ],
+        "conclusion": "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Theorem 1 (Simple mass of full order). quantitative to qualitative"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES",
+        "premises": [
+          "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+          "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH",
+          "ARITH-ERDOS977-TOTIENT-SUM"
+        ],
+        "conclusion": "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Corollary 2 (Large primes)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS977-COFACTOR-ONE-VIA-FIELD",
+        "premises": [
+          "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES"
+        ],
+        "conclusion": "ARITH-ERDOS977-COMMON-COFACTOR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Corollary 2 (Large primes). and lifting at the two rational orders"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS364-FORCED-ORDER-GROWTH",
+        "premises": [
+          "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+          "ARITH-ERDOS364-POWER-CENTER-ORDER-CRITERION",
+          "ARITH-ERDOS364-PELL-TRACE-ORDER-CRITERION"
+        ],
+        "conclusion": "ARITH-ERDOS364-FORCED-ORDER-GROWTH",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Theorem 3 (New factors of the running index)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS365-TRACE-PRIME-BY-INDEX",
+        "premises": [
+          "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES",
+          "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT",
+          "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+          "ARITH-ERDOS977-TOTIENT-SUM"
+        ],
+        "conclusion": "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d",
+          "locator": "Corollary 4 (Dependence on the Pell index)."
         },
         "dependency_coverage": "partial"
       },
@@ -737599,7 +737996,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Corollary 6 (Simple primes in both problems)., (9)"
         },
         "dependency_coverage": "partial"
@@ -737614,7 +738011,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Corollary 6 (Simple primes in both problems)."
         },
         "dependency_coverage": "partial"
@@ -737628,7 +738025,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Proposition 1 (Powerful values)."
         },
         "dependency_coverage": "partial"
@@ -737642,7 +738039,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Corollary 6 (Simple primes in both problems)."
         },
         "dependency_coverage": "partial"
@@ -737656,7 +738053,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5",
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d",
           "locator": "Corollary 7 (Prime orders)."
         },
         "dependency_coverage": "partial"
@@ -765035,7 +765432,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-              "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+              "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
               "locator": "Logarithmic limit and the remaining count"
             }
           },
@@ -765050,7 +765447,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-              "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+              "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
               "locator": "Logarithmic limit and the remaining count"
             }
           }
@@ -810490,6 +810887,15 @@
               "nodes": [
                 "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH",
                 "ARITH-ERDOS977-COMMON-COFACTOR"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+              "locator": "From log mass to large primes, two classes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH",
+                "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES"
               ]
             }
           ],
@@ -863301,7 +863707,9 @@
           "title": "Sharp higher abc in Lean",
           "citation": "OpenAI math, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, SharpHigherAbc.lean, theorem sharp_higher_abc.",
           "urls": [
-            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean"
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/FieldTerms.lean",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/ProjectiveRadical.lean"
           ],
           "resource_type": "software",
           "verification": "source_read",
@@ -863323,6 +863731,15 @@
               "nodes": [
                 "EXT-ARITH-RATIONAL-SHARP-HIGHER-ABC",
                 "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+              "locator": "Two field inputs, varying base field and equal extension",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-VARYING-FIELD-ABC-TRIPLES",
+                "ARITH-ABC-FIELD-UNIFORM-TRIPLES"
               ]
             }
           ]
@@ -865162,11 +865579,13 @@
           "identifiers": {},
           "urls": [
             "https://hexagonmath.org/pdf/2612.02055v1#page=3",
-            "https://hexagonmath.org/pdf/2612.02055v1#page=5"
+            "https://hexagonmath.org/pdf/2612.02055v1#page=5",
+            "https://hexagonmath.org/pdf/2612.02055v1#page=4",
+            "https://hexagonmath.org/pdf/2612.02055v1#page=13"
           ],
           "local_sources": [],
           "verification": "source_read",
-          "verification_basis": "Read the comparisons with Stewart and Murty–Wong, the height hypothesis and the rational abc conclusions for almost all indices. No proof imported.",
+          "verification_basis": "Read the comparisons with Stewart and Murty–Wong, the height hypothesis and the rational abc conclusions for almost all indices. No proof imported. Read Theorem A and the sharp higher abc specialization for the comparison at full order.",
           "uses": [
             {
               "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
@@ -865176,6 +865595,86 @@
                 "ARITH-ERDOS977-COMMON-COFACTOR",
                 "ARITH-ERDOS977-POWERS-BOTH-SIGNS",
                 "GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+              "locator": "Theorem A and the first specialization of Section 3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+                "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ALPOGE-PROJECT-13-FIELD-ABC",
+          "title": "Number-field abc inequalities",
+          "citation": "Alpöge, Anonymous and Claude, project 13, PublishedStatementProof.theoremProved, third conjunct. Sutherland readable edition d4095ece07abc1a29b3b774a14932f72dc158b13.",
+          "resource_type": "software",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/13-abc-number-fields/src/Statements/AbcInequalityFields.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/VERIFICATION.md"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-statements/AbcInequalityFields.lean",
+              "sha256": "6a7762e74cba930f011831e75bb0176ffcc625e4c64b9029047aaa6ad92db4c9",
+              "locator": "AllDegreesForm.BoundedDegree.InequalityFixedDegree and Statement, third conjunct"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-13/FieldAbcRelease.txt",
+              "sha256": "06c686cf8fe5519e204ddf2a7d6550628616d6f318c9e830987c74f0c7a65c2d",
+              "locator": "Project 13 tree, proof entry and verification report"
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the original definitions, their match to the readable statement, the proof entry and the external verification report. The definition name includes BoundedDegree but the field quantifier is unrestricted. No local proof replay or formal verification of these applications.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+              "locator": "Two field inputs, quantitative estimate (F)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT",
+                "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PINEDA-SMALL-MULTIPLICITIES",
+          "title": "Small multiplicities in homogeneous cyclotomic values",
+          "citation": "Santiago Pineda Montoya, Hexagon 2612.02704v1, Proposition 10.1, Hypothesis 10.2 and Theorem 10.3.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.02704v1#page=15",
+            "https://hexagonmath.org/pdf/2612.02704v1#page=16"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Compared the rational parameter choice, the field estimate and the branch theorem. The retained proof uses the field input directly for rational numbers and Pell units.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+              "locator": "Relation to the literature, Theorem 10.3 on prescribed branches",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
+              "locator": "Lemma 2, comparison with Proposition 10.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABC-RADICAL-LOG-LOSS"
               ]
             }
           ]
@@ -887406,7 +887905,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-              "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+              "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
               "locator": "A joint count in the period ratio and unit quotient, (365.J1)--(365.J4)"
             }
           ],
@@ -914792,7 +915291,7 @@
         },
         {
           "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
-          "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
+          "sha256": "69ceb575f144383efcde2d2d8713eb50d7a760e6ec244aaa5bbc935ab7af1af3",
           "role": "proof",
           "claims": [
             "ERDOS-364-PELL-MINIMAL-REPAIR",
@@ -914830,7 +915329,8 @@
             "EXT-ERDOS-364-KPS-ISOLATED-POINT-HEIGHT",
             "SRC-ERDOS364-POWER-CENTER-ORDER-PROOF",
             "SRC-ERDOS364-POWER-OF-TWO-EXPONENT-CERTIFICATE",
-            "SRC-ERDOS364-PELL-TRACE-ORDER-COMPUTATION"
+            "SRC-ERDOS364-PELL-TRACE-ORDER-COMPUTATION",
+            "ARITH-ERDOS364-FORCED-ORDER-GROWTH"
           ],
           "gaps": [
             "GAP-ERDOS-364-JOINT-SURFACE-POINT-COUNT",
@@ -914950,7 +915450,7 @@
             {
               "locator": "Theorem (Least index from prime orders of a Pell trace).",
               "kind": "theorem",
-              "line": 163,
+              "line": 165,
               "title": "Theorem (Least index from prime orders of a Pell trace).",
               "nodes": [
                 "ARITH-ERDOS364-PELL-TRACE-ORDER-CRITERION"
@@ -914960,7 +915460,7 @@
             {
               "locator": "Theorem (Many primes are required by an admissible Pell index).",
               "kind": "theorem",
-              "line": 231,
+              "line": 233,
               "title": "Theorem (Many primes are required by an admissible Pell index).",
               "nodes": [
                 "ARITH-ERDOS364-PELL-TRACE-PRIME-BURDEN"
@@ -914970,7 +915470,7 @@
             {
               "locator": "Corollary (Index bounds for three specified Pell fields).",
               "kind": "corollary",
-              "line": 290,
+              "line": 292,
               "title": "Corollary (Index bounds for three specified Pell fields).",
               "nodes": [
                 "ARITH-ERDOS364-PELL-THREE-FIELD-INDEX-BOUNDS"
@@ -1082039,7 +1082539,7 @@
         },
         {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
+          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
           "role": "proof",
           "claims": [
             "GAP-ARITH-ERDOS365-FIXED-FIBER-CUBIC-COUNT",
@@ -1082077,7 +1082577,9 @@
             "SRC-ERDOS365-FIXED-SQUARE-FACTOR-DETERMINANT",
             "EXT-ERDOS365-HEATH-BROWN-PRIMITIVE-BIHOMOGENEOUS-POINTS",
             "SRC-ERDOS365-DEGREE-ONE-CUBE-RATIO-COUNT",
-            "SRC-ERDOS365-GROWING-DEGREE-CUBE-RATIO-COUNT"
+            "SRC-ERDOS365-GROWING-DEGREE-CUBE-RATIO-COUNT",
+            "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT",
+            "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT",
@@ -1082158,7 +1082660,7 @@
             {
               "locator": "Theorem (Small-unit asymptotic with the square factors fixed).",
               "kind": "theorem",
-              "line": 316,
+              "line": 327,
               "title": "Theorem (Small-unit asymptotic with the square factors fixed).",
               "nodes": [
                 "ARITH-ERDOS365-EXTENDED-SMALL-UNIT-ASYMPTOTIC"
@@ -1082168,7 +1082670,7 @@
             {
               "locator": "Theorem (Larger small-unit range for the Pell rate).",
               "kind": "theorem",
-              "line": 869,
+              "line": 880,
               "title": "Theorem (Larger small-unit range for the Pell rate).",
               "nodes": [
                 "ARITH-ERDOS365-DEGREE-ONE-WEIGHTED-PELL-COUNT",
@@ -1082179,7 +1082681,7 @@
             {
               "locator": "Theorem (A summable range with subpower period multipliers).",
               "kind": "theorem",
-              "line": 1094,
+              "line": 1105,
               "title": "Theorem (A summable range with subpower period multipliers).",
               "nodes": [
                 "ARITH-ERDOS365-NEAR-MINIMAL-UNIT-SUBPOWER-MULTIPLIER-RATE"
@@ -1082189,7 +1082691,7 @@
             {
               "locator": "Theorem (Weighted estimate with larger square factors).",
               "kind": "theorem",
-              "line": 1298,
+              "line": 1309,
               "title": "Theorem (Weighted estimate with larger square factors).",
               "nodes": [
                 "ARITH-ERDOS365-LARGER-SQUARE-FACTOR-WEIGHTED-RATE"
@@ -1082199,7 +1082701,7 @@
             {
               "locator": "Theorem (Weighted tail for very small period multipliers).",
               "kind": "theorem",
-              "line": 1386,
+              "line": 1397,
               "title": "Theorem (Weighted tail for very small period multipliers).",
               "nodes": [
                 "ARITH-ERDOS365-VERY-SMALL-MULTIPLIER-WEIGHTED-TAIL"
@@ -1082210,7 +1082712,7 @@
               "locator": "Proposition (Uniform joint fibers).",
               "title": "Proposition (Uniform joint fibers).",
               "kind": "proposition",
-              "line": 1435,
+              "line": 1446,
               "nodes": [
                 "ARITH-ERDOS365-JOINT-PERIOD-QUOTIENT-FIBERS"
               ],
@@ -1082220,7 +1082722,7 @@
               "locator": "Corollary (A logarithmic saving on the multiplier boundary).",
               "title": "Corollary (A logarithmic saving on the multiplier boundary).",
               "kind": "corollary",
-              "line": 1478,
+              "line": 1489,
               "nodes": [
                 "ARITH-ERDOS365-CRITICAL-LOGARITHMIC-QUOTIENT-TAIL"
               ],
@@ -1082230,7 +1082732,7 @@
               "locator": "Corollary (Polynomial quotient sector).",
               "title": "Corollary (Polynomial quotient sector).",
               "kind": "corollary",
-              "line": 1510,
+              "line": 1521,
               "nodes": [
                 "ARITH-ERDOS365-POLYNOMIAL-QUOTIENT-PERIOD-COUNT"
               ],
@@ -1192447,7 +1192949,7 @@
         {
           "path": "arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md",
           "role": "proof",
-          "explanation": "Effective finiteness for the four families of Erdős #936 and simple prime bounds for both parts of #977. Moving factorial shifts, common orders for varying bases and the remaining prescribed order question.",
+          "explanation": "Rational multiplier bounds for moving factorial shifts, common order cofactors, both limits in #977, all four families of #936 and joint kernel and trace losses in #365.",
           "claims": [
             "ARITH-ERDOS936-FOUR-CUTOFFS",
             "ARITH-ABC-RADICAL-LOG-LOSS",
@@ -1192458,13 +1192960,17 @@
             "ARITH-ERDOS977-POWERS-BOTH-SIGNS",
             "ARITH-ERDOS977-SIMPLE-PRIME-LIMITS",
             "ARITH-ERDOS936-FOUR-FINITE",
-            "ARITH-ERDOS366-LARGE-PRIME-ORDERS"
+            "ARITH-ERDOS366-LARGE-PRIME-ORDERS",
+            "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+            "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT"
           ],
           "dependencies": [
             "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
             "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
             "EXT-ROSSER-SCHOENFELD-MERTENS-PRODUCT",
-            "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH"
+            "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH",
+            "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT",
+            "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC"
@@ -1192473,7 +1192979,7 @@
             {
               "locator": "Proposition 1 (Powerful values).",
               "kind": "proposition",
-              "line": 30,
+              "line": 33,
               "title": "Proposition 1 (Powerful values).",
               "nodes": [
                 "ARITH-ERDOS936-FOUR-CUTOFFS",
@@ -1192484,7 +1192990,7 @@
             {
               "locator": "Lemma 2 (Loss in the logarithm).",
               "kind": "lemma",
-              "line": 54,
+              "line": 57,
               "title": "Lemma 2 (Loss in the logarithm).",
               "nodes": [
                 "ARITH-ABC-RADICAL-LOG-LOSS"
@@ -1192494,7 +1193000,7 @@
             {
               "locator": "Theorem 3 (Simple primes above the index).",
               "kind": "theorem",
-              "line": 69,
+              "line": 77,
               "title": "Theorem 3 (Simple primes above the index).",
               "nodes": [
                 "ARITH-ERDOS977-FACTORIAL-SIMPLE-MASS",
@@ -1192505,7 +1193011,7 @@
             {
               "locator": "Lemma 4 (Totient sum).",
               "kind": "lemma",
-              "line": 106,
+              "line": 114,
               "title": "Lemma 4 (Totient sum).",
               "nodes": [
                 "ARITH-ERDOS977-TOTIENT-SUM"
@@ -1192515,7 +1193021,7 @@
             {
               "locator": "Theorem 5 (A common cofactor).",
               "kind": "theorem",
-              "line": 138,
+              "line": 146,
               "title": "Theorem 5 (A common cofactor).",
               "nodes": [
                 "ARITH-ERDOS977-COMMON-COFACTOR"
@@ -1192525,7 +1193031,7 @@
             {
               "locator": "Corollary 6 (Simple primes in both problems).",
               "kind": "corollary",
-              "line": 230,
+              "line": 238,
               "title": "Corollary 6 (Simple primes in both problems).",
               "nodes": [
                 "ARITH-ERDOS977-POWERS-BOTH-SIGNS",
@@ -1192537,7 +1193043,7 @@
             {
               "locator": "Corollary 7 (Prime orders).",
               "kind": "corollary",
-              "line": 246,
+              "line": 255,
               "title": "Corollary 7 (Prime orders).",
               "nodes": [
                 "ARITH-ERDOS366-LARGE-PRIME-ORDERS"
@@ -1192547,15 +1193053,127 @@
             {
               "locator": "Open question 8 (Prescribing the full order).",
               "kind": "open question",
-              "line": 260,
+              "line": 269,
               "title": "Open question 8 (Prescribing the full order).",
               "nodes": [
                 "GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 9 (Joint loss in a pair).",
+              "kind": "proposition",
+              "line": 282,
+              "title": "Proposition 9 (Joint loss in a pair).",
+              "nodes": [
+                "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+                "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "sha256": "8e9fe55cb291395e118ae723f411c6cd35e738326f648cec9a55a9c86d9d24f5"
+          "sha256": "1bee506eccf1c41c8625e64258b73a5417376d48b1dd8155460a2f557e1cf70d"
+        },
+        {
+          "path": "arithmetic/ERDOS_977_FULL_ORDERS.md",
+          "role": "proof",
+          "explanation": "Simple prime divisors at the full cyclotomic order, uniform in the rational base or Pell unit. Varying-field estimates, forced factors in #364 and large trace primes in #365.",
+          "claims": [
+            "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT",
+            "EXT-ARITH-OPENAI-VARYING-FIELD-ABC-TRIPLES",
+            "ARITH-ABC-FIELD-UNIFORM-TRIPLES",
+            "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+            "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE",
+            "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES",
+            "ARITH-ERDOS364-FORCED-ORDER-GROWTH",
+            "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX"
+          ],
+          "dependencies": [
+            "ARITH-ERDOS364-POWER-CENTER-ORDER-CRITERION",
+            "ARITH-ERDOS364-PELL-TRACE-ORDER-CRITERION",
+            "ARITH-ERDOS977-TOTIENT-SUM",
+            "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH",
+            "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT",
+            "ARITH-ERDOS365-JOINT-RADICAL-LOSS",
+            "ARITH-ERDOS977-COMMON-COFACTOR"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem 1 (Simple mass of full order).",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem 1 (Simple mass of full order).",
+              "nodes": [
+                "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS",
+                "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 2 (Large primes).",
+              "kind": "corollary",
+              "line": 42,
+              "title": "Corollary 2 (Large primes).",
+              "nodes": [
+                "ARITH-ERDOS977-FULL-ORDER-LARGE-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (New factors of the running index).",
+              "kind": "theorem",
+              "line": 207,
+              "title": "Theorem 3 (New factors of the running index).",
+              "nodes": [
+                "ARITH-ERDOS364-FORCED-ORDER-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 4 (Dependence on the Pell index).",
+              "kind": "corollary",
+              "line": 255,
+              "title": "Corollary 4 (Dependence on the Pell index).",
+              "nodes": [
+                "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Two field inputs, (F) and (V)",
+              "nodes": [
+                "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT",
+                "EXT-ARITH-OPENAI-VARYING-FIELD-ABC-TRIPLES",
+                "ARITH-ABC-FIELD-UNIFORM-TRIPLES"
+              ]
+            }
+          ],
+          "sha256": "9ecbda1b15883fc0da6439b01a8bab0d609f97f232da5fe9336f310723949b6d"
+        },
+        {
+          "path": "arithmetic/sources/alpoge-statements/AbcInequalityFields.lean",
+          "role": "reference",
+          "explanation": "Original project 13 statement. The placeholder is omitted in the upstream solution. The third conjunct is the input here.",
+          "claims": [
+            "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "6a7762e74cba930f011831e75bb0176ffcc625e4c64b9029047aaa6ad92db4c9"
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-13/FieldAbcRelease.txt",
+          "role": "reference",
+          "explanation": "Pinned upstream field statement, proof entry and verification report for project 13.",
+          "claims": [
+            "EXT-ARITH-ALPOGE-ABC-FIELDS-STATEMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "06c686cf8fe5519e204ddf2a7d6550628616d6f318c9e830987c74f0c7a65c2d"
         },
         {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
