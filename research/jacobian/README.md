@@ -380,6 +380,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Residue interpolation bounds the fifth-power classes of the leading derivatives | Internal result | proved | [Source](planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md) |
 | The four-root axial quartic violates the derivative class bound | Internal result | proved | [Source](planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md) |
 | Common partial degree 24 with leading-coefficient degree below 504 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md) |
+| Reduction of residue classes at primes splitting the five scalar covers | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md) |
+| All seven six-root and thirty eight-root axial covers fail the residue test | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md) |
+| Common partial degree 24 with leading-coefficient degree below 840 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

@@ -39294,6 +39294,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION
+
+[Reduction of residue classes at primes splitting the five scalar covers](jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md)
+
+**Exact scope:** In the noninvertible planar (16,24) setting take an algebraic monic representative A, a prime p congruent to 1 mod 5 with squarefree integral reduction and scalar field embedded in Q_p, and q a power of p containing the residue field of the splitting field. Every nonempty group with fixed A'(a)^((q-1)/5) has size at least r/2. For two equal groups the normalized derivative products in each group satisfy an additional exponent 17(p-1) test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument by norm descent, reduction and the Vandermonde kernel on each half.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION
+
+[All seven six-root and thirty eight-root axial covers fail the residue test](jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md)
+
+**Exact scope:** In characteristic zero a noninvertible planar (16,24) Keller pair cannot have six or eight distinct roots of the squarefree factor in h=A^28. The oriented tree count and simple lifts at 4021 exhaust both axial passports, and the derivative tests exclude each class. Together with the lower exclusions this forces even r>=10 and geometric degree 21r>=210.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and finite-field arithmetic replay for seven sextic and thirty octic classes.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840
+
+[Common partial degree 24 with leading-coefficient degree below 840](jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md)
+
+**Exact scope:** In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 840 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

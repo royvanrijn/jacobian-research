@@ -58938,6 +58938,59 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+          "title": "Reduction of residue classes at primes splitting the five scalar covers",
+          "scope": "In the noninvertible planar (16,24) setting take an algebraic monic representative A, a prime p congruent to 1 mod 5 with squarefree integral reduction and scalar field embedded in Q_p, and q a power of p containing the residue field of the splitting field. Every nonempty group with fixed A'(a)^((q-1)/5) has size at least r/2. For two equal groups the normalized derivative products in each group satisfy an additional exponent 17(p-1) test.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument by norm descent, reduction and the Vandermonde kernel on each half."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+          "title": "All seven six-root and thirty eight-root axial covers fail the residue test",
+          "scope": "In characteristic zero a noninvertible planar (16,24) Keller pair cannot have six or eight distinct roots of the squarefree factor in h=A^28. The oriented tree count and simple lifts at 4021 exhaust both axial passports, and the derivative tests exclude each class. Together with the lower exclusions this forces even r>=10 and geometric degree 21r>=210.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_tree_classes.py",
+          "artifact_hash": "sha256:ae01b26f4d7e2a9bcc9f1b992df929d0e15b2eb8cf41d599f1da759dd4cd1329",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_tree_classes.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and finite-field arithmetic replay for seven sextic and thirty octic classes."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+          "title": "Common partial degree 24 with leading-coefficient degree below 840",
+          "scope": "In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 840 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
         }
       ],
       "open_questions": [
@@ -483867,6 +483920,71 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+        "title": "Evidence for reduction of residue classes at primes splitting the five scalar covers",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the noninvertible planar (16,24) setting take an algebraic monic representative A, a prime p congruent to 1 mod 5 with squarefree integral reduction and scalar field embedded in Q_p, and q a power of p containing the residue field of the splitting field. Every nonempty group with fixed A'(a)^((q-1)/5) has size at least r/2. For two equal groups the normalized derivative products in each group satisfy an additional exponent 17(p-1) test.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+            "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+            "locator": "Proposition PlanarAxialReductionTest."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+        "title": "Evidence for all seven six-root and thirty eight-root axial covers fail the residue test",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In characteristic zero a noninvertible planar (16,24) Keller pair cannot have six or eight distinct roots of the squarefree factor in h=A^28. The oriented tree count and simple lifts at 4021 exhaust both axial passports, and the derivative tests exclude each class. Together with the lower exclusions this forces even r>=10 and geometric degree 21r>=210.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+            "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+            "locator": "Theorem PlanarSixEightRootExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_tree_classes.py",
+            "sha256": "ae01b26f4d7e2a9bcc9f1b992df929d0e15b2eb8cf41d599f1da759dd4cd1329",
+            "locator": "series, lift, test, sextics and octics"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 840",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 840 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+            "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+            "locator": "Corollary PlanarPartialTwentyFourCutoffEightForty."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
       }
     ],
     "implications": [
@@ -753518,6 +753636,59 @@
           "sha256": "879a69234251e5d6726b6078926cd5c17ec5f4c50a0a2146fdb7bba182dd6583",
           "locator": "Theorem (Block prediction at a sparse cut).** Suppose the"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+          "locator": "Proposition PlanarAxialReductionTest."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+          "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+          "locator": "Theorem PlanarSixEightRootExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+          "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+          "locator": "Corollary PlanarPartialTwentyFourCutoffEightForty."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -799495,6 +799666,14 @@
               "nodes": [
                 "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
                 "JAC-PLANE-SIX-MIXED-LEADING-FACTOR-RESIDUE-PASSPORT"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+              "locator": "Counting the axial covers, Assumption 1.1 and Proposition 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION"
               ]
             }
           ],
@@ -1216275,6 +1216454,68 @@
             }
           ],
           "explanation": "Matching a frequency list to physical spare sites forces common exponentially small phases under failure. Centered lifting and voting recover successive boundary blocks on the sparse interval."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md",
+          "sha256": "a33eb7fd29ec684ca023a0c4f8128b4bb0eb19548f593e2a9f33b3ce32fe19d5",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+            "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509",
+            "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition PlanarAxialReductionTest.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarSixEightRootExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourCutoffEightForty.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-840"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Prime reduction of derivative classes, weighted tree enumeration and exhaustion by simple lifts for six and eight roots."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_axial_tree_classes.py",
+          "sha256": "ae01b26f4d7e2a9bcc9f1b992df929d0e15b2eb8cf41d599f1da759dd4cd1329",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Modular representatives, axial expansion and simple lifting checks, splitting degrees and both residue tests."
         }
       ]
     },
