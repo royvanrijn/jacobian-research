@@ -400733,7 +400733,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
+            "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -401755,11 +401755,16 @@
             "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
             "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
             "locator": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+            "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+            "locator": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. CL3 excludes every affinely separated pair. Force one separating line or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -407208,7 +407213,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
+            "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -408230,9 +408235,14 @@
             "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
             "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
             "locator": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+            "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+            "locator": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. CL3 excludes every affinely separated pair. Force one separating line or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -446740,7 +446750,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
+            "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -446812,10 +446822,15 @@
             "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
             "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
             "locator": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+            "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+            "locator": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. CL3 excludes every affinely separated pair. Force one separating line or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -477673,6 +477688,127 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+        "title": "Translated energy confines switches of binary and ternary scalar profiles",
+        "kind": "claim",
+        "scope": "EF1 places every switch in (-2.76,2.76) for .9335 <= r < 1 and ordinary stationary scalar words at the prices of an actual balanced three-cell maximizer, under the translated simplex energy floor at every shift. Allows absent labels. Internal proof with directed scalar checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+            "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+            "locator": "EF1"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_exclusive_fiber_closure.py",
+            "sha256": "4d1806bbacf59f12d2fce7482e27cdd16c7503b801d32ed5d64795710c7979c0",
+            "locator": "Directed bounds for EF1 and EF2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+            "locator": "SX1, SX7 through switch-free interval, SX10–SX12 interpolation"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_scalar_exterior_gap.py",
+            "sha256": "37061dce7786c8c194e5ff200e908835b28eca866683fb6e16e720047e034529",
+            "locator": "Small-noise switch-free interval constants"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md",
+            "sha256": "e5ac2f814becacd927c2e3426b4b98f31291bdbb9a1e32dbdc7c4db7e1410f2d",
+            "locator": "PE2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ2 unconditional price estimate"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
+        "title": "Exclusive fibers give a finite graph and finitely many base switches",
+        "kind": "claim",
+        "scope": "At .9335 <= r < 1, any balanced ordinary planar three-cell maximizer for which almost no line in one direction contains positive lengths of both specified labels has, after orientation, a finite continuous third-cell height and finitely many base switches. EF2 compares the derivative at a limiting boundary with the change in slice width. No initial hypothesis on constant fibers or the switch count.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+            "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+            "locator": "EF2–EF3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md",
+            "sha256": "2e7d657f2f3b1c48c560ac2f2297be7d5f5aee4e2cabee2082174f0dc0aa2057",
+            "locator": "TD8"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FIBER_EXCLUSIVITY_RIGIDITY.md",
+            "sha256": "b32d04472db995c9717536c5f3fc39b62fdbc95f8718c98ee68c9b9f19a2ac31",
+            "locator": "Sorting argument before the finite height assumption"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_SEPARATION_RIGIDITY.md",
+            "sha256": "668a19fe847f88e2d99685648c6b88d15cca47e26e47497b91365b2cba4213a6",
+            "locator": "ASR4 transient width comparison adapted locally"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_exclusive_fiber_closure.py",
+            "sha256": "4d1806bbacf59f12d2fce7482e27cdd16c7503b801d32ed5d64795710c7979c0",
+            "locator": "EF2 constant"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY",
+        "title": "Exclusive fibers of one pair force the Gaussian tripod",
+        "kind": "claim",
+        "scope": "For 0 < r < 1 and d >= 2, any balanced ordinary Gaussian three-cell global maximizer with a pair sharing almost no fibers in one direction of its active plane is the tripod up to symmetries and null sets. In particular parallel normals up to sign on a single pair interface suffice. No assumption of affine separation. Internal proof.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+            "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+            "locator": "EF3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PROPER_SWITCH_HEIGHT_RIGIDITY.md",
+            "sha256": "642a5659fd91297e784b4528dd47bdbafefaa4378be196d979d160a31901b139",
+            "locator": "Finite switch theorem"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFINED_WIDTHS.md",
+            "sha256": "0f033af7147134356ccac31e97d64264c9ccabd34be3615742d770cd8cc77f6a",
+            "locator": "RF3–RF4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md",
+            "sha256": "1f486c78ec5f6fa3800498eadbc7823e54bb27a84c31e922f659881b699f9c7e",
+            "locator": "Parallel pair translation argument"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "Dimension reduction"
+          }
+        ]
       }
     ],
     "implications": [
@@ -717986,7 +718122,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
+          "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -718001,7 +718137,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
+          "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -744154,6 +744290,59 @@
           "sha256": "99cd194032622cc5ef9231bb7f55e25793083bab52a0c9ea3b831cb09e7fee40",
           "locator": "Corollary (A fine character with sublinear energy on all sites)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+        "premises": [
+          "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+          "PIS-THREE-CELL-INTERNAL-CUT",
+          "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+          "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+          "locator": "EF1, chain cost (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
+        "premises": [
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+          "EXT-PIS-MOSSEL-NEEMAN-TWO-SET-EQUALITY",
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+          "PIS-THREE-CELL-STRICT-TRANSLATION-ENERGY-FLOOR"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+          "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+          "locator": "EF2 through EF3, (2) and the limiting signs"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY",
+        "premises": [
+          "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+          "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1867-2000",
+          "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
+          "PIS-THREE-CELL-FIBER-EXCLUSIVE-FINITE-SWITCH-RIGIDITY",
+          "PIS-THREE-CELL-PARALLEL-PAIR-DIRECTIONAL-MONOTONICITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+          "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+          "locator": "EF3"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1154977,7 +1155166,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
+          "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1155334,7 +1155523,10 @@
             "PIS-THREE-CELL-ORTHOGONAL-SYMMETRY-RIGIDITY",
             "PIS-THREE-CELL-SEPARATED-EVEN-DEPARTURE",
             "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS",
-            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY"
+            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+            "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+            "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
+            "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1203038,6 +1203230,54 @@
             }
           ],
           "explanation": "Sliding cuts bound total collision growth in a fixed interval, yielding full dimension, sparse positive corrections and a necessary energy estimate at binary failure."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
+          "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+            "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
+            "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY"
+          ],
+          "dependencies": [
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+            "EXT-PIS-MOSSEL-NEEMAN-TWO-SET-EQUALITY",
+            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+            "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1867-2000",
+            "PIS-THREE-CELL-FIBER-EXCLUSIVE-FINITE-SWITCH-RIGIDITY",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-PARALLEL-PAIR-DIRECTIONAL-MONOTONICITY",
+            "PIS-THREE-CELL-STRICT-TRANSLATION-ENERGY-FLOOR",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_exclusive_fiber_closure.py",
+          "sha256": "4d1806bbacf59f12d2fce7482e27cdd16c7503b801d32ed5d64795710c7979c0",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
+            "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-INTERNAL-CUT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed translated chain comparison and innermost slope constants for EF1–EF2."
         }
       ]
     },

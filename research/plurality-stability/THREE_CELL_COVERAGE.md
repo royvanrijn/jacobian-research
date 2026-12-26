@@ -328,8 +328,10 @@ concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
 be ordinary. Each adjusted contrast exceeds .01 in absolute value
 somewhere in \([-4,4]\). All switches lie in \((-5,5)\), with
-an explicit total count bound. This removes even sparse infinite
-orders. The confinement proof uses a translated distance estimate
+an explicit total count bound. [EF1](THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md)
+confines the switches to \((-2.76,2.76)\) at \(r\ge .9335\) and
+includes ordinary binary words with the same translated floor.
+This removes even sparse infinite orders. The confinement proof uses a translated distance estimate
 and sharp interpolation between two ties. In the actual plane
 the union of all segments of length at most \(\sqrt{1-r^2}/r\)
 joining top ties has Gaussian mass below .60 and below .71 in
@@ -789,6 +791,15 @@ The comparison away from this neighborhood remains open.
 
 ## Routes tested against the whole remaining interval
 
+- **One pair with exclusive fibers suffices.** At every positive
+  correlation below one, any balanced global maximizer with two labels
+  absent from one another's fibers in a single active direction is the
+  tripod. [EF1–EF3](THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md) bound the
+  limiting switches and force a finite continuous height by comparing
+  the derivative at the innermost disappearing boundary in two ways.
+  Thus every pair of a nonsimplex maximizer must share a positive
+  measure of fibers in every active direction. Its normals on each
+  pair interface must span the plane.
 - **One affinely separated pair suffices.** At every positive
   correlation below one, any global maximizer with such a pair
   is the regular tripod. [CL1–CL3](THREE_CELL_SEPARATED_COMMON_LEVEL.md)
