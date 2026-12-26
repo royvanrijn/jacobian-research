@@ -6,7 +6,10 @@ least \(r\). The integer 1 is \(r\)-full for every \(r\).
 \(n+1\) 3-full. Its weaker variant asks for two consecutive 3-full integers.
 The [square-successor case](ERDOS_366_EVEN_POWERS.md#square-successors) is
 treated separately. This note records what bounds for primitive sums give
-for two consecutive integers.
+for two consecutive integers. The [direct tests](#a-direct-search-for-fourth-full-integers-and-cubes)
+exclude a 6-full neighbor of a cube-full integer. The
+[unit-gap comparisons](#unit-gaps-beyond-the-direct-tests) give separate
+conditional routes for general #366.
 
 **Theorem (Heights of full neighbors).**
 Let \(n\ge1\). If one of \(n,n+1\) is 3-full and the other is 6-full, then
@@ -106,9 +109,9 @@ compares its generator, its fullness test and its scan with the
 factorization of every integer through \(10^6\), and it must find the
 consecutive powerful pairs \(8y^2,x^2\) from \(x^2-8y^2=1\) below
 \(2^{36}\). A second run covers every 3-full integer below \(2^{65}\)
-without a prime \(p\ge5\) of order three. **The scan has not been run.**
-Until it is, the exclusion at order six rests on the written corollary
-below.
+without a prime \(p\ge5\) of order three. This particular script
+has not been run. The first assertion follows from the stronger direct
+4-full test below. The second class is larger than the 4-full class.
 
 **Order five.** The density of 5-full integers suggests on the order of
 \(10^9\) of them below \(2^{129}\); this is an estimate, not a count. No scan
@@ -118,6 +121,151 @@ of this range has been made.
 \(n+1<2^{74}\). The [#939 search](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#direct-coverage-of-the-public-height-bound)
 covers this range. The Lean theorem `no_consecutive_four_full` is the case
 \(a=1\) of its premise.
+
+## A direct search for fourth-full integers and cubes
+
+**Theorem (Two bounded neighbor tests).**
+
+* For every 4-full \(1<A<2^{68}\), neither neighbor is powerful.
+* For every cube \(1<A<2^{88}\), the only powerful neighbors occur at
+  \((A,B)=(8,9),(12167,12168)\).
+
+**Corollary (Orders six and three).**
+No positive 6-full integer has a positive 3-full neighbor. In particular
+a solution of #366 must have a prime of order two through five in \(n\).
+
+*Proof.* The first test is the finite assertion of
+[Pineda Montoya, Proposition 7.3](https://hexagonmath.org/pdf/2612.06748v1#page=40).
+The [local calculation](verify_erdos366_neighbors.cpp) generates the
+integers by adjoining prime powers in increasing order of their primes.
+At a partial product \(a\), try every larger prime \(p\) with
+\(ap^4<2^{68}\), and recurse on every \(ap^j<2^{68}\) for \(j\ge4\).
+This gives each integer once by unique factorization. The prime table
+through \(2^{17}\) suffices. The run tested 1,078,601 integers greater
+than one and both signs, with no hit.
+
+For cubes we use the factorization in
+[Pineda Montoya, Lemma 6.3](https://hexagonmath.org/pdf/2612.06748v1#page=37).
+For \(\epsilon=\pm1,\ z\ge2\) put \(t=z+\epsilon\). Then
+\[
+ z^3+\epsilon=t q,\qquad
+ q=z^2-\epsilon z+1=t^2-3\epsilon t+3,\qquad
+ \gcd(t,q)=\gcd(t,3).
+\]
+If \(3\mid t\) then \(q\equiv3\bmod9\). Thus \(tq\) is powerful
+exactly when \(t\) has no simple prime except possibly 3 and
+\(q/\gcd(t,3)\) is powerful. Put \(Z=\lfloor\sqrt[3]{2^{88}-1}\rfloor
+=676414963\). Enumerate \(1\le t\le Z+1\) by the same prime recursion,
+now permitting every positive exponent at 3 and requiring at least
+two elsewhere. If the factor 4 is too large the factor 3 must still be
+tried. The prime table suffices since \(\sqrt{Z+1}<2^{17}\).
+Keep \(2\le t-\epsilon\le Z\). There were 73,108 candidates with
+minus sign and 73,107 with plus sign. Only the plus sign gave hits,
+at \(z=2,23\). The paper tests the larger range \(z<2^{30}\),
+so its count of candidates differs. In particular \(12168=2^3\,3^2\,13^2\).
+
+In both tests the integer checked for powerfulness is at most \(2^{68}\).
+For the second test this follows from \(q\le Z^2+Z+1\).
+Remove primes below \(2^{14}\), rejecting any multiplicity one. The
+remaining cofactor has at most four prime factors with multiplicity,
+so it is powerful exactly when it is a square or a cube, including one.
+
+Now a 6-full integer next to a 3-full one must be below \(2^{65}\)
+by the height theorem. It is 4-full and the other is powerful.
+The first test excludes the pair unless the 6-full integer is one,
+whose only positive neighbor is 2. This also supplies the mathematical
+premise `sixScan` without formally checking the enumeration in Lean.
+\(\square\)
+
+From the repository root with GCC 13.3.0 run
+
+~~~sh
+g++ -std=c++20 -Wall -Wextra -Werror -O3 -fsanitize=signed-integer-overflow -fno-sanitize-recover=all research/arithmetic/verify_erdos366_neighbors.cpp -o /tmp/neighbors366
+/tmp/neighbors366
+~~~
+
+All root estimates are corrected by integer comparisons. The computation
+uses signed integers up to 128 bits with overflow traps. Its scope omits
+general cube-full noncubes.
+
+## Unit gaps beyond the direct tests
+
+For \(A>1\) cube-full, \(B\) powerful with \(|A-B|=1\), put
+\(X=\max(A,B)\). We separate the following external height claims.
+Each includes the author's application of the cited spectral input.
+None is established by the direct tests.
+
+| Claim | Scope at unit distance | Source |
+|---|---|---|
+| (P48) | \(X<2^{81}\), improved to \(2^{80}\) for noncubes and \(2^{68}\) for 4-full \(A\) | [Pineda Montoya, Theorems A and B](https://hexagonmath.org/pdf/2612.06748v1#page=3), using OpenAI Theorem 10.2 and Lemma 10.3 |
+| (P24) | \(A<2^{87.351}\), improved to \(2^{83}\) for noncubes | [Pineda Montoya, Theorem 4.1](https://hexagonmath.org/pdf/2612.06748v1#page=11) and Proposition 6.1, using OpenAI Theorem 3.3 |
+| (J84) | \(X<2^{84}\) | [justin, Theorem 1](https://hexagonmath.org/pdf/2612.02830v1#page=1) at \(K=1\), using the independent-orders comparison |
+
+The relative and rational comparisons have different hypotheses. In
+particular the one-mark order-two input in the
+[binomial argument](ERDOS_137_LARGE_SIMPLE_PRIMES.md#the-spectral-input)
+does not by itself supply (P24). The applications of the spectral
+inequalities may share inputs, so these routes give no independent
+review of one another.
+
+For noncubes let (F81) and (F84) denote the reported absence of hits
+for both signs in \(1<A<2^{81}\) and \(2^{81}\le A<2^{84}\),
+respectively. [Pineda Montoya, Lemma 6.3 and §11](https://hexagonmath.org/pdf/2612.06748v1#page=48)
+reports 483,942,057 and 486,210,855 noncubes in these two CPU runs.
+The decomposition \(A=z^3u^4v^5\) uses squarefree coprime \(u,v\)
+and unrestricted \(z\). Each prime exponent congruent to 1 or 2 modulo
+three contributes a 4 or 5 before division of the remaining exponent
+by three. Thus \(uv>1\) selects the noncubes exactly. Neither large
+run has been replayed here. The larger search up to \(2^{88}\) in that
+paper and the [reported search through \(10^{31}\)](ERDOS_366_EVEN_POWERS.md#prior-bounded-computation)
+are unnecessary for the following implications.
+
+**Proposition (Conditional unit-gap classification).**
+For cubes \(A>1\), any one of the three height claims suffices for the
+two-pair list. For 4-full \(A>1\), (P48) alone excludes both signs.
+For all cube-full \(A>1\), the two-pair list follows from (P48) and
+(F81), or from either (P24) or (J84) with both finite bands.
+
+*Proof.* In the cube and 4-full cases the respective bounds fall
+inside the direct tests. Every other cube-full \(A\) falls in the first
+band under (P48), or in the union under (P24) or (J84). This gives
+the stated list and agrees with [Theorem 6.4](https://hexagonmath.org/pdf/2612.06748v1#page=37)
+and [Corollary 2](https://hexagonmath.org/pdf/2612.02830v1#page=2).
+Both pairs have \(B=A+1\). Thus the full list excludes every powerful
+predecessor of a cube-full integer, including nonsquare successors in
+#366. It also excludes consecutive cube-full integers. \(\square\)
+
+**Corollary (Remaining noncubes).**
+Assume (P48) alone. Any solution of #366 has \(A=n+1<2^{80}\)
+with a prime of exponent three and another prime whose exponent is
+at least four and is not divisible by three. Moreover \(A\) is nonsquare.
+
+*Proof.* The cube case has no powerful predecessor by the direct test
+and (P48). The fourth-full case has none either. Thus some prime has
+exponent exactly three, so \(A\) cannot be a square. Since it is not a
+cube, some other exponent is not divisible by three. Now apply the
+noncube row of (P48). This reduction uses neither external finite band.
+\(\square\)
+
+## Consequences for blocks and powers
+
+**Corollary (Powers of two and neighboring squares).**
+Suppose neither neighbor of any 4-full integer greater than one is
+powerful. Then the only powerful values of \(2^m\pm1\) for \(m\ge1\)
+are \(1,9\), and \(N^2-1\) is never powerful for a powerful \(N>1\).
+
+*Proof.* For \(m\ge4\) use \(A=2^m\). The first three exponents give
+\((1,3),(3,5),(7,9)\). For the second assertion \(A=N^2\) is 4-full.
+Thus (P48) alone gives both assertions by the direct 4-full test.
+The complete two-pair classification also suffices since \(8,12167\)
+are not 4-full. These are the exponential families of #936. The
+factorial families require separate arguments. See also
+[Pineda Montoya, Corollary 7.2 and Proposition 7.3](https://hexagonmath.org/pdf/2612.06748v1#page=39).
+\(\square\)
+
+The second conclusion is the [square-successor exclusion](ERDOS_366_EVEN_POWERS.md#the-square-successor-equivalence)
+and hence the width-three exclusion of #137. It implies #364. It does
+not require the externally reported noncube searches under (P48).
 
 ## Order three in the written manuscript
 
@@ -178,7 +326,8 @@ For two consecutive integers with \(V=1\) the coefficient of \(\log n\) is
   solution of #366 in which \(n\) has a prime of order two.
 - **Order four next to order three.** With \(T\) 3-full and \(U\) 4-full the
   coefficient is \(0.40026-1/12-1/3<0\). With \(T\) 4-full and \(U\) 3-full
-  it is \(0.54638-1/12-1/2<0\). Order four is covered only by the written
+  it is \(0.54638-1/12-1/2<0\). Among the cited Beal bounds,
+  order four is covered by the written
   Theorem 1.2, whose clause for two terms that are 4-full outside the prime
   3 gives \(n+1<2^{57}\).
 - **Order seven.** The bound `c3_lt` gives \(n+1<2^{112}\) for a 7-full

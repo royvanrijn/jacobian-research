@@ -2515,11 +2515,19 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional exclusion of odd square centers without Theorem 1.2(ii) | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional square-successor exclusion in Erdős #366 and width three in #137 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Heights of consecutive integers of orders three and five or six | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| No powerful neighbor of a fourth-full integer below 2^68 | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Powerful neighbors of cubes below 2^88 | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| No 6-full neighbor of a cube-full integer | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Conditional classification of cube-full integers with powerful neighbors | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Conditional exclusion of powerful neighbors of fourth-full integers | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Candidate successors under the relative estimate alone | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Primes of order three in consecutive 3-full integers | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Effective abc cutoffs for Erdős #366 and consecutive 3-full integers | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Conditional perfect-power center exclusion in Erdős #364 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional restriction on Pell traces in Erdős #365 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| A simple prime in each Pell trace under square-successor exclusion | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional exclusion of even Mersenne exponents in Erdős #936 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Both exponential families in Erdős #936 | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Conditional non-Wieferich primes of prescribed prime order | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Three-level maximum and strict radical bounds for rational abc | Internal result | proved | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
 | Three-level abc cutoff for primitive 4-full triples in Erdős #939 | Internal result | proved | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |

@@ -89356,9 +89356,9 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** (T) Pham Theorem 1.2(a), both restricted lists (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** (T) Pham Theorem 1.2(a), both restricted lists.
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** The step-one argument uses pairwise coprimality at even N. The source computation or the external Lean proof remains an assumption. They share mathematical inputs. A separate written route follows from the width-three product exclusion, under its own assumptions. For even centers the weighted estimate applies directly, without the restricted lists or the new lattice search.
 
@@ -89372,9 +89372,9 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** (T) Pham Theorem 1.2(a), both restricted lists (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** (T) Pham Theorem 1.2(a), both restricted lists.
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
@@ -98814,49 +98814,49 @@ Tracked obligations from the catalogue:
 
 [Conditional square-center exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
 
-**Exact scope:** Assuming the product inequality in Family 385 Theorem 1.2(ii), N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2.
+**Exact scope:** Assuming the product inequality in Family 385 Theorem 1.2(ii) or the square-successor exclusion, N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
-**Verification limits:** Finite base cutoff 51*10^18. Both searches matched their transcripts in WSL using GNU C++ 13.3.0 with OpenMP and Python 3.12.3 on 2026-12-15. The exact verifier checked the cutoff and all 13 simple-prime witnesses.
+**Verification limits:** Finite base cutoff 51*10^18. Both searches matched their transcripts in WSL using GNU C++ 13.3.0 with OpenMP and Python 3.12.3 on 2026-12-15. The exact verifier checked the cutoff and all 13 simple-prime witnesses. A separate written argument uses the exclusion of every cube-full square successor.
 
 ### ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION
 
 [Conditional cube-full-center exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
 
-**Exact scope:** Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3), N^2-1 has a simple odd prime for every cube-full integer N>1.
+**Exact scope:** Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3) or the square-successor exclusion, N^2-1 has a simple odd prime for every cube-full integer N>1.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
-**Verification limits:** Finite center cutoff 3*10^19. The rational cutoff check and both exhaustive enumerations replayed internally on 2026-12-15. The first run checked 14,056,013 distinct cube-full centers.
+**Verification limits:** Finite center cutoff 3*10^19. The rational cutoff check and both exhaustive enumerations replayed internally on 2026-12-15. The first run checked 14,056,013 distinct cube-full centers. A separate written argument uses the exclusion of every cube-full square successor.
 
 ### ARITH-ERDOS366-EVEN-POWER-EXCLUSION
 
 [Conditional even-power exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
 
-**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366.
+**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3 or the square-successor exclusion, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
-**Verification limits:** Apply the square-center theorem at r=2 and the cube-full-center theorem for r>=3. The step-one and step-two searches of the imported manuscript are unnecessary.
+**Verification limits:** Apply the square-center theorem at r=2 and the cube-full-center theorem for r>=3. The step-one and step-two searches of the imported manuscript are unnecessary. A separate written argument uses the exclusion of every cube-full square successor.
 
 ### ARITH-ERDOS137-MIXED-WIDTH-THREE-CENTERS
 
@@ -98868,9 +98868,9 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** Coprimality gives the exact equivalence with square successors. Oddness of all surviving centers uses a separate theorem. ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION removes the remaining odd centers.
 
@@ -98916,9 +98916,9 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** (T) Pham Theorem 1.2(a), both restricted lists (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** (T) Pham Theorem 1.2(a), both restricted lists.
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** Even centers by Theorem 1.1, odd square centers by Theorem 15.3 at b* and the fourth-power search, odd nonsquare centers by the odd search. Theorem 1.2(ii) is not used. The Lean bridge checks this deduction from three cases of Theorem 15.3 at D=1 and three finite search outcomes (Proposition 16.1 at step one, fourth powers, odd nonsquare centers), deriving Theorem 1.1 at step one on the way, with the Formal Conjectures Nat.Full definition at dafc97c4. It concludes erdos_364, the square-successor case of erdos_366, erdos_137 at width three and the square-successor case of erdos_366.variants.weaker in their exact form; it does not verify Theorem 15.3, the searches or the manuscript. Only the written deduction admits the alternative JSP-000300-Lean step-one premise. A separate written route follows from the width-three product exclusion, under its own assumptions.
 
@@ -98934,7 +98934,97 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Local Lean 4.34.1 check and axiom query of six_then_three, three_then_six, five_then_three and three_then_five against the OAI Beal modules built at d8a83e95. Only propext, Classical.choice and Quot.sound. No proof export, verified-mode replay, independent replay or external review. The exclusions in the same file keep their finite scan as an explicit premise, and that scan has not been run.
+**Verification limits:** Local Lean 4.34.1 check and axiom query of six_then_three, three_then_six, five_then_three and three_then_five against the OAI Beal modules built at d8a83e95. Only propext, Classical.choice and Quot.sound. No proof export, verified-mode replay, independent replay or external review. The sixScan premise for exclusions in that file follows mathematically from the direct 4-full test. That test is outside Lean.
+
+### ARITH-ERDOS366-FOURTH-FULL-THROUGH-68
+
+[No powerful neighbor of a fourth-full integer below 2^68](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** For 4-full 1<A<2^68 neither A-1 nor A+1 is powerful.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal enumeration of 1078601 fourth-full integers with GCC 13.3.0 and signed overflow traps. Internal evidence only. No independent replay or formal verification.
+
+### ARITH-ERDOS366-CUBES-THROUGH-88
+
+[Powerful neighbors of cubes below 2^88](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** For 1<A<2^88 a cube, the only pairs (A,B) with B powerful at unit distance are (8,9) and (12167,12168).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal search through z=676414963 with GCC 13.3.0. The sign matters in the two hits. Internal evidence only. No independent replay or formal verification.
+
+### ARITH-ERDOS366-SIX-FULL-EXCLUSION
+
+[No 6-full neighbor of a cube-full integer](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** Two consecutive positive integers cannot have one 6-full and the other 3-full, in either order. Thus a powerful predecessor of a cube-full integer would have a prime of valuation two through five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The formal height bound combines with a stronger internal finite enumeration. The enumeration was not formalized. The separate Python replay remains optional and unrun.
+
+### ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION
+
+[Conditional classification of cube-full integers with powerful neighbors](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** For A>1 cube-full and B powerful at unit distance, only (8,9) and (12167,12168) occur under (P48) with (F81), or one of (P24) and (J84) with (F81) and (F84). Thus no powerful n has n+1 cube-full, and no two cube-full positive integers are consecutive.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (F81) Pineda Montoya, reported noncube computation for 1<A<2^81 (open); (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+
+**Conditional assumptions:** (F81) Pineda Montoya, reported noncube computation for 1<A<2^81; (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
+
+**Verification limits:** Distinct external spectral cutoffs and finite noncube bands. Both signs of the cube case were tested locally. No local noncube replay or independent verification.
+
+### ARITH-ERDOS366-FOURTH-FULL-EXCLUSION
+
+[Conditional exclusion of powerful neighbors of fourth-full integers](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** For every 4-full integer A>1 both A-1 and A+1 have a simple prime, assuming (P48) or the full unit-gap classification.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS366-REMAINING-NONCUBES
+
+[Candidate successors under the relative estimate alone](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** Under (P48), a cube-full A=n+1 with powerful n must be a nonsquare noncube below 2^80 with an exponent exactly three and an exponent at least four not divisible by three.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
 ### ARITH-ERDOS366-CONSECUTIVE-CUBEFULL-ORDER-THREE
 
@@ -98976,9 +99066,9 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** This route uses the two progression inequalities and the local even-power search. The sweep assertion uses the established exact prime-order criterion.
 
@@ -98986,17 +99076,33 @@ Tracked obligations from the catalogue:
 
 [Conditional restriction on Pell traces in Erdős #365](arithmetic/ERDOS_366_EVEN_POWERS.md)
 
-**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide.
+**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3 or under the square-successor exclusion, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
-**Verification limits:** T^2-1=4n(n+1) is powerful, so T is neither square nor cube-full under the same hypotheses. This does not yield a counting estimate.
+**Verification limits:** T^2-1=4n(n+1) is powerful, so T is neither square nor cube-full under the same hypotheses. This does not yield a counting estimate. The simple-trace result gives both restrictions with the same prime under its own assumptions.
+
+### ARITH-ERDOS365-SIMPLE-PELL-TRACE
+
+[A simple prime in each Pell trace under square-successor exclusion](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** If no powerful positive integer has a cube-full square as successor then each consecutive powerful pair n,n+1 has an odd simple prime in its trace T=2n+1.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
 ### ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION
 
@@ -99008,11 +99114,27 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** Specialization at a=2.
+
+### ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS
+
+[Both exponential families in Erdős #936](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** Under the 4-full neighbor exclusion, the only powerful values of 2^m plus or minus one for m>=1 are 1 and 9. The factorial families are separate.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
 ### ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER
 
@@ -99024,9 +99146,9 @@ Tracked obligations from the catalogue:
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
-**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
 
 **Verification limits:** Prime valuation one persists from a^(2q)-1 to a^(p-1)-1 by the order and lifting argument.
 
@@ -107188,7 +107310,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-ABC-TWO-ROLE-SHIFTED-NUMERATOR-RADICAL-UPPER-EXTRACTION | gap | open / partial | On every genuine near-saturating sequence retain at least n^(2/3-eps0) original pairs with all three caps, fixed noncritical shift product for two denominator roles, and joint fresh numerator support <=n^(2/3-Delta). Require Delta>eps0 and enough margin to pay actual shared and old input support outside prescribed pools and the height allowances. Use actual retained pair counts since genericity of arbitrary thin selected sets is not supplied by the anchor discard. | [arithmetic/ABC_SHIFTED_ODDS_NUMERATOR_AND_DENOMINATOR_RECORDS.md](arithmetic/ABC_SHIFTED_ODDS_NUMERATOR_AND_DENOMINATOR_RECORDS.md): Two shifted numerators in different roles for pairs |
 | GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE | gap | open / partial | At eta=0.116, prove the signed normalized inequality R_N-2C_N(B)+Q_N>=0.001 R_N uniformly in sufficiently large N=2 mod 6, with the fixed near-square-root visible cutoff and the cross bins of EISENSTEIN_POINTWISE_LEASTNESS.md. The pointwise rough scale and the marginal cutoff loss are proved. The exact cofactor conditions require split support and leastness with thresholds set by the marks; direct raw vector and normalized common-cutoff product budgets give negative margins. Even exact short divisor-factor-shape moments up to N^0.554 in either weight bank are compatible with a prime-free profile model. | [arithmetic/EISENSTEIN_BUDGET_INTERSECTION.md](arithmetic/EISENSTEIN_BUDGET_INTERSECTION.md): Sufficient pointwise input following the separate-budget theorem; [arithmetic/EISENSTEIN_POINTWISE_LEASTNESS.md](arithmetic/EISENSTEIN_POINTWISE_LEASTNESS.md): The visible signed pointwise estimate (5); [arithmetic/EISENSTEIN_DIVISOR_EXCHANGE.md](arithmetic/EISENSTEIN_DIVISOR_EXCHANGE.md): Consequence for the signed pointwise inequality; [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Four sufficient tests at modulus six |
 | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE | gap | open / partial | Determine whether sum_D 1/(L_D log epsilon_D) is finite. Convergence gives N(X) asymptotic to its positive rate times log X. This is Sayim Part II, Question II.5.3. | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Logarithmic limit and the remaining count; [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Theorem (Larger small-unit range for the Pell rate).; [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Theorem (A summable range with subpower period multipliers). |
-| GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN | gap | open / partial | Run arithmetic/erdos366/adjacent_full_scan.py: no 6-full N<2^65 has a positive 3-full neighbor. This is the premise sixScan of Erdos366AdjacentFull.lean. The script is written and has not been run. | [arithmetic/ERDOS_366_FULL_NEIGHBORS.md](arithmetic/ERDOS_366_FULL_NEIGHBORS.md): The finite ranges; [arithmetic/erdos366/adjacent_full_scan.py](arithmetic/erdos366/adjacent_full_scan.py): controls and production; [arithmetic/erdos366/Erdos366AdjacentFull.lean](arithmetic/erdos366/Erdos366AdjacentFull.lean): sixScan, erdos_366_six_full and erdos_366_weaker_six_full |
+| GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN | gap | open / partial | Replay arithmetic/erdos366/adjacent_full_scan.py separately. The stronger direct 4-full enumeration supplies the mathematical sixScan premise already. The original Python script and its larger order-three class remain unrun. | [arithmetic/ERDOS_366_FULL_NEIGHBORS.md](arithmetic/ERDOS_366_FULL_NEIGHBORS.md): The finite ranges; [arithmetic/erdos366/adjacent_full_scan.py](arithmetic/erdos366/adjacent_full_scan.py): controls and production; [arithmetic/erdos366/Erdos366AdjacentFull.lean](arithmetic/erdos366/Erdos366AdjacentFull.lean): sixScan, erdos_366_six_full and erdos_366_weaker_six_full |
 | GAP-ARITH-ERDOS943-UNIFORM-LIFTED-CURVE-AUXILIARY-COVER | gap | open / partial | OPEN method gate: construct and sum a suitable coefficient/shift-uniform auxiliary-curve cover for the prescribed-sum balanced compatibility slices beyond the fixed/small-h ranges in the inspected source. This route also needs a valid saving calculation; it is not necessary for every possible improvement. All existing pointwise/full-pair/C6states remain unchanged. | [arithmetic/PLYMESSER_2026_POWERFUL_COUNTS_SOURCE_SCOPE.md](arithmetic/PLYMESSER_2026_POWERFUL_COUNTS_SOURCE_SCOPE.md): Sections1-6 |
 | GAP-ARITH-GENUS-THREE-COMPANION-ACTIVE-PRIMES-AND-CLASS-RANK | gap | open / partial | For unbounded r find nonsingular MCT16 members with the MC6 full rational minor and uniformly bounded c+n−m on those same members. | [arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md](arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md): Remaining uniform bound, sufficient conditions for unbounded r |
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | gap | open / partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Corollary W4, applications and the remaining genus-three problem |
@@ -107919,6 +108041,7 @@ Tracked obligations from the catalogue:
 | ARITH-ASYM-WF-PURE-LOWER-OBSTRUCTION | claim | proved / partial | Suppose a finite sieve prime set contains p>sqrt(Q). A squarefree divisor polynomial formed from a finite sum of well-factorable sequences of levels <=Q, and bounded above by the sifted indicator on every positive integer, has lambda_1<=0 and takes only nonpositive values on every positive integer. Its expectation for arbitrary independent local probabilities g(p) in [0,1] is therefore nonpositive. The global divisor lower inequality is essential to this expectation conclusion. | [arithmetic/ASYMMETRIC_WELL_FACTORABLE_SWITCH.md](arithmetic/ASYMMETRIC_WELL_FACTORABLE_SWITCH.md): Proposition WFLowerObstruction and equations (8)–(10) |
 | ARITH-COUPLED-MIXED-COFACTOR-DRIFT | claim | proved / partial | For each fixed 0<alpha<beta<1 and p of class 5 modulo 12 in [X^alpha,X^beta], the dyadic sum of A_p is M(X)/p times (1-log p/log X)^(-1/2)(1+o(1)), uniformly in that band. Here M(X)=sum R_0(N) over the same admissible dyadic targets, and M(X)~(3 c4 c3/8) X^2/log X. The signed aggregated residual against g_N(p)R_0(N) is asymptotic to K_(alpha,beta) M(X), K_(alpha,beta)>0. The class 7 assertion holds with the roles exchanged. | [arithmetic/COUPLED_GAUSSIAN_EISENSTEIN_SIEVE.md](arithmetic/COUPLED_GAUSSIAN_EISENSTEIN_SIEVE.md): Theorem CoupledCofactorDrift, equations (6)–(9), Sections 2.2 and 2.3 |
 | ARITH-D19-ALL-LARGE-INERT-CORES-AND-EXCEPTIONAL-QUOTIENTS | claim | proved / partial | Every even inert core n>=2^34 is in C+C, by26 exact dyadic intervals to2^60 and an infinite Euler tail thereafter. For split primes p, n=4p or20p is in C+C once n>=2^30. Constants, rounding direction and divisor-frontier completeness are explicit; p=5 in20p is separately inside the finite range. | [arithmetic/PRIMITIVE_NORM_MINUS19_EXACT.md](arithmetic/PRIMITIVE_NORM_MINUS19_EXACT.md): Sections5-6 M19.16-M19.20 |
+| ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE | claim | proved / partial | If n,n+1 are positive and powerful, T=2n+1 has a simple prime whenever T+1<=10^19. | [arithmetic/ERDOS_366_EVEN_POWERS.md](arithmetic/ERDOS_366_EVEN_POWERS.md): Proposition (A simple prime in a Pell trace) and following paragraph |
 | ARITH-ERDOS365-FIRST-PAIR-PELL-ZARISKI-DENSITY | claim | proved / partial | Choose the Pell triple for the first pair in each squarefree kernel D>1 at exponent L_D of its fundamental unit. These triples are Zariski dense in the Pell surface. In fact every fixed algebraic curve contains these triples for only finitely many D. | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Pell solutions on a fixed algebraic curve, Corollary on first-pair Pell triples |
 | ARITH-ERDOS365-FIXED-CURVE-LOGARITHMIC-CONTRIBUTION | claim | proved / partial | Let D_C be the squarefree D>1 for which a fixed affine curve over Q in the positive Pell surface contains an integral Pell solution. For their first pair periods tau_D, the number at most Y is O_C(sqrt(Y)), their rate sum S_C converges, and their contribution to N(X) is S_C*Y+O_C(sqrt(Y)) for Y=arcosh(2X+1). | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Pell solutions on a fixed algebraic curve, equation (7) |
 | ARITH-ERDOS365-LARGER-SQUARE-FACTOR-WEIGHTED-RATE | claim | proved / partial | For squarefree D with R_D=D/gcd(D,U_D)>=D^(5/16) and Q_D=U_D/gcd(D,U_D)<=R_D^(1/5), the sum of gcd(D,U_D)/(D log epsilon_D) on W<=D<2W is O(W^(-1/5000)). The reciprocal-period tail is O(Z^(-1/5000)), giving a restricted logarithmic asymptotic with a power-saving error. | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Theorem (Weighted estimate with larger square factors). |
@@ -107926,6 +108049,7 @@ Tracked obligations from the catalogue:
 | ARITH-ERDOS365-SMALL-COMMON-DIVISOR-ASYMPTOTIC | claim | proved / partial | For fixed B>0 and 0<=b<1/2, restrict to squarefree D with gcd(D,U_D)<=B(log D)^b. The rate sum on this subset converges to S_{B,b}, and the pair count is S_{B,b}Y+O_{B,b}(Y(log Y)^(b-1/2)sqrt(log log Y)) for Y=arcosh(2X+1). Uses the growing parameter range in Diao Theorem 1.3. | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Logarithmic asymptotic for kernels with small common divisor |
 | ARITH-ERDOS365-SMALL-UNIT-LOGARITHMIC-ASYMPTOTIC | claim | proved / partial | For 1/2<=alpha<64/57 the rate of squarefree D satisfying epsilon_D<=D^alpha is finite, without a bound on gcd(D,U_D). Their contribution is S_alpha*Y+O_alpha(Y^(1-delta_alpha)) for some delta_alpha>0, where Y=arcosh(2X+1). | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Logarithmic asymptotic for small fundamental units, equation (5) |
 | ARITH-ERDOS365-VERY-SMALL-MULTIPLIER-WEIGHTED-TAIL | claim | proved / partial | For fixed a,b>=0 with 2a+b<1, sum gcd(D,U_D)/(D log epsilon_D) over squarefree D>Z with log R_D<=(log D)^a and Q_D<=(log D)^b. The tail is O_{a,b}((log Z)^(2a+b-1) log(2 log Z)), and the restricted reciprocal-period sum is finite. | [arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md): Theorem (Weighted tail for very small period multipliers). |
+| ARITH-ERDOS366-CUBE-CLASSIFICATION | claim | conditional / partial | Under (P24), (P48) or (J84) the only pairs consisting of a cube A>1 and a powerful B at distance one are (8,9),(12167,12168). | [arithmetic/ERDOS_366_FULL_NEIGHBORS.md](arithmetic/ERDOS_366_FULL_NEIGHBORS.md): Unit gaps beyond the direct tests |
 | SWKP-FULL-SAVING-IMPLIES-LONG-SAVING-PROPOSITION | claim | proved / partial | For each fixed delta in(0,1/4] and eta>0, IF Kfull<<_epsilon T^(2-eta+epsilon), THEN Klong satisfies the SAME estimate, by containment. This conditional direction is independent of the proved short-witness bound. | [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Section 5, Theorem 7(2) |
 | SWKP-SIGNED-FINITE-KERNEL-GRAPH-BOUND | claim | proved / partial | For arbitrary specified squarefree kernel sets of cardinality O(T), not necessarily numerical intervals, both simple edges and coprime signed representation tuples are O_epsilon(T^(3/2+epsilon)*(1+H²/sqrt(n))) under the stated n,H and polynomial-size hypotheses. | [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Section 2, Lemma 2 and equation(2.6) |
 | SWKP-INVOLUTIVE-KERNEL-TRANSFORM-AND-RECOVERY | claim | proved / partial | For fixed d0,kappa_i, new kernel b=sf(bold*d0*kappa_i)=bold*s/gcd(bold,s)² with s=sf(d0*kappa_i). This is an involution on squarefree integers; transformed kernel sets therefore retain O(T) cardinality. Normalization data plus the normalized tuple recover the original witness injectively. | [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Section 3, Lemma 3 and equation(3.5) |
@@ -108856,7 +108980,7 @@ Tracked obligations from the catalogue:
 | ARITH-ERDOS943-IDEAL-CLASS-DESCENT-REPAIR | claim | proved / partial | For coprime square-full summands N=a^2*b^3+c^2*d^3, max(b,d)>=5, N odd or divisible by8, use t=1 or2 respectively, alpha=(b^2*a+d*c*sqrt(-bd))/t and n=N/t^2. If n=M^k, k>=2 odd or b=1, and bIdeal*J is principal for the oriented norm-M ideal J from alpha, there are nonzero u,v with f*(b/f)^3*u^2+g*(d/g)^3*v^2=4M, f=gcd(b,rad(k)), g=gcd(d,rad(k)). The gcd of the two repaired summands divides4. The descent has bounded reconstruction multiplicity for fixed parameters and gives an O_epsilon(N^(3/(10k)+epsilon)) count for each fixed k. | [arithmetic/ERDOS_943_PRIME_POWER_DESCENT.md](arithmetic/ERDOS_943_PRIME_POWER_DESCENT.md): Theorem SquareFullIdealClassRepair |
 | C6-CRITICAL-SMALL-COHERENT-GCD-SECTOR | claim | proved / partial | Singular cycles with minimum intrinsic coherent edge gcd g_*<=n^(107/510) number O_epsilon(n^(26/51+epsilon)), using actual reconstruction e(G)*Y and the existing uniform coefficient-form3/10 edge bound. | [arithmetic/ERDOS_943_CRITICAL_RECTANGULAR_CYCLE_CRITERION.md](arithmetic/ERDOS_943_CRITICAL_RECTANGULAR_CYCLE_CRITERION.md): Section5, Lemma7 and equation19 |
 | TFC-ACTUAL-SUPPORT-CAPACITY-PARTITION | claim | proved / partial | Define actual ordered middle carrier support vw>H,max(v,w)<V, each pair once. Its capacity is sum max(N^(1/5),N^(3/14)/(vw)^(15/28)); this is a FIBER MAJORANT, not actual multiplicity. Proved partition upper bound Eq14 adds low-product, large-carrier and this capacity. NO saving for capacity proved. | [arithmetic/ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md](arithmetic/ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md): Proposition5;Equations13--14 |
-| ARITH-ERDOS137-WIDTH-THREE-EXCLUSION | claim | conditional / partial | Under (T), (W) or an all-width exclusion, (N-1)N(N+1) is never powerful for N>=2. | [arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md](arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md): Consequences and the separate block claims |
+| ARITH-ERDOS137-WIDTH-THREE-EXCLUSION | claim | conditional / partial | Under (T), (W), the 4-full neighbor exclusion or an all-width exclusion, (N-1)N(N+1) is never powerful for N>=2. | [arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md](arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md): Consequences and the separate block claims; [arithmetic/ERDOS_366_FULL_NEIGHBORS.md](arithmetic/ERDOS_366_FULL_NEIGHBORS.md): Consequences for blocks and powers |
 | MCA-BOUNDED-PRESENTATION-UNION-BOUND | claim | proved / partial | For each fixed finiteD, the union of all positive presentation degrees1..D, including commonfactors, isT^(3/2+epsilon) with D-dependentconstants. Direct fixed-degree proof does not need the uniform-degree lemma. A separate route is immediate from the stronger unbounded presentation theorem. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Corollary20;Section37 |
 | RWF-ACTUAL-FAMILY-TRUNCATED-COEFFICIENT-UNIFORM-BOUND | claim | proved / partial | For an ACTUAL degree-d homogeneous rational witness family, all original SF/distinct/unit/positive/reduced/height filters retained, arbitrary coefficient dependence is allowed and the distinct-pair count is N^epsilon*(T^(2/3)+T²/N^(1/(2d+3))). It is not a replacement for either old raw congruence bound; quadratic general composite exponent9/7 is unchanged. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section11;Corollary8;equation27 |
 | UCT-LINEAR-CONSTANT-ACTUAL-T-TWOTHIRDS-BOUND | claim | proved / partial | For d0 or1 at balanced N~T5, actual family pairs number O_epsilon(T^(2/3+epsilon)), uniformly in varying coefficients. Raw low-degree pairs remain separately stated in equation48. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Corollary14;equation49 |
@@ -109702,9 +109826,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS** (mathematical; proved / discharged): Obtain ≫ X^(2/15)/(log X)^2 distinct pairs with the four LY11 splitting conditions in the variable cube-denominator box (4) for H of order X^(1/10). LY14 and LY15 give the stronger log-free bound via joint radicals.
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL** (mathematical; open): Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38).
 - **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS** (mathematical; open): Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.
-- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? The width-three exclusion in #137 would exclude square successors, in particular under (W) or under Family 385 Theorems 1.1 and 15.3 with the recorded searches. Jain's Theorem 1.1 reports no solution with n+1<=10^31. By ERDOS_366_FULL_NEIGHBORS.md every solution has n+1<=T_4(6*10^7), and a solution with n 6-full has n+1<2^65.
+- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<=T_4(6*10^7), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well.
 - **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.
-- **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? The weighted inequality (W) alone, the restricted lists, either all-width claim of An, or the progression estimates with their searches would exclude this.
+- **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? The weighted inequality (W) alone, the restricted lists, the 4-full neighbor exclusion, either all-width claim of An, or the progression estimates with their searches would exclude this.
 - **GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY** (verification; open): Reproduce in this checkout (a) the parsing and decoding of the Kilford–Wiese records into decoded_gf2_lexdesc.json, with a comparison against the package's own reconstruction or a Magma run, (b) the eight stored profiles in dimensions 24 and 26, and (c) the enumerations over F_4 of the originating session. The tables of T/2T at levels 431, 503, 2089, 4481 and 11321 were recomputed here from modular symbols; for the other 148 tables the database is the only source. An independent replay of the modular-symbols computation by another party is also outstanding.
 - **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES** (mathematical; proved / discharged): Describe over every extension of F_2 the tight ideals of the decoded table at level 3431, which number 87 over F_2. They are the isotropic subspaces of dimension 5 of V, of dimension 10, stable under the algebra generated by the slice operators, which is local of dimension 6 with radical powers of dimension 5, 2, 1. The Hecke algebra acts on V through a quotient of dimension 3. The families at levels 37087, 39023, 36191 and 18097 are described in the note. Completed by ARITH-HECKE-SLICE-TIGHT-IDEALS-3431: q^5+2q^4+2q^3+q^2+q+1 over F_q. The arithmetic meaning of the slice operators is carried by GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING.
 - **GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT** (mathematical; open): For the factors of ARITH-HECKE-SLICE-TWIST-GRADINGS-RECOMPUTED-FACTORS the deficit is (2^r - 1) 2 + 2^r delta_0 with r = omega(N) - 1 and delta_0 the deficit of the part A_0 of degree 0 for the twist gradings; at a prime level A_0 is the factor. Which A_0 fall short of their type bound? Known: 9 of the 140 database tables at prime levels (15641, 18097, 21737, 25409, 32009, 35401, 36191, 37087, 39023) and, among 17 composite levels computed, level 7223, the only one of them at which T_2 and all U_l have even degree; and levels 13823 and 14351, computed afterwards as tests of the prediction that the even part is deficient at the 13 further composite levels with that property (delta_0 = 2 at both; the even part has embedding dimension 5 at 13823, which the prediction file reads as weak support, and 4 at 14351, which it reads as support). That every non-Gorenstein factor at a composite level is deficient would follow from GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL and is not part of this question; for D < 0 the note proves it from quoted standard facts, in a proof that was not reviewed. The Selmer condition that singles out 25409, 32009 and 37087 among prime levels holds at no composite level of the list. Old forms do not enter, because the representation has conductor N. For negative discriminant the geometric maximum rank is now exactly 2^(omega(N)-1) times that of the even-character invariants B. Their embedding dimension equals e(A)-omega(N)+1+r4. The rational maximum needs its own attainment argument over F_2. The 4-rank alone does not force the extra deficit. The family in ARITH-HECKE-ONE-CYCLIC-FACTOR has no extra deficit in the invariant algebra even over F_2. The largest of the three presentations is forced by Atkin–Lehner freeness. At 38519 the maximum is 68 in dimension 72. At 14351 the index-two calculation now proves the length, second socle and maximum ranks arithmetically. The common second-socle certificate in the three stored tables coexists with distinct kernel products. The general prediction remains open. In the cyclic index-two family with m>=8 and the ramified unit condition, the integral trace forces the rank of Y^3 on the second kernel layer to be at least one. Rank two is equivalent to nonvanishing of Y^3hj. At 345991 the two products are independent, proving length 32. This does not compute the maximum slice rank.

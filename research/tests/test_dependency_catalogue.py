@@ -515,6 +515,55 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state[high]["state"], "proved")
         self.assertEqual(state[finite]["state"], "proved")
 
+    def test_unit_gap_cutoffs_and_noncube_bands_are_separate(self):
+        fourth = "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68"
+        cubes = "ARITH-ERDOS366-CUBES-THROUGH-88"
+        six = "ARITH-ERDOS366-SIX-FULL-EXCLUSION"
+        all_fourth = "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION"
+        full = "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION"
+        powers = "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS"
+        trace = "ARITH-ERDOS365-SIMPLE-PELL-TRACE"
+        relative = "EXT-ARITH-ERDOS366-PINEDA-RELATIVE"
+        rational = "EXT-ARITH-ERDOS366-PINEDA-RATIONAL"
+        justin = "EXT-ARITH-ERDOS366-JUSTIN-GAP"
+        first = "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81"
+        second = "EXT-ARITH-ERDOS366-NONCUBES-81-84"
+        state = self.graph.evaluate()
+        for key in (fourth, cubes, six, "ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE"):
+            self.assertEqual(state[key]["state"], "proved", key)
+            self.assertFalse(self.graph.nodes[key]["formal_verification"], key)
+        for key in ("GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+                    "GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN"):
+            self.assertEqual(state[key]["state"], "open", key)
+        self.assertEqual({s.split()[0] for s in state[full]["assumptions"]},
+                         {"(P48)", "(F81)"})
+        isolated = {key: "open" for key in (
+            "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+            "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
+            "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN",
+            "EXT-ERDOS364-PROGRESSION-STEPS", "EXT-ARITH-ERDOS364-JSP300-STEP-ONE",
+            "EXT-ERDOS137-PROGRESSION-WEIGHT", "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES")}
+        state = self.graph.evaluate({**isolated, first: "open"})
+        self.assertEqual(state[full]["state"], "open")
+        for key in (all_fourth, powers, trace, "ARITH-ERDOS366-REMAINING-NONCUBES",
+                    "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+                    "ARITH-ERDOS364-FAMILY385-EXCLUSION", "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+                    "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER"):
+            self.assertEqual(state[key]["state"], "conditional", key)
+            self.assertEqual([s.split()[0] for s in state[key]["assumptions"]], ["(P48)"], key)
+        for missing, tag in ((rational, "(J84)"), (justin, "(P24)")):
+            state = self.graph.evaluate({**isolated, relative: "open", missing: "open"})
+            for key in (full, all_fourth, trace, powers):
+                self.assertEqual({s.split()[0] for s in state[key]["assumptions"]},
+                                 {tag, "(F81)", "(F84)"}, key)
+        state = self.graph.evaluate({**isolated, relative: "open", second: "open"})
+        for key in (full, powers, trace, all_fourth):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({"SRC-ARITH-ERDOS366-FOURTH-FULL-TEST": "stale"})
+        self.assertNotIn(state[six]["state"], ("proved", "conditional"))
+        self.assertEqual(state[full]["state"], "conditional")
+        self.assertEqual(state[cubes]["state"], "proved")
+
     def test_weighted_triples_replace_both_lists_without_closing_open_gaps(self):
         triple = "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES"
         weighted = "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE"
@@ -526,6 +575,8 @@ class RetainedDependencyTests(unittest.TestCase):
         middle = "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE"
         strict = "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
         other = {key: "open" for key in (
+            "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+            "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
             "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN",
             "EXT-ERDOS364-PROGRESSION-STEPS", "EXT-ARITH-ERDOS364-JSP300-STEP-ONE")}
         state = self.graph.evaluate({**other, triple: "open", rational: "open"})
@@ -582,6 +633,8 @@ class RetainedDependencyTests(unittest.TestCase):
         sweeps = "ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS"
         square = "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
         block_sources = {key: "open" for key in (
+            "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+            "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
             "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
             "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
             "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN")}

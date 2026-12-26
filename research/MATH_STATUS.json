@@ -141846,7 +141846,7 @@
           "id": "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
           "title": "Conditional square-center exclusion in Erdős #366",
           "state": "proved",
-          "scope": "Assuming the product inequality in Family 385 Theorem 1.2(ii), N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2.",
+          "scope": "Assuming the product inequality in Family 385 Theorem 1.2(ii) or the square-successor exclusion, N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2.",
           "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
           "checker": "arithmetic/erdos366/certify.py",
           "artifact_hash": "sha256:e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
@@ -141864,14 +141864,14 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Finite base cutoff 51*10^18. Both searches matched their transcripts in WSL using GNU C++ 13.3.0 with OpenMP and Python 3.12.3 on 2026-12-15. The exact verifier checked the cutoff and all 13 simple-prime witnesses.",
+          "verification_note": "Finite base cutoff 51*10^18. Both searches matched their transcripts in WSL using GNU C++ 13.3.0 with OpenMP and Python 3.12.3 on 2026-12-15. The exact verifier checked the cutoff and all 13 simple-prime witnesses. A separate written argument uses the exclusion of every cube-full square successor.",
           "dependency_coverage": "complete"
         },
         {
           "id": "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
           "title": "Conditional cube-full-center exclusion in Erdős #366",
           "state": "proved",
-          "scope": "Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3), N^2-1 has a simple odd prime for every cube-full integer N>1.",
+          "scope": "Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3) or the square-successor exclusion, N^2-1 has a simple odd prime for every cube-full integer N>1.",
           "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
           "checker": "arithmetic/erdos366/certify.py",
           "artifact_hash": "sha256:e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
@@ -141889,14 +141889,14 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Finite center cutoff 3*10^19. The rational cutoff check and both exhaustive enumerations replayed internally on 2026-12-15. The first run checked 14,056,013 distinct cube-full centers.",
+          "verification_note": "Finite center cutoff 3*10^19. The rational cutoff check and both exhaustive enumerations replayed internally on 2026-12-15. The first run checked 14,056,013 distinct cube-full centers. A separate written argument uses the exclusion of every cube-full square successor.",
           "dependency_coverage": "complete"
         },
         {
           "id": "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
           "title": "Conditional even-power exclusion in Erdős #366",
           "state": "proved",
-          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366.",
+          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3 or the square-successor exclusion, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366.",
           "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -141906,7 +141906,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Apply the square-center theorem at r=2 and the cube-full-center theorem for r>=3. The step-one and step-two searches of the imported manuscript are unnecessary.",
+          "verification_note": "Apply the square-center theorem at r=2 and the cube-full-center theorem for r>=3. The step-one and step-two searches of the imported manuscript are unnecessary. A separate written argument uses the exclusion of every cube-full square successor.",
           "dependency_coverage": "complete"
         },
         {
@@ -142025,7 +142025,149 @@
             "arithmetic/sources/openai-beal-FiberNumbers-d8a83e95.lean"
           ],
           "proof_type": "formal",
-          "verification_note": "Local Lean 4.34.1 check and axiom query of six_then_three, three_then_six, five_then_three and three_then_five against the OAI Beal modules built at d8a83e95. Only propext, Classical.choice and Quot.sound. No proof export, verified-mode replay, independent replay or external review. The exclusions in the same file keep their finite scan as an explicit premise, and that scan has not been run."
+          "verification_note": "Local Lean 4.34.1 check and axiom query of six_then_three, three_then_six, five_then_three and three_then_five against the OAI Beal modules built at d8a83e95. Only propext, Classical.choice and Quot.sound. No proof export, verified-mode replay, independent replay or external review. The sixScan premise for exclusions in that file follows mathematically from the direct 4-full test. That test is outside Lean."
+        },
+        {
+          "id": "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+          "title": "No powerful neighbor of a fourth-full integer below 2^68",
+          "state": "proved",
+          "scope": "For 4-full 1<A<2^68 neither A-1 nor A+1 is powerful.",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": "arithmetic/verify_erdos366_neighbors.cpp",
+          "artifact_hash": "sha256:67ddb6a08d640a17f3fdaf8d561bacaacaa241d273192dd7e642a4f54d81535c",
+          "evidence": [
+            "arithmetic/verify_erdos366_neighbors.cpp"
+          ],
+          "proof_type": "computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal enumeration of 1078601 fourth-full integers with GCC 13.3.0 and signed overflow traps. Internal evidence only. No independent replay or formal verification.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "4-full integer with a powerful neighbor",
+              "domain": "A>1 is 4-full and at least one of A-1,A+1 is powerful.",
+              "sense": "lower",
+              "expression": "A>=2^68",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "title": "Powerful neighbors of cubes below 2^88",
+          "state": "proved",
+          "scope": "For 1<A<2^88 a cube, the only pairs (A,B) with B powerful at unit distance are (8,9) and (12167,12168).",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": "arithmetic/verify_erdos366_neighbors.cpp",
+          "artifact_hash": "sha256:67ddb6a08d640a17f3fdaf8d561bacaacaa241d273192dd7e642a4f54d81535c",
+          "evidence": [
+            "arithmetic/verify_erdos366_neighbors.cpp"
+          ],
+          "proof_type": "computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal search through z=676414963 with GCC 13.3.0. The sign matters in the two hits. Internal evidence only. No independent replay or formal verification.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "cube with a powerful predecessor",
+              "domain": "A>1 a cube with A-1 powerful.",
+              "sense": "lower",
+              "expression": "A>=2^88",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS366-SIX-FULL-EXCLUSION",
+          "title": "No 6-full neighbor of a cube-full integer",
+          "state": "proved",
+          "scope": "Two consecutive positive integers cannot have one 6-full and the other 3-full, in either order. Thus a powerful predecessor of a cube-full integer would have a prime of valuation two through five.",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/verify_erdos366_neighbors.cpp",
+            "arithmetic/erdos366/Erdos366AdjacentFull.lean"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The formal height bound combines with a stronger internal finite enumeration. The enumeration was not formalized. The separate Python replay remains optional and unrun.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+          "title": "Conditional classification of cube-full integers with powerful neighbors",
+          "state": "proved",
+          "scope": "For A>1 cube-full and B powerful at unit distance, only (8,9) and (12167,12168) occur under (P48) with (F81), or one of (P24) and (J84) with (F81) and (F84). Thus no powerful n has n+1 cube-full, and no two cube-full positive integers are consecutive.",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/verify_erdos366_neighbors.cpp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Distinct external spectral cutoffs and finite noncube bands. Both signs of the cube case were tested locally. No local noncube replay or independent verification.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+          "title": "Conditional exclusion of powerful neighbors of fourth-full integers",
+          "state": "proved",
+          "scope": "For every 4-full integer A>1 both A-1 and A+1 have a simple prime, assuming (P48) or the full unit-gap classification.",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/verify_erdos366_neighbors.cpp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS366-REMAINING-NONCUBES",
+          "title": "Candidate successors under the relative estimate alone",
+          "state": "proved",
+          "scope": "Under (P48), a cube-full A=n+1 with powerful n must be a nonsquare noncube below 2^80 with an exponent exactly three and an exponent at least four not divisible by three.",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/verify_erdos366_neighbors.cpp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "cube-full successor under the relative unit-gap estimate",
+              "domain": "Assume (P48), n positive powerful, A=n+1 cube-full.",
+              "sense": "upper",
+              "expression": "A<2^80",
+              "units": "integer"
+            }
+          ]
         },
         {
           "checker": null,
@@ -142084,7 +142226,7 @@
           "id": "ARITH-ERDOS365-MIXED-PELL-TRACE",
           "title": "Conditional restriction on Pell traces in Erdős #365",
           "state": "proved",
-          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide.",
+          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3 or under the square-successor exclusion, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide.",
           "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -142094,8 +142236,25 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "T^2-1=4n(n+1) is powerful, so T is neither square nor cube-full under the same hypotheses. This does not yield a counting estimate.",
+          "verification_note": "T^2-1=4n(n+1) is powerful, so T is neither square nor cube-full under the same hypotheses. This does not yield a counting estimate. The simple-trace result gives both restrictions with the same prime under its own assumptions.",
           "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS365-SIMPLE-PELL-TRACE",
+          "title": "A simple prime in each Pell trace under square-successor exclusion",
+          "state": "proved",
+          "scope": "If no powerful positive integer has a cube-full square as successor then each consecutive powerful pair n,n+1 has an odd simple prime in its trace T=2n+1.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
         },
         {
           "id": "ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION",
@@ -142113,6 +142272,23 @@
           "review_status": "internal_only",
           "verification_note": "Specialization at a=2.",
           "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS",
+          "title": "Both exponential families in Erdős #936",
+          "state": "proved",
+          "scope": "Under the 4-full neighbor exclusion, the only powerful values of 2^m plus or minus one for m>=1 are 1 and 9. The factorial families are separate.",
+          "canonical_source": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
         },
         {
           "id": "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER",
@@ -361406,11 +361582,16 @@
             "path": "arithmetic/ERDOS_137_WEIGHTED_TRIPLES.md",
             "sha256": "83886c04574043f83e73b4082d8eb0907ba5e6e79ae391280caee4a53e6006e2",
             "locator": "Even centers and order sweeps"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Consequences for blocks and powers"
           }
         ],
         "gap_kind": "mathematical",
         "assessment": "An exact prime-order criterion reduces each eligible Pell field to stability of its forced-prime sweep. Three checked fields have large necessary prime sets, including 498 required exponent primes in Reinhart's prime-radicand field. No stable field or proof of non-stabilization for all fields is known here.",
-        "next_action": "Check the even-center case of (W) or the pinned JSP-000300-Lean proof. Either avoids the new lattice search. The restricted lists, all-width routes and progression manuscript are alternatives."
+        "next_action": "Check the even-center case of (W) or the pinned JSP-000300-Lean proof. Either avoids the new lattice search. The restricted lists, all-width routes and progression manuscript are alternatives. Alternatively, (P48) suffices with the direct 4-full test."
       },
       {
         "id": "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
@@ -361435,7 +361616,7 @@
           },
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "Power centers in #364"
           },
           {
@@ -366497,7 +366678,7 @@
           },
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "Pell traces in #365"
           }
         ],
@@ -431334,7 +431515,7 @@
           },
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "The square-successor equivalence"
           },
           {
@@ -432942,7 +433123,7 @@
       {
         "id": "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
         "title": "Conditional width-three exclusion from the restricted centers",
-        "scope": "Under (T), (W) or an all-width exclusion, (N-1)N(N+1) is never powerful for N>=2.",
+        "scope": "Under (T), (W), the 4-full neighbor exclusion or an all-width exclusion, (N-1)N(N+1) is never powerful for N>=2.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -432953,6 +433134,11 @@
             "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
             "sha256": "234c7f8a776dae4b8d1489806329fc6291b43703b5de3a2f08ca593d3390686f",
             "locator": "Consequences and the separate block claims"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Consequences for blocks and powers"
           }
         ],
         "evidence_type": "written_proof",
@@ -461848,7 +462034,7 @@
           },
           {
             "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
-            "sha256": "f87e4c421100197de6c612a38a19927c2592bc9856167c7c4441d671406ec74c",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
             "locator": "Heights from the formal bound"
           }
         ],
@@ -462429,7 +462615,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "Fourth powers through the cutoff"
           },
           {
@@ -462462,7 +462648,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "Cube-full centers through the cutoff"
           },
           {
@@ -462495,7 +462681,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "Odd nonsquare centers"
           },
           {
@@ -462521,6 +462707,215 @@
         ]
       },
       {
+        "id": "SRC-ARITH-ERDOS366-FOURTH-FULL-TEST",
+        "title": "Prime recursion for fourth-full neighbors",
+        "scope": "The fourth recursion visits 1078601 integers 1<A<2^68 and the powerful test rejects both neighbors of every one.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos366_neighbors.cpp",
+            "sha256": "67ddb6a08d640a17f3fdaf8d561bacaacaa241d273192dd7e642a4f54d81535c",
+            "locator": "fourth, powerful, root and main"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "A direct search for fourth-full integers and cubes"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "SRC-ARITH-ERDOS366-CUBE-TEST",
+        "title": "Signed cube neighbor search",
+        "scope": "The cubes recursion for 2<=z<=676414963 retains 73108 negative and 73107 positive candidates. Only z=2,23 with positive sign pass the cofactor test.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos366_neighbors.cpp",
+            "sha256": "67ddb6a08d640a17f3fdaf8d561bacaacaa241d273192dd7e642a4f54d81535c",
+            "locator": "cubes, powerful, root and main"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "A direct search for fourth-full integers and cubes"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+        "title": "Relative unit-gap estimates for cube-full and 4-full integers",
+        "scope": "For cube-full A>1 and powerful B at unit distance, max(A,B)<2^81, improved to 2^80 for noncube A and 2^68 for 4-full A.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Unit gaps beyond the direct tests, (P48)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Santiago Pineda Montoya, Spectral gaps and powerful neighbours, Hexagon 2612.06748v1, Theorems A and B, Theorem 4.1, Theorems 5.9, 5.11 and 5.12, Lemma 6.3, Theorem 6.4, Corollary 7.2, Proposition 7.3 and §11.",
+        "audit_boundary": "Read the two cutoff statements and their input distinctions, the noncube refinements, the finite decomposition, signed outcomes and CPU bands. The height deductions and the noncube searches remain external. Only the cube and 4-full cases have separate local calculations.",
+        "assumptions": [
+          "(P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS366-PINEDA-RATIONAL",
+        "title": "Rational unit-gap estimates for cube-full integers",
+        "scope": "For cube-full A>1 with a powerful neighbor, A<2^87.351 and A<2^83 if A is not a cube.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Unit gaps beyond the direct tests, (P24)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Santiago Pineda Montoya, Spectral gaps and powerful neighbours, Hexagon 2612.06748v1, Theorems A and B, Theorem 4.1, Theorems 5.9, 5.11 and 5.12, Lemma 6.3, Theorem 6.4, Corollary 7.2, Proposition 7.3 and §11.",
+        "audit_boundary": "Read the two cutoff statements and their input distinctions, the noncube refinements, the finite decomposition, signed outcomes and CPU bands. The height deductions and the noncube searches remain external. Only the cube and 4-full cases have separate local calculations.",
+        "assumptions": [
+          "(P24) Pineda Montoya, rational cutoff of Theorem 4.1 including the spectral input"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS366-JUSTIN-GAP",
+        "title": "Unit-distance specialization of the degree-48 gap bound",
+        "scope": "For cube-full A>1 and powerful B with |A-B|=1 the larger integer is below 2^84.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Unit gaps beyond the direct tests, (J84)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "justin, Explicit gaps between cube-full and powerful integers, Hexagon 2612.02830v1, Theorem 1 and Corollary 2.",
+        "audit_boundary": "Inspected the full endpoint hypotheses, the specialization to unit distance, Section 3 spectral premise and sign convention. Imported only the height conclusion, conditionally.",
+        "assumptions": [
+          "(J84) justin, Theorem 1 at unit distance including the independent-orders inequality"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
+        "title": "Reported absence of powerful neighbors for cube-full noncubes in 1<A<2^81",
+        "scope": "Neither neighbor of a cube-full noncube A with 1<A<2^81 is powerful. The CPU band contains 483942057 noncubes.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Unit gaps beyond the direct tests, (F81)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Santiago Pineda Montoya, Spectral gaps and powerful neighbours, Hexagon 2612.06748v1, Theorems A and B, Theorem 4.1, Theorems 5.9, 5.11 and 5.12, Lemma 6.3, Theorem 6.4, Corollary 7.2, Proposition 7.3 and §11.",
+        "audit_boundary": "Read the two cutoff statements and their input distinctions, the noncube refinements, the finite decomposition, signed outcomes and CPU bands. The height deductions and the noncube searches remain external. Only the cube and 4-full cases have separate local calculations.",
+        "assumptions": [
+          "(F81) Pineda Montoya, reported noncube computation for 1<A<2^81"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS366-NONCUBES-81-84",
+        "title": "Reported absence of powerful neighbors for cube-full noncubes in 2^81<=A<2^84",
+        "scope": "Neither neighbor of a cube-full noncube A with 2^81<=A<2^84 is powerful. The CPU band contains 486210855 noncubes.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Unit gaps beyond the direct tests, (F84)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Santiago Pineda Montoya, Spectral gaps and powerful neighbours, Hexagon 2612.06748v1, Theorems A and B, Theorem 4.1, Theorems 5.9, 5.11 and 5.12, Lemma 6.3, Theorem 6.4, Corollary 7.2, Proposition 7.3 and §11.",
+        "audit_boundary": "Read the two cutoff statements and their input distinctions, the noncube refinements, the finite decomposition, signed outcomes and CPU bands. The height deductions and the noncube searches remain external. Only the cube and 4-full cases have separate local calculations.",
+        "assumptions": [
+          "(F84) Pineda Montoya, reported noncube computation for 2^81<=A<2^84"
+        ]
+      },
+      {
+        "id": "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+        "title": "Conditional classification for all cubes",
+        "scope": "Under (P24), (P48) or (J84) the only pairs consisting of a cube A>1 and a powerful B at distance one are (8,9),(12167,12168).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Unit gaps beyond the direct tests"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE",
+        "title": "A bounded simple prime test on Pell traces",
+        "scope": "If n,n+1 are positive and powerful, T=2n+1 has a simple prime whenever T+1<=10^19.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+            "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
         "id": "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE",
         "title": "Exact equivalence of square-successor #366 and width-three #137",
         "scope": "For every integer N>=2, N^2 is cube-full and N^2-1 is powerful if and only if (N-1)N(N+1) is powerful.",
@@ -462533,7 +462928,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "The square-successor equivalence"
           }
         ]
@@ -462541,7 +462936,7 @@
       {
         "id": "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
         "title": "Existence of a powerful predecessor of a cube-full integer in Erdős #366",
-        "scope": "Does a positive powerful integer n have n+1 cube-full? The width-three exclusion in #137 would exclude square successors, in particular under (W) or under Family 385 Theorems 1.1 and 15.3 with the recorded searches. Jain's Theorem 1.1 reports no solution with n+1<=10^31. By ERDOS_366_FULL_NEIGHBORS.md every solution has n+1<=T_4(6*10^7), and a solution with n 6-full has n+1<2^65.",
+        "scope": "Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<=T_4(6*10^7), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -462552,7 +462947,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "The square-successor equivalence"
           },
           {
@@ -462561,7 +462956,7 @@
             "locator": "Even centers and order sweeps"
           }
         ],
-        "next_action": "Treat nonsquare successors separately. Theorem 15.3 at n+1 or 2n+1 leaves a free neighbor, giving only the necessary conditions in ERDOS_366_EVEN_POWERS.md."
+        "next_action": "Validate (P48) and independently cover noncubes below 2^80 with a prime of exponent three and another of exponent at least four not divisible by three. For the (P24) route 2^83 suffices for noncubes. The cube calculation and the 4-full test do not cover general noncubes."
       },
       {
         "id": "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
@@ -462577,7 +462972,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "The square-successor equivalence"
           },
           {
@@ -462589,14 +462984,19 @@
             "path": "arithmetic/ERDOS_137_WEIGHTED_TRIPLES.md",
             "sha256": "83886c04574043f83e73b4082d8eb0907ba5e6e79ae391280caee4a53e6006e2",
             "locator": "Even centers and order sweeps"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Consequences for blocks and powers"
           }
         ],
-        "next_action": "Use the exact equivalence with width three of #137. The weighted inequality (W) would exclude square successors without the two odd-center spectral searches."
+        "next_action": "Use the exact equivalence with width three of #137. The weighted inequality (W) would exclude square successors without the two odd-center spectral searches. Alternatively, (P48) suffices with the direct 4-full test."
       },
       {
         "id": "GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN",
         "title": "Finite scan for 6-full neighbors of 3-full integers",
-        "scope": "Run arithmetic/erdos366/adjacent_full_scan.py: no 6-full N<2^65 has a positive 3-full neighbor. This is the premise sixScan of Erdos366AdjacentFull.lean. The script is written and has not been run.",
+        "scope": "Replay arithmetic/erdos366/adjacent_full_scan.py separately. The stronger direct 4-full enumeration supplies the mathematical sixScan premise already. The original Python script and its larger order-three class remain unrun.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -462607,7 +463007,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
-            "sha256": "f87e4c421100197de6c612a38a19927c2592bc9856167c7c4441d671406ec74c",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
             "locator": "The finite ranges"
           },
           {
@@ -462621,12 +463021,12 @@
             "locator": "sixScan, erdos_366_six_full and erdos_366_weaker_six_full"
           }
         ],
-        "next_action": "Run the scan, record its output beside the script and add the exclusion of 6-full neighbors as a result with the formal height and the scan as premises. The 5-full range below 2^129 needs a separate search."
+        "next_action": "For a separate replay, compare the Python 6-full scan with the 4-full test and retain the result for the larger order-three class separately. No replay is claimed."
       },
       {
         "id": "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
         "title": "Existence of a powerful product of width three in Erdős #137",
-        "scope": "Is (N-1)N(N+1) powerful for some integer N>=2? The weighted inequality (W) alone, the restricted lists, either all-width claim of An, or the progression estimates with their searches would exclude this.",
+        "scope": "Is (N-1)N(N+1) powerful for some integer N>=2? The weighted inequality (W) alone, the restricted lists, the 4-full neighbor exclusion, either all-width claim of An, or the progression estimates with their searches would exclude this.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -462637,7 +463037,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-            "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+            "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
             "locator": "The square-successor equivalence"
           },
           {
@@ -462649,9 +463049,14 @@
             "path": "arithmetic/ERDOS_137_WEIGHTED_TRIPLES.md",
             "sha256": "83886c04574043f83e73b4082d8eb0907ba5e6e79ae391280caee4a53e6006e2",
             "locator": "Corollary 2 (Restricted lists)"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+            "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+            "locator": "Consequences for blocks and powers"
           }
         ],
-        "next_action": "Validate the weighted inequality (W) or just the first list in (T), also stated by An as Theorem 2. Either suffices for both parities."
+        "next_action": "Validate the weighted inequality (W) or just the first list in (T), also stated by An as Theorem 2. Either suffices for both parities. Alternatively, (P48) suffices with the direct 4-full test."
       },
       {
         "id": "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
@@ -735834,7 +736239,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Reduction to finite ranges"
         }
       },
@@ -735849,7 +736254,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Reduction to finite ranges"
         }
       },
@@ -735864,7 +736269,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Proposition (Square and cube-full centers)."
         }
       },
@@ -735880,7 +736285,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "The square-successor equivalence"
         }
       },
@@ -735896,7 +736301,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Odd nonsquare centers"
         }
       },
@@ -735911,7 +736316,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Square successors"
         }
       },
@@ -735928,9 +736333,305 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Square successors"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+        "premises": [
+          "SRC-ARITH-ERDOS366-FOURTH-FULL-TEST"
+        ],
+        "conclusion": "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "A direct search for fourth-full integers and cubes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-CUBES-THROUGH-88",
+        "premises": [
+          "SRC-ARITH-ERDOS366-CUBE-TEST"
+        ],
+        "conclusion": "ARITH-ERDOS366-CUBES-THROUGH-88",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "A direct search for fourth-full integers and cubes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-SIX-FULL-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS366-FULL-NEIGHBOR-HEIGHTS",
+          "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68"
+        ],
+        "conclusion": "ARITH-ERDOS366-SIX-FULL-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Corollary (Orders six and three)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-CUBE-CLASSIFICATION",
+        "premises": [
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "EXT-ARITH-ERDOS366-PINEDA-RELATIVE"
+        ],
+        "conclusion": "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-CUBES-VIA-P24",
+        "premises": [
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "EXT-ARITH-ERDOS366-PINEDA-RATIONAL"
+        ],
+        "conclusion": "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-CUBES-VIA-J84",
+        "premises": [
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "EXT-ARITH-ERDOS366-JUSTIN-GAP"
+        ],
+        "conclusion": "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+        "premises": [
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+          "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81"
+        ],
+        "conclusion": "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-UNIT-GAPS-VIA-P24",
+        "premises": [
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "EXT-ARITH-ERDOS366-PINEDA-RATIONAL",
+          "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
+          "EXT-ARITH-ERDOS366-NONCUBES-81-84"
+        ],
+        "conclusion": "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-UNIT-GAPS-VIA-J84",
+        "premises": [
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "EXT-ARITH-ERDOS366-JUSTIN-GAP",
+          "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
+          "EXT-ARITH-ERDOS366-NONCUBES-81-84"
+        ],
+        "conclusion": "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+          "EXT-ARITH-ERDOS366-PINEDA-RELATIVE"
+        ],
+        "conclusion": "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Unit gaps beyond the direct tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-FOURTH-FULL-VIA-UNIT-GAPS",
+        "premises": [
+          "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION"
+        ],
+        "conclusion": "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Consequences for blocks and powers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS366-REMAINING-NONCUBES",
+        "premises": [
+          "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+          "ARITH-ERDOS366-CUBES-THROUGH-88",
+          "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68"
+        ],
+        "conclusion": "ARITH-ERDOS366-REMAINING-NONCUBES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Corollary (Remaining noncubes)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS",
+        "premises": [
+          "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Consequences for blocks and powers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS137-WIDTH-THREE-VIA-FOURTH-FULL-NEIGHBORS",
+        "premises": [
+          "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
+        ],
+        "conclusion": "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
+          "locator": "Consequences for blocks and powers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE",
+        "premises": [
+          "ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19"
+        ],
+        "conclusion": "ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+          "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS365-SIMPLE-PELL-TRACE",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS365-SIMPLE-PELL-TRACE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+          "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS365-MIXED-VIA-SIMPLE-TRACE",
+        "premises": [
+          "ARITH-ERDOS365-SIMPLE-PELL-TRACE"
+        ],
+        "conclusion": "ARITH-ERDOS365-MIXED-PELL-TRACE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+          "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-SQUARE-CENTER-EXCLUSION-VIA-SQUARE-SUCCESSORS",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+          "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-CUBEFULL-CENTER-EXCLUSION-VIA-SQUARE-SUCCESSORS",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+          "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-EVEN-POWER-EXCLUSION-VIA-SQUARE-SUCCESSORS",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
+          "locator": "Proposition (A simple prime in a Pell trace) and following paragraph"
+        },
+        "dependency_coverage": "partial"
       },
       {
         "id": "RULE-ERDOS366-FULL-NEIGHBOR-HEIGHTS",
@@ -735956,7 +736657,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
-          "sha256": "f87e4c421100197de6c612a38a19927c2592bc9856167c7c4441d671406ec74c",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
           "locator": "Order three in the written manuscript"
         }
       },
@@ -735970,7 +736671,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
-          "sha256": "f87e4c421100197de6c612a38a19927c2592bc9856167c7c4441d671406ec74c",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
           "locator": "Effective cutoffs"
         }
       },
@@ -735985,7 +736686,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Power centers in #364"
         }
       },
@@ -736000,7 +736701,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Pell traces in #365"
         }
       },
@@ -736014,7 +736715,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Even Mersenne exponents in #936"
         }
       },
@@ -736028,7 +736729,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "Prescribed orders"
         }
       },
@@ -736042,7 +736743,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "The square-successor equivalence"
         }
       },
@@ -736056,7 +736757,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "The square-successor equivalence"
         }
       },
@@ -736070,7 +736771,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "locator": "The square-successor equivalence"
         }
       },
@@ -764344,7 +765045,7 @@
             "dependency_coverage": "complete",
             "proof": {
               "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
               "locator": "The square-successor equivalence"
             }
           },
@@ -764359,7 +765060,7 @@
             "dependency_coverage": "complete",
             "proof": {
               "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
               "locator": "The square-successor equivalence"
             }
           }
@@ -834231,7 +834932,7 @@
               "nodes": [
                 "ARITH-ERDOS365-MIXED-PELL-TRACE"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "citation_only",
@@ -862608,7 +863309,7 @@
                 "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
                 "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             },
             {
               "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
@@ -862617,7 +863318,7 @@
               "nodes": [
                 "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "source_read"
@@ -863106,11 +863807,85 @@
                 "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
                 "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "source_read",
           "verification_basis": "Inspected the statements, orientations, and cutoff conventions in Theorem 1.1 and Corollary 1.2. The external search is background and was not replayed here."
+        },
+        {
+          "id": "REF-ARITH-ERDOS366-PINEDA-RELATIVE",
+          "title": "Spectral gaps and powerful neighbours",
+          "citation": "Santiago Pineda Montoya, Spectral gaps and powerful neighbours, Hexagon 2612.06748v1, Theorems A and B, Theorem 4.1, Theorems 5.9, 5.11 and 5.12, Lemma 6.3, Theorem 6.4, Corollary 7.2, Proposition 7.3 and §11.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.06748v1#page=3",
+            "https://hexagonmath.org/pdf/2612.06748v1#page=11",
+            "https://hexagonmath.org/pdf/2612.06748v1#page=37",
+            "https://hexagonmath.org/pdf/2612.06748v1#page=39",
+            "https://hexagonmath.org/pdf/2612.06748v1#page=40",
+            "https://hexagonmath.org/pdf/2612.06748v1#page=48"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the two cutoff statements and their input distinctions, the noncube refinements, the finite decomposition, signed outcomes and CPU bands. The height deductions and the noncube searches remain external. Only the cube and 4-full cases have separate local calculations.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+              "locator": "Unit gaps beyond the direct tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS366-PINEDA-RATIONAL",
+                "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+                "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
+                "EXT-ARITH-ERDOS366-NONCUBES-81-84",
+                "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+                "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+                "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+                "ARITH-ERDOS366-REMAINING-NONCUBES"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+              "locator": "A direct search for fourth-full integers and cubes and Consequences for blocks and powers",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+                "ARITH-ERDOS366-CUBES-THROUGH-88",
+                "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS",
+                "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ERDOS366-JUSTIN-GAP",
+          "title": "Explicit gaps between cube-full and powerful integers",
+          "citation": "justin, Explicit gaps between cube-full and powerful integers, Hexagon 2612.02830v1, Theorem 1 and Corollary 2.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.02830v1#page=1",
+            "https://hexagonmath.org/pdf/2612.02830v1#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Inspected the full endpoint hypotheses, the specialization to unit distance, Section 3 spectral premise and sign convention. Imported only the height conclusion, conditionally.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
+              "locator": "Unit gaps beyond the direct tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS366-JUSTIN-GAP",
+                "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+                "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION"
+              ]
+            }
+          ]
         },
         {
           "id": "EXT-ERDOS-PROBLEM-137-STATEMENT",
@@ -863130,7 +863905,7 @@
                 "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
                 "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "citation_only",
@@ -863156,7 +863931,7 @@
                 "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
                 "ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "citation_only",
@@ -863182,7 +863957,7 @@
                 "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
                 "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "citation_only",
@@ -863207,7 +863982,7 @@
               "nodes": [
                 "ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION"
               ],
-              "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b"
+              "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56"
             }
           ],
           "verification": "citation_only",
@@ -1190256,6 +1191031,19 @@
           "sha256": "9336af0648e104af34005450d1692b370df93b81375a49cbac902728b0d0b219"
         },
         {
+          "path": "arithmetic/verify_erdos366_neighbors.cpp",
+          "role": "evidence",
+          "explanation": "Exact prime recursion for the 4-full and cube cases of the unit-gap classification.",
+          "claims": [
+            "SRC-ARITH-ERDOS366-FOURTH-FULL-TEST",
+            "SRC-ARITH-ERDOS366-CUBE-TEST"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "67ddb6a08d640a17f3fdaf8d561bacaacaa241d273192dd7e642a4f54d81535c"
+        },
+        {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
           "sha256": "c95d54499700276300d02bccd0735aa20b8c4ef37d3e1c2c84e8ec2e748e81ff",
           "role": "proof",
@@ -1190793,7 +1191581,7 @@
         },
         {
           "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
-          "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
+          "sha256": "ec5f624dcf3eb0be291e182e3444ee3dc2e1b07a0aab766a6cab36c80944de56",
           "role": "proof",
           "explanation": "Family 385 finite reductions, exact search completeness, square-successor equivalence, the odd-center search and conditional square-successor exclusion, and the downstream valuation, order and Pell implications.",
           "claims": [
@@ -1190811,7 +1191599,9 @@
             "SRC-ERDOS366-ODD-CENTER-SCAN",
             "ARITH-ERDOS366-ODD-CENTER-EXCLUSION",
             "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION",
-            "ARITH-ERDOS366-ODD-SQUARE-CENTER-EXCLUSION"
+            "ARITH-ERDOS366-ODD-SQUARE-CENTER-EXCLUSION",
+            "ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE",
+            "ARITH-ERDOS365-SIMPLE-PELL-TRACE"
           ],
           "dependencies": [
             "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES",
@@ -1190820,7 +1191610,9 @@
             "EXT-ERDOS364-PROGRESSION-STEPS",
             "ARITH-ERDOS364-FAMILY385-EXCLUSION",
             "ARITH-ERDOS137-ODD-CENTER-LATTICES",
-            "EXT-ERDOS366-PROGRESSION-WEIGHT-BSTAR"
+            "EXT-ERDOS366-PROGRESSION-WEIGHT-BSTAR",
+            "ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19",
+            "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
@@ -1190845,7 +1191637,7 @@
             {
               "locator": "Proposition (Odd nonsquare centers).",
               "kind": "proposition",
-              "line": 214,
+              "line": 216,
               "title": "Proposition (Odd nonsquare centers).",
               "nodes": [
                 "ARITH-ERDOS366-ODD-CENTER-EXCLUSION"
@@ -1190855,12 +1191647,32 @@
             {
               "locator": "Theorem (Square successors).",
               "kind": "theorem",
-              "line": 355,
+              "line": 357,
               "title": "Theorem (Square successors).",
               "nodes": [
                 "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A simple prime in a Pell trace).",
+              "kind": "proposition",
+              "line": 462,
+              "title": "Proposition (A simple prime in a Pell trace).",
+              "nodes": [
+                "ARITH-ERDOS365-SIMPLE-PELL-TRACE-FINITE",
+                "ARITH-ERDOS365-SIMPLE-PELL-TRACE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A simple prime in a Pell trace) and following paragraph",
+              "nodes": [
+                "ARITH-ERDOS365-MIXED-PELL-TRACE",
+                "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+                "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+                "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
+              ]
             }
           ]
         },
@@ -1192082,28 +1192894,54 @@
         },
         {
           "path": "arithmetic/ERDOS_366_FULL_NEIGHBORS.md",
-          "sha256": "f87e4c421100197de6c612a38a19927c2592bc9856167c7c4441d671406ec74c",
+          "sha256": "f3f701e40279db453a15a35e80b8a05257680fc2fba2fc2d63e1196d2848bf08",
           "role": "proof",
           "claims": [
             "ARITH-ERDOS366-FULL-NEIGHBOR-HEIGHTS",
             "ARITH-ERDOS366-CONSECUTIVE-CUBEFULL-ORDER-THREE",
-            "ARITH-ERDOS366-ABC-HEIGHT"
+            "ARITH-ERDOS366-ABC-HEIGHT",
+            "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+            "ARITH-ERDOS366-CUBES-THROUGH-88",
+            "ARITH-ERDOS366-SIX-FULL-EXCLUSION",
+            "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+            "EXT-ARITH-ERDOS366-PINEDA-RATIONAL",
+            "EXT-ARITH-ERDOS366-JUSTIN-GAP",
+            "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
+            "EXT-ARITH-ERDOS366-NONCUBES-81-84",
+            "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+            "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION",
+            "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+            "ARITH-ERDOS366-REMAINING-NONCUBES",
+            "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS",
+            "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION"
           ],
           "dependencies": [
             "EXT-ERDOS366-RATIONAL-BOUNDS-C6",
             "EXT-ERDOS366-BEAL-ORDER-THREE-TERMS",
-            "ARITH-ABC-LOG-TO-MAXIMUM"
+            "ARITH-ABC-LOG-TO-MAXIMUM",
+            "ARITH-ERDOS366-FULL-NEIGHBOR-HEIGHTS",
+            "SRC-ARITH-ERDOS366-FOURTH-FULL-TEST",
+            "SRC-ARITH-ERDOS366-CUBE-TEST",
+            "EXT-ARITH-ERDOS366-PINEDA-RELATIVE",
+            "EXT-ARITH-ERDOS366-PINEDA-RATIONAL",
+            "EXT-ARITH-ERDOS366-JUSTIN-GAP",
+            "EXT-ARITH-ERDOS366-NONCUBES-BELOW-81",
+            "EXT-ARITH-ERDOS366-NONCUBES-81-84",
+            "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN",
-            "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL"
+            "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+            "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+            "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+            "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE"
           ],
-          "explanation": "Heights of consecutive integers of orders three and five or six from the formal fiber-six bound, the order-three condition from the written Corollary 7.3, effective abc cutoffs, the pending finite scan and the parameter ranges the proved constants do not reach.",
+          "explanation": "Heights from the formal fiber-six bound, direct neighbor tests, the order-six exclusion, effective abc cutoffs, and separate conditional unit-gap classifications with their finite inputs.",
           "statements": [
             {
               "locator": "Theorem (Heights of full neighbors).",
               "kind": "theorem",
-              "line": 10,
+              "line": 13,
               "title": "Theorem (Heights of full neighbors).",
               "nodes": [
                 "ARITH-ERDOS366-FULL-NEIGHBOR-HEIGHTS"
@@ -1192113,7 +1192951,7 @@
             {
               "locator": "Proposition (Order three in both neighbors).",
               "kind": "proposition",
-              "line": 15,
+              "line": 18,
               "title": "Proposition (Order three in both neighbors).",
               "nodes": [
                 "ARITH-ERDOS366-CONSECUTIVE-CUBEFULL-ORDER-THREE"
@@ -1192123,10 +1192961,64 @@
             {
               "locator": "Proposition (Effective cutoffs).",
               "kind": "proposition",
-              "line": 22,
+              "line": 25,
               "title": "Proposition (Effective cutoffs).",
               "nodes": [
                 "ARITH-ERDOS366-ABC-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two bounded neighbor tests).",
+              "kind": "theorem",
+              "line": 126,
+              "title": "Theorem (Two bounded neighbor tests).",
+              "nodes": [
+                "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68",
+                "ARITH-ERDOS366-CUBES-THROUGH-88"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Orders six and three).",
+              "kind": "corollary",
+              "line": 132,
+              "title": "Corollary (Orders six and three).",
+              "nodes": [
+                "ARITH-ERDOS366-SIX-FULL-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Conditional unit-gap classification).",
+              "kind": "proposition",
+              "line": 222,
+              "title": "Proposition (Conditional unit-gap classification).",
+              "nodes": [
+                "ARITH-ERDOS366-CUBE-CLASSIFICATION",
+                "ARITH-ERDOS366-FOURTH-FULL-EXCLUSION",
+                "ARITH-ERDOS366-UNIT-GAP-CLASSIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Remaining noncubes).",
+              "kind": "corollary",
+              "line": 237,
+              "title": "Corollary (Remaining noncubes).",
+              "nodes": [
+                "ARITH-ERDOS366-REMAINING-NONCUBES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Powers of two and neighboring squares).",
+              "kind": "corollary",
+              "line": 251,
+              "title": "Corollary (Powers of two and neighboring squares).",
+              "nodes": [
+                "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS",
+                "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION"
               ],
               "mapping_kind": "exact-statement"
             }

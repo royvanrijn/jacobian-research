@@ -1254,6 +1254,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-ABC-NONSPHERICAL-VARIABLE-ORDERS-DEFECT-COUNT | proved | Ordered primitive triples with divisible valuations off some S≤Y | Variable orders ≥2 of reciprocal sum ≤1, c≤X, X≥2, Y≥1 | upper: O_ε(Y X^ε) |  |
 | ARITH-ERDOS137-EXPONENTIAL-CUTOFF | conditional | width | Powerful block with k>=3 under (15.21) | upper: exp(1000000) | Family 385 progressions, Corollary 15.14 (15.21) at D=1 |
 | ARITH-ERDOS137-EXPONENTIAL-CUTOFF | conditional | endpoint | Powerful block with k>=3 under (15.21) | upper: exp(28400000) | Family 385 progressions, Corollary 15.14 (15.21) at D=1 |
+| ARITH-ERDOS366-FOURTH-FULL-THROUGH-68 | proved | 4-full integer with a powerful neighbor | A>1 is 4-full and at least one of A-1,A+1 is powerful. | lower: A>=2^68 |  |
+| ARITH-ERDOS366-CUBES-THROUGH-88 | proved | cube with a powerful predecessor | A>1 a cube with A-1 powerful. | lower: A>=2^88 |  |
+| ARITH-ERDOS366-REMAINING-NONCUBES | conditional | cube-full successor under the relative unit-gap estimate | Assume (P48), n positive powerful, A=n+1 cube-full. | upper: A<2^80 | (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |

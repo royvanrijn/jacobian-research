@@ -15,7 +15,9 @@ For \(r=1\), \(3^2-1=8\) is powerful.
 
 With the manuscript's step-one Theorem 1.1 and an exhaustive odd-center
 search, every square successor is excluded; see
-[Square successors](#square-successors).
+[Square successors](#square-successors). The
+[unit-gap classification](ERDOS_366_FULL_NEIGHBORS.md#unit-gaps-beyond-the-direct-tests)
+also covers nonsquare successors under separate hypotheses.
 
 ## Reduction to finite ranges
 
@@ -458,6 +460,27 @@ effective cutoff for #366 itself.
 
 ## Other consequences
 
+**Proposition (A simple prime in a Pell trace).**
+If \(n,n+1\) are powerful positive integers and \(T=2n+1\), then
+\(T\) has a simple prime whenever \(T+1\le10^{19}\). The same holds
+without the size restriction under any square-successor exclusion.
+
+*Proof.* The integer \(T^2-1=4n(n+1)\) is powerful. If \(T\) were
+powerful as well, the block \(T-1,T,T+1\) would have powerful
+product. This contradicts the [finite block bound](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#the-all-width-exclusion-through-ten-to-the-nineteenth)
+in the stated range and the square-successor exclusion in general.
+\(\square\)
+
+The square-successor exclusion also gives the opening proposition
+directly. A square or cube-full \(N>1\) is powerful, so \(N^2-1\)
+has a simple prime. It must be odd since for odd \(N\) the difference
+is divisible by eight and for even \(N\) it is odd. This propagates
+any proof of the exclusion to even powers and the prescribed-order
+argument below. In particular [(W)](ERDOS_137_WEIGHTED_TRIPLES.md#even-centers-and-order-sweeps)
+and the [relative unit-gap claim (P48)](ERDOS_366_FULL_NEIGHBORS.md#unit-gaps-beyond-the-direct-tests)
+give separate sufficient hypotheses. Neither route proves a counting
+estimate for #365.
+
 **Power centers in #364.** If the center \(N=a^r\), \(a,r\ge2\), of
 three individually powerful terms existed, \(N^2-1\) would be powerful.
 The even-power exclusion therefore rules out every perfect-power center
@@ -476,8 +499,10 @@ remains open here.
 
 **Even Mersenne exponents in #936.** Take \(a=2\): \(2^{2r}-1\) has a
 simple prime for every \(r\ge2\) under the two inequalities.
-The odd exponents, the plus sign and the factorial sequences in
-[#936](https://www.erdosproblems.com/936) are outside this conclusion.
+The [4-full exclusion](ERDOS_366_FULL_NEIGHBORS.md#consequences-for-blocks-and-powers)
+also treats the odd exponents and the plus sign under other hypotheses.
+The factorial sequences in [#936](https://www.erdosproblems.com/936)
+are outside these conclusions.
 
 **Prescribed orders.** Suppose \(a\ge2\) and \(a^2-1\) is powerful. For
 each prime \(q\), apply the even-power exclusion at \(r=q\).
