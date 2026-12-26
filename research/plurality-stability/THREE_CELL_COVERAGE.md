@@ -11,18 +11,18 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le1867/2000=.9335\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) · [Reciprocal widths RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) · [Local rounding LR1–LR3](THREE_CELL_LOCAL_ROUNDING.md) · [Adaptive rounding AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) · [Refined widths RF1–RF4](THREE_CELL_REFINED_WIDTHS.md) |
-| \(1-1.28\cdot10^{-24}\le r<1\) | Same unrestricted scope and equality statement. | [Crossing strips CSX1–CSX4](THREE_CELL_CROSSING_STRIPS.md) · [Moment orientation MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) · [Radial sorting RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) · [Winner traces WT1–WT3](THREE_CELL_WINNER_TRACE.md) · [Radial traces RTR1–RTR4](THREE_CELL_RADIAL_TRACE.md) · [Strip transport STR1–STR4](THREE_CELL_STRIP_TRANSPORT.md) · [Integrated slice bounds IL1–IL3](THREE_CELL_INTEGRATED_LAGS.md) · [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
+| \(1-5\cdot10^{-23}\le r<1\) | Same unrestricted scope and equality statement. | [Shared radial budget SRB1–SRB5](THREE_CELL_SHARED_RADIAL_BUDGET.md) · [Crossing strips CSX1–CSX4](THREE_CELL_CROSSING_STRIPS.md) · [Moment orientation MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) · [Radial sorting RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) · [Winner traces WT1–WT3](THREE_CELL_WINNER_TRACE.md) · [Radial traces RTR1–RTR4](THREE_CELL_RADIAL_TRACE.md) · [Strip transport STR1–STR4](THREE_CELL_STRIP_TRANSPORT.md) · [Integrated slice bounds IL1–IL3](THREE_CELL_INTEGRATED_LAGS.md) · [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.9335,1-1.28\cdot10^{-24})\).
-[CSX1–CSX4](THREE_CELL_CROSSING_STRIPS.md) separate adjusted triple
-ties by more than \(665000e\) in \(B_{15.5}\) for
-\(0<e=\sqrt{2(1-r)}\le1.6\cdot10^{-12}\), without a junction
-or network hypothesis. The circular comparison keeps the kernel
-at the geometric mean radius. At a contact, transverse sections
-of two labels force a lower bound on interface tilt, limiting
-the total weight of junctions. The proof uses the directional
-moments and central transport of [MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md).
+\((.9335,1-5\cdot10^{-23})\).
+[SRB1–SRB5](THREE_CELL_SHARED_RADIAL_BUDGET.md) separate adjusted triple
+ties by more than \(296000e\) in \(B_{15.5}\) for
+\(0<e=\sqrt{2(1-r)}\le10^{-11}\), without a junction or network
+hypothesis. A conditional variance estimate uses the full angular
+kernel on both sides of the comparison circle. The proof combines
+the two endpoint changes in the weighted cut and uses the distribution
+of gaps across a strip to locate the surviving junction. The deletion
+argument uses [CSX1](THREE_CELL_CROSSING_STRIPS.md).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -927,6 +927,8 @@ partition. The integrated correction remains open.
    by testing directional moments and transporting a segment.
    [CSX1–CSX4](THREE_CELL_CROSSING_STRIPS.md) reach \(e=1.6\cdot10^{-12}\)
    by pairing radial slices and counting exits on crossing lines.
+   [SRB1–SRB5](THREE_CELL_SHARED_RADIAL_BUDGET.md) reach \(e=10^{-11}\)
+   by averaging conditional variances and weighting strip exits.
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops
