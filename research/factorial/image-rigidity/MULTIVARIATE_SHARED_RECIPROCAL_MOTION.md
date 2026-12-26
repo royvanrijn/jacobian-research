@@ -8,12 +8,12 @@ has positive integer entries. Put
  Q_m(u)=\sum_{k=0}^m\binom mk\prod_i(ma_i+kd_i)!\,u^k .
 \]
 
-**Theorem.** For \(S\le1/25\), the roots of \(Q_n,Q_{n+1}\) have
+**Theorem.** For \(S\le1/20\), the roots of \(Q_n,Q_{n+1}\) have
 disjoint arguments for every positive integer \(n\). At \(n\ge14\)
 the smaller angular distance in radians between **any** two roots
 of the respective orders is greater than
 \[
-                       \frac{\sqrt S}{7n(n+1)} .                 \tag{1}
+                       \frac{\sqrt S}{4n(n+1)} .                 \tag{1}
 \]
 Every root at order \(m\ge14\) is simple. For \(n\ge14\)
 the arguments in \((0,2\pi)\) strictly alternate, starting
@@ -23,8 +23,8 @@ holds on these supports over any characteristic-zero field by
 rational Bézout identities. The comparison allows independent
 positive rescaling of the two variables in the root equations.
 
-For example, the rows \((40,41),(80,79)\) have
-\(S=1/41+1/80<1/25\). The signs can be mixed and neither total
+For example, the rows \((30,31),(70,69)\) have
+\(S=1/31+1/70<1/20\). The signs can be mixed and neither total
 degree nor the number of rows is bounded. The circle theorem of
 [Kabluchko, Lemma 2.1](https://arxiv.org/pdf/2203.05533v3)
 applies to the quadratic Gaussian model. Here we retain the exact
@@ -34,11 +34,18 @@ main change is to divide out most of the forward shifts in the
 moment recurrence. The reciprocal series left after this division
 has a small quadratic coefficient even when one factor dominates.
 Two further cancellations occur in the logarithmic velocity.
+For the higher moments we combine consecutive steps of the
+recurrence before taking absolute values. This retains part
+of the cancellation between a nearly imaginary square and a
+positive real term.
 
 Use the [short orders](MULTIVARIATE_ONE_PRIVATE_ENTROPY_THIRTEEN.md#matching-the-long-phase-hypotheses)
 and [terminal fourteen](MULTIVARIATE_TERMINAL_FOURTEEN_ALL_PROFILES.md)
 as in the Hermite proof for \(n<14\). In the rest of the proof
-\(N=n+1,\ n\ge14,\ m=n,N,\ h=1/m,\ H=1/14\).
+\(N=n+1,\ n\ge14,\ m=n,N,\ h=1/m,\ H=1/n_0\).
+
+Here \(n_0\) is the lower endpoint of the applicable order
+range in the Hermite gap lemma below.
 
 ## The path and its orientation
 
@@ -69,11 +76,12 @@ contributed by one factor, counting each row \(D\) times.
 
 | Bound on \(p\) | Bound on \(X\) | Sufficient bound on \(S\) with this \(p\) |
 | --- | --- | --- |
-| 1 | \(1/24\) | \(1/25\) |
-| \(7/10\) | \(1/19\) | \(1/20\) |
-| \(7/20\) | \(1/15\) | \(1/16\) |
-| \(1/4\) | \(1/14\) | \(1/15\) |
-| \(3/20\) | \(1/13\) | \(1/14\) |
+| 1 | \(1/19\) | \(1/20\) |
+| \(4/5\) | \(1/18\) | \(1/19\) |
+| \(3/4\) | \(1/17\) | \(1/18\) |
+| \(3/5\) | \(1/16\) | \(1/17\) |
+| \(7/20\) | \(1/14\) | \(1/15\) |
+| \(1/4\) | \(1/13\) | \(1/14\) |
 
 Indeed \(S\le X\le S/(1-S)\) for \(S<1\), by
 \(|d_i|/\max(a_i,b_i)\le S\). All endpoints are included.
@@ -110,24 +118,37 @@ two at zero.
 
 **Lemma.** For any pair of starting roots at orders \(n,N\),
 \[
-                |z_n(0)-z_N(0)|>2.9/(nN).                       \tag{3}
+         |z_n(0)-z_N(0)|>g_0/(nN),\qquad |z_m(0)|<Z_0^*.          \tag{3}
 \]
 
+| Range of \(n\) | \(n_0\) | \(Z_0^*\) | \(g_0\) | \(b_0\) | \(k\) | \(c_0\) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 14–34 | 14 | 1.81 | 2.9 | 6 | 11 | .8 |
+| 35–99 | 35 | 1.90 | 4 | 8 | 32 | 1.1 |
+| 100 and above | 100 | 2 | 6 | 11 | 32 | 1.6 |
+
+For the finite height bounds the [checker](verify_multivariate_shared_reciprocal_motion.py)
+tests positive definiteness of \(Z_0^*I\) minus the Hermite
+matrix of order \(m\), with zero diagonal and edges
+\(\sqrt{i/m}\), \(1\le i<m\), by exact rational pivots.
+For larger orders use the row sums.
+
 Let \(x\) be a root of \(\mathrm{He}_n(\sqrt N\,x)\).
-We first prove \(|x|<2-6/N\). The symmetric tridiagonal Hermite
+We first prove \(|x|<2-b_0/N\). The symmetric tridiagonal Hermite
 matrix in reverse order has zero diagonal and successive edges
 \(\sqrt{1-i/N}\), \(i=2,\ldots,n\), by the three-term recurrence.
 Upper bound the edges by \(1-i/(2N)\), which can only increase
 the top eigenvalue by testing on absolute values. The spectrum
-is symmetric. For the first eleven pivots of \(2-6/N\) times
+is symmetric. For the first \(k\) pivots of \(2-b_0/N\) times
 identity minus this enlarged matrix, the leading block is
 affine in \(1/N\). At zero the pivots are \(1+1/j\), and at
-\(1/15\) ordinary rational elimination gives positive pivots
-and the eleventh greater than one. The last pivot is at least
-one throughout by applying convexity of positive semidefiniteness
+\(1/(n_0+1)\) rational elimination gives positive pivots and
+the last greater than one. The last pivot is at least one
+throughout by applying convexity of positive semidefiniteness
 to the block with one subtracted from its last diagonal entry.
 The remaining pivots are at least one by induction, since
-\(2-6/N-(1-i/(2N))^2\ge1\) for \(12\le i\le n\).
+\(2-b_0/N-(1-i/(2N))^2\ge1\) for \(k<i\le n\), using
+\(3(k+1)/4\ge b_0\).
 
 Now \(x\) is a critical point of \(f(x)=\mathrm{He}_N(\sqrt N\,x)\)
 and \(f(x)\ne0\). For \(g(t)=f(x+t/N)/f(x)\) the Hermite
@@ -136,8 +157,9 @@ differential equation gives
  g''=(x+t/N)g'-g,\qquad g(0)=1,\quad g'(0)=0 .
 \]
 Before the first positive zero \(g'<0\) at positive times, by
-the sign of \(g''\) at a stationary point. Up to \(1+.8/N\)
-we have \(x+t/N\le2a,\ a=1-2.4/N\). Thus
+the sign of \(g''\) at a stationary point. Up to \(1+c_0/N\)
+we have \(x+t/N\le2a,\ a=1-3c_0/N\), since
+\(1+c_0/N+6c_0\le b_0\). Thus
 \(g''-2ag'+g\ge0\) up to the earlier of these times.
 The homogeneous solution with the given data first vanishes at
 \(\theta/\sin\theta\) where \(\theta=\arccos a\).
@@ -148,6 +170,10 @@ This exceeds \(1+(1-a)/3\) since
 then. Reflection handles negative times. Moving \(x\) to
 \(\sqrt{N/n}\,x\) therefore leaves a gap which, multiplied
 by \(nN\), exceeds
+\(n+c_0 n/N-(2N-b_0)/(1+\sqrt{N/n})\).
+In the last two ranges, replacing the denominator by two
+already gives \(b_0/2-1+c_0 n/N>g_0\).
+In the first range use
 \[
  n+.8n/N-\frac{2n-4}{2+.49/n}
  \ \ge\ 2+.8\cdot14/15+\frac{49\cdot12}{200\cdot14+49}>2.9.
@@ -275,7 +301,7 @@ for the mixed and pure \(v\) ends. This proves (5).
 
 ## Bounds on the root functional
 
-Consider \(0<\lambda\le l\le.2774,\ |z|\le Z=2+\eta,\
+Consider \(0<\lambda\le l\le.2774,\ |z|\le Z=Z_0^*+\eta,\
 |\Re z|\le\eta\), with \(lZ<1\). We write a triple of bounds
 for a quantity and its two absolute difference costs, per unit
 change in \(z\) and in \(h\) respectively. Thus the difference
@@ -290,7 +316,7 @@ Put
  \begin{split}
  d_*&=\begin{cases}p_+&p_+\le1/2,\\p_+^2+(1-p_+)^2&p_+>1/2,\end{cases}
  &\gamma_*&=\min(1/2,1-p_-),\quad \beta_*=(1+d_*)/2,\\
- f&=e^{l\eta/2}/\cos(lZ/2),& B&=Z f\cosh(l\eta/2),\quad B_z=f^2,\\
+ f&=e^{l\eta/2}/\sqrt{1-(1-d_0^2)\sin^2(lZ/2)},& B&=Z f\cosh(l\eta/2),\quad B_z=f^2,\\
  A&=f(1+l^2\beta_*),&
  D&=\sqrt{B^2+l^2+2l(\eta+l(d_*BZ/2+l B^2 Z/12))}.
  \end{split}
@@ -309,12 +335,17 @@ The bounds on the coefficients in (4) are
 \]
 Indeed \(F=1+\lambda\gamma b\). The common denominator
 \(\beta e^{\lambda z/2}+\gamma e^{-\lambda z/2}\) in \(b\)
-has modulus at least \(1/f\) by real parts and \(\gamma\le1/2\).
+has modulus at least \(1/f\). Indeed the angle between the
+terms is less than one radian. Reducing both exponential moduli
+to \(e^{-l\eta/2}\) can only decrease the norm, and
+\(4\beta\gamma=1-d^2\le1-d_0^2\).
 The numerator is \(2\sinh(\lambda z/2)/\lambda\), bounded by
 \(|z|\cosh(l\eta/2)\) by integration. The derivative \(b_z\)
 is the inverse square of the common denominator. For \(F\)
-use \(\beta+\gamma e^{-\lambda z}\), rotating by
-\(\lambda\Im z/2\) before taking real parts. Now
+use \(\beta+\gamma e^{-\lambda z}\). Reducing the exponential
+modulus to \(e^{-l\eta}\) leaves a sum of lengths at least
+\(e^{-l\eta/2}\) by weighted AM–GM. The smaller relative weight
+is now at most \(\gamma\), so the same angular bound applies. Now
 \(b_z=1-\lambda db-\lambda^2\gamma\beta b^2\).
 Integration along the segment from zero bounds \(|b-z|\)
 by \(l(d_*BZ/2+lB^2 Z/12)\), using \(|b(tz)|\le tB\).
@@ -516,6 +547,39 @@ The total addition to the triple for (12) is bounded by
 \]
 This simply extends positive bounds for the finite sum. Starting
 at 32 use the geometric ratio \(l c_* R(33/32)^2<1\).
+
+For \(1\le j\le16\) refine the triple (8) for \(Y_{j+1}\)
+before using it in this sum. Start with the exact constants
+\(Y_0=0,Y_1=1\). With \(i=j-1\), apply (4) using the preceding
+refined triples, (6) and (9), with the first two bounds for
+\(A_i\) sharpened to \(f,l\gamma_* B_z\) because
+\((1-a_i)(1+\lambda^2\beta a_i)\le1\).
+Take the smaller of this estimate and (8) in each entry.
+For the size entry at \(i\ge1\) also take the minimum with
+the estimate from
+\[
+ Y_{i+2}=(A_i+D_iD_{i-1})Y_i-D_i A_{i-1}Y_{i-1}
+                           +E_i-D_i E_{i-1}.
+\]
+In this expression use the bound
+\[
+ |A_i+D_iD_{i-1}|
+ \le\sqrt{(B^2-u_i)^2+4(1+l^2)B_{\rm re}^2}
+                      +l(2+\gamma_*)B,
+\quad u_i=(1-iH)_+-l^2,
+\]
+where \(B_{\rm re}=\eta+l(d_*BZ/2+l B^2 Z/12)\) bounds
+\(|\Re b|\). Indeed substituting \(F=1+\lambda\gamma b\)
+gives the coefficient as \(u+v b+w b^2\), with real
+\(u_i\le u\le1+l^2,\ |v|\le l(2+\gamma_*),\ 0\le w\le1\).
+Use
+\(|u+w b^2|^2=(u-w|b|^2)^2+4uw(\Re b)^2\) and
+\(\big|u-w|b|^2\big|\le B^2-u_i\), since \(B\ge1.81\).
+The estimate on each difference is still obtained from the
+single step, using the improved predecessor sizes. This is
+valid for any two branches in the box since all the bounds
+apply separately to both endpoints of each product difference.
+
 Call the resulting bounds \(V,L_0,M_0\).
 
 For each pair of successive cuts in a row of this table
@@ -525,12 +589,14 @@ in (5) uses the bounds for that pair throughout.
 
 | Cuts | \(\lambda_*\) | Covered \(X\) |
 | --- | --- | --- |
-| 0, 10, 15 | .2774 | \(1/13\) |
-| 15, 20, 25 | .2673 | \(1/14\) |
-| 25, 30, 35 | .2582 | \(1/15\) |
-| 35, 50, 55, 60, 65, 70 | .2295 | \(1/19\) |
-| 70, 85, 90, 95, 98, 99, 100 | .2042 | \(1/24\) |
+| 0, 15, 25 | .2774 | \(1/13\) |
+| 25, 35 | .2673 | \(1/14\) |
+| 35, 50, 60 | .2501 | \(1/16\) |
+| 60, 70, 75 | .2426 | \(1/17\) |
+| 75, 80 | .2358 | \(1/18\) |
+| 80, 85, 90, 93, 95, 97, 98, 99, 100 | .22942 | \(1/19\) |
 
+Repeat for each of the three order ranges in (3).
 Start the displacement, rotation and mesh
 bounds \(s,L,M\) at zero. In step \(i\) use \(l=iw\) and
 \(\eta=s+\delta\). Search \(\delta=.0025\cdot2^j\) for
@@ -552,7 +618,7 @@ The \(m\) starting branches exhaust the roots, since
 
 At the end the checker gives
 \[
-                    L<1,\qquad 2.9\cos L-M> e^L/7.
+                    L<1,\qquad g_0\cos L-M> e^L/4.
 \]
 For the difference \(w_0=z_n-z_N\) of any two branches,
 \(|\dot w_0|\le L_0|w_0|+M_0/(nN)\). Write
@@ -565,7 +631,7 @@ inside that same multiplier of modulus at most \(M/(nN)\).
 The initial value is purely imaginary with (3), and
 \(|\int\alpha|\le L\). Hence
 \[
- |\Im w_0|\ge e^{-L}(2.9\cos L-M)/(nN)>1/(7nN).
+ |\Im w_0|\ge e^{-L}(g_0\cos L-M)/(nN)>1/(4nN).
 \]
 The root argument difference is \(\sqrt X\,\Im w_0\) up to
 reversal and is smaller than \(\pi\) in absolute value by
@@ -620,6 +686,10 @@ In the zero-mesh symbol the coefficient of \(w-1\) in
 \(J_h(w)(w-u)-u(w-1)\) at \(u=1\) is \(1/q-1\). This still
 vanishes at \(q=1\). Convergence of the series alone supplies
 no inverse bound for this equation in that regime.
+The [moving reciprocal](MULTIVARIATE_PRIVATE_ONE_MOVING_RECIPROCAL.md)
+instead factors at the inverse branch of the translated
+equation and bounds a difference of the reciprocal uniformly
+through criticality.
 
 ## Replay and scope
 
@@ -632,7 +702,7 @@ Run with CPython 3.12.3 and python-flint 0.9.0 from the root.
 
 The checker uses exact rational pivots and sample Newton
 identities of both signs, then interval arithmetic at 192 and
-320 bits respectively for the 4,352 accepted steps. The
+320 bits respectively for the 12,288 accepted steps. The
 variable order enters only through \(H\), the linked difference
 \(|1/n-1/N|=1/(nN)\) and the uniform starting gap.
 The calculation depends on the strict inequalities (7) and

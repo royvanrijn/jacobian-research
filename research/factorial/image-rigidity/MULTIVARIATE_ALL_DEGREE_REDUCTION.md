@@ -212,10 +212,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
-| None, \(15\le N\le20\) | \(1/25<S_{\rm sh}<9\) |
-| None, \(21\le N\le50\) | \(1/25<S_{\rm sh}<17/2\) |
-| None, \(51\le N\le200\) | \(1/25<S_{\rm sh}<8\) |
-| None, \(N\ge201\) | \(1/25<S_{\rm sh}<31/4\) |
+| None, \(15\le N\le20\) | \(1/20<S_{\rm sh}<9\) |
+| None, \(21\le N\le50\) | \(1/20<S_{\rm sh}<17/2\) |
+| None, \(51\le N\le200\) | \(1/20<S_{\rm sh}<8\) |
+| None, \(N\ge201\) | \(1/20<S_{\rm sh}<31/4\) |
 | One side with \(P=1,\ 15\le N\le100\) | \(3/8<S_{\rm sh}<6\) |
 | One side with \(P=1,\ 101\le N\le500\) | \(3/8<S_{\rm sh}<5\) |
 | One side with \(P=1,\ 501\le N\le5000\) | \(3/8<S_{\rm sh}<4\) |
@@ -227,8 +227,8 @@ directed ranges. Take either orientation for which
 \(X_0=\sum_i d_i^2/a_i,\ p=\max_i |d_i|/(a_i X_0)\),
 where the maximum is taken over the displayed ratios.
 The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-path-and-its-orientation)
-excludes \(X_0\le1/24\), improved to \(1/19,1/15,1/14,1/13\)
-when \(p\le7/10,7/20,1/4,3/20\), respectively.
+excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
+when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
 In the four \(P=1\) rows, put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
@@ -239,6 +239,11 @@ Exclude also the three regions
  (X\le1/40,\ S_{\rm sh}\le1/2).
 \]
 
+In the same four rows exclude any profile with a shared unit
+gap whose other shared rows have combined curvature below
+\(\tau_*\) in the [integer-twist theorem](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md).
+This absolute positive tolerance is computable but unevaluated.
+
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
 \(N\ge J\), and the both-private, weighted curvature, fully shared
 and private-degree theorems below cover all other profiles between them.
@@ -248,13 +253,15 @@ profiles are still unbounded.
 
 ### The fully shared branch
 
-At \(S_{\rm sh}\le1/25\) the [reciprocal series comparison](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md)
+At \(S_{\rm sh}\le1/20\) the [reciprocal series comparison](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md)
 gives disjoint arguments in every degree, with angular gaps
-greater than \(\sqrt{S_{\rm sh}}/(7n(n+1))\) for \(n\ge14\).
+greater than \(\sqrt{S_{\rm sh}}/(4n(n+1))\) for \(n\ge14\).
 It uses [motion from Hermite roots](MULTIVARIATE_SHARED_HERMITE_MOTION.md)
 with a stronger starting gap. Dividing the functional recurrence
 by a series from the exact factorial ratios leaves only a quadratic
-remainder to control in the higher shifts.
+remainder to control in the higher shifts. Combining two successive
+steps before taking absolute values sharpens the estimates on
+the first sixteen terms of the velocity sum.
 
 The [two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) give the
 four fully shared thresholds. The signed falling numerator can
@@ -332,6 +339,17 @@ gives the three additional exclusions in the table discussion.
 It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
 by keeping the first tail probability separate from the decay
 of later probabilities.
+
+The [moving reciprocal](MULTIVARIATE_PRIVATE_ONE_MOVING_RECIPROCAL.md)
+factors the finite recurrence at its inverse branch and gives
+a uniform bound after one difference through endpoint mean one.
+The two-order estimate (11) controls the change of operator on
+a common input. The change of the solution and its terminal
+value still requires a bound. Independently, the
+[shared unit-gap result](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md)
+excludes all integer twists and hence arbitrary sufficiently
+weak tails around both orientations of the shared row, including
+the critical \((2,1)\) with private row \((1,0)\).
 The fully shared and one-private-unit parts of the table remain
 open in general.
 

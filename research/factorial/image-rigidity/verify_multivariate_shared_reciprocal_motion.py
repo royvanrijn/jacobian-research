@@ -9,13 +9,22 @@ from verify_multivariate_shared_hermite_motion import require
 
 
 def gap():
-    # The first eleven pivots of the Hermite matrix comparison at N=15.
-    x = Fraction(8, 5)
-    v = x
-    for i in range(2, 12):
-        v = x - (1 - Fraction(i, 30)) ** 2 / v
-        require(v > 0)
-    require(v > 1)
+    # Upper bounds on the initial heights from the Hermite matrix.
+    # A positive pivot sequence tests the exact tridiagonal matrix.
+    for m in range(14, 101):
+        x = Fraction(181, 100) if m <= 35 else Fraction(19, 10)
+        v = x
+        for i in range(1, m):
+            v = x - Fraction(i, m) / v
+            require(v > 0)
+    # Affine majorant of the reversed critical-point matrix.
+    for N, b, k in [(15, 6, 11), (36, 8, 32), (101, 11, 32)]:
+        x = 2 - Fraction(b, N)
+        v = x
+        for i in range(2, k + 1):
+            v = x - (1 - Fraction(i, 2 * N)) ** 2 / v
+            require(v > 0)
+        require(v > 1 and 3 * (k + 1) >= 4 * b)
     require(2 * 49 * 14 * 100 + 49**2 < 14 * 100**2)
     require(
         2 + Fraction(4, 5) * 14 / 15 + Fraction(49 * 12, 200 * 14 + 49)
@@ -115,13 +124,16 @@ def remainder(t, v, low, high):
     )
 
 
-def bounds(l, eta, R, low, high):
+def bounds(l, eta, R, low, high, n0, height):
     # g is the upper bound on 1-gamma, gg that on gamma.
-    H = arb(1) / 14
+    H = arb(1) / n0
     a, ap = arb(low) / 100, arb(high) / 100
-    z = 2 + eta
+    z = height + eta
     require(l * z < 1)
-    f = (l * eta / 2).exp() / (l * z / 2).cos()
+    y = l * z / 2
+    em = (l * eta / 2).exp()
+    d0 = (2 * a - 1).max(0)
+    f = em / (1 - (1 - d0**2) * y.sin() ** 2).sqrt()
     b = z * f * (l * eta / 2).cosh()
     bz = f * f
     dd = ap if high <= 50 else ap * ap + (1 - ap) ** 2
@@ -222,7 +234,11 @@ def bounds(l, eta, R, low, high):
     )
     F = f / 2 + extra.b + ph / l
     xmax = ap.max(ap.min(arb(1) / 2) / (1 - l * l * (1 + H) / 2) ** 3)
-    # The last term covers the whole tail by a geometric comparison.
+    # Refine the first sixteen triples by forward propagation.
+    # Substituting twice retains cancellation in A_i+D_i D_(i-1).
+    # At index 32 the geometric comparison covers the full tail.
+    history = [Y(arb(0)), Y(arb(1))]
+    real = eta + l * (dd * b * z / 2 + l * b**2 * z / 12)
     for j in range(1, 33):
         dc = l**j * (j + 2) * xmax**j
         co = dc * H if j <= 3 else 2 * l ** (j - 2) * xmax ** (j - 1) / (j + 1)
@@ -231,13 +247,33 @@ def bounds(l, eta, R, low, high):
             require(ratio < 1)
             dc /= 1 - ratio
             co /= 1 - ratio
-        v += co * R**j
-        L += co * cz * j * R ** (j - 1)
-        F += co * (ch * j * j + cc * j) * R ** (j - 1) + dc * R**j
+        power = R ** (j - 1)
+        u0 = Y(power * R, cz * j * power, (ch * j * j + cc * j) * power)
+        if j < 17:
+            i = j - 1
+            prev = history[-1]
+            prev2 = history[-2]
+            dj = Y(d, bz, l * (i + (i + 1) * f * g))
+            aj = Y(f, l * gg * bz, i * A)
+            err = Y(*P(i))
+            alt = aj * prev2 + dj * prev + err
+            if j >= 2:
+                base = arb(0).max(1 - i * H) - l * l
+                pair = ((b * b - base) ** 2 + 4 * (1 + l * l) * real**2).sqrt() + l * (
+                    2 + gg
+                ) * b
+                alt.x = alt.x.min(
+                    pair * prev2.x + d * f * history[-3].x + err.x + d * P(i - 1)[0]
+                )
+            u0 = Y(u0.x.min(alt.x), u0.d.min(alt.d), u0.b.min(alt.b))
+            history.append(u0)
+        v += co * u0.x
+        L += co * u0.d
+        F += co * u0.b + dc * u0.x
     return v, L, F
 
 
-def trace(low, high, end):
+def trace(low, high, end, n0, height, initial_gap):
     steps = 256
     width = end / steps
     eta = L = M = arb(0)
@@ -246,21 +282,22 @@ def trace(low, high, end):
         l = width * i
         for extra in (25, 50, 100, 200, 400, 800):
             slack = arb(extra) / 10000
-            while radius <= 425:
-                costs = bounds(l, eta + slack, arb(radius) / 100, low, high)
+            while radius <= 550:
+                costs = bounds(l, eta + slack, arb(radius) / 100, low, high, n0, height)
                 if costs is not None:
                     break
                 radius += 1
-            require(radius <= 425)
+            require(radius <= 550)
             v, lp, fp = costs
             if width * v < slack:
                 break
-        require(width * v < slack and l * (2 + eta + slack) < 1)
+        require(width * v < slack and l * (height + eta + slack) < 1)
         eta += width * v
         L += width * lp
         M += width * fp * L.exp()
-    require(L < 1 and arb("2.9") * L.cos() - M > L.exp() / 7)
+    require(L < 1 and initial_gap * L.cos() - M > L.exp() / 4)
     print(
+        n0,
         low,
         high,
         "radius",
@@ -275,18 +312,25 @@ def verify(extra):
     gap()
     smoke()
     families = [
-        (13, ".2774", [0, 10, 15]),
-        (14, ".2673", [15, 20, 25]),
-        (15, ".2582", [25, 30, 35]),
-        (19, ".2295", [35, 50, 55, 60, 65, 70]),
-        (24, ".2042", [70, 85, 90, 95, 98, 99, 100]),
+        (13, ".2774", [0, 15, 25]),
+        (14, ".2673", [25, 35]),
+        (16, ".2501", [35, 50, 60]),
+        (17, ".2426", [60, 70, 75]),
+        (18, ".2358", [75, 80]),
+        (19, ".22942", [80, 85, 90, 93, 95, 97, 98, 99, 100]),
     ]
     total = 0
     for denom, end, cuts in families:
         require(denom * arb(end) ** 2 > 1)
         for low, high in zip(cuts, cuts[1:]):
-            trace(low, high, arb(end))
-            total += 256
+            for n0, height, initial_gap in [
+                (14, "1.81", "2.9"),
+                (35, "1.90", "4"),
+                (100, "2", "6"),
+            ]:
+                trace(low, high, arb(end), n0, arb(height), arb(initial_gap))
+                total += 256
+    require(total == 12288)
     print("All", total, "steps passed at", ctx.prec, "bits")
 
 
