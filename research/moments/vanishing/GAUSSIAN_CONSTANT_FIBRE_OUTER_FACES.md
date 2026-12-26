@@ -10,10 +10,10 @@ Here \(a\) is constant. A pure phase has \(E[P^m]=0\) for all
 positive \(m\). It is safe if all fixed polynomial markers \(Q\)
 satisfy \(E[QP^m]=0\) eventually. This is the family \(H(2,1)\).
 
-The main bound is [safety through degree eleven](#safety-through-degree-eleven).
-In degree twelve only [the four-root column](#the-four-root-column)
-remains. We first give the outer face reduction used to reach
-both conclusions.
+The main bound is [safety through degree twelve](#safety-through-degree-twelve).
+In higher degrees the constant-coordinate face has
+[only nonnegative charges](#the-outer-face-in-higher-degree)
+in its chosen orientation. We first give the outer face reduction.
 
 **Theorem HF.** Every pure phase in this family of total degree
 at most nine is safe. Homogeneous phases are covered in every
@@ -624,22 +624,50 @@ is a subfamily of the second row. The degree-eleven bound HI and
 the equivalences in HN give the assertion, with scalar extension
 as at the start. No existence of a pure phase of form (10) is asserted.
 
+## Safety through degree twelve
+
+**Theorem HP.** In characteristic zero every pure phase of
+\(H(2,1)\) of total degree at most twelve is safe. In particular
+all base-marker periods are polynomial in the same range.
+A pure unsafe phase requires degree at least thirteen.
+
+Indeed [the two-pole theorem TP](GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md)
+rules out even eventual vanishing of the even moments for the first
+three rows of HD. In each of them
+\(\operatorname{ord}_0 C<j<\deg C\), including (10).
+The same observation applies to the aligned columns in HO and HT.
+By HN the last two rows are already excluded. Now apply HI
+and HD, and the base-marker equivalence above. This proof can
+use TP in place of the collision exclusions AC and AT throughout
+the lower degree reductions. The separate algebraic statements
+about collisions are unnecessary for HP.
+
+## The outer face in higher degree
+
+**Corollary HX.** In any degree \(d\), a failure with \(\lambda=1\)
+in HO must have
+\[
+  \operatorname{ord}_0 C\ge j,\qquad
+  d\ge 2n+1+(\operatorname{ord}_0 C-j),\qquad n=2j+k\ge5 .
+\]
+Indeed HO gives a nonzero root of multiplicity at least \(n+1\),
+so \(\deg C>j\) and TP rules out \(\operatorname{ord}_0 C<j\).
+Now \(d\ge j+k+\deg C\) gives the bound.
+This restricts the highest face. Lower weights can still carry
+negative charges.
+
 ## Remaining question
 
-Can a phase of form (10) in \(H(2,1)\) of degree twelve satisfy
-all pure moment equations with a nonpolynomial base marker?
-The reduced logarithmic derivative \(xF'/F\) now has numerator
-of degree four. When the separating contacts have total
-ramification at most three,
-[AQ and AK](GAUSSIAN_THREE_ROOT_COLUMN.md#the-cancellation-equations)
-still apply, with algebraic coefficients for AK. Specialize in
-the full four-root family before choosing the contacts, since
-specialization may change the contour. Total ramification four
-needs a separate argument. The unrestricted problem remains open.
-For higher degrees enumerate slopes from pairs of different charges
-and apply (2) to the actual coefficients.
+Can a nonhomogeneous phase of degree at least thirteen satisfy
+purity with a nonpolynomial base marker? For a given phase, enumerate
+the slopes from pairs of different charges and apply (2) to the
+actual coefficients. At \(\lambda=1\) use HX and test the lowest
+nonzero angular correction, including the displacement of the
+radial critical point as in AZ. At \(\lambda>1\) the shrinking
+coordinate can put several different powers of \(Z,Y\) on the
+same face, so TP does not directly cover those faces.
 
-These deductions use the indicated internal proofs, in particular
-VD, IC and WF. Independent review of the extension to boundary
-poles, the moving-center estimates, the angular arguments and the
-collision calculations is pending.
+These deductions use internal arguments, in particular VD, IC,
+WF and TP. Independent review of the extension to boundary poles,
+the moving-center estimates, the angular arguments, the collision
+calculations and the two-variable transform is pending.

@@ -7,7 +7,7 @@
       "id": "moments",
       "title": "Moments and vanishing",
       "summary": "Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have native integer, radial-primitive absolute scalar-nonpower witnesses in balanced degree4 and EVERY degree>=6, with the SAME fixed original markerZ surviving EVERY positive order. Every pure radially primitive balanced quintic is safe. Allowing radial factors gives degree-five counterexamples by padding an unsafe quartic. Three or more pairs have witnesses in EVERY balanced degree>=2 with one fixed marker at every order. All polynomial automorphisms preserve the normalized rank-one trace for every n>=2. Further reductions classify noncentral constant affine cubic shapes, exclude unsafe degree5/7 in the entire invariant-zero mixed cubic branch, and prove actual prime-balanced Image counterexamples automatically absolute scalar-nonpower. A constant-invariant/fixed-shape bridge isolates the smooth elliptic j frontier without treating constant j as a constant K(x)-curve. Every hypothetical unsafe exact-height3 degree5/7 member has nonzero discriminant and nonconstant j. The full automorphism orbits of the three specified Hopf seeds now have exact degree spectra: f4 all even degrees>=4, f6 all multiples of3>=6, and f8 the stated odd-multiplier spectrum with first prime11. Every affine reductive homogeneous space now has a normalized trace preserved by all algebraic automorphisms over every characteristic-zero extension. The trace is independent of presentation, preserved by isomorphisms, and compatible with marked normalized algebra trace along arbitrary finite-etale maps within the class; geometric K-action forms need no K-point. Explicit standard rational-form product and quaternion pairs now fail Mathieu over every characteristic-zero field, and EVERY nondegenerate even-dimensional quadratic complement of dimension>=4 has the same fixed-marked all-order failure. Over every formally real field, the standard compact-form factors and scalar torus separately have Mathieu kernels while their product fails, proved by rational Gram/SOS and exact Laurent cancellation. Every isotropic nondegenerate quadratic complement of dimension>=3 over any characteristic-zero field now has explicit all-order fixed-marker Mathieu counterexamples, including an absolutely non-proper-power phase. The seed has exact mixed moments and sharp pure-power and monomial-marker thresholds. A direct uniform normalizer now supplies a regular absolutely unit-nonpower pure phase and ONE fixed marker surviving every positive order on EVERY nondegenerate quadratic complement of dimension>=3 over EVERY characteristic-zero field, with sharp pure-power and monomial-marker thresholds. The normalized Reynolds kernel on a nondegenerate positive-dimensional quadratic complement is now classified over EVERY characteristic-zero field: Mathieu iff dimension<=2 iff no absolute unit-nonpower pure phase with ONE all-orders surviving marker. Within this exact family the global property and strong-witness existence are invariant under every scalar extension. Polyhedral joint-density normalizers give one fixed unit at every order on compact rational torus-normalizer quotients. Radial-wall invariant tests construct rational all-order unit counterexamples from actual nonabelian zero-submersion data. An exact ternary unitary/orthogonal radius law yields rational sharp pure-power and scalar-marker profiles on all specified data and full normalizer quotients. Positive polyhedral strata and actual invariant tests give fixed all-order Laurent units; a principal Weyl-face construction realizes this over every characteristic-zero extension for actual compact rational quotients with nonideal stabilizer Lie algebra. Algebraic reconstruction of actual principal-face densities and conditional finite amplifier certification are recorded with exact-data and full-component symmetry gates. A fixeddegree4 SO3-radius circuit gives explicit unitary-block product counterexamples in every n>=3 and sharp scalar-monomial marker profiles for every sufficient pure family a>=2n-3. The unitary SO3-block family now has a complete eventual scalar Laurent marker classification: the safe space is exactly tK[t^-1]. A terminating exact presentation-to-witness algorithm is proved for promised compact rational nonideal homogeneous inputs. A self-contained Gaussian method obstruction proves eventual positivity for every nonzero real polynomial radial amplifier in the displayed Laurent normalizer. For every characteristic-zero field and positive Laurent rank, the Gaussian_n times Laurent constant-term kernel is Mathieu exactly when n<=2; n>=3 has a native rational quadratic all-order unit counterpair. Exact circular homogenization gives the stated fixed-degree structured Gaussian/nullcone classifications. Native affine Gaussian phases in every Gaussian dimension and Laurent rank have exact pure/eventual/all-marker-safe classification by omission of zero from conv(supp a union supp sum b_i^2), with fixed-power large-prime detections in the opposite case. At positive Laurent rank the universal bounded-Gaussian-degree pure-to-safe implication holds exactly when n<=2 or d<=1. Full-sphere leading binary-form packets and exact-half roots have elementary infinite-nonvanishing obstructions; specified quintic four-root and five-double-root configurations are also excluded using scoped ordinary-prime theorems and locally verified full-End cases. The all-degree sphere phase class P(y)+xS(t) has exact pure/eventual/fullambient-marker classification by P(0)=0 and(P=0 or S=0),with uniform safe cutoff m>deg(marker). Every degree<=6 sphere phase of angular support[-1,1] has exact pure/eventual/full-sphere-marker classification: one-sided with zero height core or isotropic linear; safe members obey m>deg(marker). Newtonfaces reduce genuineQnonzero strippedquintics to exact18/15-dimensional residuals;evenmixedpurequintics requirext4andatleasttwo specifiednegativeleaders. Prime-face residue identities give individualeventualparameterdependence and properPURE/fixedtail parameterimages; explicitresidual andEVENquinticapplications leave finiteorproperalgebraictargets. Local End-case analysis reduces the specified cyclotomic E7/E9 sixfold signature to the absolutely simple full-EndE frontier; any field defining that action containsE. Known ordinary cases and the optional prime-face reverse refinement are tracked separately. Existing computable sphere prefixes and prime-face rigidity combine into algorithms for necessary parameter polynomials and exact finite geometric PURE parameter sets in the specified one-parameter charts. Balanced Prym ordinarity excludes the entire even D=0,BCnonzero quintic chart over every characteristic-zero field; with the old Newton boundary, a genuine mixed even eventual quintic must have nonzero y^5 coefficient. An exact rational chart certificate excludes finite native moment vanishing through14 in the normalized odd-angular D0 quintic slice. Repeated-cubic full-BD even quintic faces are non-eventually-pure; the distinct-root E5-sixfold residual reduces to absolutely simple full EndE5. The eight-coefficient odd-angular quintic family with BC nonzero has an exact sharp native moment14 obstruction, with a separate smooth Q101/number-field prefix13 witness. The seven-term C0 odd-angular quintic family with BD nonzero has an exact sharp native moment12 obstruction, with separate smooth Q103 and number-field prefix11 witnesses. In the exact eight-dimensional even-t/odd-angular stripped quintic subspace, PURE phases are exactly angular one-sided; all such phases are safe against every full quadric-algebra marker.",
-      "status": "Balanced Gaussian three-cell optimality and uniqueness hold internally for 0<rho<=1867/2000 and 1-1.25*10^(-27)<=rho<1. Unrestricted intermediate rates remain open. Scoped GVC/GMC dimension results,the Gaussian dimension-degree boundary and complete bihomogeneous two-pair cubic Image coverage are established in retained internal written proofs. Safety-to-purity and the unrestricted two-base implication remain open. HF and HI give two-base purity-to-safety through degree eleven and for homogeneous phases of every degree. HR reduces degree twelve to a sixth power with three other distinct simple roots on one outer face. The four-root case is open. Publication and independent verification are separate. Two-pair cubic positivity and the sharp bihomogeneous balanced degree-four Image boundary are established internally. The retained proofs establish the complete two-pair balanced failure spectra. With radial factors allowed, failures occur exactly in degrees at least four. Radially primitive failures occur exactly in degree four and every degree at least six, with an absolute nonpower integer witness and the same fixed marker Z at every positive order. All pure radially primitive balanced quintics are safe against every fixed polynomial marker. Pure primitive quintics have bounded ground-field normal forms, exact triangular orbit equivalence and sharp cutoff m>5 deg_z Q for original markers. The universal geometric ternary-cubic purity prefix is at least16 by invariant orbit separation and local height; the exceptional moment scheme is nonreduced. Higher Gaussian-preserving shears give arbitrary first M_d moments with explicit quadratic M_d, separately for Gaussian and sphere functionals. All polynomial Hopf-quadric automorphisms preserve the moment functional; exact special-shear orbit degrees and original primitive power descent concern the stated shear families. The rank-one trace result now holds for every pair dimensionn>=2. For EVERY n>=3 and balancedD>=2 an explicit primitive absolutely nonproper-power original Image family has the SAME marker at EVERY positive order, proved by a direct replica route independent of all-Aut. In two pairs the explicit mixed-cubic family supplies every multiple-of-three degreeD>=6 with fixedZ at EVERY order. These statements make no n1 or degree1 assertion. Constant-affine-shape classification now allows every constant lambda except the selected-endpoint midpoint1/2 and gives exact safety/degree spectra without all scalar moments nonzero. Every invariant-zero mixed cubic of least degree5 or7 is safe, with a complete central-unit classification through7 and an independent exact-height3 absolute nonpower reduction. Actual prime-balanced Image counterexamples, if given, are automatically absolute scalar-nonproper-powers. Constant projective cubic invariants have a normalized fixed affine shape on the unit-center chart; constant j has its precise projective invariant converse on the smooth locus, and pure constant-invariant cubics of least degree five or seven are safe. Exact all-Aut orbit degrees of the specified f4,f6,f8 seeds are proved over every characteristic-zero field and extension using the actual quadratic BBP generation theorem plus separate height and explicit-realization arguments. This excludes degrees5 and7 only in those three orbits. The complete volume argument and intrinsic determinant-cover proof establish unrestricted all-automorphism trace invariance for affine quotients of connected reductive groups, including disconnected stabilizers and nonconstant units. Exact marked finite-etale trace and presentation independence transport purity/safety in both directions with one fixed marker. These trace statements create no unsafe phase or Image witness. A complete written proof supplies actual all-order fixed-marker counterexamples on standard Q-form products over all characteristic-zero fields and on every nondegenerate even quadratic complement. Formal-real Gram positivity proves genuine product instability without ordering/whole-field embeddings. Actual double covers preserve/refelect purity,safety,unsafety for GIVEN phases with one fixed normalized-trace marker; separate direct and quadratic-pullback routes are acyclic. A direct hyperbolic SO Lie recurrence and endpoint jet prove every mixed moment for every isotropic nondegenerate q in dimension>=3. The least pure seed power is N-2, and p^(N-2)(1+p) is absolutely non-proper-power with one marker surviving every order. The direct isotropic seed proof uses same-field raw complete reducibility. The uniform normalizer also handles anisotropic odd forms. The uniform all-dimensional construction is proved directly on the complement by Lie trace recurrence and scalar weights, with no parity or finite-cover main premise. Independent low-dimensional torus/DvK descent and the uniform higher-dimensional witness yield both directions of the sharp dimension classification and its family-specific scalar-extension converse. Actual full-torus DH, finite algebraic walls and direct zero-fiber divisors discharge the conditional polyhedral criterion, including full centralizer normalizers of any center dimension. Exact CDKW regular-support law, full-H rational Chevalley lifting and actual identity evaluation discharge the conditional leading-density criterion; input has a finite rational iff test. Normalized classical HCIZ plus local two-interval Euler proof gives fixed t² marked everyorder, independent of CDKW/Chevalley/general radial criterion; full HZ normalizer descent and direct identity divisors are explicit. The nonideal compact-Q product theorem and its conditional stratified circuit are proved by complete written arguments; finite/ideal-H cases are not classified. The constructivity refinement is a complete written conditional theorem with no new checker. CompleteconfluentHCIZ/Schur/nativeQmoments pluspositiveinnerdensity/hypergeometriclocalendpoint proof givesSAMEunit t^2everyorder; actualspecifiedq/E/fullnormalizerquotients explicit. DirectGaussianendpoint anduniformbinomialasymptotics separatehighestscalarLaurentexponents; allothersnonzeroatEVERYsufficientlylargeorder forseed/modifiedfamilies, overeverychar0extension. The effective refinement computes its finite algebraic cells and native moment oracle; it is a written algorithm-existence theorem, not implemented software. FiniteHermiteJacobi/chord andMehlerbounds giveastrictuniformexponentialgap; seedandmodifiedpowerfamiliescannotbepure. Rationalnativeeventualnonzero persistsunderallchar0scalar extensions. Sharp Gaussian--Laurent dimension boundary and structured fixed-circle-degree corollaries are complete written classical-image proofs. Complete written affine mean--variance and sharp Gaussian dimension/degree corollaries with explicit marker transfer. For W(h+cY)+aY²+uY+k with constant a and nonconstant c, purity is equivalent to safety in every degree. It requires a=u(0)=k(0)=0 and divisibility of h,c by Z². With any additional ell(Z)W² and arbitrary c, the five-case finite-image table is equivalent to the scalar polynomial times exponential condition. Purity and safety are equivalent throughout this constant-a architecture. For algebraic Laurent polynomials in one variable, linear relations over the algebraic numbers between their exponential averages are precisely the simultaneous relations on every power, including power zero. For every invariant polynomial P(ZW,Y) with an arbitrary strictly one-sided remainder, scalar polynomial times exponential and full finite generation both require exactly P=c+bY. Purity and safety are each equivalent to zero core. The minimum ternary Gaussian failure in a circular frame has five terms in arbitrary degree. FT excludes all smaller supports using the joint volume obstruction JV and the block equations. Independent review is pending.",
+      "status": "Balanced Gaussian three-cell optimality and uniqueness hold internally for 0<rho<=1867/2000 and 1-1.25*10^(-27)<=rho<1. Unrestricted intermediate rates remain open. Scoped GVC/GMC dimension results,the Gaussian dimension-degree boundary and complete bihomogeneous two-pair cubic Image coverage are established in retained internal written proofs. Safety-to-purity and the unrestricted two-base implication remain open. HF and HP give two-base purity-to-safety through degree twelve and for homogeneous phases of every degree. TP excludes two-pole highest columns of arbitrary degree in weights (0,2,1) with real-variable exponent zero or one. Publication and independent verification are separate. Two-pair cubic positivity and the sharp bihomogeneous balanced degree-four Image boundary are established internally. The retained proofs establish the complete two-pair balanced failure spectra. With radial factors allowed, failures occur exactly in degrees at least four. Radially primitive failures occur exactly in degree four and every degree at least six, with an absolute nonpower integer witness and the same fixed marker Z at every positive order. All pure radially primitive balanced quintics are safe against every fixed polynomial marker. Pure primitive quintics have bounded ground-field normal forms, exact triangular orbit equivalence and sharp cutoff m>5 deg_z Q for original markers. The universal geometric ternary-cubic purity prefix is at least16 by invariant orbit separation and local height; the exceptional moment scheme is nonreduced. Higher Gaussian-preserving shears give arbitrary first M_d moments with explicit quadratic M_d, separately for Gaussian and sphere functionals. All polynomial Hopf-quadric automorphisms preserve the moment functional; exact special-shear orbit degrees and original primitive power descent concern the stated shear families. The rank-one trace result now holds for every pair dimensionn>=2. For EVERY n>=3 and balancedD>=2 an explicit primitive absolutely nonproper-power original Image family has the SAME marker at EVERY positive order, proved by a direct replica route independent of all-Aut. In two pairs the explicit mixed-cubic family supplies every multiple-of-three degreeD>=6 with fixedZ at EVERY order. These statements make no n1 or degree1 assertion. Constant-affine-shape classification now allows every constant lambda except the selected-endpoint midpoint1/2 and gives exact safety/degree spectra without all scalar moments nonzero. Every invariant-zero mixed cubic of least degree5 or7 is safe, with a complete central-unit classification through7 and an independent exact-height3 absolute nonpower reduction. Actual prime-balanced Image counterexamples, if given, are automatically absolute scalar-nonproper-powers. Constant projective cubic invariants have a normalized fixed affine shape on the unit-center chart; constant j has its precise projective invariant converse on the smooth locus, and pure constant-invariant cubics of least degree five or seven are safe. Exact all-Aut orbit degrees of the specified f4,f6,f8 seeds are proved over every characteristic-zero field and extension using the actual quadratic BBP generation theorem plus separate height and explicit-realization arguments. This excludes degrees5 and7 only in those three orbits. The complete volume argument and intrinsic determinant-cover proof establish unrestricted all-automorphism trace invariance for affine quotients of connected reductive groups, including disconnected stabilizers and nonconstant units. Exact marked finite-etale trace and presentation independence transport purity/safety in both directions with one fixed marker. These trace statements create no unsafe phase or Image witness. A complete written proof supplies actual all-order fixed-marker counterexamples on standard Q-form products over all characteristic-zero fields and on every nondegenerate even quadratic complement. Formal-real Gram positivity proves genuine product instability without ordering/whole-field embeddings. Actual double covers preserve/refelect purity,safety,unsafety for GIVEN phases with one fixed normalized-trace marker; separate direct and quadratic-pullback routes are acyclic. A direct hyperbolic SO Lie recurrence and endpoint jet prove every mixed moment for every isotropic nondegenerate q in dimension>=3. The least pure seed power is N-2, and p^(N-2)(1+p) is absolutely non-proper-power with one marker surviving every order. The direct isotropic seed proof uses same-field raw complete reducibility. The uniform normalizer also handles anisotropic odd forms. The uniform all-dimensional construction is proved directly on the complement by Lie trace recurrence and scalar weights, with no parity or finite-cover main premise. Independent low-dimensional torus/DvK descent and the uniform higher-dimensional witness yield both directions of the sharp dimension classification and its family-specific scalar-extension converse. Actual full-torus DH, finite algebraic walls and direct zero-fiber divisors discharge the conditional polyhedral criterion, including full centralizer normalizers of any center dimension. Exact CDKW regular-support law, full-H rational Chevalley lifting and actual identity evaluation discharge the conditional leading-density criterion; input has a finite rational iff test. Normalized classical HCIZ plus local two-interval Euler proof gives fixed t² marked everyorder, independent of CDKW/Chevalley/general radial criterion; full HZ normalizer descent and direct identity divisors are explicit. The nonideal compact-Q product theorem and its conditional stratified circuit are proved by complete written arguments; finite/ideal-H cases are not classified. The constructivity refinement is a complete written conditional theorem with no new checker. CompleteconfluentHCIZ/Schur/nativeQmoments pluspositiveinnerdensity/hypergeometriclocalendpoint proof givesSAMEunit t^2everyorder; actualspecifiedq/E/fullnormalizerquotients explicit. DirectGaussianendpoint anduniformbinomialasymptotics separatehighestscalarLaurentexponents; allothersnonzeroatEVERYsufficientlylargeorder forseed/modifiedfamilies, overeverychar0extension. The effective refinement computes its finite algebraic cells and native moment oracle; it is a written algorithm-existence theorem, not implemented software. FiniteHermiteJacobi/chord andMehlerbounds giveastrictuniformexponentialgap; seedandmodifiedpowerfamiliescannotbepure. Rationalnativeeventualnonzero persistsunderallchar0scalar extensions. Sharp Gaussian--Laurent dimension boundary and structured fixed-circle-degree corollaries are complete written classical-image proofs. Complete written affine mean--variance and sharp Gaussian dimension/degree corollaries with explicit marker transfer. For W(h+cY)+aY²+uY+k with constant a and nonconstant c, purity is equivalent to safety in every degree. It requires a=u(0)=k(0)=0 and divisibility of h,c by Z². With any additional ell(Z)W² and arbitrary c, the five-case finite-image table is equivalent to the scalar polynomial times exponential condition. Purity and safety are equivalent throughout this constant-a architecture. For algebraic Laurent polynomials in one variable, linear relations over the algebraic numbers between their exponential averages are precisely the simultaneous relations on every power, including power zero. For every invariant polynomial P(ZW,Y) with an arbitrary strictly one-sided remainder, scalar polynomial times exponential and full finite generation both require exactly P=c+bY. Purity and safety are each equivalent to zero core. The minimum ternary Gaussian failure in a circular frame has five terms in arbitrary degree. FT excludes all smaller supports using the joint volume obstruction JV and the block equations. Independent review is pending.",
       "readme": "moments/README.md",
       "results": [
         {
@@ -50712,7 +50712,7 @@
           "sources": [
             {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Theorem HF, The outer face and the degree bound"
             }
           ],
@@ -50746,7 +50746,7 @@
           "sources": [
             {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HT, (8) and the shrinking-coordinate correction"
             }
           ],
@@ -50821,7 +50821,7 @@
           "sources": [
             {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HE, (9), the order-one center and the lowest angular charge"
             }
           ],
@@ -50871,7 +50871,7 @@
           "sources": [
             {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HD, shrinking coordinate, degree count and table of five forms"
             }
           ],
@@ -50955,7 +50955,7 @@
         },
         {
           "id": "GAUSSIAN-H21-DEGREE-TWELVE-TWO-POLE-REDUCTION",
-          "title": "In degree twelve only the three two-pole forms remain for constant-fibre Gaussian safety",
+          "title": "The last two degree-twelve forms of HD cannot support failure",
           "scope": "Every pure unsafe H(2,1) phase of degree twelve over a characteristic-zero field requires, up to exchange over C, one of the first three rows of HD. Both charge signs must occur on the highest face. The three remaining forms are necessary only.",
           "proof_type": "written proof",
           "evidence": [],
@@ -50971,7 +50971,7 @@
           "sources": [
             {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HN, the last two rows of HD"
             }
           ],
@@ -51005,7 +51005,7 @@
         },
         {
           "id": "GAUSSIAN-H21-DEGREE-TWELVE-FOUR-ROOT-REDUCTION",
-          "title": "Only the four-root column can support a degree-twelve failure",
+          "title": "Reduction of degree twelve to the four-root column",
           "scope": "Any pure unsafe H(2,1) phase of degree twelve in characteristic zero requires, up to exchange over C, entire top gamma Z^2 Y(W-c)^6(W-b1)(W-b2)(W-b3) in weights (0,2,1), gamma nonzero with all four roots nonzero and distinct. This is a necessary condition.",
           "proof_type": "written proof",
           "evidence": [],
@@ -51021,8 +51021,58 @@
           "sources": [
             {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HR, reduction to (10)"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM",
+          "title": "Every two-pole highest column has infinitely many nonzero even Gaussian moments",
+          "scope": "In characteristic zero, for entire highest part Z^j Y^k C(W) in weights (0,2,1) with j>=1, k=0 or 1 and ord_0 C<j<deg C, infinitely many even moments are nonzero. Lower weights are arbitrary. For algebraic coefficients in C, the normalized limsup in (1) is positive and finite.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In characteristic zero, for entire highest part Z^j Y^k C(W) in weights (0,2,1) with j>=1, k=0 or 1 and ord_0 C<j<deg C, infinitely many even moments are nonzero. Lower weights are arbitrary. For algebraic coefficients in C, the normalized limsup in (1) is positive and finite.",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+              "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+              "locator": "Theorem TP, (8)–(10), Pullback at a critical value and Conclusion and scope"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "GAUSSIAN-H21-CONSTANT-FACE-NONNEGATIVE-CHARGES",
+          "title": "Only nonnegative charges can occur on the constant-coordinate face of a failure",
+          "scope": "In any pure unsafe H(2,1) phase with lambda=1 in HO and total degree d, the highest coefficient C has order at zero at least j, and d>=2n+1+(ord_0 C-j) for n=2j+k>=5. In this orientation lower weights may still carry negative charges.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In any pure unsafe H(2,1) phase with lambda=1 in HO and total degree d, the highest coefficient C has order at zero at least j, and d>=2n+1+(ord_0 C-j) for n=2j+k>=5. In this orientation lower weights may still carry negative charges.",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+              "locator": "Corollary HX, order at zero and the ordinary degree inequality"
             }
           ],
           "checker": null,
@@ -51037,7 +51087,7 @@
           "node": "MOMENTS-SAFETY-PURITY"
         },
         {
-          "question": "Does purity imply safety for every constant-quadratic Gaussian fibre over two ordinary bases in characteristic zero? HF and HI settle total degree through eleven and homogeneous phases in every degree.",
+          "question": "Does purity imply safety for every constant-quadratic Gaussian fibre over two ordinary bases in characteristic zero? HF and HP settle total degree through twelve and homogeneous phases in every degree.",
           "source": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
           "kind": "mathematical",
           "node": "MOMENTS-TWO-BASE-SAFETY"
@@ -51142,7 +51192,7 @@
       "scope_notes": [
         "The universal GVC/GMC dimension classifications and Gaussian dimension-degree boundary are claimed closed in their exact domains. Higher-dimensional GMC is refuted by witnesses; general Gaussian extensions is not an unrestricted open GMC claim.",
         "Safety-to-purity is the converse implication to GMC. Its equivalence with original-vacuum primitivity has both directional proofs in a declared equivalence component; a proof seed or explicit hypothetical premise is required.",
-        "The two-base marker gate, ordinary safety and circular H(2,1) assertions are equivalent. HF and HI exclude all failures through degree eleven and all homogeneous failures. AC excludes two-pole columns with at most two distinct nonzero roots. AT covers (9) and the remaining three-root columns of degree twelve. By HN and HR only the four-root part of the second row of HD remains. AZ covers the stationary lowest charge zero of order two and AP covers lowest charge one in the stated weight-five family without ZY^2.",
+        "The two-base marker gate, ordinary safety and circular H(2,1) assertions are equivalent. HF and HP exclude all failures through degree twelve and all homogeneous failures. TP covers the first three rows of HD and leaves only nonnegative charges on any constant-coordinate face in the chosen orientation by HX. AZ covers the stationary lowest charge zero of order two and AP covers lowest charge one in the stated weight-five family without ZY^2.",
         "The full sixteen-parameter two-pair cubic Image stratum is positive with sharp mixed cutoff m>3 deg_z Q. Constant-profile extraction uses a proper holomorphic-volume V-filtration argument and explicit boundary resolutions; the exact eleven-parameter certificate finishes all exceptional cases. The least failing bihomogeneous balanced degree is four. Independent review remains pending.",
         "The retained two-pair Image cubic proof covers exact bihomogeneous bidegree (3,3), with sharp mixed cutoff and minimum failing balanced degree four. Independent review and formal coverage are separate obligations.",
         "The pointwise safety decision has an exact-source Hom route and checked original integration-by-parts and Wick-jet certificates. The latter certify the actual decision without a completeness assumption for the relation matrix.",
@@ -167874,8 +167924,8 @@
           },
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "The base-marker question is the same problem, HF, HI, HD, HN and HR"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "The base-marker question is the same problem, HF, HO, HP and HX"
           }
         ],
         "dependency_coverage": "partial",
@@ -167884,15 +167934,15 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "origin": "internal",
-        "scope_note": "The three formulations are equivalent over characteristic-zero fields. WF requires both wide orientations and FT requires at least five terms. By HO, HF and HI only nonhomogeneous degree at least twelve with the repeated root on a face of slope at least one, up to reflection, remains.",
-        "next_action": "In degree twelve only the four-root column (10) remains by HR. At higher degrees use (2) at the finitely many outer slopes and the angular tests under their respective hypotheses."
+        "scope_note": "The three formulations are equivalent over characteristic-zero fields. WF requires both wide orientations and FT requires at least five terms. By HO, HF, HP and HX any failure is nonhomogeneous of degree at least thirteen, and in the constant-coordinate case its highest face has only nonnegative charges in the chosen orientation.",
+        "next_action": "Use the repeated-root restrictions (2) at the finitely many outer slopes. At slope one use HX and test radial displacement and the first lower angular correction. For a shrinking coordinate several pairs of exponents can tie."
       },
       {
         "id": "MOMENTS-TWO-BASE-SAFETY",
         "title": "Constant fibre two-base purity-to-safety",
         "kind": "goal",
         "status": "open",
-        "scope": "Does purity imply safety for every constant-quadratic Gaussian fibre over two ordinary bases in characteristic zero? HF and HI settle total degree through eleven and homogeneous phases in every degree.",
+        "scope": "Does purity imply safety for every constant-quadratic Gaussian fibre over two ordinary bases in characteristic zero? HF and HP settle total degree through twelve and homogeneous phases in every degree.",
         "sources": [
           {
             "path": "../unpublished/gaussian-constant-fibre-base-marker-certificates/main.tex",
@@ -167901,8 +167951,8 @@
           },
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "The base-marker question is the same problem, HF, HI, HD, HN and HR"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "The base-marker question is the same problem, HF, HO, HP and HX"
           }
         ],
         "dependency_coverage": "partial",
@@ -167911,8 +167961,8 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_goal",
         "origin": "internal",
-        "scope_note": "The three formulations are equivalent over characteristic-zero fields. WF requires both wide orientations and FT requires at least five terms. By HO, HF and HI only nonhomogeneous degree at least twelve with the repeated root on a face of slope at least one, up to reflection, remains.",
-        "next_action": "In degree twelve only the four-root column (10) remains by HR. At higher degrees use (2) at the finitely many outer slopes and the angular tests under their respective hypotheses."
+        "scope_note": "The three formulations are equivalent over characteristic-zero fields. WF requires both wide orientations and FT requires at least five terms. By HO, HF, HP and HX any failure is nonhomogeneous of degree at least thirteen, and in the constant-coordinate case its highest face has only nonnegative charges in the chosen orientation.",
+        "next_action": "Use the repeated-root restrictions (2) at the finitely many outer slopes. At slope one use HX and test radial displacement and the first lower angular correction. For a shrinking coordinate several pairs of exponents can tie."
       },
       {
         "id": "FACTORIAL-FC2",
@@ -183588,7 +183638,7 @@
         "id": "GAP-H21-SPATIALLY-VARYING-DETERMINANT",
         "kind": "gap",
         "title": "Variable determinant elimination",
-        "scope": "For every pure H(2,1) phase aY^2+B(W,Z)Y+g(W,Z) over a characteristic-zero field with constant a, prove safety or exhibit a failure. The equivalent ordinary two-base problem is settled through degree eleven and for homogeneous phases.",
+        "scope": "For every pure H(2,1) phase aY^2+B(W,Z)Y+g(W,Z) over a characteristic-zero field with constant a, prove safety or exhibit a failure. The equivalent ordinary two-base problem is settled through degree twelve and for homogeneous phases.",
         "status": "open",
         "sources": [
           {
@@ -183613,16 +183663,16 @@
           },
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "The base-marker question is the same problem, HF, HI, HD, HN and HR"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "The base-marker question is the same problem, HF, HO, HP and HX"
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
-        "scope_note": "The three formulations are equivalent over characteristic-zero fields. WF requires both wide orientations and FT requires at least five terms. By HO, HF and HI only nonhomogeneous degree at least twelve with the repeated root on a face of slope at least one, up to reflection, remains.",
-        "next_action": "In degree twelve only the four-root column (10) remains by HR. At higher degrees use (2) at the finitely many outer slopes and the angular tests under their respective hypotheses."
+        "scope_note": "The three formulations are equivalent over characteristic-zero fields. WF requires both wide orientations and FT requires at least five terms. By HO, HF, HP and HX any failure is nonhomogeneous of degree at least thirteen, and in the constant-coordinate case its highest face has only nonnegative charges in the chosen orientation.",
+        "next_action": "Use the repeated-root restrictions (2) at the finitely many outer slopes. At slope one use HX and test radial displacement and the first lower angular correction. For a shrinking coordinate several pairs of exponents can tie."
       },
       {
         "id": "SRC-GMC3-VERTICAL-DIVISOR-OBSTRUCTION",
@@ -183653,7 +183703,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Orders on the circular chart and Slopes strictly between zero and one"
           }
         ]
@@ -183670,7 +183720,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Orders on the circular chart and Slopes strictly between zero and one"
           }
         ]
@@ -183687,7 +183737,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Equal growth in the two base coordinates, (3)–(7)"
           }
         ]
@@ -183704,7 +183754,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Equal growth in the two base coordinates, (3)–(7)"
           }
         ]
@@ -183721,7 +183771,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "The constant-coordinate face and Corollary HT, the angular Hessian and specialization"
           },
           {
@@ -183743,7 +183793,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "The constant-coordinate face and Corollary HT, the angular Hessian and specialization"
           }
         ]
@@ -183760,7 +183810,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Proposition HO, Necessary outer face through The constant-coordinate face"
           }
         ]
@@ -183777,7 +183827,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Theorem HF, The outer face and the degree bound"
           }
         ]
@@ -183794,7 +183844,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Corollary HT, (8) and the shrinking-coordinate correction"
           }
         ]
@@ -183811,7 +183861,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Corollary HT and Theorem HU"
           }
         ],
@@ -183832,7 +183882,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Theorem HU, Corollary HT and Theorem HF"
           }
         ],
@@ -184016,7 +184066,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Corollary HE, (9), the order-one center and the lowest angular charge"
           }
         ]
@@ -184033,7 +184083,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Corollary HE and Theorem HI"
           }
         ],
@@ -184054,7 +184104,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Theorem HI, Corollary HE and Theorem HU"
           }
         ],
@@ -184063,7 +184113,8 @@
             "quantity": "Necessary total degree of a pure unsafe constant-fibre Gaussian phase",
             "sense": "lower",
             "value": 12,
-            "domain": "Two standard Gaussian bases and one independent standard Gaussian fibre, constant coefficient of the fibre square, over characteristic-zero fields"
+            "domain": "Two standard Gaussian bases and one independent standard Gaussian fibre, constant coefficient of the fibre square, over characteristic-zero fields",
+            "superseded_by": "GAUSSIAN-H21-SAFETY-THROUGH-TWELVE"
           }
         ]
       },
@@ -184225,15 +184276,15 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
             "locator": "Corollary HD, shrinking coordinate, degree count and table of five forms"
           }
         ]
       },
       {
         "id": "GAP-H21-DEGREE-TWELVE-FIVE-FORMS",
-        "title": "Can one of the five degree-twelve forms support a failure?",
-        "scope": "Within H(2,1), prove purity implies safety in degree twelve for all five rows of HD with arbitrary lower weights, or exhibit a pure phase there with a nonpolynomial base marker.",
+        "title": "Purity implies safety for the five degree-twelve forms",
+        "scope": "For H(2,1) phases of degree twelve with any of the five entire highest parts in HD and arbitrary allowed lower weights, purity implies safety.",
         "kind": "gap",
         "status": "open",
         "topic": "moments",
@@ -184242,18 +184293,18 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "Corollaries HD and HN"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "HD, HN and HP"
           }
         ],
         "endpoint_role": "alternative_method",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "HN removes the last two rows. HR reduces the other three to (10)."
+        "scope_note": "HP applies TP to all three two-pole rows, including (10). AZ and AP cover the last two rows. The unrestricted H(2,1) question is separate."
       },
       {
         "id": "GAUSSIAN-H21-SAFETY-THROUGH-TWELVE",
-        "title": "Constant-fibre Gaussian purity-to-safety through degree twelve",
+        "title": "Constant-fibre Gaussian purity implies safety through degree twelve",
         "scope": "In characteristic zero purity implies safety for every H(2,1) phase of degree at most twelve.",
         "kind": "claim",
         "status": "open",
@@ -184263,8 +184314,16 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "Theorem HI and Corollaries HD, HN and HR"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "Theorem HP, HI and the five forms of HD"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Necessary total degree of a pure unsafe constant-fibre Gaussian phase",
+            "sense": "lower",
+            "value": 13,
+            "domain": "Two standard Gaussian bases and one independent standard Gaussian fibre, constant coefficient of the fibre square, over characteristic-zero fields"
           }
         ]
       },
@@ -184399,8 +184458,8 @@
       },
       {
         "id": "GAP-H21-DEGREE-TWELVE-THREE-FORMS",
-        "title": "Do any of the three two-pole forms allow a degree-twelve failure?",
-        "scope": "Within H(2,1), prove purity implies safety in degree twelve for all of the first three rows of HD with arbitrary lower weights, or exhibit a pure phase there with a nonpolynomial base marker.",
+        "title": "Purity implies safety for the first three rows of HD",
+        "scope": "For H(2,1) phases of degree twelve with one of the first three entire highest parts in HD and arbitrary allowed lower weights, purity implies safety.",
         "kind": "gap",
         "status": "open",
         "topic": "moments",
@@ -184409,14 +184468,14 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "Corollaries HN and HR"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "HN and HP"
           }
         ],
         "endpoint_role": "alternative_method",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "By AT and HR only the four-root part of the second row of HD remains."
+        "scope_note": "HP applies TP to all three two-pole rows, including (10). AZ and AP cover the last two rows. The unrestricted H(2,1) question is separate."
       },
       {
         "id": "SRC-GAUSSIAN-ANGULAR-THREE-ROOT-COLLISION-PROFILES",
@@ -184454,8 +184513,8 @@
       },
       {
         "id": "GAP-H21-DEGREE-TWELVE-FOUR-ROOT-COLUMN",
-        "title": "Can the four-root column support a degree-twelve failure?",
-        "scope": "Within H(2,1) and degree twelve, prove safety under purity for (10) with all four roots distinct and nonzero and arbitrary allowed lower weights, or exhibit a pure phase there with a nonpolynomial base marker.",
+        "title": "Purity implies safety for the four-root column",
+        "scope": "For H(2,1) phases of degree twelve with entire highest part (10), all four roots nonzero and distinct and arbitrary allowed lower weights, purity implies safety.",
         "kind": "gap",
         "status": "open",
         "topic": "moments",
@@ -184464,19 +184523,160 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "Corollary HR and Remaining question"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "HR and HP"
           }
         ],
         "endpoint_role": "alternative_method",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Specialize in the four-root family before choosing the separating contour. Use AQ and AK when total contact ramification is at most three. Treat total ramification four separately."
+        "scope_note": "HP applies TP to all three two-pole rows, including (10). AZ and AP cover the last two rows. The unrestricted H(2,1) question is separate."
+      },
+      {
+        "id": "SRC-GAUSSIAN-TWO-RADIAL-LOOP-GERMS",
+        "title": "The radial primitives and derivative estimates",
+        "scope": "Transport the angular constant term on a compact annulus. Scaled consecutive primitives form a triangular differential system. When the exponent of the real Gaussian is too large, the radial primitive factorial dominates the cost of the derivatives.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "The exact transform (2)–(4) and Continuation and bounds (5)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-TWO-RADIAL-LOOP",
+        "title": "Integrating the two radial operations over a lifted circle and interval",
+        "scope": "Remove the v operations first. For negative m the derivative losses on the boundary are subexponential on the scale of the strict decay since -m/l is bounded away from one.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Lemma TL, (6)–(7) and the two boundary sums"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-TWO-RADIAL-LOOP",
+        "title": "Vanishing normalized growth forces an exponentially small integral on each transported circle",
+        "scope": "In the analytic setting of TP, if the limsup in (1) is zero, each product contour in (6) after any regular angular continuation has the bound (7), locally uniformly in angle. This includes the transverse endpoint at zero when k=0.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Lemma TL, (6)–(7) and the two boundary sums"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+        "title": "Products of inverse branches have divisors supported over zero",
+        "scope": "The zero and infinity poles give the only two groups of inverse branches over zero. Perpendicularity to the differences of their indicators forces an integral product to be a unit on the whole compact cover and therefore constant.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Lemma TV and the residue transport in (8)"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+        "title": "Angular logarithmic derivatives lie in the span of transported contour differences",
+        "scope": "For a Laurent function F with poles at both ends, the logarithmic derivative vector of the inverse branches of 1/F^2 belongs to the complex span of differences of translates of the zero-side indicator, including coefficientwise on Puiseux expansions and under conjugation.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Lemma TV and the residue transport in (8)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+        "title": "A transverse Gaussian with analytic perturbations",
+        "scope": "After extracting the square correction in (10), the remaining amplitude has the original constant, uniform spatial control and exponentially small transverse endpoint changes on overlaps.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Lemma TG, (10) and the three amplitude estimates"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_WEIGHTED_RADIAL_CONTOURS.md",
+            "sha256": "8c7350cfdfe51cd8469434e04fc86de4f9fa1950c1fa0d4cfa6e062a63d92807",
+            "locator": "MR, the first-constant separation and the two spatial scales"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+        "title": "Weighted adjacent differences survive a transverse Gaussian integral",
+        "scope": "For the algebraic analytic phases and amplitudes in TG with common local degree at least two, the conjugate leading weights and adjacent ray differences preclude exponential smallness at scale 1/tau^2 in every direction after transverse integration.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Lemma TG, (10) and the three amplitude estimates"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM",
+        "title": "The residue differential supplies the same weights on both radial signs",
+        "scope": "Pull back the residue at the maximal angular ramification to the source coordinate. The coefficient is a common nonzero multiple of the corresponding logarithmic derivative coefficient. The two radial signs therefore take exactly the same weights.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "Theorem TP, (8)–(10), Pullback at a critical value and Conclusion and scope"
+          }
+        ]
       },
       {
         "id": "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES",
         "title": "Independent review of the vertical divisor and outer face argument",
-        "scope": "Independently review VD including the horizontal pole generators and the inherited twisted period descent. Check the logarithmic derivative bounds, equal-growth rotation, strict multiplicities, degree-ten Taylor comparison and the aligned angular maximum in HF and HT. Include AC, frequency separation on integer samples, the rotated cubic estimate, orientations for coincident frequencies, the zero lowest charge in AZ and the degree-eleven reduction HE. Review AQ at a quartic contact, the amplitude extraction in AK, the simultaneous elimination and real embedding in AE, and the degree-twelve list in HD. Include the radial displacement with ZY^2 in AZ, the Laurent limit in AN2, the endpoint deformations and paired orientations in AJ and the degree-twelve reduction HN. Review the additional profiles of AT, in particular the mixed pair elimination and nonzero-root factor in the triple calculation, and the degree-twelve reduction HR.",
+        "scope": "Independently review VD including the horizontal pole generators and the inherited twisted period descent. Check the logarithmic derivative bounds, equal-growth rotation, strict multiplicities, degree-ten Taylor comparison and the aligned angular maximum in HF and HT. Include AC, frequency separation on integer samples, the rotated cubic estimate, orientations for coincident frequencies, the zero lowest charge in AZ and the degree-eleven reduction HE. Review AQ at a quartic contact, the amplitude extraction in AK, the simultaneous elimination and real embedding in AE, and the degree-twelve list in HD. Include the radial displacement with ZY^2 in AZ, the Laurent limit in AN2, the endpoint deformations and paired orientations in AJ and the degree-twelve reduction HN. Review the additional profiles of AT, in particular the mixed pair elimination and nonzero-root factor in the triple calculation, and the degree-twelve reduction HR. Review TP, particularly the bounds for negative m, the two boundaries of the lifted contour, the available monodromy differences, and the extension of MR to transverse integration. Verify HP and HX.",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
@@ -184489,8 +184689,8 @@
           },
           {
             "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-            "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-            "locator": "HF, HO, HT, HU, HE, HI, HD, HN and HR"
+            "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+            "locator": "HF, HO, HT, HU, HE, HI, HD, HN, HR, HP and HX"
           },
           {
             "path": "moments/vanishing/GAUSSIAN_ANGULAR_CRITICAL_VALUES.md",
@@ -184506,6 +184706,11 @@
             "path": "moments/vanishing/GAUSSIAN_POSITIVE_LOWEST_CHARGE.md",
             "sha256": "c8b3dc0133c05adbd0ef62e6715ced12100cb88eca4ddf672fb046b650597d5c",
             "locator": "AP and AJ"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+            "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+            "locator": "TP, TL, TV and TG"
           }
         ],
         "gap_kind": "verification",
@@ -489189,7 +489394,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Orders on the circular chart and Slopes strictly between zero and one"
         },
         "dependency_coverage": "partial"
@@ -489206,7 +489411,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Equal growth in the two base coordinates, (3)–(7)"
         },
         "dependency_coverage": "partial"
@@ -489221,7 +489426,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "The constant-coordinate face and Corollary HT, the angular Hessian and specialization"
         },
         "dependency_coverage": "partial"
@@ -489237,7 +489442,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Proposition HO, Necessary outer face through The constant-coordinate face"
         },
         "dependency_coverage": "partial"
@@ -489253,7 +489458,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Theorem HF, The outer face and the degree bound"
         },
         "dependency_coverage": "partial"
@@ -489270,7 +489475,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Corollary HT, (8) and the shrinking-coordinate correction"
         },
         "dependency_coverage": "partial"
@@ -489284,7 +489489,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "The base-marker question and Corollary HT"
         },
         "dependency_coverage": "partial"
@@ -489300,7 +489505,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Theorem HU, Corollary HT and Theorem HF"
         },
         "dependency_coverage": "partial"
@@ -489408,7 +489613,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Theorem HU, exclusion of (8) by AC"
         },
         "dependency_coverage": "partial"
@@ -489428,7 +489633,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Corollary HE, (9), the order-one center and the lowest angular charge"
         },
         "dependency_coverage": "partial"
@@ -489442,7 +489647,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "The base-marker question and Corollary HE"
         },
         "dependency_coverage": "partial"
@@ -489458,7 +489663,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Theorem HI, Corollary HE and Theorem HU"
         },
         "dependency_coverage": "partial"
@@ -489540,7 +489745,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Theorem HI, exclusion of (9) by AT"
         },
         "dependency_coverage": "partial"
@@ -489560,7 +489765,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Corollary HD, shrinking coordinate, degree count and table of five forms"
         },
         "dependency_coverage": "partial"
@@ -489574,7 +489779,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Corollary HD and Remaining question"
         },
         "dependency_coverage": "partial"
@@ -489677,7 +489882,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Corollary HN, the last two rows of HD"
         },
         "dependency_coverage": "partial"
@@ -489725,8 +489930,182 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
           "locator": "Corollary HR, reduction to (10)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-TWO-RADIAL-LOOP",
+        "premises": [
+          "SRC-GAUSSIAN-TWO-RADIAL-LOOP-GERMS",
+          "SRC-GAUSSIAN-TWO-RADIAL-LOOP"
+        ],
+        "conclusion": "GAUSSIAN-TWO-RADIAL-LOOP",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Lemma TL, (6)–(7) and the two boundary sums"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+        "premises": [
+          "SRC-GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN"
+        ],
+        "conclusion": "GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Lemma TV and the residue transport in (8)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+        "premises": [
+          "SRC-GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+          "GAUSSIAN-WEIGHTED-RADIAL-CONTOURS"
+        ],
+        "conclusion": "GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Lemma TG, (10) and the three amplitude estimates"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM-PROOF",
+        "premises": [
+          "SRC-GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM",
+          "GAUSSIAN-TWO-RADIAL-LOOP",
+          "GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+          "GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS"
+        ],
+        "conclusion": "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Theorem TP, (8)–(10), Pullback at a critical value and Conclusion and scope"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "TWO-POLE-IMPLIES-GAUSSIAN-ANGULAR-SINGLE-FREQUENCY",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-ANGULAR-SINGLE-FREQUENCY",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Conclusion and scope, special cases of TP"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "TWO-POLE-IMPLIES-GAUSSIAN-ANGULAR-TWO-ROOT-COLUMNS",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-ANGULAR-TWO-ROOT-COLUMNS",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Conclusion and scope, special cases of TP"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "TWO-POLE-IMPLIES-GAUSSIAN-ANGULAR-MULTIPLE-CONTACT",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-ANGULAR-MULTIPLE-CONTACT",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Conclusion and scope, special cases of TP"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "TWO-POLE-IMPLIES-GAUSSIAN-ANGULAR-THREE-ROOT-COLUMN",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-ANGULAR-THREE-ROOT-COLUMN",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Conclusion and scope, special cases of TP"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "TWO-POLE-IMPLIES-GAUSSIAN-ANGULAR-FIVE-THREE-ROOT-PROFILES",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-ANGULAR-FIVE-THREE-ROOT-PROFILES",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c",
+          "locator": "Conclusion and scope, special cases of TP"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "TWO-POLE-IMPLIES-ALIGNED-COLUMNS",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-H21-ALIGNED-COLUMN-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+          "locator": "Theorem HP, exclusion of the first three rows of HD including (10)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CLOSE-GAP-H21-DEGREE-TWELVE-THREE-FORMS",
+        "premises": [
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAP-H21-DEGREE-TWELVE-THREE-FORMS",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+          "locator": "Theorem HP, exclusion of the first three rows of HD including (10)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAUSSIAN-H21-CONSTANT-FACE-NONNEGATIVE-CHARGES-PROOF",
+        "premises": [
+          "GAUSSIAN-H21-OUTER-FACE-REDUCTION",
+          "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+        ],
+        "conclusion": "GAUSSIAN-H21-CONSTANT-FACE-NONNEGATIVE-CHARGES",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+          "locator": "Corollary HX, order at zero and the ordinary degree inequality"
         },
         "dependency_coverage": "partial"
       },
@@ -749712,7 +750091,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "The base-marker question is the same problem"
             },
             "dependency_coverage": "partial"
@@ -749726,7 +750105,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "The base-marker question is the same problem"
             },
             "dependency_coverage": "partial"
@@ -749740,7 +750119,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "The base-marker question is the same problem"
             },
             "dependency_coverage": "partial"
@@ -759726,8 +760105,8 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
-              "locator": "Corollary HN, equivalence of the three rows, five rows and full degree bound"
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
+              "locator": "Theorem HP, HI and the five forms of HD"
             },
             "dependency_coverage": "partial"
           },
@@ -759740,7 +760119,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HN, equivalence of the three rows, five rows and full degree bound"
             },
             "dependency_coverage": "partial"
@@ -759754,7 +760133,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HN, equivalence of the three rows, five rows and full degree bound"
             },
             "dependency_coverage": "partial"
@@ -759770,7 +760149,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HN, equivalence of the three rows, five rows and full degree bound"
             },
             "dependency_coverage": "partial"
@@ -759784,7 +760163,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HR, reduction to (10)"
             },
             "dependency_coverage": "partial"
@@ -759799,7 +760178,7 @@
             "status": "proved",
             "proof": {
               "path": "moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md",
-              "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d",
+              "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e",
               "locator": "Corollary HR, reduction to (10)"
             },
             "dependency_coverage": "partial"
@@ -763903,6 +764282,14 @@
               "role": "context",
               "nodes": [
                 "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+              "locator": "Theorem 5.1, an excluded tie between a circular variable and the real square",
+              "role": "context",
+              "nodes": [
+                "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
               ]
             }
           ],
@@ -794943,6 +795330,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "HOPF-WINDING-ONE-CUBIC-QUARTIC-ZERO-DEPRESSED-LINEAR-EXCLUSION"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+              "locator": "Theorem 6.1, the unperturbed Laurent case with differential dx/x and no radial corrections",
+              "role": "context",
+              "nodes": [
+                "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
               ]
             }
           ],
@@ -1188987,7 +1189382,8 @@
             "GAUSSIAN-H21-DEGREE-TWELVE-NECESSARY-FACES",
             "GAUSSIAN-H21-SAFETY-THROUGH-TWELVE",
             "GAUSSIAN-H21-DEGREE-TWELVE-TWO-POLE-REDUCTION",
-            "GAUSSIAN-H21-DEGREE-TWELVE-FOUR-ROOT-REDUCTION"
+            "GAUSSIAN-H21-DEGREE-TWELVE-FOUR-ROOT-REDUCTION",
+            "GAUSSIAN-H21-CONSTANT-FACE-NONNEGATIVE-CHARGES"
           ],
           "dependencies": [
             "GMC3-VERTICAL-DIVISOR-OBSTRUCTION",
@@ -1189004,7 +1189400,8 @@
             "GAUSSIAN-ANGULAR-CURVATURE-CANCELLATION",
             "GAUSSIAN-ANGULAR-STATIONARY-ZERO-CHARGE",
             "GAUSSIAN-WEIGHT-FIVE-POSITIVE-LOWEST-CHARGE",
-            "GAUSSIAN-ANGULAR-FIVE-THREE-ROOT-PROFILES"
+            "GAUSSIAN-ANGULAR-FIVE-THREE-ROOT-PROFILES",
+            "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
           ],
           "gaps": [
             "MOMENTS-TWO-BASE-GATE",
@@ -1189107,11 +1189504,31 @@
                 "GAUSSIAN-H21-DEGREE-TWELVE-FOUR-ROOT-REDUCTION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem HP.** In characteristic zero every pure phase of",
+              "kind": "theorem",
+              "line": 628,
+              "title": "Theorem HP.** In characteristic zero every pure phase of",
+              "nodes": [
+                "GAUSSIAN-H21-SAFETY-THROUGH-TWELVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary HX.** In any degree \\(d\\), a failure with \\(\\lambda=1\\)",
+              "kind": "corollary",
+              "line": 646,
+              "title": "Corollary HX.** In any degree \\(d\\), a failure with \\(\\lambda=1\\)",
+              "nodes": [
+                "GAUSSIAN-H21-CONSTANT-FACE-NONNEGATIVE-CHARGES"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "proof",
           "explanation": "Constant quadratic fibre over two bases, the equivalent base-marker and safety questions, growth at the pole divisor and outer face exclusions.",
-          "sha256": "4e7ca3524d7457b2873e9652e6cc4ddfd41e9ae99203b879bb23051354cec56d"
+          "sha256": "4504782738ece8fcc6532071b996d3b03cf9869a26dc511b5a1e5e68c3cf4d0e"
         },
         {
           "path": "moments/vanishing/GAUSSIAN_ANGULAR_CRITICAL_VALUES.md",
@@ -1189324,6 +1189741,76 @@
           "role": "proof",
           "explanation": "Angular cancellation at total contact ramification at most three and nonvanishing for five families of three-root columns, including a double root.",
           "sha256": "1b918328e3dc86d1273cd9bd8f3c99245203289c44f224bf58f8ccb1437ef893"
+        },
+        {
+          "path": "moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md",
+          "claims": [
+            "SRC-GAUSSIAN-TWO-RADIAL-LOOP-GERMS",
+            "SRC-GAUSSIAN-TWO-RADIAL-LOOP",
+            "GAUSSIAN-TWO-RADIAL-LOOP",
+            "SRC-GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+            "GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN",
+            "SRC-GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+            "GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS",
+            "SRC-GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM",
+            "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM",
+            "GAUSSIAN-ANGULAR-SINGLE-FREQUENCY",
+            "GAUSSIAN-ANGULAR-TWO-ROOT-COLUMNS",
+            "GAUSSIAN-ANGULAR-MULTIPLE-CONTACT",
+            "GAUSSIAN-ANGULAR-THREE-ROOT-COLUMN",
+            "GAUSSIAN-ANGULAR-FIVE-THREE-ROOT-PROFILES"
+          ],
+          "dependencies": [
+            "GAUSSIAN-WEIGHTED-RADIAL-CONTOURS"
+          ],
+          "gaps": [
+            "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem TP.** Suppose the entire highest part of a polynomial \\(P\\) is",
+              "kind": "theorem",
+              "line": 6,
+              "title": "Theorem TP.** Suppose the entire highest part of a polynomial \\(P\\) is",
+              "nodes": [
+                "GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma TL.** On each such lift, locally uniformly in \\(\\theta\\),",
+              "kind": "lemma",
+              "line": 213,
+              "title": "Lemma TL.** On each such lift, locally uniformly in \\(\\theta\\),",
+              "nodes": [
+                "GAUSSIAN-TWO-RADIAL-LOOP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma TV.** The vector \\((d\\log x_i/dz)_i\\) lies in",
+              "kind": "lemma",
+              "line": 275,
+              "title": "Lemma TV.** The vector \\((d\\log x_i/dz)_i\\) lies in",
+              "nodes": [
+                "GAUSSIAN-ANGULAR-INVERSE-LOGARITHMIC-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma TG.** Use the adjacent differences of rays of MR for",
+              "kind": "lemma",
+              "line": 386,
+              "title": "Lemma TG.** Use the adjacent differences of rays of MR for",
+              "nodes": [
+                "GAUSSIAN-TRANSVERSE-WEIGHTED-RAYS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Two separate radial factorials, continuation along arbitrary angular paths, accessible logarithmic derivatives and noncancellation of the weighted rays after transverse Gaussian integration.",
+          "sha256": "241914ed22fc16fd426c4decbf74ce5720db22cc8e57ae9cdaed4074e4a0374c"
         },
         {
           "path": "moments/vanishing/verify_gaussian_angular_collisions.py",
