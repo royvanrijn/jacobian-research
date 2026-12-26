@@ -213,12 +213,14 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
 | None | \(S_{\rm sh}<10\) |
-| One side with \(P=1\) | \(S_{\rm sh}<15/2\) |
-| One side with \(P=2\), only \(N\le100\) | \(1/12<S_{\rm sh}<5\) |
+| One side with \(P=1,\ 15\le N\le100\) | \(S_{\rm sh}<6\) |
+| One side with \(P=1,\ 101\le N\le500\) | \(S_{\rm sh}<5\) |
+| One side with \(P=1,\ 501\le N\le5000\) | \(S_{\rm sh}<4\) |
+| One side with \(P=1,\ N\ge5001\) | \(S_{\rm sh}<3\) |
 
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
 \(N\ge J\), and the both-private, weighted curvature and private-degree
-three and two theorems cover all other profiles between them.
+three, two and one theorems cover all other profiles between them.
 Conversely the original claim includes
 this residual. The remaining orders are bounded, while the exponent
 profiles are still unbounded.
@@ -263,12 +265,24 @@ strength up to the same combined cap, including equality.
 The [private-degree-two proof](MULTIVARIATE_PRIVATE_TWO_LOG_SPLIT.md)
 exponentiates a truncated logarithm and bounds the remaining
 Laurent series. This covers \(S_{\rm sh}\le5\) from terminal
-101 onwards. At terminals 15 through 100 the comparison with a
-Gaussian family covers \(S_{\rm sh}\le1/12\). Both results give
-strict angular interlacing and allow countably many shared rows
-with a common Gaussian strength included in the curvature cap.
-Together with the preceding branches these bounds leave the
-three sufficient obligations in the table.
+101 onwards. At terminals 15 through 100 a Gaussian comparison
+covers \(S_{\rm sh}\le1/12\). The
+[two-sector estimates and root disks](MULTIVARIATE_PRIVATE_TWO_AND_ONE_INTERLACING.md)
+cover the entire intervening band through five, with no bound
+on the number of shared rows. Together with weighted curvature
+ten and the short orders this closes the degree-two branch.
+
+### The private-degree-one branch
+
+The [one-unit comparison](MULTIVARIATE_PRIVATE_TWO_AND_ONE_INTERLACING.md#the-new-interlacing-ranges)
+gives the four thresholds in the table, with starting order
+\(n=N-1\). The private unit cancels the binomial numerator.
+For \(n\ge500\) a common linear factor in \(1/z\) removes the
+leading geometric contribution of the opposite endpoint.
+Both this comparison and the degree-two interlacing bounds
+allow countably many shared rows with a common Gaussian strength
+included in the shared curvature. The fully shared and
+one-private-unit parts of the table remain open in general.
 
 ### Compactification and limitations of the tests
 
