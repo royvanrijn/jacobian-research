@@ -6,7 +6,7 @@ from fractions import Fraction
 from itertools import pairwise
 from math import prod
 
-from flint import arb, arb_poly, ctx
+from flint import acb, acb_poly, arb, arb_poly, ctx
 from verify_multivariate_shared_hermite_motion import require
 
 
@@ -113,26 +113,32 @@ class Jet:
         return a * (b.inv() if isinstance(b, Jet) else 1 / b)
 
 
-def remainder(t, v, low, high):
+def remainder(t, v, low, high, d0):
     t = Jet(t, t, t)
     v = Jet(v, 0, 0, 1)
     lo, hi = arb(low) / 100, arb(high) / 100
-    dd = (2 * lo - 1).max(0)
-    var = (1 - dd**2) / 8
-    sd = hi.min((2 * var).sqrt())
+    x = (2 * lo - 1).max(0)
+    var = (1 - d0**2) / 8
+    sd = hi.min((1 - x**2).sqrt() / 2)
     m = t * arb("0.25") + hi * v
     return (
         hi * v
-        + t * t * (1 - 4 * lo**3 / (1 + 3 * lo)) / 12
+        + t * t * (1 - 4 * lo**3 / (1 + 3 * lo)).min(1 - d0 * d0) / 12
         + (t * t * var * m + 2 * t * v * var.sqrt() * sd + v * v * sd * sd) / (1 - m)
     )
 
 
-def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
+def bounds(l, eta, R, low, high, n0, height, n1, lo, J, sector):
     H = arb(1) / n0
     hmin = arb(1) / n1 if n1 else arb(0)
     a, ap = arb(low) / 100, arb(high) / 100
     dd = ap if high <= 50 else ap * ap + (1 - ap) ** 2
+    d0 = (2 * a - 1).max(0)
+    upperd = dd
+    dp = sector
+    if dp > 0:
+        dd = d0 + (upperd - d0) * dp / 2
+        d0 = d0 + (upperd - d0) * (dp - 1) / 2
     # Follow the real initial velocity. ss bounds deviations from its line.
     ss = eta
     drift = l * (arb(".5") + dd * (height**2 - 1 + H) / 6)
@@ -141,14 +147,13 @@ def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
     require(l * z < 1)
     y = l * z / 2
     em = (l * eta / 2).exp()
-    d0 = (2 * a - 1).max(0)
     f = em / (1 - (1 - d0**2) * y.sin() ** 2).sqrt()
     tail2 = z * z - eta * eta
     require(tail2 > 0)
     sc = 1 - lo**2 * tail2 / 24 + lo**4 * tail2**2 / 1920
     b = f * ((eta * (l * eta / 2).cosh()) ** 2 + tail2 * sc * sc).sqrt()
     bz = f * f
-    gg = (1 - a).min(arb(1) / 2)
+    gg = (1 - d0) / 2
     g = (1 + dd) / 2
     A = f * (1 + g * l * l)
     real = (ss + dd * z * z * l / 2).max(eta) * bz
@@ -167,21 +172,48 @@ def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
         )
         * (l * drift / 2).cosh()
     )
+    real = real.min(bdiff)
+    xx = l * drift
+    upper = dd * (height**2 / 3 + drift**2 * xx.cosh() / 2) - (arb(".5") - dd / 6) * (
+        1 - H
+    )
+    lower = arb(".5") - d0 / 6 + drift / l * (xx.sinh() / xx - 1)
+    real = real.min(ss * bz + l * fc * fc * upper.max(lower))
     d = (b * b + l * l + 2 * l * real).sqrt()
     C = f + b * R
     t = l * (R + l)
     require(t < 2)
-    k = remainder(t, l * l * H, low, high)
+    k = remainder(t, l * l * H, low, high, d0)
     require(l * real * g < 1 and b >= arb("1.72"))
     T = R * R
-    if not T > f + d * R + k.x * C:
+    q = 1 + d / R
+    if not T > d * R + k.x * C:
         return None
-    require(T > C * k.d)
-    cz = R * bz * (l * gg * (1 + l * l) + R + k.x * (l * gg + R)) / (T - C * k.d)
-    ch = R * (A + l * (1 + f) * R + C * l * l * k.d / t + f * k.x) / (2 * (T - C * k.d))
-    cc = arb(0).max(
-        (R * (l * f * R + C * l * l * (k.b + k.q / t) + f * k.d) - ch * (T - C * k.q))
-        / (T - C * k.d)
+
+    # pair i and i-1. x in [0,1] is 1-a_i.
+    def pair(x):
+        r = 2 * l
+        return (
+            (b * b - x + l * l * H * H) ** 2
+            + (4 * real**2 + 2 * r * real) * (x * (1 + l * l) + l * l)
+            + b * b * (r * r + 2 * r * real)
+        ).sqrt()
+
+    require((4 * real**2 + 4 * l * real) * (1 + l * l) < 4 * b * b)
+    pairtest = (pair(0) + d * A * H / R).max(pair(1) + d * A / R + d * A * H / R)
+    if not T > pairtest + q * k.x * C:
+        return None
+    U = T - C * k.d
+    P2 = 2 * T - C * (q * k.d + k.x)
+    require(U > 0 and P2 > 0)
+    cz = R * bz * (l * gg + R) * (1 + k.x) * ((1 / U).max(q / P2))
+    H1 = R * (A + l * (1 + f) * R + C * l * l * k.d / t + f * k.x)
+    H0 = R * (l * f * R + C * l * l * (k.b + k.q / t) + f * k.d)
+    ch = q * H1 / (2 * P2)
+    cc = (
+        arb(0)
+        .max((H0 - ch * (T - C * k.q)) / U)
+        .max((H1 + q * H0 - ch * (4 * T - C * (k.x + 2 * k.d + q * k.q))) / P2)
     )
 
     def P(j, k=k):
@@ -215,26 +247,37 @@ def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
 
     def forward():
         # Propagate (4), intersecting with the unrolled two-row size bound.
+        prev = Y(arb(0))
         for i in range(D):
             dj = Y(d, bz, l * (i + (i + 1) * f * g))
             aj = Y(f, l * gg * bz, i * A)
             v = aj * history[i] + dj * history[i + 1] + err[i]
+            prop = aj * Y(history[i].x) + dj * Y(history[i + 1].x) + err[i]
             if i >= 1:
-                base = arb(0).max(1 - i * H) - l * l
-                pair = ((b * b - base) ** 2 + 4 * (1 + l * l) * real**2).sqrt() + l * (
-                    2 + gg
-                ) * b
-                v.x = v.x.min(
-                    pair * history[i].x
-                    + d * f * history[i - 1].x
-                    + err[i].x
-                    + d * err[i - 1].x
+                # Two successive rows use a single quadratic in the field.
+                x = arb(0).max(1 - i * H)
+                lp = 2 * l
+                pair = (
+                    (b * b - x + l * l * H * H) ** 2
+                    + (4 * real**2 + 2 * lp * real) * (1 + 2 * l * l)
+                    + b * b * (lp * lp + 2 * lp * real)
+                ).sqrt()
+                pairv = (
+                    history[i] * pair
+                    + history[i - 1] * (d * f)
+                    + Y(
+                        err[i].x + d * err[i - 1].x,
+                        prop.d + d * prev.d,
+                        prop.b + d * prev.b,
+                    )
                 )
+                v = minimum(v, pairv)
+            prev = prop
             history[i + 2] = minimum(history[i + 2], v)
 
     forward()
     var = (1 - d0 * d0) / 8
-    sd = ap.min((2 * var).sqrt())
+    sd = ap.min((1 - (2 * a - 1).max(0) ** 2).sqrt() / 2)
     mesh = Y(l * l * H, 0, l * l)
     qq = Jet(1) / (1 - Jet(t, t, t) * arb(".25") - ap * Y(l * l * H, 0, 1))
 
@@ -244,7 +287,7 @@ def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
             for i in range(len(V) - 1)
         ]
 
-    for _ in range(2):
+    for _ in range(3):
         G = [
             Y(f, l * gg * bz) * Y(1, 0, i) * history[i] + Y(b, bz) * history[i + 1]
             for i in range(D + 3)
@@ -267,7 +310,7 @@ def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
         for i in range(D):
             dot = (
                 ap * mesh * G[i]
-                + (1 - 4 * a**3 / (1 + 3 * a)) / 12 * ttG[i]
+                + (1 - 4 * a**3 / (1 + 3 * a)).min(1 - d0 * d0) / 12 * ttG[i]
                 + var * ttw[i]
                 + 2 * var.sqrt() * sd * mesh * tZ[i]
                 + sd * sd * mesh * mesh * Z[i]
@@ -280,7 +323,25 @@ def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
         return u.x, u.d, u.b
 
     v, L, F = adj(
-        l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, refined, J
+        l,
+        lo,
+        H,
+        hmin,
+        a,
+        ap,
+        d0,
+        dd,
+        gg,
+        g,
+        b,
+        bz,
+        real,
+        bdiff,
+        height,
+        refined,
+        J,
+        history,
+        ss,
     )
     xmax = ap.max(ap.min(arb(1) / 2) / (1 - l * l * (1 + H) / 2) ** 3)
     for j in range(J + 1, 97):
@@ -311,9 +372,27 @@ def pn(poly, b):
     return t
 
 
-def adj(l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, P, J):
+def adj(
+    l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, P, J, history, ss
+):
     # Polynomials in the field coordinate b. Z and Zh store the weights
     # of each normalized moment and their mesh derivatives at fixed b.
+    radii = [
+        (acb_poly([acb(0, b * t), 1]), ((b / 4) ** 2 + real**2).sqrt())
+        for t in (arb(".25"), arb(".75"))
+    ]
+
+    def cn(poly, b):
+        old = pn(poly, b)
+        arr = acb_poly(poly)
+        v = arb(0)
+        for sub, rad in radii:
+            t = arb(0)
+            for x in reversed(list(arr(sub))):
+                t = t * rad + x.abs_upper()
+            v = v.max(t)
+        return old.min(v)
+
     var = arb_poly([0, 1])
     u = box(lo, l)
     h = box(hmin, H)
@@ -351,7 +430,7 @@ def adj(l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, P, J):
         if j == 1:
             return main + arb(0, H * dh), der + arb(0, dh)
         if j == 2:
-            slope = der + arb(0, dh)
+            slope = der + box(-dh, arb(0))
             return h * slope, slope
         if j == 3 and a < arb(".5"):
             return -u / 2 * box(a**3, ap**2) + arb(0, H * dh), der + arb(0, dh)
@@ -374,6 +453,16 @@ def adj(l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, P, J):
         dh = u * (j + (j + 1) * beta * FF)
         v0 = Z[j + 2]
         vh = Zh[j + 2]
+        # Recenter at each elimination. dm multiplies the earlier row
+        # identity times the mesh difference, independently of cm.
+        cm = arb_poly([x.mid() for x in v0])
+        dm = arb_poly([x.mid() for x in vh])
+        w = history[j + 2]
+        rv = pn(v0 - cm, b)
+        ev += w.x * rv
+        ez += w.d * rv + w.x * bz * pn((v0 - cm).derivative(), b)
+        eh += w.b * rv + w.x * pn(vh - dm, b)
+        v0, vh = cm, dm
         if j == 1:
             g1 = u * (h - FF * beta * (1 - 2 * h))
             g0 = -u * FF * beta * (1 - h)
@@ -404,22 +493,39 @@ def adj(l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, P, J):
     # Add -(z-b)/lambda - beta F(1-h)
     v = Z[1] - u * gamma * var * beta * (1 - h)
     vh = Zh[1] + FF * beta
+    lg = arb_poly([])
     for j in range(3, J + 1):
-        v[j] -= (beta**j - prod([-gamma] * j)) * u ** (j - 2) / j
+        lg[j] = (beta**j - prod([-gamma] * j)) * u ** (j - 2) / j
+    v -= lg
     rem = (g ** (J + 1) + gg ** (J + 1)) / (1 - l * real * g) * l ** (J - 1) * b**J
     # The velocity difference needs the full derivatives. Only the
     # trajectory displacement can use the subtracted leading drift.
-    costz = bz * (pn((v + ds / 6 * var**2).derivative(), b) + rem) + ez + pz / l
-    costh = pn(vh, b) + eh + ph / l
-    cost = pn(v, b) + b * rem / (J + 1) + ev + pp / l + dd * (b + height) * bdiff / 6
-    return cost, costz, costh
+    costz = bz * (cn((v + ds / 6 * var**2).derivative(), b) + rem) + ez + pz / l
+    costh = cn(vh, b) + eh + ph / l
+    cost = cn(v, b) + b * rem / (J + 1) + ev + pp / l + dd * (b + height) * bdiff / 6
+    # Use the exact relation between the changes of b and z.
+    r = u * ds / 3 * var
+    diff = (1 + r) * v + r * ((ds / 6 - arb(".5")) * (1 - h) - ds / 3 * var**2 - lg)
+    rv = l * dd * real / 3
+    cost2 = (
+        ev
+        + pp / l
+        + (
+            cn(diff, b)
+            + dd * b * ss / 3
+            + dd * bdiff * bdiff / 6
+            + (1 + 2 * l * dd * b / 3) * b * rem / (J + 1)
+        )
+        / (1 - rv)
+    )
+    return cost.min(cost2), costz, costh
 
 
-def trace(low, high, n0, n1, height, initial_gap, steps, degree):
-    end = arb(".30152")
-    require(11 * end**2 > 1 and 2 <= degree <= min(24, n0))
+def trace(low, high, n0, n1, height, initial_gap, steps, degree, sector):
+    end = arb(".333334")
+    require(9 * end**2 > 1 and 2 <= degree <= min(24, n0))
     width = end / steps
-    radius = 235
+    radius = 200
     eta = L = M = arb(0)
     for i in range(1, steps + 1):
         l = width * i
@@ -438,6 +544,7 @@ def trace(low, high, n0, n1, height, initial_gap, steps, degree):
                     n1,
                     width * (i - 1),
                     degree,
+                    sector,
                 )
                 if costs is not None:
                     break
@@ -470,45 +577,52 @@ def band(inputs):
         130,
         140,
         150,
-        156,
-        160,
+        158,
         164,
-        168,
-        172,
-        176,
-        178,
+        170,
+        175,
         180,
         184,
+        188,
+        191,
+        194,
+        197,
+        200,
     ]
-    if n0 >= 35:
-        cuts.extend([186, 188, 190, 192, 194, 196, 197, 198, 199, 200])
-    else:
-        cuts.extend([188, 192, 194, 196, 198, 200])
     total = 0
     worst = arb(10)
     rotation = arb(0)
     for a, b in pairwise(cuts):
-        if n0 >= 35 and a >= 184:
-            steps, degree = 192, 22
-        else:
-            steps = 160
-            degree = 8 if b <= 100 else (10 if a < 160 else min(n0, 16))
-        radius, eta, L, M, margin = trace(
-            arb(a) / 2, arb(b) / 2, n0, n1, arb(height), arb(initial_gap), steps, degree
+        steps = 144
+        degree = min(
+            n0, 8 if b <= 100 else (10 if a < 150 else (16 if a < 170 else 22))
         )
-        total += steps
-        worst = worst.min(margin)
-        rotation = rotation.max(L)
-        print(
-            n0,
-            a,
-            b,
-            steps,
-            degree,
-            radius,
-            *(x.str(6) for x in (eta, L, M, margin)),
-            flush=True,
-        )
+        for sector in (1, 2) if 50 <= a < 188 else (0,):
+            radius, eta, L, M, margin = trace(
+                arb(a) / 2,
+                arb(b) / 2,
+                n0,
+                n1,
+                arb(height),
+                arb(initial_gap),
+                steps,
+                degree,
+                sector,
+            )
+            total += steps
+            worst = worst.min(margin)
+            rotation = rotation.max(L)
+            print(
+                n0,
+                a,
+                b,
+                sector,
+                steps,
+                degree,
+                radius,
+                *(x.str(6) for x in (eta, L, M, margin)),
+                flush=True,
+            )
     return total, rotation.str(6), worst.str(6)
 
 
@@ -530,7 +644,7 @@ def verify(extra, jobs):
         with ProcessPoolExecutor(max_workers=jobs) as pool:
             results = list(pool.map(band, ranges))
     total = sum(x[0] for x in results)
-    require(total == 2 * 24 * 160 + 3 * (18 * 160 + 10 * 192))
+    require(total == 5 * 35 * 144)
     for (n0, *_), (_, rotation, margin) in zip(ranges, results, strict=True):
         print("from", n0, "max rotation", rotation, "minimum slack", margin)
     print("All", total, "steps passed at", ctx.prec, "bits")

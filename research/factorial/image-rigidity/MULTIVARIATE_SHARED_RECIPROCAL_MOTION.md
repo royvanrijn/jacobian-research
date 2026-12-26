@@ -8,7 +8,7 @@ has positive integer entries. Put
  Q_m(u)=\sum_{k=0}^m\binom mk\prod_i(ma_i+kd_i)!\,u^k .
 \]
 
-**Theorem.** For \(S\le1/12\), the roots of \(Q_n,Q_{n+1}\) have
+**Theorem.** For \(S\le1/10\), the roots of \(Q_n,Q_{n+1}\) have
 disjoint arguments for every positive integer \(n\). At \(n\ge14\)
 the smaller angular distance in radians between **any** two roots
 of the respective orders is greater than
@@ -23,9 +23,10 @@ holds on these supports over any characteristic-zero field by
 rational Bézout identities. The comparison allows independent
 positive rescaling of the two variables in the root equations.
 
-For example, the rows \((18,19),(36,35)\) have
-\(S=1/19+1/36<1/12\). The single row \((11,12)\)
-attains the endpoint. The signs can be mixed and neither total
+The single row \((9,10)\) attains the endpoint.
+The directed version below also covers \((14,15),(56,55),(56,55)\),
+with \(S=1/15+1/28>1/10\) and \(X=3/28\).
+The signs can be mixed and neither total
 degree nor the number of rows is bounded. The circle theorem of
 [Kabluchko, Lemma 2.1](https://arxiv.org/pdf/2203.05533v3)
 applies to the quadratic Gaussian model. Here we retain the exact
@@ -39,7 +40,14 @@ line makes the displacement estimate smaller. To control the
 difference of velocities we eliminate a finite block of moments
 backwards, keeping real polynomials in a single complex variable.
 This permits cancellation between the factorial and logarithmic
-terms before taking absolute values. We use the full velocity
+terms before taking absolute values. We contract the recurrence
+over two rows, so a nearly imaginary square partly cancels the
+preceding positive term. In the backward calculation we pass
+only central polynomial coefficients to the next row. We bound
+the residuals on the moments where they arise. The same procedure
+works for the mesh differences because we can add a separate
+multiple of a vanishing row at one endpoint.
+We use the full velocity
 for the difference estimate, including the leading term.
 
 Use the [short orders](MULTIVARIATE_ONE_PRIVATE_ENTROPY_THIRTEEN.md#matching-the-long-phase-hypotheses)
@@ -74,7 +82,7 @@ ones the larger. Adding the two unnormalized signed sums gives
 a positive number. Reversal just inverts roots. We prove (1)
 with \(\sqrt X\) in place of \(\sqrt S\) whenever
 \[
-                        X\le1/11
+                        X\le1/9
 \]
 in this orientation, with no restriction on the largest mass \(p\).
 Indeed \(S\le X\le S/(1-S)\) for \(S<1\), by
@@ -224,11 +232,12 @@ requires unbounded forward shifts.
 converges on \(|t|<4\). The constant four is sharp. The following
 joint bound also controls mesh derivatives.
 
-Take \(p_-\le p\le p_+\) and put
+Take \(p_-\le p\le p_+\), put \(d_p=(2p_--1)_+\)
+and choose \(d_p\le d_0\le|d|\). Set
 \[
- d_0=(2p_--1)_+,\quad V_*=(1-d_0^2)/8,\quad
- s_*=\min(p_+,\sqrt{2V_*}),\quad m_*=t/4+p_+v,
- \qquad \chi=\frac1{12}\left(1-\frac{4p_-^3}{1+3p_-}\right).
+ V_*=(1-d_0^2)/8,\qquad
+ s_*=\min(p_+,\sqrt{1-d_p^2}/2),\qquad m_*=t/4+p_+v,
+ \qquad \chi=\frac1{12}\min\left(1-d_0^2,1-\frac{4p_-^3}{1+3p_-}\right).
 \]
 Then \(K=J-1+\gamma t\) is absolutely majorized coefficientwise by
 \[
@@ -301,7 +310,8 @@ For \(p<1\), Cauchy on the other masses gives
  \ \ge\ \frac{p^3}{1+3p}\ \ge\ \frac{p_-^3}{1+3p_-}.
 \]
 The middle step minimizes a quadratic in \(d\), and \(p=1\)
-gives the same bound directly. For all remaining terms
+gives the same bound directly. The additional upper bound by
+\((1-d_0^2)/12\) follows from \(e\ge d^2\). For all remaining terms
 use the preceding bounds on the end factors, with at least
 one middle operator for two pure \(t\) ends and any number
 for the mixed and pure \(v\) ends. This proves (5).
@@ -311,7 +321,7 @@ for the mixed and pure \(v\) ends. This proves (5).
 Write \(z_*=iy_*\) for a starting value and \(Y=Z_0^*\)
 for the height bound in (3). We follow the line with initial
 velocity \(C_*\) computed below. Take \(0\le l_-\le\lambda\le
-l\le.30152\), with \(\lambda>0\), and suppose
+l\le.333334\), with \(\lambda>0\), and suppose
 \[
  |z-z_c|\le s,\qquad z_c=z_*+\lambda C_*,\qquad
  C_*=\tfrac d6 z_*^2+(\tfrac d6-\tfrac12)(1-h).
@@ -325,11 +335,17 @@ the product rule on bounds, treating the last two entries
 as first derivatives of the first. All bounds below are uniform
 on this box at a common \(\lambda\).
 
+Enclose \(d\) first by
+\[
+ d_p\le d\le
+ \begin{cases}p_+&p_+\le1/2,\\p_+^2+(1-p_+)^2&p_+>1/2.\end{cases}
+\]
+Use either this interval or one of its two halves as specified
+below and write \([d_0,d_*]\) for the resulting interval.
 Put
 \[
  \begin{split}
- d_*&=\begin{cases}p_+&p_+\le1/2,\\p_+^2+(1-p_+)^2&p_+>1/2,\end{cases}
- &\gamma_*&=\min(1/2,1-p_-),\quad \beta_*=(1+d_*)/2,\\
+ \gamma_*&=(1-d_0)/2,& \beta_*&=(1+d_*)/2,\\
  D_c&=l(1/2+d_*(Y^2-1+H)/6),& Z_c&=\sqrt{Y^2+D_c^2},\\
  \eta&=D_c+s,& Z&=Z_c+s .
  \end{split}
@@ -417,18 +433,86 @@ nonnegative Taylor coefficients of tangent from its differential
 equation. Integrate \(b_z\) over the last segment of length at
 most \(s\) to obtain the claim.
 
+As \(z_*\) is imaginary we may reduce \(B_{\rm re}\) by
+taking its minimum with \(D_b\). For another bound put
+\(X_c=lD_c\) and
+\[
+ \begin{split}
+ U_c&=d_*(Y^2/3+D_c^2\cosh(X_c)/2)-(1/2-d_*/6)(1-H),\\
+ L_c&=1/2-d_0/6+(D_c/l)(\sinh(X_c)/X_c-1).
+ \end{split}
+\]
+Also take the minimum with \(s B_z+l f_c^2\max(U_c,L_c)\).
+In fact at \(z_c\) write \(x=-\lambda^2 C_*\) and
+\(\theta=\lambda y_*\). Multiplying by the conjugate denominator
+gives
+\[
+ \lambda\Re b(z_c)\,|\beta e^{\lambda z_c/2}+
+                      \gamma e^{-\lambda z_c/2}|^2
+       = d(1-\cos\theta)+d(\cosh x-1)-\sinh x .
+\]
+This lies between \(-\lambda^2 L_c\) and \(\lambda^2 U_c\)
+by \(0\le x\le X_c,\ \theta^2/6\le1-\cos\theta\le\theta^2/2\),
+\(\cosh x-1\le x^2\cosh(X_c)/2\) and the formula for \(C_*\).
+Then integrate over the final segment as before.
+Use this reduced \(B_{\rm re}\) also in \(D\).
+
+### Contracting two successive rows
+
 Take \(R>1,\ t=l(R+l),\ v=l^2H\) for the majorants and write
 \[
  C=f+BR,\quad k=\kappa(t,v),\quad k_i=(t\partial_t)^i\kappa(t,v)
  \ (i=1,2),\qquad k_v=\partial_v\kappa(t,v).
 \]
-The [checker](verify_multivariate_shared_reciprocal_motion.py)
-requires
+Put \(T=R^2,\ q=1+D/R,\ u=4B_{\rm re}^2+4lB_{\rm re}\),
+and define
 \[
-                 R^2>f+DR+Ck,\qquad P=R^2-Ck_1>0 .              \tag{7}
+ P(x)=\sqrt{(B^2-x+l^2 H^2)^2+
+         u(x(1+l^2)+l^2)+B^2(4l^2+4lB_{\rm re})}.
 \]
+The [checker](verify_multivariate_shared_reciprocal_motion.py)
+requires \(B\ge1.72,\ u(1+l^2)<4B^2\) and
+\[
+ \begin{split}
+ T&>DR+Ck,\qquad
+ T> q Ck+\max_{x=0,1}\{P(x)+DA(x+H)/R\},\\
+ P_1^*&=T-Ck_1>0,\qquad P_2^*=2T-C(q k_1+k)>0.                \tag{7}
+ \end{split}
+\]
+
+For \(i\ge1\) use the identity
+\[
+ Y_{i+2}=(A_i+D_iD_{i-1})Y_i-D_i A_{i-1}Y_{i-1}
+                           +E_i-D_i E_{i-1}.
+\]
+Here \(|A_i+D_iD_{i-1}|\le P(x)\) with \(x=1-a_i\).
+Indeed \(D_i=w_i b+\lambda t_i\), where
+\(w_i=1-\lambda^2\gamma\beta(1-a_{i+1})\in[0,1]\)
+and \(t_i=a_i-\beta(1-a_{i+1})\in[-1,1]\). Write
+\(A_i+D_iD_{i-1}=U+V b+W' b^2\). These real coefficients satisfy
+\[
+ x-l^2 H^2\le U\le x(1+l^2)+l^2,\qquad
+ |V|\le2l,\qquad 0\le W'\le1 .
+\]
+In fact \(|t_i-t_{i-1}|\le2H\), so \(t_i t_{i-1}\ge-H^2\).
+Also \(V/\lambda=\gamma x(1+\lambda^2\beta a_i)
++t_i w_{i-1}+t_{i-1}w_i\) lies between \(-2\) and
+\(\gamma x(1+l^2)+2a_i\le2\). Expand the squared modulus as
+\[
+ (U-W'|b|^2)^2+4UW'(\Re b)^2+V^2|b|^2
+                         +2V(U+W'|b|^2)\Re b .
+\]
+The first term costs at most \((B^2-x+l^2H^2)^2\) by
+\(B\ge1.72\). Taking absolute values in the others gives
+the stated bound. Direct differentiation, using
+\(u(1+l^2)<4B^2\), shows that \(P\) is convex. Since
+\(|A_{i-1}|\le A(x+H)\), testing both endpoints suffices.
+
 In the norm \(\sup_{j\ge0}|Y_j|R^{1-j}\), \(W\) has norm at
-most \(R+l\). Thus (4) with fixed \(Y_0,Y_1\) is a contraction.
+most \(R+l\), so the linear error \(E\) costs at most \(Ck\).
+For \(Y_0=0\) the first inequality of (7) controls the row
+for \(Y_2\). The second controls all the paired rows above.
+Thus for fixed \(Y_1\) this system is a strict contraction.
 At a root \(Y_0=0\). If \(Y_1=0\) the sequence would vanish
 identically, impossible since \(L(P_m)\ne0\). This proves
 simplicity by \(Y_1=\lambda h u\partial_u\sum p_k u^k\).
@@ -438,10 +522,12 @@ sequence has norm at most one by (7).
 For the difference costs define
 \[
  \begin{split}
- c_z&=\frac{RB_z}{P}\big[l\gamma_*(1+l^2)+R+k(l\gamma_*+R)\big],\\
- c_h&=\frac R{2P}\big[A+l(1+f)R+Cl^2k_1/t+fk\big],\\
- c_1&=\frac1P\big[R(lfR+Cl^2(k_v+k_2/t)+fk_1)
-                                      -c_h(R^2-Ck_2)\big]_+ .
+ Z'&=R B_z(l\gamma_*+R)(1+k),\\
+ H_1&=R[A+l(1+f)R+Cl^2k_1/t+fk],\\
+ H_0&=R[lfR+Cl^2(k_v+k_2/t)+fk_1],\\
+ c_z&=Z'\max(1/P_1^*,q/P_2^*),\qquad c_h=qH_1/(2P_2^*),\\
+ c_1&=\max\left(0,\frac{H_0-c_h(T-Ck_2)}{P_1^*},
+ \frac{H_1+qH_0-c_h(4T-C(k+2k_1+q k_2))}{P_2^*}\right).
  \end{split}
 \]
 For \(j\ge1\) we claim the triple
@@ -473,16 +559,33 @@ after summation. The last terms come from the bracket itself.
 All these series converge by strict positivity of the inverse
 denominators.
 
-Insert (9) in the difference of (4), bounding the factors
-\(j-1\) for \(Y_j\) by \(j\). In units \(R^{j-2}\), the
-coefficient of \(j\) in the proposed \(z\) bound for
-\(Y_{j+2}\) exceeds the linear propagation cost by
-\(c_z(R^2-f-DR-Ck)\). The constant inequality is exactly the
-one defining \(c_z\). For \(h\) the quadratic surplus is
-\(c_h(R^2-f-DR-Ck)\), the linear inequality follows from
-\(2P c_h\) in the definition and the nonnegative surplus from
-\(c_1\), and the constant inequality is that for \(P c_1\).
-This proves the upper solution inequalities. For actual
+Subtract (4) at two roots. Propagate differences of the
+moments with \(A_i,D_i\) at the same endpoint, keeping changes
+of the coefficients as forcing terms. In units \(R^{i-2}\),
+these forcing terms together with the explicit coefficient
+and operator changes in (9) cost \(Z'\) and \(H_1 i+H_0\)
+in the two columns. The part of (9) propagating moment
+differences costs
+\[
+ C c_z(ik+k_1),\qquad
+ C[c_h(i^2 k+2ik_1+k_2)+c_1(ik+k_1)].
+\]
+At \(i=0\) the required inequalities are
+\(P_1^* c_z\ge Z'\) and \(P_1^* c_1+c_h(T-Ck_2)\ge H_0\).
+
+For \(i\ge1\) substitute the preceding row in the difference
+equation. Add its forcing and error costs with factor \(D/R\).
+Write \(j=i-1\). The direct propagation through \(Y_i,Y_{i-1}\)
+uses weights at most \(j\) and \(j^2\) in (8), and the target
+weights are \(j+2,(j+2)^2\), multiplied by \(T\). By (7) the
+coefficients of \(j\) for the field and \(j^2\) for the mesh
+have positive slack. The field constant requires
+\(P_2^* c_z\ge q Z'\). The mesh linear term is covered by
+\(2P_2^*c_h=qH_1\) and the surplus from \(c_1\).
+The mesh constant requires
+\(P_2^* c_1+c_h(4T-C(k+2k_1+q k_2))\ge H_1+qH_0\).
+These are precisely the remaining conditions above.
+For actual
 differences one may add the least multiple of \(R^{j-1}\)
 to the combined bound needed to dominate them. A positive
 multiple must have a contact, since both sequences vanish past
@@ -495,32 +598,16 @@ Initialize triples for \(Y_0,\ldots,Y_{27}\) by (8) with
 \(Y_0=0,\ Y_1=1\), and for \(E_0,\ldots,E_{23}\) by (9).
 In a forward pass apply (4) with (6) at rows \(i=0,\ldots,23\),
 reducing the entries for \(Y_{i+2}\) by componentwise minima.
-For the size entry at \(i\ge1\) also take the minimum with
-the estimate from
-\[
- Y_{i+2}=(A_i+D_iD_{i-1})Y_i-D_i A_{i-1}Y_{i-1}
-                           +E_i-D_i E_{i-1}.
-\]
-In this expression use the bound
-\[
- |A_i+D_iD_{i-1}|
- \le\sqrt{(B^2-u_i)^2+4(1+l^2)B_{\rm re}^2}
-                      +l(2+\gamma_*)B,
-\quad u_i=(1-iH)_+-l^2,
-\]
-where the previous bound gives
-\(|\Re b|\le B_{\rm re}\). Indeed substituting \(F=1+\lambda\gamma b\)
-gives the coefficient as \(u+v b+w b^2\), with real
-\(u_i\le u\le1+l^2,\ |v|\le l(2+\gamma_*),\ 0\le w\le1\).
-Use
-\(|u+w b^2|^2=(u-w|b|^2)^2+4uw(\Re b)^2\) and
-\(\big|u-w|b|^2\big|\le B^2-u_i\), since \(B\ge1.72\).
-The estimate on each difference is still obtained from the
-single step, using the improved predecessor sizes. This is
-valid for any two branches in the box since all the bounds
-apply separately to both endpoints of each product difference.
+At \(i\ge1\) also use the paired equation above. In \(P(x)\)
+take \(x=(1-iH)_+\) in the first square and \(x=1\)
+elsewhere. Bound \(|D_i A_{i-1}|\) by \(Df\).
+For differences propagate the two predecessor differences with
+these bounds, and add the two single-row forcing and error costs,
+multiplying the preceding ones by \(D\) in unscaled units.
+Here the forcing uses the current sizes times the coefficient
+costs in (6).
 
-After the first forward pass do the following refinement twice,
+After the first forward pass do the following refinement three times,
 each time followed by a new forward pass. Use the triple product
 rule on the positive series (5). The bounds for \(\lambda W,v\)
 and the bracket in (4), now with the current triples for \(Y_i\),
@@ -643,6 +730,10 @@ In this case use \(-\lambda e/2\) with
 \(e\in[p_-^3,p_+^2]\) and error \(H b_3\) for \(q_3\).
 For \(q_2\) in all cases multiply \(h\) by the interval for
 its derivative over \([0,H]\), by integration from zero.
+Use \([-b_2,0]\) for the residual sublist derivative. Its sign
+is nonpositive for both signs of a factor since the derivative
+of the reciprocal product has sign \(-\sigma\) and the
+uncorrected coefficient has sign \(\sigma\).
 For the remaining coefficients add the separated interval,
 if present, to the signed or two-sided size interval above.
 
@@ -650,12 +741,50 @@ if present, to the signed or two-sided size interval above.
 
 Retain real polynomials in \(b\) using \(F=1+\lambda\gamma b\).
 In \(\sum_{j=1}^J q_j Y_{j+1}\) let \(W_i\) denote the
-current weight of \(Y_i\). For \(i=J-1,\ldots,0\) save
-\(V_i=W_{i+2}\), then by (4) add \(V_i A_i\) to \(W_i\)
-and subtract \(V_i D_i\) from \(W_{i+1}\). The result is
-\(W_1+\sum_{i=0}^{J-1} V_i E_i\), as \(Y_0=0\).
-Carry the derivatives at fixed \(b\) by the product rule,
-using \(a_i=ih\) through \(i=J\).
+current weight of \(Y_i\). For any polynomials \(V_i\) one
+may subtract \(V_i\) times the zero row
+\[
+ R_i=Y_{i+2}-A_iY_i+D_iY_{i+1}-E_i.
+\]
+Use \(a_i=ih\) through \(i=J\).
+For \(i=J-1,\ldots,0\) choose \(V_i\) by taking the midpoint
+of each interval coefficient of \(W_{i+2}\). Save
+\(B_i^*=W_{i+2}-V_i\), add \(V_i A_i\) to \(W_i\) and
+subtract \(V_i D_i\) from \(W_{i+1}\). The result is
+\[
+ W_1+\sum_{i=0}^{J-1}(B_i^*Y_{i+2}+V_i E_i).
+\]
+Thus uncertainty in a coefficient is charged locally. Only the
+central polynomial propagates backwards.
+
+For the mesh comparison keep a second array \(W_i'\), initialized
+using the derivative intervals for the \(q_j\). Choose \(V_i'\)
+independently as the coefficient midpoints of the incoming
+\(W_{i+2}'\). Save \((B_i^*)'=W_{i+2}'-V_i'\) and use the same
+updates by the product rule, with \(A_i',D_i'\) the usual
+\(h\) derivatives at fixed \(b\).
+
+Here primes on the weights represent divided differences.
+The two midpoint choices need no relation. Indeed label the
+two endpoints 1 and 2, put \(\delta h=h_2-h_1\) and subtract
+from the velocity difference
+\[
+ V_i(b_2) R_i(2)-V_i(b_1) R_i(1)+
+                 \delta h\, V_i'(b_1) R_i(1)=0 .
+\]
+For the first two terms use the same polynomial \(V_i\) at
+both endpoints. In collecting the coefficient of \(\delta h\),
+split a change first in \(b\) at \(h_2\), then in \(h\) at \(b_1\).
+For instance the term added through \(A_i\) has mesh coefficient
+\[
+ V_i(b_1)\frac{A_i(b_1,h_2)-A_i(b_1,h_1)}{\delta h}
+                 +V_i'(b_1)A_i(b_1,h_1).
+\]
+This is enclosed by the stated product rule, by the mean value
+theorem on each real polynomial coefficient. The field change
+uses the ordinary polynomial derivative. The independent
+multiple of \(R_i(1)\) thus permits recentering in both arrays
+even though the center in the first array is constant in \(h\).
 
 The two terms held aside are \(-Y_2/\lambda+2dY_3/3\).
 With \(g_i=D_i-b\) the first two rows of (4) give
@@ -680,18 +809,20 @@ define
 \]
 Then the velocity in (10), apart from \(j>J\), is
 \[
- C(b,h)+U+\sum_{i=0}^{J-1}\widetilde V_i E_i-E_0/\lambda
+ C(b,h)+U+\sum_{i=0}^{J-1}(B_i^*Y_{i+2}+\widetilde V_i E_i)-E_0/\lambda
                     +\mathcal R .                              \tag{12}
 \]
 Indeed the linear logarithm cancels \(b/\lambda\) and the
 quadratic contributes \(-db^2/2\). Thus \(C_*=C(z_*,h)\)
-is the initial velocity, since \(U=O(\lambda)\) and the
-error terms vanish there. Compute the mesh derivative of
-\(C+U\) directly as
+is the initial velocity. To see the limit before recentering,
+take every \(V_i=0\) in the identity and use \(q_j=O(\lambda)\),
+\(b\to z_*\) and \(E_i=O(\lambda^2)\).
+Compute the mesh column of \(C+U\) directly as
 \[
  W_1'+\tfrac{2d}3(A_1'+D_1'D_0+D_1 D_0')+\beta F,
 \]
-where primes hold \(b\) fixed.
+where the products with derivatives denote interval enclosures
+at fixed \(b\), as above.
 
 The logarithmic remainder \(\mathcal R\) has triple
 \[
@@ -710,19 +841,48 @@ Integration from zero gains \(B/(J+1)\) since they contain
 of the logarithmic series.
 
 Use \(\|P\|_B=\sum_j B^j\sup|[b^j]P|\) on interval polynomials.
+For a sharper size bound \(\mathcal N(P)\), also expand at
+\(iB/4,3iB/4\) and take the maximum of the two coefficient
+norms at radius \(\sqrt{B^2/16+B_{\rm re}^2}\). Use the smaller
+of this maximum and \(\|P\|_B\). The two disks and their
+conjugates cover the intersection of \(|b|\le B\) and
+\(|\Re b|\le B_{\rm re}\). All original coefficients are real,
+so only two expansions are needed. Derivative estimates on the
+same intersection bound differences by convexity.
+
 From now on the size entry bounds \(|\dot z-C_*|\), while
 the difference entries apply to the **full** \(\dot z\).
-The polynomial part of (12) contributes
+The polynomial and logarithmic terms of (12) contribute
 \[
- \left(\|U\|_B+d_*(B+Y)D_b/6,\quad B_z\|\partial_b(C+U)\|_B,
-                       \quad \|\partial_h(C+U)\|_B\right).
+ \left(\mathcal N(U)+d_*(B+Y)D_b/6+B Q/(J+1),\quad
+ B_z(\mathcal N(\partial_b(C+U))+Q),\quad\mathcal N((C+U)')\right).
 \]
-Add the logarithmic triple, the refined \(E_0/\lambda\) triple
-and the products of the refined error triples with
-\((\|\widetilde V_i\|_B,B_z\|\partial_b\widetilde V_i\|_B,
-\|\partial_h\widetilde V_i\|_B)\). All polynomial difference
-estimates follow by integrating on straight segments in the
-indicated convex domains.
+Add the refined \(E_0/\lambda\) triple and the products for
+the summands in (12), pairing the refined moment or error triple
+with \((\|P\|_B,B_z\|\partial_b P\|_B,\|P'\|_B)\) for
+\(P=B_i^*\) or \(\widetilde V_i\).
+
+There is another bound for the first entry alone. Write \(L_J\)
+for the sum subtracted in \(U\) from \(j=3\) to \(J\), so
+\(z=b+\lambda(db^2/2+L_J-\mathcal R)\).
+Put \(r=d\lambda b/3,\ c=(d/6-1/2)(1-h)\) and
+\[
+ P_*=(1+r)U+r(c-db^2/3-L_J).
+\]
+For \(e_z=z-z_*-\lambda C_*\) the exact identity is
+\[
+ (1+r)(C+U+\mathcal R-C_*)=
+ P_*+d b e_z/3-d(b-z_*)^2/6+(1+2r)\mathcal R .
+\]
+It follows by expanding \(b^2-z_*^2=2b(b-z_*)-(b-z_*)^2\).
+Consequently take the minimum of the first displayed size
+bound for the polynomial and logarithmic terms and
+\[
+ \frac{\mathcal N(P_*)+d_* B s/3+d_*D_b^2/6+
+             (1+2l d_*B/3)B Q/(J+1)}
+      {1-l d_* B_{\rm re}/3}.
+\]
+This keeps cancellation with the drift of the coordinate \(b\).
 
 ## Tail and angular comparison
 
@@ -745,23 +905,22 @@ only the numerical majorants of the finite sum.
 Call the resulting bounds \(V,L_0,M_0\). For each order
 range in (3) take successive closed bands for \(p\) using
 the following cuts in units of \(1/200\).
-All rows start with
 \[
- 0,50,80,90,100,110,120,130,140,150,156,160,164,168,
- 172,176,178,180,184 .
+ 0,50,80,90,100,110,120,130,140,150,158,164,170,175,180,
+ 184,188,191,194,197,200 .
 \]
-For \(n_0<35\) append \(188,192,194,196,198,200\).
-For \(n_0\ge35\) append \(186,188,190,192,194,196,197,198,199,200\).
-Use 160 equal steps up to \(\lambda_*=.30152>1/\sqrt{11}\)
-with \(J=8\) for \(p_+\le.5\), \(J=10\) for \(.5\le p_-<.8\),
-and \(J=\min(n_0,16)\) otherwise. Override this with 192
-steps and \(J=22\) for \(n_0\ge35,\ p_-\ge.92\).
+For the 15 bands with \(50\le200p_-<188\), split the initial
+interval for \(d\) at its midpoint and run each closed half
+separately. Use 144 equal steps up to \(\lambda_*=.333334>1/3\).
+Take \(J\) to be the minimum of \(n_0\) and the following cutoff.
+Use 8 for \(200p_+\le100\), 10 for \(100\le200p_-<150\),
+16 for \(150\le200p_-<170\) and 22 for \(200p_-\ge170\).
 
 Start the displacement from the line, rotation and mesh
 bounds \(s,L,M\) at zero. For step width \(w\) and step \(i\)
 use \(l_-=(i-1)w,\ l=iw\). In the tube estimates replace
 \(s\) by \(s+\delta\), trying \(\delta=w,2w,4w,8w,16w\)
-in order. Increase \(R\) from 2.35 by .01 up to 4.80 until
+in order. Increase \(R\) from 2.00 by .01 up to 4.80 until
 the contraction test holds, keeping the current radius between
 trials and steps within each band. Check (7), the denominators
 and series conditions above, and accept a step when
@@ -863,9 +1022,9 @@ Run with CPython 3.12.3 and python-flint 0.9.0 from the root.
 
 The checker uses exact rational pivots and sample Newton
 identities of both signs, then interval arithmetic at 192 and
-320 bits respectively for the 22,080 accepted steps. In both
-runs the largest rotation bound is below .973 and the least
-slack in \(g_0\cos L-M-e^L/4\) exceeds .086. The order ranges
+320 bits respectively for the 25,200 accepted steps. In both
+runs the largest rotation bound is below .834 and the least
+slack in \(g_0\cos L-M-e^L/4\) exceeds .654. The order ranges
 enter via the mesh interval, the tail cutoff, the linked difference
 \(|1/n-1/N|=1/(nN)\) and the uniform starting gap.
 The calculation depends on the strict inequalities (7) and
