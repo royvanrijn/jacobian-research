@@ -59207,6 +59207,25 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument with the indicated axial and scalar results."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+          "title": "The axial roots admit no nonidentity affine symmetry at 14, 16, 26 or 36 roots",
+          "scope": "In the noninvertible characteristic-zero planar (16,24) profile a nonidentity affine symmetry of the r roots of the squarefree factor in h=A^28 can only have order two with r congruent to two modulo four, or order five with r congruent to one modulo five. For r=14,16,26,36 all such symmetries are excluded by quotient tree counts, 328 distinct lifts and the Frobenius residue test. The asymmetric cases remain outside this exclusion.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_symmetry.py",
+          "artifact_hash": "sha256:2f2e92ca04018c86f38fc453865e179d81cc800a86f24dbcdad17a2c393b975a",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_symmetry.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact check of 328 normalized points and residue ranks with Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0."
         }
       ],
       "open_questions": [
@@ -486533,6 +486552,31 @@
           "jacobian",
           "dixmier"
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+        "title": "Evidence for the axial roots admit no nonidentity affine symmetry at 14, 16, 26 or 36 roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the noninvertible characteristic-zero planar (16,24) profile a nonidentity affine symmetry of the r roots of the squarefree factor in h=A^28 can only have order two with r congruent to two modulo four, or order five with r congruent to one modulo five. For r=14,16,26,36 all such symmetries are excluded by quotient tree counts, 328 distinct lifts and the Frobenius residue test. The asymmetric cases remain outside this exclusion.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md",
+            "sha256": "010752b3d490e41b852f382eb1c6bac49c63eaea0588306580a0d141e11ddea9",
+            "locator": "Theorem PlanarAxialSymmetryExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_symmetry.py",
+            "sha256": "2f2e92ca04018c86f38fc453865e179d81cc800a86f24dbcdad17a2c393b975a",
+            "locator": "scalar_units, count_branches, certify, check and R14, R16, R26, R36"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
       }
     ],
     "implications": [
@@ -757667,6 +757711,28 @@
           "locator": "Corollary PlanarPartialTwentyFourCutoffElevenSeventySix."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FROBENIUS-TEST",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+          "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md",
+          "sha256": "010752b3d490e41b852f382eb1c6bac49c63eaea0588306580a0d141e11ddea9",
+          "locator": "Theorem PlanarAxialSymmetryExclusion."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -803669,6 +803735,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TEN-ROOT-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md",
+              "locator": "Two quotients with a distinguished leaf, Assumption 1.1 and Proposition 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY"
               ]
             }
           ],
@@ -1222161,6 +1222235,57 @@
           "statements": [],
           "gaps": [],
           "explanation": "All cluster types at 41, 83 and 97, modular derivative congruences and the polynomial gcd test on 49 internal moment rows."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md",
+          "sha256": "010752b3d490e41b852f382eb1c6bac49c63eaea0588306580a0d141e11ddea9",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FROBENIUS-TEST",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+            "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarAxialSymmetryExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Affine symmetry orders, quotient pairs with a marked leaf, exhaustion by normalized lifts and a two-prime residue test."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_axial_symmetry.py",
+          "sha256": "2f2e92ca04018c86f38fc453865e179d81cc800a86f24dbcdad17a2c393b975a",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FROBENIUS-TEST",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+            "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Reduced coefficient tables, nonsingular lifts, scalar units and Frobenius ranks at 4021 and 5441."
         }
       ]
     },

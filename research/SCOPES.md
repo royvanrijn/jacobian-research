@@ -39515,6 +39515,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument with the indicated axial and scalar results.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY
+
+[The axial roots admit no nonidentity affine symmetry at 14, 16, 26 or 36 roots](jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md)
+
+**Exact scope:** In the noninvertible characteristic-zero planar (16,24) profile a nonidentity affine symmetry of the r roots of the squarefree factor in h=A^28 can only have order two with r congruent to two modulo four, or order five with r congruent to one modulo five. For r=14,16,26,36 all such symmetries are excluded by quotient tree counts, 328 distinct lifts and the Frobenius residue test. The asymmetric cases remain outside this exclusion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact check of 328 normalized points and residue ranks with Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

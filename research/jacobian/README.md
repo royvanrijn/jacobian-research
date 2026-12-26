@@ -395,6 +395,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Local coordinates recover higher residue conditions inside the negative cluster | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md) |
 | Prime conductor reduction excludes twelve, twenty-four and twenty-eight axial roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md) |
 | Common partial degree 24 with leading-coefficient degree below 1176 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md) |
+| The axial roots admit no nonidentity affine symmetry at 14, 16, 26 or 36 roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
