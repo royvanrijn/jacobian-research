@@ -216,10 +216,19 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | None, \(21\le N\le50\) | \(1/2000<S_{\rm sh}<17/2\) |
 | None, \(51\le N\le200\) | \(1/2000<S_{\rm sh}<8\) |
 | None, \(N\ge201\) | \(1/2000<S_{\rm sh}<31/4\) |
-| One side with \(P=1,\ 15\le N\le100\) | \(3/10<S_{\rm sh}<6\) |
-| One side with \(P=1,\ 101\le N\le500\) | \(3/10<S_{\rm sh}<5\) |
-| One side with \(P=1,\ 501\le N\le5000\) | \(3/10<S_{\rm sh}<4\) |
-| One side with \(P=1,\ N\ge5001\) | \(3/10<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 15\le N\le100\) | \(17/50<S_{\rm sh}<6\) |
+| One side with \(P=1,\ 101\le N\le500\) | \(17/50<S_{\rm sh}<5\) |
+| One side with \(P=1,\ 501\le N\le5000\) | \(17/50<S_{\rm sh}<4\) |
+| One side with \(P=1,\ N\ge5001\) | \(17/50<S_{\rm sh}<3\) |
+
+In the four \(P=1\) rows, put
+\(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
+Exclude also the three regions
+\[
+ (X\le1/6,\ S_{\rm sh}\le2/5),\quad
+ (X\le1/12,\ S_{\rm sh}\le9/20),\quad
+ (X\le1/40,\ S_{\rm sh}\le1/2).
+\]
 
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
 \(N\ge J\), and the both-private, weighted curvature, fully shared
@@ -303,13 +312,14 @@ Both this comparison and the degree-two interlacing bounds
 allow countably many shared rows with a common Gaussian strength
 included in the shared curvature.
 
-For ordinary columns the [shifted functional moment theorem](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
-gives disjoint arguments for \(S_{\rm sh}\le3/10\) at every order.
-It uses the [exponential section comparison](MULTIVARIATE_PRIVATE_ONE_ROOT_FLOW.md)
-and [normalized motion](MULTIVARIATE_PRIVATE_ONE_NORMALIZED_MOTION.md).
-Multiplication of the test products by \(w-1\) removes the
-endpoint term. For roots of larger modulus a direct factorial
-estimate bounds the high moments after a fraction of the order.
+For ordinary columns the [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
+gives disjoint arguments for \(S_{\rm sh}\le17/50\) at every order.
+It also gives the three additional exclusions in the table discussion.
+It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
+by keeping the first tail probability separate from the decay
+of later probabilities. For a shared row \((2,3)\) with private
+row \((1,0)\), a Möbius comparison cancels a denominator in
+the logarithmic velocity.
 The fully shared and one-private-unit parts of the table remain
 open in general.
 
