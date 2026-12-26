@@ -12,21 +12,25 @@ An empty list has \(S=X=0\). Equal rows contribute a positive
 constant at each order. The private factorial cancels the other
 factorial in the binomial coefficient.
 
-**Theorem.** In any finite dimension, if \(S\le9/20\), the
-complex roots of \(Q_n,Q_{n+1}\) have disjoint arguments at
-every positive starting order. All roots at orders \(m\ge14\)
-are simple. For \(n\ge14\) every cross-order pair has smaller
-angular distance in radians greater than
+**Theorem.** In any finite dimension with one private unit,
+\(S\le1/2\) implies SFC(2) at every positive starting order
+over every characteristic-zero field.
+
+More precisely, if also \(X\le1/3\), the complex roots of
+\(Q_n,Q_{n+1}\) have disjoint arguments at every positive
+starting order. All roots at orders \(m\ge14\) are simple.
+For \(n\ge14\) every cross-order pair has smaller angular
+distance in radians greater than
 \[
                          \frac{1}{300n(n+1)}.                    \tag{1}
 \]
-The same bound (1) and simplicity hold in the second range
-\[
-           n\ge512,\qquad S\le1/2,\qquad X\le1/3 .
-\]
-In particular SFC(2) holds on the indicated supports and
-orders over any characteristic-zero field by rational Bézout
-identities.
+This gives physical coprimality over any characteristic-zero
+field by rational Bézout identities. If \(X>1/3\), a row
+attaining it has \(DX\le1/2\), so \(D=1\) and \(X=1/2\).
+It exhausts the allowed mass. The
+[shared unit-gap theorem](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md)
+at twist zero gives coprimality in this case. We make no
+angular claim for this exception.
 
 For example the two shared rows \((3,2),(9,10)\) have
 \(S=13/30\) and \(X=1/3\). A new ingredient for the decreasing
@@ -40,13 +44,17 @@ A separate estimate on the starting exponential sections
 is useful here. A recurrence through the twelfth moment
 of the integral remainder gives a sector bound for its
 logarithmic derivative along paths between orders. This
-strengthens the starting gap to (10) below.
+strengthens the starting gap to (10) below. For the finite
+orders we stop the comparison at a direct bound on all powers
+of a shift operator. The weaker monotonicity needed there and
+a second cancellation for increasing rows are explained in the
+[short-order argument](#the-remaining-finite-orders-at-curvature-one-half).
 
 Write M for the [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md).
 We also obtain an [effective paired error](#the-linear-interpolation-of-the-means)
 for the interpolation in the
 [linked solution theorem](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md)
-on the first range. Its constants are coarse. For (1) we integrate
+on the smaller range \(S\le9/20\). Its constants are coarse. For (1) we integrate
 tighter bounds on a different path with the same final arguments.
 
 [Edo and van den Essen, Proposition 3.5](https://arxiv.org/pdf/1304.3956)
@@ -76,7 +84,7 @@ of \(Q_m\) by successive ratios. Set \(t_i=t\) from zero to one,
 except that a chosen anchor row stays at 1. Without an anchor
 we start at the roots of \(E_m(mu)=\sum_{j=0}^m(mu)^j/j!\).
 
-Put \(s=9/20\). For \(n<256\) use the following table. Choose
+First prove the angular bound for \(S\le s=9/20\). For \(n<256\) use the following table. Choose
 a row attaining \(X\) for the anchor whenever specified by its
 larger entry and gap. The displayed lists complete the total to
 \(s\), allowing zero padding. Anchors use the first \(D\) entries.
@@ -629,7 +637,7 @@ This proves (1).
 
 ## A sharper separation for the starting sections
 
-For the second range of the theorem we need (3) for the sections
+To reach curvature one half at large orders we need (3) for the sections
 at every \(n\ge512\) with
 \[
                         k=.58,\qquad b=5.                       \tag{10}
@@ -960,12 +968,324 @@ a=1536   (.91,12) (.95,8)  (.974,5.3) (.989,3.6) (U,2.7)
 
 The checker verifies \(L(1),R(1)<1,\ \sin R(1)<.58\) and
 \(M_*+.01<5\). Integration with (10) proves (1) in this
-second range, and the same comparisons prove simplicity.
-The next section concerns only the first range.
+large-order range, and the same comparisons prove simplicity.
+
+## The remaining finite orders at curvature one half
+
+Assume \(14\le n<512,\ S\le1/2,\ X\le1/3\).
+Two changes to the comparison are useful. First, the direct
+boundary estimate controls **all powers** at its cutoff. We
+can stop the shift there. Before the cutoff it suffices to
+dominate a sequence by one application of the shift plus
+diagonal. This allows entries to fall as the diagonal grows.
+Second, for an increasing row we keep the first cancellation
+in each of twelve alternating sums. In particular we can start
+every path from the exponential sections from order 128.
+
+The [short-order checker](verify_multivariate_private_one_short_velocity.py)
+uses only finite sums in the motion and certifies the starting
+gaps separately. We give the coverage and the changes to F
+and (5) here. As above, write \(N=n+1,\ \epsilon=1/(nN)\).
+
+### Shared rows and paths
+
+For \(14\le n<128\) first handle three families directly.
+In this paragraph \((d,D)\) denotes the larger entry and gap,
+with **both** orientations allowed. The lists of rows are
+\[
+        [(8,2)],\qquad [(3,1),(6,1)],\qquad [(4,1),(4,1)].
+\]
+Each uses all the mass. There are nine choices up to permutation,
+and we check (1) without moving any factor.
+
+Otherwise use the following table for these orders. When present
+the anchor has a largest mass, and exactly its factors are fixed
+at time one. At a tie at \(1/5\) use the gap-two row if present.
+
+| Condition | Anchor \((d,D)\) | Comparison masses | Cases |
+| --- | --- | --- | --- |
+| \(X=1/3\) | \((3,1)\) | \(1/3,1/7,1/42\) | 3, 3i |
+| \(X=1/4\) | \((4,1)\) | \(1/4,1/5,1/20\) | 4, 4i |
+| \(X=1/5\), gap one | \((5,1)\) | \(1/5,1/5,1/10\) | 5 |
+| \(X>1/6\), gap two | \((d,2),\ d=9,10,11\) | \(2/d,2/d,1/2-4/d\) | 9, 10, 11 |
+| \(X\le1/6\) | none | \(1/6,1/6,1/6\) | 6 |
+
+The suffix i means increasing in the first two lines, with the
+unsuffixed case there decreasing. In the other anchored lines
+the same bounds apply to both signs. Indeed \(DX\le1/2\)
+for a row attaining the maximum, so above \(1/6\) only gaps
+one and two occur. With a \(1/3\) removed, a remaining gap
+at least two has each mass at most \(1/12\), and the gap-one
+possibility \(1/6\) was handled directly. Thus the remaining
+cap is \(1/7\). With a \(1/4\) removed the corresponding
+bounds are \(1/8\) and \(1/5\). This proves weak majorization
+by the part of each list after the anchor.
+
+For \(128\le n<512\) move every factor. For \(X=1/d,\ d=3,4\)
+use \((1/d,1/2-1/d)\). Distinguish the sign of one factor
+from a row attaining \(X\), using \(\ell=0\) if decreasing.
+These are the cases 3+, 3−, 4+, 4−, with + for increasing.
+This works for a gap of two as well, since the remaining factor
+is included in the second mass. Otherwise \(X\le2/9\) as
+above, so use \((2/9,2/9,1/18)\), case 5free.
+
+### Finite disk and mesh parameters
+
+Use the disk lemma with \(s=1/2,\ P\le.70\) for \(14\le m\le512\).
+The constants \(c_m\) for successive ranges beginning at
+\(14,16,18,30,44,64\) are
+\[
+                 .54,\quad .57,\quad .60,\quad .65,\quad .70,\quad .74 .
+\]
+The bounds on the factors in (2) are unchanged. In fact if
+\(X\le1/4\), then \(\sum x/(1-(1+h)x)\le(1/2)/(1-(1+1/14)/4)<.70\).
+For \(X=1/3\) we have the previous bound \(.50+.20\).
+The checker repeats the subdivision and winding test with
+these parameters, including the upper order 512.
+
+In a block \(a\le n<b\), take \(H=1/a,\ U=\exp(-c_a/\sqrt b)\).
+Each line gives an interval of starting orders to partition
+into blocks of the listed width.
+
+| Orders | Width | Multiplier \(p_1\) in percent |
+| --- | --- | --- |
+| 14–31 | 1 | 100 at 14, 18, 21, 22, 25, otherwise 114 through 17 and 110 thereafter |
+| 32–47 | 2 | 106 except 110 at \(a=34\) |
+| 48–79 | 4 | 100 |
+| 80–127 | 8 | 92 |
+| 128–159 | 4 | 87 |
+| 160–191 | 8 | 85 |
+| 192–255 | 8 | 80 |
+| 256–319 | 16 | 76 |
+| 320–383 | 16 | 74 |
+| 384–511 | 16 | 72 |
+
+Use the [finite modulus grid](#modulus-intervals-and-continuation)
+starting at upper radius .30. Again take \(K=b\) first.
+For each subsequent interval compute the original finite
+cutoff \(k\) there and take
+\[
+ K=\min(a-1,\max(2,\lfloor(k p_1+50)/100\rfloor)).
+\]
+Add one on the last interval at \(a=21,25\). The cutoffs
+are weakly decreasing. For a time box \([t_0,\tau]\), let
+\(B=.70\) on the lists with \(1/3\), and otherwise
+\(B=\sum x/(1-(1+H)x)\). Write \(B_f\) for this last sum
+restricted to fixed entries, replacing it by \(B_x\) for
+a single fixed \(1/3\) or \(1/4\). Then
+\[
+              \partial_w\log G_h(w)\le q=\tau B+(1-\tau)B_f
+                    \qquad(0\le w\le1).
+\]
+Indeed the total unweighted bound is \(B\) and that on the
+fixed part is \(B_f\). Use this \(q\) in the finite formula
+for \(T\) with exponentials and upper order \(b\).
+
+Use \(v_\tau(x)\) from the comparison before (5) on the moving
+list and \(v_1(x)\) for fixed entries. For a fixed gap-one
+\(1/3,1/4\) take parameter \(x\) instead. For a moving
+distinguished \(1/d\) take \(\tau/d\) if decreasing and
+\(\tau/(d-1+\tau)\) if increasing. These use the actual
+decreasing slope at \(\ell=0\) or the increasing slope
+bound \(1/(d-1)\). Keep the first count Bernoulli for
+3i, 4i, 3+, 4+. All other counts are bounded by geometric
+laws as in F. Put
+\[
+ g_0=\prod_i(1-v_i),\quad a_0=1-g_0,\quad
+ p=1-\frac{g_0}{a_0}
+ \left(\sum_i v_i+{\bf1}_{\rm Bernoulli}\frac{v_1^2}{1-v_1}\right).
+\]
+This is the ratio of the second tail to the first, since
+the Bernoulli odds are \(v_1/(1-v_1)\). The convolution
+argument of F includes Bernoulli laws. On the undistinguished
+list the geometric transfers apply as before. Use F(2) with
+\(\lambda=a_0/p\). In F(5) use the previous \(F,B'\), omitting
+the first entry from both in 3, 4, 3−, 4− because \(\ell=0\)
+for this entry at both meshes.
+
+### Stopping at the boundary
+
+On indices \(0,\ldots,K\) put
+\[
+ (Wz)_j=z_{j+1}+d_jz_j,\quad d_j=jH\quad(j<K),\qquad (Wz)_K=z_K .
+\]
+This choice uses the direct estimate
+\(\left|(W_h^iZ)_K\right|\le T|\kappa|\) **for all** \(i\ge0\).
+Thus if \(z\) covers that boundary cost and the earlier
+entries, induction gives \(\left|(W_h^i Z)_j\right|\le(W^i z)_j\)
+through \(K\). At \(K\) simply apply the direct estimate again.
+The actual diagonal before \(K\) is at most \(d_j\), also for
+indices beyond the lower order in a block.
+
+In F(4) require
+\[
+                         z\ge0,\qquad Wz\ge z .                    \tag{16}
+\]
+This replaces monotonicity of the entries. It is enough because
+\(W\) is positive, so \(W^i z\) increases weakly with **the
+power** \(i\). This gives stochastic comparison for the count
+law. The tail operator uses coefficientwise bounds on tail
+probabilities. The marked terms in F(5) are still increasing
+in the power. Indeed \(iW^iy\) is increasing, and in
+\[
+                  \sum_{l=0}^{i-1}W^l P W^{i-1-l}y ,
+                  \qquad P=\operatorname{diag}(0,1,\ldots,K),
+\]
+the old terms increase by (16) on the right and a nonnegative
+term is added. This sum bounds insertions of a diagonal
+difference before \(K\). At \(K\) the mesh error needs only
+the two direct bounds since \(U_i=0\) for \(i\ge K\) in F(7).
+Thus the same resolvents give F(5) on the stopped interval.
+
+Here are the other details needed to use that comparison.
+Use \(\gamma_j=\max(.6,1-j/b)\) in F(4), which dominates both
+mesh weights. For \(y\) take \(f_0=1\) and
+\[
+               f_{j+1}=(1-r_*-jH)_++10^{-8}
+                    \quad (0\le j<K-1)
+\]
+where \(r_*\) is the upper modulus for this interval. For
+\(z^u,z^h\) use F(5). Use the same choices of boundary addition
+\(E\) as in F for a finite comparison, with \(b(b-1)\) for
+the upper bound on \(nN\). At \(L=K-1\) prescribe
+\[
+   z_K=(1-\eta)z_L+E,\qquad \eta=\min(.9,d_L).
+\]
+Since \((Az)_K=z_K/(1-p)\) for \(A=(I-pW)^{-1}\), this replaces
+the initial values in [F's elimination](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md#reproducing-the-elimination)
+by
+\[
+       M_L=\frac{1-p\eta}{(1-p)(1-pd_L)},\qquad
+       P_L^*=0,\qquad Q_L^*=\frac{pE}{(1-p)(1-pd_L)} .
+\]
+The remaining elimination is identical. In the forward pass
+combine \(C_*M_j+D_*\) before multiplying by \(z_j\) to avoid
+interval inflation. The checker verifies the positive divisors,
+positive entries after index zero, (16), and the tests on
+\(y_K,z^h_K\) in F. At \(L\) condition (16) follows from
+\(\eta\le d_L\). The maximum-ratio proof in F now gives
+simplicity and the single-root bounds, including the argument
+before division by \(L(w)\).
+
+When taking maxima for the sources of a pair, extend solutions
+from shorter cutoffs constantly. These still satisfy (16) on
+the longer interval, and so does their maximum by positivity.
+The extension covers every power at and beyond the shorter cutoff
+by the direct estimate in its own interval. For the homogeneous
+part use the solution on the chosen interval as in F. The
+least-multiple argument there uses a sum of two sequences
+satisfying (16) and the strict slack for \(y\), so proves (5)
+with the same split. Extend pointwise bounds constantly after
+\(K\) for the velocity sums. This covers \(Z\) and \(H_i\) by
+the boundary tests and \(U_i\) by its zero continuation.
+In particular the finite \(L_j(y)\) of F(9) is used in full.
+Its uniform simplification would require monotone entries.
+
+### Alternating coefficients at finite orders
+
+Use F(8) and the finite version of F(9) on the moving list,
+increasing the upper index to \(b-1\) in the nonnegative
+bounds as before. Use the decreasing refinement for 3−, 4−
+and (5a), (5b) for 3−, with \(1/5\) for the residual bound.
+All cutoffs in 3− exceed eight, so the retained pure shifts
+are reached before the stopped boundary. Their charge is
+covered before the probability comparison exactly as in (5a).
+
+For 3+, 4+ take the first alternative of \(\Phi_x\) for
+**both** costs of the distinguished factor. We can subtract a
+positive correction from each. In F(8) the coefficient at index
+\(j\ge1\) of the shifted functional \(Z_j\), up to a global
+sign, is
+\[
+                      \sum_{i=j}^n C_i D_{ij}(h)/(i+1).
+\]
+The signs alternate. Successive absolute terms have ratio at
+most \(\tau B_x(i+1)/(i+2)\). For \(1\le j\le12\), the amount
+saved over the first term is at least the second absolute
+term minus the third. It is therefore at least
+\[
+ e_j=\frac{1-(j+1)H}{j+2}
+ \left(1-\tau B_x\frac{j+2}{j+3}\right)
+ t_0^j\prod_{i=1}^{j+1}\frac{B_x}{1+B_x(1+\tau i)H}.
+\]
+Indeed \(\ell/D\le1,\ t i/D\le\tau i\) and
+\(D_{j+1,j}=1-(j+1)h\). Here \(n\ge128\), so all these
+terms occur at both orders. Subtract
+\[
+       \sum_{j=1}^{12} e_j z^u_j,\qquad
+       \sum_{j=1}^{12} e_j(z^h_j-{\bf1}_{j=1})
+\]
+from the respective costs. At \(j=1\) the mesh estimate in
+F(9) already used \(H_1-\xi\), which accounts for the one
+unit withheld in the second sum. No coefficient-derivative
+estimate is changed.
+
+Use 24 equal time intervals for \(a<32\) and for 3+, 3−,
+and 16 otherwise. The integration above gives \(L(1),R(1)<1\).
+For \(128\le n<512\) the checker verifies
+\[
+       \sin R(1)<k,\qquad M_*+.01<5.4,\qquad
+       k=\begin{cases}.61&n<160,\\ .62&n\ge160.\end{cases}
+\]
+For \(14\le n<128\) round \(\sin R(1), M_*+.01\) separately
+upward to multiples of \(10^{-6}\), verifying strict upper
+bounds with Arb. Use the resulting two numbers in (3) for
+each starting pair of this case and block.
+
+### Accounting for the starting roots
+
+Below starting order 128 use the normalized recurrence with
+constant coefficient one. Acb isolates all \(m\) roots at each
+of \(m=n,N\). The 22 starting families consist of the nine
+direct cases, both orientations of six anchors and the exponential
+section. Test (3) with the unit-circle chord as above. For
+the direct cases use \(k=0\) and shift \(.01\epsilon\) and
+conclude (1) at once.
+
+At \(128\le m\le512\) we certify sections more efficiently
+using \(J_m(z)=1-e^{-mz}E_m(mz)\). The following two identities
+give a test at a candidate center \(c\ne0\):
+\[
+ J'_m(z)=\frac{m^{m+1}}{m!}e^{-mz}z^m,\qquad
+ \frac{J_m(c)-1}{J'_m(c)}=-\frac{v_m}{m},\quad
+ v_0=1,\quad v_j=1+\frac{j}{mc}v_{j-1}.
+\]
+The second follows by dividing the section of degree \(j\) at
+\(mc\) by its leading term. Set \(\rho=2^{-32}\). The checker
+verifies \(|c|>1/4,\ 2|v_m|<m\rho\). For \(|z-c|\le\rho\)
+the binomial and exponential series give
+\[
+        |J'_m(z)/J'_m(c)-1|\le e^{5m\rho}-1<1/2.
+\]
+Integrating on the segment from \(c\) and applying Rouché
+on the boundary against \(J'_m(c)(z-c)\) shows that the disk
+contains exactly one zero of \(J_m-1\), hence of the section.
+
+For reproducible trial centers, predict a new root from an
+old one \(u\) by multiplying it by
+\(\exp(-(\log u+1-u)/(m(1-u)))\) with the upper argument,
+then use up to ten Newton steps on \(J_m-1\). Evaluate \(J_m\)
+for this prediction by the exponential tail starting at term
+\(m+1\). A new negative real center at odd order is found by
+bisection in \([-2,0]\). Floating point is used only to propose
+centers. The residual tests use their actual binary values.
+
+The circumscribed squares of the upper disks have positive
+imaginary part and strictly ordered disjoint argument intervals.
+At odd order also check a negative real center whose square is
+in the left half-plane. Its unique zero in the disk is real by
+conjugation, so only its real interval is needed. This accounts
+for \(m\) distinct roots with reflection. For two upper roots
+with arguments \(\alpha,\beta\), reflecting one can only increase
+the chord since \(\cos(\alpha-\beta)-\cos(\alpha+\beta)
+=2\sin\alpha\sin\beta\ge0\). Thus the upper pairs suffice for
+(3), with the constants just given and shift \(5.4\epsilon\).
+The [integrating factor argument](#integrating-the-rotation)
+now proves (1) for the remaining starting orders.
 
 ## The linear interpolation of the means
 
-Here we give explicit finite-order constants for the velocity
+We give explicit finite-order constants for the velocity
 part of the [linked solution estimate](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md#laws-and-conclusions).
 Use its factorial specialization on the same supports, \(S\le9/20\).
 For each factor put \(C=D/b,\ \alpha=\sigma(\ell-D)/D\) with
@@ -1171,8 +1491,25 @@ root-sector boxes and 30,798 radial derivative boxes. The two
 circle tests covered 7,256 rectangles across orders 14 through
 768 and 12,300 rectangles across orders 512 through 1536.
 The velocity checks cover 9,968 time boxes in total. The endpoint
-tests for (7) apply only in the first curvature range. See [M's replay](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#integration-and-replay)
+tests for (7) apply only for \(S\le9/20\). See [M's replay](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#integration-and-replay)
 for inherited checks.
+
+The [short-order checker](verify_multivariate_private_one_short_velocity.py)
+supplements these tests.
+
+~~~sh
+.venv/bin/python research/factorial/image-rigidity/verify_multivariate_private_one_short_velocity.py --workers 9
+.venv/bin/python research/factorial/image-rigidity/verify_multivariate_private_one_short_velocity.py --workers 9 --extra-bits 128
+~~~
+
+It uses 100 bits for the disk tests, 256 for motion,
+\(3m+128\) for the starting polynomials below starting order
+128, \(2m+128\) for the section residuals and 128 for the
+subsequent chord tests before the optional increase. Both
+internal runs checked 12,188 disk rectangles, 540 velocity
+blocks with 10,512 time boxes, 15,358,156 pairs below starting
+order 128 and 11,040,736 section pairs up to reflection from
+128 through 511.
 
 The [residual implication](MULTIVARIATE_ALL_DEGREE_REDUCTION.md#the-residual-implication)
 still includes one-private-unit and fully shared profiles.

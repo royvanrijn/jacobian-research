@@ -216,13 +216,13 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | None, \(91\le N\le240\) | \(1/10<S_{\rm sh}<27/4\) |
 | None, \(241\le N\le10^6\) | \(1/10<S_{\rm sh}<13/2\) |
 | None, \(N\ge10^6+1\) | \(1/10<S_{\rm sh}<11/2\) |
-| One side with \(P=1,\ 15\le N\le80\) | \(9/20<S_{\rm sh}<4\) |
-| One side with \(P=1,\ 81\le N\le150\) | \(9/20<S_{\rm sh}<7/2\) |
-| One side with \(P=1,\ 151\le N\le1000\) | \(9/20<S_{\rm sh}<13/4\) |
-| One side with \(P=1,\ 1001\le N\le1500\) | \(9/20<S_{\rm sh}<3\) |
-| One side with \(P=1,\ 1501\le N\le3000\) | \(9/20<S_{\rm sh}<29/10\) |
-| One side with \(P=1,\ 3001\le N\le10^9\) | \(9/20<S_{\rm sh}<57/20\) |
-| One side with \(P=1,\ N\ge10^9+1\) | \(9/20<S_{\rm sh}<15/8\) |
+| One side with \(P=1,\ 15\le N\le80\) | \(1/2<S_{\rm sh}<4\) |
+| One side with \(P=1,\ 81\le N\le150\) | \(1/2<S_{\rm sh}<7/2\) |
+| One side with \(P=1,\ 151\le N\le1000\) | \(1/2<S_{\rm sh}<13/4\) |
+| One side with \(P=1,\ 1001\le N\le1500\) | \(1/2<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 1501\le N\le3000\) | \(1/2<S_{\rm sh}<29/10\) |
+| One side with \(P=1,\ 3001\le N\le10^9\) | \(1/2<S_{\rm sh}<57/20\) |
+| One side with \(P=1,\ N\ge10^9+1\) | \(1/2<S_{\rm sh}<15/8\) |
 
 In the four fully shared rows take either orientation with
 \(\sum_i d_i^3/a_i^2\ge0\), where \(d_i=b_i-a_i\).
@@ -261,21 +261,16 @@ positive constant in that theorem and \(\ell_0\) is its real
 balance value (3). These restrictions apply at every \(Y\)
 and cover the entire remaining private range for \(N\ge10^9+1\).
 
-In the seven private rows put
-\(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
-Exclude also
-\[
-                  S_{\rm sh}\le1/2,\qquad
-                  (X\le1/40\ \text{or}\ N\ge513).
-\]
-For \(N\ge513\) the
-[finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md#reaching-shared-curvature-one-half)
-gives separation for \(X\le1/3\). If \(X>1/3\) the row
-attaining it has gap one since it contributes at least
-its gap times \(X\). Its larger entry is necessarily two.
-This uses all the allowed curvature, leaving a single
-unequal shared row. Apply the following exclusion with
-zero additional curvature.
+The lower bound \(1/2<S_{\rm sh}\) in the seven private rows
+uses the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md).
+For \(S_{\rm sh}\le1/2\) it gives angular separation whenever
+the maximum relative shared gap \(X=\max_{\rm shared}
+|a_i-b_i|/\max(a_i,b_i)\) is at most \(1/3\), taking
+\(X=0\) on the empty list. If \(X>1/3\) the row attaining it
+has gap one since it contributes at least its gap times \(X\).
+Its larger entry is necessarily two. This uses all the allowed
+curvature, leaving a single unequal shared row. Apply the
+following exclusion with zero additional curvature.
 
 In all seven rows exclude any profile with a shared unit
 gap whose other shared rows have combined curvature below
@@ -455,7 +450,7 @@ as well, leaving the smaller orders in the residual implication
 above.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
-gives disjoint arguments for \(S_{\rm sh}\le9/20\) at every order,
+gives disjoint arguments for \(S_{\rm sh}\le1/2,\ X\le1/3\) at every order,
 with gap greater than \(1/(300n(n+1))\) for \(n\ge14\). It combines
 a disk bound for finite orders with the
 [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md),
@@ -465,11 +460,13 @@ For a decreasing shared row \((3,2)\) the finite argument
 retains a common polynomial of degree eight at both meshes and
 bounds its angular effect as a single sine sum.
 A recurrence through the twelfth moment of the exponential
-remainder strengthens the starting angle estimate. This gives
-the same final gap for \(S_{\rm sh}\le1/2,\ X\le1/3,\ n\ge512\).
+remainder strengthens the starting angle estimate for \(n\ge512\).
+At [shorter orders](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md#the-remaining-finite-orders-at-curvature-one-half)
+a direct bound on all powers stops the recurrence at a finite
+index. This allows decreasing entries in the comparison and
+retains a second alternating cancellation for increasing rows.
 The [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
-gives the additional exclusion for \(X\le1/40\) in the table discussion.
-It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
+refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
 by keeping the first tail probability separate from the decay
 of later probabilities.
 
