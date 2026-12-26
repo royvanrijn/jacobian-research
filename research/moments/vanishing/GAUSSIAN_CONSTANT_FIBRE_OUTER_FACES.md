@@ -1,0 +1,443 @@
+# The constant quadratic fibre over two Gaussian bases
+
+In a circular base frame \(W,Z\), write \(h=2WZ+Y^2\), with
+\(E[W^iZ^jY^l]=[i=j]i!E[Y^l]\) and \(Y\) standard Gaussian.
+Use the equivalent presentations
+\[
+ P=aY^2+B(W,Z)Y+g(W,Z)=a h+B(W,Z)Y+G(W,Z),\quad G=g-2aWZ .
+\]
+Here \(a\) is constant. A pure phase has \(E[P^m]=0\) for all
+positive \(m\). It is safe if all fixed polynomial markers \(Q\)
+satisfy \(E[QP^m]=0\) eventually. This is the family \(H(2,1)\).
+
+**Theorem HF.** Every pure phase in this family of total degree
+at most nine is safe. Homogeneous phases are covered in every
+degree. More generally, a failure requires the outer face described
+below in one of the two orientations of the base pair. It also
+requires at least five terms by [FT](../../foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md).
+These are necessary conditions. Existence of a failure remains open.
+
+The key restriction comes from [the divisor theorem VD](../../foundations/extended-geometry/GAUSSIAN_VERTICAL_DIVISOR.md).
+At a pole of the volume over the zero fiber, derivatives in a
+bounded direction retain enough vanishing to read off root
+multiplicities. In the case where both circular coordinates
+grow at the same rate one must also test motion of the center
+of the angular root. In that case the surviving forms become
+one-sided after rotating the ordinary Gaussian coordinates.
+
+## The base-marker question is the same problem
+
+Take any characteristic-zero field and two independent standard
+Gaussian bases \(U_1,U_2\). The [actual-generation theorem](../../../unpublished/gaussian-constant-fibre-base-marker-certificates/main.tex)
+(Theorem with label thm:actual and the final two-base section)
+says that the base periods generate the actual marked module
+over \(K[t]\langle\partial_t\rangle\). If they are polynomials
+then the whole module consists of polynomials. Conversely every
+base marker is an original marker. Thus on pure phases universal
+base-marker polynomiality and universal safety are equivalent,
+including when \(a=0\). This implication uses the field theorem,
+without a specialization hypothesis on a general ring.
+
+The orthogonal change to a Witt pair means
+\(W=(U_1+iU_2)/\sqrt2,\ Z=(U_1-iU_2)/\sqrt2\) after scalar extension.
+It identifies all base markers and all original markers with their
+counterparts in the other frame. Polynomiality descends coefficient
+by coefficient. It also ascends for a fixed phase by writing each
+marker as a finite linear combination of monomials. For universal
+claims one can test over \(\mathbb C\): the finitely generated
+field of coefficients of a phase embeds there, and a failure of
+safety is witnessed by a single monomial. Therefore the two-base
+gate, the two-base safety assertion and the circular \(H(2,1)\)
+purity-to-safety assertion stand or fall together. The same holds
+at each degree bound. Conditional integration depending on the
+time variable does not by itself give a fixed binary phase.
+
+## Necessary outer face
+
+For each term \(c W^i Z^jY^k\) of \(G+YB\), put \(e=i+j+k\),
+\(q=i-j\). Here \(k\) is zero or one. If \(P\) is pure and unsafe,
+both charge signs occur by [IC](GAUSSIAN_INVARIANT_CORE_SCALAR_CLASSIFICATION.md).
+Also [WF](GAUSSIAN_W_SQUARE_SCALAR_REDUCTION.md#the-full-quadratic-family)
+gives
+\[
+  (\deg_Z G\ge3\ \text{or}\ \deg_Z B\ge2),\qquad
+  (\deg_W G\ge3\ \text{or}\ \deg_W B\ge2).                    \tag{1}
+\]
+In particular the total degree \(d\) is at least three, and using
+\(G\) in place of \(g\) preserves the tests. The all-cubic result
+in [the ternary boundary manuscript](../../../results/gaussian-boundary/manuscript.tex)
+also excludes degree three.
+
+**Proposition HO.** Under these failure hypotheses, up to \(W,Z\)
+exchange there is a rational \(\lambda\ge1\) such that, setting
+\[
+ n=\max(e-\lambda q),\qquad
+ Q(z)=\sum_{e-\lambda q=n} c(-1/2)^j z^q,\qquad
+ Q_B(z)=\sum_{\substack{e-\lambda q=n\\ k=1}} c(-1/2)^j z^q ,
+\]
+one has a common \(z_0\ne0\) with
+\[
+  \operatorname{mult}_{z_0}Q>n,\qquad
+  \operatorname{mult}_{z_0} Q_B>n-3 .                          \tag{2}
+\]
+The zero polynomial has infinite multiplicity. For \(\lambda=1\)
+all top terms have the same \(j,k\), with \(2j+k=n\ge5\).
+Their coefficient polynomial in \(W\) cannot be a monomial
+times a power of one linear factor with its two extreme
+charges of opposite signs. The last exclusion is proved below.
+
+### Orders on the circular chart
+
+Take the divisor from VD with \(H=h/2\). The form \(\omega\)
+is a nonzero constant times \(d\log W\wedge dY\wedge dh\).
+If \(Y\) stays bounded we may take \(W\) growing by exchange,
+since we are at infinity and \(WZ\) is then bounded. By the
+logarithmic order bound in VD, the residues of \(Y,h\) must
+be algebraically independent: the leading top coefficient
+is a nonzero constant times the wedge of their residual
+differentials times the order of \(W\). In
+\(Z=(h-Y^2)/(2W)\) the coefficient at the largest positive
+charge is a nonzero polynomial in \(h,Y\). Indeed \(WZ,Y\)
+are independent polynomial coordinates there. This yields
+a pole of \(P\), a contradiction.
+
+Thus \(Y\) grows. Take \(R^2=-2WZ\), choosing the branch with
+\(Y/R\) of residue one. Then \(Y^2=R^2+h\). Normalize orders
+so \(R\) has order \(-1\), and exchange to arrange
+\[
+            W=R^{1-\lambda}z,\quad
+            Z=-R^{1+\lambda}/(2z),\quad
+            \operatorname{ord}z=0,\quad\lambda\ge0.
+\]
+Use the finite coordinate extensions of VD. Up to a unit factor
+the top form is \(R\,d\log R\wedge d\log z\wedge dh\).
+Hence the logarithmic order of the wedge without \(R\)
+is at most one. Each \(z\partial_z\) or \(\partial_h\) at fixed
+other coordinates lowers function order by at most one, by
+wedging with the two complementary differentials.
+
+We have \(n\ge1+\lambda\) from a negative charge. For
+\(0\le\lambda\le1\), (1) even gives \(n\ge3+2\lambda\).
+The leading term of \(P\) at scale \(R^n\) is \(Q(z)\).
+There is no cancellation between terms of a fixed top charge
+as \(e,q\) determine \(k\) by parity, then \(i,j\).
+If \(m\) is its root multiplicity at the residue of \(z\),
+\((z\partial_z)^mP\) has order \(-n\). Since \(P\) has
+strictly positive order, \(m>n\). In particular the residue is
+a nonzero complex constant. If \(Q_B\ne0\) and \(n>2\), use
+\(\partial_hP=a+B/(2Y)\), whose leading term at \(R^{n-2}\)
+is \(Q_B/2\). The same argument with one extra derivative gives
+the second inequality of (2). For \(n\le2\) it is automatic.
+
+### Slopes strictly between zero and one
+
+Write \(\lambda=p/b\) in lowest terms with \(0<p<b\).
+The charges on the line are spaced in multiples of \(b\),
+and their span is at most \(2n/(1-\lambda^2)\) since \(e\ge|q|\).
+The Euler Vandermonde bound gives
+\[
+            n<m\le 2n/(b(1-\lambda^2)).
+\]
+Consequently \(p=b-1\), since \(p\le b-2\) gives
+\(b(1-\lambda^2)\ge4-4/b>2\) for \(b\ge3\).
+Factor out the smallest charge and use \(\xi=z^b\).
+Along this progression \(k\) alternates as its parity changes
+by \(p-b\). Thus the \(B\) part is one of the two parity parts
+of the polynomial in \(\xi\), up to a common monomial.
+By (2) the opposite point \(-z_0^b\) has multiplicity \(>n-3\).
+Counting both roots gives
+\[
+                   2n-3<2n/(2-1/b).
+\]
+In fact the two integral multiplicities sum to at least
+\(2\lfloor n\rfloor-1\). For \(b=2\), \(n\ge4\) and
+\(n\le\lfloor n\rfloor+1/2\), giving
+\(2\lfloor n\rfloor-1>4n/3\).
+For \(b\ge3\), \(n\ge3+2(1-1/b)\ge13/3\), and
+\(2n-3>6n/5\). Both are contradictions.
+
+### Equal growth in the two base coordinates
+
+Suppose \(\lambda=0\). Then \(n=d\). The limiting direction of
+the two ordinary bases is nonisotropic since \(WZ/R^2=-1/2\).
+Use orthonormal linear coordinates \(U,V\) on the base plane
+so the direction is \(U=0\), \(V\) has order \(-1\), and
+\[
+ h=U^2+V^2+Y^2,\quad
+ Y=iV\sqrt{1+(U^2-h)/V^2},\qquad
+ P=a h+A(U,V)+iY C(U,V).
+\]
+Choose the sign of \(V\) for the indicated branch. The residue
+of \(U/V\) is zero. On the cone the angular parameter \(z\)
+and \(U/V\) are related by a local change with nonzero derivative:
+the base direction is a projective linear change of \(W/Z=-2z^2\).
+Consequently (2) says that
+\[
+ A_d(s,1)-\sqrt{1+s^2}\,C_{d-1}(s,1)
+  \ \text{vanishes to order at least }d+1,\qquad
+ s^{d-2}\mid C_{d-1}(s,1)
+\]
+at \(s=0\), with subscripts denoting homogeneous parts. The
+first expression is the restriction divided by \(V^d\), and
+the second assertion uses the unit \(Y/V\). It follows that
+\[
+ \begin{split}
+ C_{d-1}&=U^{d-2}(c V+b U),\\
+ A_d&=U^{d-2}(c V^2+b UV+c U^2/2),\qquad (b,c)\ne(0,0).
+ \end{split}                                                    \tag{3}
+\]
+
+We give the moving-center argument in detail. Up to a unit
+\(\omega=d\log V\wedge dU\wedge dh\), so
+\(\partial_U\) never lowers order, and \(\partial_h\) lowers it
+by at most \(\alpha=-\operatorname{ord}U\). In fact \(0\le\alpha<1\):
+a positive order of \(U\) would give strictly positive logarithmic
+order of the displayed wedge. For \(\alpha>0\) and every \(l\ge0\),
+\[
+ \operatorname{ord}\partial_U^l P>0,\qquad
+ \operatorname{ord}\partial_U^l C>-(1+\alpha).                   \tag{4}
+\]
+For the latter use \(C=2\sqrt{V^2+U^2-h}\,(\partial_h P-a)\)
+when \(\alpha>0\). For \(\alpha=0\) the bound needed and obtained
+is instead \(\operatorname{ord}\partial_U^l C\ge-1\).
+Indeed \(\partial_U\) preserves the bound on each factor.
+If \(\alpha=0\) these inequalities force \(\deg_V C\le1\):
+differentiate to the degree in \(U\) of the leading \(V\) coefficient
+to detect any higher power. Then
+\[
+                P=a h+(V+iY)C+(A-VC).
+\]
+The term \((V+iY)C\) has nonnegative order, also after
+\(U\)-differentiation. Thus \(A-VC\) is independent of \(V\)
+by the same test. In the new Witt pair proportional to
+\(V+iY,V-iY\) the support is weakly one-sided, so IC gives safety.
+
+Assume \(0<\alpha=p/q<1\) in lowest terms, now using \(q\) as
+a denominator. A monomial \(U^i V^j\) has weight \(i\alpha+j\).
+At the maximal weight \(M\), use \(u=U/V^\alpha\), of nonzero
+residue. If the leading polynomial in \(u\) has multiplicity \(m\)
+there (zero means nonvanishing), \(m\) derivatives in \(U\) expose
+order \(-M+m\alpha\). Also the \(V\)-exponents on this line are
+spaced by multiples of \(p\). If they are at least \(j_*\),
+then \(m\le(M-j_*)/p\) by counting distinct powers.
+These assertions hold also for a Laurent polynomial in \(V\)
+with nonnegative \(U\)-powers. Strictly lower weight terms cannot
+interfere after the same derivatives.
+
+Apply this to \(C\). Writing \(M\) for its highest weight, (4) gives
+\[
+            M<1+(m+1)\alpha,\qquad
+            M<(q+p-j_*)/(q-1).                                \tag{5}
+\]
+If \(c\ne0\) in (3), the leading \(V\)-exponents are all at least
+one since \(1+(d-2)\alpha>(d-1)\alpha\).
+Thus \(M<2\), forcing \(\deg_V C\le1\). Its sole leading
+term is then \(c U^{d-2}V\), contradicting
+\(M<1+\alpha\) for \(m=0\).
+
+It remains to consider \(c=0,\ b\ne0\). If \(\deg_V C\ge2\),
+(5) gives \(p=q-1,\ M<3\) and the top must include a term
+with \(V\)-exponent zero. Hence \(M=(d-1)\alpha\),
+\(\alpha\ge1/2\), and \(\deg_V C=2\). Write
+\(C=C_0(U)+V C_1(U)+V^2 C_2(U)\).
+The expansion of \(P\) begins, in descending weights, with
+the following polynomial and a single possible leading negative
+power of \(V\):
+\[
+ A-VC-\tfrac12 U^2(C_1+VC_2)
+                      -\frac{b U^{d+1}}{2V}.                    \tag{6}
+\]
+All omitted terms have weight strictly below
+\(N=(d+1)\alpha-1=M+2\alpha-1\), counting \(h\) as weight
+zero. Indeed \(C_0\) has leading term \(bU^{d-1}\), the term
+involving \(h C/V\) has weight at most \(M-1\), and the quadratic
+and higher binomial corrections have weight at most
+\(M+4\alpha-3<N\). The expansion converges in the completed
+valuation field since \((U^2-h)/V^2\) has positive order. The
+same bounds after \(l\) derivatives decrease by \(l\alpha\),
+as seen by formal differentiation of the binomial series
+with \(V,h\) fixed. Thus (6) has leading weight \(M'\ge N\).
+By (4) applied to \(P\) and the multiplicity bound with \(j_*=-1\),
+\[
+                   M'<m'\alpha\le(M'+1)/q,
+              \qquad M'<1/(q-1).                              \tag{7}
+\]
+This is impossible as \(N\ge1\).
+
+We now have \(C=C_0+VC_1\) with \(\deg C_0=d-1\) and
+\(\deg C_1\le d-3\) by (3). Suppose \(A-VC\) depends on \(V\).
+Again (6) has top weight at least \(\max(1,N)\).
+Indeed either \(M=(d-1)\alpha\) or the unique leading
+term comes from \(VC_1\) and (5) with \(m=0\) gives
+\(M<1+\alpha\). In both cases \(M-1<\max(1,N)\).
+The remaining binomial corrections from \(VC_1\) have weight
+at most \((d+1)\alpha-2\). Equation (7) again gives a contradiction.
+Hence \(A-VC\) depends only on \(U\), and the same rotated
+one-sided argument as before finishes the equal-growth case.
+
+## The outer face and the degree bound
+
+### The constant-coordinate face
+
+For \(\lambda=1\) the top consists of \(Z^jY^k C(W)\) with
+\(2j+k=n\ge5\) by (1). Its polynomial \(C\) has a nonzero
+root of multiplicity \(>2j+k\).
+
+We record a useful exclusion when \(C\) is a scalar times
+\(W^l(W-c)^s,\ c\ne0,\ l<j<l+s\). This part uses the
+[moving critical point estimate and noncancellation proof of BS2](../../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md#moving-the-critical-points).
+If all sufficiently large moments vanish, specialize to algebraic
+coefficients as there, retaining this factorization by using \(c\)
+and the scalar as nonzero parameters. We may multiply the phase
+by a scalar and use an angular rescaling of \(W,Z\) to put the
+top in the form \(Z^jY^k W^l(1+W)^s\).
+
+In the \(m\)-th moment use \(WZ=m u,\ Y=\sqrt m\,t\), and take
+the angular constant term on \(W=r e^{i\theta}\) with
+\(r=(j-l)/(s-j+l)>0\). Up to the common scaling, the limiting
+factor raised to the \(m\)-th power is
+\[
+ e^{-u-t^2/2}u^j t^k\,W^{l-j}(1+W)^s .
+\]
+This choice of circle is legal pointwise in \(u>0,t\) since
+the angular polynomial is Laurent. All other terms have a positive
+power of \(\epsilon=m^{-1/2}\) and polynomial dependence on \(u,t\)
+with nonnegative powers. The absolute maxima are at angle zero,
+\(u=j\) and \(t=0\) for \(k=0\), or \(t=\pm1\) for \(k=1\).
+The logarithmic first derivatives vanish, with diagonal Hessian
+\[
+               -1/j,\qquad -(1+k),\qquad -sr/(1+r)^2 .
+\]
+The common Gaussian tail bound and strict compact gap outside
+small boxes give the BS2 localization. The analytic logarithms
+after dividing by the unperturbed values have algebraic Taylor
+coefficients. The critical point translation and Gaussian estimate
+in BS2 (3) therefore apply with common positive leading amplitude.
+On even \(m\) the initial signs agree. Retain the largest real
+part at order \(\sqrt m\), group equal imaginary parts, and use
+Lindemann–Weierstrass on the algebraic constant exponents as
+in BS2. The distinct phases have vanishing cross averages on
+dyadic intervals of even integers. The surviving sum has positive
+limiting mean square after normalization, contradicting eventual
+vanishing. This completes the last assertion of HO.
+
+For a failure we must have
+\(d\ge j+k+\deg C\ge 3j+2k+1\).
+For \(n\ge5,\ k\in\{0,1\}\) the only possibility with \(d\le9\)
+is \(j=2,k=1,\deg C=6\). The root condition then gives exactly
+a sixth power with \(l=0\), just excluded.
+
+### A shrinking base coordinate
+
+For \(\lambda=1+p/b>1\) in lowest terms, \(n\ge2+p/b\).
+Let \(q_-,q_+\) be the extreme top charges and
+\(m=\operatorname{mult}_{z_0}Q\). Then
+\[
+ q_-\ge-\frac{n}{1+\lambda},\qquad q_+-q_-\ge b m,\qquad
+ d\ge n+\lambda q_+\ge\frac{n}{1+\lambda}+(b+p)m .
+\]
+Since \(m>n>2\), this gives \(d\ge10\) for \(b+p\ge3\).
+If \(b=p=1\), \(n\ge3\) is integral. Already \(n\ge4\)
+gives \(d>9\). At \(n=3\) the \(k\)-parity alternates with
+the charge. As in the interior case (2) forces a second root
+at \(-z_0\) of multiplicity at least one, in addition to
+multiplicity at least four at \(z_0\). Thus \(q_+-q_-\ge5\),
+giving \(d\ge11\).
+
+This proves the degree assertion of HF. For a homogeneous phase
+of degree at least three, \(a=0\) and all \(e\) coincide.
+An outer face has just the smallest charge and cannot satisfy
+(2). This proves the homogeneous assertion in all degrees.
+
+## The degree-ten boundary
+
+**Corollary HT.** In total degree ten only the constant-coordinate
+face can witness (1) of VD in a failure. Up to exchange its top is
+\[
+             \gamma Z^2Y(W-c)^6(W-b),
+         \qquad \gamma b c\ne0,\quad b/c\notin\mathbb R_{>0}.   \tag{8}
+\]
+
+In fact \(b/c\) in (8) must be algebraic with no positive real
+conjugate.
+
+First consider a shrinking coordinate. At \(d=10\) the bound
+above requires \(b+p=3,\ m=3\) in the slope notation. Since
+\(2+p/b\le n<3\) and \(bn\) is integral we get
+\(p=1,\ b=2,\ n=5/2\). The extreme charges must be \(-1,5\).
+Hence \(Q\) is proportional to \(z^{-1}(z^2-z_0^2)^3\).
+Its \(k=1\) component is nonzero at \(z_0\) by the alternating
+parity and \(Q(iz_0)\ne0\). Thus \(\partial_h P\) has order
+\(-1/2\). Write \(w=z-z_0,\ \beta=\operatorname{ord}w>0\).
+The identity
+\[
+ d\log R\wedge dw\wedge dP
+       =(\partial_h P)\,d\log R\wedge dw\wedge dh
+\]
+gives \(\beta+\operatorname{ord}P\le1-1/2\).
+In particular \(\beta<1/2\).
+
+Put \(\epsilon=R^{-1/2}\). In this chart
+\[
+   R^{-5/2}P=Q(z)+\epsilon Q_1(z)+O(\epsilon^2)
+\]
+where \(Q_1\) has constant coefficients and the error has order
+at least one also after differentiation in \(z\), since the
+height corrections from \(Y/R\) start at order two.
+The normalized derivative must have order \(>3/2\).
+Writing \(Q=A w^3+O(w^4)\), \(A\ne0\), its term of order
+\(2\beta<1\) can be cancelled only by \(\epsilon Q_1'(z_0)\).
+This forces \(\beta=1/4\) and
+\(\epsilon Q_1'(z_0)=-3A w^2\) to leading order.
+The undifferentiated expansion requires \(Q_1(z_0)=0\), and then
+has surviving leading term \(-2A w^3\), impossible.
+This removes the shrinking case.
+
+On the constant-coordinate face \(3j+2k+1\le10\).
+For \(j=3,k=0\) the coefficient would be a seventh power,
+already excluded. For \(j=2,k=1\) a sixth power, a seventh
+power and a sixth power times \(W\) are also excluded. This
+leaves (8). When \(b/c>0\) the same angular argument still
+works. After rescaling, the two factors have the form \(1+W\)
+and \(1+\delta W\) with \(\delta>0\). The positive radius is
+the unique solution of
+\[
+             \frac{6r}{1+r}+\frac{\delta r}{1+\delta r}=2 .
+\]
+The two summands increase from zero to a combined limit seven,
+and the angular second derivative of the logarithm is
+\(-r\,d/dr\) applied to the displayed left side.
+If the ratio is algebraic, keep it fixed in specialization.
+
+For a transcendental ratio extend it to a transcendence
+basis after adjoining the coefficients to the algebraic numbers.
+Express everything over that
+rational function field by one separable primitive element, and
+avoid the finitely many denominator, discriminant and nonzero
+norm conditions when specializing to a positive rational ratio
+and rational values of the other parameters. Polynomial identities
+persist in the resulting localized finite algebra. The critical
+point argument therefore excludes every transcendental ratio too.
+For any positive real algebraic conjugate, first specialize over the
+given algebraic ratio and then apply the embedding giving the
+positive ratio. The moment equations are rational, giving the same
+contradiction. These specializations need preserve only pure
+vanishing, the exact leading face and its coefficients up to the
+indicated change of ratio. The angular argument excludes even pure
+vanishing on the resulting positive face.
+
+## Remaining question
+
+The outer test involves only finitely many slopes for a fixed phase, since
+a candidate must support two distinct charges, so enumerate the
+slopes of their connecting lines, then test (2) with the actual
+coefficients. At degree ten it suffices to
+study (8) with lower terms of weight \(2j+k<5\).
+The face conditions alone do not imply
+purity. The unbounded question is whether any of the surviving
+supports can satisfy all the pure moment equations with a
+nonpolynomial base marker.
+
+These deductions use the indicated internal proofs, in particular
+VD, IC and WF. Independent review of the extension to boundary
+poles and the moving-center estimates is pending.

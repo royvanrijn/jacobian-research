@@ -950,6 +950,37 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (high, finite, scalar):
             self.assertEqual(missing[key]["state"], "proved", key)
 
+    def test_constant_fibre_outer_faces_and_gate_equivalence(self):
+        gate = "MOMENTS-TWO-BASE-GATE"
+        safety = "MOMENTS-TWO-BASE-SAFETY"
+        circular = "GAP-H21-SPATIALLY-VARYING-DETERMINANT"
+        nine = "GAUSSIAN-H21-DEGREE-NINE-AND-HOMOGENEOUS"
+        face = "GAUSSIAN-H21-DEGREE-TEN-NECESSARY-FACE"
+        column = "GAP-H21-DEGREE-TEN-TWO-ROOT-COLUMN"
+        ten = "GAUSSIAN-H21-SAFETY-THROUGH-TEN"
+        state = self.graph.evaluate()
+        for key in (gate, safety, circular, column, ten,
+                    "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES"):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (nine, face):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for source in (circular, gate):
+            state = self.graph.evaluate({source: "proved"})
+            for key in (gate, safety, circular, column, ten):
+                self.assertEqual(state[key]["state"], "conditional", key)
+                self.assertEqual(state[key]["assumptions"], [source])
+        generation = "MOM-GAUSSIAN-CONSTANT-FIBRE-BASE-MARKER-CERTIFICATES-THM-ACTUAL"
+        state = self.graph.evaluate({gate: "proved", generation: "open"})
+        self.assertEqual(state[safety]["state"], "open")
+        state = self.graph.evaluate({column: "proved"})
+        self.assertEqual(state[ten]["assumptions"], [column])
+        self.assertEqual(state[nine]["state"], "proved")
+        self.assertEqual(state[circular]["state"], "open")
+        state = self.graph.evaluate({"GMC3-VERTICAL-DIVISOR-OBSTRUCTION": "open"})
+        for key in (nine, face):
+            self.assertEqual(state[key]["state"], "open", key)
+        self.assertEqual(state["GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"]["state"], "proved")
+
     def test_gaussian_loop_scalar_and_full_image_routes_are_distinct(self):
         affine = "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
         rank = "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK"
