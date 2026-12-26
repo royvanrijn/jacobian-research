@@ -234,7 +234,10 @@ excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
 when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
-Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). At and near one exclude
+Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\).
+By the [uniform comparison for nonnegative temperatures](MULTIVARIATE_PRIVATE_ONE_NONNEGATIVE.md)
+exclude **all** \(Y\le1\) when \(N-1\ge10^{72}\).
+For \(Y>1\) also exclude
 \[
            N-1\ge10^{72},\qquad (N-1)^{1/3}|1-Y|\le10^{-5}
 \]
@@ -428,12 +431,19 @@ without a total-degree restriction.
 
 The [critical comparison](MULTIVARIATE_PRIVATE_ONE_CRITICAL.md)
 uses cubic scaling. An exact translation of the cubic and two
-certified rectangles control the bounded
-fields. A rotated endpoint and two rays through the perturbed
-saddle give a positive real logarithmic derivative at large
-imaginary heights. This covers \(Y=1\) from \(n=10^{72}\).
-At explicit orders there are still intervals between the small
-cubic window and the fourth-power exclusions on either side.
+certified rectangles control the bounded fields. A rotated
+endpoint and two rays through the perturbed saddle give a positive
+real logarithmic derivative at large imaginary heights. This
+covers \(Y=1\) from \(n=10^{72}\).
+
+The [uniform comparison for nonnegative temperatures](MULTIVARIATE_PRIVATE_ONE_NONNEGATIVE.md)
+scales by the real part of the square root in the saddle formula.
+An interval estimate on a bounded set and continuity of the
+model winding exclude the region below the first possible zero.
+A centered integration by parts relates the two derivatives
+needed for the phase comparison. This covers the entire side
+\(Y\le1\) at the same starting order. For larger \(Y\) there is
+still an interval between the critical and fourth-power bounds.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,

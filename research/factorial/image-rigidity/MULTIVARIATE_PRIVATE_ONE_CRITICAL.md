@@ -32,8 +32,10 @@ we give a numerical order bound for common rays. Two small
 rectangles suffice for the bounded comparison. Outside them at
 large imaginary height we compare a saddle and a rotated endpoint,
 using two straight rays through the perturbed saddle. The
-temperature bound in (1) is small. The transition to the
-fourth-power bounds on either side remains open at explicit orders.
+temperature bound in (1) is small. The transition to the fourth-power bounds
+requires additional estimates. The
+[uniform comparison](MULTIVARIATE_PRIVATE_ONE_NONNEGATIVE.md)
+supplies them for \(Y\le1\).
 
 ## Localization and scaling
 
