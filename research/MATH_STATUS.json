@@ -61122,7 +61122,7 @@
       "id": "factorial",
       "title": "Factorial moments and rigidity",
       "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 9/20 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -72844,6 +72844,23 @@
           "verification_note": "Internal replays with CPython 3.12.3 and python-flint 0.9.0 passed at the specified precisions and with 128 extra bits. They cover 405,812 anchor pairs, 786 root-sector boxes, 30,798 radial derivative boxes, 7,256 and 12,300 disk rectangles, and 9,968 velocity time boxes. The supplementary short-order checker passed both precisions on 12,188 disk rectangles, 540 velocity blocks and 10,512 time boxes, 15,358,156 lower-order starting pairs, and 11,040,736 section pairs up to reflection.",
           "dependency_coverage": "partial",
           "graph_scope_note": "A recurrence with a bounded twelfth-moment remainder gives a stronger starting angle estimate. At short orders a direct bound on all powers stops the recurrence, and two more terms in the alternating coefficient reduce the velocity cost. Physical coprimality outside the angular range uses the unit-gap theorem."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-PRIVATE-STIELTJES-DERIVATIVE",
+          "title": "Squarefree factorial moments in all degrees with a private variable on either side",
+          "state": "proved",
+          "scope": "For any ordinary nonnegative integer exponent columns in finite dimension with at least one private variable on either side, every positive-order moment polynomial is squarefree over every characteristic-zero field. With the private variable in the first column, at all complex zeros of P_m the negative derivative of z^(-m)P_m is a single positive Stieltjes transform as in (2), of modulus at least (p_1/p_0)p_m/(2m). The two positive semidefinite tests (6) suffice for consecutive coprimality but can fail already at m=2.",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_STIELTJES_DERIVATIVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written finite matrix and positive measure proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "The derivative identity requires the oriented private row. The additional two-moment criterion uses a distinct left functional and has an explicit obstruction.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
         },
         {
           "id": "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MIXED-VELOCITY",
@@ -486870,6 +486887,27 @@
             "expression": "5*10^(-21)"
           }
         ]
+      },
+      {
+        "id": "FACT-MULTIVARIATE-CORNER-STIELTJES-MEASURE",
+        "title": "Positive measure for the first resolvent entry of a totally nonnegative matrix",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "scope": "For a totally nonnegative real m by m matrix B and first coordinate e, the resolvent entry e^T(I-zB)^(-1)e is an average of (1-lambda z)^(-1) over a probability measure on at most m nonnegative points. For a general left vector, positivity of the first m by m Hankel matrix and its shift suffices for a positive measure of the corresponding total mass.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_STIELTJES_DERIVATIVE.md",
+            "sha256": "e7134381972a5cdcd18242691a670618d7bd4e4548d959d1e0e77d111297ac62",
+            "locator": "The scalar spectral measure, Hankel factorization and finite quotient argument. The finite size test is in (6)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       }
     ],
     "implications": [
@@ -758207,6 +758245,20 @@
           "locator": "STX4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-PRIVATE-STIELTJES-DERIVATIVE",
+        "premises": [
+          "FACT-MULTIVARIATE-CORNER-STIELTJES-MEASURE"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-PRIVATE-STIELTJES-DERIVATIVE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_STIELTJES_DERIVATIVE.md",
+          "sha256": "e7134381972a5cdcd18242691a670618d7bd4e4548d959d1e0e77d111297ac62",
+          "locator": "Truncate before the last index, (3) and (4), uniform slope (1) and linked functional (5) with test (6)."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -855915,7 +855967,8 @@
           "title_status": "source_title",
           "citation": "Alan D. Sokal, arXiv:2105.05583v2; Monatsh. Math. 200 (2023), 389–452.",
           "urls": [
-            "https://arxiv.org/pdf/2105.05583"
+            "https://arxiv.org/pdf/2105.05583",
+            "https://discovery.ucl.ac.uk/id/eprint/10144793/1/Sokal2022_Article_TotalPositivityOfSomePolynomia.pdf#page=19"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -855927,6 +855980,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACTORIAL-FIXED-SHAPE-AUXILIARY-EXACT-TN-ORDER"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_STIELTJES_DERIVATIVE.md",
+              "locator": "The scalar spectral measure, finite form of Theorem 2.14 on the Hankel matrix of the zeroth column, proved in the note",
+              "role": "context",
+              "nodes": [
+                "FACT-MULTIVARIATE-CORNER-STIELTJES-MEASURE",
+                "FACTORIAL-MULTIVARIATE-PRIVATE-STIELTJES-DERIVATIVE"
               ]
             }
           ],
@@ -962260,6 +962322,28 @@
             }
           ],
           "explanation": "Mixed private degree one and two has disjoint consecutive normalized arguments at terminals at least fourteen when shared curvature is at least thirteen twentieths for a quadratic row or eighty-three eightieths for two unit rows. Earlier ordinary terminals give all-degree closure in those bands."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_STIELTJES_DERIVATIVE.md",
+          "sha256": "e7134381972a5cdcd18242691a670618d7bd4e4548d959d1e0e77d111297ac62",
+          "role": "proof",
+          "claims": [
+            "FACT-MULTIVARIATE-CORNER-STIELTJES-MEASURE",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-STIELTJES-DERIVATIVE"
+          ],
+          "dependencies": [
+            "FACT-MULTIVARIATE-CORNER-STIELTJES-MEASURE"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Every \\(P_m\\) is squarefree. At each zero",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-STIELTJES-DERIVATIVE"
+              ]
+            }
+          ],
+          "explanation": "For any ordinary nonnegative integer exponent columns in finite dimension with at least one private variable on either side, every positive-order moment polynomial is squarefree over every characteristic-zero field. With the private variable in the first column, at all complex zeros of P_m the negative derivative of z^(-m)P_m is a single positive Stieltjes transform as in (2), of modulus at least (p_1/p_0)p_m/(2m). The two positive semidefinite tests (6) suffice for consecutive coprimality but can fail already at m=2."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_SUPPORT_SADDLE_GEOMETRY.md",
