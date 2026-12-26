@@ -375,17 +375,21 @@ class RetainedDependencyTests(unittest.TestCase):
                     "GAP-ARITH-MARKED-OCTIC-REAL-AND-MIRROR-CLASS-RANK-FOUR"):
             self.assertEqual(state[key]["state"], "open", key)
         state = self.graph.evaluate({radical: "open"}, distinct_blockers=True)
-        for key in (locus, multiplicity, ly_towers):
+        for key in (locus, multiplicity):
             self.assertEqual(state[key]["state"], "open", key)
-        # Ordinary abc still bounds the height for the fifth function.
-        self.assertEqual(state[upper]["state"], "proved")
-        for key in (count, asymptotic, variable, octic, conductors, mo_towers):
-            self.assertEqual(state[key]["state"], "conditional", key)
-        u, bl = state[uniformity]["assumptions"], state[surface]["assumptions"]
-        self.assertNotEqual(u, bl)
-        self.assertEqual(state[asymptotic]["assumptions"], bl)
-        self.assertCountEqual([r["assumptions"] for r in state[count]["routes"]
-                               if r["state"] == "conditional"], [u, bl])
+        # Uniformity and projective non-density are independent of the joint radical theorem.
+        for key in (upper, count, asymptotic, variable, octic, conductors, mo_towers, ly_towers):
+            self.assertEqual(state[key]["state"], "proved", key)
+        bounded = "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
+        bl = "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY"
+        state = self.graph.evaluate({radical: "open", bl: "open"})
+        self.assertEqual(state[asymptotic]["state"], "open")
+        self.assertEqual(state[count]["state"], "proved")
+        state = self.graph.evaluate({radical: "open", bounded: "open"})
+        self.assertEqual(state[asymptotic]["state"], "proved")
+        self.assertEqual(state[count]["state"], "proved")
+        for key in (uniformity, octic, conductors, mo_towers, ly_towers):
+            self.assertEqual(state[key]["state"], "open", key)
         for source in (ly2, "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"):
             state = self.graph.evaluate({source: "open"}, distinct_blockers=True)
             self.assertEqual(state[ly9]["state"], "open" if source == ly2 else "proved")
@@ -472,23 +476,36 @@ class RetainedDependencyTests(unittest.TestCase):
         lemma = "ARITH-ERDOS937-INTEGRAL-VALUES"
         main = "ARITH-ERDOS937-TWO-TERM"
         quarter = "ARITH-ERDOS937-QUARTER-POWER"
+        weighted = "ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR"
+        maximal = "ARITH-ERDOS937-MAXIMAL-PROGRESSIONS"
         rational = "EXT-ARITH-UNIFORM-MORDELL-Q"
         bounded = "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
         fields = "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+        multiplicity = "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE"
+        support = ("ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+                   "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT",
+                   "ARITH-ERDOS937-INTEGRAL-VALUES-WITHOUT-POINT-HEIGHT")
+        chain = (lemma, quarter, weighted, maximal)
         state = self.graph.evaluate({rational: "open"})
-        required = sorted(state[bounded]["assumptions"] + state[fields]["assumptions"])
-        self.assertEqual(len(required), 2)
-        for key in (lemma, quarter):
-            self.assertEqual(state[key]["state"], "conditional", key)
-            self.assertEqual(state[key]["assumptions"], required, key)
+        for key in (*chain, *support, multiplicity):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state["GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"]["state"], "open")
         state = self.graph.evaluate({fields: "open"})
-        self.assertEqual(state[quarter]["state"], "conditional")
-        self.assertEqual({s.split()[0] for s in state[quarter]["assumptions"]}, {"(U)", "(E)"})
-        for premise in (fields, bounded):
-            state = self.graph.evaluate({rational: "open", premise: "open"})
-            for key in (lemma, quarter):
+        for key in chain:
+            self.assertEqual(state[key]["state"], "conditional", key)
+            self.assertEqual({s.split()[0] for s in state[key]["assumptions"]}, {"(E)"})
+        for key in (*support, multiplicity):
+            self.assertEqual(state[key]["state"], "open", key)
+        for missing in ({bounded: "open"}, {rational: "open", fields: "open"}):
+            state = self.graph.evaluate(missing)
+            for key in (*chain, *support):
                 self.assertEqual(state[key]["state"], "open", key)
             self.assertEqual(state[main]["state"], "proved")
+        state = self.graph.evaluate({"EXT-ARITH-LEAN-JOINT-RADICAL": "open"})
+        for key in (quarter, weighted, maximal):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (*support, lemma, multiplicity, "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER"):
+            self.assertEqual(state[key]["state"], "proved", key)
 
     def test_kiselev_family_solves_existence_but_preserves_the_long_and_plane_scopes(self):
         family = "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY"

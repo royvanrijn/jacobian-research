@@ -1954,7 +1954,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-42 | proved | Sufficient correlation width adjacent to one for compact real-power persistence | Balanced Gaussian triples in d>=2, open parameter neighborhood of every compact subset at q=2 | lower: 2*10^(-42) |  |
 | ARITH-MARKED-OCTIC-UNIFORM-TWIST-COUNTS | proved | Distinct imaginary quadratic fields | MO2a with absolute discriminant <=X | lower: ≫ X^(1/4) |  |
 | ARITH-MARKED-OCTIC-UNIFORM-TWIST-COUNTS | proved | Distinct real discriminants | MO3 with D<=X and mirror discriminant −3D | lower: ≫ X^(1/12) |  |
-| ARITH-ERDOS937-GENUS-ONE-LIFT | conditional | Integral-value points | Genus-one case of Lemma 3.1 with the given bounds on degrees and polynomial heights | upper: Z^o(1) | (F) Subpower count of bounded-degree fields with discriminant primes dividing m, U_bd for genus at least two over bounded-degree number fields |
+| ARITH-ERDOS937-GENUS-ONE-LIFT | proved | Integral-value points | Genus-one case of Lemma 3.1 with the given bounds on degrees and polynomial heights | upper: Z^o(1) |  |
 | ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT | proved | ordered primitive sums with residual radical <=c^(1-sigma) | 0<sigma<1 fixed, positive integer S, c>=S^alpha, alpha>0 fixed | upper: O_(sigma,alpha)(1) |  |
 | ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT | proved | ordered primitive sums with residual radical <=c^(1-sigma) | 0<sigma<1 fixed, some integer 1<=S<=Y, all heights | upper: O_sigma(Y) |  |
 | ARITH-ABC-ROOT-RATIO-ALL-KERNELS-LINEAR-COUNT | proved | primitive triples in RR1–RR2 | rad(ABS)<=Z, all kernels and heights | upper: O(Z) |  |

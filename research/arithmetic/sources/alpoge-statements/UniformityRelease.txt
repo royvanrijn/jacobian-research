@@ -1,0 +1,43 @@
+Alpöge, Anonymous and Claude, projects 05, 08 and 11
+A. V. Sutherland, readable edition and verification report, 16 December 2026
+https://github.com/AndrewVSutherland/alpoge-anon-claude
+Commit d4095ece07abc1a29b3b774a14932f72dc158b13
+Reported build environment Lean v4.34.1, Mathlib d13f23b
+20d2a00dfd46078c1c2c5af7388c06d5882b6e69  VERIFICATION.md (Git blob)
+
+08-uniform-mordell-count
+https://math.mit.edu/~drew/alpoge-anon-claude/projects/08-uniform-mordell-count/
+31c08de8ac7a3eaf8e8f37950edbede418fe12c2  project tree
+7f4d47bca458193d147c1d816bae4ac7558b5531  projects/08-uniform-mordell-count/src/Statements/UniformMordellCount.lean
+d89ce30ddda9b3b4291bda91ed9e3f3fa446f8c8  projects/08-uniform-mordell-count/src/Statements/UniformMordellCountProved.lean
+33b27f577087dae2dafa30c07b53cba33547f873  projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean
+b77df38bc347a6a47f6d7e562bbc019f4846d5ac  projects/08-uniform-mordell-count/src/Statements/UniformMordellCountDefinitions.lean
+Reported SHA-256 for the uncompressed exports of UniformMordellCountProved
+7bcd065399c20273ae73206767dfa83b00ae11027f2cf2fb816dc93911254bdc  challenge
+6f8e41bfa4af964d483d33a6ccd126b1250af926fc7b31a8450f04e7cc6e825e  solution
+
+11-abc-roth-subspace-class-groups
+https://math.mit.edu/~drew/alpoge-anon-claude/projects/11-abc-roth-subspace-class-groups/
+c59dd96eff422c720546b70d35812fba382bbbe2  project tree
+f6d16b6e7cfd3e5dcb9c4ae4ae05672bbcea7725  projects/11-abc-roth-subspace-class-groups/src/Statements/ClassGroupsAndFields.lean
+989b05235e37f3ba8cdae73cf2f2639a2b6ae81b  projects/11-abc-roth-subspace-class-groups/src/Statements/ClassGroupsAndFieldsProved.lean
+d4bad2cc7f6b1fe3d64c1b8622c78be8a0fe1ccd  projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/CountsSixExponentials.lean
+16fbfcbc2d0e62d12df9b628d8ed0418e702f8e4  projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/CountsFiveExponentials.lean
+Reported SHA-256 for the uncompressed exports of ClassGroupsAndFieldsProved
+80c93c7736d317fdabd84e924cd70b094f58a613b386fb34e88f106034df02c2  challenge
+c4c2a3ca168edb2a0851993758eb8bf93d0598ea29246ce1dfc37a154b50543a  solution
+
+05-szpiro-fueter-polya-faltings-cosets
+https://math.mit.edu/~drew/alpoge-anon-claude/projects/05-szpiro-fueter-polya-faltings-cosets/
+9f64bc116d3056bb3ef6e06b9e697365aecb102b  project tree
+039c79100ce34c1e696b704129106e60b591bbe0  projects/05-szpiro-fueter-polya-faltings-cosets/src/Statements/BombieriLangConjecture.lean
+88a4d7b92028ba2d5903c9c150e49cabae4f7eac  projects/05-szpiro-fueter-polya-faltings-cosets/src/Statements/BombieriLangConjectureProvedA.lean
+8eac1da90f013f7d8882829ee2fd062155add14a  projects/05-szpiro-fueter-polya-faltings-cosets/src/P/BombieriLangHeights/DivisorialModels/SchemeSetting2.lean
+Reported SHA-256 for the uncompressed exports of BombieriLangConjectureProvedA
+8c020b48bff49ffdf18173dbe1ec9e2bd26473de93f04bbe19e8ee7933aa479e  challenge
+22993151e15d7eb5e23c055c8ab8ffa0071632411b860b03469a65fe18467b3f  solution
+
+The three report entries show con-leche and con-ron comparisons against
+the challenge using the standard axioms, kernel replays, nanoda and the
+comparator. This index records the precise upstream inputs. It does not
+contain the exports or certify a local replay.

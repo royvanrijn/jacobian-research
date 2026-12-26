@@ -135047,7 +135047,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "The argument can be read conditionally on (2) in the paper, taken from the OpenAI Lean development. It uses Dujella and the classical square-full estimate. Lean checks the pointwise input and seven reductions including the exact 12/11 weight bound and obstruction. The numerical comparison is separate finite evidence. The companion note assumes (U) and (E).",
+          "verification_note": "The argument can be read conditionally on (2) in the paper, taken from the OpenAI Lean development. It uses Dujella and the classical square-full estimate. Lean checks the pointwise input and seven reductions including the exact 12/11 weight bound and obstruction. The numerical comparison is separate finite evidence. The companion note assumes (U) and (E). AP-Lift yields the separate quarter-power result without (E).",
           "dependency_coverage": "complete",
           "sources": [
             {
@@ -135056,6 +135056,66 @@
               "locator": "thm:count"
             }
           ]
+        },
+        {
+          "id": "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+          "title": "An intrinsic support bound for good-place elliptic points",
+          "state": "proved",
+          "scope": "For every elliptic curve over a number field K of degree d, points other than the origin avoiding the origin on reduction at good places outside S number at most B(4,12d,m,h) for every h>=0, where m is the product of rational primes under S, bad reduction, 6 and disc K. No point height or global integral model required. This is not a bound in the cardinality of S alone.",
+          "canonical_source": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/sources/alpoge-statements/UniformityRelease.txt",
+            "arithmetic/sources/alpoge-statements/UniformMordellCount.lean",
+            "arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. External verification records apply only to the imported inputs. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR",
+          "title": "An exponentially weighted quarter-power error over all lengths",
+          "state": "proved",
+          "scope": "For k>=4 let A_k count positive increasing powerful progressions through X. With a=min(epsilon,1/16)>0, sum over k>=4 of exp(ak/8)|A_k(X)-C_k sqrt(X)+B_k X^(1/3)| is O_epsilon(X^(1/4+epsilon)). Both coefficient series converge with this weight. In particular the error bound is uniform in k.",
+          "canonical_source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "../unpublished/powerful-progressions/refinement.tex"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. External verification records apply only to the imported inputs. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS937-MAXIMAL-PROGRESSIONS",
+          "title": "Maximal powerful progressions by exact length",
+          "state": "proved",
+          "scope": "Count progressions maximal at both ends for the given step among positive powerful numbers through X. For every k>=4 the two coefficients are the strictly positive second forward differences of C_k and B_k, with the cube-root term subtracted. The weighted error (15) holds for the whole sequence. The aggregate constants are C_4-C_5 and B_4-B_5.",
+          "canonical_source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. External verification records apply only to the imported inputs. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
         },
         {
           "id": "ARITH-COLLATZ-PEAK-DESCENT",
@@ -139151,7 +139211,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Theorem LY9, (1)–(3), integral valuations, local independence at seven and unramified descent"
             }
           ],
@@ -139176,7 +139236,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity"
             }
           ],
@@ -139213,7 +139273,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Corollary LY11, prime classes and four cuts at s=2/5"
             }
           ],
@@ -140429,7 +140489,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Proposition LY13, (4)–(6), new poles, exclusion of squares at seven and four cuts"
             },
             {
@@ -140472,7 +140532,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Corollary LY14, genus-four twists and discriminant scaling or LY15 and (6)"
             }
           ],
@@ -140507,7 +140567,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Theorem LY15, collision surface, heights on the exceptional curves and branch symmetry at 73"
             },
             {
@@ -140837,7 +140897,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "Collisions and multiplicity, interpolation and even-degree homogenization"
             }
           ],
@@ -140870,7 +140930,7 @@
           "sources": [
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-              "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+              "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
               "locator": "An obstruction at all heights, (8) from (7) at m=1 with the extra factor Y"
             }
           ],
@@ -155320,6 +155380,12 @@
           "kind": "mathematical",
           "question": "At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.",
           "source": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md"
+        },
+        {
+          "question": "Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].",
+          "kind": "mathematical",
+          "source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "node": "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
         }
       ],
       "scope_notes": [
@@ -155510,7 +155576,7 @@
         "Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two determinants and the project 11 multiplier give M<T_3(150)^10 in #137 and the exact Ramanujan minimum for k>=T_3(150)^5. The numerical log inequality also follows from project 11. The multiplier tests alone are necessary conditions for #364 and #939. The Family 385 exclusion of #939 is separate.",
-        "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4. Alternatively AP-Lift uses bounded-degree point uniformity and (F) on fields of restricted ramification in Lemma 3.1. Both quarter-power routes retain the joint radical input. The alternative does not establish (E) for arbitrary sets.",
+        "The two-term count for positive increasing powerful progressions has error O_epsilon(X^(1/4+epsilon)) uniformly over k>=4, with exponentially summable errors. Both coefficients for exact maximal lengths are strictly positive in the convention of subtracting the cube-root term. AP-Lift uses projects 08 and 11 together with the joint radical theorem. The original 3/11 argument uses fewer inputs. The companion assumption (E) for arbitrary sets remains separate.",
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
         "Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.",
@@ -155850,7 +155916,8 @@
         "GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING",
         "GAP-ARITH-HECKE-COTANGENT-OPEN-ROW",
         "GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR",
-        "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO"
+        "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
+        "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -344587,21 +344654,29 @@
       },
       {
         "id": "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE",
-        "title": "Discriminant multiplicity conjecture in every fixed degree",
-        "scope": "For each fixed degree and each epsilon>0, the number of fields of the given absolute discriminant D is O(D^epsilon). This is an assumption in the support-subpower reduction for arbitrary fixed hyperbolic valuation orders.",
+        "title": "Discriminant multiplicity in every fixed degree",
+        "scope": "For each fixed d and each epsilon>0, the number of degree-d fields of absolute discriminant D is O_(d,epsilon)(D^epsilon), also counting embedded fields.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
-        "origin": "external",
-        "evidence_type": "external_theorem",
+        "origin": "internal",
+        "evidence_type": "written_proof",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf",
             "sha256": "9aa29e04ca7ff2727947789b17bb528c27ca1dbadbb64844719ff034931a2845",
             "locator": "Conjecture 1.4 and Corollary 1.8"
+          },
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Source and verification scope, Fields (F) with m=D"
           }
-        ]
+        ],
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
       },
       {
         "id": "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER",
@@ -344616,7 +344691,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
             "locator": "A weighted number-field estimate for the rational points"
           }
         ]
@@ -344634,7 +344709,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
             "locator": "An \\(\\ell\\)-group covering with controlled inertia"
           }
         ]
@@ -344652,7 +344727,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
             "locator": "Why a solvable cover cannot handle pairwise coprime orders"
           }
         ]
@@ -344660,7 +344735,7 @@
       {
         "id": "ARITH-ABC-TWO-EXACT-POWERS-POWERFUL-THIRD-GRID-TRANSFER",
         "title": "Two fixed exact powers and an unrestricted powerful third letter",
-        "scope": "For two fixed orders P,Q with 1/P+1/Q<1, two exact power letters and an r-full third give at most O_(P,Q)(X^(C_(P,Q)/r)) primitive triples, without exact divisibility on the third. Conditional support-subpower would give exponent 1/r+epsilon.",
+        "scope": "For two fixed orders P,Q with 1/P+1/Q<1, two exact power letters and an r-full third give at most O_(P,Q)(X^(C_(P,Q)/r)) primitive triples, without exact divisibility on the third. The field and linear improvements are separate routes.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -344670,7 +344745,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
             "locator": "Transfer to a powerful third letter"
           }
         ]
@@ -364830,7 +364905,7 @@
           },
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
             "locator": "A counting corollary with all orders variable"
           }
         ],
@@ -392932,7 +393007,7 @@
           },
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity"
           }
         ],
@@ -440124,7 +440199,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Four entries and one elliptic curve"
           }
         ],
@@ -440144,7 +440219,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "A shared divisor for four terms, (4) and (5)"
           },
           {
@@ -440169,7 +440244,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "A shared divisor for four terms, (6) and fixed S"
           },
           {
@@ -440194,7 +440269,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Counting least multiples, (7) to (11), The cost of three factors and first-four restriction before (2)"
           },
           {
@@ -440219,7 +440294,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "A shorter route to the one-term estimate and Least multiples and the two constants"
           }
         ],
@@ -441289,7 +441364,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Selection lemma and The cost of three factors"
           },
           {
@@ -441673,7 +441748,7 @@
       {
         "id": "ARITH-ERDOS937-INTEGRAL-VALUES",
         "title": "Integral values on curves of bounded degree and polynomial height",
-        "scope": "Assume either (U) and (E) of the companion note or U_bd and (F) of AP-Lift. For absolutely irreducible plane curves over Q of bounded degree and polynomial coefficient height in Z, and two polynomial functions of the same complexity, at least one nonconstant, at most Z^o(1) rational points of polynomial height have both values integral unless the smooth model is rational over the algebraic closure with one geometric pole in the union. In that case a bounded-degree parameterization with polynomial coefficient height is available over a field of bounded degree.",
+        "scope": "For absolutely irreducible plane curves over Q of bounded degree and polynomial coefficient height in Z, and two polynomial functions of the same complexity, at least one nonconstant, at most Z^o(1) rational points of polynomial height have both values integral unless the smooth model is rational over the algebraic closure with one geometric pole in the union. In that case a bounded-degree parameterization with polynomial coefficient height is available over a field of bounded degree.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -441682,7 +441757,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Integral values on curves"
           },
           {
@@ -441692,7 +441767,7 @@
           },
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Alternative to (E) in Lemma 3.1, AP-Lift and its last paragraph"
           }
         ],
@@ -441712,7 +441787,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Matching squarefree parts, Matches"
           },
           {
@@ -441728,7 +441803,7 @@
       {
         "id": "ARITH-ERDOS937-BALANCED",
         "title": "The quarter-power count for balanced powerful progressions",
-        "scope": "Assume either (U) and (E) of the companion note or U_bd and (F) of AP-Lift. In any sequence of boxes satisfying (12) with 1/3<t<=m, 9m+2t<=4, h=m+2t, the number of reduced positive increasing four-term progressions with f_i=Z^(m+o(1)) and r_i=Z^(t+o(1)) at all indices is at most Z^(1+o(1)).",
+        "scope": "In any sequence of boxes satisfying (12) with 1/3<t<=m, 9m+2t<=4, h=m+2t, the number of reduced positive increasing four-term progressions with f_i=Z^(m+o(1)) and r_i=Z^(t+o(1)) at all indices is at most Z^(1+o(1)).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -441737,7 +441812,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Matching squarefree parts, (12) and (13)"
           },
           {
@@ -441747,7 +441822,7 @@
           },
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Alternative to (E) in Lemma 3.1, AP-Lift and its last paragraph"
           }
         ],
@@ -442308,7 +442383,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Integral values on curves, Goel (1.2)"
           },
           {
@@ -445986,7 +446061,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Only ordinary abc is needed in the coprime case"
           },
           {
@@ -446001,8 +446076,8 @@
       },
       {
         "id": "ARITH-ERDOS937-QUARTER-POWER",
-        "title": "Conditional quarter-power refinement for powerful progressions",
-        "scope": "Under either (U) and (E) of the companion note or U_bd and (F) of AP-Lift, F_4(X) is O_epsilon(X^(1/4+epsilon)) and the unrestricted count for fixed k>=4 has error O_{k,epsilon}(X^(1/4+epsilon)) with the same two constants. Both arguments use the joint radical estimate.",
+        "title": "Quarter-power refinement for powerful progressions",
+        "scope": "F_4(X) is O_epsilon(X^(1/4+epsilon)) and the unrestricted count for fixed k>=4 has error O_(k,epsilon)(X^(1/4+epsilon)) with the same two constants. AP-Lift uses projects 08 and 11. The companion route still assumes (E). Both use the joint radical estimate.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -446011,8 +446086,8 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
-            "locator": "Conditional refinement and (12) to (13)"
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+            "locator": "Quarter-power refinement and (12) to (13)"
           },
           {
             "path": "../unpublished/powerful-progressions/refinement.tex",
@@ -446021,7 +446096,7 @@
           },
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Alternative to (E) in Lemma 3.1, AP-Lift and its last paragraph"
           }
         ],
@@ -446936,7 +447011,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Numerical check of the second term"
           },
           {
@@ -457336,7 +457411,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Proposition LY12, negative branch at good denominator primes"
           }
         ],
@@ -457362,7 +457437,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "What remains open, first question and LY12"
           },
           {
@@ -457388,7 +457463,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "LY13–LY15, the two distinct-field arguments in the box (4)"
           }
         ],
@@ -459707,11 +459782,11 @@
       {
         "id": "EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS",
         "title": "Uniformity for the LY1 decic twists over Q",
-        "scope": "Assume a single bound for the number of rational points on the smooth projective models of d Y²=f(T), f as in LY1, over all positive squarefree d. This is the genus-four part of U needed in LY14.",
+        "scope": "For every positive squarefree d the smooth projective model of d Y^2=f(T) for the LY1 decic has at most degreeBound(5) rational points.",
         "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "open",
         "dependency_coverage": "partial",
         "sources": [
           {
@@ -459721,24 +459796,23 @@
           },
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Input U and Corollary LY14"
           }
         ],
-        "evidence_type": "external_hypothesis",
-        "assumptions": [
-          "U for the genus-four twists of the LY1 decic over Q"
-        ],
-        "audit_boundary": "Explicit hypothesis only. The retained Lean statement has a placeholder. No local solution replay or formal verification of its application."
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
       },
       {
         "id": "EXT-ARITH-UNIFORM-MORDELL-Q",
         "title": "Uniformity in each fixed genus over Q",
-        "scope": "(U) Uniform rational point bounds over Q in each genus at least two. Only genera 3 and 11 enter MO-U.",
+        "scope": "For smooth proper geometrically integral curves of genus g>=2 over Q the number of rational points is at most degreeBound(g+1).",
         "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "open",
         "dependency_coverage": "partial",
         "sources": [
           {
@@ -459750,18 +459824,22 @@
             "path": "../unpublished/powerful-progressions/refinement.tex",
             "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
             "locator": "Section 1, (U)"
+          },
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Source and verification scope, Curves (U) with degree one"
           }
         ],
-        "evidence_type": "external_hypothesis",
-        "assumptions": [
-          "(U) Uniform rational point bounds over Q in each genus at least two"
-        ],
-        "audit_boundary": "Explicit hypothesis only. The retained Lean statement has a placeholder. No local solution replay or formal verification of its application."
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
       },
       {
         "id": "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
         "title": "Uniformity over number fields of bounded degree",
-        "scope": "Assume a bound for the number of L-points on smooth proper geometrically integral curves of genus g>=2 depending only on g+[L:Q]. The varying-field use in AP-Lift has genus three.",
+        "scope": "For every number field K of degree d and every smooth proper geometrically integral K-curve of genus g>=2, the number of K-points is at most degreeBound(g+d).",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -459775,20 +459853,27 @@
           },
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "AP-Lift, U_bd"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-statements/UniformityRelease.txt",
+            "sha256": "108630cd9248406fcbf5fa4b5087cdb16edd6b5286abd69324de114a340a2175",
+            "locator": "Project 08, pinned modules and export digests"
+          },
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Source and verification scope, Curves (U)"
           }
         ],
-        "evidence_type": "external_hypothesis",
-        "assumptions": [
-          "U_bd for genus at least two over bounded-degree number fields"
-        ],
-        "audit_boundary": "Explicit hypothesis only. The retained Lean statement has a placeholder. No local solution replay or formal verification of its application."
+        "evidence_type": "external_theorem",
+        "audit_boundary": "The challenge ends in a placeholder. The project 08 proof, equality or equivalence of the target and Sutherland comparison report are identified separately. Imported theorem only, without local replay or formal verification of applications."
       },
       {
         "id": "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
         "title": "Number fields of fixed degree with restricted ramification",
-        "scope": "Assume O_{d,eta}(m^eta) degree-d subfields of an algebraic closure of Q with every discriminant prime dividing m, for m>=1, fixed d and every eta>0.",
+        "scope": "For each d,m>=1 and h>=0 integral, the number of embedded degree-d fields with all discriminant primes dividing m is at most T_5(2^(7(d+4)^4)(h+1)^6) m^(1/(h+1)). Hence O_(d,eta)(m^eta) for every eta>0.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -459802,24 +459887,31 @@
           },
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "AP-Lift, (F)"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-statements/UniformityRelease.txt",
+            "sha256": "108630cd9248406fcbf5fa4b5087cdb16edd6b5286abd69324de114a340a2175",
+            "locator": "Project 11, pinned modules and export digests"
+          },
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Source and verification scope, Fields (F)"
           }
         ],
-        "evidence_type": "external_hypothesis",
-        "assumptions": [
-          "(F) Subpower count of bounded-degree fields with discriminant primes dividing m"
-        ],
-        "audit_boundary": "Explicit hypothesis only. The retained Lean statement has a placeholder. No local solution replay or formal verification of its application."
+        "evidence_type": "external_theorem",
+        "audit_boundary": "The challenge ends in a placeholder. The project 11 proof, equality or equivalence of the target and Sutherland comparison report are identified separately. Imported theorem only, without local replay or formal verification of applications."
       },
       {
         "id": "EXT-LYW-COLLISION-SURFACE-NONDENSITY",
         "title": "Weak Bombieri–Lang for the LY1 collision surface",
-        "scope": "Assume non-density of Q-points on the smooth projective resolution of z²=f(t)f(u) for the LY1 decic alone.",
+        "scope": "On the smooth projective resolution of z²=f(t)f(u) for the LY1 decic the Q-points lie in a proper closed subset.",
         "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "open",
         "dependency_coverage": "partial",
         "sources": [
           {
@@ -459829,15 +459921,14 @@
           },
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "LY15, The surface"
           }
         ],
-        "evidence_type": "external_hypothesis",
-        "assumptions": [
-          "Weak Bombieri–Lang for the single LY1 collision surface over Q"
-        ],
-        "audit_boundary": "Explicit hypothesis only. The retained Lean statement has a placeholder. No local solution replay or formal verification of its application."
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
       },
       {
         "id": "EXT-ARITH-FIXED-CURVE-HEIGHTS",
@@ -459870,7 +459961,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Corollary MO-U, primitive rectangles on MO2 and MO3"
           },
           {
@@ -459901,7 +459992,7 @@
       {
         "id": "ARITH-ERDOS937-GENUS-ONE-LIFT",
         "title": "Integral points on the varying genus-one models in Lemma 3.1",
-        "scope": "Under U_bd and (F), the genus-one case of companion Lemma 3.1 admits Z^o(1) counted points uniformly. One field K with polynomially bounded discriminant and one product m<=Z^O(1) suffice per curve and pair of functions. The lifts have relative degree at most eight over K. This does not imply the arbitrary-set estimate (E).",
+        "scope": "The genus-one case of companion Lemma 3.1 admits Z^o(1) counted points uniformly. One field K with polynomially bounded discriminant and one product m<=Z^O(1) suffice per curve and pair of functions. The lifts have relative degree at most eight over K. This does not imply the arbitrary-set estimate (E).",
         "kind": "claim",
         "status": "open",
         "origin": "internal",
@@ -459910,7 +460001,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
             "locator": "Proposition AP-Lift, specialization, discriminant of the integral generator and unramified degree-eight lifts"
           },
           {
@@ -459931,6 +460022,161 @@
         "formal_verification": false,
         "independent_replay": false,
         "external_review": false
+      },
+      {
+        "id": "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY",
+        "title": "Non-density for projective varieties of general type",
+        "scope": "For a projective variety over a number field of positive dimension satisfying IsGeneralType as defined in the project 05 challenge, its points over a number field extension satisfy a common homogeneous equation outside the defining ideal. Only the first conjunct of BombieriLangBound is imported.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Source and verification scope, Surfaces (BL)"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-statements/BombieriLangConjecture.lean",
+            "sha256": "9ce019f156c1238c39ead5dfc1f3d694288314fb43ce786f49dcdb7d1b4f16be",
+            "locator": "BombieriLangBound, first conjunct and IsGeneralType"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-statements/UniformityRelease.txt",
+            "sha256": "108630cd9248406fcbf5fa4b5087cdb16edd6b5286abd69324de114a340a2175",
+            "locator": "Project 05, BombieriLangConjectureProvedA"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Project 05 proof A and the comparison of the two presentations of the projective model. The printed OpenAI arguments and LangVojtaFiniteness are separate. No local replay."
+      },
+      {
+        "id": "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS",
+        "title": "Uniform point counts through restricted extensions",
+        "scope": "For one smooth proper geometrically integral curve of genus g>=2 over a number field in a fixed algebraic closure, all images under a fixed map of points over extensions of absolute degree <=b and discriminant primes dividing a common m number at most B(g,b,m,h) in (R), for h>=0 integral.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Counting through an extension, (R)"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT",
+        "title": "A support bound for the unit equation from the Fermat quartic",
+        "scope": "Over any number field K of degree d, the number of t with t and 1-t both units outside a finite set S of finite places is at most B(3,16d,m,h) for every h>=0, with m the product of the rational primes below S or dividing 2 disc K.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+            "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+            "locator": "Corollary R2, fourth roots and two units"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS937-INTEGRAL-VALUES-WITHOUT-POINT-HEIGHT",
+        "title": "Integral values without an a priori bound on point heights",
+        "scope": "In companion Lemma 3.1 the Z^o(1) bound holds with no restriction on point height in positive genus or in genus zero with at least three distinct geometric poles in the union. Degree and coefficient-height bounds remain.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+            "locator": "Corollary AP-H, uniformity of pole data and monic equations"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS937-MINIMUM-HEIGHT-BRACKET",
+        "title": "Minimum final entry of a powerful progression",
+        "scope": "For k>=4 let H_k be the least final entry. With P(y) the primorial through y, (k-1)P(k/2)<=H_k<=kP(k)^2. In particular 1/2<=liminf log(H_k)/k<=limsup log(H_k)/k<=2.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+            "locator": "Least multiples and the two constants, and (14)"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ABC-TWO-FULL-ORDERS-POWERFUL-THIRD-LINEAR-SUPPORT",
+        "title": "A linear support bound with two full orders and a powerful third letter",
+        "scope": "For primitive positive a+b=c through height X, two letters P,Q-full with P,Q>=2 and 1/P+1/Q<1 and the third r-full, the union over P,Q has O(X^(1/r)) triples uniformly in r>=2. For all r>=7 together there are O(1) triples over all heights.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
+            "locator": "Corollary MF-T, assign order seven off the third radical"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS",
+        "title": "Sharp exponential scale of the least final entry",
+        "scope": "Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+            "locator": "Open question AP-L, (14) and coefficient tails"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Separate primes absorbed by the reduced step from those paid twice in the multiplier. Account also for primes between k/2 and k that can occur only once. The bracket alone does not determine a limiting rate."
       },
       {
         "id": "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
@@ -459961,7 +460207,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+            "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
             "locator": "A linear count with moving exceptional primes"
           }
         ],
@@ -460252,7 +460498,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Joint radicals of a fixed binary form, (7) and the pullback of the three marks"
           }
         ]
@@ -460273,7 +460519,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Collisions and multiplicity, the two-coordinate estimate and bounded heights"
           }
         ]
@@ -460294,7 +460540,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Other discriminant and tower counts, the original two parameter slices"
           },
           {
@@ -460320,7 +460566,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Other discriminant and tower counts, LY6 and rescaling"
           },
           {
@@ -460346,7 +460592,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Other discriminant and tower counts, MO4 conductor scaling"
           },
           {
@@ -460372,7 +460618,7 @@
         "sources": [
           {
             "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-            "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+            "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
             "locator": "Other discriminant and tower counts, MO4a and rescaling"
           },
           {
@@ -606259,7 +606505,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "A weighted number-field estimate for the rational points"
         },
         "dependency_coverage": "partial"
@@ -606273,7 +606519,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "A weighted number-field estimate for the rational points"
         },
         "dependency_coverage": "partial"
@@ -606288,7 +606534,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "A weighted number-field estimate for the rational points"
         },
         "dependency_coverage": "partial"
@@ -606305,7 +606551,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "Counting the specialization fields of the tower"
         },
         "dependency_coverage": "partial"
@@ -606335,7 +606581,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "Why a solvable cover cannot handle pairwise coprime orders"
         },
         "dependency_coverage": "partial"
@@ -606350,7 +606596,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "A counting corollary with all orders variable"
         },
         "dependency_coverage": "partial"
@@ -606364,7 +606610,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "Transfer to a powerful third letter"
         },
         "dependency_coverage": "partial"
@@ -718492,7 +718738,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "Four entries and one elliptic curve"
         }
       },
@@ -718506,7 +718752,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "A shared divisor for four terms, (4) and (5)"
         }
       },
@@ -718521,7 +718767,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "A shared divisor for four terms, (6) and fixed S"
         }
       },
@@ -718538,7 +718784,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "Counting least multiples, (7) to (11), The cost of three factors and first-four restriction before (2)"
         }
       },
@@ -718554,7 +718800,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "A shorter route to the one-term estimate and Least multiples and the two constants"
         }
       },
@@ -718569,7 +718815,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "Least multiples and the two constants, (1) to (3)"
         }
       },
@@ -720448,9 +720694,9 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/powerful-progressions/refinement.tex",
-          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
-          "locator": "thm:refine"
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+          "locator": "Quarter-power refinement, (12), (13), AP-Lift and the final multiplier summation"
         }
       },
       {
@@ -728973,7 +729219,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Theorem LY9, (1)–(3), integral valuations, local independence at seven and unramified descent"
         },
         "dependency_coverage": "partial"
@@ -728988,7 +729234,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity"
         },
         "dependency_coverage": "partial"
@@ -729004,7 +729250,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary LY11, prime classes and four cuts at s=2/5"
         },
         "dependency_coverage": "partial"
@@ -729018,7 +729264,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Proposition LY12, negative branch at good denominator primes"
         },
         "dependency_coverage": "partial"
@@ -729032,7 +729278,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity, the lower bound tends to infinity and five implies four"
         },
         "dependency_coverage": "partial"
@@ -729046,7 +729292,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "What remains open, first question. The proposed full count implies infinitude."
         },
         "dependency_coverage": "partial"
@@ -729060,7 +729306,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "LY13 and LY14, the target bound tends to infinity and the mirror rank is at least five"
         },
         "dependency_coverage": "partial"
@@ -731451,7 +731697,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Proposition LY13, (4)–(6), new poles, exclusion of squares at seven and four cuts"
         }
       },
@@ -731466,7 +731712,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary LY14, genus-four twists and discriminant scaling"
         }
       },
@@ -731483,7 +731729,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Theorem LY15, collision surface, heights on the exceptional curves and branch symmetry at 73"
         }
       },
@@ -731498,7 +731744,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "LY15, scaling H in (6) as in LY14"
         }
       },
@@ -731512,7 +731758,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "LY14, the log-free bound implies the target with a logarithmic loss"
         }
       },
@@ -731528,22 +731774,22 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary MO-U, primitive rectangles on MO2 and MO3"
         }
       },
       {
         "id": "ERDOS937-UNRAMIFIED-HALVES-AND-DOUBLE-COVER",
         "premises": [
-          "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
-          "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+          "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS",
+          "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN"
         ],
         "conclusion": "ARITH-ERDOS937-GENUS-ONE-LIFT",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "Proposition AP-Lift, specialization, discriminant of the integral generator and unramified degree-eight lifts"
         }
       },
@@ -731559,9 +731805,216 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "locator": "AP-Lift, genus one via the cover, higher genera via U_bd and genus zero as in companion Lemma 3.1"
         }
+      },
+      {
+        "id": "VIA-BOUNDED-DEGREE-EXT-ARITH-UNIFORM-MORDELL-Q",
+        "premises": [
+          "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
+        ],
+        "conclusion": "EXT-ARITH-UNIFORM-MORDELL-Q",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+          "locator": "Source and verification scope, Curves (U) with degree one"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "VIA-BOUNDED-DEGREE-EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE",
+        "premises": [
+          "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+        ],
+        "conclusion": "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+          "locator": "Source and verification scope, Fields (F) with m=D"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "VIA-BOUNDED-DEGREE-EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS",
+        "premises": [
+          "EXT-ARITH-UNIFORM-MORDELL-Q",
+          "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS"
+        ],
+        "conclusion": "EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
+          "locator": "Corollary LY14, ten distinct branch points and genus four"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "VIA-BOUNDED-DEGREE-EXT-LYW-COLLISION-SURFACE-NONDENSITY",
+        "premises": [
+          "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY",
+          "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS"
+        ],
+        "conclusion": "EXT-LYW-COLLISION-SURFACE-NONDENSITY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
+          "locator": "LY15, The surface, canonical bundle and regular forms with independent ratios"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "VIA-BOUNDED-DEGREE-ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-COUNTS",
+        "premises": [
+          "ARITH-LYW-DEGREE-TEN-FOUR-VIRTUAL-MIRROR-DIRECTIONS",
+          "ARITH-LYW-CUBIC-SCALE-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+          "EXT-ARITH-UNIFORM-MORDELL-Q"
+        ],
+        "conclusion": "ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-COUNTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
+          "locator": "Other discriminant and tower counts, genera four and fourteen"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS",
+        "premises": [
+          "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+          "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+        ],
+        "conclusion": "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+          "locator": "Counting through an extension, (R)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+        "premises": [
+          "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS"
+        ],
+        "conclusion": "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+          "locator": "Theorem R1, cube root of the ordinate of a half"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT",
+        "premises": [
+          "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS"
+        ],
+        "conclusion": "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d",
+          "locator": "Corollary R2, fourth roots and two units"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-INTEGRAL-VALUES-WITHOUT-POINT-HEIGHT",
+        "premises": [
+          "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+          "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+          "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT",
+          "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN"
+        ],
+        "conclusion": "ARITH-ERDOS937-INTEGRAL-VALUES-WITHOUT-POINT-HEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+          "locator": "Corollary AP-H, uniformity of pole data and monic equations"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-MINIMUM-HEIGHT-BRACKET",
+        "premises": [
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        ],
+        "conclusion": "ARITH-ERDOS937-MINIMUM-HEIGHT-BRACKET",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+          "locator": "Least multiples and the two constants, and (14)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR",
+        "premises": [
+          "ARITH-ERDOS937-QUARTER-POWER",
+          "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER",
+          "ARITH-ERDOS937-MINIMUM-HEIGHT-BRACKET"
+        ],
+        "conclusion": "ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+          "locator": "Theorem AP-S, (14) and (15)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-MAXIMAL-PROGRESSIONS",
+        "premises": [
+          "ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR",
+          "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+        ],
+        "conclusion": "ARITH-ERDOS937-MAXIMAL-PROGRESSIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
+          "locator": "Theorem AP-M, inclusion-exclusion and the prime probabilities"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-TWO-FULL-ORDERS-POWERFUL-THIRD-LINEAR-SUPPORT",
+        "premises": [
+          "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-TWO-FULL-ORDERS-POWERFUL-THIRD-LINEAR-SUPPORT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
+          "locator": "Corollary MF-T, assign order seven off the third radical"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "WEAKEN-MF-T-TO-TWO-EXACT-POWERS",
+        "premises": [
+          "ARITH-ABC-TWO-FULL-ORDERS-POWERFUL-THIRD-LINEAR-SUPPORT"
+        ],
+        "conclusion": "ARITH-ABC-TWO-EXACT-POWERS-POWERFUL-THIRD-GRID-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
+          "locator": "Corollary MF-T, restriction to exact powers"
+        },
+        "dependency_coverage": "partial"
       },
       {
         "id": "SHARED-RADICAL-GRID-TO-MOVING-SUPPORT-DEFICIT",
@@ -731572,7 +732025,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "A linear count with moving exceptional primes"
         },
         "dependency_coverage": "partial"
@@ -731586,7 +732039,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "Hyperbolic orders"
         },
         "dependency_coverage": "partial"
@@ -731600,7 +732053,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "Hyperbolic orders, divisibility implies the positive valuation lower bounds"
         },
         "dependency_coverage": "partial"
@@ -731616,7 +732069,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "The specialization fields, alternative with uniform point and field bounds"
         },
         "dependency_coverage": "partial"
@@ -731630,7 +732083,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "locator": "Hyperbolic orders, take S to be the joint defect support"
         },
         "dependency_coverage": "partial"
@@ -731970,7 +732423,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Joint radicals of a fixed binary form, (7) and the pullback of the three marks"
         }
       },
@@ -731984,7 +732437,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Collisions and multiplicity, the two-coordinate estimate and bounded heights"
         }
       },
@@ -731998,7 +732451,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Collisions and multiplicity, interpolation and even-degree homogenization"
         }
       },
@@ -732013,7 +732466,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "An obstruction at all heights, (8) from (7) at m=1 with the extra factor Y"
         }
       },
@@ -732028,7 +732481,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "The m=1 proof of (7) by rational abc and the degree-eleven estimate (8)"
         }
       },
@@ -732043,7 +732496,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary LY14, fixed decic multiplicity and (6)"
         }
       },
@@ -732060,7 +732513,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Theorem LY15, non-density by projection and the exceptional curves"
         }
       },
@@ -732076,7 +732529,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Corollary MO-U, fixed-polynomial multiplicity on the two primitive rectangles"
         }
       },
@@ -732092,7 +732545,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Other discriminant and tower counts, the original two parameter slices"
         }
       },
@@ -732107,7 +732560,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Other discriminant and tower counts, LY6 and rescaling"
         }
       },
@@ -732121,7 +732574,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Other discriminant and tower counts, MO4 conductor scaling"
         }
       },
@@ -732136,7 +732589,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57",
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779",
           "locator": "Other discriminant and tower counts, MO4a and rescaling"
         }
       },
@@ -854456,6 +854909,15 @@
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
               "application_locator": "Section 1, proposed inputs for (U) and (E), Theorem 1.1 (1.2) under premise (VA) for bounded degree fields, proof in Section 5.3"
+            },
+            {
+              "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+              "locator": "Theorem R1, comparison with (1.1) and (1.2) under premise (VA)",
+              "role": "context",
+              "nodes": [
+                "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+                "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -857941,14 +858403,25 @@
         },
         {
           "id": "REF-ARITH-ALPOGE-STATEMENTS-UNIFORMITY",
-          "title": "UniformMordellCount, BombieriLangConjecture and ClassGroupsAndFields",
-          "citation": "L. Alpöge, published Lean challenges of 7 December 2026, copies in A. Sutherland, Verification of the Alpöge–Anonymous–Claude Lean proofs, projects 08, 05 and 11 (report of 14 December 2026).",
+          "title": "UniformMordellCount, BombieriLangConjecture and ClassGroupsAndFields with proof targets",
+          "citation": "Alpöge, Anonymous and Claude, projects 08, 05 and 11. A. V. Sutherland, readable edition and verification report of 16 December 2026.",
           "resource_type": "formal_statement",
           "urls": [
             "https://math.mit.edu/~drew/alpoge-anon-claude/",
             "https://math.mit.edu/~drew/alpoge-anon-claude/project-08/logs/UniformMordellCount.lean",
             "https://math.mit.edu/~drew/alpoge-anon-claude/project-05/logs/BombieriLangConjecture.lean",
-            "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/logs/ClassGroupsAndFields.lean"
+            "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/logs/ClassGroupsAndFields.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/VERIFICATION.md",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/08-uniform-mordell-count/src/Statements/UniformMordellCountDefinitions.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/08-uniform-mordell-count/src/Statements/UniformMordellCountProved.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/projects/08-uniform-mordell-count/",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/11-abc-roth-subspace-class-groups/src/Statements/ClassGroupsAndFieldsProved.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/CountsSixExponentials.lean",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/projects/11-abc-roth-subspace-class-groups/",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/05-szpiro-fueter-polya-faltings-cosets/src/Statements/BombieriLangConjectureProvedA.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/05-szpiro-fueter-polya-faltings-cosets/src/P/BombieriLangHeights/DivisorialModels/SchemeSetting2.lean",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/projects/05-szpiro-fueter-polya-faltings-cosets/"
           ],
           "local_sources": [
             {
@@ -857965,13 +858438,29 @@
               "path": "arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean",
               "sha256": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af",
               "locator": "Statement, CountsFiveExponentials and UnramifiedOutsideWith"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-statements/UniformityRelease.txt",
+              "sha256": "108630cd9248406fcbf5fa4b5087cdb16edd6b5286abd69324de114a340a2175",
+              "locator": "Three upstream project trees, solution references, comparison targets and export hashes"
             }
           ],
           "uses": [
             {
+              "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+              "locator": "Source and verification scope, comparison of the three solution targets with the challenges",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+                "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+                "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY",
+                "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE"
+              ]
+            },
+            {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
               "locator": "LY14 and MO-U, UniformPoints over Q",
-              "role": "application_unverified",
+              "role": "mathematical_input",
               "nodes": [
                 "EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS",
                 "EXT-ARITH-UNIFORM-MORDELL-Q",
@@ -857982,7 +858471,7 @@
             {
               "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
               "locator": "LY15, BombieriLangBound for one surface over Q",
-              "role": "application_unverified",
+              "role": "mathematical_input",
               "nodes": [
                 "EXT-LYW-COLLISION-SURFACE-NONDENSITY",
                 "ARITH-LYW-CUBE-BOX-ASYMPTOTIC"
@@ -857991,7 +858480,7 @@
             {
               "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
               "locator": "AP-Lift, UniformPoints over bounded-degree fields and UnramifiedOutsideWith",
-              "role": "application_unverified",
+              "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
                 "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
@@ -858001,14 +858490,14 @@
             {
               "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
               "locator": "The specialization fields, alternative under UnramifiedOutsideWith and UniformPoints",
-              "role": "application_unverified",
+              "role": "mathematical_input",
               "nodes": [
                 "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER"
               ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the three statement files, the definitions of curves, genus, general type, non-density, field embeddings and discriminant support, and the verification report. Sources are statement templates only. These remain explicit hypotheses. No proof replay or formal comparison with the applications."
+          "verification_basis": "Compared three solution statement files to the 7 December challenges. Each omits only the last placeholder and a blank line. Inspected the project 08 inverse maps of curves and equivalence of point predicates, project 05 proof A and IsGeneralType, project 11 CountsFiveExponentials and the theorem types and comparison reports for all three targets. Imported externally checked results, without local replay. No formal check of the applications."
         },
         {
           "id": "REF-GRANVILLE-HYPERELLIPTIC-TWISTS",
@@ -897648,7 +898137,7 @@
         },
         {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "411e67afc9a081bf9357ecc6ac234133329e59256a8153a4005f1b6d6bff9393",
+          "sha256": "72eeeaccae1cc0bb3dc2f26f6be6510a163b4dd3787e31aca9c88da623aa8b22",
           "claims": [
             "ARITH-ABC-HYPERBOLIC-VALUATION-GRID-HEIGHT-FREE-SUPPORT-POLYNOMIAL",
             "ARITH-ABC-DISCRIMINANT-MULTIPLICITY-IMPLIES-GRID-SUPPORT-SUBPOWER",
@@ -897663,7 +898152,8 @@
             "ARITH-ABC-THREE-POINT-TAME-DENSE-VALUATION-CONDUCTOR-FRONTIER",
             "ARITH-ABC-MOVING-REGULAR-COVER-TWIST-RETAINS-TAME-INERTIA-COST",
             "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
-            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+            "ARITH-ABC-TWO-FULL-ORDERS-POWERFUL-THIRD-LINEAR-SUPPORT"
           ],
           "dependencies": [
             "EXT-ABC-DARMON-GRANVILLE-THREE-POINT-SPECIALIZATION",
@@ -897679,10 +898169,22 @@
             "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
             "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
             "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
-            "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
+            "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+            "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER"
           ],
           "gaps": [],
-          "statements": [],
+          "statements": [
+            {
+              "locator": "Corollary MF-T.** With the joint radical estimate the union over",
+              "kind": "corollary",
+              "line": 516,
+              "title": "Corollary MF-T.** With the joint radical estimate the union over",
+              "nodes": [
+                "ARITH-ABC-TWO-FULL-ORDERS-POWERFUL-THIRD-LINEAR-SUPPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
           "role": "proof",
           "explanation": "Three-point specialization and fixed-order field estimates, with an independent all-height argument for moving support and orders from the joint radical estimate."
         },
@@ -1174316,7 +1174818,7 @@
         },
         {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
+          "sha256": "b32b874dc22e4192b030130b501674569a89f784aeb43e6ebd6f263ca7cb5cac",
           "claims": [
             "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
             "ARITH-ERDOS937-SHARED-DIVISOR",
@@ -1174331,7 +1174833,11 @@
             "ARITH-ERDOS937-COPRIME",
             "ARITH-ERDOS937-QUARTER-POWER",
             "ARITH-ERDOS937-FINITE-COUNTS",
-            "ARITH-ERDOS937-GENUS-ONE-LIFT"
+            "ARITH-ERDOS937-GENUS-ONE-LIFT",
+            "ARITH-ERDOS937-INTEGRAL-VALUES-WITHOUT-POINT-HEIGHT",
+            "ARITH-ERDOS937-MINIMUM-HEIGHT-BRACKET",
+            "ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR",
+            "ARITH-ERDOS937-MAXIMAL-PROGRESSIONS"
           ],
           "dependencies": [
             "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
@@ -1174346,24 +1174852,146 @@
             "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN",
             "EXT-ARITH-UNIFORM-MORDELL-Q",
             "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
-            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+            "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS",
+            "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+            "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
           ],
-          "gaps": [],
+          "gaps": [
+            "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
+          ],
           "statements": [
             {
-              "locator": "Proposition AP-Lift (conditional).** The conclusion of",
+              "locator": "Proposition AP-Lift.** The conclusion of",
               "kind": "proposition",
-              "line": 534,
-              "title": "Proposition AP-Lift (conditional).** The conclusion of",
+              "line": 539,
+              "title": "Proposition AP-Lift.** The conclusion of",
               "nodes": [
                 "ARITH-ERDOS937-GENUS-ONE-LIFT",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary AP-H.** Keep the degree and coefficient-height bounds of",
+              "kind": "corollary",
+              "line": 649,
+              "title": "Corollary AP-H.** Keep the degree and coefficient-height bounds of",
+              "nodes": [
+                "ARITH-ERDOS937-INTEGRAL-VALUES-WITHOUT-POINT-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem AP-S.** Put \\(a=\\min(\\varepsilon,1/16)>0\\).",
+              "kind": "theorem",
+              "line": 702,
+              "title": "Theorem AP-S.** Put \\(a=\\min(\\varepsilon,1/16)>0\\).",
+              "nodes": [
+                "ARITH-ERDOS937-ALL-LENGTHS-WEIGHTED-ERROR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem AP-M.** In (15) one can replace \\(A_k,C_k,B_k\\) by",
+              "kind": "theorem",
+              "line": 736,
+              "title": "Theorem AP-M.** In (15) one can replace \\(A_k,C_k,B_k\\) by",
+              "nodes": [
+                "ARITH-ERDOS937-MAXIMAL-PROGRESSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question AP-L.** Does \\(k^{-1}\\log H_k\\) converge, and what are",
+              "kind": "open question",
+              "line": 773,
+              "title": "Open question AP-L.** Does \\(k^{-1}\\log H_k\\) converge, and what are",
+              "nodes": [
+                "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Summing over progression lengths, (14)",
+              "nodes": [
+                "ARITH-ERDOS937-MINIMUM-HEIGHT-BRACKET"
+              ]
             }
           ],
           "role": "proof",
-          "explanation": "The main 3/11 bound from three root factors, the one-variable coprime count and a separate conditional refinement by matching squarefree parts. AP-Lift gives an alternative conditional proof of the integral-value estimate for the varying curves."
+          "explanation": "Powerful progressions, the original 3/11 estimate and the quarter-power error via AP-Lift. Uniform summation and exact maximal lengths, with the original companion argument as a conditional alternative."
+        },
+        {
+          "path": "arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md",
+          "role": "proof",
+          "explanation": "Project 08 point counts, project 11 restricted ramification and project 05 non-density. Applications to integral points by bounded-degree covers.",
+          "claims": [
+            "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+            "EXT-ARITH-UNIFORM-MORDELL-Q",
+            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+            "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE",
+            "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY",
+            "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS",
+            "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT",
+            "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem R1.** Let \\(E/K\\) be any elliptic curve with \\([K:\\mathbb Q]=d\\).",
+              "kind": "theorem",
+              "line": 98,
+              "title": "Theorem R1.** Let \\(E/K\\) be any elliptic curve with \\([K:\\mathbb Q]=d\\).",
+              "nodes": [
+                "ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary R2.** Let \\(S\\) be as above and let \\(m\\) be the product of",
+              "kind": "corollary",
+              "line": 143,
+              "title": "Corollary R2.** Let \\(S\\) be as above and let \\(m\\) be the product of",
+              "nodes": [
+                "ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Source and verification scope",
+              "nodes": [
+                "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+                "EXT-ARITH-UNIFORM-MORDELL-Q",
+                "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+                "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE",
+                "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY"
+              ]
+            },
+            {
+              "locator": "Counting through an extension",
+              "nodes": [
+                "ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS"
+              ]
+            }
+          ],
+          "sha256": "e95096c9e3c31fcadfcec0c80f8e5f5af939811f4f67e7c5a1833e2ae412d13d"
+        },
+        {
+          "path": "arithmetic/sources/alpoge-statements/UniformityRelease.txt",
+          "role": "reference",
+          "explanation": "Pinned project trees, proof module blobs and reported challenge and solution export hashes. No local proof replay.",
+          "claims": [
+            "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE",
+            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+            "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "108630cd9248406fcbf5fa4b5087cdb16edd6b5286abd69324de114a340a2175"
         },
         {
           "path": "plurality-stability/THREE_CELL_COLLECTIVE_RELABELING.md",
@@ -1183412,7 +1184040,9 @@
             "ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-COUNTS",
             "ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-TOWERS",
             "ARITH-MARKED-OCTIC-LOG-FREE-CONDUCTOR-COUNT",
-            "ARITH-MARKED-OCTIC-LOG-FREE-SPLIT-TOWERS"
+            "ARITH-MARKED-OCTIC-LOG-FREE-SPLIT-TOWERS",
+            "EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS",
+            "EXT-LYW-COLLISION-SURFACE-NONDENSITY"
           ],
           "dependencies": [
             "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
@@ -1183431,7 +1184061,8 @@
             "ARITH-MARKED-OCTIC-CUBIC-BASE-CHANGE-FOUR-VIRTUAL-MIRROR-DIRECTIONS",
             "EXT-ARITH-LEAN-JOINT-RADICAL",
             "GOAL-ARITH-ABC-FINITENESS",
-            "ARITH-LYW-CUBIC-SCALE-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE"
+            "ARITH-LYW-CUBIC-SCALE-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+            "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY"
           ],
           "gaps": [
             "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
@@ -1183527,7 +1184158,7 @@
           ],
           "role": "proof",
           "explanation": "LY9–LY13 give the arithmetic specialization and local counts. Joint radicals after a fixed polynomial change of variable give uniform multiplicity, LY14, MO-U, non-density in LY15 and the original slice and tower counts. The degree-eleven radical bounds the unrestricted fifth-class construction.",
-          "sha256": "be62c5ba99b7e7e508eca0aa2057ae06a582e37edc59c15e766f691eb5c90b57"
+          "sha256": "d5f7a86b866dc4373218b3a341fcb56a7fa3789622cc3d53bfc5feb4b07c9779"
         },
         {
           "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
@@ -1185049,19 +1185680,20 @@
           "gaps": [],
           "statements": [],
           "sha256": "9bc7b753e1190f9dcc3cfccf39de4b6b8d20393c76bd3db34edeb5b2646d1166",
-          "explanation": "Published Lean challenge, project 08 statement only. Statement, UniformPoints and SmoothCurve. The solution is separate and the mathematical input remains conditional."
+          "explanation": "Original Lean challenge for UniformPoints. The solution is pinned separately in UniformityRelease.txt."
         },
         {
           "path": "arithmetic/sources/alpoge-statements/BombieriLangConjecture.lean",
           "role": "reference",
           "claims": [
-            "EXT-LYW-COLLISION-SURFACE-NONDENSITY"
+            "EXT-LYW-COLLISION-SURFACE-NONDENSITY",
+            "EXT-ARITH-PROJECT05-PROJECTIVE-NONDENSITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "sha256": "9ce019f156c1238c39ead5dfc1f3d694288314fb43ce786f49dcdb7d1b4f16be",
-          "explanation": "Published Lean challenge, project 05 statement only. BombieriLangBound, first conjunct and IsGeneralType. The solution is separate and the mathematical input remains conditional."
+          "explanation": "Original Lean challenge for BombieriLangBound. The solution is pinned separately in UniformityRelease.txt."
         },
         {
           "path": "arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean",
@@ -1185074,7 +1185706,7 @@
           "gaps": [],
           "statements": [],
           "sha256": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af",
-          "explanation": "Published statement template for project 11. UnramifiedOutsideWith is an explicit hypothesis on the cover route. The torsion component has a separate external proof source in ClassGroupsAndFieldsProved."
+          "explanation": "Original Lean challenge for CountsFiveExponentials. The solution is pinned separately in UniformityRelease.txt."
         },
         {
           "path": "arithmetic/sources/granville-quadratic-twists-hyperelliptic.pdf",

@@ -18,8 +18,13 @@ takes the joint radical estimate from OpenAI's Lean development. All the
 asymptotic results may also be read conditionally on that estimate.
 Only ordinary \(abc\) is needed from it in the coprime case.
 The main estimate also uses Dujella's bound
-and classical inputs. A separate [conditional refinement](#conditional-refinement)
-gives the error exponent \(1/4+\varepsilon\).
+and classical inputs. The [quarter-power refinement](#quarter-power-refinement)
+uses the same joint radical theorem together with two imported results on
+curves and number fields. In fact (1) holds with error
+\(O_\varepsilon(X^{1/4+\varepsilon})\) uniformly for \(k\ge4\), with
+[exponentially summable errors and an exact-length formula](#summing-over-progression-lengths).
+The manuscript retains its original hypotheses. The bounded-degree
+argument and all-length results below are separate written proofs.
 
 [Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2](https://arxiv.org/pdf/2302.03113#page=19)
 give infinitude in the four-term coprime problem [Erdős 937](https://www.erdosproblems.com/937).
@@ -374,13 +379,13 @@ remaining multiplier, with \(b\mid D\), \(y\) squarefree and \((y,D)=1\).
 See [the verification record](../../unpublished/powerful-progressions/verification.json)
 for both output digests and the full comparison.
 
-## Conditional refinement
+## Quarter-power refinement
 
 The companion note uses the following two uniformity hypotheses.
 An [alternative for Lemma 3.1](#a-bounded-degree-lift-for-lemma-31)
-uses uniformity over bounded-degree number fields and a count of
-fields with restricted ramification. Both routes retain the joint
-radical input of the main estimate.
+uses [theorems on curves and restricted ramification](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#source-and-verification-scope)
+in place of (E). Project 08 also gives (U) by specialization. Both
+routes retain the joint radical input of the main estimate.
 
 * (U) For each fixed genus at least two, smooth projective geometrically
   integral curves over the rationals have uniformly bounded rational point counts.
@@ -479,7 +484,7 @@ conjugates cost \(O(1)\). The proposed sources of (U) and (E) and the genus-zero
   bounds uniform by working over the generic curve on finitely many
   strata.
 
-We take (U) and (E) as explicit assumptions. The varying-curve
+The companion assumes (U) and (E). AP-Lift below bypasses (E). The varying-curve
 argument in Section 3 of the companion note gives separate controls for the algebraic
 data over each parameter stratum, their specialized heights and
 the excluded places. Only genus zero
@@ -519,7 +524,7 @@ lines. Its irreducible cubic has three distinct poles at infinity,
 so Lemma 3.1 gives \(Z^{o(1)}\) integral pairs. The contribution
 rich at all three indices is \(O((M/L)^2 Z^{o(1)})=o(M)\).
 Together with (13) this contradicts the assumed box size for
-\(\theta=1\). This proves the conditional bound for \(F_4\).
+\(\theta=1\). This proves the bound for \(F_4\) given the integral-value lemma.
 The multiplier summation works with \(1/4\) and the gap \(1/12\)
 in place of \(3/11\) and \(2/33\), with the same two series.
 
@@ -532,9 +537,9 @@ lattice and curve arguments and summations are written proofs.
 
 ### A bounded-degree lift for Lemma 3.1
 
-**Proposition AP-Lift (conditional).** The conclusion of
+**Proposition AP-Lift.** The conclusion of
 [companion Lemma 3.1](../../unpublished/powerful-progressions/refinement.tex)
-holds with (U) and (E) replaced by these two hypotheses.
+holds using the following two results in place of (U) and (E).
 
 * \(U_{\rm bd}\) is [Input U](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md#counting-fields-under-uniformity)
   over number fields. In particular we need uniformity for genus three
@@ -548,10 +553,11 @@ holds with (U) and (E) replaced by these two hypotheses.
   UnramifiedOutsideWith. Its exponent is \(1/(g+1)\), so choose
   \(g\) with \(1/(g+1)\le\eta\). It counts embedded subfields.
 
-These are explicit mathematical assumptions. [Sutherland's report](https://math.mit.edu/~drew/alpoge-anon-claude/)
-lists the separate solutions in projects 08 and 11. The statement
-files contain placeholders. No proof replay or formal verification
-of this application is claimed.
+The [project 08 and 11 proofs](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#source-and-verification-scope)
+supply exactly these two inputs. Use [the extension count (R)](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#counting-through-an-extension)
+with the curve and the common support constructed below. The local
+challenge files contain placeholders. The upstream proof targets and
+their external verification are separate from this written application.
 
 **Specialization.** The only use of (E) in the proof is after the
 norm bound in “Heights and places”. We check the data entering that
@@ -635,7 +641,150 @@ the one-pole exception, is unchanged.
 The two applications in Section 4, to \(F(z^2V,V)=0\) and to the
 cubic from two rich lines, use just this lemma. With the remaining
 matching and summation arguments and the joint radical estimate,
-the same \(1/4+\varepsilon\) error follows under \(U_{\rm bd}\) and
-(F). The argument needs polynomial control of the field discriminant,
+the same \(1/4+\varepsilon\) error follows using the imported curve and field bounds. The argument needs polynomial control of the field discriminant,
 the model and the excluded places. It leaves (E) for arbitrary data
-undecided. Neither additional hypothesis enters the \(3/11\) estimate.
+undecided. Neither of the new imports enters the original \(3/11\) estimate.
+
+## When a point height bound is unnecessary
+
+**Corollary AP-H.** Keep the degree and coefficient-height bounds of
+Lemma 3.1. In positive genus, or in genus zero with at least three
+distinct geometric poles in the union, the number of rational affine
+points with both values integral is \(O_\varepsilon(Z^\varepsilon)\)
+without a height restriction on the points.
+
+Only the original coefficient tuple enters the bound for \(m\) in
+AP-Lift. In genus one the monic equations force integrality off that
+set of places regardless of point height, and the lift counts all the
+resulting points. The conclusion also follows directly from
+[the intrinsic bound R1](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#avoiding-the-origin-on-an-elliptic-curve).
+In genus at least two use (U). In genus zero send three poles to
+\(0,1,\infty\) over a bounded-degree extension. The four functions
+\(s,1/s,1-s,1/(1-s)\) are regular over the affine image of \(U,V\).
+They satisfy monic equations there, by finiteness of the map to its
+image. To see the same uniformity as in AP-Lift, on a genus-zero
+stratum split the finite pole divisor over the generic field by a
+finite extension. Keep its distinct sections disjoint and its
+multiplicities constant by removing the zeros of the differences and
+the leading coefficients in the factored denominators in homogeneous
+coordinates. Keep numerator and denominator coprime by their resultant.
+Record this coordinate change and the four monic relations over the
+same extension. On the remaining closed subsets repeat by dimension
+induction, as in Lemma 3.1. Thus the same discriminant and denominator
+argument gives \(m\le Z^{O(1)}\) uniformly. Both \(s,1-s\) are units
+off these primes. Apply [R2](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#three-missing-points).
+The finitely many chart and singular exceptions cost \(O(1)\). With two
+poles a height restriction can be necessary, as shown by
+\(x^2-2y^2=1\) and the two coordinate functions.
+
+## Summing over progression lengths
+
+For \(k\ge4\), let \(H_k=\min_q L_k(q)\). Thus \(H_k\) is the smallest
+possible final entry of a positive increasing powerful progression of
+length \(k\). Write \(P(y)=\prod_{p\le y}p\). We have
+\[
+           (k-1)P(k/2)\le H_k\le kP(k)^2 .                     \tag{14}
+\]
+Indeed for \(p\le k/2\) either \(p\mid v\) or among the first \(2p\)
+entries two are divisible by \(p\) at distance \(p\) in the index.
+Their difference \(pv\) has valuation one, so \(p\mid D_k\) in
+the second case. Thus \(P(k/2)\mid vD_k\), giving the lower bound.
+Take \(u=v=1\) for the upper bound. In particular \(\log H_k\) lies
+between \((1/2+o(1))k\) and \((2+o(1))k\) by the prime number theorem.
+For the exponential estimate below only \(H_k\gg e^{k/4}\) is needed.
+This follows elementarily by taking \(r=\lfloor k/4\rfloor\) and using
+\[
+  2^{2r}/(2r+1)\le {2r\choose r}\le P(2r)(2r)^{\sqrt{2r}} .
+\]
+Each prime power in the binomial coefficient is at most \(2r\) by
+the factorial floor differences, and only primes through \(\sqrt{2r}\)
+can occur more than once.
+
+**Theorem AP-S.** Put \(a=\min(\varepsilon,1/16)>0\).
+The counts in (1), with the same constants (3), satisfy
+\[
+ \sum_{k\ge4} e^{ak/8}
+ \left| A_k(X)-C_k\sqrt X+B_k X^{1/3}\right|
+       \ll_\varepsilon X^{1/4+\varepsilon}\qquad(X\ge1).          \tag{15}
+\]
+Both coefficient sequences are exponentially summable with this weight.
+
+Indeed the quarter-power estimate gives
+\(F_k(T)\le F_4(T)\ll_a T^{1/4+a/8}\) uniformly in \(k\). If a dyadic
+shell \(T\le L_k<2T\) is nonempty then \(e^{ak/8}\ll_a T^{a/2}\)
+by (14), and only \(O(\log(2T))\) lengths occur. Take \(\eta=a/4\).
+Since \(D_k^2\le L_k\), summing \(e^{ak/8}D_k^\eta\) over all
+lengths and all progressions in the shell costs
+\[
+       O_a(T^{1/4+3a/4}\log(2T))=O_a(T^{1/4+a}).
+\]
+Here the progressions are reduced. The exponent is strictly between
+\(1/6\) and \(1/3\). Use (3) and the uniform multiplier estimate.
+For \(L_k\le X\) multiply the shell bound by \(O((X/T)^{1/6})\).
+For \(L_k>X\) use the two powers \(1/2,1/3\) instead. The shell
+straddling \(X\) may be split. The geometric sums give (15), and the
+same estimate on the two infinite coefficient series gives the claimed
+summability. In particular all fixed polynomial weights in \(k\) are
+allowed with the same exponent, with a constant depending on the weight.
+
+## Maximal progressions in a finite interval
+
+Call a progression maximal if it cannot be extended at either end by one
+term **with the same step** among the positive powerful integers at most
+\(X\). Write \(M_k(X)\) for their number of length exactly \(k\), and
+\(\Delta^2 f_k=f_k-2f_{k+1}+f_{k+2}\).
+
+**Theorem AP-M.** In (15) one can replace \(A_k,C_k,B_k\) by
+\(M_k,\Delta^2 C_k,\Delta^2 B_k\), respectively. Moreover
+\[
+                  \Delta^2 C_k>0,\qquad \Delta^2 B_k>0
+                    \qquad(k\ge4).                             \tag{16}
+\]
+Thus the cube-root term for exact maximal length is strictly negative.
+
+Each extendible end gives one copy of \(A_{k+1}\) and extending both
+gives \(A_{k+2}\). Inclusion-exclusion gives \(M_k=\Delta^2 A_k\)
+and hence the error estimate. Positivity of the second coefficient
+requires a further argument.
+
+For \(s=1/2,1/3\), independently allow each prime \(p\) with probability
+\[
+   \rho_s(p)=p^{-2s}\frac{1+p^{-s}}{1+p^{-3s}}
+            =\frac{1}{p^{2s}-p^s+1}\in(0,1).
+\]
+Call an integer admissible when every prime of valuation one in it
+is allowed. For real \(x\ge1\) count progressions of admissible
+integers up to \(x\) with \(\gcd(u,v)=1\), writing \(N_k(x)\)
+for this random count. Only finitely many primes enter at each \(x\).
+A progression has probability \(\prod_{p\mid D_k}\rho_s(p)\).
+Since \(\int_H^\infty sx^{-s-1}dx=H^{-s}\), (3) gives
+\[
+ \int_1^\infty sx^{-s-1}\mathbb E_s N_k(x)\,dx
+   = \sum_q q_{k-1}^{-s}\prod_{p\mid D_k(q)}\rho_s(p)
+   = \begin{cases}C_k/K_1 &s=1/2,\\ B_k/(-J_1)&s=1/3.\end{cases}
+\]
+All summands are nonnegative and both integrals finite. At either
+end extension preserves the gcd with the step, so the second difference
+of \(N_k(x)\) counts maximal admissible progressions and is nonnegative.
+For \(k\le x<k+1\), allowing every prime through \(k\) gives the maximal
+progression \(1,\ldots,k\) with positive probability. Integrating proves
+(16). Summing over \(k\ge4\) gives the two constants \(C_4-C_5\)
+and \(B_4-B_5\) for all maximal progressions of length at least four.
+
+**Open question AP-L.** Does \(k^{-1}\log H_k\) converge, and what are
+its lower and upper limits? Equivalently, for the longest length
+\(K(X)=\max\{k\ge4:H_k\le X\}\) at large \(X\), find the sharp
+constants in \(K(X)/\log X\). The bounds (14) give the interval
+\([1/2,2]\) for limit points of both ratios. Prefix restriction gives
+\(H_{k+1}>H_k\), so the lower and upper limits for one ratio are the
+reciprocals of the upper and lower limits for the other. The same
+minimum controls the coefficient tails. For \(s=1/2,1/3\) let \(V_s(k)\)
+be the integral above. Then
+\[
+ H_k^{-s}\le V_s(k)\ll_\delta H_k^{\,1/4+\delta-s}
+             \qquad (0<\delta<1/12).
+\]
+For the lower bound retain a minimizer and use \(R_D(s)\ge1\).
+For the upper bound start the fixed-length dyadic sum at \(H_k\)
+and use \(F_k\le F_4\), with the exponent losses chosen to sum to
+\(\delta\). These estimates do not identify a limiting rate.

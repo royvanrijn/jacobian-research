@@ -398,8 +398,8 @@ Real rank four itself does not require that virtuality.
 ## Counting fields under uniformity
 
 **Alternative input U.** For smooth proper geometrically integral curves of genus
-\(g\ge2\) over number fields \(L\), assume a bound on the number of
-\(L\)-points depending only on \(g+[L:\mathbb Q]\). This is the
+\(g\ge2\) over number fields \(L\), [project 08](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#source-and-verification-scope) bounds the number of
+\(L\)-points by a function of \(g+[L:\mathbb Q]\) alone. This is the
 mathematical reading of [UniformMordellCount.Statement](sources/alpoge-statements/UniformMordellCount.lean).
 Its points are sections over \(L\), and its genus counts differentials
 regular in every local ring. On a smooth curve the sheaf of differentials
@@ -417,7 +417,7 @@ For a positive squarefree integer \(d\), every parameter of squareclass
 over the algebraic closure, so the double cover is geometrically
 integral of genus four. Distinct \(t\)'s give distinct points.
 The [multiplicity bound](#collisions-and-multiplicity) gives \(O(1)\)
-occurrences per field. U would also suffice. By (6), choosing
+occurrences per field. Independently (U) gives the bound with argument five. By (6), choosing
 \(\delta\) sufficiently small forces \(D\le X\) throughout the box.
 Now (5) gives \(\gg H^{4/3} \gg X^{2/15}\) fields and the mirror
 map \(D\mapsto-3D\) is injective. Rescaling \(X\) by three
@@ -492,7 +492,7 @@ with \(F=Y^{10}f(X/Y)\). The projection is dominant, so this cuts out
 a proper closed subset there. Take its closure and add the complement
 of the chart. The resolution is irreducible, so this union remains proper.
 
-Alternatively one may assume weak Bombieri–Lang for this one surface over \(\mathbb Q\).
+An independent proof uses [project 05](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#source-and-verification-scope) on this surface over \(\mathbb Q\).
 In the first conjunct of [BombieriLangConjecture.BombieriLangBound](sources/alpoge-statements/BombieriLangConjecture.lean)
 take a projective embedding, dimension two and both fields \(\mathbb Q\).
 The sections from \(1,t,u\) on the standard chart give regular top
@@ -580,7 +580,7 @@ in MO-U gives \(\asymp H^2\) parameters in the fixed congruences, since
 each local parameter can be represented with one coordinate a unit.
 Both \(f(t)\) and \(f(cu^3)\) are positive and separable, the latter
 because \(f(0)\ne0\). The squareclass of one costs only \(O(1)\)
-parameters by the same uniform bound. Take \(H\) a small multiple of
+parameters by the same uniform bound. Alternatively, apply (U) in genera \(4,14\), since the respective degrees are \(10,30\) and their roots are simple. Take \(H\) a small multiple of
 \(X^{1/10}\) and \(X^{1/30}\), respectively. LY6 then gives the same
 two lower bounds for the corresponding imaginary towers split above
 \(2,3\) and \(2,3,5,11\), rescaling \(X\) by three. LY14 already gives

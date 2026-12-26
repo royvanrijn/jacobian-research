@@ -12,10 +12,11 @@ There is a constant \(C_{P,Q,R}>0\) such that
                  \#\mathcal E_{P,Q,R}(S)
                           \ll_{P,Q,R} S^{C_{P,Q,R}} .
 \]
-Under the discriminant multiplicity conjecture in all relevant
-bounded degrees, the exponent \(C_{P,Q,R}\) can be replaced
-by an arbitrary positive \(\varepsilon\), with the constant
-then depending on \(\varepsilon\). This applies to arbitrary
+The [point and field bounds](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#source-and-verification-scope)
+give this estimate with \(C_{P,Q,R}\) replaced by any
+\(\varepsilon>0\), with the constant then depending on \(\varepsilon\).
+Project 11 also supplies discriminant multiplicity for the second
+field argument below. This applies to arbitrary
 fixed hyperbolic signatures, including pairwise coprime ones.
 
 The [joint radical argument below](#a-linear-count-with-moving-exceptional-primes)
@@ -43,7 +44,7 @@ Darmon–Granville Proposition 3.2 now gives that \(L_t\)
 is unramified outside the places over \(S\) and the fixed bad set.
 [Darmon–Granville, §3 and Propositions 3.1–3.2](https://www.math.mcgill.ca/darmon/pub/Articles/Research/12.Granville/pub12.pdf)
 
-**Alternative with uniform point and field bounds.** Assume the
+**Alternative with uniform point and field bounds.** Use the
 [restricted ramification bound](sources/alpoge-statements/ClassGroupsAndFields.lean)
 (CountsFiveExponentials, first conjunct) and
 [UniformMordellCount](sources/alpoge-statements/UniformMordellCount.lean)
@@ -128,7 +129,7 @@ varies. If for each fixed degree the number of number
 fields of exact absolute discriminant \(D\) is
 \(O_\varepsilon(D^\varepsilon)\), this gives
 \(O_\varepsilon(S^\varepsilon)\) possible fields after
-resizing the exponent. The same conjecture also
+resizing the exponent. The same multiplicity bound also
 bounds \(|\operatorname{Cl}(E)[2]|\) by an arbitrary
 small power of the discriminant. Nontrivial quadratic
 unramified class extensions \(E'/E\) have
@@ -136,7 +137,7 @@ unramified class extensions \(E'/E\) have
 in degree \(2[E:\mathbb Q]\), and distinct such extensions
 have bounded multiplicity on forgetting the embedded \(E\).
 This supplies both subpower estimates in the weighted
-number-field bound from a single conjecture.
+number-field bound from [project 11 alone](UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md#source-and-verification-scope) in addition to the classical inputs.
 [Pierce–Turnage-Butterbaugh–Wood, discriminant multiplicity and torsion](https://arxiv.org/abs/1902.02008)
 
 If the product of the primes with defective valuation
@@ -146,7 +147,7 @@ that limit. This gives
 \(O_{P,Q,R}(X^{(1+C_{P,Q,R})f\lambda})\).
 In particular it gives a strict small-budget saving
 on fixed mismatched grids for a signature-dependent
-small positive defect cap. Under the stated conjecture
+small positive defect cap. With the multiplicity bound
 the exponent becomes \(f\lambda+\varepsilon\).
 Neither conclusion exchanges the fixed-signature
 height limit with a growing-signature limit.
@@ -414,8 +415,7 @@ count \(m=85\) gives \(\delta=1/3570\), or \(m=169\) allows
 independently of \(X\). The constants here are qualitative.
 
 For \(S=1\) ordinary \(abc\) already gives finiteness by choosing
-\(0<\varepsilon<1/41\). This does not decide existence of a
-primitive \(4\)-full triple in Erdős #939. The argument supplies
+\(0<\varepsilon<1/41\). The [Family 385 height argument and bounded search](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#a-uniform-cutoff-for-primitive-full-triples) separately exclude primitive \(4\)-full triples in Erdős #939. The argument supplies
 no fixed deficit for the Euclidean signature \((2,3,6)\) or for
 three square-full entries. For divisible valuations and reciprocal
 sum exactly one, [the separate estimate (EP9)](ABC_EUCLIDEAN_GRID_POINT_COUNTS.md#arbitrary-bounded-degree-and-the-remaining-euclidean-case)
@@ -435,8 +435,8 @@ a constant \(B_\varepsilon\) such that
 In particular the primitive exact-power triples of Fermat–Catalan
 up to height \(X\), with all three exponents variable, have count
 \(O_\varepsilon(X^\varepsilon)\). This field argument alone does
-not give global finiteness. Under the discriminant
-multiplicity hypothesis one can take \(B_\varepsilon=1+\varepsilon\).
+not give global finiteness. With the discriminant
+multiplicity bound one can take \(B_\varepsilon=1+\varepsilon\).
 
 Use the canonical decompositions \(a=A x^P\), \(b=B y^Q\),
 \(c=C z^R\) with the residues of valuations allocated to
@@ -488,8 +488,8 @@ signature bound now gives \(Y^{C_*}X^{C_*/L}\), which
 fits the asserted height loss. If the largest order is
 at most \(K_1\), all signatures form a fixed finite list,
 and summing the fixed-signature bound over supports up
-to \(Y\) proves the result. Under the conditional
-support-subpower version take the support exponent
+to \(Y\) proves the result. Using the field proof of the
+support-subpower version, take the support exponent
 in each application as small as needed, giving the
 stated \(Y^{1+\varepsilon}\).
 
@@ -510,9 +510,19 @@ is at most
 \]
 for some \(C_{P,Q}\) independent of \(r\), without any
 exponent-divisibility condition on the \(r\)-full letter.
-Under discriminant multiplicity the exponent becomes
-\(1/r+\varepsilon\). The height cut here is on complete
-values, as in the powerful-triple count.
+With the field bound for prescribed support, summing over
+\(S\le X^{1/r}\) improves the exponent to \(1/r+\varepsilon\).
+The height cut here is on complete values, as in the powerful-triple count.
+
+**Corollary MF-T.** With the joint radical estimate the union over
+all \(P,Q\ge2\) with \(1/P+1/Q<1\) has size \(O(X^{1/r})\), even
+for \(P,Q\)-full letters in place of powers. The implied constant
+is independent of the integer \(r\ge2\). Indeed take \(S\) equal to
+the radical of the third letter. Off \(S\) that letter has no
+positive valuation, so we may assign it order seven. The reciprocal
+sum is at most \(5/6+1/7=41/42\). The [linear union estimate](#hyperbolic-orders)
+with \(Y=X^{1/r}\) applies at once. For \(r\ge7\) take \(S=1\)
+instead and get \(O(1)\) over all such orders and heights together.
 
 
 ## Conductor limits beyond fixed valuation grids
