@@ -170,7 +170,8 @@ and a positive derivative of the other for a nonsimplex maximizer.
 In particular the latter arm must have an interior extremum at
 the junction height of the type specified in AE3. Neither existence
 of a separating line nor exclusion of that exceptional geometry
-is assumed in the reflection result. Both remain open in general.
+is assumed in the reflection result. The [common-level comparison CL1–CL3](THREE_CELL_SEPARATED_COMMON_LEVEL.md)
+excludes that geometry and completes the separated case.
 
 ## Replay
 

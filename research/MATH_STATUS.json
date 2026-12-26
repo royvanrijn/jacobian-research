@@ -400661,7 +400661,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "fc1ec0c7fff30991fbd4b730357402c49d8b7c7991e006df1a1c5721616239c6",
+            "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -401676,13 +401676,18 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-            "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
             "locator": "RE1–RE4 prove rigidity from any nontrivial orthogonal symmetry of an actual maximizer on its active plane and reduce the separated case to an even-order junction."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. In the separated case exclude the even-order departure and matching interior extremum required by AE3. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. CL3 excludes every affinely separated pair. Force one separating line or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -407131,7 +407136,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "fc1ec0c7fff30991fbd4b730357402c49d8b7c7991e006df1a1c5721616239c6",
+            "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -407826,7 +407831,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE1–AE3"
           },
           {
@@ -408146,11 +408151,16 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-            "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
             "locator": "RE1–RE4 prove rigidity from any nontrivial orthogonal symmetry of an actual maximizer on its active plane and reduce the separated case to an even-order junction."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. In the separated case exclude the even-order departure and matching interior extremum required by AE3. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. CL3 excludes every affinely separated pair. Force one separating line or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -429256,7 +429266,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE1 slope recursion and complex continuation"
           },
           {
@@ -429283,7 +429293,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE2 first occurrence of a high level"
           },
           {
@@ -429305,7 +429315,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE3 rescaled jets, tail distribution and junction germ"
           },
           {
@@ -446658,7 +446668,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "fc1ec0c7fff30991fbd4b730357402c49d8b7c7991e006df1a1c5721616239c6",
+            "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -446723,12 +446733,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-            "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
             "locator": "RE1–RE4 prove rigidity from any nontrivial orthogonal symmetry of an actual maximizer on its active plane and reduce the separated case to an even-order junction."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. In the separated case exclude the even-order departure and matching interior extremum required by AE3. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. CL3 excludes every affinely separated pair. Force one separating line or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -455369,7 +455384,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE3 junction criterion"
           },
           {
@@ -455426,7 +455441,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE3 junction criterion"
           },
           {
@@ -477222,7 +477237,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-            "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
             "locator": "RE1–RE3"
           },
           {
@@ -477259,7 +477274,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-            "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
             "locator": "RE1–RE3"
           },
           {
@@ -477316,13 +477331,107 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-            "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
             "locator": "RE4"
           },
           {
             "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
             "locator": "AE3 and matching interior extremum"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS",
+        "title": "Both separated arms must leave the junction with nonzero slope",
+        "kind": "claim",
+        "scope": "CL1–CL3 exclude a horizontal departure in either arm of any balanced planar global maximizer with two affinely separated cells at .93 <= r < 1. A common shifted level and one shared moment force incompatible masses in the two height laws. Internal proof with directed scalar checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL1–CL3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_separated_common_level.py",
+            "sha256": "2edf0d915e7c8ed8c140c9c3de6692231ba9c6657f9283d989d07a0538ded78d",
+            "locator": "Directed bounds for CL1–CL3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_SEPARATION_ALL_CORRELATIONS.md",
+            "sha256": "73de57f16e7b28f7b5c0df69bb54275f901acf39094e3dac8da4408bd226bea8",
+            "locator": "Centered epigraph reduction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Common height distribution and axis identity"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ2 unconditional price estimate only"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+        "title": "Affine separation of one pair forces the regular tripod",
+        "kind": "claim",
+        "scope": "At every 0 < r < 1 in every dimension d >= 2, any balanced ordinary Gaussian three-cell global maximizer with one affinely separated pair is the regular tripod up to symmetries and null sets. Inseparability of all three pairs remains possible in the open interval. Internal proof.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL1–CL3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_separated_common_level.py",
+            "sha256": "2edf0d915e7c8ed8c140c9c3de6692231ba9c6657f9283d989d07a0538ded78d",
+            "locator": "Directed bounds for CL1–CL3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_SEPARATION_ALL_CORRELATIONS.md",
+            "sha256": "73de57f16e7b28f7b5c0df69bb54275f901acf39094e3dac8da4408bd226bea8",
+            "locator": "Centered epigraph reduction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Common height distribution and axis identity"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ2 unconditional price estimate only"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
+            "locator": "AE3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
+            "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
+            "locator": "RE1–RE4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFINED_WIDTHS.md",
+            "sha256": "0f033af7147134356ccac31e97d64264c9ccabd34be3615742d770cd8cc77f6a",
+            "locator": "RF3–RF4 lower interval"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "Active dimension reduction"
           }
         ]
       }
@@ -708967,7 +709076,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
           "locator": "AE1 slope recursion and complex continuation"
         },
         "dependency_coverage": "partial"
@@ -708983,7 +709092,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
           "locator": "AE2 first occurrence of a high level"
         },
         "dependency_coverage": "partial"
@@ -708999,7 +709108,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
           "locator": "AE3 rescaled jets, tail distribution and junction germ"
         },
         "dependency_coverage": "partial"
@@ -717608,7 +717717,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "fc1ec0c7fff30991fbd4b730357402c49d8b7c7991e006df1a1c5721616239c6",
+          "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -717623,7 +717732,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "fc1ec0c7fff30991fbd4b730357402c49d8b7c7991e006df1a1c5721616239c6",
+          "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -743610,7 +743719,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-          "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+          "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
           "locator": "RE1–RE3, inequalities (1)–(3)"
         },
         "dependency_coverage": "partial"
@@ -743629,7 +743738,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-          "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+          "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
           "locator": "RE3–RE4"
         },
         "dependency_coverage": "partial"
@@ -743644,8 +743753,42 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-          "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+          "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
           "locator": "RE4, separated case"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+          "PIS-THREE-CELL-INTERNAL-CUT",
+          "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+          "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+          "locator": "CL1–CL3 through the common-law contradiction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+        "premises": [
+          "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1867-2000",
+          "PIS-THREE-CELL-ORTHOGONAL-SYMMETRY-RIGIDITY",
+          "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+          "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS"
+        ],
+        "conclusion": "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+          "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+          "locator": "CL3 with AE3 and RE4"
         },
         "dependency_coverage": "partial"
       }
@@ -1154367,7 +1154510,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "fc1ec0c7fff30991fbd4b730357402c49d8b7c7991e006df1a1c5721616239c6",
+          "sha256": "5314dece0a03a34e5f0f940840ee990653b5ffe498dc71094da98aa8dc60c66a",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1154722,7 +1154865,9 @@
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1867-2000",
             "PIS-THREE-CELL-REFLECTED-SLOPE-ENCLOSURE",
             "PIS-THREE-CELL-ORTHOGONAL-SYMMETRY-RIGIDITY",
-            "PIS-THREE-CELL-SEPARATED-EVEN-DEPARTURE"
+            "PIS-THREE-CELL-SEPARATED-EVEN-DEPARTURE",
+            "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS",
+            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1161707,7 +1161852,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
-          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "sha256": "dc9a4a97e4ed541f5ad6ebb3449f8cc289572a16966358166d655437795f9d29",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS",
@@ -1202243,7 +1202388,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md",
-          "sha256": "ad490e4bb33785607b91b245c5a5c5c441570a05cba7575dca0702ed53eebff1",
+          "sha256": "a59f08bb1ff153842fc045a4740cf196bae2b0c4542ca196fa848a9beb01d43a",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-REFLECTED-SLOPE-ENCLOSURE",
@@ -1202282,6 +1202427,47 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed Mills ratio, intercept and slope inequalities for RE1–RE3."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+          "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS",
+            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY"
+          ],
+          "dependencies": [
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+            "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1867-2000",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-ORTHOGONAL-SYMMETRY-RIGIDITY",
+            "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "CL1–CL3 force the regular tripod from affine separation of a single pair at every positive correlation below one."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_separated_common_level.py",
+          "sha256": "2edf0d915e7c8ed8c140c9c3de6692231ba9c6657f9283d989d07a0538ded78d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SEPARATED-NONHORIZONTAL-ARMS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-INTERNAL-CUT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed price, moment, exponential residual and common height mass bounds for CL1–CL3."
         }
       ]
     },

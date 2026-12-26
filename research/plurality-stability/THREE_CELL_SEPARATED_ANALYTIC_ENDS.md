@@ -26,9 +26,11 @@ of variance \(\sigma^2\).
 
 AE3 removes the properness hypothesis from the
 [odd-order junction test](THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md#the-density-germ-at-the-junction-level).
-The argument leaves existence of a separating line and rigidity
-of all reflected graphs open. These are separate issues for the
-[global comparison](THREE_CELL_COVERAGE.md).
+The [common-level comparison](THREE_CELL_SEPARATED_COMMON_LEVEL.md)
+excludes the exceptional departure in the remaining interval, and
+[reflection rigidity](THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md)
+then forces the tripod. Existence of a separating line remains
+open for the [global comparison](THREE_CELL_COVERAGE.md).
 
 ## An unconditional slope bound
 

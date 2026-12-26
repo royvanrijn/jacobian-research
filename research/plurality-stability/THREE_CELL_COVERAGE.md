@@ -789,20 +789,15 @@ The comparison away from this neighborhood remains open.
 
 ## Routes tested against the whole remaining interval
 
-- **A geometric test at all positive correlations.** If an affine line
-  separates two cells of a maximizer, the two outward height profiles
-  have a common analytic limit under rescaling by powers of the
-  correlation. Their difference decays at a Gaussian rate. Two
-  nonhorizontal arms force exact reflection. Asymmetry requires an
-  even-order horizontal departure and a matching interior extremum
-  on the opposite arm at the junction height. For \(r\ge.93\),
-  [SB2](THREE_CELL_REFLECTED_SLOPE_BARRIER.md) also excludes
-  asymmetry when the common conditional base probability exceeds
-  .36 except on half-normal mass below \(10^{-20}\).
-  By [RE4](THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md) every
-  nonsimplex separated maximizer must realize the exceptional
-  even-order geometry. General separation remains open.
-  [Analytic ends and the junction test](THREE_CELL_SEPARATED_ANALYTIC_ENDS.md)
+- **One affinely separated pair suffices.** At every positive
+  correlation below one, any global maximizer with such a pair
+  is the regular tripod. [CL1–CL3](THREE_CELL_SEPARATED_COMMON_LEVEL.md)
+  test the two scores at the same shifted height. A horizontal arm
+  would force the common height distribution to have total mass
+  greater than one. [AE3](THREE_CELL_SEPARATED_ANALYTIC_ENDS.md)
+  gives reflection and [RE4](THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md)
+  gives rigidity. A nonsimplex maximizer must have **all three pairs
+  inseparable**. Excluding that possibility remains open.
 - **Coefficientwise certificates for all correlations fail.** No fixed
   power series \(g\ne0\) with nonnegative coefficients makes every
   coefficient of \(g(\rho)(S_\rho(T)-S_\rho(A))\) nonnegative for all
