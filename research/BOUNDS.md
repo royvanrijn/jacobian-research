@@ -1294,6 +1294,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | JAC-CANONICAL-FACTOR-LENGTH | proved | canonical-volume-bundle-rank | canonical rankN invariant-filter receiver plus determinant-dual line | exact: 3*N+4 |  |
 | GAUSSIAN-POLYNOMIAL-SEED-CONSTRUCTOR | proved | phase total degree | Exact seven-variable P_(f,M),deg f=L>=1,M>=0,commutative Q-algebra | upper: L+2M+5 |  |
 | GAUSSIAN-PURE-MARKER-DELAY | proved | least bad original-marker degree | Exact five-variable pure Q_(M,k) construction,integers k>M>=0,characteristic-zero fields | exact: M+1 |  |
+| GAUSSIAN-H21-SAFETY-THROUGH-TEN | proved | Necessary total degree of a pure unsafe constant-fibre Gaussian phase | Two standard Gaussian bases and one independent standard Gaussian fibre, constant coefficient of the fibre square, over characteristic-zero fields | lower: 11 |  |
 | FACT-ARITHMETIC-FRONTIER-TERMINAL-ORDERS-THM-MINUSONE | proved | certified terminal orders | Ordinary lower-one gap d=p^s,p prime,r,s>=1,1<=m<p,N>=2 | range: N=m p^r-1 |  |
 | FACT-ARITHMETIC-FRONTIER-TERMINAL-ORDERS-THM-NATIVEPRIME | proved | ordinary binomial coprimality criterion | Integers a>=0,d>=1,N>=2;ordinary factorial moments | criterion: Exists prime p>dN and j in1..d with v_p(aN+j)=1;in particular a>=d and aN+1 prime |  |
 | FACT-ARITHMETIC-FRONTIER-TERMINAL-ORDERS-THM-COMMONQUOTIENT | proved | ordinary binomial coprimality criterion | Gap d=p^s,p prime,s>=1,a>=0,N>=2 | criterion: floor(aN/d)=floor(a(N-1)/d)=q and q+N<p |  |
@@ -2212,6 +2213,7 @@ No unrecorded improvement in an identical domain.
 - PIS-THREE-CELL-CENTER-COUPLED-POLAR-INTERFACE-COMPARISON has bound 3/200000. PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91 improves it to 1/2500 under the same assumptions.
 - PIS-THREE-CELL-STAGE66-CARRIED-ANGULAR-LOW-197-250 has bound 127/2000. PIS-THREE-CELL-STAGE66-RAW-BINNED-ANGULAR-LOW-197-250 improves it to 3/40 under the same assumptions.
 - PIS-THREE-CELL-CYCLIC-DILATION-ENTRY has bound 1/6250000. PIS-THREE-CELL-CYCLIC-DILATION-PAIR-DISPLACEMENT improves it to 17/50000000 under the same assumptions.
+- GAUSSIAN-H21-DEGREE-NINE-AND-HOMOGENEOUS has bound 10. GAUSSIAN-H21-SAFETY-THROUGH-TEN improves it to 11 under the same assumptions.
 - JAC-CUBIC-CUBE-ZERO-SHARP29 has bound 195. JAC-CUBIC-CUBE-ZERO-SHARP48-INVERSE-DEGREE29 improves it to 48 under the same assumptions.
 - JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 has bound 54. JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE60 improves it to 60 under the same assumptions.
 - JAC-PLANE-SIX-SHEET-ALTERNATING-CUSP-PROJECTION-GENUS has bound 5. JAC-PLANE-SIX-SHEET-A6-PUISEUX-TWO-FIVE-CUSP-COMPOSITE-WIDTH improves it to 6 under the same assumptions.

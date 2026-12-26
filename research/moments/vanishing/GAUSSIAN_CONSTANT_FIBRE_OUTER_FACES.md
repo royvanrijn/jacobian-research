@@ -10,6 +10,11 @@ Here \(a\) is constant. A pure phase has \(E[P^m]=0\) for all
 positive \(m\). It is safe if all fixed polynomial markers \(Q\)
 satisfy \(E[QP^m]=0\) eventually. This is the family \(H(2,1)\).
 
+The main bound is [safety through degree ten](#safety-through-degree-ten).
+In degree eleven only [one three-root form](#the-degree-eleven-boundary)
+remains, with restrictions on its critical values. We first give
+the outer face reduction used to reach both conclusions.
+
 **Theorem HF.** Every pure phase in this family of total degree
 at most nine is safe. Homogeneous phases are covered in every
 degree. More generally, a failure requires the outer face described
@@ -426,18 +431,110 @@ vanishing, the exact leading face and its coefficients up to the
 indicated change of ratio. The angular argument excludes even pure
 vanishing on the resulting positive face.
 
+## Safety through degree ten
+
+**Theorem HU.** Over characteristic-zero fields every pure
+\(H(2,1)\) phase of degree at most ten is safe. Thus a failure
+has degree at least eleven. This also settles the ordinary
+base-marker assertion at the same degree bound.
+
+Indeed [the angular critical value theorem AC](GAUSSIAN_ANGULAR_CRITICAL_VALUES.md)
+excludes (8) even with arbitrary lower weights. Here \(j=2,k=1\)
+and \(C\) has order zero at zero and degree seven, so both pole
+inequalities hold. Passing between \(g\) and \(G\) affects only
+weight two. Thus no phase with this top can even be pure.
+Combine HT with HF and the field and marker transfers above.
+
+## The degree-eleven boundary
+
+**Corollary HE.** In degree eleven a pure unsafe phase requires,
+up to exchange, exactly the following part of highest weight
+\(2j+k=5\),
+\[
+       \gamma Z^2Y (W-c)^6(W-b)(W-d),\qquad \gamma\ne0,          \tag{9}
+\]
+where \(b,c,d\) are nonzero and pairwise distinct. Put
+\(F(x)=(x-c)^6(x-b)(x-d)/x^2\).
+Either a finite critical point with nonzero finite value has
+local degree four, or at least two contacts on the separating
+level of AC have the same squared value of \(F\), with no
+singleton squared value among the contacts. This is a necessary
+condition only.
+
+To check the shrinking case, use \(p,b\) again for the slope
+parameters. In \(d=11\) (now denoting total degree) the bound
+\(d\ge n/(1+\lambda)+(b+p)m\) excludes \(b+p\ge4\).
+For \(b+p=3\) it still forces \(m=3,\ n=5/2,\ \lambda=3/2\),
+and \(-1\le q_-\le q_+\le5\). Thus the extreme charges and
+the entire Taylor argument of HT are unchanged.
+
+For \(b=p=1\) we have \(\lambda=2\). The same bound with
+\(m>n\) excludes integral \(n\ge4\). At \(n=3\) the reflected
+root forces span at least five, with \(-1\le q\le4\) on the face.
+Consequently
+\[
+           Q(z)=A z^{-1}(z-z_0)^4(z+z_0),\qquad A\ne0 .
+\]
+The even part \(Q_B\) has a simple zero at \(z_0\). Write
+\(w=z-z_0,\ \beta=\operatorname{ord} w>0\). By VD the
+logarithmic order of \(d\log R\wedge dw\wedge dh\) is at most
+one, so \(\beta\le1\). If \(\beta<1\), the derivative
+\(\partial_h P\) has order \(\beta-1\), from \(RQ_B(z)/2\)
+with all other terms bounded. The wedge with \(dP\) used in HT
+then gives \(\beta+\operatorname{ord}P\le\beta\), impossible.
+
+If \(\beta=1\), put \(u=Rw\). The logarithmic order of
+\(d\log R\wedge du\wedge dh\) is at most zero. Since \(u,h\)
+are bounded their residues must be algebraically independent.
+Indeed the leading logarithmic coefficient is proportional to
+the wedge of their residual differentials. Expand \(P\) in
+integral powers of \(R^{-1}\) with \(z=z_0+u/R\) and
+\(Y/R=(1+h/R^2)^{1/2}\). The coefficients are polynomials
+in \(u,h\). Strictly positive order of \(P\) forces all
+coefficients of nonnegative powers of \(R\) to vanish identically,
+by independence applied to the highest nonzero one.
+Yet the coefficient at \(R^0\) contains
+\(Q_B'(z_0)hu/2\) from \(R^3 Q_B(z)h/(2R^2)\).
+No lower face contributes \(hu\) there, since obtaining it costs
+three powers of \(R\), and \(a h\) has no \(u\). This removes
+the last shrinking case.
+
+For a constant coordinate the inequality \(3j+2k+1\le11\)
+leaves \(j=3,k=0\) or \(j=2,k=1\). Both have \(\deg C\le8\).
+The first needs a nonzero root of multiplicity at least seven,
+so \(\operatorname{ord}_0 C\le1<3\) and AC excludes it.
+The second needs multiplicity at least six. If
+\(\operatorname{ord}_0 C=2\) the degree is eight and the
+coefficient is proportional to \(W^2(W-c)^6\). This case
+has no negative top charge, so the two-pole test does not apply.
+Here \(F(x)=C(x)/x^2\) has \(F(0)F'(0)\ne0\), so
+[AZ](GAUSSIAN_ANGULAR_CRITICAL_VALUES.md#when-the-lowest-top-charge-is-zero)
+excludes it. Otherwise \(\operatorname{ord}_0 C<2\), and AC
+requires three distinct nonzero roots. The degree cap then
+forces (9).
+
+In (9), \(xF'/F\) has three distinct simple poles, is nonzero
+at zero and tends to six at infinity. Its numerator therefore
+has exactly three roots counted with multiplicity, none at the
+poles or at zero. A triple root gives the local degree four
+alternative. Otherwise all critical points have local degree
+two or three. If one contact has a squared value different from
+all other contacts, each of its two radial frequencies occurs
+only once. The single-frequency conclusion in the proof of AC
+rules this out. This proves HE.
+
 ## Remaining question
 
-The outer test involves only finitely many slopes for a fixed phase, since
-a candidate must support two distinct charges, so enumerate the
-slopes of their connecting lines, then test (2) with the actual
-coefficients. At degree ten it suffices to
-study (8) with lower terms of weight \(2j+k<5\).
-The face conditions alone do not imply
-purity. The unbounded question is whether any of the surviving
-supports can satisfy all the pure moment equations with a
-nonpolynomial base marker.
+For a fixed phase a candidate outer slope must support at least
+two distinct charges. Enumerate the finitely many slopes of their
+connecting lines and apply (2) to the actual coefficients. For
+a constant-coordinate face with both charge signs one may further
+apply AC. In degree eleven only (9) with the critical restrictions
+of HE and lower weights \(2j+k<5\) needs to be considered.
+Can such a phase satisfy all the pure moment equations with a
+nonpolynomial base marker? The unrestricted problem is also open.
 
 These deductions use the indicated internal proofs, in particular
 VD, IC and WF. Independent review of the extension to boundary
-poles and the moving-center estimates is pending.
+poles, the moving-center estimates and the angular arguments is
+pending.
