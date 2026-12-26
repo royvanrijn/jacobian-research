@@ -358,12 +358,14 @@ For \(Y=u(G(W_h)-I)X\) the corresponding three bounds are
 \]
 Thus \(|X_1|=|1+Y_0|\ge l=1-w>0\), proving simplicity because
 \(L(P_1)=h u^{1-m}H'_m(u)\).
-As \(X_2/X_1=u+(1-h+Y_1)/X_1\), bounds for this ratio and its
+As \(D_1=1\), we have \(X_2/X_1=u+(1+Y_1)/X_1\). Bounds for this ratio and its
 two differences are
 \[
  q=U+(1+2w)/l,\quad q_u=1+2w_u/l+(1+2w)w_u/l^2,\quad
  q_h=(1+3w_h)/l+(1+2w)w_h/l^2 .
 \]
+The numerator's constant term has zero divided difference in \(h\).
+The extra \(1/l\) in \(q_h\) is harmless slack.
 
 ### The logarithmic velocity
 
