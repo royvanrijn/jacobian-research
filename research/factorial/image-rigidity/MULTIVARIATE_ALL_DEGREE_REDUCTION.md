@@ -242,7 +242,22 @@ At \(S_{\rm sh}\le15/8,\ Y>1\), also exclude \((N-1)h^4\ge10^9(1+\log(1/(4h)))\)
 with \(h\) given by (4) of the
 [directed curvature theorem](MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md#the-real-balance-and-its-margins).
 
-In these rows put
+For \(P=1,\ 17/40\le S_{\rm sh}\le15/8\), set \(n=N-1\)
+and \(w_n=10^8\sqrt{(\log n)/n}\). By the
+[moving cutoff theorem](MULTIVARIATE_PRIVATE_ONE_MOVING_CUTOFF.md)
+retain only physical common roots with
+\[
+ |\arg t|< w_n,\qquad
+ -64w_n<\ell_m-\ell_0<w_n\quad(m=n,N),\qquad
+             |\Delta|<65Nw_n .
+\]
+Here \(\Delta=\sum_{\rm shared}(b_i-a_i)-1\), \(t\) is the
+coefficient ratio, \(\ell_m=\log|t m^\Delta/C_0|\) with the
+positive constant in that theorem and \(\ell_0\) is its real
+balance value (3). These restrictions apply at every \(Y\)
+and cover the entire remaining private range for \(N\ge10^9+1\).
+
+In the seven private rows put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
 Exclude also the two regions
 \[
@@ -381,6 +396,15 @@ factors controls the order difference at the opposite endpoint.
 In this range \(nh^4\ge10^9(1+\log(1/(4h)))\) gives simple roots with strict
 angular interlacing and gaps greater than \(h/(2n(n+1))\).
 The bound deteriorates as \(Y\) approaches one.
+
+The [moving cutoff](MULTIVARIATE_PRIVATE_ONE_MOVING_CUTOFF.md)
+places the split at unit modulus of the exponential argument
+divided by order. The loss at the real end of the shifted contour
+then equals \(1-\cos\theta\) against the endpoint term, including
+at \(Y=1\). Comparing phases at two putative roots confines
+common rays to the shrinking positive sector above. The
+restriction on the total-degree difference uses the exact
+change of normalized radius at a common physical root.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
