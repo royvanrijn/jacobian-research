@@ -247,12 +247,13 @@ now forces that neutral phase to be zero under purity. The remaining
 strict terms are safe by angular weight. This also settles the
 three- and four-term neutral cases with ties and disjoint minima.
 
-Thus only mixed signs remain. The minima of \(u,v\) must be disjoint.
-At the top of the balanced slice either a neutral atom is maximizing
-or at least two distinct opposite pairs are maximizing. These
-alternatives include ties. Test the positive pure equations and
-mixed markers on these remaining supports, of size at most four
-and degree at least five.
+For mixed signs, BS1–BS2 leave only disjoint minima with a
+maximizing neutral atom or at least two maximizing opposite pairs.
+This reduction applies to supports of size **at most** four, including
+the three-term case. [Theorem FT](GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md)
+excludes all such failures. In degree at least five the only pure
+mixed-sign examples in this size range are the three-term shears
+in (1) there, and they are safe.
 
 For example, a necessary tie when all charges are nonzero forces at
 least three terms on a common supporting line of the points

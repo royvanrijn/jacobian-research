@@ -787,12 +787,11 @@ class RetainedDependencyTests(unittest.TestCase):
         state = self.graph.evaluate()
         for key in (flat, nonflat, core, *consequences):
             self.assertEqual(state[key]["state"], "proved", key)
-        for key in (mixed, four, "GAP-GAUSSIAN-CUBIC-RADIAL-RELATIVE-FRAME",
+        for key in (mixed, four):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in ("GAP-GAUSSIAN-CUBIC-RADIAL-RELATIVE-FRAME",
                     "VERIFY-GAUSSIAN-INVARIANT-CORE-CONTOURS"):
             self.assertEqual(state[key]["state"], "open", key)
-        state = self.graph.evaluate({mixed: "proved"})
-        self.assertEqual(state[four]["state"], "conditional")
-        self.assertEqual(state[four]["assumptions"], [mixed])
         state = self.graph.evaluate({"GAUSSIAN-WEIGHTED-RADIAL-CONTOURS": "open"})
         for key in (nonflat, core, *consequences):
             self.assertEqual(state[key]["state"], "open", key)
@@ -809,18 +808,35 @@ class RetainedDependencyTests(unittest.TestCase):
         state = self.graph.evaluate()
         self.assertEqual(state[orbits]["state"], "proved")
         self.assertEqual(state[boundary]["state"], "proved")
-        self.assertEqual(state[four]["state"], "open")
+        self.assertEqual(state[four]["state"], "proved")
         state = self.graph.evaluate({"MOMENTS-TERNARY-CUBIC": "open"})
         self.assertEqual(state[boundary]["state"], "open")
         self.assertEqual(state[orbits]["state"], "proved")
         state = self.graph.evaluate({"EVIDENCE-GMC3-QUARTIC-SUPPORTS-AND-LOCAL-RANKS": "open"})
         self.assertEqual(state[orbits]["state"], "open")
         self.assertEqual(state["GMC3-RANKONE-TEMPLATE"]["state"], "proved")
-        state = self.graph.evaluate({
-            "GAP-GMC3-NEUTRAL-SPARSE-DEGREE-TIES": "proved",
-            "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA": "proved",
-        })
-        self.assertEqual(state[four]["state"], "conditional")
+
+    def test_joint_volume_and_four_term_threshold(self):
+        volume = "GMC3-JOINT-VOLUME-OBSTRUCTION"
+        mixed = "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA"
+        four = "GAP-GMC3-FOUR-TERM-ALL-DEGREES"
+        sharp = "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES"
+        bounded = "GMC3-SHARP-DEGREE-FOUR-SPARSE-BOUNDARY"
+        state = self.graph.evaluate()
+        for key in (volume, mixed, four, sharp, bounded):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state["VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY"]["state"], "open")
+        for key in ("EXT-V-GRAPH-GENERATOR-B-FUNCTIONS",
+                    "GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+                    "EVIDENCE-GMC3-TRIPLE-ROOT-AND-FORWARD-DIFFERENCES",
+                    "GAUSSIAN-INVARIANT-CORE-SCALAR-CLASSIFICATION"):
+            state = self.graph.evaluate({key: "open"})
+            for dependent in (mixed, four, sharp):
+                self.assertEqual(state[dependent]["state"], "open", (key, dependent))
+            self.assertEqual(state[bounded]["state"], "proved")
+        state = self.graph.evaluate({"GMC3-RANKONE-TEMPLATE": "open"})
+        self.assertEqual(state[four]["state"], "proved")
+        self.assertEqual(state[sharp]["state"], "open")
 
     def test_orevkov_rulings_counts_and_assumption_boundaries(self):
         floor = "JAC-OREVKOV-TWENTY-ONE-SHEETS"

@@ -7,7 +7,7 @@
       "id": "moments",
       "title": "Moments and vanishing",
       "summary": "Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have native integer, radial-primitive absolute scalar-nonpower witnesses in balanced degree4 and EVERY degree>=6, with the SAME fixed original markerZ surviving EVERY positive order. Every pure radially primitive balanced quintic is safe. Allowing radial factors gives degree-five counterexamples by padding an unsafe quartic. Three or more pairs have witnesses in EVERY balanced degree>=2 with one fixed marker at every order. All polynomial automorphisms preserve the normalized rank-one trace for every n>=2. Further reductions classify noncentral constant affine cubic shapes, exclude unsafe degree5/7 in the entire invariant-zero mixed cubic branch, and prove actual prime-balanced Image counterexamples automatically absolute scalar-nonpower. A constant-invariant/fixed-shape bridge isolates the smooth elliptic j frontier without treating constant j as a constant K(x)-curve. Every hypothetical unsafe exact-height3 degree5/7 member has nonzero discriminant and nonconstant j. The full automorphism orbits of the three specified Hopf seeds now have exact degree spectra: f4 all even degrees>=4, f6 all multiples of3>=6, and f8 the stated odd-multiplier spectrum with first prime11. Every affine reductive homogeneous space now has a normalized trace preserved by all algebraic automorphisms over every characteristic-zero extension. The trace is independent of presentation, preserved by isomorphisms, and compatible with marked normalized algebra trace along arbitrary finite-etale maps within the class; geometric K-action forms need no K-point. Explicit standard rational-form product and quaternion pairs now fail Mathieu over every characteristic-zero field, and EVERY nondegenerate even-dimensional quadratic complement of dimension>=4 has the same fixed-marked all-order failure. Over every formally real field, the standard compact-form factors and scalar torus separately have Mathieu kernels while their product fails, proved by rational Gram/SOS and exact Laurent cancellation. Every isotropic nondegenerate quadratic complement of dimension>=3 over any characteristic-zero field now has explicit all-order fixed-marker Mathieu counterexamples, including an absolutely non-proper-power phase. The seed has exact mixed moments and sharp pure-power and monomial-marker thresholds. A direct uniform normalizer now supplies a regular absolutely unit-nonpower pure phase and ONE fixed marker surviving every positive order on EVERY nondegenerate quadratic complement of dimension>=3 over EVERY characteristic-zero field, with sharp pure-power and monomial-marker thresholds. The normalized Reynolds kernel on a nondegenerate positive-dimensional quadratic complement is now classified over EVERY characteristic-zero field: Mathieu iff dimension<=2 iff no absolute unit-nonpower pure phase with ONE all-orders surviving marker. Within this exact family the global property and strong-witness existence are invariant under every scalar extension. Polyhedral joint-density normalizers give one fixed unit at every order on compact rational torus-normalizer quotients. Radial-wall invariant tests construct rational all-order unit counterexamples from actual nonabelian zero-submersion data. An exact ternary unitary/orthogonal radius law yields rational sharp pure-power and scalar-marker profiles on all specified data and full normalizer quotients. Positive polyhedral strata and actual invariant tests give fixed all-order Laurent units; a principal Weyl-face construction realizes this over every characteristic-zero extension for actual compact rational quotients with nonideal stabilizer Lie algebra. Algebraic reconstruction of actual principal-face densities and conditional finite amplifier certification are recorded with exact-data and full-component symmetry gates. A fixeddegree4 SO3-radius circuit gives explicit unitary-block product counterexamples in every n>=3 and sharp scalar-monomial marker profiles for every sufficient pure family a>=2n-3. The unitary SO3-block family now has a complete eventual scalar Laurent marker classification: the safe space is exactly tK[t^-1]. A terminating exact presentation-to-witness algorithm is proved for promised compact rational nonideal homogeneous inputs. A self-contained Gaussian method obstruction proves eventual positivity for every nonzero real polynomial radial amplifier in the displayed Laurent normalizer. For every characteristic-zero field and positive Laurent rank, the Gaussian_n times Laurent constant-term kernel is Mathieu exactly when n<=2; n>=3 has a native rational quadratic all-order unit counterpair. Exact circular homogenization gives the stated fixed-degree structured Gaussian/nullcone classifications. Native affine Gaussian phases in every Gaussian dimension and Laurent rank have exact pure/eventual/all-marker-safe classification by omission of zero from conv(supp a union supp sum b_i^2), with fixed-power large-prime detections in the opposite case. At positive Laurent rank the universal bounded-Gaussian-degree pure-to-safe implication holds exactly when n<=2 or d<=1. Full-sphere leading binary-form packets and exact-half roots have elementary infinite-nonvanishing obstructions; specified quintic four-root and five-double-root configurations are also excluded using scoped ordinary-prime theorems and locally verified full-End cases. The all-degree sphere phase class P(y)+xS(t) has exact pure/eventual/fullambient-marker classification by P(0)=0 and(P=0 or S=0),with uniform safe cutoff m>deg(marker). Every degree<=6 sphere phase of angular support[-1,1] has exact pure/eventual/full-sphere-marker classification: one-sided with zero height core or isotropic linear; safe members obey m>deg(marker). Newtonfaces reduce genuineQnonzero strippedquintics to exact18/15-dimensional residuals;evenmixedpurequintics requirext4andatleasttwo specifiednegativeleaders. Prime-face residue identities give individualeventualparameterdependence and properPURE/fixedtail parameterimages; explicitresidual andEVENquinticapplications leave finiteorproperalgebraictargets. Local End-case analysis reduces the specified cyclotomic E7/E9 sixfold signature to the absolutely simple full-EndE frontier; any field defining that action containsE. Known ordinary cases and the optional prime-face reverse refinement are tracked separately. Existing computable sphere prefixes and prime-face rigidity combine into algorithms for necessary parameter polynomials and exact finite geometric PURE parameter sets in the specified one-parameter charts. Balanced Prym ordinarity excludes the entire even D=0,BCnonzero quintic chart over every characteristic-zero field; with the old Newton boundary, a genuine mixed even eventual quintic must have nonzero y^5 coefficient. An exact rational chart certificate excludes finite native moment vanishing through14 in the normalized odd-angular D0 quintic slice. Repeated-cubic full-BD even quintic faces are non-eventually-pure; the distinct-root E5-sixfold residual reduces to absolutely simple full EndE5. The eight-coefficient odd-angular quintic family with BC nonzero has an exact sharp native moment14 obstruction, with a separate smooth Q101/number-field prefix13 witness. The seven-term C0 odd-angular quintic family with BD nonzero has an exact sharp native moment12 obstruction, with separate smooth Q103 and number-field prefix11 witnesses. In the exact eight-dimensional even-t/odd-angular stripped quintic subspace, PURE phases are exactly angular one-sided; all such phases are safe against every full quadric-algebra marker.",
-      "status": "Balanced Gaussian three-cell optimality and uniqueness hold internally for 0<rho<=1867/2000 and 1-2*10^(-42)<=rho<1. Unrestricted intermediate rates remain open. Scoped GVC/GMC dimension results,the Gaussian dimension-degree boundary and complete bihomogeneous two-pair cubic Image coverage are established in retained internal written proofs. Safety-to-purity,two-base transfers and the stated remaining Gaussian structural problems remain open;publication and independent verification are separate. Two-pair cubic positivity and the sharp bihomogeneous balanced degree-four Image boundary are established internally. The retained proofs establish the complete two-pair balanced failure spectra. With radial factors allowed, failures occur exactly in degrees at least four. Radially primitive failures occur exactly in degree four and every degree at least six, with an absolute nonpower integer witness and the same fixed marker Z at every positive order. All pure radially primitive balanced quintics are safe against every fixed polynomial marker. Pure primitive quintics have bounded ground-field normal forms, exact triangular orbit equivalence and sharp cutoff m>5 deg_z Q for original markers. The universal geometric ternary-cubic purity prefix is at least16 by invariant orbit separation and local height; the exceptional moment scheme is nonreduced. Higher Gaussian-preserving shears give arbitrary first M_d moments with explicit quadratic M_d, separately for Gaussian and sphere functionals. All polynomial Hopf-quadric automorphisms preserve the moment functional; exact special-shear orbit degrees and original primitive power descent concern the stated shear families. The rank-one trace result now holds for every pair dimensionn>=2. For EVERY n>=3 and balancedD>=2 an explicit primitive absolutely nonproper-power original Image family has the SAME marker at EVERY positive order, proved by a direct replica route independent of all-Aut. In two pairs the explicit mixed-cubic family supplies every multiple-of-three degreeD>=6 with fixedZ at EVERY order. These statements make no n1 or degree1 assertion. Constant-affine-shape classification now allows every constant lambda except the selected-endpoint midpoint1/2 and gives exact safety/degree spectra without all scalar moments nonzero. Every invariant-zero mixed cubic of least degree5 or7 is safe, with a complete central-unit classification through7 and an independent exact-height3 absolute nonpower reduction. Actual prime-balanced Image counterexamples, if given, are automatically absolute scalar-nonproper-powers. Constant projective cubic invariants have a normalized fixed affine shape on the unit-center chart; constant j has its precise projective invariant converse on the smooth locus, and pure constant-invariant cubics of least degree five or seven are safe. Exact all-Aut orbit degrees of the specified f4,f6,f8 seeds are proved over every characteristic-zero field and extension using the actual quadratic BBP generation theorem plus separate height and explicit-realization arguments. This excludes degrees5 and7 only in those three orbits. The complete volume argument and intrinsic determinant-cover proof establish unrestricted all-automorphism trace invariance for affine quotients of connected reductive groups, including disconnected stabilizers and nonconstant units. Exact marked finite-etale trace and presentation independence transport purity/safety in both directions with one fixed marker. These trace statements create no unsafe phase or Image witness. A complete written proof supplies actual all-order fixed-marker counterexamples on standard Q-form products over all characteristic-zero fields and on every nondegenerate even quadratic complement. Formal-real Gram positivity proves genuine product instability without ordering/whole-field embeddings. Actual double covers preserve/refelect purity,safety,unsafety for GIVEN phases with one fixed normalized-trace marker; separate direct and quadratic-pullback routes are acyclic. A direct hyperbolic SO Lie recurrence and endpoint jet prove every mixed moment for every isotropic nondegenerate q in dimension>=3. The least pure seed power is N-2, and p^(N-2)(1+p) is absolutely non-proper-power with one marker surviving every order. The direct isotropic seed proof uses same-field raw complete reducibility. The uniform normalizer also handles anisotropic odd forms. The uniform all-dimensional construction is proved directly on the complement by Lie trace recurrence and scalar weights, with no parity or finite-cover main premise. Independent low-dimensional torus/DvK descent and the uniform higher-dimensional witness yield both directions of the sharp dimension classification and its family-specific scalar-extension converse. Actual full-torus DH, finite algebraic walls and direct zero-fiber divisors discharge the conditional polyhedral criterion, including full centralizer normalizers of any center dimension. Exact CDKW regular-support law, full-H rational Chevalley lifting and actual identity evaluation discharge the conditional leading-density criterion; input has a finite rational iff test. Normalized classical HCIZ plus local two-interval Euler proof gives fixed t² marked everyorder, independent of CDKW/Chevalley/general radial criterion; full HZ normalizer descent and direct identity divisors are explicit. The nonideal compact-Q product theorem and its conditional stratified circuit are proved by complete written arguments; finite/ideal-H cases are not classified. The constructivity refinement is a complete written conditional theorem with no new checker. CompleteconfluentHCIZ/Schur/nativeQmoments pluspositiveinnerdensity/hypergeometriclocalendpoint proof givesSAMEunit t^2everyorder; actualspecifiedq/E/fullnormalizerquotients explicit. DirectGaussianendpoint anduniformbinomialasymptotics separatehighestscalarLaurentexponents; allothersnonzeroatEVERYsufficientlylargeorder forseed/modifiedfamilies, overeverychar0extension. The effective refinement computes its finite algebraic cells and native moment oracle; it is a written algorithm-existence theorem, not implemented software. FiniteHermiteJacobi/chord andMehlerbounds giveastrictuniformexponentialgap; seedandmodifiedpowerfamiliescannotbepure. Rationalnativeeventualnonzero persistsunderallchar0scalar extensions. Sharp Gaussian--Laurent dimension boundary and structured fixed-circle-degree corollaries are complete written classical-image proofs. Complete written affine mean--variance and sharp Gaussian dimension/degree corollaries with explicit marker transfer. For W(h+cY)+aY²+uY+k with constant a and nonconstant c, purity is equivalent to safety in every degree. It requires a=u(0)=k(0)=0 and divisibility of h,c by Z². With any additional ell(Z)W² and arbitrary c, the five-case finite-image table is equivalent to the scalar polynomial times exponential condition. Purity and safety are equivalent throughout this constant-a architecture. For algebraic Laurent polynomials in one variable, linear relations over the algebraic numbers between their exponential averages are precisely the simultaneous relations on every power, including power zero. For every invariant polynomial P(ZW,Y) with an arbitrary strictly one-sided remainder, scalar polynomial times exponential and full finite generation both require exactly P=c+bY. Purity and safety are each equivalent to zero core. Only mixed signs remain in the four-term Gaussian problem.",
+      "status": "Balanced Gaussian three-cell optimality and uniqueness hold internally for 0<rho<=1867/2000 and 1-2*10^(-42)<=rho<1. Unrestricted intermediate rates remain open. Scoped GVC/GMC dimension results,the Gaussian dimension-degree boundary and complete bihomogeneous two-pair cubic Image coverage are established in retained internal written proofs. Safety-to-purity,two-base transfers and the stated remaining Gaussian structural problems remain open;publication and independent verification are separate. Two-pair cubic positivity and the sharp bihomogeneous balanced degree-four Image boundary are established internally. The retained proofs establish the complete two-pair balanced failure spectra. With radial factors allowed, failures occur exactly in degrees at least four. Radially primitive failures occur exactly in degree four and every degree at least six, with an absolute nonpower integer witness and the same fixed marker Z at every positive order. All pure radially primitive balanced quintics are safe against every fixed polynomial marker. Pure primitive quintics have bounded ground-field normal forms, exact triangular orbit equivalence and sharp cutoff m>5 deg_z Q for original markers. The universal geometric ternary-cubic purity prefix is at least16 by invariant orbit separation and local height; the exceptional moment scheme is nonreduced. Higher Gaussian-preserving shears give arbitrary first M_d moments with explicit quadratic M_d, separately for Gaussian and sphere functionals. All polynomial Hopf-quadric automorphisms preserve the moment functional; exact special-shear orbit degrees and original primitive power descent concern the stated shear families. The rank-one trace result now holds for every pair dimensionn>=2. For EVERY n>=3 and balancedD>=2 an explicit primitive absolutely nonproper-power original Image family has the SAME marker at EVERY positive order, proved by a direct replica route independent of all-Aut. In two pairs the explicit mixed-cubic family supplies every multiple-of-three degreeD>=6 with fixedZ at EVERY order. These statements make no n1 or degree1 assertion. Constant-affine-shape classification now allows every constant lambda except the selected-endpoint midpoint1/2 and gives exact safety/degree spectra without all scalar moments nonzero. Every invariant-zero mixed cubic of least degree5 or7 is safe, with a complete central-unit classification through7 and an independent exact-height3 absolute nonpower reduction. Actual prime-balanced Image counterexamples, if given, are automatically absolute scalar-nonproper-powers. Constant projective cubic invariants have a normalized fixed affine shape on the unit-center chart; constant j has its precise projective invariant converse on the smooth locus, and pure constant-invariant cubics of least degree five or seven are safe. Exact all-Aut orbit degrees of the specified f4,f6,f8 seeds are proved over every characteristic-zero field and extension using the actual quadratic BBP generation theorem plus separate height and explicit-realization arguments. This excludes degrees5 and7 only in those three orbits. The complete volume argument and intrinsic determinant-cover proof establish unrestricted all-automorphism trace invariance for affine quotients of connected reductive groups, including disconnected stabilizers and nonconstant units. Exact marked finite-etale trace and presentation independence transport purity/safety in both directions with one fixed marker. These trace statements create no unsafe phase or Image witness. A complete written proof supplies actual all-order fixed-marker counterexamples on standard Q-form products over all characteristic-zero fields and on every nondegenerate even quadratic complement. Formal-real Gram positivity proves genuine product instability without ordering/whole-field embeddings. Actual double covers preserve/refelect purity,safety,unsafety for GIVEN phases with one fixed normalized-trace marker; separate direct and quadratic-pullback routes are acyclic. A direct hyperbolic SO Lie recurrence and endpoint jet prove every mixed moment for every isotropic nondegenerate q in dimension>=3. The least pure seed power is N-2, and p^(N-2)(1+p) is absolutely non-proper-power with one marker surviving every order. The direct isotropic seed proof uses same-field raw complete reducibility. The uniform normalizer also handles anisotropic odd forms. The uniform all-dimensional construction is proved directly on the complement by Lie trace recurrence and scalar weights, with no parity or finite-cover main premise. Independent low-dimensional torus/DvK descent and the uniform higher-dimensional witness yield both directions of the sharp dimension classification and its family-specific scalar-extension converse. Actual full-torus DH, finite algebraic walls and direct zero-fiber divisors discharge the conditional polyhedral criterion, including full centralizer normalizers of any center dimension. Exact CDKW regular-support law, full-H rational Chevalley lifting and actual identity evaluation discharge the conditional leading-density criterion; input has a finite rational iff test. Normalized classical HCIZ plus local two-interval Euler proof gives fixed t² marked everyorder, independent of CDKW/Chevalley/general radial criterion; full HZ normalizer descent and direct identity divisors are explicit. The nonideal compact-Q product theorem and its conditional stratified circuit are proved by complete written arguments; finite/ideal-H cases are not classified. The constructivity refinement is a complete written conditional theorem with no new checker. CompleteconfluentHCIZ/Schur/nativeQmoments pluspositiveinnerdensity/hypergeometriclocalendpoint proof givesSAMEunit t^2everyorder; actualspecifiedq/E/fullnormalizerquotients explicit. DirectGaussianendpoint anduniformbinomialasymptotics separatehighestscalarLaurentexponents; allothersnonzeroatEVERYsufficientlylargeorder forseed/modifiedfamilies, overeverychar0extension. The effective refinement computes its finite algebraic cells and native moment oracle; it is a written algorithm-existence theorem, not implemented software. FiniteHermiteJacobi/chord andMehlerbounds giveastrictuniformexponentialgap; seedandmodifiedpowerfamiliescannotbepure. Rationalnativeeventualnonzero persistsunderallchar0scalar extensions. Sharp Gaussian--Laurent dimension boundary and structured fixed-circle-degree corollaries are complete written classical-image proofs. Complete written affine mean--variance and sharp Gaussian dimension/degree corollaries with explicit marker transfer. For W(h+cY)+aY²+uY+k with constant a and nonconstant c, purity is equivalent to safety in every degree. It requires a=u(0)=k(0)=0 and divisibility of h,c by Z². With any additional ell(Z)W² and arbitrary c, the five-case finite-image table is equivalent to the scalar polynomial times exponential condition. Purity and safety are equivalent throughout this constant-a architecture. For algebraic Laurent polynomials in one variable, linear relations over the algebraic numbers between their exponential averages are precisely the simultaneous relations on every power, including power zero. For every invariant polynomial P(ZW,Y) with an arbitrary strictly one-sided remainder, scalar polynomial times exponential and full finite generation both require exactly P=c+bY. Purity and safety are each equivalent to zero core. The minimum ternary Gaussian failure in a circular frame has five terms in arbitrary degree. FT excludes all smaller supports using the joint volume obstruction JV and the block equations. Independent review is pending.",
       "readme": "moments/README.md",
       "results": [
         {
@@ -49812,7 +49812,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-              "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+              "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
               "locator": "SQ1, exact count, all mixed reduction subsets and local lifting"
             },
             {
@@ -49850,7 +49850,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-              "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+              "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
               "locator": "SQ2, forced linear and highest-degree factors"
             }
           ],
@@ -49868,7 +49868,7 @@
         {
           "id": "GMC3-SHARP-DEGREE-FOUR-SPARSE-BOUNDARY",
           "title": "The complete sparse failure boundary through degree four and five terms",
-          "scope": "Among all ternary Gaussian phases of degree at most four and support at most five in a circular frame, precisely the SQ2 family fails. The lower-degree part uses the separate ternary cubic theorem. The unbounded-degree four-term question remains open.",
+          "scope": "Among all ternary Gaussian phases of degree at most four and support at most five in a circular frame, precisely the SQ2 family fails. The lower-degree part uses the separate ternary cubic theorem. The separate theorem FT treats at most four terms without a degree bound.",
           "proof_type": "written proof",
           "evidence": [],
           "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
@@ -49879,11 +49879,11 @@
           "external_review": false,
           "review_status": "pending",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Among all ternary Gaussian phases of degree at most four and support at most five in a circular frame, precisely the SQ2 family fails. The lower-degree part uses the separate ternary cubic theorem. The unbounded-degree four-term question remains open.",
+          "graph_scope_note": "Among all ternary Gaussian phases of degree at most four and support at most five in a circular frame, precisely the SQ2 family fails. The lower-degree part uses the separate ternary cubic theorem. The separate theorem FT treats at most four terms without a degree bound.",
           "sources": [
             {
               "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-              "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+              "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
               "locator": "SQ3, combination with the lower-degree and lower-support exclusions"
             }
           ],
@@ -49916,7 +49916,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-              "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+              "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
               "locator": "BS1, Laurent extraction and two normalized factorial ratios"
             }
           ],
@@ -49941,7 +49941,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-              "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+              "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
               "locator": "BS2, moving critical points and noncancellation on the progression"
             }
           ],
@@ -49966,7 +49966,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-              "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+              "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
               "locator": "BS3, projection of markers, interval moments and unique highest term"
             }
           ],
@@ -50585,6 +50585,89 @@
           ],
           "checker": null,
           "artifact_hash": null
+        },
+        {
+          "id": "GMC3-JOINT-VOLUME-OBSTRUCTION",
+          "title": "Finite joint volume obstructs eventual vanishing of ternary Gaussian moments",
+          "scope": "For a nonconstant complex polynomial f in three variables, finite complex Lebesgue volume of every joint sublevel of f and the Gaussian quadratic form implies infinitely many nonzero Wick moments. No homogeneity or convergence assumption is needed.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a nonconstant complex polynomial f in three variables, finite complex Lebesgue volume of every joint sublevel of f and the Gaussian quadratic form implies infinitely many nonzero Wick moments. No homogeneity or convergence assumption is needed.",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+              "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+              "locator": "Theorem JV, (1) and the formal period"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES",
+          "title": "Four circular terms are safe under Gaussian purity in every degree",
+          "scope": "In a ternary circular frame over any characteristic-zero field every pure phase with at most four nonzero monomials is safe. In degree at least five the only pure cases are strict one-sided supports and the three-term shears (1) up to scaling and reflection.",
+          "proof_type": "hybrid",
+          "evidence": [],
+          "verification_note": "Internal written proof with exact CPython 3.12.3 finite checks in FL and FC. The checker presupposes the reductions and degree bounds. Independent review of JV and FT remains open.",
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In a ternary circular frame over any characteristic-zero field every pure phase with at most four nonzero monomials is safe. In degree at least five the only pure cases are strict one-sided supports and the three-term shears (1) up to scaling and reflection.",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+              "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+              "locator": "Theorem FT and Consequences and evidence"
+            }
+          ],
+          "checker": "foundations/extended-geometry/verify_gaussian_four_terms.py",
+          "artifact_hash": "sha256:6ba3a177792b386f46c542a521ed39943ec69f27bd1621d207fcf44fdc86732c"
+        },
+        {
+          "id": "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES",
+          "title": "The minimum ternary Gaussian failure has five terms in a circular frame",
+          "scope": "The minimum support size of a ternary Gaussian failure in a circular frame, with no bound on total degree, is five. The five-term Long example realizes it in degree four. No classification of all higher-degree five-term failures follows.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The minimum support size of a ternary Gaussian failure in a circular frame, with no bound on total degree, is five. The five-term Long example realizes it in degree four. No classification of all higher-degree five-term failures follows.",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+              "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+              "locator": "Theorem FT and Consequences and evidence"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Minimum circular support of a Gaussian failure",
+              "sense": "exact",
+              "value": 5,
+              "domain": "Complex ternary polynomials of arbitrary degree in a circular frame"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -50806,7 +50889,7 @@
         "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. For every fixed C>c_* and all sufficiently large m, exactly one switch occurs on 0<c<=C. The exact tripod and a unique curved branch coexist at c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2), with 3232.67<mu_*<3232.71. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit.",
         "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The tripod is uniquely optimal through .90365 at q=2 and for all sufficiently close exponents. The simultaneous price bound covers all interpolation weights on [.9005,.9025]. Every planar maximizer has one regular adjusted triple tie in B_5 for e=sqrt(2(1-rho))<=2 times 10^-48. Localizing all central three-label mixing within 10e of this tie gives unrestricted uniqueness for 1-rho<=2 times 10^(-96). A minimum-ratio witness to classical failure must lie above .90365 and below sqrt(1-.0001^2), with first Hermite weight below 9/(8 pi)-10^-45. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. At h<=.008, a central triple tie within .00002 at such a witness forces a cycle of length at most 44. TVP1–TVP3 handle all passages. Under the same central tie hypotheses a nonsimplex witness needs a closed boundary of an incident label through that tie of perimeter >14h, even after separating four-valent contacts. SE1–SE3 exclude a trapped sector at linear regret <=1.5 times 10^-9, and give three proper arms under the two-step bound at theta<=10^-13. MR1–MR3 extend sector escape through theta=10^-9. NI1 retains interactions across arbitrary networks through h=.008. CPV1 bounds planar first Hermite deficit by 100/3 times perimeter excess plus 400 times squared mass error. SJ1–SJ4 bound triple ties per noise-scale disk, reduce sufficiently short steps to bounded ordered chains and force intermediate edges in the disk of radius .09/h at h<=.008. The lower scale is existential. At h<=.008, CF1–CF4 bound the diameter of .10b-step chains below 23.24b in the same disk and exclude winding around an omitted .90b disk and separated branches under the stated spacing tests. EM1–EM4 cover arbitrary mergers at .12b steps by a chain of disks with at most one interior branch site three steps from both ends. ST1–ST6 exclude thin chains of passages with two exits extending 25b each way from a mark or forming a whole compact component, and require area above 2.23b^2 for any compact component in D. A .002b core with disjoint 25b continuations through passages of diameter at most .00025b is one trivalent vertex. PF1–PF3 under both comparisons reduce the clipped graph to three paths by erasing less than .000262 Gaussian length for .0000174<=h<=.0001. For 0<h<=.0001 an adjusted triple tie within .00002 of zero suffices for rigidity regardless of cycles. GP1 bounds Z below 21.8 for h<=.008 under maximality and the two-step comparison. GP2 gives Z<=1 through theta=10^-6 under the same hypotheses. With SPK1–SPK3, GP3 uses angular moments and the directional short-path estimate to exclude nonsimplex minimum-ratio witnesses through theta=1.75 times 10^-5. WD1–WD2 locate the junction by nested winner disks and extend the same exclusion through theta=2.35 times 10^-5. CN1–CN2 improve the planar centroid penalty coefficient to 200/11 via the three conditional means and extend rigidity under the two comparisons through theta=.00004. PPR1–PPR3 use the three principal paths, endpoint flux and cubic perimeter control to remove the central tie assumption under the two comparisons through h=sin(theta)=.0001. The general correlation gap remains open.",
         "With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. For every polynomial W-square coefficient the five-case table now gives the scalar and purity tests by WT. Any pure unsafe phase must pass the degree restrictions of WF in both orientations.",
-        "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. Global relative Airy comparison, the four-term mixed-sign cases and unrestricted Gaussian safety-to-purity remain separate."
+        "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -50905,7 +50988,8 @@
         "GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER",
         "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
         "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON",
-        "VERIFY-GAUSSIAN-INVARIANT-CORE-CONTOURS"
+        "VERIFY-GAUSSIAN-INVARIANT-CORE-CONTOURS",
+        "VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -189449,7 +189533,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-            "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+            "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
             "locator": "Section1 Theorem1"
           }
         ],
@@ -189467,7 +189551,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-            "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+            "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
             "locator": "Complete retained internal proof; exact statement locators on outgoing implications"
           }
         ],
@@ -189485,7 +189569,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-            "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+            "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
             "locator": "Theorem 2 and Sections 2–6, bounded sparse exclusion"
           }
         ],
@@ -189498,30 +189582,35 @@
         "id": "GAP-GMC3-FOUR-TERM-ALL-DEGREES",
         "kind": "gap",
         "title": "Four circular terms with no degree bound",
-        "scope": "Exclude four-term Gaussian failures in a ternary circular frame in arbitrary degree or exhibit one. Degrees through four and every weakly one-sided support are excluded. The remaining supports have both signs, disjoint balanced radial minima and maximizing ties as in BS1–BS3.",
+        "scope": "Exclude ternary Gaussian failures on at most four monomials in a circular frame in arbitrary degree or exhibit one.",
         "status": "open",
         "sources": [
           {
             "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-            "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+            "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
             "locator": "Section 8, scope beyond the sparse degree bound"
           },
           {
             "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-            "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+            "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
             "locator": "Consequences for four terms in arbitrary degree"
           },
           {
             "path": "moments/vanishing/GAUSSIAN_INVARIANT_CORE_SCALAR_CLASSIFICATION.md",
             "sha256": "66d5cad723a25ef8a3e39ee3ef807eb80ce01e32f94f204c94129a8e1c452de8",
             "locator": "Corollary IS, weakly one-sided exclusion"
+          },
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Theorem FT and Consequences and evidence"
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
-        "next_action": "Test only the mixed-sign alternatives, separating a maximizing neutral atom from ties of distinct maximizing opposite pairs. A neutral term in a mixed support can contribute to balanced moments."
+        "scope_note": "No such failure exists by FT. Five terms are attained by the rank-one quartic."
       },
       {
         "id": "GAP-GMC3-QUARTIC-ORBITS",
@@ -189532,7 +189621,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-            "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+            "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
             "locator": "SQ1–SQ2, support elimination and full orthogonal invariants"
           }
         ],
@@ -460361,7 +460450,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-            "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+            "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
             "locator": "Consequences for four terms in arbitrary degree"
           },
           {
@@ -460378,7 +460467,7 @@
       {
         "id": "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA",
         "title": "Mixed signs after the balanced support exclusions",
-        "scope": "Decide whether an exactly four-term ternary Gaussian failure exists in degree at least five with both signs, disjoint balanced radial minima and either a maximizing neutral atom or at least two maximizing opposite pairs.",
+        "scope": "Decide whether a ternary Gaussian failure with at most four terms exists in degree at least five with both signs, disjoint balanced radial minima and either a maximizing neutral atom or at least two maximizing opposite pairs.",
         "kind": "gap",
         "status": "open",
         "topic": "moments",
@@ -460387,14 +460476,284 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-            "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+            "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
             "locator": "Consequences for four terms in arbitrary degree"
+          },
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Theorem FT, mixed-sign classification (1)"
           }
         ],
-        "next_action": "Separate the neutral-vertex case from the common supporting line of three or more terms. A tie alone cannot certify purity.",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "endpoint_role": "alternative_method"
+        "endpoint_role": "alternative_method",
+        "scope_note": "Excluded. The mixed-sign classification also covers the smaller supports required in the balanced reduction."
+      },
+      {
+        "id": "EXT-V-GRAPH-GENERATOR-B-FUNCTIONS",
+        "title": "Rational graph b-functions on generators and the positive filtration",
+        "scope": "For a coherent left differential module the existence of graph b-functions with rational roots on generating sections gives the V-filtration along a nonzero function. A section lies in the piece of index alpha exactly when all its b-roots are at most minus alpha.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/chen_dirks_mustata_V_filtrations_2402_07816v1.pdf",
+            "sha256": "c00c78a3106e9f2b4120e59207c917e961787385902820d1b5fdb4e0745b7fe3",
+            "locator": "Corollary 5.15, Theorem 5.11(ii) and Definition 5.5, arXiv:2402.07816v1"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assessment": "The generator criterion and the negative-root convention were read in the primary source. No independent proof review claimed."
+      },
+      {
+        "id": "SRC-GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+        "title": "Removing factors along the pole divisor",
+        "scope": "The logarithmic graph action generates arbitrary pole orders along the pole divisor. Peeling the other factors gives only strictly negative rational b-roots.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+            "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+            "locator": "The model and the filtered generator, (2)–(3)"
+          }
+        ]
+      },
+      {
+        "id": "GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+        "title": "Positive graph index with a meromorphic exponential connection",
+        "scope": "On the resolved model of JV with simultaneous bounded volume the meromorphic top form times the exponential graph generator has positive V-index at the zero fiber. The pole components are allowed over infinite Gaussian height.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+            "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+            "locator": "The model and the filtered generator, (2)–(3)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+        "title": "Descent across the exceptional image in twisted degree three",
+        "scope": "The supported twisted complex starts in degree at least twice the codimension by its normal Laurent principal parts. Truncation then gives the formal Wick relations.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+            "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+            "locator": "The formal period and the exceptional image"
+          }
+        ]
+      },
+      {
+        "id": "GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+        "title": "Twisted restriction and formal evaluation for three Gaussian variables",
+        "scope": "For the graph direct image in JV every Weyl relation on the transformed top class holds on its formal Wick series. Removing a closed set of codimension at least two from affine three-space preserves injectivity in twisted degree three.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+            "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+            "locator": "The formal period and the exceptional image"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-GMC3-TRIPLE-ROOT-AND-FORWARD-DIFFERENCES",
+        "title": "Exact small-shift and repeated-charge certificates",
+        "scope": "CPython 3.12.3 with exact integers and fractions. For shift three no square survives in 11440 triples. For ten eliminants the initial term is nonzero and the forward differences through order 28 are zero or have its sign.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/verify_gaussian_four_terms.py",
+            "sha256": "6ba3a177792b386f46c542a521ed39943ec69f27bd1621d207fcf44fdc86732c",
+            "locator": "small_shift, equation, eliminate and cancel"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+        "title": "Angular sublevel areas and the first displacement of a triple root",
+        "scope": "The maximum of the angular monomials controls logarithmic area. At a triple root the additional height parameter yields an integrable joint area above 7/3 unless the exponents interpolate quadratically.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Lemma FA, Angular estimates and (2)"
+          }
+        ]
+      },
+      {
+        "id": "GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+        "title": "Four charges on a single line above reduced height two",
+        "scope": "With three or four charges of both signs and at most four terms, purity above reduced height two requires four distinct collinear charges, height at most three and a nonzero triple root. Above 7/3 the Z-exponents interpolate quadratically.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Lemma FA, Angular estimates and (2)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+        "title": "Exact low-height block equations",
+        "scope": "An opposite degree-one group is forced. Cancellation of the leading terms allows one hidden quadratic factor or a difference of squares. Two block equations have a sign-definite eliminant by Newton expansion.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Lemma FL, Height at most two"
+          }
+        ]
+      },
+      {
+        "id": "GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+        "title": "Low height including cancellation at a repeated charge",
+        "scope": "In degree at least five a pure mixed-sign phase on at most four terms with at least three charges and reduced height at most two must be a triangular shear (1) up to reflection and scaling.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Lemma FL, Height at most two"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+        "title": "Block identities for a four-point maximal multiplicity root",
+        "scope": "The length constraints force a,2a,ca. The first coefficient ratio bounds c from below. The next normalized moment is negative including the possible extra block after the valuation test.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Lemma FC, (3)–(8), including the c=4 correction"
+          }
+        ]
+      },
+      {
+        "id": "GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+        "title": "Exclusion of a four-term triple root above height two",
+        "scope": "For a degree at least five pure four-term phase, the collinear triple-root and interpolation conditions of FA in the range 2<n<=3 are impossible.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Lemma FC, (3)–(8), including the c=4 correction"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+        "title": "Balancing two charge groups",
+        "scope": "The moments on multiples of the primitive length are nonzero binomial multiples of the moments of the invariant product. That product cannot vanish identically.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Theorem FT, high-degree mixed signs including two charge groups"
+          }
+        ]
+      },
+      {
+        "id": "GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+        "title": "High-degree pure mixed supports with at most four terms are exactly triangular shears",
+        "scope": "In a ternary Gaussian circular frame, a mixed-sign phase of degree at least five with at most four terms is pure iff it is Z+bW^pT-b^2 W^(2p+1)/2 up to reflection and nonzero scaling, p>=2 and b nonzero. These phases are safe.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Theorem FT, high-degree mixed signs including two charge groups"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY",
+        "title": "Independent review of joint volume and the four-term proof",
+        "scope": "Independently review the meromorphic graph index, restriction across the exceptional image, Wick period evaluation, angular estimates, repeated-charge and triple-root reductions, and the two finite certificates. No independent review is inferred from exact arithmetic.",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+            "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+            "locator": "Theorem JV, both sections"
+          },
+          {
+            "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+            "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+            "locator": "Theorem FT, FA, FL and FC"
+          }
+        ],
+        "gap_kind": "verification",
+        "topics": [
+          "moments"
+        ]
       },
       {
         "id": "SRC-OREVKOV-TWENTY-ONE-RULINGS",
@@ -489395,7 +489754,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
           "locator": "Section1 Theorem1"
         },
         "dependency_coverage": "partial"
@@ -489410,7 +489769,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
           "locator": "Theorem 2 and Sections 2–6, bounded sparse exclusion"
         },
         "dependency_coverage": "partial"
@@ -727775,7 +728134,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
           "locator": "SQ1, exact count, all mixed reduction subsets and local lifting"
         },
         "dependency_coverage": "partial"
@@ -727789,7 +728148,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
           "locator": "SQ2, forced linear and highest-degree factors"
         },
         "dependency_coverage": "partial"
@@ -727805,7 +728164,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
           "locator": "SQ3, combination with the lower-degree and lower-support exclusions"
         },
         "dependency_coverage": "partial"
@@ -727819,7 +728178,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e",
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be",
           "locator": "SQ2, equivalence with and without scaling"
         },
         "dependency_coverage": "partial"
@@ -727834,7 +728193,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-          "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+          "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
           "locator": "BS1, Laurent extraction and two normalized factorial ratios"
         },
         "dependency_coverage": "partial"
@@ -727848,7 +728207,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-          "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+          "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
           "locator": "BS2, moving critical points and noncancellation on the progression"
         },
         "dependency_coverage": "partial"
@@ -727863,7 +728222,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-          "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+          "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
           "locator": "BS3, projection of markers, interval moments and unique highest term"
         },
         "dependency_coverage": "partial"
@@ -727882,8 +728241,180 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md",
-          "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16",
+          "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06",
           "locator": "Consequences for four terms in arbitrary degree"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+        "premises": [
+          "SRC-GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+          "EXT-V-GRAPH-GENERATOR-B-FUNCTIONS",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+          "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+          "locator": "The model and the filtered generator, (2)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+        "premises": [
+          "SRC-GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD"
+        ],
+        "conclusion": "GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+          "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+          "locator": "The formal period and the exceptional image"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GMC3-JOINT-VOLUME-OBSTRUCTION-PROOF",
+        "premises": [
+          "GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+          "GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+          "EXT-V-PROPER-DIRECT-IMAGE",
+          "EXT-V-STRICTNESS-POINT-SUPPORT"
+        ],
+        "conclusion": "GMC3-JOINT-VOLUME-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+          "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b",
+          "locator": "Theorem JV, (1) and the formal period"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+        "premises": [
+          "GMC3-JOINT-VOLUME-OBSTRUCTION",
+          "SRC-GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION"
+        ],
+        "conclusion": "GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Lemma FA, Angular estimates and (2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+        "premises": [
+          "SRC-GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+          "EVIDENCE-GMC3-TRIPLE-ROOT-AND-FORWARD-DIFFERENCES",
+          "GAUSSIAN-AFFINE-CHART-BRANCHES"
+        ],
+        "conclusion": "GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Lemma FL, Height at most two"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+        "premises": [
+          "SRC-GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+          "EVIDENCE-GMC3-TRIPLE-ROOT-AND-FORWARD-DIFFERENCES",
+          "GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION"
+        ],
+        "conclusion": "GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Lemma FC, (3)–(8), including the c=4 correction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+        "premises": [
+          "SRC-GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+          "GAUSSIAN-INVARIANT-CORE-SCALAR-CLASSIFICATION",
+          "GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+          "GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+          "GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+          "GAUSSIAN-AFFINE-CHART-BRANCHES"
+        ],
+        "conclusion": "GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Theorem FT, high-degree mixed signs including two charge groups"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES-PROOF",
+        "premises": [
+          "GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+          "GMC3-SPARSE-CIRCUITS",
+          "GAUSSIAN-INVARIANT-CORE-SUPPORT-AND-TAILS"
+        ],
+        "conclusion": "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Theorem FT and Consequences and evidence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES-PROOF",
+        "premises": [
+          "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES",
+          "GMC3-RANKONE-TEMPLATE"
+        ],
+        "conclusion": "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Theorem FT and Consequences and evidence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CLOSE-GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA",
+        "premises": [
+          "GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS"
+        ],
+        "conclusion": "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Theorem FT, mixed-sign classification (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CLOSE-GAP-GMC3-FOUR-TERM-ALL-DEGREES",
+        "premises": [
+          "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"
+        ],
+        "conclusion": "GAP-GMC3-FOUR-TERM-ALL-DEGREES",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355",
+          "locator": "Theorem FT and Consequences and evidence"
         },
         "dependency_coverage": "partial"
       },
@@ -757674,6 +758205,14 @@
               "nodes": [
                 "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+              "locator": "Five-term witness in the conclusion, proved locally in the rank-one classification",
+              "role": "context",
+              "nodes": [
+                "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -767907,6 +768446,18 @@
               "nodes": [
                 "SPHERE-COMPUTABLE-UNIFORM-LINEAR-TAIL-ONSET"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+              "locator": "JV, Definition 5.5, Theorem 5.11(ii), Corollary 5.15, Theorem 8.1 and point support in Section 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-V-GRAPH-GENERATOR-B-FUNCTIONS",
+                "GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+                "EXT-V-PROPER-DIRECT-IMAGE",
+                "EXT-V-STRICTNESS-POINT-SUPPORT",
+                "GMC3-JOINT-VOLUME-OBSTRUCTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -767914,7 +768465,7 @@
           "verification_scope": {
             "status": "exact-statements-read",
             "method": "Retained local PDF theorem statements extracted with existing pypdf and inspected;first-page bibliographic header independently rechecked.",
-            "scope": "The listed statements and their explicit hypotheses/conventions,including proper-on-support versus globally proper,the decreasing V convention,and point-supported vanishing.",
+            "scope": "The listed statements and their explicit hypotheses/conventions,including proper-on-support versus globally proper,the decreasing V convention,and point-supported vanishing. JV also uses the rational-root generator criterion in Theorem 5.11(ii) and Definition 5.5, inspected with Corollary 5.15 in v1.",
             "limits": "This records statement-level source reading only. It does not certify every application in the repository,independently verify the paper proofs or the full cubic geometric argument,or establish formal verification/external review."
           },
           "citation_aliases": [
@@ -803602,6 +804153,15 @@
                 "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
                 "ARITH-ABC-HIGHER-DIMENSION-DIFFUSE-SNC-DETERMINANT-TERMINAL",
                 "ARITH-ABC-GROWING-DEGREE-COUNTABLE-BOUNDARY-ORDER-TERMINAL"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+              "locator": "JV, Theorem 1.10 for the base ideal and product of the divisor ideals",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+                "GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR"
               ]
             }
           ],
@@ -991035,7 +991595,8 @@
           "dependencies": [
             "MOMENTS-SPARSE-PARETO",
             "EVIDENCE-GMC3-QUARTIC-SUPPORTS-AND-LOCAL-RANKS",
-            "MOMENTS-TERNARY-CUBIC"
+            "MOMENTS-TERNARY-CUBIC",
+            "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"
           ],
           "gaps": [
             "GAP-GMC3-FOUR-TERM-ALL-DEGREES",
@@ -991095,7 +991656,7 @@
           ],
           "role": "proof",
           "explanation": "Current mathematical source mapped to explicit scoped statements, proof components and known gaps. Imported proof dependencies retain their separate status.",
-          "sha256": "cb5bcffb285a45e6b34c2e2ac53a8decbac67cf65ffb752d9d13e974b916314e"
+          "sha256": "ff72d56db6584a294ffa04e01b5cedce93c4201d5cd46ed62c46bf1dd214c4be"
         },
         {
           "path": "foundations/extended-geometry/TWO_HEIGHT_MINIMUM_UNSAFE_PRIME_THIRTEEN.md",
@@ -997898,7 +998459,8 @@
             "EXT-V-POSITIVE-HOLOMORPHIC-SEED",
             "EXT-V-PROPER-DIRECT-IMAGE",
             "EXT-V-STRICTNESS-POINT-SUPPORT",
-            "GAP-TWO-PAIR-33"
+            "GAP-TWO-PAIR-33",
+            "EXT-V-GRAPH-GENERATOR-B-FUNCTIONS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1181995,7 +1182557,9 @@
             "EXT-MUGER-TUSET-NONEVENTUAL-INTERVAL-MOMENTS",
             "GMC3-SPARSE-CIRCUITS",
             "GAUSSIAN-INVARIANT-CORE-SCALAR-CLASSIFICATION",
-            "GAUSSIAN-INVARIANT-CORE-SUPPORT-AND-TAILS"
+            "GAUSSIAN-INVARIANT-CORE-SUPPORT-AND-TAILS",
+            "GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+            "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"
           ],
           "gaps": [
             "GAP-GMC3-FOUR-TERM-ALL-DEGREES",
@@ -1182036,7 +1182600,129 @@
           ],
           "role": "proof",
           "explanation": "Balanced support minima, a unique opposite maximizing pair and reduction to neutral and tied supports.",
-          "sha256": "c7a7c52c554a83a233de68687f15c87731468c4e3c8d9d678ddb7b1747911b16"
+          "sha256": "b4f3f3a27fc0199dd63b0edff5529e65d5156cd7ab84b1eb2ac64b0b0d6d3e06"
+        },
+        {
+          "path": "foundations/extended-geometry/GAUSSIAN_JOINT_VOLUME_OBSTRUCTION.md",
+          "claims": [
+            "SRC-GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+            "GMC3-GAUSSIAN-EXPONENTIAL-FILTERED-GENERATOR",
+            "SRC-GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+            "GMC3-TWISTED-RESTRICTION-AND-FORMAL-PERIOD",
+            "GMC3-JOINT-VOLUME-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "EXT-V-GRAPH-GENERATOR-B-FUNCTIONS",
+            "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+            "EXT-V-PROPER-DIRECT-IMAGE",
+            "EXT-V-STRICTNESS-POINT-SUPPORT"
+          ],
+          "gaps": [
+            "VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem JV.** Suppose a nonconstant polynomial \\(f\\) has finite",
+              "kind": "theorem",
+              "line": 6,
+              "title": "Theorem JV.** Suppose a nonconstant polynomial \\(f\\) has finite",
+              "nodes": [
+                "GMC3-JOINT-VOLUME-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Gaussian joint volume criterion via the meromorphic exponential connection, restriction in twisted degree three and formal Wick integration.",
+          "sha256": "ba41d8b116dd205ea6b546a52654816f2e8e93a7f0c8b7061dcd2f50d2db198b"
+        },
+        {
+          "path": "foundations/extended-geometry/GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md",
+          "claims": [
+            "SRC-GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+            "GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION",
+            "SRC-GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+            "GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION",
+            "SRC-GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+            "GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+            "SRC-GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+            "GMC3-SPARSE-MIXED-SIGN-HIGH-DEGREE-SHEARS",
+            "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES",
+            "GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES"
+          ],
+          "dependencies": [
+            "GMC3-JOINT-VOLUME-OBSTRUCTION",
+            "EVIDENCE-GMC3-TRIPLE-ROOT-AND-FORWARD-DIFFERENCES",
+            "GAUSSIAN-AFFINE-CHART-BRANCHES",
+            "GAUSSIAN-INVARIANT-CORE-SCALAR-CLASSIFICATION",
+            "GMC3-SPARSE-CIRCUITS",
+            "GAUSSIAN-INVARIANT-CORE-SUPPORT-AND-TAILS",
+            "GMC3-RANKONE-TEMPLATE"
+          ],
+          "gaps": [
+            "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA",
+            "GAP-GMC3-FOUR-TERM-ALL-DEGREES",
+            "VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem FT.** In a circular frame \\(W,Z,T\\), every pure polynomial",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem FT.** In a circular frame \\(W,Z,T\\), every pure polynomial",
+              "nodes": [
+                "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma FA.** If the phase is pure and \\(n>2\\), there must be",
+              "kind": "lemma",
+              "line": 67,
+              "title": "Lemma FA.** If the phase is pure and \\(n>2\\), there must be",
+              "nodes": [
+                "GMC3-JOINT-VOLUME-TRIPLE-ROOT-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma FL.** When \\(n\\le2\\) a pure mixed-sign phase in the stated",
+              "kind": "lemma",
+              "line": 142,
+              "title": "Lemma FL.** When \\(n\\le2\\) a pure mixed-sign phase in the stated",
+              "nodes": [
+                "GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma FC.** The line and triple root in FA are incompatible with",
+              "kind": "lemma",
+              "line": 226,
+              "title": "Lemma FC.** The line and triple root in FA are incompatible with",
+              "nodes": [
+                "GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "The four-term exclusion via angular sublevels, the affine chart, the hidden quadratic factor and the triple-root ratios.",
+          "sha256": "0e2db366d2146966bdb172ab9c85f6c0b0903a994e43aefe6f78092856349355"
+        },
+        {
+          "path": "foundations/extended-geometry/verify_gaussian_four_terms.py",
+          "claims": [
+            "EVIDENCE-GMC3-TRIPLE-ROOT-AND-FORWARD-DIFFERENCES",
+            "GMC3-FOUR-CHARGE-TRIPLE-ROOT-EXCLUSION",
+            "GMC3-REDUCED-HEIGHT-TWO-SHEAR-CLASSIFICATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact forward differences of the ten eliminants in FL and the finite parameter range of the first ratio in FC.",
+          "sha256": "6ba3a177792b386f46c542a521ed39943ec69f27bd1621d207fcf44fdc86732c"
         },
         {
           "path": "foundations/scripts/verify_three_real_gmc_quartic_orbits.py",

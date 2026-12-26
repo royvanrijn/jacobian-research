@@ -27,7 +27,7 @@ orthogonal equivalence and scaling is the displayed witness. The current
 separately proves that every pure ternary cubic is safe, giving global
 degree-four minimality for a failure. That manuscript is unpublished and
 awaits independent mathematical review. Sections 7–8 classify every five-term quartic failure in a circular
-frame. Four terms in arbitrary degree and denser quartics remain open.
+frame. [FT](GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md) handles four terms in every degree. Denser quartics remain open.
 
 Consider the rank-one quadratic ansatz
 
@@ -457,7 +457,6 @@ most five terms, the same classification holds. Indeed Theorem 2
 removes smaller supports and the separate all-cubic theorem removes
 lower degrees. SQ1 and SQ2 themselves do not use that cubic theorem.
 In particular Long's pair (degree four, five terms) is minimal
-for the product order. The question of at most four terms with
-unbounded degree remains open. See the
-[balanced support restrictions](GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md)
-for the remaining cases. No classification of denser quartics follows.
+for the product order. The separate [all-degree theorem FT](GAUSSIAN_FOUR_TERMS_ALL_DEGREES.md)
+makes five terms necessary for failure in a circular frame without a
+degree bound. No classification of denser quartics follows.
