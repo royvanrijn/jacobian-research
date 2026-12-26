@@ -23,6 +23,9 @@ at a narrower smoothing scale. Angular excess controls radial
 motion of the smoothed trace. At contact, disjoint disks around
 the ties give enough control to apply the priced polar estimate
 to the clipped partition.
+[ACE1](THREE_CELL_ANGULAR_CENTROID_EXCESS.md) gives a mixed
+error tending to zero with the mean angular excess under an
+explicit winner tolerance. Its constants do not improve WT3.
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.

@@ -402557,7 +402557,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6d5b44feb9fc7e9f1c51265c3e92fd30334c0753bbfc7e0f87535a1484275de3",
+            "sha256": "f0cdb4ff8ae988b096749df468656240d59ab9a9312ba8ea3db9326ad32da092",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -403609,11 +403609,16 @@
             "path": "plurality-stability/THREE_CELL_WINNER_TRACE.md",
             "sha256": "83a7aacbf4092fff17959065e1338b1033306773c137ea26494382b522fb9b45",
             "locator": "WT1–WT3 use winner traces and a preliminary packing estimate to prove unrestricted three-cell optimality on the interval of width 1.25 times 10^(-27) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CENTROID_EXCESS.md",
+            "sha256": "2a59a5c2d647c308c25ddfc29c441282506661b91c9c1b3d9245805641d5393b",
+            "locator": "ACE1 bounds the two-sided mixed error of a circular trace by angular centroid and variation deficits under an explicit rival probability bound."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-14), bound actual step mismatch by the local centroid deficit to remove the baseline smoothing cost in WT1 (2), and strengthen the final orientation estimate following WT2 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-14), reduce the loss from the neutral band in ACE1 (2) by coupling the two sides before thresholding, and strengthen the final orientation estimate following WT2 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -409062,7 +409067,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6d5b44feb9fc7e9f1c51265c3e92fd30334c0753bbfc7e0f87535a1484275de3",
+            "sha256": "f0cdb4ff8ae988b096749df468656240d59ab9a9312ba8ea3db9326ad32da092",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -410114,9 +410119,14 @@
             "path": "plurality-stability/THREE_CELL_WINNER_TRACE.md",
             "sha256": "83a7aacbf4092fff17959065e1338b1033306773c137ea26494382b522fb9b45",
             "locator": "WT1–WT3 use winner traces and a preliminary packing estimate to prove unrestricted three-cell optimality on the interval of width 1.25 times 10^(-27) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CENTROID_EXCESS.md",
+            "sha256": "2a59a5c2d647c308c25ddfc29c441282506661b91c9c1b3d9245805641d5393b",
+            "locator": "ACE1 bounds the two-sided mixed error of a circular trace by angular centroid and variation deficits under an explicit rival probability bound."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-14), bound actual step mismatch by the local centroid deficit to remove the baseline smoothing cost in WT1 (2), and strengthen the final orientation estimate following WT2 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-14), reduce the loss from the neutral band in ACE1 (2) by coupling the two sides before thresholding, and strengthen the final orientation estimate following WT2 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -448624,7 +448634,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6d5b44feb9fc7e9f1c51265c3e92fd30334c0753bbfc7e0f87535a1484275de3",
+            "sha256": "f0cdb4ff8ae988b096749df468656240d59ab9a9312ba8ea3db9326ad32da092",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -448726,10 +448736,15 @@
             "path": "plurality-stability/THREE_CELL_WINNER_TRACE.md",
             "sha256": "83a7aacbf4092fff17959065e1338b1033306773c137ea26494382b522fb9b45",
             "locator": "WT1–WT3 use winner traces and a preliminary packing estimate to prove unrestricted three-cell optimality on the interval of width 1.25 times 10^(-27) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CENTROID_EXCESS.md",
+            "sha256": "2a59a5c2d647c308c25ddfc29c441282506661b91c9c1b3d9245805641d5393b",
+            "locator": "ACE1 bounds the two-sided mixed error of a circular trace by angular centroid and variation deficits under an explicit rival probability bound."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-14), bound actual step mismatch by the local centroid deficit to remove the baseline smoothing cost in WT1 (2), and strengthen the final orientation estimate following WT2 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-14), reduce the loss from the neutral band in ACE1 (2) by coupling the two sides before thresholding, and strengthen the final orientation estimate following WT2 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -481269,6 +481284,38 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-CENTROID-EXCESS",
+        "title": "Vanishing mixed error from angular centroid deficit",
+        "kind": "claim",
+        "scope": "ACE1 for measurable three-label partitions on a padded planar annulus in unit noise coordinates, under the rival probability bound (1) and the quantitative excess condition there. A radial three-arc trace has mixed error O(lambda^(2/3) log(1/lambda)) at the stated tolerance as mean excess lambda tends to zero. A displaced vertex incurs an additional squared relative offset. No new unrestricted interval.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CENTROID_EXCESS.md",
+            "sha256": "2a59a5c2d647c308c25ddfc29c441282506661b91c9c1b3d9245805641d5393b",
+            "locator": "ACE1, (1)–(3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+            "sha256": "3f2679a660054664a082f1803de877e478524bfac770845dd2046828405f9875",
+            "locator": "CSP1, clock and centroid identity"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_TRACE.md",
+            "sha256": "9d8be9181ba8fe01c6aadb69628b38bd89984cb3f9e8df1c908ddc7ed035e7d2",
+            "locator": "RTR1, variation and repeated peaks"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WINNER_TRACE.md",
+            "sha256": "83a7aacbf4092fff17959065e1338b1033306773c137ea26494382b522fb9b45",
+            "locator": "WT1, rival bounds and shell comparison"
+          }
+        ]
       }
     ],
     "implications": [
@@ -722508,7 +722555,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6d5b44feb9fc7e9f1c51265c3e92fd30334c0753bbfc7e0f87535a1484275de3",
+          "sha256": "f0cdb4ff8ae988b096749df468656240d59ab9a9312ba8ea3db9326ad32da092",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -722523,7 +722570,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6d5b44feb9fc7e9f1c51265c3e92fd30334c0753bbfc7e0f87535a1484275de3",
+          "sha256": "f0cdb4ff8ae988b096749df468656240d59ab9a9312ba8ea3db9326ad32da092",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -749528,6 +749575,22 @@
           "sha256": "0334bdc392773b2ba059c7e0d5571d4dd9ef879f5f33a8a0cf0ebaab1a581ee9",
           "locator": "Proposition (Simultaneous agreement at all deep interior jumps)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-CENTROID-EXCESS",
+        "premises": [
+          "PIS-THREE-CELL-RADIAL-TRACE-AT-TIE",
+          "PIS-THREE-CELL-SMOOTHED-SCORE-JOINT-CONDITIONAL-PENALTY",
+          "PIS-THREE-CELL-WINNER-TRACE-AT-TIE"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-CENTROID-EXCESS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_CENTROID_EXCESS.md",
+          "sha256": "2a59a5c2d647c308c25ddfc29c441282506661b91c9c1b3d9245805641d5393b",
+          "locator": "ACE1, (1)–(3)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1161071,7 +1161134,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6d5b44feb9fc7e9f1c51265c3e92fd30334c0753bbfc7e0f87535a1484275de3",
+          "sha256": "f0cdb4ff8ae988b096749df468656240d59ab9a9312ba8ea3db9326ad32da092",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1161453,7 +1161516,8 @@
             "PIS-THREE-CELL-WINNER-TRACE-AT-TIE",
             "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-WT",
             "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-27",
-            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-27"
+            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-27",
+            "PIS-THREE-CELL-ANGULAR-CENTROID-EXCESS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1210538,6 +1210602,26 @@
             }
           ],
           "explanation": "Two-center factorial characters determine both lifted digit strings under small phase error. A common exceptional set controls many predictions at one prescribed boundary."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_CENTROID_EXCESS.md",
+          "sha256": "2a59a5c2d647c308c25ddfc29c441282506661b91c9c1b3d9245805641d5393b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-CENTROID-EXCESS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RADIAL-TRACE-AT-TIE",
+            "PIS-THREE-CELL-WINNER-TRACE-AT-TIE",
+            "PIS-THREE-CELL-SMOOTHED-SCORE-JOINT-CONDITIONAL-PENALTY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "ACE1 bounds the two-sided mixed error of a circular trace by angular centroid and variation deficits under an explicit rival probability bound."
         }
       ]
     },
