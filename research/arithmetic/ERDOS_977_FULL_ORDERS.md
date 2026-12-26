@@ -247,9 +247,13 @@ therefore gives \((1-o(1))2M\log b\) or
 \((1-o(1))M\log\epsilon\) respectively. This proves (5). \(\square\)
 
 A stabilized product can have only bounded prime factors, with an
-absolute bound in both tests. This asymptotic argument gives no
-comparison with the largest primes already reached by the finite
-calculations. It does not settle stabilization.
+absolute bound in both tests. The
+[partial-product argument](ERDOS_364_FORCED_PRIME_GROWTH.md#what-rational-abc-gives)
+gives explicit index thresholds and a rate for (5) with rational
+\(abc\) alone. At the four recorded indices a
+[conditional count](ERDOS_364_FORCED_PRIME_GROWTH.md#four-recorded-products)
+uses separate weighted estimates. The unconditional stabilization
+questions remain open here.
 
 ## A trace bound for every consecutive powerful pair
 

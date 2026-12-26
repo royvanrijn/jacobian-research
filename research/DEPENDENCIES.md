@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21115 claim/source nodes, 17173 implication rules and 152 documented equivalence components. conditional: 195; falsified: 46; open: 744; proved: 20130.
+The graph contains 21125 claim/source nodes, 17183 implication rules and 152 documented equivalence components. conditional: 200; falsified: 46; open: 744; proved: 20135.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10844,6 +10844,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS364-PELL-TRACE-PRIME-BURDEN](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS364-PELL-THREE-FIELD-INDEX-BOUNDS](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS364-FORCED-ORDER-GROWTH](arithmetic/ERDOS_977_FULL_ORDERS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-EFFECTIVE-INDEX-GROWTH](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS977-TYPICAL-DIVISOR-ORDERS](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-TYPICAL-DIVISOR-GROWTH](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-FOUR-CONTINUATION-COUNTS](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md) | conditional | partial | (F) Family 385, Theorem 15.3 at step one, b=sqrt(3), 4\|N, with both simple-prime terms (open) |
+| [ARITH-ERDOS364-BASE-TWO-CONTINUATION-COUNT](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md) | conditional | partial | (F) Family 385, Theorem 15.3 at step one, b=sqrt(3), 4\|N, with both simple-prime terms (open) |
 | [ERDOS-137-SMALL-COEFFICIENT-TRIPLES](arithmetic/ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md) | proved | partial | none in declared routes |
 | [ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS](arithmetic/ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-LOG-TO-MAXIMUM](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
@@ -12172,7 +12177,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ELLIPTIC-POSITIVE-ADELIC-MEASURE | mathematical | open | partial | Determine whether mu_infinity for the certified quadratic field K0=Qsqrt(-81275190) is positive. Every finite mu_Y is positive but their decreasing limit is unknown. Positivity is part of a sufficient route to positive logarithmic Hasse growth; it is not asserted necessary for Hasse infinitude. | GAP-ARITH-ELLIPTIC-POSITIVE-ADELIC-MEASURE (open) |
 | GAP-ARITH-ELLIPTIC-UNIFORM-LOCAL-TAIL | mathematical | open | partial | Prove lim_Y limsup_B (N_(S_Y,K0)(B)-A_K0(B))/(C_E logB)=0 in the certified quadratic field. ForY>=5 this requires uniform control of bad p>Y withp2mod3 andvp(128x-25865) not in3Z. A pointwise finite-height tail or fixed-S asymptotic does not prove this estimate. Together with positive limiting measure it is sufficient for a positive Hasse asymptotic; infinitude might hold with sublogarithmic growth. | GAP-ARITH-ELLIPTIC-UNIFORM-LOCAL-TAIL (open) |
 | GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE | mathematical | open | partial | Can 3<=k<=M/2 and 10^19<M<T_3(150)^10 satisfy s(M,k)=0, meaning that no prime p>k divides C(M,k) exactly once? The conditional exclusion uses (W) and (R). | GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE (open) |
-| GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER | mathematical | open | partial | Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A sufficiently large largest prime factor of the running product would force at least 2^omega(M) new primes. The comparison with the computed range remains unresolved. | GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER (open) |
+| GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER | mathematical | open | partial | Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A stable index is below 2 T_2(102)+3. Either weighted estimate forces new primes already at 10^9, conditionally. | GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER (open) |
 | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE | mathematical | open | partial | Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence. | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE (open) |
 | GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT | mathematical | open | partial | Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta. | GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT (open) |
 | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE | mathematical | open | partial | Determine whether sum_D 1/(L_D log epsilon_D) is finite. Convergence gives N(X) asymptotic to its positive rate times log X. This is Sayim Part II, Question II.5.3. | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE (open) |
@@ -12988,7 +12993,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7228 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7238 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

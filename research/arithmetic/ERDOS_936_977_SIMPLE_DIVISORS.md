@@ -276,7 +276,10 @@ sign at \((2,1)\) when \(\varphi(n)/n<C/L\). In this range (8) gives only
 a bound of comparable size with an insufficient constant. The
 [full-order theorem](ERDOS_977_FULL_ORDERS.md#order-and-size) gives
 the prime using varying fields. The question concerns the rational
-method alone.
+method alone. Over squarefree divisors of an integer with many
+distinct prime factors, [Theorem 4](ERDOS_364_FORCED_PRIME_GROWTH.md#orders-at-a-typical-divisor)
+gives both full orders outside a small exceptional set, simultaneously
+for all bases.
 
 ## The kernel and trace of a powerful pair
 

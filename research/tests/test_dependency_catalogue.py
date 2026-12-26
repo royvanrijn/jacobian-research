@@ -541,6 +541,22 @@ class RetainedDependencyTests(unittest.TestCase):
                                  (source, key))
             self.assertEqual(state["ARITH-ERDOS366-ABC-HEIGHT"]["state"], "proved")
 
+    def test_order_growth_distinguishes_height_thresholds_and_weighted_counts(self):
+        full = "EXT-ARITH-ERDOS364-EVEN-WEIGHT-TRIPLE"
+        weighted = "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE"
+        four = "ARITH-ERDOS364-FOUR-CONTINUATION-COUNTS"
+        power = "ARITH-ERDOS364-BASE-TWO-CONTINUATION-COUNT"
+        rational = "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT"
+        for missing in ((), (rational,), (full,), (weighted,), (full, weighted)):
+            state = self.graph.evaluate({key: "open" for key in missing})
+            for key in ("ARITH-ERDOS364-EFFECTIVE-INDEX-GROWTH",
+                        "ARITH-ERDOS977-TYPICAL-DIVISOR-ORDERS",
+                        "ARITH-ERDOS364-TYPICAL-DIVISOR-GROWTH"):
+                self.assertEqual(state[key]["state"], "open" if rational in missing else "proved", key)
+            self.assertEqual(state[power]["state"], "open" if full in missing else "conditional")
+            self.assertEqual(state[four]["state"], "open" if len(missing) == 2 else "conditional")
+            self.assertEqual(state["GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER"]["state"], "open")
+
     def test_full_order_mass_separates_field_inputs_and_rational_cofactor(self):
         quantitative = "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
         mass = "ARITH-ERDOS977-FULL-ORDER-SIMPLE-MASS"

@@ -89071,6 +89071,80 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
+### ARITH-ERDOS364-EFFECTIVE-INDEX-GROWTH
+
+[Explicit index growth from the rational multiplier](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md)
+
+**Exact scope:** In the power and Pell tests, log(M_(W_M)/M)>=log(W_M)/6 at M>=T_2(103) and M>=T_2(127) respectively. The coefficient is 1-O(1/log log M) as M grows. A stable base-two index is <2 T_2(102)+3. A stable Pell index satisfies M log epsilon <= (8 T_2(126)+1) log 2. Here T_2(x)=2^(2^x).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS977-TYPICAL-DIVISOR-ORDERS
+
+[Full orders on a common set of squarefree divisors](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md)
+
+**Exact scope:** For any squarefree M with w=omega(M) sufficiently large, a proportion at most exp(-w^delta) of divisors d is exceptional, with absolute delta>0. All other d simultaneously have simple primes of orders d and 2d in a^d-b^d and a^d+b^d for all coprime a>b>=1, and of order 4d in every integral Pell trace T_d of norm-one units.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS364-TYPICAL-DIVISOR-GROWTH
+
+[Almost all divisor ranks force new index primes](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md)
+
+**Exact scope:** For w=omega(M_B) tending to infinity, the number of new primes forced by W_M beyond B is at least (1-O(exp(-w^delta))) times 2^(w+1) in the power test and 2^w in the Pell test. The uniform estimate uses the rational multiplier, with some absolute delta>0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS364-FOUR-CONTINUATION-COUNTS
+
+[Conditional lower counts beyond four prime cutoffs](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md)
+
+**Exact scope:** Under (W) or (F), the number of new distinct primes dividing M_(W_M)/M is at least 2^331 from the base-two sweep through 10^9 and at least 2^38, 8 and 2^411 from the Pell sweeps through 10^8 at D=7,4099215,39028039587479 respectively. The first is no larger than W_Q or T_(RQ) in the respective rows. All four products are then unbounded.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (F) Family 385, Theorem 15.3 at step one, b=sqrt(3), 4|N, with both simple-prime terms (open).
+
+**Conditional assumptions:** (F) Family 385, Theorem 15.3 at step one, b=sqrt(3), 4|N, with both simple-prime terms.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS364-BASE-TWO-CONTINUATION-COUNT
+
+[A stronger conditional count beyond the base-two cutoff](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md)
+
+**Exact scope:** Under (F), at least 2^563 distinct primes above 10^9 must divide M_(W_M)/M for the base-two product through 10^9. The six additional primes are not required as input.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** (F) Family 385, Theorem 15.3 at step one, b=sqrt(3), 4|N, with both simple-prime terms (open).
+
+**Conditional assumptions:** (F) Family 385, Theorem 15.3 at step one, b=sqrt(3), 4|N, with both simple-prime terms.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
 ### ERDOS-137-SMALL-COEFFICIENT-TRIPLES
 
 [Uniform count for three repaired consecutive terms](arithmetic/ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md)
@@ -107879,6 +107953,7 @@ Tracked obligations from the catalogue:
 | ARITH-ERDOS675-AVERAGED-SQUAREFREE-WITNESS-COLLISIONS | claim | proved / partial | For Y=sqrt(N) and eta=(loglog Y)^(1/4)/log Y, primes q>=eta Y that can hit sites p^2 and 2p'^2 in different prime rows with p,p'>=eta Y number O(Y(loglog Y)^(1/4)/log^2 Y). Sum the uniform three-prime Selberg bound on p^2-2p'^2=k q^2 using factorization in Z[sqrt(2)] and fixed negative quadratic L-value moments. | [arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md](arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md): ### Averaging squarefree witness collisions |
 | ARITH-ABC-THREE-BRANCH-CYCLIC-TWIST-SUBPOWER | claim | proved / partial | For each fixed prime p>=5 and rational h of polynomial height, the smooth projective model of s(1-s)=h z^p has X^epsilon rational points. The rational divisor difference gives full (1-zeta_p)-torsion over the fixed cyclotomic field, and isogeny Kummer rank and uniform Mordell–Lang yield the count. | [arithmetic/ABC_THREE_TARGET_PRIME_ORDER_STARS.md](arithmetic/ABC_THREE_TARGET_PRIME_ORDER_STARS.md): Uniform subpower bound for the cyclic twists |
 | ARITH-ERDOS675-FIXED-CURVE-NORM-OFFSETS | claim | proved / partial | For a fixed geometrically integral smooth projective Q-curve C and nonconstant t in Q(C), at most O(sqrt(A) log(2A)) integers 1<=a<=A have t+a a Gaussian norm in Q(C). For fixed b with t+b nonsquare after adjoining i, at most O(sqrt(J) log(2J)) indices 0<=j<=J have t+b+j^2 a norm. Certifying r distinct complete families forces 2^r \| deg(t) and, for r>=1, genus(C)>=1+2^(r-2)(r-3). | [arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md](arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md): Section 15, Proposition Erdos675FixedCurveNormOffsets. |
+| ARITH-ERDOS364-TYPICAL-DIVISOR-TOTIENT | claim | proved / partial | For any fixed K>0, all but at most exp(-w^delta) of the proportion of divisors d of squarefree M satisfy d>=2^(w/4) and phi(d)/d>=K/log w, where w=omega(M) is sufficiently large and delta>0 depends only on K. | [arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md): Lemma 3 (Totients over squarefree divisors). |
 | ARITH-ERDOS977-TOTIENT-SUM | claim | proved / partial | For 1<=u<=2n and 2<=Y<=log n the sum of phi(u/r)/u over r\|u with r<=Y is at least an absolute positive constant times log Y/log log n. Also phi(u)/u >> 1/log log n. | [arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md): Lemma 4 (Totient sum). |
 | ARITH-RANDOM-PRIME-ENDPOINT-UNIFORM-SMOOTH-MOMENT | claim | proved / partial | At gamma=1-1/k and lambda=1+1/k for fixed k>=2, let N_Q(X) count semigroup elements up to X using the selected primes at most Q and the deterministic prime 2. Uniformly for X,Q>=2, E[N_Q(X)^k] is O_k(X log(2X) exp(-c_k log X/log Q)) with c_k>0. | [../results/random-prime-semigroups/main.tex](../results/random-prime-semigroups/main.tex): lem:smooth; [arithmetic/RANDOM_PRIME_SEMIGROUP_LOGARITHMIC_TRANSITIONS.md](arithmetic/RANDOM_PRIME_SEMIGROUP_LOGARITHMIC_TRANSITIONS.md): Equation (19), uniform moment bound for restricted prime factors |
 | ARITH-ABC-BOUNDED-HIGH-ROOT-RELEASE | claim | proved / partial | For fixed m>=2 and fixed exponents all >=E, a signed sum of three disjoint monomials with at most m positive pairwise coprime roots each <=H has O(H^(C_m E^(-1/(m^2-1))+epsilon)) tuples, uniformly in the nonzero coefficients. Low-degree subvarieties satisfy multiplicative identities, and higher-degree ones admit determinant covers. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): Releasing a bounded number of high-degree coordinates |
@@ -108676,6 +108751,8 @@ Tracked obligations from the catalogue:
 | CGR-SMALL-QUOTIENT-ACTUAL-PATH-FREQUENCY | claim | proved / partial | For each fixed positive coefficient pair, actual selected shared-right paths with alpha>=A,e<=E number O_epsilon(n^epsilon R1^2 R2 sqrt(E)/A^3). HBTheorem1.3 is applied ONLY after the coefficient set is counted; its signed coefficients are nonzero, the kernel triple is primitive, and each kernel triple recovers atmostone selected actual path. | [arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md](arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md): Section8,Theorem3,equation15 |
 | DMP-TWO-ACTUAL-GRAPH-AND-FIXED-PAIR-BOX-BOUNDS | claim | proved / partial | For primitive canonical coprime-exponent boxes, BOTHgraphbounds Eq8 and fixedpairR<<n^epsilon min(AC,BD) hold uniformlypositivecoeffs. CauchySchwarz/actualcodegrees yield linear-plus-minsqrt terms; restore separately counted edge multiplicities. Independent selectedgraphs count SAMEallrepresentations, no jointselection assumption. | [arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md](arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md): Proposition5;Section4;Equation8 |
 | DMP-COMMON-GCD-FULL-WEIGHTED-VALUE-AND-PARAMETER-BOUND | claim | proved / partial | For allfixedk,j>=2 withgcd>=2, EVERYpositiveκ1,κ2,N, fullorderedVALUEpairs and unrestrictedpositivePARAMETERquadruples have O(N^epsilon) counts uniformly. Apply common-exponent primitivecount, fullweighted residue normalization and originalpresentationfibers. Includeskequal. No allk-full or growingexponent claim. | [arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md](arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md): Theorem1;Sections7--8 commoncase |
+| ARITH-ERDOS364-SIMPLE-PRIME-FORCING | claim | proved / partial | For the even power or Pell criterion at M=M_B, let W_M=b^(2M)-1 or T_M respectively. Every simple prime in W_M exceeds B and does not divide M. Their product divides M_(W_M)/M whenever it exceeds one. | [arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md): Lemma 1 (Forcing a simple prime). |
+| ARITH-ERDOS364-SIMPLE-PRODUCT-WEIGHTED | claim | conditional / partial | Under (F), for odd j>=10000 the log simple product of b^(2j)-1 for even b is >=.235 j log b, and for T_j with R\|j it is >=.201 j log epsilon. | [arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md): Proposition 5 (Simple products at an odd index). (F) |
 | ARITH-ERDOS942-UNIFORM-UPPER-301-1255 | claim | proved / partial | For every epsilon>0 the count of powerful integers in [q^2,(q+1)^2) is O_epsilon(q^(301/1255+epsilon)). For each fixed C>0 the count in [x,x+C*sqrt(x)] is O_(C,epsilon)(x^(301/2510+epsilon)). Superseded numerically by the exponent 7/30. | [arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md](arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md): Uniform upper bound from local conics, consequence of (8) |
 | MCA-CENTRE-HEIGHT-RESTRICTION-AND-COUNT | claim | proved / partial | The compact domain includes R=0/S=0 boundaries with nonzero surviving coordinate. Thus H>=c_d Bc^3(T/g)^d; Bc^3<<_d T^(2-d)g^d and centre count<<_d T^((4-2d)/3)g^(2d/3), with NO+1 when upper bound<1. The local actual nonzero-difference proof also gives g<<_c T^(2/3), requiring original SF/distinct/unit/positive/reduced/fullheight filters. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section33;equations73--75 |
 | MCA-UNIFORM-GENUINE-DEGREE-CUTOFF | claim | proved / partial | Combining explicit gcd/real bounds eliminates centre to H>=Y^(d-3)/(2^(5d+9)(2d+1)^2). The locally rederived actual cap givesY>=alpha_c*T^(1/3). ForY>=128 the lower bound increaseswithd, excluding ALLd>=10 simultaneously; finitely many7..9 follow from fixed-degree gcd. Thus one T0(c) excludes EVERY genuine d>=7, independently ofd/centre/coefficients/N. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Theorem21;Section38;equations81--83 |
@@ -108881,6 +108958,7 @@ Tracked obligations from the catalogue:
 | DMP-ORDERED-COPRIME-CANONICAL-PRIMITIVE-BOUND | claim | proved / partial | For EVERYfixedcoprime j>k>=2, arbitrarypositivecoefficients and n>=1, canonical k-powerfree-kernel primitive PARAMETERcount is O(n^(3/[2(k+j)]+epsilon)), uniformlycoeffs. Bothactualgraphs/fixedpairs,mixedcurve and ORDEREDoptimizer countallboxes. n1empty and logbox factors absorbed. No common-gcd/presentationfiber/reversed-only theorem premise. | [arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md](arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md): Sections4--7;primitivebound |
 | TFC-BALANCED-SUPPORT-SAVING-SUFFICES-CONDITIONAL | claim | proved / partial | Within the selected PRIMITIVE-FULL-SUMMAND balanced residual subbox, actual active-carrier support <<N^(1/8-eta+eps), IF proved, combines with actual primitive residual-box fiber N^(1/8+eps) to give N^(1/4-eta+eps). No such support estimate proved. No nonprimitive extension of this side conditional and no arbitrary full-3-full implication beyond this subbox. | [arithmetic/ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md](arithmetic/ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md): Proposition6;Section6 final paragraph |
 | TFC-PRIMITIVE-P34-COEFFICIENT-SENSITIVE-VALUE-COUNT | claim | proved / partial | For ALL positive kappa1,kappa2,n and primitive actual full summands in kappa1*U+kappa2*V=n,U,V in P34, value count <<n^eps max(n^(1/5)/kappa_min^(1/5),n^(3/14)/(kappa1*kappa2)^(3/28)), where kappa_min=min(kappa1,kappa2). Canonical uniqueness plus actual two-graph/fixed-pair and degree4 curve bounds; all boxes;n1 empty. No unsupported rational-target rescaling. | [arithmetic/ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md](arithmetic/ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md): Section3;Equation8 |
+| ARITH-ERDOS364-SIMPLE-PRODUCT-WEAK | claim | conditional / partial | Under (W) or (F), for odd j>=10000 the log simple product of b^(2j)-1 for even b is >=.095 j log b, and for T_j with R\|j it is >=.201 j log epsilon. | [arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md): Proposition 5 (Simple products at an odd index). (W) |
 | ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE | claim | conditional / partial | Under (W), s(M,k)>0 when k=11,12 and M>10^19. The restricted lists may also be taken separately. | [arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md](arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md): Proposition 4 |
 | ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN | claim | conditional / partial | Under (T) or (W), s(M,k)>0 when 3<=k<=10 and M>10^19. | [arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md](arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md): Proposition 3 |
 | CUB-SHARP-ACTUAL-CUBE-EXPONENT | claim | proved / partial | The all-modulus upper and explicit infinite composite lower prove the optimal power exponent2/3 for the ACTUAL cubeclass, already within exactlong. This does not assert prime-modulus sharpness, nearquadratic fullK lower or economyofcover. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Theorem18;Proposition19 |
@@ -110000,7 +110078,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE** (mathematical; open): Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.
 - **GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT** (mathematical; open): Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.
 - **GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC** (mathematical; open): Can the project 11 rational inequality alone give p exactly dividing 2^n-1 with ord_p(2)=n and p >> phi(n)^2 for every sufficiently large n? Varying-field estimates supply such a prime. The remaining question is about the rational proof route.
-- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER** (mathematical; open): Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A sufficiently large largest prime factor of the running product would force at least 2^omega(M) new primes. The comparison with the computed range remains unresolved.
+- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER** (mathematical; open): Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A stable index is below 2 T_2(102)+3. Either weighted estimate forces new primes already at 10^9, conditionally.
 - **GAP-ARITH-ERDOS943-JOINT-CONTINUATION-RESIDUAL** (mathematical; proved / discharged): In exactly the critical coefficient-shaped graph and coefficient gate of (H), bound the previous residual E'_kappa(n) by O_epsilon(n^(26/51+epsilon)) after retaining only cycles that fail both oriented joint continuation product tests, with singular g_*<16n^(2539/4080).
 - **GAP-ARITH-ERDOS943-MATCHING-RATIO-RESIDUAL** (mathematical; proved / discharged): In the critical coefficient-shaped graph and coefficient gate of (H), bound the joint-continuation residual after removing the budget-sized matching-ratio sectors pointwise by O_epsilon(n^(26/51+epsilon)). The canonical removal uses either matching of height at most n^(11/136) and the cube-ratio tests at the stated general and prime target cutoffs; any further budget-sized subpower family of squareclass tests can also be removed. If Sigma(n)>=n^(40/51), the proper-power full ratios and one specified squareclass of full ratios can also be removed.
 - **GAP-ARITH-ABC-FIFTH-RANK-ONE-LARGE-SMOOTH-QUOTIENT** (mathematical; open): At the fifth-power crossover V=Z^(7/4), save a fixed power of V over V^3 on occupied full-modulus rank-one records with all cofactor coordinates nonzero, smooth plane cubic (1), and |m|>V^(1/3) in the second-minimum plane. In balanced coefficient boxes require also lambda_2>V^(5/7). Keep actual coherent split-prime paths and the original field-window restrictions for either sign.
@@ -110238,7 +110316,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY — mathematical; open.** [For all balanced integers N,T and every epsilon>0, cover the exact long complement at delta=1/8 by nonzero rational auxiliary curves with total capacity O_epsilon(T^(2-eta+epsilon)) for some fixed eta>0. Use the individual norm degrees and post-content moduli in a fixed bounded-bidegree class containing the degree-two-norm verticals, as in (41).](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md)
 - **GAP-HL2-PRIME-COUNTING-SUBADDITIVITY — mathematical; open.** [Decide whether pi(x+y) exceeds pi(x)+pi(y) for any integers x,y>=2. In particular, is the width-3159 factorial count of order 447 positive for some X?](arithmetic/SECOND_HARDY_LITTLEWOOD.md)
 - **GAP-ERDOS-364-JOINT-SURFACE-POINT-COUNT — mathematical; open.** [Can the remaining fundamental candidates after the component bounds meet the averaged cell budget?](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
-- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER — mathematical; open.** [Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A sufficiently large largest prime factor of the running product would force at least 2^omega(M) new primes. The comparison with the computed range remains unresolved.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
+- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER — mathematical; open.** [Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A stable index is below 2 T_2(102)+3. Either weighted estimate forces new primes already at 10^9, conditionally.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE — mathematical; open.** [Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT — mathematical; open.** [Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.](arithmetic/ERDOS_364_FIXED_GAP_SPANS.md)
 - **GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC — mathematical; open.** [Can the project 11 rational inequality alone give p exactly dividing 2^n-1 with ord_p(2)=n and p >> phi(n)^2 for every sufficiently large n? Varying-field estimates supply such a prime. The remaining question is about the rational proof route.](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)

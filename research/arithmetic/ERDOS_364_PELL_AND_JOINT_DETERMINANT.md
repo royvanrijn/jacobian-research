@@ -148,10 +148,14 @@ give \(w\ge795\) and \(q\ge2^{127}-1\). If any exponent works,
 the least one is the odd squarefree limit of the order sweep,
 so there \(m=k\).
 
-The [growth bound for the order tests](ERDOS_977_FULL_ORDERS.md#forced-growth-in-the-two-order-tests)
-forces new prime factors once the largest factor of the running index is
-sufficiently large. The power-of-two existence question still requires proving
-non-stabilization or finding an admissible exponent.
+The [full-order bound](ERDOS_977_FULL_ORDERS.md#forced-growth-in-the-two-order-tests)
+forces new prime factors for a sufficiently large largest index prime.
+The [rational bound](ERDOS_364_FORCED_PRIME_GROWTH.md#what-rational-abc-gives)
+requires any stable index to be less than \(2\cdot 2^{2^{102}}+3\).
+[Theorem 6](ERDOS_364_FORCED_PRIME_GROWTH.md#four-recorded-products)
+forces at least \(2^{563}\) new primes beyond \(10^9\) under (F),
+or at least \(2^{331}\) under (W). Unconditional non-stabilization
+remains open here.
 
 ## Prime orders for the Pell traces
 
@@ -354,9 +358,12 @@ done
 
 These lower bounds apply to all possible indices in each of the
 three fields. The [asymptotic growth bound](ERDOS_977_FULL_ORDERS.md#forced-growth-in-the-two-order-tests)
-also applies to these Pell tests. Its threshold has not been compared
-with the computed ranges. Whether any of the prime sweeps stabilizes
-is open here.
+also applies to these Pell tests. The
+[explicit comparison](ERDOS_364_FORCED_PRIME_GROWTH.md#four-recorded-products)
+forces at least \(2^{38}, 8, 2^{411}\) new primes respectively under
+either of two weighted estimates. The rational threshold lies above
+the computed ranges. Stabilization is still open here without the
+additional inputs.
 
 ## Transfers from the preprint counting statements
 
