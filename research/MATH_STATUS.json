@@ -162171,7 +162171,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_VALUES.md",
-              "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+              "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
               "locator": "Theorem (The Selmer graph on all transpositions)."
             }
           ]
@@ -162180,7 +162180,7 @@
           "id": "ARITH-HECKE-RADO-VALUES",
           "title": "A central L-value realization of the Rado graph at 431",
           "state": "proved",
-          "scope": "Assuming strong elliptic BSD, on odd (p/431)=−1 primes join distinct p,q when the full BSD-normalized central value of the twist by the signed product D_pq congruent to 1 modulo 4 is a 2-adic unit, with zero a nonunit. Equivalently v2(L/Ω)=2. This is the Selmer graph, hence Rado with extension density 2^(-m) relative to these primes and 2^(-m-1) absolutely. The original level-raising subset gives absolute density 2^(-m-3).",
+          "scope": "For every odd prime with (p/431)=−1 join distinct p,q when the full BSD-normalized central value of the twist by the signed product D_pq congruent to 1 modulo 4 is a 2-adic unit, with zero a nonunit. Equivalently v2(L/Ω)=2. This is the Selmer graph, hence Rado with extension density 2^(-m) relative to these primes and 2^(-m-1) absolutely. The original level-raising subset gives absolute density 2^(-m-3).",
           "canonical_source": "arithmetic/HECKE_RADO_VALUES.md",
           "checker": null,
           "artifact_hash": null,
@@ -162190,13 +162190,13 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "The proof only needs nonvanishing equivalent to rank zero and the rank-zero two-part for these twists. Strong BSD is an explicit assumption. The original subset uses only the whole Selmer space before additional twisting.",
+          "verification_note": "The ordinary comparison at 431 proves the unit criterion without a BSD assumption. The original subset uses only the whole Selmer space before additional twisting.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_VALUES.md",
-              "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
-              "locator": "Theorem (The central-value graph, conditional on strong BSD)."
+              "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
+              "locator": "Theorem (The central-value graph)."
             }
           ]
         },
@@ -162204,7 +162204,7 @@
           "id": "ARITH-HECKE-RADO-MATCHINGS",
           "title": "Perfect matchings determine unit central values on all finite supports",
           "state": "proved",
-          "scope": "Under strong elliptic BSD on the signed products of transposition primes at 431, the unit bit equals the parity of the number of perfect matchings. The normalized valuation is at least the binary adjacency nullity. For any fixed list of old subsets with a common new prime, joint unit patterns have relative density 2^(-rank C) on the image of the deletion matrix C and zero otherwise.",
+          "scope": "On the signed products of transposition primes at 431, the unit bit equals the parity of the number of perfect matchings. The normalized valuation is at least the binary adjacency nullity. For any fixed list of old subsets with a common new prime, joint unit patterns have relative density 2^(-rank C) on the image of the deletion matrix C and zero otherwise.",
           "canonical_source": "arithmetic/HECKE_RADO_VALUES.md",
           "checker": null,
           "artifact_hash": null,
@@ -162214,12 +162214,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Kummer, the determinant expansion and counting fibres of a binary linear map. The larger supports also need the leading-term input.",
+          "verification_note": "The ordinary comparison applies to arbitrary finite supports. Kummer, the determinant expansion and counting fibres of a binary linear map give the assertion.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_VALUES.md",
-              "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+              "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
               "locator": "Corollary (Perfect matchings and joint unit tests)."
             }
           ]
@@ -162231,7 +162231,7 @@
           "scope": "All four neighbourhoods of 7 and 17 occur at 13,31,37,43. On 73,79,239,743 the normalized values around the cycle are 1,25,225,9 with diagonals 0 and 100. The signed twists by 47957 and −57239 give 1 and 4.",
           "canonical_source": "arithmetic/HECKE_RADO_VALUES.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
-          "artifact_hash": "sha256:49666cc268c728d8c6a253c9b3df593a4dd95959ace37e582194531211f93c60",
+          "artifact_hash": "sha256:f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
             "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
@@ -162241,12 +162241,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal Python 3.12.3 and PARI/GP 2.15.4 replay. Exact modular symbols compared with cubic readings on 21 pairs and two four-prime sets. Small-conductor BSD only for 431 and 3879. No replay of the external descent tables or general leading-term assumption.",
+          "verification_note": "Internal PARI/GP 2.15.4 replay. Exact modular symbols compared with cubic readings on 21 pairs and two four-prime sets. Small-conductor BSD only for 431 and 3879. No replay of the external descent tables.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_VALUES.md",
-              "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+              "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
               "locator": "Proposition (Two finite central-value graphs)."
             }
           ],
@@ -162255,6 +162255,40 @@
               "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
               "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
               "locator": "COMMON, LOCAL_TESTS and gp"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "title": "The ordinary two-part for all odd twists away from 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8] twisted by any odd fundamental discriminant prime to 431, including 1, the valuation of L(E^D,1) divided by the real period and Tamagawa product equals the length of the full two-primary Selmer group, with infinity allowed. In particular its unit test is exactly two-Selmer vanishing.",
+          "canonical_source": "arithmetic/HECKE_431_ORDINARY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
+          "artifact_hash": "sha256:f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof and exact PARI/GP 2.15.4 replay. Uses the small-conductor calibrations in the examples, Kato only away from two, and matching residual degrees via the quartic layer and duality. No general rank converse or leading-term assumption. No positive-rank leading coefficient.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+              "locator": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "COMMON and gp"
             }
           ]
         }
@@ -163243,12 +163277,6 @@
           "kind": "mathematical",
           "source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
           "node": "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
-        },
-        {
-          "node": "GAP-ARITH-HECKE-RADO-PAIR-VALUATION",
-          "kind": "mathematical",
-          "question": "Can the exact pair criterion v2(R(D_pq)/R(D0))=2 if and only if A_pq=1 be proved directly for every distinct pair of odd transposition primes at 431, without the general leading-term formula?",
-          "source": "arithmetic/HECKE_RADO_VALUES.md"
         }
       ],
       "scope_notes": [
@@ -163451,7 +163479,7 @@
         "Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.",
         "Nam and Nam give n+1<2^456 in #366 and <2^172 for two cube-full terms. The width-three bound N<2^228 covers #137 and #364. Finite tests leave only fundamental traces in #364 and exclude a^r centers for r>=3 in both problems. Squares still require 2^76<=a<2^114. The base-two and three recorded Pell sweeps diverge. In #936 the binary exceptions are exactly 1 and 9. Direct certificates give 6, 9, 21 and 89 new primes respectively, exceeding the weighted count of eight at D=4099215. The other three exponential counts remain conditional.",
         "At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.",
-        "The Rado graph at 431 uses every odd prime with (p/431)=−1. The signed product Selmer kernels and fixed-prefix extension densities in compatible progressions are unconditional. Identifying all edges and perfect matching parities from central values assumes strong elliptic BSD. The 21 pairs and two four-prime values use only two small-conductor calibrations."
+        "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -508409,7 +508437,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_VALUES.md",
-            "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+            "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
             "locator": "Why half of all primes work, local conditions outside S"
           }
         ],
@@ -508445,7 +508473,7 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
-            "sha256": "49666cc268c728d8c6a253c9b3df593a4dd95959ace37e582194531211f93c60",
+            "sha256": "f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
             "locator": "Entire replay"
           },
           {
@@ -508459,10 +508487,10 @@
       {
         "id": "GAP-ARITH-HECKE-RADO-PAIR-VALUATION",
         "title": "Direct central-value comparison on transposition pairs",
-        "scope": "Can the exact pair criterion v2(R(D_pq)/R(D0))=2 if and only if A_pq=1 be proved directly for every distinct pair of odd transposition primes at 431, without the general leading-term formula?",
+        "scope": "For every distinct pair of odd transposition primes at 431, v2(R(D_pq)/R(D0))=2 if and only if A_pq=1, without assuming the general leading-term formula.",
         "topic": "arithmetic",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "evidence_type": "mathematical_obligation",
@@ -508471,11 +508499,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_VALUES.md",
-            "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
-            "locator": "Comparison and remaining input"
+            "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
+            "locator": "Comparison with earlier criteria"
+          },
+          {
+            "path": "arithmetic/HECKE_431_ORDINARY.md",
+            "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+            "locator": "Kato’s divisibility and equality"
           }
         ],
-        "next_action": "Compare the signed modular symbol sum divided by its same-sign reference with the cubic nonsquare bit for a fixed first prime and varying second prime. Nonvanishing alone does not determine the valuation."
+        "next_action": "Resolved by ordinary divisibility, matching degrees and exact specialization. Internal mathematical review only."
       },
       {
         "id": "SRC-FACTORIAL-SFC-TRUNCATED-FACTOR-VALUATIONS",
@@ -508530,6 +508563,70 @@
             "locator": "Section 4, first two paragraphs."
           }
         ]
+      },
+      {
+        "id": "EXT-HECKE-431-KATO-ORDINARY",
+        "title": "Rational ordinary divisibility at two",
+        "scope": "Kato, Astérisque 295, §§14.1, 16.2, 17.3 and Theorem 17.4(1)–(2). For an ordinary weight-two elliptic newform, the cyclotomic Selmer dual is torsion and its length is at most the order of the interpolating function at height-one primes away from two. The lattice twist and real component are taken after inverting two. Part (3) is excluded.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_431_ORDINARY.md",
+            "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+            "locator": "Kato’s divisibility and equality, lattice, character and period conventions"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-431-TOWER-DUALITY",
+        "title": "Continuous cohomology and duality with the real terms at two",
+        "scope": "Nekovář §§4.2.2–3, 5.7.1.6–7 and Milne I.2–5. Finiteness and passage to compact coefficients, local and global duality, real places in high degrees and Euler characteristics for finite two-primary modules unramified outside the indicated finite set including two and infinity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_431_ORDINARY.md",
+            "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+            "locator": "A group with exact specialization and Comparison with the ordinary Selmer group"
+          },
+          {
+            "path": "arithmetic/sources/milne-arithmetic-duality-2006.pdf",
+            "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+            "locator": "I.2.8, 2.13, 3.2, 4.10 and 5.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CERT-HECKE-431-ORDINARY-DEGREES",
+        "title": "Signed symbol congruence and the quartic cyclotomic layer",
+        "scope": "Integral congruent paired symbols on 432 cosets, differences −6, −1, −8, −1 modulo conductor 16, compositum of signature (4,4) with certified C4 generated by a dyadic class, and Hilbert ranks six and five.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
+            "sha256": "f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
+            "locator": "Paired symbols and layer431"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -791436,7 +791533,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_VALUES.md",
-          "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+          "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
           "locator": "Theorem (The Selmer graph on all transpositions)."
         }
       },
@@ -791445,7 +791542,7 @@
         "premises": [
           "ARITH-HECKE-RADO-SELMER",
           "EXT-HECKE-RADO-TATE-CUBIC",
-          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
           "ARITH-HECKE-SELMER-GRAPHS",
           "ARITH-HECKE-GRAPH-SHA"
         ],
@@ -791454,8 +791551,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_VALUES.md",
-          "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
-          "locator": "Theorem (The central-value graph, conditional on strong BSD)."
+          "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
+          "locator": "Theorem (The central-value graph)."
         }
       },
       {
@@ -791463,14 +791560,14 @@
         "premises": [
           "ARITH-HECKE-RADO-SELMER",
           "ARITH-HECKE-RADO-VALUES",
-          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
         ],
         "conclusion": "ARITH-HECKE-RADO-MATCHINGS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_VALUES.md",
-          "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+          "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
           "locator": "Corollary (Perfect matchings and joint unit tests)."
         }
       },
@@ -791488,7 +791585,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_VALUES.md",
-          "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+          "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
           "locator": "Proposition (Two finite central-value graphs)."
         }
       },
@@ -791581,6 +791678,42 @@
           "locator": "Proposition 6, the leading forms in each chart and the unit ideal tests."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-HECKE-431-ORDINARY-TWO-PART",
+        "premises": [
+          "EXT-HECKE-431-KATO-ORDINARY",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "CERT-HECKE-431-ORDINARY-DEGREES",
+          "ARITH-HECKE-RADO-EXAMPLES",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "EXT-HECKE-SEMISTABLE-MODULAR",
+          "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+        ],
+        "conclusion": "ARITH-HECKE-431-ORDINARY-TWO-PART",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_431_ORDINARY.md",
+          "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+          "locator": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),"
+        }
+      },
+      {
+        "id": "GAP-RULE-HECKE-RADO-PAIR-VALUATION",
+        "premises": [
+          "ARITH-HECKE-RADO-VALUES",
+          "ARITH-HECKE-RADO-EXAMPLES",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-RADO-PAIR-VALUATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_VALUES.md",
+          "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
+          "locator": "Comparison with earlier criteria"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -825488,6 +825621,15 @@
               "nodes": [
                 "EXT-HECKE-EVEN-CHARACTER-DUALITY",
                 "COMB-CODE-POLYNOMIAL-CUBE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "locator": "I.2.8, 2.13, 3.2, 4.10 and 5.1, Euler characteristics and local and global duality",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-431-TOWER-DUALITY",
+                "ARITH-HECKE-431-ORDINARY-TWO-PART"
               ]
             }
           ],
@@ -908353,7 +908495,9 @@
             "https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120",
             "https://www.numdam.org/article/AST_2004__295__117_0.pdf",
             "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=108",
-            "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=120"
+            "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=120",
+            "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=154",
+            "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=158"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -908462,6 +908606,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-SHA-KATO"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "locator": "§14.1, Theorem 16.2, §17.3 and Theorem 17.4(1)–(2), ordinary at two after inverting two",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-431-KATO-ORDINARY",
+                "ARITH-HECKE-431-ORDINARY-TWO-PART"
               ]
             }
           ],
@@ -908870,7 +909023,8 @@
             "https://www.numdam.org/item/AST_2006__310__R1_0/",
             "https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=423",
             "https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=430",
-            "https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=456"
+            "https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=456",
+            "https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=140"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -908941,6 +909095,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-NEKOVAR-ORDINARY-PARITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "locator": "§§4.2.2–4.2.3 and 5.7.1.6–7, compact coefficients and finite Poitou–Tate duality including the real place",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-431-TOWER-DUALITY",
+                "ARITH-HECKE-431-ORDINARY-TWO-PART"
               ]
             }
           ],
@@ -912992,16 +913155,6 @@
                 "COMB-CODE-L-VALUES",
                 "COMB-CODE-UNIT-BASES",
                 "COMB-CODE-PAIRS-VALUES"
-              ]
-            },
-            {
-              "path": "arithmetic/HECKE_RADO_VALUES.md",
-              "locator": "Passing to central values, assumed Theorem 1.1 at rational twists and (1.1) at rank zero",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
-                "ARITH-HECKE-RADO-VALUES",
-                "ARITH-HECKE-RADO-MATCHINGS"
               ]
             }
           ]
@@ -928508,7 +928661,7 @@
           "application": "The extension property implies the Rado isomorphism by back-and-forth. For the elliptic example the columns come from the singleton Selmer classes.",
           "inspection_scope": "Checked Cameron’s back-and-forth and prime construction, Zhai’s splitting restriction and the nonvanishing conclusion of Burungale–Tian v2.",
           "novelty_limit": "Universality on a prime set is classical. Neither the comparison nor the finite examples establish priority for the central-value formulation.",
-          "remaining_obligation": "The general central-value identification is conditional. A direct criterion for the valuation on transposition pairs remains open here.",
+          "remaining_obligation": "The comparison is now supplied by the ordinary proof. Its arithmetic and use of imported theorems have only internal review.",
           "references": [
             {
               "paper_id": "REF-HECKE-RADO-CAMERON",
@@ -928529,8 +928682,45 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_RADO_VALUES.md",
-              "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
-              "locator": "Density with prescribed congruences and Comparison and remaining input"
+              "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
+              "locator": "Density with prescribed congruences and Comparison with earlier criteria"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-431-KATO-ORDINARY",
+          "title": "The missing prime in ordinary divisibility at two",
+          "nodes": [
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "ARITH-HECKE-RADO-VALUES"
+          ],
+          "relation": "classical_method",
+          "application": "Use the real component after the critical twist. Independent degree computations and the absence of a finite submodule supply the integral equality at 431.",
+          "inspection_scope": "Checked Kato’s interpolation, Selmer twist, divisibility statement and §17.13, including the exclusion in part (3). Checked finite Poitou–Tate at two, the Euler characteristics and the real place.",
+          "novelty_limit": "These inputs and the method of comparing ordinary invariants under congruences are classical. No priority claim.",
+          "remaining_obligation": "No independent replay of the arithmetic or review of the argument. No claim about leading coefficients of positive rank.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-KATO",
+              "locator": "Theorems 16.2 and 17.4, §§14.1 and 17.3",
+              "statement": "Ordinary divisibility away from the residue characteristic, with the cyclotomic twist in the Selmer dual."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-NEK",
+              "locator": "§5.7.1.6–7",
+              "statement": "Finite duality includes modified real terms at two."
+            },
+            {
+              "paper_id": "EXT-BOOK-MILNE-ADT-2006",
+              "locator": "I.5.1",
+              "statement": "The global Euler characteristic includes the dimensions fixed at real places."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+              "locator": "The algebraic degree and Kato’s divisibility and equality"
             }
           ]
         }
@@ -1270312,7 +1270502,7 @@
         },
         {
           "path": "arithmetic/HECKE_RADO_VALUES.md",
-          "sha256": "495fd1ddde04ca5483f86890403f7f05d8daf5d795f3e975ad1ab06a5019c708",
+          "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-RADO-VALUES",
@@ -1270327,7 +1270517,7 @@
             "EXT-HECKE-ISOTROPIC-SWITCH",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "EXT-HECKE-RADO-TATE-CUBIC",
-            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
             "ARITH-HECKE-SELMER-GRAPHS",
             "ARITH-HECKE-GRAPH-SHA",
             "CERT-HECKE-RADO-SYMBOLS",
@@ -1270337,13 +1270527,13 @@
           "gaps": [
             "GAP-ARITH-HECKE-RADO-PAIR-VALUATION"
           ],
-          "explanation": "All-transposition Selmer graph, conditional central values and perfect matching law, with exact finite controls.",
+          "explanation": "Selmer and central-value graphs, fixed-prefix densities and the perfect matching law with exact finite controls.",
           "statements": [
             {
-              "locator": "Theorem (The central-value graph, conditional on strong BSD).",
+              "locator": "Theorem (The central-value graph).",
               "kind": "theorem",
               "line": 26,
-              "title": "Theorem (The central-value graph, conditional on strong BSD).",
+              "title": "Theorem (The central-value graph).",
               "nodes": [
                 "ARITH-HECKE-RADO-VALUES"
               ],
@@ -1270362,7 +1270552,7 @@
             {
               "locator": "Corollary (Perfect matchings and joint unit tests).",
               "kind": "corollary",
-              "line": 228,
+              "line": 222,
               "title": "Corollary (Perfect matchings and joint unit tests).",
               "nodes": [
                 "ARITH-HECKE-RADO-MATCHINGS"
@@ -1270372,7 +1270562,7 @@
             {
               "locator": "Proposition (Two finite central-value graphs).",
               "kind": "proposition",
-              "line": 262,
+              "line": 256,
               "title": "Proposition (Two finite central-value graphs).",
               "nodes": [
                 "ARITH-HECKE-RADO-EXAMPLES"
@@ -1270383,16 +1270573,48 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
-          "sha256": "49666cc268c728d8c6a253c9b3df593a4dd95959ace37e582194531211f93c60",
+          "sha256": "f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
           "role": "evidence",
           "claims": [],
           "dependencies": [
+            "CERT-HECKE-431-ORDINARY-DEGREES",
             "CERT-HECKE-RADO-SYMBOLS",
             "CERT-HECKE-SHA-PAIRED-PATHS"
           ],
           "gaps": [],
-          "explanation": "Exact modular symbol ratios and paired cubic readings at 431. Two references, 21 pairs and two four-prime sets.",
+          "explanation": "Exact modular symbol ratios, quartic-layer two-units and local Hilbert symbols, paired cubic readings at 431.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_431_ORDINARY.md",
+          "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-431-ORDINARY-TWO-PART"
+          ],
+          "dependencies": [
+            "EXT-HECKE-431-KATO-ORDINARY",
+            "EXT-HECKE-431-TOWER-DUALITY",
+            "CERT-HECKE-431-ORDINARY-DEGREES",
+            "ARITH-HECKE-RADO-EXAMPLES",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "EXT-HECKE-SEMISTABLE-MODULAR",
+            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+          ],
+          "gaps": [],
+          "explanation": "Ordinary degree comparison, integral specialization and the normalized valuation for every odd twist prime to 431.",
+          "statements": [
+            {
+              "locator": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),",
+              "nodes": [
+                "ARITH-HECKE-431-ORDINARY-TWO-PART"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

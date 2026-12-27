@@ -3108,11 +3108,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 4481 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 11321 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | The Rado graph on every transposition prime at 431 | Internal result | proved | [Source](HECKE_RADO_VALUES.md) |
-| A central L-value realization of the Rado graph at 431 | Internal result | conditional | [Source](HECKE_RADO_VALUES.md) |
-| Perfect matchings determine unit central values on all finite supports | Internal result | conditional | [Source](HECKE_RADO_VALUES.md) |
+| A central L-value realization of the Rado graph at 431 | Internal result | proved | [Source](HECKE_RADO_VALUES.md) |
+| Perfect matchings determine unit central values on all finite supports | Internal result | proved | [Source](HECKE_RADO_VALUES.md) |
 | Exact central values on two finite prime graphs at 431 | Internal result | proved | [Source](HECKE_RADO_VALUES.md) |
+| The ordinary two-part for all odd twists away from 431 | Internal result | proved | [Source](HECKE_431_ORDINARY.md) |
 
-**Computed obligations:** 240 unresolved; 93 resolved within their exact scope.
+**Computed obligations:** 239 unresolved; 94 resolved within their exact scope.
 
 
 Scope limits:
@@ -3316,7 +3317,7 @@ Scope limits:
 - Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.
 - Nam and Nam give n+1<2^456 in #366 and <2^172 for two cube-full terms. The width-three bound N<2^228 covers #137 and #364. Finite tests leave only fundamental traces in #364 and exclude a^r centers for r>=3 in both problems. Squares still require 2^76<=a<2^114. The base-two and three recorded Pell sweeps diverge. In #936 the binary exceptions are exactly 1 and 9. Direct certificates give 6, 9, 21 and 89 new primes respectively, exceeding the weighted count of eight at D=4099215. The other three exponential counts remain conditional.
 - At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.
-- The Rado graph at 431 uses every odd prime with (p/431)=−1. The signed product Selmer kernels and fixed-prefix extension densities in compatible progressions are unconditional. Identifying all edges and perfect matching parities from central values assumes strong elliptic BSD. The 21 pairs and two four-prime values use only two small-conductor calibrations.
+- The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.
 
 Tracked obligations (computed states):
 
@@ -3484,6 +3485,5 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](HECKE_VISIBILITY_ORDER_FOUR.md) — GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR
 - **mathematical / open:** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.](HECKE_WATKINS_SCALAR_AT_TWO.md) — GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
-- **mathematical / open:** [Can the exact pair criterion v2(R(D_pq)/R(D0))=2 if and only if A_pq=1 be proved directly for every distinct pair of odd transposition primes at 431, without the general leading-term formula?](HECKE_RADO_VALUES.md) — GAP-ARITH-HECKE-RADO-PAIR-VALUATION
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

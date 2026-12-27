@@ -24,7 +24,7 @@ Write
 Use all finite Euler factors, the integral of the absolute minimal
 differential over the whole real curve and all finite Tamagawa factors.
 
-**Theorem (The central-value graph, conditional on strong BSD).**
+**Theorem (The central-value graph).**
 Join distinct \(p,q\) exactly when \(U(\{p,q\})=1\). This graph is
 isomorphic to the countable random graph (the Rado graph). For distinct fixed
 \(p_1,\ldots,p_m\in\mathcal P\) and any \(\epsilon\in\{0,1\}^m\),
@@ -47,9 +47,9 @@ For these primes the edge test simplifies to
 \[
               v_2\big(L(E_{\{p,q\}},1)/\Omega_{\{p,q\}}\big)=2 .
 \]
-A nonzero nonedge has valuation at least four. The proof below separates
-the unconditional Selmer graph from the conditional identification.
-Only pair twists need the arithmetic input for (1).
+A nonzero nonedge has valuation at least four. The key is an
+[ordinary comparison at two](HECKE_431_ORDINARY.md) specific to this
+curve and its twists. It removes the need to assume strong BSD.
 
 ## Why half of all primes work
 
@@ -170,31 +170,25 @@ the two sign classes under the zero-Selmer test. Two vertices of
 opposite sign could have no common neighbour. A vertex set with
 the extension property must lie in one sign class and so has upper
 prime density at most \(1/2\). The same bound holds for the central-value
-test under the BSD input on all odd good pairs.
+test by the ordinary comparison on all odd good pairs.
 
 ## Passing to central values
 
-Here is the precise conditional step. Use
-[strong elliptic BSD, Theorem 1.1 and (1.1)](sources/openai-strong-elliptic-bsd-2026-12-25.pdf#page=1)
-as an assumption on the twists in question. It suffices that nonvanishing
-be equivalent to rank zero and that at rank zero the two-primary group
-be finite with \(v_2(B(S))=\log_2\#\mathrm{Sha}(E_S)[2^\infty]\).
-No positive-rank leading coefficient or odd-primary order is needed.
-The cited preprint's proof chain is not verified here.
-
-Since \(E_S(\mathbb Q)[2]=0\), Kummer gives
+The [ordinary comparison, (6)](HECKE_431_ORDINARY.md) proves
 \[
- \dim\operatorname{Sel}_2(E_S)
-  =\operatorname{rank}E_S(\mathbb Q)+\dim\mathrm{Sha}(E_S)[2].
+ v_2(B(S))=\operatorname{length}_{\mathbb Z_2}
+                     \operatorname{Sel}_{2^\infty}(E_S/\mathbb Q).
 \]
-Positive rank forces \(B(S)=0\). At rank zero the regulator is one
-and a finite two-primary group is trivial exactly when its two-torsion
-vanishes. Thus \(U(S)=1\) exactly when the Selmer group is zero.
-For a pair the matrix is
+Its proof uses the model and reference periods computed here,
+independently of the graph theorem. The two-torsion of the group
+on the right is \(\operatorname{Sel}_2(E_S)\) by Kummer and
+\(E_S(\mathbb Q)[2]=0\). Its length is at least the binary
+dimension of this subgroup, and zero exactly when that dimension
+is zero. For a pair the matrix is
 \(\left(\begin{smallmatrix}0&A_{pq}\\A_{pq}&0\end{smallmatrix}\right)\).
-Its nullity is zero on an edge and two on a nonedge. A nonzero
-nonedge therefore has \(v_2(B)\ge2\), while a vanishing value cannot
-be a unit. This proves (1).
+Its nullity is zero on an edge and two on a nonedge. Thus \(U=A\)
+on pairs and every nonedge has \(v_2(B)\ge2\), with infinity
+allowed. This proves (1).
 
 For the simplified test complete the square to obtain
 \(g(x)=x^3-3x^2/4-17x/2-31/4\). The twist
@@ -227,7 +221,7 @@ but is a vertex here.
 ## What all the pair values determine
 
 **Corollary (Perfect matchings and joint unit tests).**
-Under the same input for finite products, every unit bit is determined
+Every unit bit is determined
 by the pair bits. In \(\mathbb F_2\),
 \[
  U(S)=\det A[S]
@@ -376,10 +370,11 @@ The exact \(R(D)\) ratios and local factors give the asserted values.
 The comparisons cover all 15 pairs of the first six
 primes, all six pairs of the cycle and the two four-prime products.
 In the first set, for example, the unique matching on \(7,13,17,31\)
-uses \(7,17\) and \(13,31\). These are finite checks of the conditional
-rule. They do not prove that rule for other pairs.
+uses \(7,17\) and \(13,31\). The examples test the rule independently of the ordinary
+comparison. The same checker also supplies the separate finite inputs
+to the proof of that comparison.
 
-## Comparison and remaining input
+## Comparison with earlier criteria
 
 [Zhai, Theorem 1.1](https://arxiv.org/pdf/1409.0231#page=2)
 uses odd primes inert in the cubic field, hence three-cycles. Here
@@ -387,12 +382,11 @@ every vertex has splitting type \((1,2)\).
 [Burungale–Tian, Theorem A, v2](https://arxiv.org/pdf/2611.11566v2#page=2)
 states nonvanishing at zero two-power Selmer corank. Such a converse
 alone does not specify the valuation of a nonzero central value.
-The precise missing comparison for the pair graph can also be posed
-without any group order. With (5) it is
+The ordinary comparison supplies the more precise pointwise test
 \[
              v_2\big(R(p^*q^*)/R(D_0)\big)=2
                         \quad\Longleftrightarrow\quad A_{pq}=1 .
 \]
-This is a pointwise test for all distinct vertices. The conditional
-proof above supplies it via BSD. No priority claim or independent
-verification of the general leading-term input is made.
+The two sides use respectively a signed symbol sum and a cubic
+residue. The proof uses the equality of two degrees in the cyclotomic
+tower. No priority claim or independent verification is made.
