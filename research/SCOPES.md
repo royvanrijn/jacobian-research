@@ -58426,6 +58426,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical argument. No numerical experiment is assumed.
 
+### FACTORIAL-SFC-HIGH-ORDER-VARIANCE-TEST
+
+[Exact even-variance criterion for high Gaussian windows with paired degrees](factorial/image-rigidity/SFC_HIGH_ORDER_VARIANCE_TEST.md)
+
+**Exact scope:** For fixed offsets with single and doubled degrees and positive integral translation direction, from n>=max(10,2^s+2) the length-s Gaussian test passes exactly when the even variance forms together have no common nonzero vector. In each parity the latter test either always fails or passes outside a computable finite set. It eventually passes for at most three pairs and always passes with at least as many even orders as contributing paired degree sums.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof.
+
+### FACTORIAL-SFC-GROWING-PAIRED-RAY-WINDOWS
+
+[Growing sharp factorial windows on rays with up to three doubled degrees](factorial/image-rigidity/SFC_HIGH_ORDER_VARIANCE_TEST.md)
+
+**Exact scope:** At every passing start n the sharp factorial window holds on a fixed positive integral translation ray once log T >= C M^(s+1) log(2M) for M=n+s-1 with effective C depending on the fixed data. With at most three pairs and otherwise singletons, all starts from a fixed threshold through c(log T/log log T)^(1/(s+1)) work simultaneously for sufficiently large T, also on subsets with their own lengths. The lower threshold can be one for at most one pair or two pairs alone.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The first-start conclusion for two pairs depends on the finite checks in its cited theorem.
+
+### FACTORIAL-SFC-PERSISTENT-PAIRED-GAUSSIAN-OBSTRUCTION
+
+[Persistent Gaussian failures with rational directions for arbitrarily many pairs](factorial/image-rigidity/SFC_HIGH_ORDER_VARIANCE_TEST.md)
+
+**Exact scope:** For every positive multiple of four h, a fixed five-dimensional list of h paired degrees and positive integral ray gives a nonzero centered Gaussian solution throughout each length-2h window, using a vector that may depend on the start. This is a failure of the Gaussian test only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)
