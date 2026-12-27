@@ -165569,6 +165569,135 @@
           ]
         },
         {
+          "id": "ARITH-K3-BRAUER-GROWTH",
+          "title": "Sharp asymptotic growth of geometric Brauer invariants of a fixed K3 surface",
+          "state": "proved",
+          "scope": "For X/K fixed over a number field, E the full Hodge endomorphism field and m the transcendental dimension over E, the maximum of |Br(X̄)^{G_L}| over [L:K]≤D is asymptotic to C_{X/K} D^β (log log D)^η. For totally real E the pair is (2/(m−1),0), for CM E it is (2/m,1/m). For Picard rank one and E=Q the optimal exponent is 1/10. The constant is given by (9)–(10).",
+          "canonical_source": "arithmetic/K3_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Source statements and applications inspected. No numerical experiment, external review, formal verification or priority determination.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "locator": "Theorem (Fixed-surface growth)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "optimal growth exponent of invariant geometric Brauer orders",
+              "domain": "Fixed projective K3 surface X/K over a number field, all finite extensions of relative degree at most D, totally real E",
+              "parameters": {
+                "m": "transcendental dimension over the full Hodge endomorphism field E"
+              },
+              "sense": "exact",
+              "expression": "2/(m−1)",
+              "units": "degree exponent"
+            },
+            {
+              "quantity": "optimal growth exponent of invariant geometric Brauer orders",
+              "domain": "Fixed projective K3 surface X/K over a number field, all finite extensions of relative degree at most D, CM E",
+              "parameters": {
+                "m": "transcendental dimension over the full Hodge endomorphism field E"
+              },
+              "sense": "exact",
+              "expression": "2/m",
+              "units": "degree exponent"
+            },
+            {
+              "quantity": "optimal growth exponent of invariant geometric Brauer orders",
+              "domain": "Fixed projective K3 surface X/K over a number field, all finite extensions of relative degree at most D, geometric Picard rank one and E=Q",
+              "parameters": {
+                "m": "transcendental dimension over the full Hodge endomorphism field E"
+              },
+              "sense": "exact",
+              "expression": "1/10",
+              "units": "degree exponent"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "title": "The same growth exponents for the arithmetic transcendental quotient",
+          "state": "proved",
+          "scope": "For X/K fixed over a number field, the maximum of |Br(X_L)/Br₁(X_L)| over [L:K]≤D has the same two-sided order as the geometric invariant maximum. No leading constant for the quotient is deduced.",
+          "canonical_source": "arithmetic/K3_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Source statements and applications inspected. No numerical experiment, external review, formal verification or priority determination.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "locator": "Corollary (Arithmetic transcendental quotient)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "optimal growth exponent of the arithmetic transcendental Brauer quotient order",
+              "domain": "Fixed projective K3 surface X/K over a number field, all finite extensions of relative degree at most D",
+              "parameters": {
+                "m": "transcendental dimension over the full Hodge endomorphism field E"
+              },
+              "sense": "exact",
+              "expression": "2/(m−1) for totally real E, 2/m for CM E",
+              "units": "degree exponent"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE",
+          "title": "Uniform degree exponent 1/10 for Hodge-generic rank-one K3 surfaces",
+          "state": "proved",
+          "scope": "For all K3 surfaces with geometric Picard rank one and full Hodge endomorphism field Q over number fields of degree at most b, both the maximum geometric invariant order and the maximum arithmetic transcendental order through relative degree D are comparable to D^(1/10), uniformly in K and X with constants depending on b. This uses the internal joint image and discriminant bounds. The constants are existential.",
+          "canonical_source": "arithmetic/K3_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction using the internal adelic index and discriminant proofs. No local replay of the external endomorphism theorem or independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "locator": "Corollary (Bounded ground-field degree)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "uniform growth exponent of invariant geometric Brauer orders",
+              "domain": "geometric Picard rank one and E=Q over number fields of degree at most b, extensions of relative degree at most D",
+              "parameters": {
+                "b": "fixed positive integer",
+                "D": "real budget at least one"
+              },
+              "sense": "exact",
+              "expression": "1/10",
+              "units": "relative degree exponent"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-FREY-MAZUR",
           "title": "K3 recognition from a single residual representation or Frobenius traces",
           "state": "proved",
@@ -168484,6 +168613,12 @@
           "source": "arithmetic/UNIFORM_K3_BRAUER.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-BRAUER-GROWTH",
+          "kind": "verification",
+          "question": "Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.",
+          "source": "arithmetic/K3_BRAUER_GROWTH.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
           "question": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All 3616 binary patterns occur. The nonzero diagonal admits full precision at 61, 8689, 19 and infinity. Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.",
@@ -168828,6 +168963,7 @@
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
+        "For a fixed K3 the maximum of the invariant geometric Brauer order through extension degree D has a leading constant. The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.",
         "For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.",
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
@@ -169194,6 +169330,7 @@
         "GAP-ARITH-HECKE-KUMMER-ORDER-32",
         "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
         "VERIFY-ARITH-K3-UNIFORM-BRAUER",
+        "VERIFY-ARITH-K3-BRAUER-GROWTH",
         "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -517660,6 +517797,197 @@
         "next_action": "Check the level-three lift at 2 and primes dividing the polarization, the cohomology conventions and trace factor, then the mixed determinant cancellation and local root adjustment."
       },
       {
+        "id": "EXT-K3-BRAUER-MT",
+        "title": "K3 Mumford–Tate groups and adelic openness",
+        "scope": "Cadoret–Moonen, Proposition 6.2 proof and Theorem 6.6. For a K3 surface over a number field the simple transcendental part of twisted H² has the indicated restricted special orthogonal or unitary group. The image on twisted H² contains a finite-index subgroup open in the integral Mumford–Tate group.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+            "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+            "locator": "Proof of Proposition 6.2, pp. 14–15 and Theorem 6.6, pp. 16–17"
+          },
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Pointwise stabilizers and From the geometric group to a product of local groups"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-BRAUER-MERTENS",
+        "title": "Mertens sum over prime ideals of the CM field",
+        "scope": "Garcia–Lee Theorem 1 (B1)–(B2). For any fixed number field of degree at least two, the sum of reciprocal prime ideal norms up to y is log log y plus a constant and O(1/log y).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/garcia-lee-2007.10313v4.pdf",
+            "sha256": "cd91d1a695fd152cf36ecd3d10f817fa95dd69449a80aca8cb71710bbaaf9e2e",
+            "locator": "Theorem 1 (B1)–(B2), proof in §2.4"
+          },
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Maximizing with a degree budget, after (9)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-BRAUER-COKERNEL",
+        "title": "Descent index for a K3 surface over a number field",
+        "scope": "Colliot-Thélène–Skorobogatov Proposition 5.1. The index of the arithmetic image in geometric Brauer invariants divides the exponent of the geometric discriminant group raised to 22 minus the Picard rank.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/colliot-thelene-skorobogatov-1106.6312v2.pdf",
+            "sha256": "54839133e22bcc3e70ffca277d5ddda0ecfba09d64b08f313983dbee46a49af3",
+            "locator": "Proposition 5.1, Theorem 4.2(ii) and Proposition 4.1"
+          },
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Arithmetic transcendental quotient"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-RANKS",
+        "title": "Pointwise orthogonal and paired unitary ranks",
+        "scope": "For products of the same split factors in characteristic zero or odd characteristic, the cost is at least α times the dimension, with α=(m−1)/2 for SOₘ or m/2 for GLₘ on a standard and dual pair. Only sums of whole blocks attain equality, with a gap of at least 1/2 otherwise.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Ranks and equality, (2)–(3)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-FLAGS",
+        "title": "Indices of flags at good primes",
+        "scope": "For the unramified unimodular factors of a fixed K3 lattice outside a finite prime set, (6) charges every elementary divisor layer. In (7) the best ratio is the product over favorable full blocks of the normalized finite orders to the power −β.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Unequal depths at good primes and The finite factors"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+        "title": "Cayley estimate at every fixed prime",
+        "scope": "For each fixed prime including 2 the integral group index is at least a constant times the subgroup order to α. Along convergent elementary divisor bases (8) measures the additional cost from the limiting restriction ranks.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "The finitely many exceptional primes, (8)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+        "title": "The leading term over the field of the connected action",
+        "scope": "For fixed X/K over the degree-h field K⁰ cut out by intersection with the Mumford–Tate group, the largest invariant group up to degree D is asymptotic to C_S A_* D^β (log log D)^η with constants (9).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "From the geometric group to a product of local groups and Maximizing with a degree budget"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
+        "title": "A strict power loss outside the connected group",
+        "scope": "For any finite subgroup of geometric K3 Brauer torsion whose pointwise stabilizer meets the complement of Γ⁰ the index in Γ⁰ is ≫_{X/K} its order to α+1/(4t), t the transcendental rank.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Which components can fix a large subgroup?"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+        "title": "Uniformity criterion for Hodge-generic rank one",
+        "scope": "If the Picard discriminant is bounded by B and the joint index in the special orthogonal integral product by J, geometric Picard rank one and E=Q give maximal geometric and arithmetic transcendental orders comparable to D^(1/10) with constants depending only on B,J. This is an implication.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Rank-one uniformity criterion"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-K3-BRAUER-GROWTH",
+        "title": "Review the sharp Brauer growth argument",
+        "scope": "Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the proof at each residue and flag layer, then the absolute Hodge argument for all components and the limiting constants in (9)–(10)."
+      },
+      {
         "id": "EXT-K3-ABSOLUTE-HODGE",
         "title": "Absolute Hodge morphisms on K3 cohomology",
         "scope": "Madapusi Pera v3, §§1.1–1.4 and Proposition 4.6(3). Over an algebraically closed characteristic-zero field in C, primitive K3 cohomology belongs to the category generated by abelian motives for absolute Hodge cycles. Betti realization there is fully faithful and conjugation agrees with the étale realizations.",
@@ -806660,6 +806988,135 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE",
+        "premises": [
+          "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+          "ARITH-K3-UNIFORM-BRAUER",
+          "ARITH-K3-UNIFORM-IMAGE"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Bounded ground-field degree, duality and application of the two uniform bounds"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-FLAGS",
+        "premises": [
+          "ARITH-K3-BRAUER-GROWTH-RANKS"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-FLAGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Unequal depths at good primes, (6)–(7) and The finite factors"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+        "premises": [
+          "ARITH-K3-BRAUER-GROWTH-RANKS"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "The finitely many exceptional primes, (8)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-CONNECTED",
+        "premises": [
+          "EXT-ARITH-K3-KUMMER-DUALITY",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-BRAUER-GROWTH-FLAGS",
+          "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+          "EXT-K3-BRAUER-MERTENS"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Equations (4)–(5), (9) and the two-prime lower bound"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-COMPONENTS",
+        "premises": [
+          "EXT-ARITH-K3-KUMMER-DUALITY",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-BRAUER-GROWTH-RANKS",
+          "ARITH-K3-BRAUER-GROWTH-FLAGS",
+          "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Cost outside the Mumford–Tate group, proof of the strict exponent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH",
+        "premises": [
+          "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+          "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Fixed-surface growth, (1) and (10)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT",
+        "premises": [
+          "ARITH-K3-BRAUER-GROWTH",
+          "EXT-K3-BRAUER-COKERNEL"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Arithmetic transcendental quotient"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+        "premises": [
+          "EXT-ARITH-K3-KUMMER-DUALITY",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-BRAUER-GROWTH-FLAGS",
+          "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+          "EXT-K3-BRAUER-COKERNEL"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "locator": "Rank-one uniformity criterion"
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-FREY-MAZUR",
         "premises": [
           "ARITH-K3-INTEGRAL-SPIN-FACTORS",
@@ -938739,6 +939196,15 @@
               "nodes": [
                 "ARITH-K3-SPIN-TORSION-TESTS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Equation (4), equivariant dual lattice at every prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-KUMMER-DUALITY",
+                "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+              ]
             }
           ],
           "verification": "source_read",
@@ -938748,6 +939214,95 @@
               "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
               "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
               "locator": "§1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22)"
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-GROWTH-GARCIA-LEE",
+          "title": "Unconditional explicit Mertens’ theorems for number fields and Dedekind zeta residue bounds",
+          "citation": "Stephan Ramon Garcia and Ethan Simpson Lee, arXiv:2007.10313v4.",
+          "urls": [
+            "https://arxiv.org/pdf/2007.10313v4"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Maximizing with a degree budget, (9)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-MERTENS",
+                "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the partial summation formula and vanishing error for prime ideal norms in a fixed field of degree at least two. The application uses the CM field, counting an inert norm squared.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/garcia-lee-2007.10313v4.pdf",
+              "sha256": "cd91d1a695fd152cf36ecd3d10f817fa95dd69449a80aca8cb71710bbaaf9e2e",
+              "locator": "Theorem 1 (B1)–(B2), proof in §2.4"
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-GROWTH-CT-SK",
+          "title": "Sur le groupe de Brauer transcendant",
+          "citation": "Jean-Louis Colliot-Thélène and Alexei N. Skorobogatov, arXiv:1106.6312v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1106.6312v2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Arithmetic transcendental quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-COKERNEL",
+                "ARITH-K3-BRAUER-GROWTH-DESCENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the discriminant obstruction, the surface specialization with torsion-free Picard lattice and the number-field hypothesis on H³. The geometric discriminant group is unchanged under finite extension.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/colliot-thelene-skorobogatov-1106.6312v2.pdf",
+              "sha256": "54839133e22bcc3e70ffca277d5ddda0ecfba09d64b08f313983dbee46a49af3",
+              "locator": "Proposition 5.1, Theorem 4.2(ii) and Proposition 4.1"
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-GROWTH-LLZ",
+          "title": "Torsion bounds for a fixed abelian variety and varying number field",
+          "citation": "Samuel Le Fourn, Davide Lombardo and David Zywina, arXiv:2208.02345v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2208.02345v2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Comparison after (1), ranks and local index estimates",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-RANKS",
+                "ARITH-K3-BRAUER-GROWTH-FLAGS",
+                "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+                "ARITH-K3-BRAUER-GROWTH"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the pointwise slope, the maximal minimizing subspace argument, congruence filtration and fixed-prime proposition. The K3 argument proves the needed estimates directly.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
+              "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
+              "locator": "Theorem 1.1, §1.1, Proposition 3.5, §4.1 and Proposition 5.7"
             }
           ]
         },
@@ -939067,6 +939622,15 @@
               "nodes": [
                 "EXT-NL-K3-MODULI",
                 "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Proof of the component estimate, conjugation on Hodge tensors in tensor powers",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABSOLUTE-HODGE",
+                "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
               ]
             }
           ],
@@ -940995,9 +941559,10 @@
         {
           "id": "REF-K3-CADORET-MOONEN-ADELIC",
           "title": "Integral and adelic aspects of the Mumford-Tate conjecture",
-          "citation": "A. Cadoret and B. Moonen, arXiv:1508.06426v1, Theorem B.",
+          "citation": "A. Cadoret and B. Moonen, arXiv:1508.06426v1, Theorem B. Also the author version with both root systems in Proposition 6.2, and Theorem 6.6.",
           "urls": [
-            "https://arxiv.org/pdf/1508.06426#page=2"
+            "https://arxiv.org/pdf/1508.06426#page=2",
+            "https://webusers.imj-prg.fr/~anna.cadoret/IntegralAdelicMT.pdf"
           ],
           "resource_type": "paper",
           "uses": [
@@ -941008,10 +941573,26 @@
               "nodes": [
                 "ARITH-K3-UNIFORM-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Pointwise stabilizers and (4)–(5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-MT",
+                "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c."
+          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+              "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+              "locator": "Proof of Proposition 6.2, pp. 14–15 and Theorem 6.6, pp. 16–17"
+            }
+          ]
         },
         {
           "id": "REF-K3-GOEL-INTEGRAL-MT",
@@ -952313,6 +952894,40 @@
               "locator": "Proofs and verification scope"
             }
           ]
+        },
+        {
+          "id": "K3-BRAUER-GROWTH-SLOPE",
+          "title": "Pointwise slopes and the additional size of the first layer",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-BRAUER-GROWTH-RANKS",
+            "ARITH-K3-BRAUER-GROWTH-FLAGS",
+            "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+            "ARITH-K3-BRAUER-GROWTH"
+          ],
+          "references": [
+            {
+              "paper_id": "REF-K3-GROWTH-LLZ",
+              "locator": "Theorem 1.1, §1.1, Proposition 3.5, §4.1 and Proposition 5.7",
+              "statement": "The abelian torsion theorem uses the pointwise stabilizer slope. In characteristic zero isotypic sums suffice, and the fixed-prime proposition applies to linear group schemes of finite generic slope."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
+              "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
+              "locator": "Theorem 1.1, §1.1, Proposition 3.5, §4.1 and Proposition 5.7"
+            },
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "locator": "Ranks and equality, (6)–(9)"
+            }
+          ],
+          "inspection_scope": "Compared the Lie kernel and maximal subspace proof in Proposition 3.5, the filtration in §4.1 and the statement and elementary divisor reduction of Proposition 5.7.",
+          "application": "Compute all ranks directly in the K3 representation, keep the exact finite orders at equality and treat the finitely many exceptional lattices by Cayley coordinates.",
+          "novelty_limit": "The general slope method and fixed-prime index principle have precedents. The abelian-variety statement does not give the K3 leading term. No priority claim.",
+          "remaining_obligation": "Independent review of the K3 application, especially the component and product arguments."
         }
       ]
     },
@@ -1297389,6 +1298004,174 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-BRAUER-GROWTH-RANKS",
+            "ARITH-K3-BRAUER-GROWTH-FLAGS",
+            "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+            "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+            "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
+            "ARITH-K3-BRAUER-GROWTH",
+            "ARITH-K3-BRAUER-GROWTH-DESCENT",
+            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+            "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-K3-KUMMER-DUALITY",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-BRAUER-MT",
+            "EXT-K3-BRAUER-MERTENS",
+            "EXT-K3-BRAUER-COKERNEL",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "ARITH-K3-UNIFORM-IMAGE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-BRAUER-GROWTH"
+          ],
+          "explanation": "Pointwise ranks, all prime powers, the leading term including the split-prime correction and the component field, descent and a separate uniformity criterion.",
+          "statements": [
+            {
+              "locator": "Theorem (Fixed-surface growth).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Fixed-surface growth).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Ranks and equality).",
+              "kind": "proposition",
+              "line": 83,
+              "title": "Proposition (Ranks and equality).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Cost of a flag).",
+              "kind": "lemma",
+              "line": 181,
+              "title": "Lemma (Cost of a flag).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-FLAGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Integral cost at a fixed prime).",
+              "kind": "lemma",
+              "line": 311,
+              "title": "Lemma (Integral cost at a fixed prime).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Cost outside the Mumford–Tate group).",
+              "kind": "proposition",
+              "line": 442,
+              "title": "Proposition (Cost outside the Mumford–Tate group).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Arithmetic transcendental quotient).",
+              "kind": "corollary",
+              "line": 521,
+              "title": "Corollary (Arithmetic transcendental quotient).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Rank-one uniformity criterion).",
+              "kind": "corollary",
+              "line": 532,
+              "title": "Corollary (Rank-one uniformity criterion).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Bounded ground-field degree).",
+              "kind": "corollary",
+              "line": 560,
+              "title": "Corollary (Bounded ground-field degree).",
+              "nodes": [
+                "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+          "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+          "role": "reference",
+          "claims": [
+            "EXT-K3-BRAUER-MT",
+            "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-BRAUER-GROWTH"
+          ],
+          "explanation": "Anna Cadoret and Ben Moonen, author PDF with both root systems in Proposition 6.2. Proof of Proposition 6.2, pp. 14–15 and Theorem 6.6, pp. 16–17. Used for the fixed-surface argument.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/garcia-lee-2007.10313v4.pdf",
+          "sha256": "cd91d1a695fd152cf36ecd3d10f817fa95dd69449a80aca8cb71710bbaaf9e2e",
+          "role": "reference",
+          "claims": [
+            "EXT-K3-BRAUER-MERTENS",
+            "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-BRAUER-GROWTH"
+          ],
+          "explanation": "Stephan Ramon Garcia and Ethan Simpson Lee, arXiv:2007.10313v4. Theorem 1 (B1)–(B2), proof in §2.4. Used for the fixed-surface argument.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/colliot-thelene-skorobogatov-1106.6312v2.pdf",
+          "sha256": "54839133e22bcc3e70ffca277d5ddda0ecfba09d64b08f313983dbee46a49af3",
+          "role": "reference",
+          "claims": [
+            "EXT-K3-BRAUER-COKERNEL",
+            "ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-BRAUER-GROWTH"
+          ],
+          "explanation": "Jean-Louis Colliot-Thélène and Alexei N. Skorobogatov, arXiv:1106.6312v2. Proposition 5.1, Theorem 4.2(ii) and Proposition 4.1. Used for the fixed-surface argument.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
+          "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-BRAUER-GROWTH"
+          ],
+          "explanation": "Samuel Le Fourn, Davide Lombardo and David Zywina, arXiv:2208.02345v2. Theorem 1.1, §1.1, Proposition 3.5, §4.1 and Proposition 5.7. Method comparison only.",
+          "statements": []
         },
         {
           "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
