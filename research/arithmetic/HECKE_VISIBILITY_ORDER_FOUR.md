@@ -1,26 +1,26 @@
-# Visibility of every marked class at order four
+# Visibility of every two-primary class on twists of the conductor-431 curve
 
-Jetchev and Stein conjecture that every class in the Shafarevich–Tate group of
-a modular abelian variety dies in some larger modular abelian variety
-([Conjecture 7.1.1](https://wstein.org/papers/vishigher/jetchev-stein-vishigher.pdf#page=19)).
-For \(h=0\), "modular" means a quotient of some \(J_0(N)\), and the larger
-variety must contain the first one. This note asks whether the series' dyadic
-machinery can make **every** class of order dividing four visible, rather than
-the cyclic summand that one congruent partner produces in Theorem III.11.5
-(`th:visjac`).
+For every \(s\ge2\) there are positive-density families of rank-one
+twists of \(E=[1,-1,1,-9,-8]\) with
+\[
+  \Sha(E^{(d)}/\mathbb Q)[2^\infty]\simeq(\mathbb Z/2^s)^2
+\]
+whose entire two-primary group dies in \(J_0(431d^2)\).
+We use the [December finiteness theorem](HECKE_SIMULTANEOUS_VISIBILITY.md#from-radicals-to-rational-lines)
+for rational lines. At \(s=2\) this realizes the four hypotheses
+below with one raising prime and two opposite signs. One can take
+\(q=10687\). The density argument does not identify a particular \(d\).
 
-The answer is partial:
+The two partners agree with each other longer than with \(E\).
+[Choosing the prime](#two-separations-at-one-raising-prime) so that
+inertia detects their first difference lets us compare both stages
+against one partner. The [several-level construction](HECKE_SIMULTANEOUS_VISIBILITY.md)
+also gives simultaneous visibility on the raised factors themselves.
 
-- A spanning criterion reduces the question to three rational Kummer lines.
-- Volume I supplies raising primes, of density \(2^{-8}\), at which the
-  conductor-431 curve has two partners congruent to it modulo eight.
-- For a quadratic twist of that curve where four stated hypotheses hold, every
-  element of its 4-torsion Shafarevich–Tate group becomes visible in a quotient
-  of the Jacobian at its own level.
-
-Two of the hypotheses are not yet known to hold for any twist. One needs a
-written extension of a Volume III theorem. The other needs a joint law across
-two separation steps, which the series does not prove.
+Jetchev and Stein ask for an inclusion into a modular abelian variety
+killing a given class ([Conjecture 7.1.1](https://wstein.org/papers/vishigher/jetchev-stein-vishigher.pdf#page=19)).
+Here a single inclusion works for the whole indicated group, with
+\(h=0\) in their notation.
 
 ## What is known
 
@@ -54,8 +54,7 @@ two separation steps, which the series does not prove.
   its author because of an error in the proof of its Theorem 4.1. It is not used
   here.
 
-So the order-four case is open, even for elliptic curves over \(\mathbb Q\).
-Nothing below changes that in general.
+The statements below concern the indicated twist families only.
 
 ## A spanning criterion
 
@@ -174,16 +173,17 @@ density \(1/16\), the values \(d_\pm-2\) are independent with mass \(2^{-k-1}\)
 at \(k\). So \(d_+=d_-=3\) has density
 \(\tfrac1{16}\cdot\tfrac14\cdot\tfrac14=2^{-8}\).
 
-For such \(q\), \(\Delta_+-\Delta_-=2(q+1)\) is a difference of two numbers of
+For such \(q\), \(\Delta_\sigma=\sigma(q+1)-a_q(E)\) gives
+\(\Delta_+-\Delta_-=2(q+1)\), a difference of two numbers of
 valuation exactly three, so \(v_2(q+1)\ge3\). Also \(t_\pm=d_\pm+2=5\), so
 \(D\ge4\).
 
 At \(q=31\), \(a_{31}(E)=4\) gives \(d_\pm=2\), as recorded after
 Theorem III.4.1. ∎
 
-At 13361 the base curve agrees with the two lines only modulo four. There, a
-one-digit comparison could match its Selmer groups with theirs only at level
-one. When \(d_\pm=3\), it could match them through 4-Selmer. The two lines
+At 13361 the base curve agrees with the two lines only modulo four. There, the
+one-digit comparison guarantees matching with the base only at level
+one. When \(d_\pm=3\), it gives matching through 4-Selmer. The two lines
 themselves then match through at least 8-Selmer, by Theorem III.4.2
 (`th:onedigit`).
 
@@ -259,34 +259,109 @@ order. So each \(c\in\Sha(E^{(d)})[4]\) is \(\phi_*c'\) for some
 \(c'\in\Sha(B_E)[4]\). The class \(c'\) dies in \(J_0(N_d)\), hence in
 \(J_0(N_d)/G\). By the commuting square, the image of \(c\) there vanishes. ∎
 
-The theorem is conditional. It proves nothing about a particular twist until
-(H1)–(H4) are established for some \(d\).
+## Two separations at one raising prime
 
-## What remains open
+**Theorem (Elliptic visibility with two opposite signs).**
+For \(s\ge2\) put \(a=s+1,\ t=a+2\). Select
+\[
+ q\in\mathcal Q,\qquad d_+=d_-=a,\qquad v_2(q+1)\ge t .         \tag{5}
+\]
+This selection has natural density \(2^{-2s-6}\) among primes.
+For each fixed such prime take the
+[odd fundamental discriminants](HECKE_SIMULTANEOUS_VISIBILITY.md#the-family-and-its-density)
+\(\mathcal D_{\{q\}}\), so \(q\mid d,\ 431\nmid d\) and
+\(\operatorname{sgn}(d)\chi_d(431)=-1\). With relative density
+\(C/8^t\), where \(C=\prod_{j\ge1}(1-2^{1-2j})\), the three
+coefficient ranks are one, the groups are
+\[
+ \Sha(E^{(d)}/\mathbb Q)[2^\infty]\simeq(\mathbb Z/2^s)^2,
+ \qquad X_+\simeq X_-\simeq(\mathbb Z/2^t)^2 ,
+\]
+and the three rational residual lines span. Here \(X_\pm\) are the
+marked summands on the embedded duals for \(f_\pm^{(d)}\).
+On this event the whole elliptic two-primary group is visible in
+\(J_0(431d^2)\).
 
-- **(H1).** Theorem III.4.2 is stated for two newforms of the same odd
-  squarefree level. Here \(E\) has level 431 and \(f_\pm\) have level \(431q\).
-  At \(q\), both have residually trivial inertia and the twist ramifies, which
-  is the second bullet of that theorem. Its proof proceeds place by place, by
-  local type. A written extension to this pair of levels is still needed.
-- **The event (H2)–(H4).** Theorem III.4.2 applies to \((f_+,f_-)\) with depth
-  at least four. So the two lines have equal Selmer images through level
-  three, and equal step-two forms. They cannot separate before step three.
-  Hence (H4) forces two things:
-  - the common step-one form vanishes;
-  - the lines' common step-two form vanishes.
+**Proof.** In the [simultaneous digit law of Theorem I.2.6.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex)
+the two coordinates \(U'=(q+1)/2\) and \(V=(a_q(E)-q-1)/4\) are
+independent Haar integers conditional on \(\mathcal Q\). We need
+\(v_2(U')\ge s+2\) and \(v_2(V)=s-1\). These force the same valuation
+\(s-1\) for \(V+U'\). Thus the prime density is
+\(2^{-4}2^{-(s+2)}2^{-s}\).
 
-  Suppose the identity \(b_{0,r}+b_{1,r}=L\) from the proof of Theorem III.4.3
-  (`th:separation`) extends to the pairs \((E,f_\pm)\) at \(r=2\). Since the
-  depth \(\delta(f_+,f_-)\) is at least four, both pairs then have the same
-  difference form \(L\), and (H4) requires \(b_{E,2}=L\). The two lines must
-  still separate later, with distinct radicals independent of \(R_E\).
-  Theorem III.4.3 proves only the first separation step of a single pair, and
-  Volume III claims no joint independence beyond it.
-- **No explicit twist.** Checking (H2)–(H4) for a specific \(d\) needs the
-  rational Kummer lines of \(f_\pm^{(d)}\), whose coefficient fields are large.
-  That computation has not been attempted. No prime \(q\) with \(d_\pm=3\) has
-  been listed either.
-- **Beyond this family.** Nothing here addresses order four for a general
-  elliptic curve. There, the abelian-surface route rests on rational points on
-  K3 surfaces.
+Use \(f_+\) as base. The elliptic depth from it is \(a\).
+Both signs have last unramified precision \(t\) at \(q\), and their
+[mutual depth](HECKE_JOINT_PRIMARY.md#the-mutual-depth-of-the-two-lines)
+is \(t+1\) by (5). In particular the two first comparisons are at
+steps \(s\) and \(t\). Work before the common twist when computing
+the difference cocycles, since it cancels.
+
+The leading class \(Z_E\) at depth \(a\) is nonzero by exactness
+(a coboundary could be removed by a basis change at digit \(a\)).
+It vanishes on inertia at \(q\), since \(E\) is good and \(t>a\).
+For \(Z_-\) at depth \(t+1\), match the signs through that precision
+and write, for the same tame generator and arithmetic Frobenius lift,
+\[
+  \rho_\pm(\tau)=1+2^t M_\pm,\qquad F_\pm=\rho_\pm(\mathrm{Frob}_q).
+\]
+The two matrices \(M_\pm\) are primitive and equal modulo two.
+The Steinberg quotient has eigenvalue \(\pm1\), so
+\(M_\pm(F_\pm\mp I)=0\). If the two \(M_\pm\) agreed modulo four,
+then \(F_+\equiv F_-\bmod4\) would give \(2M_+=0\bmod4\), impossible.
+It follows that
+\[
+                 Z_-(\tau)=(M_--M_+)/2\bmod2\ne0 .
+\]
+No coboundary changes this value, as residual inertia is trivial.
+Thus \([Z_E]\) and \([Z_-]\) are independent. This is the use of
+the stronger selection (5). For a smaller mutual depth the inertia
+test need not work.
+
+Take initial dimension three and require the first \(t-1\) forms of
+\(f_+\) to vanish. The [unequal-depth lemma](HECKE_SIMULTANEOUS_VISIBILITY.md#first-differences-at-unequal-depths)
+now makes \(b_{E,s},b_{+,t},b_{-,t}\) independent uniform alternating
+forms on that three-space. In particular no condition is imposed on
+a later elliptic pairing. Requiring the three radicals to be a basis
+gives
+\[
+               \frac{8C}{21}\,8^{-(t-1)}\frac{21}{64}
+                    =\frac{C}{8^t}.
+\]
+The [rational-line calculation](HECKE_SIMULTANEOUS_VISIBILITY.md#from-radicals-to-rational-lines)
+identifies this history with exactly the specified groups, ranks and
+lines, using the finiteness input. The [integral realization](HECKE_SIMULTANEOUS_VISIBILITY.md#matching-inside-the-primitive-jacobian)
+at \(k=a\) gives the common \(2^s\)-torsion in the primitive
+Jacobian and a common free Selmer group of rank three at that
+precision. The spanning criterion applies to the elliptic target,
+which is [isomorphic to its embedded dual](HECKE_SIMULTANEOUS_VISIBILITY.md#the-elliptic-model).
+The two transported generators give a basis of the elliptic primary
+group. ∎
+
+At \(s=2\), (5) has prime density \(2^{-10}\) and \(t=5\).
+The common integral comparison through \(j=2\) gives (H1).
+The above rank and group event gives (H2)–(H4), with finiteness
+of the full two-primary groups in (H2) from the same external input.
+Its relative density is \(C/32768\). No assertion about all primes
+of elliptic depth three, or about a general elliptic curve, is needed.
+
+### A raising prime for the order-four case
+
+For \(q=10687\) the trace is \(-104\), so that
+\(q+1-a_q=10792,\ -q-1-a_q=-10584\) both have valuation three,
+and \(v_2(q+1)=6\). To check the
+[eligibility and normalization](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
+in the [class-number-one field at 431](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/old-and-new.tex),
+reduce \(y^3-y-8\) modulo \(q\). Its factors are
+\(y+3333\) and the irreducible \(y^2+7354y+5095\). The norm of
+\(6y-13\) on the quadratic factor is \(9111\bmod q\), a nonsquare.
+The generator \(3y^2+11y+1\) has norm \(q\), is \(301=45^2\bmod431\)
+at the double root \(-12\), and has ordered residues \(1,3,5\bmod8\).
+Thus \(q\in\mathcal Q\) and (5) holds.
+
+Run
+`python3 research/arithmetic/hecke-slice-profiles/replay/check_visibility.py`
+from the root. The [finite check](hecke-slice-profiles/replay/check_visibility.py)
+uses integer arithmetic (Python 3.12.3). It verifies the displayed
+prime data, the trace at 11 and 168 spanning triples among 512.
+It does not compute Selmer groups of an individual twist or verify
+the distribution theorems.

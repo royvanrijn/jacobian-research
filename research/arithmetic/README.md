@@ -3101,6 +3101,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Spanning criterion for visibility of every marked class | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
 | Raising primes where the conductor-431 curve agrees with both new lines modulo eight | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
 | Conditional visibility of all 4-torsion Sha classes of a twist of 431a | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
+| Joint first differences at unequal Selmer depths | Internal result | proved | [Source](HECKE_SIMULTANEOUS_VISIBILITY.md) |
+| Simultaneous visibility of entire marked groups at unbounded powers of two | Internal result | proved | [Source](HECKE_SIMULTANEOUS_VISIBILITY.md) |
+| A simultaneous elliptic target at two fewer digits | Internal result | proved | [Source](HECKE_SIMULTANEOUS_VISIBILITY.md) |
+| Full two-primary visibility on twists of 431a with two opposite-sign partners | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
 | Modular degree, cotangent space and Wiles defect | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Selmer form of Watkins's conjecture at odd prime conductor, conditional | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
@@ -3152,7 +3156,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full, new and signed congruence exponents at 17671 and 26291 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | The split-prime bound covers all 27 outstanding survey classes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 
-**Computed obligations:** 247 unresolved; 95 resolved within their exact scope.
+**Computed obligations:** 246 unresolved; 96 resolved within their exact scope.
 
 
 Scope limits:
@@ -3362,6 +3366,7 @@ Scope limits:
 - At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 - The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
 - For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.
+- At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
 
 Tracked obligations (computed states):
 
@@ -3526,7 +3531,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](HECKE_KUMMER_OCTICS.md) — GAP-ARITH-HECKE-KUMMER-ALL
 - **mathematical / open:** [Why do exactly the Frobenius classes of order 3 with odd genus character give the h-direction of the tight-ideal quotients at 1055, 3639 and 3431, and what do the slice operators outside the Hecke image mean?](HECKE_TIGHT_IDEALS_3431.md) — GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING
 - **mathematical / open:** [For h=1, 4 | n and b=000, is e(A)=4? The quartic lift of chi_a exists there, so the twice-odd argument stops, and no database level lies in the row.](HECKE_COTANGENT_OPEN_ROW.md) — GAP-ARITH-HECKE-COTANGENT-OPEN-ROW
-- **mathematical / open:** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](HECKE_VISIBILITY_ORDER_FOUR.md) — GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR
 - **mathematical / open:** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.](HECKE_WATKINS_SCALAR_AT_TWO.md) — GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
 - **mathematical / conditional:** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-TWO-NONEDGES
