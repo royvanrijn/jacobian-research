@@ -218,7 +218,13 @@ at the lower root they start at
 \[
               (L g+\omega,0,-wL,\omega).
 \]
-Indeed \(r^3P_N=L(1-D)^2P_n/n^2\) before scaling.
+Indeed \(r^3P_N=L(N-D)^2P_n/n^2\) before scaling. Thus at
+the lower root the scaled third power is
+\(Lw(D^2P_n/DP_n-2N)/n\). Substituting it and \(S_1=-wL\)
+in the cubic identity gives
+\[
+ p-o=L\left(A+B+\frac{D^2P_n/DP_n-2N}{n}\right)=Lg .
+\]
 For an increase at \(B\) the same equation gives
 \[
  \begin{split}

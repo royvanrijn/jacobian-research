@@ -769815,7 +769815,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_TWO_SHARED_UNITS.md",
-          "sha256": "362e469584d7dc3629b70560bddf68f7fc812adb70afb371a8c1abbcd3c92d90",
+          "sha256": "18f17cc221b3b853066209ec525769ec42fb95ef87a16b18adf9d10980970255",
           "locator": "Reduction (1), backward comparison (2) through (5), angular bounds (6), forward comparison (7) through (9) and the uniform certificate."
         },
         "dependency_coverage": "partial"
@@ -975551,7 +975551,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_TWO_SHARED_UNITS.md",
-          "sha256": "362e469584d7dc3629b70560bddf68f7fc812adb70afb371a8c1abbcd3c92d90",
+          "sha256": "18f17cc221b3b853066209ec525769ec42fb95ef87a16b18adf9d10980970255",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-PRIVATE-TWO-SHARED-UNITS"
