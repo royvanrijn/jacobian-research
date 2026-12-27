@@ -10,7 +10,7 @@ In particular, to settle this family it suffices to check
   3\le H\le17,\qquad H\le K<100000,\qquad
   H+K>40,\qquad 1/H+1/K>1/9.                                 \tag{1}
 \]
-The remaining comparisons are open here.
+The [three-coordinate transfer](MULTIVARIATE_TWO_GAMMA_TRANSFER.md) covers (1).
 
 The [two-height specialization](MULTIVARIATE_TWO_HEIGHT_FACTOR_SPECIALIZATION.md)
 already gives a finite decision using elimination and an absolute

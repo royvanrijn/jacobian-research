@@ -62,8 +62,10 @@ resultant. The same argument applies to the shifted quotient
 \(H_n\), since \(1+S+P>0\) at both points. The witnesses have
 \(x,y=\pm i\sqrt{P'}\), so neither comes from nonnegative
 real heights. Positivity of the coefficients in the individual
-heights \(a,b\), and coprimality at all nonnegative integer
-heights, remain open beyond the certified orders.
+heights \(a,b\) remains open beyond the certified orders.
+The [three-coordinate transfer](MULTIVARIATE_TWO_GAMMA_TRANSFER.md)
+proves coprimality at all nonnegative integer heights without
+requiring coefficient positivity.
 
 The checker computes both signs with two fraction-free
 Sylvester determinants. The signs were also reproduced using

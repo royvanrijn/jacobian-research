@@ -546,9 +546,9 @@ with the inputs specified in the checkers. Neither the order nor
 the number of appended rows is truncated in Theorem 1.
 
 For two increasing unit gaps with \(H\le K\) the single-row
-tolerance also covers \(1/(K+1)<\tau_*\). Thus the remaining
-untwisted two-row check has \(2\le H\le K,\ 40<H+K,\ K+1\le1/\tau_*\)
-by Theorem 3. Equation
-(2) alone gives no sign for the right side \(u/v\) of (6)
+tolerance also covers \(1/(K+1)<\tau_*\). Together with Theorem 3 this reduces
+the untwisted two-row check to \(2\le H\le K,\ 40<H+K,\ K+1\le1/\tau_*\).
+The [three-coordinate transfer](MULTIVARIATE_TWO_GAMMA_TRANSFER.md)
+settles the untwisted pair at all heights. Equation (2) alone gives no sign for the right side \(u/v\) of (6)
 at arbitrary shifts, or a comparison for a general product of
 Gamma factors.
