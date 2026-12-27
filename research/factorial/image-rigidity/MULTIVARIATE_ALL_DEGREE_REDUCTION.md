@@ -262,10 +262,14 @@ shared.
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 After dropping equal rows, exclude the following profiles by the
 [cyclic factor comparison](MULTIVARIATE_PRIVATE_CYCLIC_COMPARISON.md#comparing-the-two-orders):
-all shared rows increasing with either \(b_i\ge2a_i\) for every
-row or \(\sum a_i\le2\), and all shared rows decreasing with
-\(\sum b_i\le2\). Both sums use only unequal shared rows.
-The same comparison gives strictly decreasing upper root angles
+all shared rows increasing with \(\sum a_i\le2\), and all shared
+rows decreasing with \(\sum b_i\le2\). The
+[intermediate polynomial comparison](MULTIVARIATE_PRIVATE_INTERMEDIATE_POLYNOMIAL.md)
+also excludes increasing shared rows with
+\(\sum_i(2a_i-b_i)_+\le\sum_i(b_i-a_i)\) and decreasing shared
+rows with \(\sum_i b_i\le1+\sum_i(a_i-b_i)\). All sums here use only
+unequal shared rows.
+The cyclic comparison gives strictly decreasing upper root angles
 under Gaussian deformation at each order, with the
 [pairwise bound](MULTIVARIATE_PRIVATE_CYCLIC_COMPARISON.md#pairwise-bound)
 within an order. The cross-order comparison is still needed for
