@@ -115866,6 +115866,8 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
+At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md)
@@ -116527,6 +116529,62 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Self-contained upper sieve and deletion bound. The lower bound (3) and asymptotics (5) remain hypotheses. Only the implications are established.
+
+### COMB-THETA-ORDINARY-GAP-COST
+
+[The sharp pair estimate would give linear-order small prime gaps](combinatorics/THETA_SHORT_TUPLES.md)
+
+**Exact scope:** For a single prescribed pair in the fixed class, the estimate (3) of THETA_CONSECUTIVE, even on a subsequence, implies an ordinary consecutive prime gap lower bound of order eta X/log X along the corresponding small fractions eta.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Delete ordinary interior primes using the order-three upper sieve. No sharp lower bound is assumed proved.
+
+### COMB-THETA-FINITE-SIGNED-CRITERION
+
+[Finite signed tests at one span suffice for consecutive words](combinatorics/THETA_SHORT_TUPLES.md)
+
+**Exact scope:** For each fixed t>=2 and k-word theta reading, at span 2(t−1) times the mean gap, inequality (4) bounds the error of a finite linear combination of signed sums on unrestricted tuples. The explicit test (2) at arbitrarily large cutoffs would give all k^t consecutive lists infinitely often. All signed moments tending to zero at each positive integer span factor would give product frequencies.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The implication and quantitative approximation are proved. The cancellation hypothesis remains open. Sage 10.9 and PARI/GP 2.15.4 checked the rational coefficients and pair counts over (10^10,2 times 10^10] in 7 modulo 1724 for the original four-word reading. The j=0 test exceeds the required threshold there.
+
+### COMB-THETA-FACTORIAL-MOMENTS
+
+[A factorial moment bound in the fixed eligible progression](combinatorics/THETA_SHORT_TUPLES.md)
+
+**Exact scope:** For fixed order s>=2 and fixed lambda>0, the limsup of the number of ordered increasing s-tuples in one eligible residue in (X,2X] of span at most lambda times the mean gap, divided by X/(860 log X), is at most 240^s lambda^(s−1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Squared sieve weights with the actual number of forbidden residues and an elementary singular-series average. The order is fixed before the limit.
+
+### COMB-THETA-FIXED-ORDER-OBSTRUCTION
+
+[Boundedly many nontrivial signs cannot force every word](combinatorics/THETA_SHORT_TUPLES.md)
+
+**Exact scope:** For each d>=2 there is an artificial labelling of the actual primes in one eligible class with the finite-complexity product law, absolute single-letter discrepancy omega bounds and vanishing normalized signed sums at all fixed orders with at most d active signs. It omits the all-zero consecutive list of length 2d+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Independent parity-constrained groups with concentration over all bounded intercepts and a countable grid. This is a limitation of these statistical inputs. The artificial labels are not asserted to come from a field or modular form.
 
 ### COMB-CDC-431
 
@@ -117213,6 +117271,13 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal enumeration of subspaces and independent local criteria on each split. No independent review or formal verification.
+
+### Supporting statements and targets
+
+| Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
+|---|---|---|---|---|
+| GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
+| GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 
 ### Topic obligations
 

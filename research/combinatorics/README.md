@@ -55,6 +55,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Recurrent codeword blocks at consecutive primes | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
 | An optimal finite window for all codes up to a fixed dimension | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
 | A sufficient short-interval estimate for consecutive codewords | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
+| The sharp pair estimate would give linear-order small prime gaps | Internal result | proved | [Source](THETA_SHORT_TUPLES.md) |
+| Finite signed tests at one span suffice for consecutive words | Internal result | proved | [Source](THETA_SHORT_TUPLES.md) |
+| A factorial moment bound in the fixed eligible progression | Internal result | proved | [Source](THETA_SHORT_TUPLES.md) |
+| Boundedly many nontrivial signs cannot force every word | Internal result | proved | [Source](THETA_SHORT_TUPLES.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
 | One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
@@ -119,6 +123,7 @@ Scope limits:
 - Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
 - At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 - On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
+- At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 
 Tracked obligations (computed states):
 

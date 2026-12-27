@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22077 claim/source nodes, 17864 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 749; proved: 21074.
+The graph contains 22083 claim/source nodes, 17870 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 751; proved: 21078.
 
-The complete endpoint inventory contains 945 records. Curated topic obligation lists omit 142 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 947 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,9 +38,9 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 436 | 135 | 1 | 300 | 56 | 134 |
-| Combinatorics | 4 | 0 | 0 | 4 | 0 | 4 |
+| Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 945 | 294 | 28 | 623 | 142 | 295 |
+| **Distinct endpoints** | 947 | 294 | 28 | 625 | 144 | 294 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -13288,6 +13288,8 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
+At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [COMB-PETERSEN-52](combinatorics/PETERSEN_52.md) | proved | complete | none in declared routes |
@@ -13337,6 +13339,10 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 | [COMB-THETA-RECURRENT-BLOCKS](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
 | [COMB-THETA-UNIVERSAL-WINDOW](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
 | [COMB-THETA-SHORT-TUPLE-CRITERION](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
+| [COMB-THETA-ORDINARY-GAP-COST](combinatorics/THETA_SHORT_TUPLES.md) | proved | partial | none in declared routes |
+| [COMB-THETA-FINITE-SIGNED-CRITERION](combinatorics/THETA_SHORT_TUPLES.md) | proved | partial | none in declared routes |
+| [COMB-THETA-FACTORIAL-MOMENTS](combinatorics/THETA_SHORT_TUPLES.md) | proved | partial | none in declared routes |
+| [COMB-THETA-FIXED-ORDER-OBSTRUCTION](combinatorics/THETA_SHORT_TUPLES.md) | proved | partial | none in declared routes |
 | [COMB-CDC-431](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-BF-COUNTS](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
 | [COMB-BF-SPLIT](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
@@ -13391,8 +13397,10 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 |---|---|---|---|---|---|
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-COMB-KEMPE-TRIPLE (open) |
-| GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-CONSECUTIVE (open) |
+| GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
+| GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
+| GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-SHARP-TUPLES (open); GAP-COMB-THETA-SIGNED-TESTS (open) |
 
 ```mermaid
 flowchart LR
@@ -13961,7 +13969,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 85 routes (133 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 85 routes (139 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

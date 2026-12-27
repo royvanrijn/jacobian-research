@@ -166151,6 +166151,210 @@
           ]
         },
         {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SHORT_TUPLES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-THETA-ORDINARY-GAP-COST",
+          "title": "The sharp pair estimate would give linear-order small prime gaps",
+          "scope": "For a single prescribed pair in the fixed class, the estimate (3) of THETA_CONSECUTIVE, even on a subsequence, implies an ordinary consecutive prime gap lower bound of order eta X/log X along the corresponding small fractions eta.",
+          "proof_type": "written",
+          "verification_note": "Delete ordinary interior primes using the order-three upper sieve. No sharp lower bound is assumed proved.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "locator": "Proposition (Consequence for ordinary prime gaps)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_short_tuples.py",
+          "artifact_hash": "sha256:85d94a5408051073ad327a806ed07be073ab890aa231bcdc1e4347fb75ab9989",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SHORT_TUPLES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_short_tuples.py",
+            "combinatorics/replay/check_theta_consecutive.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-FINITE-SIGNED-CRITERION",
+          "title": "Finite signed tests at one span suffice for consecutive words",
+          "scope": "For each fixed t>=2 and k-word theta reading, at span 2(t−1) times the mean gap, inequality (4) bounds the error of a finite linear combination of signed sums on unrestricted tuples. The explicit test (2) at arbitrarily large cutoffs would give all k^t consecutive lists infinitely often. All signed moments tending to zero at each positive integer span factor would give product frequencies.",
+          "proof_type": "written",
+          "verification_note": "The implication and quantitative approximation are proved. The cancellation hypothesis remains open. Sage 10.9 and PARI/GP 2.15.4 checked the rational coefficients and pair counts over (10^10,2 times 10^10] in 7 modulo 1724 for the original four-word reading. The j=0 test exceeds the required threshold there.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "locator": "Theorem (Finite signed tests at one span)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_consecutive.py",
+              "sha256": "70b4a4c1d2ecfc2e5c736c0627aceccf0197862f03c6ba354d4b1180d19252bb"
+            },
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SHORT_TUPLES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-THETA-FACTORIAL-MOMENTS",
+          "title": "A factorial moment bound in the fixed eligible progression",
+          "scope": "For fixed order s>=2 and fixed lambda>0, the limsup of the number of ordered increasing s-tuples in one eligible residue in (X,2X] of span at most lambda times the mean gap, divided by X/(860 log X), is at most 240^s lambda^(s−1).",
+          "proof_type": "written",
+          "verification_note": "Squared sieve weights with the actual number of forbidden residues and an elementary singular-series average. The order is fixed before the limit.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "locator": "Lemma (Ordered factorial moments)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_short_tuples.py",
+          "artifact_hash": "sha256:85d94a5408051073ad327a806ed07be073ab890aa231bcdc1e4347fb75ab9989",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SHORT_TUPLES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_short_tuples.py",
+            "combinatorics/replay/check_theta_consecutive.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-FIXED-ORDER-OBSTRUCTION",
+          "title": "Boundedly many nontrivial signs cannot force every word",
+          "scope": "For each d>=2 there is an artificial labelling of the actual primes in one eligible class with the finite-complexity product law, absolute single-letter discrepancy omega bounds and vanishing normalized signed sums at all fixed orders with at most d active signs. It omits the all-zero consecutive list of length 2d+1.",
+          "proof_type": "written",
+          "verification_note": "Independent parity-constrained groups with concentration over all bounded intercepts and a countable grid. This is a limitation of these statistical inputs. The artificial labels are not asserted to come from a field or modular form.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "locator": "Theorem (A fixed-order obstruction)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_consecutive.py",
+              "sha256": "70b4a4c1d2ecfc2e5c736c0627aceccf0197862f03c6ba354d4b1180d19252bb"
+            },
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_cycle_covers.py",
           "artifact_hash": "sha256:1aa257c8bb6514f55f142bd55366bf7d437c8dfe595dc186aba8969296e63d86",
           "independent_replay": false,
@@ -167447,7 +167651,8 @@
         "A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.",
         "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.",
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
-        "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension."
+        "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
+        "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels."
       ]
     },
     {
@@ -490360,7 +490565,47 @@
             "locator": "Fixed multipliers and the open question"
           }
         ],
-        "next_action": "Obtain the subsequential lower bound in (3) for general prescribed words, or another mechanism forcing ordered blocks without changing the multipliers."
+        "next_action": "Investigate either the one-span signed tests for each length or the sharper small-span lower bounds. Both routes require joint prime information."
+      },
+      {
+        "id": "GAP-COMB-THETA-SHARP-TUPLES",
+        "title": "Sharp short-tuple lower bound for prescribed theta words",
+        "scope": "For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SHORT_TUPLES.md",
+            "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+            "locator": "What the sharper estimate would cost"
+          }
+        ],
+        "next_action": "Address the linear small-gap lower bound already required for one pair, together with the marked-prime restrictions."
+      },
+      {
+        "id": "GAP-COMB-THETA-SIGNED-TESTS",
+        "title": "Cancellation of the finite families of short signed sums",
+        "scope": "For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SHORT_TUPLES.md",
+            "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+            "locator": "Theorem (Finite signed tests at one span)."
+          }
+        ],
+        "next_action": "Bound signed correlations of the fixed S4 traces with auxiliary unmarked primes at the one stated logarithmic span."
       },
       {
         "id": "GAP-COMB-CODE-LINEAR-CUBE",
@@ -777649,6 +777894,94 @@
         }
       },
       {
+        "id": "RULE-COMB-THETA-ORDINARY-GAP-COST",
+        "premises": [
+          "COMB-THETA-SHORT-TUPLE-CRITERION"
+        ],
+        "conclusion": "COMB-THETA-ORDINARY-GAP-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "locator": "Proposition (Consequence for ordinary prime gaps)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-FINITE-SIGNED-CRITERION",
+        "premises": [
+          "COMB-THETA-FACTORIAL-MOMENTS",
+          "COMB-THETA-PARITY-FIELDS",
+          "COMB-THETA-WORD-CLASSES"
+        ],
+        "conclusion": "COMB-THETA-FINITE-SIGNED-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "locator": "Theorem (Finite signed tests at one span)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-FACTORIAL-MOMENTS",
+        "premises": [
+          "COMB-THETA-SHORT-TUPLE-CRITERION"
+        ],
+        "conclusion": "COMB-THETA-FACTORIAL-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "locator": "Lemma (Ordered factorial moments)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-FIXED-ORDER-OBSTRUCTION",
+        "premises": [
+          "COMB-THETA-PRIME-PATTERNS"
+        ],
+        "conclusion": "COMB-THETA-FIXED-ORDER-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "locator": "Theorem (A fixed-order obstruction)."
+        }
+      },
+      {
+        "id": "RULE-GAP-COMB-THETA-SHARP-TUPLES-TO-CONSECUTIVE",
+        "premises": [
+          "GAP-COMB-THETA-SHARP-TUPLES",
+          "COMB-THETA-SHORT-TUPLE-CRITERION"
+        ],
+        "conclusion": "GAP-COMB-THETA-CONSECUTIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "locator": "What the sharper estimate would cost"
+        }
+      },
+      {
+        "id": "RULE-GAP-COMB-THETA-SIGNED-TESTS-TO-CONSECUTIVE",
+        "premises": [
+          "GAP-COMB-THETA-SIGNED-TESTS",
+          "COMB-THETA-FINITE-SIGNED-CRITERION"
+        ],
+        "conclusion": "GAP-COMB-THETA-CONSECUTIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "locator": "Theorem (Finite signed tests at one span)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -863632,6 +863965,14 @@
               "nodes": [
                 "GAP-HL2-PRIME-COUNTING-SUBADDITIVITY"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "locator": "Theorems 3.1 and 3.5, consecutive clause versus the Chebotarev specialization",
+              "role": "context",
+              "nodes": [
+                "GAP-COMB-THETA-CONSECUTIVE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -922609,6 +922950,77 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-GPY-SMALL-GAPS",
+          "title": "Positive Proportion of Small Gaps Between Consecutive Primes",
+          "citation": "D. A. Goldston, J. Pintz and C. Y. Yıldırım, arXiv:1103.3986 (2011).",
+          "urls": [
+            "https://arxiv.org/pdf/1103.3986#page=1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "locator": "Theorems 1 and 2 and (1.3)–(1.6)",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-ORDINARY-GAP-COST",
+                "GAP-COMB-THETA-SHARP-TUPLES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Compared the fixed-fraction lower bound and linear upper bound against the required uniform lower bound."
+        },
+        {
+          "id": "REF-COMB-MASTROSTEFANO-SHORT",
+          "title": "Positive proportion of short intervals containing a prescribed number of primes",
+          "citation": "Daniele Mastrostefano, arXiv:1812.11784 (2018).",
+          "urls": [
+            "https://arxiv.org/pdf/1812.11784#page=2"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "locator": "Theorem 1.4 and Section 5.4",
+              "role": "context",
+              "nodes": [
+                "GAP-COMB-THETA-SHARP-TUPLES",
+                "GAP-COMB-THETA-CONSECUTIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the single Chebotarev class, interval count and exponent in the primary statement and argument."
+        },
+        {
+          "id": "REF-COMB-GALLAGHER-INTERVALS",
+          "title": "On the distribution of primes in short intervals",
+          "citation": "P. X. Gallagher, Mathematika 23 (1976), 4–9.",
+          "urls": [
+            "https://doi.org/10.1112/S0025579300016442"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/THETA_SHORT_TUPLES.md",
+              "locator": "Equations (3) and (4), sections 1 and 2",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-FACTORIAL-MOMENTS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the singular-series average and sieve treatment of fixed factorial moments. The required progression bound is proved directly."
         }
       ],
       "internal_citations": [
@@ -1260785,6 +1261197,86 @@
           ],
           "gaps": [],
           "explanation": "Two prime enumerations, cubic graph readings through 20 billion, all consecutive blocks of length eight and twelve direct theta coefficients.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_SHORT_TUPLES.md",
+          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "role": "proof",
+          "claims": [
+            "COMB-THETA-ORDINARY-GAP-COST",
+            "COMB-THETA-FINITE-SIGNED-CRITERION",
+            "COMB-THETA-FACTORIAL-MOMENTS",
+            "COMB-THETA-FIXED-ORDER-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "COMB-THETA-SHORT-TUPLE-CRITERION",
+            "COMB-THETA-FACTORIAL-MOMENTS",
+            "COMB-THETA-PARITY-FIELDS",
+            "COMB-THETA-WORD-CLASSES",
+            "COMB-THETA-PRIME-PATTERNS"
+          ],
+          "gaps": [
+            "GAP-COMB-THETA-CONSECUTIVE",
+            "GAP-COMB-THETA-SHARP-TUPLES",
+            "GAP-COMB-THETA-SIGNED-TESTS"
+          ],
+          "explanation": "The cost of the sharp pair bound, the finite signed criterion, a sieve estimate and the fixed-order obstruction for artificial labels.",
+          "statements": [
+            {
+              "locator": "Proposition (Consequence for ordinary prime gaps).",
+              "kind": "proposition",
+              "line": 32,
+              "title": "Proposition (Consequence for ordinary prime gaps).",
+              "nodes": [
+                "COMB-THETA-ORDINARY-GAP-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Finite signed tests at one span).",
+              "kind": "theorem",
+              "line": 81,
+              "title": "Theorem (Finite signed tests at one span).",
+              "nodes": [
+                "COMB-THETA-FINITE-SIGNED-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Ordered factorial moments).",
+              "kind": "lemma",
+              "line": 105,
+              "title": "Lemma (Ordered factorial moments).",
+              "nodes": [
+                "COMB-THETA-FACTORIAL-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A fixed-order obstruction).",
+              "kind": "theorem",
+              "line": 256,
+              "title": "Theorem (A fixed-order obstruction).",
+              "nodes": [
+                "COMB-THETA-FIXED-ORDER-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_theta_short_tuples.py",
+          "sha256": "85d94a5408051073ad327a806ed07be073ab890aa231bcdc1e4347fb75ab9989",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-FINITE-SIGNED-CRITERION",
+            "COMB-THETA-FIXED-ORDER-OBSTRUCTION",
+            "COMB-THETA-RECURRENT-BLOCKS"
+          ],
+          "gaps": [],
+          "explanation": "Checks the rational approximation coefficients, small parity blocks and the actual two-prime Walsh table in the dyadic window.",
           "statements": []
         },
         {
