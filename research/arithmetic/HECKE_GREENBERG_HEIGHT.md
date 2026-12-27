@@ -1,7 +1,7 @@
 # Greenberg's test by height at two
 
 The [ordinary layer theorem](HECKE_RADO_FAMILY.md#an-algebraic-test-for-greenbergs-conjecture)
-asks for \(1+\dim B_n<2^n\). At the quadratic layer this selects a
+asks for \(d_n=1+\dim B_n<2^n\). At the quadratic layer this selects a
 particular kind of **odd** two-Selmer rank. On a different family of
 positive density the cyclic quartic test is exactly the vanishing of a
 subgroup of a two-Selmer group **over the rationals**. Its mean order
@@ -347,7 +347,7 @@ and positive density of the scaled family. The forward lower bound
 is \(2\Pr_X(s\ge2)+o(1)\). The sufficient rank condition follows
 from the one-dimensional projection of \(K'\). In particular if
 \(p_X\to0\) on a subsequence, \(s=1\) on a proportion tending to one
-there, and the twisted classical ranks one and two would each have
+there, and the twisted two-Selmer ranks one and two would each have
 limiting frequency \(1/2\). Indeed their mean group order tends to
 three by the same bundle theorem, and the bounded second moment
 removes the exceptional set from this first moment. These moment
@@ -412,6 +412,67 @@ are equal to \(256\Delta\), forcing \(q=\pm1\), and there are at
 most two short pairs. This proves the field count without replacing
 the curve measure by a uniform measure on all cubic fields.
 
+## Direct checks and a separation
+
+**Proposition (Strict vanishing with opposite quartic outcomes).**
+For all three rows \(U_m=0\) at every layer. The two split rows
+satisfy (1) and have \(C=0\), with opposite results in (4).
+The last row shows that even simultaneous strict vanishing does
+not force the classical quartic bound. Its eventual invariants
+are not determined here.
+
+| Conductor | Model | \(s\) | \(\dim B_0\) | \(\dim B_1\) | \(\dim B_2\) |
+|---:|:---|---:|---:|---:|---:|
+|61|[1,0,0,−2,1]| — |0|0|0|
+|27143|[1,0,0,1,8]|0|0|1|1|
+|250599|[1,0,0,1,−24]|1|1|3|5|
+
+Run the [checker](hecke-slice-profiles/replay/check_greenberg_height.gp)
+with PARI/GP 2.15.4 from the repository root.
+
+~~~sh
+gp -fq -s 512M research/arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp </dev/null
+~~~
+
+Require empty stderr, all three rows and the final line
+“three layer comparisons passed”. A wrong projected rank at 27143
+and a repeated squareclass were rejected in internal negative controls.
+
+**Proof.** The checker verifies the conductors, discriminants, ordinarity
+and irreducibility. Put \(n=2^m\) and let \(D\) be the dyadic primes
+of \(LF_m\). In the cubic it certifies the class group and odd order
+after inverting two. At every tested level it exhibits \(2n+\#D\)
+independent squareclasses with even valuations outside two. It checks
+the valuations by ideal factorization and independence by the rank of
+local nonsquare tests at odd primes through 2000, stopping on full rank.
+The base-field summand has dimension \(n+1\) by the unit theorem and
+odd narrow class number. For each witness \(z\) project off this
+summand by multiplying by the relative norm. The formal coordinate
+is the product of the other local norms. As in the
+[quartic computation](HECKE_RADO_FAMILY.md#six-tests-including-a-failure-of-base-vanishing),
+the Hilbert matrix on the local tests has full rank \(n+2\), so the
+matrix \(H\) of pairings with that product measures its image rank.
+
+At \(m=0\) these witnesses exhaust the space by the certified inverted
+class number. In the split rows the extra row \(P\) pairs one projected
+nonformal coordinate with \(2\). On the kernel of \(H\) the nonformal
+coordinates coincide and are \(c\). Adding \(P\) therefore imposes
+\(S\), and further pairing with \(-1\) imposes \(C\), since within
+\(\langle-1,2\rangle\) the kernel is \(\langle2\rangle\).
+The resulting rank is three in both cases, proving \(C=0\).
+The descent argument for \(C\) gives \(U_m=0\) for every \(m\).
+At 61 this follows from \(B_1=0\) and stabilization.
+
+Consequently \(\dim A_m=\dim Z_m=n+\#D-1\) by the Lagrangian
+calculation and local squareclasses. The witnesses already give
+at least \((2n+\#D)-(n+1)\) independent classes after projection.
+This proves exhaustion also at the positive layers without assuming
+correctness of a computed class group there. Each output triple is
+the witness count, the rank of \(H\), and their difference less
+\(n+1\), giving the table. The calculation uses (2) and strict
+descent but does not use (3) or (4) to infer the two split dimensions.
+These are checks of specific models, with no frequency inference.
+
 ## Scope of the comparison
 
 [Paterson, Theorems 1.2 and 2.4](https://arxiv.org/pdf/2401.08828)
@@ -423,8 +484,8 @@ require reducible two-torsion for the stated isogeny conclusion.
 [Bhargava–Shankar–Swaminathan, Theorems 1 and 3](https://hexagonmath.org/pdf/2612.08564v1)
 address second moments of ordinary class-group two-torsion in
 families of monogenized pairs of fixed index. Here (7) also imposes
-splitting and ranges over the tower. Even (7) alone does not give
-the vanishing of \(S\) in the argument above.
+splitting and ranges over the tower. The model at 250599 satisfies
+(7) with nonzero \(S\).
 
 The [height question for the classical group](HECKE_RADO_FAMILY.md#six-tests-including-a-failure-of-base-vanishing)
 remains open here. On (1) the missing statistic can be sought

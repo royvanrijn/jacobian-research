@@ -3138,6 +3138,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A rational Selmer kernel detects the cyclic quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | A height average for the ordinary quartic condition and an exact frequency reduction | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Positive density of fine Selmer μ-vanishing and strict localization in every layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| Strict vanishing at every layer with opposite outcomes of the quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Six irreducible twist families with classical μ equal to zero | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Ordinary comparisons at six levels and five central-value graphs | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |

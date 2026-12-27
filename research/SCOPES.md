@@ -112541,6 +112541,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the smaller subgroup C and the exact strict localization sequence. The field count uses an embedding determinant on the large-discriminant portion. The classical height problem is separate.
 
+### ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES
+
+[Strict vanishing at every layer with opposite outcomes of the quartic test](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** At conductors 61, 27143 and 250599 the indicated models have U_m=0 for every m. Dimensions of (B_0,B_1,B_2) are (0,0,0), (0,1,1), (1,3,5). On the two split rows C=0 in both cases and dim S is zero and one respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 replay. Wrong image rank and duplicate witness rejected. Exhaustion upstairs follows from strict localization, with no degree-twelve class-group certification required. No claim about eventual classical invariants at 250599.
+
 ### ARITH-HECKE-GREENBERG-TWO-SIX
 
 [Six irreducible twist families with classical μ equal to zero](arithmetic/HECKE_RADO_FAMILY.md)

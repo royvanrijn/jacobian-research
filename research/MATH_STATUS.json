@@ -162870,7 +162870,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
               "locator": "Theorem (Odd parity at the first layer)."
             }
           ]
@@ -162894,7 +162894,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
               "locator": "Theorem (The quartic test over the rationals)."
             }
           ]
@@ -162918,7 +162918,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
               "locator": "Theorem (A quartic average and an exact density reduction)."
             }
           ]
@@ -162942,8 +162942,34 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
               "locator": "Theorem (Positive density for strict localization)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES",
+          "title": "Strict vanishing at every layer with opposite outcomes of the quartic test",
+          "state": "proved",
+          "scope": "At conductors 61, 27143 and 250599 the indicated models have U_m=0 for every m. Dimensions of (B_0,B_1,B_2) are (0,0,0), (0,1,1), (1,3,5). On the two split rows C=0 in both cases and dim S is zero and one respectively.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp",
+          "artifact_hash": "sha256:be7432bbee5e23c72fb802140ac5ebf15e364748eb5ec5f7ee54223cf2537bcb",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 replay. Wrong image rank and duplicate witness rejected. Exhaustion upstairs follows from strict localization, with no degree-twelve class-group certification required. No claim about eventual classical invariants at 250599.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+              "locator": "Proposition (Strict vanishing with opposite quartic outcomes)."
             }
           ]
         },
@@ -512263,7 +512289,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-            "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+            "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
             "locator": "Local masses, bundle conditions and the two selected dyadic subgroups"
           }
         ],
@@ -512281,11 +512307,29 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-            "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+            "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
             "locator": "The remaining distribution problem, Cauchy–Schwarz on the scaled family"
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CERT-HECKE-GREENBERG-HEIGHT",
+        "title": "Independent squareclass witnesses at three real cyclotomic levels",
+        "scope": "For the models at 61, 27143 and 250599 the cubic class number after inverting two is odd. At levels 0 through 2 the checker certifies independent odd-unramified squareclasses and formal image ranks (2,3,5), (3,3,5), (2,1,1) respectively. Adding both dyadic rows in the split cubics gives rank three.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp",
+            "sha256": "be7432bbee5e23c72fb802140ac5ebf15e364748eb5ec5f7ee54223cf2537bcb",
+            "locator": "test, layer and checkclasses with all three inputs. Positive-layer bnf data are only witness generators."
+          }
+        ],
+        "evidence_type": "exact_certificate"
       },
       {
         "id": "CERT-HECKE-GREENBERG-TWO-QUARTIC",
@@ -512397,7 +512441,7 @@
           },
           {
             "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-            "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+            "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
             "locator": "What the height average decides, (6) and Scope of the comparison"
           }
         ],
@@ -797116,7 +797160,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
           "locator": "Theorem (Odd parity at the first layer)."
         }
       },
@@ -797135,7 +797179,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
           "locator": "Theorem (The quartic test over the rationals)."
         }
       },
@@ -797152,7 +797196,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
           "locator": "Theorem (A quartic average and an exact density reduction)."
         }
       },
@@ -797169,8 +797213,25 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
           "locator": "Theorem (Positive density for strict localization)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-HEIGHT-EXAMPLES",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+          "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+          "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+          "CERT-HECKE-GREENBERG-HEIGHT"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "locator": "Proposition (Strict vanishing with opposite quartic outcomes)."
         }
       },
       {
@@ -962345,13 +962406,14 @@
         },
         {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-GREENBERG-FIRST-LAYER",
             "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
             "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
-            "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+            "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+            "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES"
           ],
           "dependencies": [
             "ARITH-HECKE-GREENBERG-TWO",
@@ -962365,7 +962427,9 @@
             "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
             "EXT-HECKE-GREENBERG-SELMER-MOMENT",
             "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
-            "EXT-HECKE-BT-RESIDUAL"
+            "EXT-HECKE-BT-RESIDUAL",
+            "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+            "CERT-HECKE-GREENBERG-HEIGHT"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
@@ -962409,6 +962473,16 @@
               "title": "Theorem (Positive density for strict localization).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Strict vanishing with opposite quartic outcomes).",
+              "kind": "proposition",
+              "line": 416,
+              "title": "Proposition (Strict vanishing with opposite quartic outcomes).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES"
               ],
               "mapping_kind": "exact-statement"
             }
