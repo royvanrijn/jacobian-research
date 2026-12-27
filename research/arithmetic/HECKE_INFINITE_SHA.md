@@ -329,8 +329,8 @@ to the infinite \((M[2])^G\) by (5). \(\square\)
 There are two different input questions. For a given tower, the
 following gives the integral module, including the extension data in
 its action. It uses finite arithmetic of the chosen radicands.
-Determining the same matrices from just the binary graph over \(K\)
-and the marked vertex groups remains a stronger question.
+The [four-face test](HECKE_SHA_CUBE_RESTRICTIONS.md) shows why the
+binary graph and marked vertex groups alone cannot suffice.
 
 **Theorem (Prefix modules and simultaneous maps).**
 With the coordinate characters fixed, a complete isomorphism
@@ -552,9 +552,9 @@ Here split block primes can have local degree four, and the new
 invariant halves give both (3) and the dimension argument for (4).
 
 The representation uses the actual finite Galois and local data.
-Whether the graph and marked vertex groups alone determine every
-higher restriction as in the
-[biquadratic presentation](HECKE_INTEGRAL_SELMER_TOWER.md#restriction-maps-on-every-biquadratic-diagram)
-is left open. The comparison (1) gives no size claim at odd primes.
+The [cube construction](HECKE_SHA_CUBE_RESTRICTIONS.md) gives
+continuum many actions even with the graph, all finite abelian
+groups and the simultaneous diagrams through degree four fixed.
+The comparison (1) gives no size claim at odd primes.
 The presentation does not classify the Cassels–Tate pairings. These are internal written
 proofs, without an independent review or a priority claim.

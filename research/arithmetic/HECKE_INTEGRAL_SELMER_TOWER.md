@@ -660,9 +660,11 @@ the chosen cuts, also on translates. The presentation through degree
 four addresses simultaneous maps beyond a single chain. The
 [infinite-field theorem](HECKE_INFINITE_SHA.md) gives exact descent
 and simultaneous restrictions and traces in every dimension using
-the finite Galois and local data of the realised tower. Whether the
-graph and marked vertices alone suffice in higher dimensions, and
-the determination of all pairings, remain separate questions.
+the finite Galois and local data of the realised tower. The
+[four-face test](HECKE_SHA_CUBE_RESTRICTIONS.md) shows the graph
+and marked vertices do not determine simultaneous restrictions
+into a cube, even with zero vertex groups. The determination of all
+pairings remains separate.
 When \(a+b-c-d>\max(0,a-d-u)\), the lower bound \(m(u)\)
 in (5) uses the specified cut and types. Sharpness outside those
 conditions is not asserted. These are internal
