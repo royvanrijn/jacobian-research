@@ -746,6 +746,18 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Clipped width flow CWF1–CWF5](THREE_CELL_CLIPPED_WIDTH_FLOW.md)
+requires width control only on the fixed disk \(x=|X|/\sqrt2\le5\)
+for **every** \(.93\le r<1\). With \(h=\sqrt{1-r^2}\), it suffices
+that the Euclidean width deviation be at most
+\(\min(.00625,.028h)\) there, or \(\min(.00625,.026h)\) outside
+an exceptional set of length \(.00005h^2\) in the disk.
+The exterior and angular fragmentation are arbitrary. At .98 this
+allows .00557, or .00517 with exceptional length \(1.98\cdot10^{-6}\).
+The radial Gaussian drift pays for the excess beyond the disk.
+Equation (10) retains the angular gain on pairs meeting larger
+interior exceptions. Proving the required sign there remains open.
+
 [Relative width flow RWF1–RWF5](THREE_CELL_RELATIVE_WIDTH_FLOW.md)
 gives strict comparison up to simplex symmetries for every
 \(.93\le r<1\) if the Euclidean width deviation is at most
