@@ -3264,8 +3264,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The Watkins Selmer bound for multiplicative two with arbitrary odd valuations | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
 | An integral framed sign condition at multiplicative two | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
 | An augmented parameter quotient at even squarefree conductor | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
+| An explicit finite cover of bounded-degree K3 jumps by Noether–Lefschetz divisors | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
+| Polynomial bound for the least Hassett discriminant of a special cubic fourfold | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
+| Counting bounded-degree Picard jumps on curves in K3 moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
+| Counting bounded-degree special points on curves in cubic fourfold moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 
-**Computed obligations:** 268 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 269 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3498,6 +3502,7 @@ Scope limits:
 - One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
+- At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
 
 Tracked obligations (computed states):
 
@@ -3694,5 +3699,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
+- **verification / open:** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](UNIFORM_NOETHER_LEFSCHETZ.md) — VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

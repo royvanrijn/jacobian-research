@@ -166648,6 +166648,191 @@
               "locator": "Proposition (A parameter quotient retaining the odd marks)."
             }
           ]
+        },
+        {
+          "id": "ARITH-K3-NOETHER-LEFSCHETZ-LIST",
+          "title": "An explicit finite cover of bounded-degree K3 jumps by Noether–Lefschetz divisors",
+          "state": "proved",
+          "scope": "All geometric Picard ranks >1 in primitive square H occur at degree ≤D only on the list (3), with Δ≤R_K=max(B(E),361H). Use E=3^484 D for coarse points or D for supplied models. Rank 1+j permits the smaller cutoff (1).",
+          "canonical_source": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+              "locator": "Theorem (K3 divisors)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "least saturated K3 label discriminant",
+              "domain": "primitive square H, geometric Picard rank >1, bounded-degree arithmetic points",
+              "parameters": {
+                "D": "absolute degree bound ≥1",
+                "H": "fixed even primitive square",
+                "E": "3^484 D for coarse points, D for supplied models",
+                "B": "K3 geometric discriminant bound"
+              },
+              "sense": "upper",
+              "expression": "max(B(E),361H)",
+              "units": "integer"
+            },
+            {
+              "quantity": "number of K3 divisors in the covering list",
+              "domain": "primitive square H and bounded-degree arithmetic jumps",
+              "parameters": {
+                "D": "absolute degree bound ≥1",
+                "H": "fixed even primitive square",
+                "E": "3^484 D for coarse points, D for supplied models",
+                "B": "K3 geometric discriminant bound"
+              },
+              "sense": "upper",
+              "expression": "(H/2+1) ceil(max(B(E),361H)/(2H))",
+              "units": "divisors"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CUBIC-HASSETT-DISCRIMINANT",
+          "title": "Polynomial bound for the least Hassett discriminant of a special cubic fourfold",
+          "state": "proved",
+          "scope": "Every smooth special cubic of absolute degree ≤D has geometric Hodge lattice determinant and least label at most Z(E)=P₀(E)/2 for K3^[2]. Use E=D for an equation and 3^35 D for coarse points. Larger labels meet this set only on intersections with smaller divisors. No rationality consequence.",
+          "canonical_source": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+              "locator": "Theorem (Least Hassett discriminant)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "least Hassett discriminant",
+              "domain": "smooth special cubic fourfolds of bounded arithmetic degree",
+              "parameters": {
+                "D": "absolute degree bound ≥1",
+                "E": "D for supplied equations, 3^35 D for coarse points",
+                "Z": "K3^[2] trace bound P₀/2"
+              },
+              "sense": "upper",
+              "expression": "Z(E)",
+              "units": "integer"
+            },
+            {
+              "quantity": "absolute determinant of the integral middle Hodge lattice",
+              "domain": "smooth special cubic fourfolds of bounded arithmetic degree",
+              "parameters": {
+                "D": "absolute degree bound ≥1",
+                "E": "D for supplied equations, 3^35 D for coarse points",
+                "Z": "K3^[2] trace bound P₀/2"
+              },
+              "sense": "upper",
+              "expression": "Z(E)",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-ARITHMETIC-JUMP-COUNT",
+          "title": "Counting bounded-degree Picard jumps on curves in K3 moduli",
+          "state": "proved",
+          "scope": "On any geometrically integral curve of generic Picard rank one in primitive square H, (7) bounds all jumps of absolute point degree ≤D by O_H(deg(C) D^(21a/2)) in a fixed period embedding, a=ack(6,2^27+9). For rank exactly 1+j divide the exponent by j.",
+          "canonical_source": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+              "locator": "Theorem (Arithmetic jump count)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of bounded-degree geometric Picard jumps",
+              "domain": "geometrically integral generic-rank-one curves in primitive K3 moduli",
+              "parameters": {
+                "D": "absolute degree bound ≥1",
+                "H": "fixed even primitive square",
+                "E": "3^484 D for coarse points, D for supplied models",
+                "B": "K3 geometric discriminant bound",
+                "w": "fixed very ample automorphic weight",
+                "V": "degree of the compactified quotient",
+                "C": "degree taken on the closure in this embedding"
+              },
+              "sense": "upper",
+              "expression": "2 exp(2π) V/w deg(C) (1+sqrt(H) (max(B(E),361H)/(2H))^(21/2))",
+              "units": "geometric points"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT",
+          "title": "Counting bounded-degree special points on curves in cubic fourfold moduli",
+          "state": "proved",
+          "scope": "On any geometrically integral generically nonspecial curve of smooth cubics, (7) bounds all special points of absolute degree ≤D by O(deg(C) D^(11c_g)) in a fixed period embedding, c_g=ack(6,2^186+9). For Hodge rank exactly 1+j divide the exponent by j.",
+          "canonical_source": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+              "locator": "Theorem (Arithmetic jump count)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of bounded-degree special cubic fourfold points",
+              "domain": "geometrically integral generically nonspecial curves in smooth cubic moduli",
+              "parameters": {
+                "D": "absolute degree bound ≥1",
+                "E": "D for supplied equations, 3^35 D for coarse points",
+                "Z": "K3^[2] trace bound P₀/2",
+                "w": "fixed very ample automorphic weight",
+                "V": "degree of the compactified quotient",
+                "C": "degree taken on the closure in this embedding"
+              },
+              "sense": "upper",
+              "expression": "2 exp(2π) V/w deg(C) (1+sqrt(3) (Z(E)/6)^11)",
+              "units": "geometric points"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -167808,6 +167993,12 @@
           "kind": "verification",
           "question": "Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.",
           "source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ",
+          "kind": "verification",
+          "question": "Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.",
+          "source": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md"
         }
       ],
       "scope_notes": [
@@ -168038,7 +168229,8 @@
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
         "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
-        "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs."
+        "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
+        "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -168410,7 +168602,8 @@
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
         "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
-        "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+        "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE",
+        "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -518809,6 +519002,183 @@
           }
         ],
         "next_action": "Check the integral relation count, old roots, dyadic sign chart and the five divided rows in the scalar case."
+      },
+      {
+        "id": "EXT-NL-K3-MODULI",
+        "title": "Polarized K3 moduli and primitive Heegner labels",
+        "scope": "In characteristic zero the stack of primitively polarized K3 surfaces of even square H is separated Deligne–Mumford with the rank-22 cohomology local system. Its complex coarse space is open in the stable orthogonal quotient. Primitive dual norm and residue give a single hyperplane orbit since the primitive lattice contains two hyperbolic planes. Madapusi Pera §§2.1–2.3 and 2.10, Bruinier–Möller (13)–(14), Lemma 4.3, Maulik–Pandharipande Lemma 3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Theorem (K3 divisors)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-NL-BEAUVILLE-DONAGI",
+        "title": "Integral incidence map for cubic fourfolds",
+        "scope": "For a smooth complex cubic fourfold the variety of lines is of K3^[2] type. Incidence identifies integral middle cohomology after twist with H² of the variety of lines, maps h² to the Plücker class of square 6 and reverses the primitive form. Beauville–Donagi Propositions 1, 2, 4 and 6, Hassett §2.1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Theorem (Least Hassett discriminant)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-NL-HASSETT",
+        "title": "Labellings and periods of smooth cubic fourfolds",
+        "scope": "Hassett Theorems 1.0.1, 2.2.1, 3.1.2 and 3.2.3, Propositions 2.1.2 and 2.2.2. The smooth moduli space embeds as an open of the orthogonal quotient. Saturated positive rank-two Hodge planes through h² of determinant d give irreducible divisors for d>6 congruent to 0 or 2 modulo 6, with no other smooth labels.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Theorem (Least Hassett discriminant)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-NL-BAILY-BOREL",
+        "title": "Baily–Borel degree on orthogonal period spaces",
+        "scope": "For the type IV arithmetic quotients in dimensions 19 and 20, the normal projective compactification has boundary of dimension at most one. A positive power of the weight-one bundle is very ample. Looijenga §2, Theorem 2.4 and description before Definition 2.2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Proposition (Total Heegner degree)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-NL-HEEGNER-MODULARITY",
+        "title": "Metaplectic modularity of Heegner classes",
+        "scope": "For the even lattices of signature (2,n) with n=19,20 used here, at neat finite-index level inside the discriminant kernel the full vector sum has weight 1+n/2 for the dual Weil representation, with constant term minus the weight class at residue zero. Maulik–Pandharipande §§4.2–4.3 and Bruinier–Möller (16) with opposite lattice sign.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Proposition (Total Heegner degree)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-NL-PROJECTED-MINIMUM",
+        "title": "A small saturated plane through a primitive vector",
+        "scope": "Integral lattice P of rank j+1 with primitive u of square H>0 and definite complement, j≥1. A shortest vector of the projected quotient gives a saturated plane of absolute determinant ≤floor(j H^(1−1/j) T^(1/j)) if abs(det P)≤T.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Lemma (Projected minimum)."
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "least absolute determinant of a saturated plane containing u",
+            "domain": "integral P with primitive u of positive square and definite orthogonal complement",
+            "parameters": {
+              "H": "square of u",
+              "j": "rank P minus one, positive",
+              "T": "upper bound on absolute discriminant"
+            },
+            "sense": "upper",
+            "expression": "floor(j H^(1−1/j) T^(1/j))",
+            "units": "integer"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-NL-TOTAL-HEEGNER-DEGREE",
+        "title": "Total degree of Heegner supports through a Fourier cutoff",
+        "scope": "On the full K3 or cubic period quotient, the reduced union through index L>0 has degree bounded by (5) in a fixed Baily–Borel embedding. Includes imprimitive classes and branch divisors.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Proposition (Total Heegner degree)."
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "total degree of reduced Heegner supports",
+            "domain": "K3 or cubic period quotient embedded by weight w",
+            "parameters": {
+              "H": "discriminant group order",
+              "n": "period dimension 19 or 20",
+              "L": "positive Fourier cutoff",
+              "V": "degree of compactification",
+              "w": "very ample weight"
+            },
+            "sense": "upper",
+            "expression": "2 exp(2π) V/w (1+sqrt(H) L^(1+n/2))",
+            "units": "projective degree"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ",
+        "title": "Review arithmetic Noether–Lefschetz and Hassett bounds",
+        "scope": "Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+            "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+            "locator": "Comparison and review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the descent and lattice argument in (1)–(4), then verify the weight-one constant at neat level, the zero row of S and the pushforward in (5)–(7)."
       }
     ],
     "implications": [
@@ -806096,6 +806466,85 @@
           "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
           "locator": "Statement"
         }
+      },
+      {
+        "id": "RULE-ARITH-NL-TOTAL-HEEGNER-DEGREE",
+        "premises": [
+          "EXT-NL-HEEGNER-MODULARITY",
+          "EXT-NL-BAILY-BOREL"
+        ],
+        "conclusion": "ARITH-NL-TOTAL-HEEGNER-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+          "locator": "Proposition (Total Heegner degree)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-NOETHER-LEFSCHETZ-LIST",
+        "premises": [
+          "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "ARITH-NL-PROJECTED-MINIMUM",
+          "EXT-NL-K3-MODULI",
+          "EXT-K3-GLOBAL-TORELLI"
+        ],
+        "conclusion": "ARITH-K3-NOETHER-LEFSCHETZ-LIST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+          "locator": "Theorem (K3 divisors)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CUBIC-HASSETT-DISCRIMINANT",
+        "premises": [
+          "ARITH-HK-TRACE-PROJECTION",
+          "ARITH-NL-PROJECTED-MINIMUM",
+          "EXT-NL-BEAUVILLE-DONAGI",
+          "EXT-NL-HASSETT"
+        ],
+        "conclusion": "ARITH-CUBIC-HASSETT-DISCRIMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+          "locator": "Theorem (Least Hassett discriminant)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ARITHMETIC-JUMP-COUNT",
+        "premises": [
+          "ARITH-K3-NOETHER-LEFSCHETZ-LIST",
+          "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+        ],
+        "conclusion": "ARITH-K3-ARITHMETIC-JUMP-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+          "locator": "Theorem (Arithmetic jump count)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CUBIC-ARITHMETIC-JUMP-COUNT",
+        "premises": [
+          "ARITH-CUBIC-HASSETT-DISCRIMINANT",
+          "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+        ],
+        "conclusion": "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+          "locator": "Theorem (Arithmetic jump count)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -879289,6 +879738,14 @@
                 "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE",
                 "CM-RM-W13-W17-COFINITE-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Comparison and review scope, Theorem 1.1 on bounded-degree specializations",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-ARITHMETIC-JUMP-COUNT"
+              ]
             }
           ]
         },
@@ -936622,6 +937079,15 @@
                 "ARITH-K3-FREY-MAZUR-SHARPNESS",
                 "ARITH-K3-SHORT-HODGE-MAP"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "K3 divisors, stack and framing conventions in §§2.1–2.3 and 2.10",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-K3-MODULI",
+                "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -937015,6 +937481,15 @@
                 "EXT-K3-GLOBAL-TORELLI",
                 "ARITH-K3-FREY-MAZUR-SHARPNESS",
                 "ARITH-K3-HODGE-PARTNERS"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "K3 divisors, faithfulness via Chapter 7, Theorem 5.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GLOBAL-TORELLI",
+                "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
               ]
             }
           ],
@@ -938070,6 +938545,290 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the all-prime statement and the proof via Kummer units and the noncrystalline semistable extension of a Tate curve. Applied at p=2, with scalar extension and an unramified sign twist.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-MP",
+          "title": "Gromov–Witten theory and Noether–Lefschetz theory",
+          "citation": "D. Maulik and R. Pandharipande, arXiv:0705.1653v3, §§4.2–4.4.",
+          "urls": [
+            "https://arxiv.org/pdf/0705.1653#page=30",
+            "https://arxiv.org/pdf/0705.1653#page=29",
+            "https://arxiv.org/pdf/0705.1653#page=31"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "K3 divisors, §4.4, Lemma 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-K3-MODULI",
+                "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Total Heegner degree, pp. 27–30",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-HEEGNER-MODULARITY",
+                "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the dual Weil action, divisor series, McGraw qualification, projection in Lemma 3 and the family contraction in Corollary 3. Inspected PDF SHA-256 8164f7a57d6875f51579bb40598720e37ed5f35205e166d52911471803bfc981.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-BM",
+          "title": "Cones of Heegner divisors",
+          "citation": "J. H. Bruinier and M. Möller, arXiv:1705.05534v1, §§2 and 4.",
+          "urls": [
+            "https://arxiv.org/pdf/1705.05534",
+            "https://arxiv.org/pdf/1705.05534#page=10"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "K3 divisors, stable group and primitive support",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-K3-MODULI",
+                "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Total Heegner degree, finite index formulation (16)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-HEEGNER-MODULARITY",
+                "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked (13)–(14), (16), (20) and Lemma 4.3 for full and primitive divisors, finite-index groups, the zero coefficient and two hyperbolic planes. Inspected PDF SHA-256 17674849ab78d7463e1789402cc3f141bdd3b49bc6b65add84cac23e0e2f301e.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-BD",
+          "title": "La variété des droites d’une hypersurface cubique de dimension 4",
+          "citation": "A. Beauville and R. Donagi, C. R. Acad. Sci. Paris, Série I 301 (1985), 703–706.",
+          "urls": [
+            "https://math.univ-cotedazur.fr/u/beauvill/pubs/bd.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Least Hassett discriminant, integral incidence and deformation type",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-BEAUVILLE-DONAGI",
+                "ARITH-CUBIC-HASSETT-DISCRIMINANT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Propositions 1, 2, 4, 5 and 6, including the primitive comparison and discriminant-three argument in §3.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-HASSETT",
+          "title": "Special cubic fourfolds",
+          "citation": "B. Hassett, Compositio Math. 120 (2000), 1–23, Theorem 1.0.1 and §§2–4.",
+          "urls": [
+            "https://doi.org/10.1023/A:1001706324425"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Least Hassett discriminant, §§2–4 and Theorem 1.0.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-BEAUVILLE-DONAGI",
+                "EXT-NL-HASSETT",
+                "ARITH-CUBIC-HASSETT-DISCRIMINANT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the cohomology and period statements, classification of saturated labels and exclusions at 2 and 6, and the plane example. Inspected PDF SHA-256 2ef910d2a0aed112e0b20edde8bc36f1e12b0e059e1a73ed40d8e4bfe25016c8.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-ABL",
+          "title": "On the irrationality of moduli spaces of K3 surfaces",
+          "citation": "D. Agostini, I. Barros and K.-W. Lai, arXiv:2011.11025v3, §§2.3–3.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2011.11025#page=8",
+            "https://arxiv.org/pdf/2011.11025#page=7"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Least Hassett discriminant and Total Heegner degree, comparison with (3.1) and §2.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-CUBIC-HASSETT-DISCRIMINANT",
+                "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Corollary 2.5 and (3.1), including the even-dimensional restriction in §2.3. The degree argument extends using metaplectic modularity. Inspected PDF SHA-256 c4e1f329df4d42ea7e79b10fa67448124e04121e7942987c13b4211c12612970.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-LOOIJENGA",
+          "title": "Compactifications defined by arrangements II. Locally symmetric varieties of type IV",
+          "citation": "E. Looijenga, arXiv:math/0201218v2, §2, Theorem 2.4.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0201218"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Total Heegner degree, Baily–Borel boundary and weight bundle",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-BAILY-BOREL",
+                "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked isotropic boundary strata, automorphic bundle and the formulation for neat and general level. Inspected PDF SHA-256 f76cd722ca0891f6c6d11a0e0c4d9c7ccf6a6654d7f5b17d701f5793a39874f9.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-BORCHERDS",
+          "title": "The Gross–Kohnen–Zagier theorem in higher dimensions",
+          "citation": "R. E. Borcherds, arXiv:alg-geom/9710002v3, §4.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9710002"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Total Heegner degree, divisor convention and modularity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-NL-HEEGNER-MODULARITY",
+                "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the upstairs divisor definition, Theorem 4.1 and Theorem 4.5 with Galois span. The full modularity statement used here is as in Maulik–Pandharipande and Bruinier–Möller. Inspected PDF SHA-256 0a7a76a69aa2532534b72d97a1bb9fad89cab8167f1449dad0363510feb2fc5d.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-VALLONI",
+          "title": "Rational points in the Noether–Lefschetz locus of moduli spaces of K3 surfaces",
+          "citation": "D. Valloni, arXiv:2210.07375v2, Theorems 1.1 and 1.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2210.07375#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Comparison and review scope, covering and non-density results",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the universal-family open, lattice restrictions, subsets, rank ranges and Bombieri–Lang assumption. Inspected PDF SHA-256 79756c20c3a1ec0163a4e3d163173d6ae8af06bef3f1303696e2ed503d85431b.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-GOEL",
+          "title": "Effective unlikely intersections for K3 surfaces, hyperkähler manifolds, and cubic fourfolds",
+          "citation": "D. Goel, Hexagon 2612.01229v1, Theorem 1.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01229v1#page=4"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Comparison and review scope, atypical jumps",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-ARITHMETIC-JUMP-COUNT",
+                "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked (1.3) and part (2) for the atypical threshold and generic special-closure condition. No use of the announced Shimura bounds. Inspected PDF SHA-256 d26d145605df3681d683428fd36d11de89eeb453cd6810899005da5153242326.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-LZ",
+          "title": "Modular forms and special cubic fourfolds",
+          "citation": "Z. Li and L. Zhang, arXiv:1203.1373v2, §§2–3.",
+          "urls": [
+            "https://arxiv.org/pdf/1203.1373"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Comparison and review scope, cubic degree modularity",
+              "role": "context",
+              "nodes": [
+                "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected (2.2), Lemma 1 and Theorem 2 on weight 11. Only comparison, no equality of saturated and full supports required. Inspected PDF SHA-256 8f02fdd0cea4e232815ef2850a24073b452846f6ed423fd810d1aff91346026f.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-NL-OPENAI",
+          "title": "Irrational cubic fourfolds with geometric K3 categories",
+          "citation": "OpenAI, preprint, September 24, 2026, introduction, main theorem.",
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Irrational-cubic-fourfolds-with-geometric-K3-categories-September-24-2026/build/sections/introduction.tex"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "locator": "Comparison and review scope, very general complex cubics",
+              "role": "context",
+              "nodes": [
+                "ARITH-CUBIC-HASSETT-DISCRIMINANT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the very general quantifier, admissibility and ineffective threshold in build/sections/introduction.tex at revision 0364b3e06d1c3b91010358658966a9ae79491f15. No audit of the irrationality argument.",
           "local_sources": []
         }
       ],
@@ -948822,6 +949581,44 @@
               "locator": "Equations (1)–(9) and the two sharpness propositions"
             }
           ]
+        },
+        {
+          "id": "NL-ARITHMETIC-AMBIENT-DEGREES",
+          "title": "Classical degree series and the arithmetic cutoff",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-NL-TOTAL-HEEGNER-DEGREE",
+            "ARITH-K3-ARITHMETIC-JUMP-COUNT",
+            "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
+          ],
+          "references": [
+            {
+              "paper_id": "REF-NL-MP",
+              "locator": "§§4.2–4.4, Lemma 3 and Corollary 3",
+              "statement": "Vector-valued divisor modularity and the K3 index Δ/(2H) give the weight-21/2 series."
+            },
+            {
+              "paper_id": "REF-NL-ABL",
+              "locator": "§§2.3–2.4 and (3.1)",
+              "statement": "For even period dimension, projective degrees on the compactification give modular coefficients. Cubic labels of discriminant d occur at d/6."
+            },
+            {
+              "paper_id": "REF-NL-BM",
+              "locator": "§4, (16)",
+              "statement": "The coefficient-to-divisor map works on finite-index subgroups in the discriminant kernel."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+              "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+              "locator": "Total Heegner degree, (5)–(6) and Arithmetic jump count, (7)"
+            }
+          ],
+          "inspection_scope": "Checked the degree functional, period signatures, dual action and full versus saturated supports against the cited passages.",
+          "application": "Apply the zero row of S and positivity after passing to neat level. Intersect the resulting reduced union with the curve at the cutoff from the geometric discriminant.",
+          "novelty_limit": "The period identifications, modularity and projective degree method have precedents. No priority claim for the combined estimate.",
+          "remaining_obligation": "Independent review of the normalizations and the arithmetic inputs."
         }
       ]
     },
@@ -1295041,6 +1295838,86 @@
               "title": "Proposition (A parameter quotient retaining the odd marks).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-EVEN-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md",
+          "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
+          "role": "proof",
+          "claims": [
+            "ARITH-NL-PROJECTED-MINIMUM",
+            "ARITH-K3-NOETHER-LEFSCHETZ-LIST",
+            "ARITH-CUBIC-HASSETT-DISCRIMINANT",
+            "ARITH-NL-TOTAL-HEEGNER-DEGREE",
+            "ARITH-K3-ARITHMETIC-JUMP-COUNT",
+            "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
+          ],
+          "dependencies": [
+            "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+            "ARITH-HK-TRACE-PROJECTION",
+            "EXT-K3-GLOBAL-TORELLI",
+            "EXT-NL-K3-MODULI",
+            "EXT-NL-BEAUVILLE-DONAGI",
+            "EXT-NL-HASSETT",
+            "EXT-NL-HEEGNER-MODULARITY",
+            "EXT-NL-BAILY-BOREL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ"
+          ],
+          "explanation": "Projected lattice minimum, coarse lifts, K3 and cubic labels, total Heegner degree and arithmetic jump counts by projective intersection.",
+          "statements": [
+            {
+              "locator": "Lemma (Projected minimum).",
+              "kind": "lemma",
+              "line": 24,
+              "title": "Lemma (Projected minimum).",
+              "nodes": [
+                "ARITH-NL-PROJECTED-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (K3 divisors).",
+              "kind": "theorem",
+              "line": 83,
+              "title": "Theorem (K3 divisors).",
+              "nodes": [
+                "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Least Hassett discriminant).",
+              "kind": "theorem",
+              "line": 164,
+              "title": "Theorem (Least Hassett discriminant).",
+              "nodes": [
+                "ARITH-CUBIC-HASSETT-DISCRIMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Total Heegner degree).",
+              "kind": "proposition",
+              "line": 264,
+              "title": "Proposition (Total Heegner degree).",
+              "nodes": [
+                "ARITH-NL-TOTAL-HEEGNER-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Arithmetic jump count).",
+              "kind": "theorem",
+              "line": 344,
+              "title": "Theorem (Arithmetic jump count).",
+              "nodes": [
+                "ARITH-K3-ARITHMETIC-JUMP-COUNT",
+                "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
               ],
               "mapping_kind": "exact-statement"
             }

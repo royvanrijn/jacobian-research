@@ -68245,7 +68245,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 266 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 267 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68702,6 +68702,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 
 **Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
+
+**Authored scope assessment:** At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -114365,6 +114367,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the variable-sign obstruction count and FM special-fibre propagation with constant dyadic trace. Generic adjoint vanishing is used before imposing the old quadratic roots. No saturation at an even lower level or reverse map is assumed.
 
+### ARITH-K3-NOETHER-LEFSCHETZ-LIST
+
+[An explicit finite cover of bounded-degree K3 jumps by Noether–Lefschetz divisors](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md)
+
+**Exact scope:** All geometric Picard ranks >1 in primitive square H occur at degree ≤D only on the list (3), with Δ≤R_K=max(B(E),361H). Use E=3^484 D for coarse points or D for supplied models. Rank 1+j permits the smaller cutoff (1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.
+
+### ARITH-CUBIC-HASSETT-DISCRIMINANT
+
+[Polynomial bound for the least Hassett discriminant of a special cubic fourfold](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md)
+
+**Exact scope:** Every smooth special cubic of absolute degree ≤D has geometric Hodge lattice determinant and least label at most Z(E)=P₀(E)/2 for K3^[2]. Use E=D for an equation and 3^35 D for coarse points. Larger labels meet this set only on intersections with smaller divisors. No rationality consequence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.
+
+### ARITH-K3-ARITHMETIC-JUMP-COUNT
+
+[Counting bounded-degree Picard jumps on curves in K3 moduli](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md)
+
+**Exact scope:** On any geometrically integral curve of generic Picard rank one in primitive square H, (7) bounds all jumps of absolute point degree ≤D by O_H(deg(C) D^(21a/2)) in a fixed period embedding, a=ack(6,2^27+9). For rank exactly 1+j divide the exponent by j.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.
+
+### ARITH-CUBIC-ARITHMETIC-JUMP-COUNT
+
+[Counting bounded-degree special points on curves in cubic fourfold moduli](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md)
+
+**Exact scope:** On any geometrically integral generically nonspecial curve of smooth cubics, (7) bounds all special points of absolute degree ≤D by O(deg(C) D^(11c_g)) in a fixed period embedding, c_g=ack(6,2^186+9). For Hodge rank exactly 1+j divide the exponent by j.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the geometric endomorphism input. No independent review, formal verification or local project 01 replay.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115296,6 +115354,7 @@ Tracked obligations from the catalogue:
 | ARITH-GAUSSIAN-UNIFORM-RAMANUJAN-TAIL | claim | proved / partial | For everyB>0 and all sufficientlylargeX, uniformly1<=N<=2X, sum_(d>(logX)^B,d squarefree inert-supported)\|c_d(N)\|/phi(d)^2<=C exp(-B)J4(N), withC and threshold independentB. For eachfixedB inert-primorial targetsN2mod4 give a positive limiting relative tail. The correct removal is X first, thenB. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleH.1 GaussianRamanujanTail, H.1-H.2 and inert-primorial counterexample |
 | ARITH-MAXIMAL-ORDER-EXACT-ONE-SIEVE | claim | proved / partial | For odd inert restrictions and any finite marked split-prime family forbidding exact valuation one, CRT givesq-1 forbidden classes moduloq^2 at marked primes and2-1_(q\|N) moduloq at inert primes. Exact Selberg minimization and Markov truncationy=z^(1/16) give uniform endpointO(z^(4+epsilon)) and X J_K/logy times productmarked(1-(q-1)/q^2). For any fixed split family with harmonic densityd>0 and a fixed exact-one deficiency cap, random marking gives savingtd for each fixed0<t<1; the class-error application suppliesd=(ell-1)/(2ell), not a new analytic input. | [arithmetic/PRIMITIVE_NORM_MAXIMAL_ORDERS.md](arithmetic/PRIMITIVE_NORM_MAXIMAL_ORDERS.md): MixedPrimeSquareSieve M.11-M.17; arbitrary finite mark sets and exact root/endpoint normalization; [arithmetic/primitive_norm_maximal_order_source_ledger.json](arithmetic/primitive_norm_maximal_order_source_ledger.json): Exact primary editions, canonical proof inputs, finite evidence and limits |
 | ARITH-POLYNOMIAL-PRIMITIVE-GROUP-REDUCTION | claim | proved / partial | For at least three finite critical values, the only proper primitive polynomial monodromy groups besides Sn,An are the three exceptional PSL3(2),PSL3(3),PSL4(2) cases in degrees7,13,15 and the exact involution passports of Jones–Zvonkin Theorem1.3. This is an imported group reduction, not a general component theorem. | [arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md](arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md): Proposition H9. The primitive group reduction |
+| ARITH-NL-TOTAL-HEEGNER-DEGREE | claim | proved / partial | On the full K3 or cubic period quotient, the reduced union through index L>0 has degree bounded by (5) in a fixed Baily–Borel embedding. Includes imprimitive classes and branch divisors. | [arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md): Proposition (Total Heegner degree). |
 | ARITH-ALL-ORDER-GENUS-KERNEL | claim | proved / partial | Theta_p([I])=n(I)/N(i_p)modN(O_punits) iswell-definedandhasjointkernel2Pic forproperinvertibleidealsatallprimes. | [arithmetic/PRIMITIVE_NORM_ALL_ORDERS.md](arithmetic/PRIMITIVE_NORM_ALL_ORDERS.md): OrderGenusKernel,O.4-O.5 |
 | ARITH-ADJACENT-NEWTON-EDGE-ROOT | claim | proved / partial | For a polynomial over Qp, a maximal lower Newton edge with consecutive coefficient indices gives a simple Qp root by integral rescaling and simple residue-root lifting. Its simplicity survives derivative localization. | [arithmetic/FIXED_MAP_INTEGRAL_LOCAL_OBSTRUCTIONS.md](arithmetic/FIXED_MAP_INTEGRAL_LOCAL_OBSTRUCTIONS.md): Lemma ILO1 |
 | ARITH-ALL-ORDER-LOCAL-COSETS | claim | proved / partial | Atp\|2Delta,primitivevalueimage isunionfullcosetsmodp^(2v_pDelta+1); everylocaladditivesumhasnonzerosummandsvaluation<=2v_pDelta+2, despiteunboundedindividualsplitconductortails. | [arithmetic/PRIMITIVE_NORM_ALL_ORDERS.md](arithmetic/PRIMITIVE_NORM_ALL_ORDERS.md): OrderLocalCosets,O.9 |
@@ -117679,6 +117738,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT** (mathematical; open): For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY** (mathematical; open): For the separate Shimura comparison at odd squarefree conductor with S3 image and odd cubic discriminant, verify Jacquet–Langlands for the marked order new at the discriminant, including the other old translates, local signs and the rational involution group.
 - **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE** (verification; open): Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently.
+- **VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ** (verification; open): Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.
 
 Tracked obligations from the catalogue:
 
@@ -117875,6 +117935,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT — mathematical; open.** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY — mathematical; open.** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 - **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE — verification; open.** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+- **VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ — verification; open.** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md)
 
 ## Combinatorics
 

@@ -4623,7 +4623,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 268 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 269 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7883,6 +7883,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [The Watkins Selmer bound for multiplicative two with arbitrary odd valuations](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | For E/Q of even squarefree conductor with image S3, (2) bounds v2(m_E)−dim Sel_2(E) below by k+t−j−ν+Σ_Q m_q+Σ_R(m_p+a(p)−1)≥ω(N)−1−ν. Here k,t,r count odd ramified, transvection and scalar bad primes, j counts nonsplit primes in Q and ν indicates nonsplit multiplicative reduction at two with even n_2. No class-number restriction. Uses FM. |
 | [An integral framed sign condition at multiplicative two](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | Over Z_2 with cyclotomic determinant and multiplicative residue, three untwisted cocycle matrices with prescribed traces and common image minors, together with a free unramified sign, give a flat Cohen–Macaulay framed local condition of relative dimension four. At scalar residue the elliptic two-by-six matrix has depth one. |
 | [An augmented parameter quotient at even squarefree conductor](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | For E/Q with 2 exactly dividing squarefree N and image S3, the strict signed dyadic problem with all odd marks is a finite flat parameter cut receiving a surjection from the full local Hecke order. At odd unramified bad primes the same equations work for any subset of new conditions. Uses FM. |
+| [An explicit finite cover of bounded-degree K3 jumps by Noether–Lefschetz divisors](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | All geometric Picard ranks >1 in primitive square H occur at degree ≤D only on the list (3), with Δ≤R_K=max(B(E),361H). Use E=3^484 D for coarse points or D for supplied models. Rank 1+j permits the smaller cutoff (1). |
+| [Polynomial bound for the least Hassett discriminant of a special cubic fourfold](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | Every smooth special cubic of absolute degree ≤D has geometric Hodge lattice determinant and least label at most Z(E)=P₀(E)/2 for K3^[2]. Use E=D for an equation and 3^35 D for coarse points. Larger labels meet this set only on intersections with smaller divisors. No rationality consequence. |
+| [Counting bounded-degree Picard jumps on curves in K3 moduli](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | On any geometrically integral curve of generic Picard rank one in primitive square H, (7) bounds all jumps of absolute point degree ≤D by O_H(deg(C) D^(21a/2)) in a fixed period embedding, a=ack(6,2^27+9). For rank exactly 1+j divide the exponent by j. |
+| [Counting bounded-degree special points on curves in cubic fourfold moduli](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | On any geometrically integral generically nonspecial curve of smooth cubics, (7) bounds all special points of absolute degree ≤D by O(deg(C) D^(11c_g)) in a fixed period embedding, c_g=ack(6,2^186+9). For Hodge rank exactly 1+j divide the exponent by j. |
 
 Tracked obligations (computed states):
 
@@ -8079,6 +8083,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
+- **verification / open:** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) — VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ
 
 ## Combinatorics
 
