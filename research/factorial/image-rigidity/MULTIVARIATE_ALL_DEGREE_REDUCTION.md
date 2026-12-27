@@ -305,8 +305,11 @@ decrease then increase weakly. The conjugate quadratic factor
 and positivity of the original coefficients exclude such a list.
 The [unequal height comparison](MULTIVARIATE_UNEQUAL_DECREASES.md)
 also allows \((1,2),(J,J-1),(K,K-1)\) with independent
-\(J,K\ge2\). Thus with sole private row \((1,0)\) exclude
-\((1,2)\) together with any decreasing list of total gap two.
+\(J,K\ge2\). The [comparison at arbitrary increasing heights](MULTIVARIATE_MIXED_UNIT_HEIGHTS.md)
+uses a logarithmic derivative or cancels one negative pole per
+recurrence step. Thus with sole private row \((1,0)\) exclude
+\((L,L+1)\) for every \(L\ge1\) together with any decreasing
+list of total gap two.
 All these sums and lists use only unequal shared rows.
 The cyclic comparison gives strictly decreasing upper root angles
 under Gaussian deformation at each order, with the
