@@ -3163,8 +3163,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The split-prime bound covers all 27 outstanding survey classes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Independent two-primary heights at λ = 4 and 6 on the conductor-431 curve | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
 | Distribution of rank-zero two-primary Sha at fixed Iwasawa λ at 431 | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
+| Exceptional residues of the twisted Kummer cup product | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
+| The transcendental Brauer group of a product Kummer surface pulls back to twice the product group | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
+| Selmer near-companionship is detected at the same two-power level on the K3 surface | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
+| The split Kummer residue matrix is alternating in squareclass notation | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
+| Cyclic transcendental groups of orders four and two for the pair of conductors 431 and 228442499 | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
+| The full Brauer–Manin condition at 61 and 8689 and failure of weak approximation | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
 
-**Computed obligations:** 249 unresolved; 96 resolved within their exact scope.
+**Computed obligations:** 250 unresolved; 96 resolved within their exact scope.
 
 
 Scope limits:
@@ -3377,6 +3383,7 @@ Scope limits:
 - At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
 - At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
 - With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.
+- For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
 
 Tracked obligations (computed states):
 
@@ -3554,5 +3561,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](HECKE_FREY_MAZUR_TWISTS.md) — VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
 - **mathematical / open:** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](HECKE_WATKINS_SPLIT_PRIMES.md) — GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR
+- **verification / open:** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.](HECKE_KUMMER_BRAUER_DEPTH.md) — VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
