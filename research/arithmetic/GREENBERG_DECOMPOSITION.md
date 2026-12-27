@@ -45,7 +45,9 @@ condition may equivalently use \(X'(T)\), the quotient with all
 places over \(p\) split completely.
 
 The proof of inheritance needs only (Dec) when \(r_2>0\).
-We also prove a two-variable criterion and capitulation below. None of
+Theorem 5 classifies the capitulation delay in rank two and gives a
+converse in every rank at least two. Proposition 4 chooses a single
+rank-two tower through a prescribed direction over all finite bases. None of
 these implications supplies GGC at the starting field. The
 [dyadic complex cubic argument](GREENBERG_CUBIC_PROPAGATION.md)
 remains a separate proof of inheritance without transcendence input.
@@ -303,6 +305,8 @@ has open decomposition, for example the cyclotomic direction when
 available. Then \(X(B)\) is pseudo-null if and only if there is a
 \(\mathbb Z_p^2\)-extension \(L/k\) in \(B\) containing \(Z\), with
 \(X(L)\) pseudo-null and every prime above \(p\) finitely decomposed.
+Moreover one can choose \(L\) so that \(EL/E\) satisfies these
+conditions simultaneously for all finite \(E/k\) in \(B\).
 One direction is Lemma 3.
 
 For the converse assume \(X(B)\) pseudo-null and \(d\ge3\).
@@ -355,123 +359,411 @@ with cokernel a subgroup of \(H\) with trivial \(U/H\)-action.
 Indeed the defining unramified extension of \(B^H\) stays unramified
 after composition with \(B\), and its intersection with \(B\) accounts
 for the cokernel. This cokernel is pseudo-null since \(d-1\ge2\).
-Repeat down to rank two. At that rank (Dec) means exactly finite
-decomposition. This proves Proposition 4.
+At rank two (Dec) means exactly finite decomposition.
+
+To make the cuts simultaneously, maintain a subtower \(C/k\) containing \(Z\)
+with \(X(EC)\) pseudo-null over \(\operatorname{Gal}(EC/E)\)
+and (Dec) for every \(E\). Initially \(C=B\) by open restriction.
+For each \(E\) the group of \(EC/E\) identifies with an open subgroup
+of \(\operatorname{Gal}(C/k)\), and its kernel over \(EZ\) with the
+intersection of that subgroup with \(\operatorname{Gal}(C/Z)\).
+The one-step argument just given excludes only finitely many proper
+rational subspaces of this kernel tensored with \(\mathbb Q_p\).
+All these rational spaces of directions identify with
+\(\operatorname{Gal}(C/Z)\otimes\mathbb Q_p\).
+
+There are countably many \(E\), since each lies in one of the
+standard finite layers. Avoid the union of their exceptional subspaces
+and choose a primitive vector in \(\operatorname{Gal}(C/Z)\).
+For its line \(H'\), the intersection with each open subgroup has
+a primitive generator there on the same rational line. Its fixed
+field in \(EC\) is exactly \(E C^{H'}\). Hence \(C^{H'}\) retains
+the simultaneous property. After finitely many cuts this gives \(L\).
+The case of initial rank two needs no cuts. This proves Proposition 4.
 
 ## Capitulation, including at two
 
-**Theorem 5 (Capitulation).**
-In Proposition 4, suppose \(X(B)\) is
-pseudo-null. Every \(p\)-primary class of every finite intermediate
-field \(E\) capitulates at a finite level in \(B\). More precisely,
-over \(E\) one can choose a rank-two tower inside \(B\) containing
-\(EZ\), with finite decomposition above \(p\), in which the direct
-limit of the corresponding \(p\)-class groups by extension is zero.
-Use ordinary or narrow classes according to the starting hypothesis.
-In particular this applies under Theorem 2 to \(N/F\) when \(r_2>0\).
-
-By open restriction and Proposition 4 over \(E\), it suffices to
-prove the rank-two assertion. Rename the rank-two tower \(L/k\),
-with group \(\Gamma\), and set \(Y=X(L)=\operatorname{Gal}(M/L)\).
-Let \(P=Y[p^\infty]\) and \(V=Y/P\). The module \(P\) has bounded
-exponent by Noetherianity. The module \(V\) is a finite free
-\(\mathbb Z_p\)-module. Indeed its support has dimension at most one
-by pseudo-nullity. Multiplication by \(p\) is injective, so \(p\)
-avoids its minimal primes and \(V/pV\) has finite length. Compact
-Nakayama over \(\mathbb Z_p\) gives the assertion.
-
-Write \(\Gamma_m=p^m\Gamma,\ k_m=L^{\Gamma_m}\),
-\(G_m=\operatorname{Gal}(M/k_m)\). Let \(C_m\) be the chosen
-\(p\)-class group of \(k_m\). It equals the quotient of \(G_m^{\rm ab}\)
-by inertia at finite places. The corresponding class field over \(k_m\) lies
-in \(M\) after composition with \(L\), and in the split-real convention
-real places already split throughout \(M/k_m\). Extension
-\(C_m\to C_{m+a}\) is induced by group transfer. See
-[Milne, CFT 4.03](sources/milne-cft403.pdf), V 1.8, 3.5–6, 3.9 and
-3.18 with the transfer diagram on pp. 162–163. Explicitly, on a prime
-away from \(p\) the coset cycles of Frobenius give the Frobenius
-elements at the primes above it, one per cycle, exactly the extended
-ideal. Such primes generate both class groups by approximation.
-Transfer descends because for an inertia element the same cycles
-give conjugates of powers in deeper inertia. All these calculations
-can be made in finite quotients.
-
-**A commuting section.** Choose a prime above \(p\). Its decomposition
-in \(\Gamma\) is open and its inertia has rank at least one, since
-the residue quotient is procyclic. In \(\operatorname{Gal}(M/k)\)
-the local decomposition surjects onto this decomposition group and its
-inertia maps isomorphically to the inertia downstairs by unramifiedness
-over \(L\). The local lifts centralize that inertia by injectivity
-and commutativity downstairs.
-Choose an inertia element and another local element with independent
-images. They commute, so they split the projection over an open subgroup
-of \(\Gamma\). The closed subgroup they generate is a quotient of \(\mathbb Z_p^2\)
-mapping onto a rank-two group, so maps isomorphically to its image.
-Taking \(m\) sufficiently large gives
-\(G_m=Y\rtimes\Gamma_m\). Enlarge \(m\) so the action on \(V\) is
-trivial modulo \(p^2\). We may begin above any prescribed finite layer.
-
-**An exponent bound after removing \(P\).** Fix \(m\) as above, put
-\(q=p^a\), and use the same section at \(m+a\).
-The quotient \(\overline C_m=C_m/\operatorname{im}P\) is the
-quotient of the additive lattice \(V\oplus\Gamma_m\) by the closed
-span of
+For a tower \(L/k\) with group \(\Gamma\simeq\mathbb Z_p^d\) write
+\(k_n=L^{p^n\Gamma}\), \(C_n=\mathrm{Cl}(k_n)[p^\infty]\), and
+\(j_{n,m}:C_n\to C_m\) for extension of ideals. Use narrow classes
+throughout if real ramification is allowed in \(X\). Define
 \[
- ((g-1)V,0)\quad(g\in\Gamma_m)
- \quad\text{and}\quad (x,g)\quad\text{from inertia at finite places in }G_m/P .
- \tag{6}
+  \kappa(n)=\min\{a\ge0:j_{n,n+a}=0\},\qquad \min\varnothing=\infty.
 \]
-Indeed the first relations abelianize the semidirect product, after
-which one kills inertia. In (6) inertia means images of inertia in
-\(G_m\). The span contains \(p^b(V\oplus\Gamma_m)\) for some \(b\)
-by finiteness of \(\overline C_m\).
+The zero group has delay zero. The layers are cofinal among finite
+subfields, and each \(C_n\) is finite. Thus the direct limit is zero
+exactly when \(\kappa(n)<\infty\) for an unbounded set of \(n\).
+In that case it is finite for every \(n\), by composition.
 
-For the action of \(g\) on \(V\) put \(S_q(g)=1+g+\cdots+g^{q-1}\).
-We have
-\[
- S_q(g)=qU_g,\qquad
- U_g=\sum_{i=1}^{q}\frac1i {q-1\choose i-1}(g-1)^{i-1}.
-\]
-Here \(U_g\) is an integral automorphism congruent to 1 modulo \(p\),
-and \(p(U_g-1)V\subseteq(g-1)V\). For \(i\ge2\) use
-\(v_p(i)\le i-1\) and \(g-1\in p^2\operatorname{End}(V)\),
-also after factoring one \(g-1\) out of \(p(U_g-1)\).
-Thus the deeper commutator relations contain
-\((g^q-1)V=q(g-1)V\). The \(q\)-th power of any inertia lift
-remains in inertia at the deeper level and gives
-\((qU_g x,qg)\), writing the group coordinate additively.
-Multiplication by \(p\) and the deeper commutator relations therefore
-give \(pq(x,g)\). Hence (6) at the deeper level contains \(pq\)
-times (6) at the starting level. In particular
-\[
-          p^{b+1}q\,\overline C_{m+a}=0 .
- \tag{7}
-\]
-On \(V\), transfer is the product \(S_q(g_1)S_q(g_2)\) for a basis
-of \(\Gamma_m\), hence divisible by \(q^2\). On the commuting section
-it is multiplication by \(q^2\) in \(\Gamma_m\), hence by \(q\)
-in the rescaled coordinates of \(q\Gamma_m\). To see directly that
-the latter image dies as well, use the inclusion just proved in the
-starting lattice. The deeper relations contain
-\(p^{b+1}q(V\oplus\Gamma_m)\), so for \(a\ge b+1\) both images vanish
-in \(\overline C_{m+a}\). Consequently all classes have moved into
-the image of \(P\).
+**Theorem 5 (Quantitative capitulation).**
+In **any** rank-two tower of number fields, put
+\(Y=X(L)\), \(P=Y[p^\infty]\), \(V=Y/P\) and
+\(W_n=\operatorname{im}(Y\to C_n)\). For each prime, including two,
+the following classification holds with constants for the fixed tower.
 
-**The bounded-exponent part.** At any new starting level \(m\),
-\(P/pP\) is torsion over \(\mathbb F_p[[\Gamma_m]]\) by its support
-dimension at most one. Choose a basis \(g_1,g_2\) with
-\(P/(p,g_1-1)P\) finite. Indeed a nonzero annihilator has finitely
-many prime factors, while the primes \((g_1-1)\) from primitive
-directions are infinitely many distinct ideals as the lines vary
-(the group injects in the units of its completed group algebra
-after quotient by the line). Avoiding those factors gives a
-zero-dimensional quotient. Put \(A=g_1-1,\ B_0=g_2-1\).
-In characteristic \(p\) the transfer operator on \(P/pP\) is
-\(A^{q-1}B_0^{q-1}\). For \(q\) sufficiently large \(B_0^{q-1}\)
-kills \(P/(p,A)P\) by finite length. Thus transfer takes \(P\)
-into \(pP+(g_1^q-1)P\), and the second term dies in the deeper
-abelianization. Repeating at new levels increases the power of \(p\)
-each time, until \(P\) is killed. This proves Theorem 5.
+| Hypothesis | Delay |
+|---|---|
+| \(Y\) pseudo-null, \(V=0\) | \(O(1)\) |
+| \(Y\) pseudo-null, \(V\ne0\) | \(n+O(1)\) |
+| \(Y\) not pseudo-null | \(\infty\) for all sufficiently large \(n\) |
+
+In the first two rows \(P\) has bounded exponent and \(V\) is finite
+free over \(\mathbb Z_p\). Thus \(V\ne0\) detects exactly the existence
+of a nonzero torsion-free \(\mathbb Z_p\)-quotient. The pseudo-nullity
+hypothesis matters in both rows. For these two rows there are constants
+\(n_0,a_0\) such that whenever \(n\ge n_0,\ a\ge a_0\),
+\[
+                j_{n,n+a}(C_n)=p^{2a} W_{n+a}=p^{2a} C_{n+a}.                    \tag{6}
+\]
+Thus for these jumps capitulation is equivalent to
+\(2a\ge\log_p\exp C_{n+a}\), with \(\exp 0=1\).
+When \(V\ne0\), the right side is \(n+a+O(1)\).
+The norm back to \(C_n\) alone would give only a slope of one half.
+If \(P\) is finite, \(V\ne0\), and at least one prime above \(p\)
+has open decomposition, the second row sharpens to eventual equality
+\(\kappa(n)=n+\mathrm{constant}\).
+
+**Common direction.** Under the hypotheses of Proposition 4 with
+\(X(B)\) pseudo-null, one can choose **one** \(L/k\) there such that
+for every finite \(E/k\) in \(B\), the rank-two tower \(EL/E\)
+contains \(EZ\), has finite decomposition above \(p\) and satisfies
+one of the first two rows. Indeed this is the simultaneous choice
+proved above. The row and constants refer to \(X(EL)\) and the layers
+over \(E\). In the linear case even rebasing at \(E=k_j\subset L\)
+replaces \(\kappa(n)\) by \(\kappa(n+j)\), so a common additive
+constant over all bases cannot be expected.
+
+In particular every \(p\)-primary class at every finite layer capitulates
+in \(B\). Conversely, a single rank-two subtower with finite decomposition
+above \(p\) and finite delay at unbounded levels suffices for pseudo-nullity
+upstairs by Lemma 3 and the third row.
+In fact, for \(B/k\) in Proposition 4, zero direct limit in \(B\)
+itself is equivalent to pseudo-nullity, since the converse below
+works in all ranks \(d\ge2\). This applies to the full tower when
+\(r_2>0\), taking \(Z\) cyclotomic, and to the towers in Theorem 2
+in that case.
+
+### Transfer and the choice of a fixed base
+
+Let \(M/L\) define \(Y\) and \(G_n=\operatorname{Gal}(M/k_n)\).
+The group \(C_n\) is the quotient of \(G_n^{\rm ab}\) by finite-place
+inertia. The corresponding class field over \(k_n\) lies in \(M\)
+after composition with \(L\), and in the split-real convention real
+places already split throughout \(M/k_n\). Extension is group transfer.
+See [Milne, CFT 4.03](sources/milne-cft403.pdf), V 1.8, 3.5–6, 3.9
+and 3.18 with the transfer diagram on pp. 162–163. On a prime away
+from \(p\), the coset cycles of Frobenius give the Frobenius elements
+at the primes above it, one per cycle, exactly the extended ideal.
+Such primes generate by approximation. For inertia the same cycles
+give conjugates of powers in deeper inertia, so transfer descends.
+These calculations work in finite quotients. In particular transfer on
+\(Y\) is the sum over cosets of the two layer subgroups of \(\Gamma\).
+
+Only primes above \(p\) can ramify. At each finite prime, the inertia
+in \(G_0\) maps isomorphically to its image in \(\Gamma\), by
+unramifiedness over \(L\) and surjectivity on inertia in a Galois
+tower. Choose \(s\) so every projected inertia intersected with
+\(H=p^s\Gamma\) is saturated in \(H\). This follows by elementary
+divisors for the finitely many inertia images in the abelian tower.
+Write \(H_t=p^tH\). Every inertia subgroup in \(G_{s+t}\) is therefore
+the group of \(p^t\)-th powers of the corresponding inertia in \(G_s\),
+even if the number of primes grows. Let \(I\subset H\) be the sum of
+these images at \(s\). The quotient \(H/I\) corresponds to an abelian
+unramified extension of a number field and hence is finite. Put
+\(p^c=\exp(H/I)\). Then
+\[
+       C_{s+t}/W_{s+t}=H_t/p^t I\simeq H/I.
+\]
+A jump of length \(a\) multiplies the unscaled group coordinate by
+\(p^{da}\), hence acts by \(p^{(d-1)a}\) under this identification.
+Norm in the opposite direction is induced by inclusion, as is seen
+on Frobenius elements. It acts by \(p^a\) on the displayed quotient
+and maps \(W_{s+t+a}\) onto \(W_{s+t}\). Thus \(W_{s+t}\) is already
+the norm image from \(c\) levels higher.
+
+For clarity, these maps identify \(Y\) with the norm limit. A compatible
+family must lie in the \(W_n\) at all deep levels by the quotient
+calculation, so compactness gives a simultaneous lift in \(Y\).
+To detect any nonzero element of \(Y\), take a finite quotient of \(G_s\)
+detecting it. Eventually \(G_{s+t}\) maps into the abelian image of \(Y\)
+there, by intersecting the decreasing compact groups. All its inertia
+dies by the power description, so the element survives in \(C_{s+t}\).
+
+### Uniform control of the bounded-exponent part
+
+Assume now \(d=2\) and \(Y\) pseudo-null. Noetherianity gives
+\(p^eP=0\), with \(e\) least. The support of \(V\) has dimension
+at most one. Since \(p\) is injective on \(V\), it avoids the minimal
+support primes, so \(V/pV\) has finite length. Compact Nakayama gives
+finite generation over \(\mathbb Z_p\), hence freeness. Enlarge \(s\)
+once so \(H\) acts trivially on \(V/p^2V\), using \(I,c\) at this
+final base.
+
+Use **one** basis \(g_1,g_2\) of \(H\), writing \(A=g_1-1\),
+\(B_0=g_2-1\). We can make \(D/AD\) finite for \(D=P/pP\).
+Indeed \(D\) is torsion over \(\mathbb F_p[[H]]\) by the dimension
+bound and finite restriction. A nonzero annihilator has finitely many
+prime factors, whereas primitive lines give infinitely many distinct
+primes \((g_1-1)\) by passage to the quotient group. Avoid those
+factors. Choose \(N\ge1\) with \(B_0^N D\subset AD\), and choose
+\(r\ge1\) with \(Q=p^r\ge N+1\). For \(u=p^t\), iteration gives
+\(B_0^{Nu}D\subset A^uD\). By Frobenius the transfer from \(s+t\)
+through \(r\) layers acts on \(D\) by
+\[
+        A^{u(Q-1)}B_0^{u(Q-1)}D\ \subset\ A^{uQ}D.
+\]
+The last power is \(g_1^{uQ}-1\) modulo \(p\), so it disappears in
+the target coinvariants. This moves the image of \(P\) into the image
+of \(pP\) at every start. Iterating kills it in \(R=er\) layers,
+including \(R=0\) for \(P=0\). For \(V=0\) the preceding group
+coordinate calculation now gives \(\kappa(s+t)\le c+R\).
+
+There is also a lower bound in this case. If \(e>0\), a nonzero
+\(y\in p^{e-1}Y\) survives in \(C_{s+t}\) for all large \(t\) by
+the norm limit argument. The norm of an extended class is its \(p^{2a}\)-th
+power. Together with the group coordinate this gives, eventually,
+\[
+       \max(c,\lceil e/2\rceil)\le\kappa(s+t)\le c+R
+       \qquad (V=0).
+\]
+
+### A lattice estimate without a splitting assumption
+
+Write \(\bar G_t=G_{s+t}/P\), \(\bar C_t=C_{s+t}/\operatorname{im}P\)
+and \(K_t=\ker(V\to\bar C_t)\). Put \(p^b=\exp\bar C_0\).
+The estimate in the fixed lattice is
+\[
+        p^{t+b+c+2}V\ \subseteq\ K_t\ \subseteq\ p^{t-1}V
+                       \qquad(t\ge1).                              \tag{7}
+\]
+The right inclusion is crucial for the lower bound. We give the
+argument also for towers where no local commuting section is available.
+
+For \(g\in H\) and \(q=p^t\) the operator on \(V\) satisfies
+\[
+ S_q(g)=1+g+\cdots+g^{q-1}=qU_q(g),\qquad
+ U_q(g)=\sum_{i=1}^{q}\frac1i {q-1\choose i-1}(g-1)^{i-1}.
+\]
+Here \(U_q(g)\) is an integral automorphism congruent to 1
+modulo \(p\). Also \(p(U_q(g)-1)V\subseteq(g-1)V\). For \(i\ge2\)
+use \(g-1\in p^2\operatorname{End}(V)\) and \(v_p(i)\le i-1\),
+including after factoring one \(g-1\) from \(p(U_q(g)-1)\).
+This accounts for the possible denominator at two.
+
+Let \(D_0\subset V\) be the closed commutator subgroup of \(\bar G_0\).
+It is a stable lattice in its rational span, possibly of smaller rank
+than \(V\). For \(x,y\in\bar G_0\) use \([x,y]=xyx^{-1}y^{-1}\)
+and write \(g,h\) for their projections. Expanding one power at a
+time sums conjugates in the abelian normal subgroup \(V\), giving
+\[
+ [x^q,y^q]=S_q(g)S_q(h)[x,y]\in p^{2t}V.
+\]
+We will also need divisibility **in \(D_0\)**. In fact
+\((g-1)V\subset D_0\) and \(pU_q(g)D_0\subset D_0\).
+For \(t\ge1\) there is a more useful bound
+\[
+ [x^q,y^q]\in p^{2t-1}D_0,\qquad
+ (xy)^q(x^qy^q)^{-1}\in p^{t-1}D_0.
+\]
+For the first, \(p(U_q(g)U_q(h)-1)V\subset D_0\) by expanding
+the difference of the product and using commutativity of the action.
+For the second, the case \(t=1\) holds by abelianization. In the
+induction step write \((xy)^q=z x^q y^q\) with \(z\in p^{t-1}D_0\).
+The contribution of \(z\) on taking the \(p\)-th power is
+\(S_p((gh)^q)z\). Since \(((gh)^q-1)V\subset p^t D_0\), this lies
+in \(p^tD_0\). The two powers \(x^q,y^q\) commute modulo \(p^tD_0\)
+by the first bound, proving the induction.
+
+Choose arbitrary lifts \(x,y\) of a basis of \(H\). Modulo
+\(p^{t-1}V\), their \(q\)-th powers commute and centralize \(V\).
+They therefore give a section over \(H_t\) in this quotient.
+Projecting away the section gives a map to \(V/p^{t-1}V\).
+It kills all inertia, since every inertia element is a \(q\)-th
+power and for \(z\in V\), \(\alpha,\beta\in\mathbb Z_p\),
+\[
+       (z x^\alpha y^\beta)^q\equiv x^{q\alpha}y^{q\beta}
+                                            \pmod {p^{t-1}V}.
+\]
+Apply the power estimate twice and use \(z^q\in p^tV\).
+Here and below the inertia relations in \(\bar G_t\) are the images
+of those in \(G_{s+t}\). Thus the projection factors as
+\(\rho_t:\bar C_t\twoheadrightarrow V/p^{t-1}V\), proving the
+right inclusion in (7).
+
+For the left inclusion put \(J=\sum_{g\in H}(g-1)V\).
+Commutators in \(\bar G_t\) kill \(qJ\), since
+\((g^q-1)V=q(g-1)V\). If \(x\) is an inertia lift at the base,
+then \([x^q,y]\) for *any* \(y\in\bar G_0\) dies in \(\bar C_t\)
+as a product of inertia elements. It equals \(qU_q(g)[x,y]\).
+Subtracting the error after multiplication by \(p\) shows that
+\(pq[x,y]\in K_t\). Modulo \(J\), commutators are alternating
+bilinear on \(H\) and generate \(D_0/J\). As \(p^cH\subset I\),
+we obtain \(p^{t+c+1}D_0\subset K_t\).
+The power estimate now shows that
+\[
+      \bar G_0\longrightarrow\bar C_t,\qquad
+                  x\longmapsto p^{c+2}[x^q]_{\bar C_t}
+\]
+is a homomorphism. Indeed the product error lies in \(p^{t-1}D_0\),
+so multiplication by \(p^{c+2}\) puts it in \(K_t\). The map kills inertia and factors
+through \(\bar C_0\).
+On \(V\) it multiplies by \(p^{t+c+2}\), proving (7).
+
+### The image of a long jump
+
+On \(V\) a jump of length \(a\) from \(s+t\) is the product of the
+two sums \(S_{p^a}(g_i^{p^t})\). Its image before taking relations
+is precisely \(p^{2a}V\). By (7), if \(V\ne0\), vanishing requires
+\(2a\ge t+a-1\) whenever \(t\ge1\).
+
+We check the contribution of the two remaining generators. For
+\(t\ge c+1\) first jump by \(c\). The whole image in \(\bar C_{t+c}\)
+is represented by \(V\) by the group coordinate calculation.
+The generators \(x^{p^t},y^{p^t}\) transfer to zero under
+\(\rho_{t+c}\). Indeed use their ordered powers for coset representatives
+with exponents from 0 to \(p^c-1\). Modulo \(p^{t+c-1}V\)
+the generators commute since \(2t\ge t+c-1\), so the coset cycles
+give only powers of the section at \(t+c\). Thus any representatives
+of these images in \(V\) lie in \(p^{t+c-1}V\subseteq p^{2c}V\).
+The \(V\) generators already supply exactly the image of \(p^{2c}V\).
+Continuing by transfer on \(V\) proves the image formula modulo
+\(\operatorname{im}P\) for every \(a\ge c\).
+
+For the first equality of (6) take \(n=s+t\), \(t\ge c+1\), and
+\(a\ge R+\max(c,\lceil e/2\rceil)\). Stop \(R\) steps short.
+At that level the image agrees with the image of \(p^{2(a-R)}Y\)
+after adding \(\operatorname{im}P\) to both. The last \(R\) steps
+kill that error. On \(p^{2(a-R)}Y\) projection to \(V\) is injective
+since \(2(a-R)\ge e\). The two sums therefore take this subgroup
+onto \(p^{2a}Y\), proving the first equality without a module splitting.
+
+For the second, the classes of the two lifts at level \(s+t\), \(t\ge1\),
+have uniformly bounded order. Indeed their \(p^c\)-multiples lie in
+\(W_{s+t}\) and vanish under \(\rho_t\). Modulo \(\operatorname{im}P\)
+these multiples are therefore represented by \(p^{t-1}V\). By (7)
+they are killed there by \(p^{b+c+3}\). Hence \(p^{b+2c+3+e}\) kills
+both original lift classes. Together with \(W_{s+t}\) they generate
+\(C_{s+t}\), so imposing also \(2a\ge b+2c+3+e\) proves (6).
+For \(V\ne0\), (7) now gives for all sufficiently large \(t\)
+\[
+ t-1\le \log_p\exp W_{s+t}=\log_p\exp C_{s+t}\le t+b+c+2+e.
+\]
+In particular \(t-1\le\kappa(s+t)\le t+b+c+2+e\) for all sufficiently
+large \(t\). This proves both finite rows.
+
+### An exact offset with finite torsion
+
+Continue with pseudo-null \(Y\) in rank two. Assume \(P\) finite,
+\(V\ne0\) and one prime over \(p\) with open decomposition.
+Its inertia has positive rank because the residue quotient is
+procyclic. Local lifts centralize inertia by injectivity on inertia
+and commutativity downstairs. An inertia element and another local
+element with independent images thus split the extension over an
+open subgroup. Increase \(s\) so the section is defined on \(H\).
+Choose an additive splitting \(Y=P\oplus V\) and shrink \(H\) further
+so it acts trivially on \(P\) and preserves the splitting. This is
+possible by taking the action trivial modulo \(p^{\max(e,2)}Y\).
+
+In the fixed lattice \(V\oplus H\), the relations for \(\bar C_t\)
+inside \(V\oplus p^tH\) are \(p^t\) times the lattice \(\mathcal R_t\)
+generated by \(J\oplus0\) and \((U_{p^t}(g)z,g)\) for inertia
+elements \((z,g)\) at the base modulo \(P\). This follows by
+abelianizing the semidirect product and taking powers in inertia.
+For \(t\ge e\) all these relations have zero \(P\)-coordinate
+upstairs as well. In particular
+\(W_{s+t}\simeq P\oplus V/p^t(\mathcal R_t\cap V)\), identifying \(V\) with
+the first summand of the fixed lattice.
+
+These lattices stabilize. They all contain \(p\mathcal R_0\), where
+\(\mathcal R_0\) denotes the relation lattice at \(t=0\), since
+\(p(U_q(g)-1)V\subset J\). That lattice has finite index by
+finiteness of \(\bar C_0\). For any fixed precision the matrices
+\(U_{p^t}(g)\) eventually stabilize modulo that precision uniformly
+in \(g\). Indeed the \(i\)-th summand has valuation at least
+\(2(i-1)-v_p(i)\), and for each fixed \(i\) the binomial coefficient
+converges as \(p^t\to0\) in \(\mathbb Z_p\). Thus the generators
+stabilize modulo the common open sublattice. With \(\mathcal R_\infty\) the
+eventual lattice and \(p^\beta=\exp(V/(\mathcal R_\infty\cap V))\), we have
+\(\log_p\exp W_{s+t}=t+\beta\) eventually. The lower bound forces
+the minimizing jump into the range of (6), so
+\(\kappa(s+t)=t+\beta\) eventually.
+
+### Why capitulation detects pseudo-nullity
+
+We prove the converse in every rank \(d\ge2\), for both conventions
+at infinity and without a decomposition hypothesis. Assume the
+direct limit is zero. Retain the saturated base \(H=p^s\Gamma\)
+and use \(\Lambda=\Lambda(H)\), \(J_m=\ker(\Lambda\to
+\mathbb Z_p[H/H_m])\). Here we work with the original \(G_s,Y\)
+before removing any torsion. The module \(Y\) is finitely generated
+over \(\Lambda\). Indeed \(Y_H\to G_s^{\rm ab}\) has kernel an image
+of \(\bigwedge^2 H\) as in Proposition 4, and the abelianization is
+generated over \(\mathbb Z_p\) by finitely many inertia groups and
+lifts of a finite class group. Apply compact Nakayama. It suffices to
+prove pseudo-nullity over \(\Lambda\), since the larger algebra is
+finite free over it and going down bounds the height of a contracted
+prime by its original height.
+
+Otherwise choose a height-one support prime \((f)\) of the regular
+local factorial ring \(\Lambda\), and a nonzero \(\Lambda\)-map
+\(\phi:Y\to S=\Lambda/(f)\). Such a map exists by local Nakayama,
+taking a nonzero functional after tensoring with the fraction field
+of \(S\) and clearing denominators on finitely many generators.
+Take \(b_0\in H\) with \(b_0-1\ne0\) in \(S\), possible since
+\(d\ge2\), and lift it to \(b_1\in G_s\). Define
+\[
+          d_b(x)=\phi([x,b_1]),\qquad x\in G_s .
+\]
+This is a continuous crossed homomorphism since
+\([xy,b_1]=x[y,b_1]x^{-1}[x,b_1]\). On \(Y\) it is
+\((1-b_0)\phi\), and on \(G_{s+m}\) it is additive modulo \(J_m S\).
+
+Use bases of the nonzero projected inertia subgroups in \(H\),
+one per ramified prime at \(s\). Their elements \(\tau\) are primitive by
+saturation. Let \(T\in S\) be the product of those \(\tau-1\)
+which are nonzero in \(S\), with empty product 1. For each basis element
+take its lift \(h\) in any conjugate inertia group. Then
+\(d_b(h^{p^m})=S_{p^m}(\tau)d_b(h)\). Multiplication by \(T\)
+kills this modulo \(J_m S\) unless \(\tau=1\) in \(S\), in which
+case the sum is \(p^m\). These powers generate the deeper inertia.
+Consequently \(T d_b\) induces maps
+\[
+ C_{s+m}\longrightarrow
+ \begin{cases}
+ S/J_m S &\text{if no factor was omitted},\\
+ S/(J_m,p^m)S &\text{otherwise}.
+ \end{cases}
+\]
+Choose \(y\in Y\) with \(w=T(1-b_0)\phi(y)\ne0\). At each \(s+m\),
+the map just constructed takes the class of \(y\) to the residue
+of \(w\). For every \(n\) there is \(m>n\) killing its class from \(s+n\).
+Writing \(\nu_{n,m}\) for the sum over \(H_n/H_m\), we have
+\(\nu_{n,m}w=0\) in the indicated target by transfer.
+
+If a factor was omitted, then \((f)=(\tau-1)\) since \(\tau\) is
+primitive. In a basis starting with \(\tau\), transfer in \(S\)
+is \(p^{m-n}\) times transfer in the remaining variables. The latter
+repeats the coefficients of the level \(n\) group ring on each coset.
+Hence \(w\in (J_n,p^n)S\) for every \(n\), a contradiction by
+separatedness.
+
+If none was omitted, lift \(w\) to \(w_0\in\Lambda\). In
+\(A_m=\mathbb Z_p[H/H_m]\) we have
+\(\nu_{n,m}w_0=fz\) for some \(z\). At every character where \(f\)
+vanishes, \(w_0\) also vanishes, since its image in \(S/J_m S\)
+comes from the finite group \(C_{s+m}\) and evaluation takes values
+in characteristic zero. At a character nontrivial on \(H_n/H_m\)
+where \(f\) does not vanish, \(z\) vanishes by the equation. Thus
+\(w_0z\) is invariant under \(H_n/H_m\), by character decomposition
+over \(\overline{\mathbb Q}_p\) and torsion-freeness of \(A_m\).
+Integrally the invariants are exactly the image of the injective
+coefficient repetition \(A_n\to A_m\) given by \(\nu_{n,m}\).
+Write \(w_0z=\nu_{n,m}z'\). Multiplying the equation by \(w_0\)
+and cancelling repetition gives \(w_0^2=fz'\) in \(A_n\).
+Hence \(w^2\in J_n S\) for every \(n\), again impossible in the
+domain \(S\). In both cases separatedness follows since the ideals
+\(J_n\) tend to zero in the maximal ideal topology by the binomial
+expansion of the basis powers. This proves the converse and Theorem 5.
 
 For a totally real starting field in Theorem 2 the one-variable
 conclusion about capitulation also follows directly. Pseudo-nullity
@@ -571,6 +863,21 @@ not proof inputs for Theorems 1, 2 or 5.
   pseudo-nullity, with \(p\) odd. It has no separate (Dec) to drop.
   Theorem 5 gives the direct-limit conclusion in the towers here by
   a different argument valid also at two.
+* **Lai and Tan.** For ordinary classes
+  [Theorem 1 and §2.3](https://arxiv.org/pdf/1903.03262v2)
+  prove pseudo-nullity of the norm limit of the eventual capitulation
+  kernels in a \(\mathbb Z_p^d\)-extension. Thus the qualitative
+  converse for ordinary classes is already a consequence, since for
+  zero direct limit those kernels are the whole groups. Their primed
+  groups quotient out primes above \(p\). The commutator argument
+  here works directly with either convention at infinity.
+* **Caldarola.** In rank one
+  [§3, Definition 4 and Proposition 2](https://seminariomatematico.polito.it/rendiconti/78-1/0.pdf)
+  use parameters for stabilization of capitulation kernels and the
+  maximal finite submodule. In particular \(h(n)-n\) eventually
+  equals the logarithmic exponent of that finite submodule.
+  Here the delay concerns the entire group and allows an infinite
+  bounded-exponent submodule in rank two.
 * **Marshall.** [Theorem 6](https://www.impan.pl/shop/en/publication/transaction/download/product/83108)
   gives going up inside the full tower for \(p>5\), with \(\mu_p\)
   in the base, one prime above \(p\) remaining nonsplit, a bound of one
@@ -628,8 +935,10 @@ directly.
 ## Review scope
 
 Internal written proofs. Independent review should check the single
-homomorphism in (2), deletion and restoration in (3), the choice
-of a primitive direction including finite-order characters, the
-integral transfer estimate (6)–(7) and the residual support in (8).
+homomorphism in (2), deletion and restoration in (3), the simultaneous
+choice of primitive lines including finite-order characters, the
+uniform Frobenius estimate, commutator divisibility at two, the
+image and lattice bounds (6)–(7), the finite-torsion offset, both
+height-one cases in the converse and the residual support in (8).
 The starting GGC assumption remains an arithmetic input for each
 application of inheritance.
