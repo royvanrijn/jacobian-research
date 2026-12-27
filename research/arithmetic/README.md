@@ -3131,8 +3131,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Density of central-value graphs in each certified twist family | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Arbitrary pair valuations and Jacobi signs beyond level 431 | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Conditional positive lower density by height for the central-value graph | Internal result | conditional | [Source](HECKE_RADO_FAMILY.md) |
+| Difference of higher Cassels–Tate forms on reductions of common lifts | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Four-Selmer near-companions detect eight-torsion over every number field | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Full lifting on one curve by twists at three-cycle primes | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Unbounded difference in the number of cyclic factors of maximal order | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Two-power Selmer near-companionship detects one extra division level over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 
-**Computed obligations:** 244 unresolved; 94 resolved within their exact scope.
+**Computed obligations:** 245 unresolved; 95 resolved within their exact scope.
 
 
 Scope limits:
@@ -3512,5 +3517,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
+- **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

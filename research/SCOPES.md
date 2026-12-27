@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 242 open; 93 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 243 open; 94 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -111925,7 +111925,7 @@ Tracked obligations from the catalogue:
 
 [Mazur-Rubin near-companion conjecture at n=4 for full S3 image](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex)
 
-**Exact scope:** Over a number field K, if Gal(K(E[2])/K)=S3 and E, A are n-Selmer near-companions over K (Mazur-Rubin Definition 7.12) with 4 | n, then E[4] and A[4] are isomorphic G_K-modules. At n=4 this is Mazur-Rubin Conjecture 7.15 under the image hypothesis. For n=2^k, k>=3, only the four-torsion is recovered.
+**Exact scope:** Over a number field K, if Gal(K(E[2])/K)=S3 and E, A are n-Selmer near-companions over K (Mazur-Rubin Definition 7.12) with 4 | n, then E[4] and A[4] are isomorphic G_K-modules. At n=4 this is Mazur-Rubin Conjecture 7.15 under the image hypothesis. This is the four-torsion step in the two-power hierarchy.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -112432,6 +112432,76 @@ Tracked obligations from the catalogue:
 **Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
 
 **Verification limits:** Only the zero-corank case at two is needed for finite Selmer. Nonvanishing implies finiteness by Kato. The leading-term input retains its conditional status.
+
+### ARITH-HECKE-COMMON-LIFT-DIFFERENCE
+
+[Difference of higher Cassels–Tate forms on reductions of common lifts](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+
+**Exact scope:** Over a number field with full residual S3 and a marking at 2^k, k>=2, take a common twist square at a fixed set S covering infinity, two and bad reduction, ramified only at split and three-cycle primes outside S. The strict 2^(k-1)-Selmer lifts for E work for A. On their reductions the sum of step k-1 forms is (1), the sum of split inertia pairings with the next division cocycle. Nonisomorphic modules at 2^(k+1) give an invertible cocycle value over the residual field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using identical global cochains in Morgan–Smith Definition 3.2 and matching local cocycle projections. No claim for arbitrary residual intersections.
+
+### ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER
+
+[Four-Selmer near-companions detect eight-torsion over every number field](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+
+**Exact scope:** If one curve has S3 image on two-torsion, 4-Selmer near-companionship is equivalent to Galois isomorphism at eight. For 4 dividing n, n-Selmer near-companionship forces the same isomorphism. This includes Mazur–Rubin at n=8 under this hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short internal route using the support in the proof of Morgan Theorem 5.8. The finite averaging induction is unnecessary here.
+
+### ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS
+
+[Full lifting on one curve by twists at three-cycle primes](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+
+**Exact scope:** Given an elliptic curve B over a number field with S3 image on B[2], a finite set T covering all bad, infinite and dyadic places and h>=1, infinitely many twists trivial on T and ramified at exactly h three-cycle primes preserve the marked 2-Selmer group and lift all of it to 2^(h+1)-Selmer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof via Morgan Proposition 3.3, the comparison of Theorem H and finite averages. Nonzero projected total wedge is required throughout. No asymptotic in conductor order.
+
+### ARITH-HECKE-TWO-POWER-SEPARATION
+
+[Unbounded difference in the number of cyclic factors of maximal order](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+
+**Exact scope:** Fix a number field, two curves with common S3 module at two, Galois isomorphism at 2^k and disagreement at 2^(k+1) for fixed k>=2. For every m>=1 infinitely many common twists square at a prescribed finite set give residual dimensions 2m+O(1) on both, free 2^k-Selmer on E and only O(1) factors of order 2^k on A, or the reverse. Constants are uniform in m.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument. The bounded loss at the fixed places is taken after twisting, on the full lower lifts. No assertion that the earlier forms on both curves vanish.
+
+### ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
+
+[Two-power Selmer near-companionship detects one extra division level over number fields](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+
+**Exact scope:** For elliptic curves over a number field K with one full S3 image at two and any k>=1, 2^k-Selmer near-companionship under common quadratic twists is equivalent to G_K-isomorphism of the 2^(k+1)-torsion. More generally, 2^k dividing n and n-Selmer near-companionship force that isomorphism. This gives the Mazur–Rubin conjecture for every two-power under that image hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal induction from Volume III and the bounded comparison on multiples of finite abelian groups. Specialist review, independent verification and priority assessment remain outstanding.
 
 ### Supporting statements and targets
 
@@ -115669,6 +115739,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
+- **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
+- **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.
 
 Tracked obligations from the catalogue:
 
@@ -115841,6 +115913,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
+- **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
 
 ## Combinatorics
 

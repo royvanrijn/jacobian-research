@@ -161848,7 +161848,7 @@
         {
           "id": "ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS",
           "title": "Mazur-Rubin near-companion conjecture at n=4 for full S3 image",
-          "scope": "Over a number field K, if Gal(K(E[2])/K)=S3 and E, A are n-Selmer near-companions over K (Mazur-Rubin Definition 7.12) with 4 | n, then E[4] and A[4] are isomorphic G_K-modules. At n=4 this is Mazur-Rubin Conjecture 7.15 under the image hypothesis. For n=2^k, k>=3, only the four-torsion is recovered.",
+          "scope": "Over a number field K, if Gal(K(E[2])/K)=S3 and E, A are n-Selmer near-companions over K (Mazur-Rubin Definition 7.12) with 4 | n, then E[4] and A[4] are isomorphic G_K-modules. At n=4 this is Mazur-Rubin Conjecture 7.15 under the image hypothesis. This is the four-torsion step in the two-power hierarchy.",
           "canonical_source": "../results/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex",
           "checker": null,
           "artifact_hash": null,
@@ -162784,6 +162784,126 @@
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
               "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
               "locator": "Corollary (Conditional transfer by height)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+          "title": "Difference of higher Cassels–Tate forms on reductions of common lifts",
+          "state": "proved",
+          "scope": "Over a number field with full residual S3 and a marking at 2^k, k>=2, take a common twist square at a fixed set S covering infinity, two and bad reduction, ramified only at split and three-cycle primes outside S. The strict 2^(k-1)-Selmer lifts for E work for A. On their reductions the sum of step k-1 forms is (1), the sum of split inertia pairings with the next division cocycle. Nonisomorphic modules at 2^(k+1) give an invertible cocycle value over the residual field.",
+          "canonical_source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using identical global cochains in Morgan–Smith Definition 3.2 and matching local cocycle projections. No claim for arbitrary residual intersections.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "locator": "Proposition (Difference on common lower lifts)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER",
+          "title": "Four-Selmer near-companions detect eight-torsion over every number field",
+          "state": "proved",
+          "scope": "If one curve has S3 image on two-torsion, 4-Selmer near-companionship is equivalent to Galois isomorphism at eight. For 4 dividing n, n-Selmer near-companionship forces the same isomorphism. This includes Mazur–Rubin at n=8 under this hypothesis.",
+          "canonical_source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Short internal route using the support in the proof of Morgan Theorem 5.8. The finite averaging induction is unnecessary here.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "locator": "Corollary (Four-Selmer detection over number fields)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+          "title": "Full lifting on one curve by twists at three-cycle primes",
+          "state": "proved",
+          "scope": "Given an elliptic curve B over a number field with S3 image on B[2], a finite set T covering all bad, infinite and dyadic places and h>=1, infinitely many twists trivial on T and ramified at exactly h three-cycle primes preserve the marked 2-Selmer group and lift all of it to 2^(h+1)-Selmer.",
+          "canonical_source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof via Morgan Proposition 3.3, the comparison of Theorem H and finite averages. Nonzero projected total wedge is required throughout. No asymptotic in conductor order.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "locator": "Lemma (Prescribing zero forms)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-POWER-SEPARATION",
+          "title": "Unbounded difference in the number of cyclic factors of maximal order",
+          "state": "proved",
+          "scope": "Fix a number field, two curves with common S3 module at two, Galois isomorphism at 2^k and disagreement at 2^(k+1) for fixed k>=2. For every m>=1 infinitely many common twists square at a prescribed finite set give residual dimensions 2m+O(1) on both, free 2^k-Selmer on E and only O(1) factors of order 2^k on A, or the reverse. Constants are uniform in m.",
+          "canonical_source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument. The bounded loss at the fixed places is taken after twisting, on the full lower lifts. No assertion that the earlier forms on both curves vanish.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "locator": "Theorem (Unbounded separation at the first differing level)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+          "title": "Two-power Selmer near-companionship detects one extra division level over number fields",
+          "state": "proved",
+          "scope": "For elliptic curves over a number field K with one full S3 image at two and any k>=1, 2^k-Selmer near-companionship under common quadratic twists is equivalent to G_K-isomorphism of the 2^(k+1)-torsion. More generally, 2^k dividing n and n-Selmer near-companionship force that isomorphism. This gives the Mazur–Rubin conjecture for every two-power under that image hypothesis.",
+          "canonical_source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal induction from Volume III and the bounded comparison on multiples of finite abelian groups. Specialist review, independent verification and priority assessment remain outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "locator": "Theorem (Two-power near-companions)."
             }
           ]
         }
@@ -163802,6 +163922,12 @@
           "kind": "mathematical",
           "question": "Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?",
           "source": "arithmetic/HECKE_RADO_FAMILY.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+          "kind": "verification",
+          "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.",
+          "source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md"
         }
       ],
       "scope_notes": [
@@ -164347,7 +164473,9 @@
         "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
-        "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
+        "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
+        "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
+        "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -511075,6 +511203,99 @@
           }
         ],
         "next_action": "Control the joint frequency of strict vanishing and the finite ordinary comparison in the auxiliary semistable family, or supply an independent valuation theorem. The fixed-twist density does not give a height estimate."
+      },
+      {
+        "id": "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+        "title": "One extra power of two suffices for near-companionship",
+        "scope": "Mazur–Rubin, arXiv:1203.0620 §7.3 Theorem 7.12 (print 7.13), p=2. A Galois isomorphism at 2^(k+1) gives 2^k-Selmer near-companionship over every finite extension of the number field. Only the base field is needed here.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "locator": "Theorem (Two-power near-companions)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-MORGAN-PRESCRIPTION-SUPPORT",
+        "title": "Morgan’s single pairing prescription with restricted ramification",
+        "scope": "Morgan, arXiv:2309.02374v2 §2 and proof of Theorem 5.8, pp. 17–18. For an elliptic curve over a number field with full S3 image, one can kill the first form while preserving its marked 2-Selmer group, protecting any fixed finite set and allowing new ramification only at three-cycles. The zero form is admissible by the origin and Lemma 5.7. The support follows from the construction, with no count of new primes asserted.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "locator": "The direct argument at height one"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-TWO-POWER-SEPARATION",
+        "title": "Choice of split primes and separation by the last form",
+        "scope": "Adapt the split-prime construction of Theorem III.6.1 to prescribe an invertible value of the next division cocycle. After full lifting on E, imposing zero localisation on the lower lifts at the fixed set has bounded cost. Restriction of the split block form still has rank 2m minus a bounded error. The argument applies independently of how full lifting was obtained.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "locator": "Theorem (Unbounded separation at the first differing level)."
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
+        "title": "Higher Selmer groups detect higher torsion over number fields",
+        "scope": "For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "locator": "Theorem (Unbounded separation at the first differing level)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+        "title": "Review the two-power near-companion proof over number fields",
+        "scope": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "locator": "Scope and review"
+          }
+        ],
+        "next_action": "Check the isogeny comparison on the paired Weil restrictions and the common distribution for all off-diagonal terms, then reconstruct the local Kummer comparison and the uniform dimension bound."
       }
     ],
     "implications": [
@@ -795147,6 +795368,112 @@
           "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
           "locator": "Corollary (Conditional transfer by height)."
         }
+      },
+      {
+        "id": "RULE-HECKE-COMMON-LIFT-DIFFERENCE",
+        "premises": [
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-RADO-RELAXED-LIFT"
+        ],
+        "conclusion": "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "locator": "Proposition (Difference on common lower lifts)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-NUMBER-FIELD-FOUR-SELMER",
+        "premises": [
+          "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+          "SRC-HECKE-TWO-POWER-SEPARATION",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-HECKE-MORGAN-PRESCRIPTION-SUPPORT",
+          "ARITH-HECKE-SPECTRUM-NEAR",
+          "ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS",
+          "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY"
+        ],
+        "conclusion": "ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "locator": "Corollary (Four-Selmer detection over number fields)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ONE-CURVE-HIGHER-LIFTS",
+        "premises": [
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "locator": "Lemma (Prescribing zero forms)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWO-POWER-SEPARATION",
+        "premises": [
+          "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+          "SRC-HECKE-TWO-POWER-SEPARATION",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-POWER-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "locator": "Theorem (Unbounded separation at the first differing level)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWO-POWER-NEAR-COMPANIONS",
+        "premises": [
+          "ARITH-HECKE-TWO-POWER-SEPARATION",
+          "ARITH-HECKE-SPECTRUM-NEAR",
+          "ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS",
+          "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "locator": "Theorem (Two-power near-companions)."
+        }
+      },
+      {
+        "id": "CLOSE-GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
+        "premises": [
+          "ARITH-HECKE-TWO-POWER-SEPARATION"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "locator": "Deduction for near-companions"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -912407,6 +912734,15 @@
                 "ARITH-HECKE-RADO-FAMILY-TYPES",
                 "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "Theorem (Unbounded separation at the first differing level).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+                "EXT-HECKE-SPLIT-KUMMER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -912620,6 +912956,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-SHA-ELLIPTIC"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "A finite averaging argument for all heights",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS"
               ]
             }
           ],
@@ -913260,6 +913604,15 @@
               "nodes": [
                 "EXT-HECKE-RADO-RELAXED-LIFT",
                 "ARITH-HECKE-RADO-RELAXED-LIFT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "Lifts and pairings and equation (1), Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "EXT-HECKE-RADO-RELAXED-LIFT"
               ]
             }
           ],
@@ -914088,6 +914441,23 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-RADO-RELAXED-LIFT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "The direct argument at height one, Theorem 5.8 and its proof",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRESCRIPTION-SUPPORT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "One prime, Proposition 3.3 and §2.2 (2.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS"
               ]
             }
           ],
@@ -915989,6 +916359,14 @@
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "Theorem (Two-power near-companions).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY"
+              ]
             }
           ]
         },
@@ -916210,6 +916588,14 @@
               "path": "../results/hecke-algebras-and-arithmetic-at-2/introduction.tex",
               "locator": "Two-Selmer ranks detect four-torsion",
               "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "Theorem (Two-power near-companions).",
+              "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
               ]
@@ -923021,6 +923407,32 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Inspected the singular-series average and sieve treatment of fixed factorial moments. The required progression bound is proved directly."
+        },
+        {
+          "id": "REF-HECKE-KIM-TWISTED-NEAR-COMPANIONS",
+          "title": "p-twisted Selmer near-companion curves",
+          "citation": "Minseok Kim, arXiv:2504.10896v3, Definition 1.5 and Theorems 1.6–1.7.",
+          "identifiers": {
+            "arxiv": "2504.10896"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2504.10896#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The introduction defines twists by characters into mu_p and compares p-Selmer dimensions, with field equality under listed hypotheses. This comparison does not imply the higher quadratic-twist statement.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "locator": "Theorem (Two-power near-companions).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1275839,6 +1276251,89 @@
           "gaps": [],
           "explanation": "Primitive plus symbols and quartic norm projections at six conductors.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+            "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+            "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+            "ARITH-HECKE-TWO-POWER-SEPARATION",
+            "ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER",
+            "SRC-HECKE-TWO-POWER-SEPARATION"
+          ],
+          "dependencies": [
+            "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+            "EXT-HECKE-MORGAN-PRESCRIPTION-SUPPORT",
+            "ARITH-HECKE-SPECTRUM-NEAR",
+            "ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SPLIT-KUMMER"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
+            "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
+          ],
+          "explanation": "The common-lift calculation and single-curve prescription give two-power detection over number fields. The height-one route via Morgan is separate from the finite averaging argument.",
+          "statements": [
+            {
+              "locator": "Theorem (Two-power near-companions).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (Two-power near-companions).",
+              "nodes": [
+                "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Difference on common lower lifts).",
+              "kind": "proposition",
+              "line": 115,
+              "title": "Proposition (Difference on common lower lifts).",
+              "nodes": [
+                "ARITH-HECKE-COMMON-LIFT-DIFFERENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Prescribing zero forms).",
+              "kind": "lemma",
+              "line": 179,
+              "title": "Lemma (Prescribing zero forms).",
+              "nodes": [
+                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Unbounded separation at the first differing level).",
+              "kind": "theorem",
+              "line": 432,
+              "title": "Theorem (Unbounded separation at the first differing level).",
+              "nodes": [
+                "ARITH-HECKE-TWO-POWER-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Four-Selmer detection over number fields).",
+              "kind": "corollary",
+              "line": 564,
+              "title": "Corollary (Four-Selmer detection over number fields).",
+              "nodes": [
+                "ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },
