@@ -506984,6 +506984,45 @@
         "topics": [
           "jacobian"
         ]
+      },
+      {
+        "id": "PIS-MANY-LABEL-SIGNED-INTEGRAL",
+        "title": "A signed separable lower bound for the one-reserved-label gain",
+        "kind": "claim",
+        "scope": "When the cutoff lies in the retained square, (2) lower bounds the reserved-label advantage by scalar moments with a CDF product allowance, one-sided exponential remainder and omitted simplex tails.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML1 proof (1)–(2)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-LABEL-ARB-ENCLOSURES",
+        "title": "Directed enclosures for the two finite reserved-label comparisons",
+        "kind": "claim",
+        "scope": "The cutoff lies in (11.06,20) in each row. At 220 bits and N=16 expression (2) exceeds 3.89e-46 and 6.44e-46 respectively.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/check_positive_many_label_counterexample.py",
+            "sha256": "fd312df2a466abdade46688b7a39760fc7c67189724d00ec3c67f5e5bc7dfc67",
+            "locator": "check, moment, debit and the two main assertions"
+          },
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML1 final paragraph and replay command"
+          }
+        ]
       }
     ],
     "implications": [
@@ -789180,6 +789219,21 @@
           "locator": "Exact controls by monic division."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+        "premises": [
+          "PIS-MANY-LABEL-ARB-ENCLOSURES",
+          "PIS-MANY-LABEL-SIGNED-INTEGRAL"
+        ],
+        "conclusion": "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "locator": "ML1 (2), cutoff and directed estimates for the two rows"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1266525,7 +1266579,9 @@
             "EXT-PIS-LU-FIRST-TRANSITION",
             "EXT-PIS-ZHANG-YANG-MANY-LABEL-VOTING",
             "EXT-PIS-LU-PAIR-TRANSITIVE",
-            "PIS-LARGE-LABEL-FIRST-CONTACT-TIE"
+            "PIS-LARGE-LABEL-FIRST-CONTACT-TIE",
+            "PIS-MANY-LABEL-SIGNED-INTEGRAL",
+            "PIS-MANY-LABEL-ARB-ENCLOSURES"
           ],
           "dependencies": [
             "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
@@ -1266551,7 +1266607,8 @@
           "sha256": "fd312df2a466abdade46688b7a39760fc7c67189724d00ec3c67f5e5bc7dfc67",
           "role": "evidence",
           "claims": [
-            "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES"
+            "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+            "PIS-MANY-LABEL-ARB-ENCLOSURES"
           ],
           "dependencies": [],
           "gaps": [

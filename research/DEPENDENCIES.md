@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21935 claim/source nodes, 17752 implication rules and 152 documented equivalence components. conditional: 201; falsified: 49; open: 748; proved: 20936; unmapped: 1.
+The graph contains 21937 claim/source nodes, 17753 implication rules and 152 documented equivalence components. conditional: 201; falsified: 49; open: 746; proved: 20941.
 
 The complete endpoint inventory contains 937 records. Curated topic obligation lists omit 141 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2618,7 +2618,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [GAUSSIAN-H21-DEGREE-TWELVE-FOUR-ROOT-REDUCTION](moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md) | proved | partial | none in declared routes |
 | [GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM](moments/vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md) | proved | partial | none in declared routes |
 | [GAUSSIAN-H21-CONSTANT-FACE-NONNEGATIVE-CHARGES](moments/vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md) | proved | partial | none in declared routes |
-| [PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES](plurality-stability/MANY_LABEL_TRANSITIONS.md) | unmapped | partial | PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES (unmapped) |
+| [PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES](plurality-stability/MANY_LABEL_TRANSITIONS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -3232,7 +3232,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 88 routes (6078 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 88 routes (6080 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

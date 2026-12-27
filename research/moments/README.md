@@ -2197,7 +2197,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Reduction of degree twelve to the four-root column | Internal result | proved | [Source](vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md) |
 | Every two-pole highest column has infinitely many nonzero even Gaussian moments | Internal result | proved | [Source](vanishing/GAUSSIAN_TWO_POLE_MOMENT_TRANSFORM.md) |
 | Only nonnegative charges can occur on the constant-coordinate face of a failure | Internal result | proved | [Source](vanishing/GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md) |
-| Two explicit positive-correlation counterexamples with one reserved label | Internal result | unmapped | [Source](../plurality-stability/MANY_LABEL_TRANSITIONS.md) |
+| Two explicit positive-correlation counterexamples with one reserved label | Internal result | proved | [Source](../plurality-stability/MANY_LABEL_TRANSITIONS.md) |
 
 **Computed obligations:** 65 unresolved; 40 resolved within their exact scope.
 
