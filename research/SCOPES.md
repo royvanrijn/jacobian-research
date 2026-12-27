@@ -39534,6 +39534,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof audit and exact check of 328 normalized points and residue ranks with Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION
+
+[A collision at seventeen is compulsory for every axial root count](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md)
+
+**Exact scope:** For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair with h=A^28, the roots of the normalized axial product AU must collide at some place over 17 after two maximally distant roots are sent to zero and one. The scalar field at 17 has residue degree prime to three, its moment entries reduce after common normalization to 1 or 10, and every ratio of distinct scalar leading coefficients has a place where its sixteenth power differs from one by an element of valuation one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS
+
+[Contact at infinity restricts the collision to six partitions through twenty axial roots](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md)
+
+**Exact scope:** For 14, 16, 18 or 20 roots of A in the noninvertible (16,24) profile, at a place with a collision above 17 there is a balanced disc containing 14 or 18 roots of A whose residue classes have one of six listed pairs of count patterns for A and U. The disc may be proper. The proof bounds normalized contact in a balanced group by the sum of the contacts of its balanced children when all children are balanced.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION
+
+[Reduction at seventeen excludes fourteen, sixteen, eighteen and twenty axial roots](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md)
+
+**Exact scope:** For a noninvertible characteristic-zero planar (16,24) Keller pair with h=A^28, the squarefree A cannot have 14, 16, 18 or 20 roots. Residue equations rule out the six collision patterns, using a tenth coefficient and the residue degree in the last pattern. Combined with the preceding exclusions this forces even r=deg A at least 22 and geometric degree 21r at least 462.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848
+
+[Common partial degree 24 with leading-coefficient degree below 1848](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md)
+
+**Exact scope:** Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 1848 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

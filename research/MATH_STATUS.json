@@ -59226,6 +59226,80 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal proof audit and exact check of 328 normalized points and residue ranks with Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+          "title": "A collision at seventeen is compulsory for every axial root count",
+          "scope": "For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair with h=A^28, the roots of the normalized axial product AU must collide at some place over 17 after two maximally distant roots are sent to zero and one. The scalar field at 17 has residue degree prime to three, its moment entries reduce after common normalization to 1 or 10, and every ratio of distinct scalar leading coefficients has a place where its sixteenth power differs from one by an element of valuation one.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+          "artifact_hash": "sha256:424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_seventeen.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+          "title": "Contact at infinity restricts the collision to six partitions through twenty axial roots",
+          "scope": "For 14, 16, 18 or 20 roots of A in the noninvertible (16,24) profile, at a place with a collision above 17 there is a balanced disc containing 14 or 18 roots of A whose residue classes have one of six listed pairs of count patterns for A and U. The disc may be proper. The proof bounds normalized contact in a balanced group by the sum of the contacts of its balanced children when all children are balanced.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+          "artifact_hash": "sha256:424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_seventeen.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+          "title": "Reduction at seventeen excludes fourteen, sixteen, eighteen and twenty axial roots",
+          "scope": "For a noninvertible characteristic-zero planar (16,24) Keller pair with h=A^28, the squarefree A cannot have 14, 16, 18 or 20 roots. Residue equations rule out the six collision patterns, using a tenth coefficient and the residue degree in the last pattern. Combined with the preceding exclusions this forces even r=deg A at least 22 and geometric degree 21r at least 462.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+          "artifact_hash": "sha256:424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_seventeen.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+          "title": "Common partial degree 24 with leading-coefficient degree below 1848",
+          "scope": "Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 1848 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer."
         }
       ],
       "open_questions": [
@@ -486908,6 +486982,101 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+        "title": "Evidence for a collision at seventeen is compulsory for every axial root count",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair with h=A^28, the roots of the normalized axial product AU must collide at some place over 17 after two maximally distant roots are sent to zero and one. The scalar field at 17 has residue degree prime to three, its moment entries reduce after common normalization to 1 or 10, and every ratio of distinct scalar leading coefficients has a place where its sixteenth power differs from one by an element of valuation one.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+            "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+            "locator": "Proposition PlanarAxialSeventeenCollision."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "locator": "scalars, QUINTIC and EVEN"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+        "title": "Evidence for contact at infinity restricts the collision to six partitions through twenty axial roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For 14, 16, 18 or 20 roots of A in the noninvertible (16,24) profile, at a place with a collision above 17 there is a balanced disc containing 14 or 18 roots of A whose residue classes have one of six listed pairs of count patterns for A and U. The disc may be proper. The proof bounds normalized contact in a balanced group by the sum of the contacts of its balanced children when all children are balanced.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+            "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+            "locator": "Proposition PlanarAxialSeventeenPartitions."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "locator": "partitions and contact"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+        "title": "Evidence for reduction at seventeen excludes fourteen, sixteen, eighteen and twenty axial roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a noninvertible characteristic-zero planar (16,24) Keller pair with h=A^28, the squarefree A cannot have 14, 16, 18 or 20 roots. Residue equations rule out the six collision patterns, using a tenth coefficient and the residue degree in the last pattern. Combined with the preceding exclusions this forces even r=deg A at least 22 and geometric degree 21r at least 462.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+            "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+            "locator": "Theorem PlanarAxialSeventeenExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "locator": "eleven, eight and fourteen"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 1848",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 1848 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+            "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+            "locator": "Corollary PlanarPartialTwentyFourCutoffEighteenFortyEight."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
       }
     ],
     "implications": [
@@ -758259,6 +758428,83 @@
           "locator": "Truncate before the last index, (3) and (4), uniform slope (1) and linked functional (5) with test (6)."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-QUARTIC-FIELD",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+          "locator": "Proposition PlanarAxialSeventeenCollision."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+          "locator": "Proposition PlanarAxialSeventeenPartitions."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+          "locator": "Theorem PlanarAxialSeventeenExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+          "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+          "locator": "Corollary PlanarPartialTwentyFourCutoffEighteenFortyEight."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -882428,6 +882674,15 @@
               "role": "context",
               "nodes": [
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+              "locator": "The two sets of data, comparison with Section 4",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS"
               ]
             }
           ],
@@ -1223004,6 +1223259,86 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for signed transfer masses, lag integration, refitting and junction charges in STX1–STX4."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
+          "sha256": "c1cff9e4fd192e32f6cd5a33d970409ec0baea27b1743825826ae389d6039eaf",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-QUARTIC-FIELD",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+            "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition PlanarAxialSeventeenCollision.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarAxialSeventeenPartitions.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarAxialSeventeenExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourCutoffEighteenFortyEight.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Arithmetic of the five scalar classes at 17, compulsory collision, descent of contact through balanced discs and the residue tests on all six possible partitions."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+          "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Scalar quintic and local units, exhaustive partition bounds, finite-field moment tests and the tenth coefficient for the fourteen-root child."
         }
       ]
     },

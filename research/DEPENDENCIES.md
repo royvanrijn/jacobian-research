@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21148 claim/source nodes, 17198 implication rules and 152 documented equivalence components. conditional: 200; falsified: 46; open: 744; proved: 20158.
+The graph contains 21156 claim/source nodes, 17202 implication rules and 152 documented equivalence components. conditional: 200; falsified: 46; open: 744; proved: 20166.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3695,6 +3695,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176](jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SIXTEEN-TWENTY-FOUR-AFFINE-SYMMETRY](jacobian/planar-degree-frontier/PLANAR_AXIAL_SYMMETRY.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848](jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4231,7 +4235,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1230 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1238 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -8011,7 +8015,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (741 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (742 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -14453,6 +14457,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (1014 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (1017 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
