@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections import deque
+from functools import cache
 import os
 from pathlib import Path, PurePosixPath, PureWindowsPath
 import re
@@ -176,6 +177,13 @@ def missing_source_closure(graph) -> list[dict]:
     Contextual sources on goals/obligations, non-established declarations and
     derived nodes are excluded. No hashes, evidence or catalogue bytes change.
     """
+    resolve = cache(lambda value: _source_path(value, graph.root, graph.repository))
+
+    @cache
+    def included(seeds):
+        return {resolve(item["path"]): item["path"]
+                for item in source_closure(seeds, graph.root, graph.repository)}
+
     missing = []
     for owner, node in graph.nodes.items():
         if graph.incoming.get(owner):
@@ -185,9 +193,15 @@ def missing_source_closure(graph) -> list[dict]:
         if node.get("status", node.get("recorded_state")) not in {"proved", "falsified", "refuted"}:
             continue
         paths = [source["path"] for source in node.get("sources", [])]
-        pinned = {_source_path(value, graph.root, graph.repository) for value in paths}
-        for item in source_closure(paths, graph.root, graph.repository):
-            if _source_path(item["path"], graph.root, graph.repository) not in pinned:
-                missing.append({"owner": owner, "path": item["path"]})
+        pinned = {resolve(value) for value in paths}
+        # Only TeX/Lean seeds can add paths. Traverse overlapping Lean
+        # imports together, preserving each TeX entrypoint's own context.
+        seeds = tuple(value for value in paths
+                      if resolve(value).suffix.lower() in _TEX_SUFFIXES | {".lean"})
+        if not seeds:
+            continue
+        reachable = included(seeds)
+        for path in reachable.keys() - pinned:
+            missing.append({"owner": owner, "path": reachable[path]})
     return sorted(missing, key=lambda item: (item["owner"], item["path"]))
 

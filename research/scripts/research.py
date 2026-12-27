@@ -5,19 +5,24 @@ from __future__ import annotations
 
 import argparse
 import ast
+from contextlib import contextmanager
+import fcntl
+from functools import cache
+import gc
 import hashlib
 import json
 import os
 from pathlib import Path
 import re
 import subprocess
+from tempfile import TemporaryDirectory
 
 from zipfile import ZipFile
 
 from dependency_graph import DependencyGraph, ENDPOINT_DEFAULT_ROLES, ENDPOINT_ROLES, GraphValidationError
-from external_artifacts import repository_path
+from external_artifacts import repository_path, sha256_file
 from dependency_sources import missing_source_closure
-from dependency_coverage import CoverageError, check_coverage, coverage_state, render_coverage, declarations
+from dependency_coverage import check_coverage, check_inventory, coverage_state, render_coverage, declarations
 from dependency_bounds import bounds_records, bound_comparisons
 from dependency_references import check_references, reference_state, render_references
 from dependency_tex_links import tex_proof_link_report, tex_proof_registration_issues
@@ -51,6 +56,13 @@ def validate(data: dict, *, graph=None, evaluation=None) -> tuple[int, int]:
     assert data["authority"] == "MATH_STATUS.json"
     topics = data["topics"]
     assert isinstance(topics, list) and topics, "no current research topics"
+
+    @cache
+    def parse_checker(path):
+        if path.suffix == ".py":
+            ast.parse(path.read_text(), filename=str(path))
+
+    resolve = cache(lambda value: (ROOT / value).resolve())
     topic_ids, result_ids = set(), set()
     for topic in topics:
         assert topic["id"] not in topic_ids, "duplicate topic"
@@ -81,16 +93,14 @@ def validate(data: dict, *, graph=None, evaluation=None) -> tuple[int, int]:
                 assert result["artifact_hash"] is None, f"hash without checker: {result['id']}"
             else:
                 checker_path = reference(checker)
-                expected = "sha256:" + hashlib.sha256(checker_path.read_bytes()).hexdigest()
+                expected = "sha256:" + sha256_file(checker_path)
                 assert result["artifact_hash"] == expected, f"changed checker source: {result['id']}"
-                if checker_path.suffix == ".py":
-                    ast.parse(checker_path.read_text(), filename=str(checker_path))
+                parse_checker(checker_path)
             for support in result.get("additional_checkers", []):
                 support_path = reference(support["path"])
-                actual = hashlib.sha256(support_path.read_bytes()).hexdigest()
+                actual = sha256_file(support_path)
                 assert actual == support["sha256"], f"changed supporting checker: {result['id']}"
-                if support_path.suffix == ".py":
-                    ast.parse(support_path.read_text(), filename=str(support_path))
+                parse_checker(support_path)
         for question in topic["open_questions"]:
             assert isinstance(question["question"], str) and question["question"].strip()
             reference(question["source"])
@@ -107,11 +117,11 @@ def validate(data: dict, *, graph=None, evaluation=None) -> tuple[int, int]:
             assert node["kind"] in {"source", "claim", "gap", "goal"}, (
                 f"unknown graph node kind: {node['id']}")
         for source in node.get("sources", []):
-            assert (ROOT / source["path"]).resolve() not in generated, (
+            assert resolve(source["path"]) not in generated, (
                 f"generated navigation cannot establish graph evidence: {node['id']}")
     for rule in graph.rules.values():
         if rule.get("proof"):
-            assert (ROOT / rule["proof"]["path"]).resolve() not in generated, (
+            assert resolve(rule["proof"]["path"]) not in generated, (
                 f"generated navigation cannot prove an implication: {rule['id']}")
     for topic in topics:
         assert isinstance(topic.get("scope_notes"), list) and topic["scope_notes"], (
@@ -133,7 +143,7 @@ def validate(data: dict, *, graph=None, evaluation=None) -> tuple[int, int]:
 
 def dependency_graph(data: dict) -> DependencyGraph | None:
     """Fixtures without a graph can still render; schema 2 validation requires it."""
-    return DependencyGraph(data, ROOT, REPOSITORY) if data.get("graph") else None
+    return DependencyGraph(data, ROOT, REPOSITORY, copy_data=False) if data.get("graph") else None
 
 
 def proved_named_assumptions(graph, evaluation: dict) -> list[dict]:
@@ -318,7 +328,8 @@ def render_research_index(data: dict, evaluation: dict | None = None) -> str:
     return "\n".join(lines)
 
 
-def navigation_outputs(data: dict, *, graph=None, evaluation=None) -> dict[Path, str]:
+def navigation_outputs(data: dict, *, graph=None, evaluation=None,
+                       covered=None, references=None) -> dict[Path, str]:
     graph = dependency_graph(data) if graph is None else graph
     if evaluation is None:
         evaluation = graph.evaluate(distinct_blockers=True) if graph else {}
@@ -335,17 +346,61 @@ def navigation_outputs(data: dict, *, graph=None, evaluation=None) -> dict[Path,
         outputs[ROOT / "DEPENDENCIES.md"] = render_dependency_report(data, graph, evaluation)
         outputs[ROOT / "SCOPES.md"] = render_scope_report(data, graph, evaluation)
         if data.get("graph", {}).get("coverage"):
-            outputs[ROOT / "COVERAGE.md"] = render_coverage(data, graph)
+            outputs[ROOT / "COVERAGE.md"] = render_coverage(data, graph, state=covered)
         outputs[ROOT / "BOUNDS.md"] = render_bounds(data, graph, evaluation)
         if data.get("graph", {}).get("external_references"):
-            outputs[ROOT / "REFERENCES.md"] = render_references(data, graph)
+            outputs[ROOT / "REFERENCES.md"] = render_references(data, graph, state=references)
     return outputs
 
 
-def check_navigation(data: dict, *, graph=None, evaluation=None) -> None:
-    for path, expected in navigation_outputs(data, graph=graph, evaluation=evaluation).items():
-        assert path.is_file() and path.read_text() == expected, (
-            f"{path.relative_to(ROOT)} is stale; run make render-navigation")
+@contextmanager
+def navigation_lock(mode):
+    """Only coordinate publication and comparison, never graph computation."""
+    fd = os.open(ROOT, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        fcntl.flock(fd, mode)
+        yield
+    finally:
+        os.close(fd)
+
+
+def catalogue_version():
+    info = STATUS.stat()
+    return info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns
+
+
+def publish_navigation(outputs, version):
+    """Stage complete pages first. A late render must not replace a newer one."""
+    with navigation_lock(fcntl.LOCK_EX):
+        if version != catalogue_version():
+            raise ValueError("MATH_STATUS.json changed during rendering; rerun make render-navigation")
+        cache_dir = ROOT / ".cache"
+        cache_dir.mkdir(exist_ok=True)
+        with TemporaryDirectory(dir=cache_dir, prefix="render-") as directory:
+            pending = {}
+            for path, content in outputs.items():
+                if path.is_symlink() or path.parent.resolve() != path.parent:
+                    raise ValueError(f"refusing to render through a symlink: {path}")
+                encoded = content.encode("utf-8")
+                if path.is_file() and path.read_bytes() == encoded:
+                    continue
+                staged = Path(directory) / str(len(pending))
+                staged.write_bytes(encoded)
+                if path.exists():
+                    staged.chmod(path.stat().st_mode & 0o777)
+                pending[path] = staged
+            if version != catalogue_version():
+                raise ValueError("MATH_STATUS.json changed during rendering; rerun make render-navigation")
+            for path, staged in pending.items():
+                staged.replace(path)
+
+
+def check_navigation(data: dict, **inputs) -> None:
+    outputs = navigation_outputs(data, **inputs)
+    with navigation_lock(fcntl.LOCK_SH):
+        for path, expected in outputs.items():
+            assert path.is_file() and path.read_text() == expected, (
+                f"{path.relative_to(ROOT)} is stale; run make render-navigation")
 
 
 def check_extracted_sources(meta: dict, directory: Path, sealed_names: set[str]) -> None:
@@ -550,7 +605,7 @@ def check_current_inputs(documents: list[Path] | None = None) -> int:
         for value, digest, base in declarations:
             path = reference(value, base)
             assert re.fullmatch(r"[0-9a-f]{64}", digest), f"invalid input digest: {document}"
-            actual = hashlib.sha256(path.read_bytes()).hexdigest()
+            actual = sha256_file(path)
             assert actual == digest, f"changed current input: {document.relative_to(ROOT)} -> {value}"
             checked += 1
     return checked
@@ -565,7 +620,7 @@ def source_markdown_mirrors(ledgers: list[Path] | None = None) -> set[Path]:
         for item in data.get("cached_primary_sources", []):
             path = reference(item["file"], ledger.parent)
             assert item["url"].startswith("https://"), f"source mirror lacks upstream URL: {path}"
-            actual = hashlib.sha256(path.read_bytes()).hexdigest()
+            actual = sha256_file(path)
             assert actual == item["sha256"], f"changed pinned upstream Markdown source: {path}"
             if path.suffix == ".md":
                 mirrors.add(path)
@@ -813,22 +868,28 @@ def main() -> None:
     gaps.add_argument("--role", choices=sorted(ENDPOINT_ROLES))
     gaps.add_argument("--json", action="store_true")
     args = parser.parse_args()
-    data = load()
     try:
+        version = catalogue_version() if args.command in {"render", "check"} else None
+        if version is not None and not __debug__:
+            parser.error("navigation requires active Python assertions")
+        data = load()
+        inventory = None
+        if args.command == "check" and (data["schema_version"] >= 3 or data.get("graph", {}).get("coverage")):
+            inventory = check_inventory(data, ROOT, REPOSITORY)
         graph = dependency_graph(data)
         if args.command in {"render", "check"}:
             evaluation = graph.evaluate(distinct_blockers=True) if graph else None
             topics, results = validate(data, graph=graph, evaluation=evaluation)
             if args.command == "render":
-                for path, content in navigation_outputs(data, graph=graph, evaluation=evaluation).items():
-                    path.write_text(content)
+                outputs = navigation_outputs(data, graph=graph, evaluation=evaluation)
+                publish_navigation(outputs, version)
                 print(f"Rendered status, scope audit, DAG and {topics} topic guides ({results} results)")
             else:
                 covered = references = None
-                if data["schema_version"] >= 3 or data.get("graph", {}).get("coverage"):
-                    covered = check_coverage(data, graph)
+                if inventory is not None:
+                    covered = check_coverage(data, graph, inventory)
                 if data["schema_version"] >= 3 or data.get("graph", {}).get("external_references"):
-                    references = check_references(data, graph)
+                    references = check_references(data, graph, inventory)
                 linked = None
                 if data["schema_version"] >= 3:
                     linked = check_tex_proof_links(data, graph)
@@ -843,10 +904,13 @@ def main() -> None:
                                  + str(len(stale)) + " declarations: " + ", ".join(paths)
                                  + ". Use impact --source PATH and inspect the proof before accepting new pins.")
                 graph.check_grounding(evaluation)
-                check_navigation(data, graph=graph, evaluation=evaluation)
+                check_navigation(data, graph=graph, evaluation=evaluation,
+                                 covered=covered, references=references)
                 pinned_inputs = check_current_inputs()
                 released, drafts = check_portfolio()
                 links, documents = check_links()
+                if version != catalogue_version():
+                    parser.error("MATH_STATUS.json changed during validation; rerun make check-navigation")
                 print(f"PASS current research: {topics} topics, {results} principal results; sources, evidence and checker hashes")
                 print(f"PASS dependency DAG: {len(graph.nodes)} nodes, {len(graph.rules)} implications; quotient acyclic, grounded, pinned and current")
                 if covered:
@@ -961,7 +1025,7 @@ def main() -> None:
                             if graph._path(row["path"]) == path), None)
             impact = graph.source_impact(args.path)
             evaluation = graph.evaluate(distinct_blockers=True)
-            info = {"path": args.path, "current_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            info = {"path": args.path, "current_sha256": sha256_file(path),
                     "mapping": mapping, "declarations": declarations(path),
                     "affected": [summary_record(evaluation[node_id]) for node_id in impact]}
             if args.json:
@@ -1079,9 +1143,12 @@ def main() -> None:
                     print(f"{row['id']} [{topics} | {row['kind']} | {row['role']} | {state}] — {row['scope']}")
                     if row["disposition"] == "unresolved" and row["next_action"]:
                         print(f"  Next action — {row['next_action']}")
-    except (GraphValidationError, CoverageError, AssertionError) as error:
+    except (ValueError, AssertionError, OSError) as error:
         parser.error(str(error))
 
 
 if __name__ == "__main__":
+    # Short-lived CLI. Avoid repeatedly tracing the entire catalogue while
+    # constructing thousands of temporary checker syntax trees.
+    gc.disable()
     main()

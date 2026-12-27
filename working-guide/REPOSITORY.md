@@ -130,6 +130,24 @@ result labels and statuses so the summaries stay aligned.
 For documentation edits that leave status unchanged, run `make check-navigation`
 without regenerating unrelated files.
 
+### Parallel edits
+
+`make check-navigation` checks the shared working tree, including untracked
+sources. Concurrent calls on the same inputs share a running check. A later
+call starts a fresh check. If the inventory or file versions change during a
+run, the command retries once. Rendering replaces only changed pages and
+rejects an outdated catalogue. Use `make render-navigation check-navigation`
+to request both in order, even with `make -j`.
+
+If another task has unfinished files, use `make check-navigation-index` to
+check the exact staged tree in a temporary directory. Review `git diff --cached`
+first, including the generated pages. With an empty staging area this checks
+`HEAD`. An existing private `GIT_INDEX_FILE` works too. The command prints
+the Git tree ID, uses the local bulk inputs and removes its temporary files
+afterward. It leaves the working pages alone. Report the staged and working
+tree outcomes separately. Do not stage someone else's changes to make them
+agree.
+
 `make check-navigation` validates catalogue references, generated topic summaries, checker hashes,
 acyclic proof implications, graph source freshness and local TeX/Lean source closure,
 explicit current input/source pins,

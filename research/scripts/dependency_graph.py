@@ -11,6 +11,7 @@ from __future__ import annotations
 
 from collections import defaultdict, deque
 from copy import deepcopy
+from functools import cache
 from pathlib import Path, PurePosixPath, PureWindowsPath
 import re
 
@@ -54,8 +55,9 @@ class DependencyGraph:
     evidence is reported as stale by :meth:`evaluate`, not a schema error.
     """
 
-    def __init__(self, data: dict, root: Path, repository: Path | None = None):
-        self.data = deepcopy(data)
+    def __init__(self, data: dict, root: Path, repository: Path | None = None, *,
+                 copy_data: bool = True):
+        self.data = deepcopy(data) if copy_data else data
         self.root = Path(root).resolve()
         self.repository = Path(repository or self.root.parent).resolve()
         self.graph = self.data.get("graph", {})
@@ -81,9 +83,11 @@ class DependencyGraph:
         except ValueError as error:
             raise GraphValidationError(f"graph source escapes repository: {value}") from error
 
-    def _source(self, source: dict, owner: str) -> None:
+    def _source(self, source: dict, owner: str, resolve=None) -> None:
         _require(isinstance(source, dict), f"invalid source record: {owner}")
-        self._path(source.get("path", ""))
+        value = source.get("path", "")
+        _require(_nonempty(value), "empty graph source path")
+        (resolve or self._path)(value)
         _require(bool(re.fullmatch(r"[0-9a-f]{64}", str(source.get("sha256", "")))),
                  f"invalid source digest: {owner}")
         _require(_nonempty(source.get("locator")), f"missing exact source locator: {owner}")
@@ -99,6 +103,7 @@ class DependencyGraph:
 
     def validate(self) -> None:
         """Reject malformed references and cycles outside proved-direction groups."""
+        resolve = cache(self._path)
         self.nodes.clear()
         self.rules.clear()
         self.incoming.clear()
@@ -123,7 +128,7 @@ class DependencyGraph:
                 sources = result.get("sources", [])
                 _require(isinstance(sources, list), f"invalid node sources: {node_id}")
                 for source in sources:
-                    self._source(source, node_id)
+                    self._source(source, node_id, resolve)
         supplemental = self.graph.get("nodes", [])
         implications = self.graph.get("implications", [])
         _require(isinstance(supplemental, list), "graph.nodes must be a list")
@@ -149,7 +154,7 @@ class DependencyGraph:
             _require(node.get("status") not in {"proved", "falsified", "refuted"} or bool(sources),
                      f"established node needs pinned sources: {node_id}")
             for source in sources:
-                self._source(source, node_id)
+                self._source(source, node_id, resolve)
             self.nodes[node_id] = {**node, "recorded_state": node["status"], "supplemental": True}
         equivalences = self.graph.get("equivalences", [])
         _require(isinstance(equivalences, list), "graph.equivalences must be a list")
@@ -209,10 +214,8 @@ class DependencyGraph:
             for node_id in [*premises, conclusion]:
                 _require(node_id in self.nodes, f"dangling node {node_id}: {rule_id}")
             _require(conclusion not in premises, f"self dependency: {rule_id}")
-            if rule.get("status") == "proved":
-                self._source(rule.get("proof"), rule_id)
-            elif "proof" in rule:
-                self._source(rule["proof"], rule_id)
+            if rule.get("status") == "proved" or "proof" in rule:
+                self._source(rule.get("proof"), rule_id, resolve)
             self.rules[rule_id] = rule
             self.incoming[conclusion].append(rule_id)
             for premise in premises:
@@ -264,16 +267,17 @@ class DependencyGraph:
                  "dependency cycle outside equivalence groups: " + ", ".join(
                      sorted(component for component, degree in indegree.items() if degree)))
 
-    def _freshness(self, sources: list[dict], cache: dict[Path, str | None]) -> list[dict]:
+    def _digest(self, value: str) -> str | None:
+        try:
+            return sha256_file(self._path(value))
+        except OSError:
+            return None
+
+    @staticmethod
+    def _freshness(sources: list[dict], digest) -> list[dict]:
         stale = []
         for source in sources:
-            path = self._path(source["path"])
-            if path not in cache:
-                try:
-                    cache[path] = sha256_file(path)
-                except OSError:
-                    cache[path] = None
-            actual = cache[path]
+            actual = digest(source["path"])
             if actual != source["sha256"]:
                 stale.append({"path": source["path"], "expected_sha256": source["sha256"],
                               "actual_sha256": actual,
@@ -291,18 +295,51 @@ class DependencyGraph:
         unioned and retained through hypothetical and conditional directions.
         Navigation can keep only the first witness path for each blocker.
         """
-        overrides = overrides or {}
+        return self._evaluate(overrides or {}, distinct_blockers=distinct_blockers)
+
+    def _evaluate(self, overrides, *, distinct_blockers, baseline=None):
+        """Reuse only records outside the override closure in a fixed evidence snapshot.
+
+        All edges, even blocked alternatives and equivalence directions, count.
+        Rebuild affected components from scratch so withdrawals cannot preserve
+        circular support. Unaffected records and their certificates are read-only.
+        """
         for node_id, state in overrides.items():
             _require(node_id in self.nodes, f"unknown simulation node: {node_id}")
             _require(state in {"proved", "open", "falsified", "stale"},
                      f"invalid simulation state: {node_id}={state}")
-        evaluated, proof_keys, cache = {}, {}, {}
+        if baseline is None:
+            components = self.component_order
+            order = self.order
+            evaluated = {}
+        else:
+            affected = {self.component_of[key] for key in overrides}
+            pending = list(affected)
+            while pending:
+                for target in self.quotient_edges[pending.pop()]:
+                    if target not in affected:
+                        affected.add(target)
+                        pending.append(target)
+            components = [key for key in self.component_order if key in affected]
+            order = [node for key in components for node in self.components[key]]
+            evaluated = baseline.copy()
+
+        digest = cache(self._digest)
+        proof_keys, rule_stale = {}, {}
         locked, intrinsic_stale = set(), set()
-        for node_id in self.order:
+        for node_id in order:
             node = self.nodes[node_id]
             # Report stale principal citations even when a separate route proves the claim.
             sources = node.get("sources", [])
-            stale_sources = self._freshness(sources, cache)
+            if baseline is None:
+                stale_sources = self._freshness(sources, digest)
+                for rule_id in self.incoming[node_id]:
+                    proof = self.rules[rule_id].get("proof")
+                    rule_stale[rule_id] = self._freshness([proof], digest) if proof else []
+            else:
+                stale_sources = baseline[node_id]["stale_sources"]
+                for route in baseline[node_id]["routes"]:
+                    rule_stale[route["id"]] = route["stale_sources"]
             record = {"id": node_id, "kind": node["kind"],
                       "title": node.get("title", node.get("label", node_id)),
                       "scope": node.get("scope", ""), "recorded_state": node["recorded_state"],
@@ -344,8 +381,6 @@ class DependencyGraph:
                     "hypothetical": record["hypothetical"], "proof_depth": 0, "premises": [],
                 }
             evaluated[node_id] = record
-        rule_stale = {rule_id: self._freshness([rule["proof"]], cache) if "proof" in rule else []
-                      for rule_id, rule in self.rules.items()}
 
         def route_for(rule_id: str) -> dict:
             rule = self.rules[rule_id]
@@ -371,7 +406,7 @@ class DependencyGraph:
                     "equivalence": rule.get("equivalence"),
                     "hypothetical": any(evaluated[p]["hypothetical"] for p in rule["premises"])}
 
-        for component in self.component_order:
+        for component in components:
             members = self.components[component]
             changed = True
             while changed:
@@ -424,7 +459,7 @@ class DependencyGraph:
                     if (record["state"], record["hypothetical"]) != (state, hypothetical):
                         record.update(state=state, hypothetical=hypothetical)
                         changed = True
-        for node_id in self.order:
+        for node_id in order:
             record = evaluated[node_id]
             record["routes"] = [route_for(rule_id) for rule_id in self.incoming[node_id]]
             certificate = record["proof_certificate"]
@@ -439,7 +474,7 @@ class DependencyGraph:
                                  assumptions=list(certificate["assumptions"]),
                                  hypothetical=certificate["hypothetical"], selected=True,
                                  selected_proof_depth=certificate["proof_depth"])
-        for node_id in self.order:
+        for node_id in order:
             evaluated[node_id]["blockers"] = self.blockers(
                 node_id, evaluated, distinct=distinct_blockers)
         return evaluated
@@ -601,14 +636,15 @@ class DependencyGraph:
 
     def source_impact(self, source_path: str) -> list[str]:
         """Find directly supported claims and descendants for a source change."""
-        path = self._path(source_path)
+        resolve = cache(self._path)
+        path = resolve(source_path)
         impacted = set()
         for node_id, node in self.nodes.items():
-            if any(self._path(source["path"]) == path for source in node.get("sources", [])):
+            if any(resolve(source["path"]) == path for source in node.get("sources", [])):
                 impacted.add(node_id)
                 impacted.update(self.impact(node_id))
         for rule in self.rules.values():
-            if "proof" in rule and self._path(rule["proof"]["path"]) == path:
+            if "proof" in rule and resolve(rule["proof"]["path"]) == path:
                 impacted.add(rule["conclusion"])
                 impacted.update(self.impact(rule["conclusion"]))
         return [node_id for node_id in self.order if node_id in impacted]
@@ -725,10 +761,12 @@ class DependencyGraph:
     def simulate(self, overrides: dict[str, str]) -> dict:
         """Compare a hypothetical scenario with current evaluation, read only."""
         baseline = self.evaluate(distinct_blockers=True)
-        scenario = self.evaluate(overrides, distinct_blockers=True)
+        scenario = self._evaluate(overrides, distinct_blockers=True, baseline=baseline)
         changes = []
         for node_id in self.order:
             before, after = baseline[node_id], scenario[node_id]
+            if before is after:
+                continue
             if any(before[key] != after[key] for key in ("state", "assumptions", "support", "hypothetical")):
                 changes.append({"id": node_id, "before": before["state"], "after": after["state"],
                                 "assumptions": after["assumptions"], "hypothetical": after["hypothetical"]})

@@ -46,5 +46,12 @@ def repository_path(path: Path, repository: Path) -> Path:
 
 
 def sha256_file(path: Path) -> str:
+    info = path.stat()
+    return _digest(path, info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns)
+
+
+@lru_cache(maxsize=16384)
+def _digest(path, device, inode, size, mtime_ns, ctime_ns):
+    """Reuse a digest within this process only while the file identity is stable."""
     with path.open("rb") as file:
         return hashlib.file_digest(file, "sha256").hexdigest()

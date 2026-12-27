@@ -1,10 +1,10 @@
 """Catalogue cited resources separately from mathematical theorem premises."""
 
-import hashlib
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
+from external_artifacts import sha256_file
 from publication_paths import result_paper_directories
 
 VERIFICATIONS = {"source_read", "citation_only", "application_pending"}
@@ -45,7 +45,7 @@ def antecedent_issues(catalogue, graph):
             try:
                 graph._source(source, review_id)
                 path = graph._path(source["path"])
-                if hashlib.sha256(path.read_bytes()).hexdigest() != source["sha256"]:
+                if sha256_file(path) != source["sha256"]:
                     errors.append("changed antecedent proof source: " + source["path"])
             except (OSError, ValueError) as error:
                 errors.append(str(error))
@@ -150,7 +150,7 @@ def reference_state(data, graph, paths=None):
             try:
                 graph._source(source, paper_id)
                 path = graph._path(source["path"])
-                current = hashlib.sha256(path.read_bytes()).hexdigest()
+                current = sha256_file(path)
                 if current != source["sha256"]:
                     errors.append("changed external source: " + source["path"])
             except (OSError, ValueError) as error:
@@ -202,8 +202,9 @@ def check_references(data, graph, paths=None):
     return state
 
 
-def render_references(data, graph):
-    state = reference_state(data, graph)
+def render_references(data, graph, *, state=None):
+    if state is None:
+        state = reference_state(data, graph)
     cell = lambda value: str(value).replace("|", "\\|").replace("\n", " ")
     lines = ["# Cited research and external inputs", "",
              "<!-- Generated from MATH_STATUS.json; run make render-navigation. -->", "",

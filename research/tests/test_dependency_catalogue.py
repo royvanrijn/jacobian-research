@@ -14,11 +14,26 @@ from dependency_sources import missing_source_closure
 from dependency_bounds import bound_comparisons, bounds_records
 
 
+class CatalogueGraph(DependencyGraph):
+    """Run read-only scenarios against one set of hashes for this test class."""
+
+    def __init__(self, data, root):
+        super().__init__(data, root, copy_data=False)
+        self.baseline = super().evaluate(distinct_blockers=True)
+
+    def evaluate(self, overrides=None, *, distinct_blockers=True):
+        if not distinct_blockers:
+            return super().evaluate(overrides)
+        if not overrides:
+            return self.baseline
+        return self._evaluate(overrides, distinct_blockers=True, baseline=self.baseline)
+
+
 class RetainedDependencyTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "MATH_STATUS.json").read_text())
-        cls.graph = DependencyGraph(cls.data, ROOT)
+        cls.graph = CatalogueGraph(cls.data, ROOT)
 
     def test_hyperbolic_counts_torsion_moments_and_pell_tail_have_separate_inputs(self):
         counts = (
@@ -1779,7 +1794,7 @@ class RetainedDependencyTests(unittest.TestCase):
             for source in node.get("sources", []):
                 if source["path"] == path:
                     source["sha256"] = "0" * 64
-        graph = DependencyGraph(changed, ROOT)
+        graph = DependencyGraph(changed, ROOT, copy_data=False)
         actual = graph.evaluate(distinct_blockers=True)
         self.assertEqual(actual["ARITHMETIC-COMMON-ARITHMETIC-FIBERS"]["state"], "stale")
         # An independent cubic collision may continue to support the same negated
@@ -2015,7 +2030,7 @@ class RetainedDependencyTests(unittest.TestCase):
         for pin in source["sources"]:
             if pin["path"].endswith("seven_sheet_cover_inputs.json"):
                 pin["sha256"] = "0" * 64
-        graph = DependencyGraph(changed, ROOT)
+        graph = DependencyGraph(changed, ROOT, copy_data=False)
         states = graph.evaluate(distinct_blockers=True)
         self.assertEqual(states["MRC-SEVEN-SHEET-EXAMPLES"]["state"], "stale")
         self.assertEqual(states["MRC-GENERAL-COVER-THM-GENERAL"]["state"], "proved")

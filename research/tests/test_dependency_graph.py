@@ -375,6 +375,27 @@ class DependencyGraphTests(unittest.TestCase):
         self.data["graph"]["equivalences"] = [group]
         return group
 
+    def test_incremental_scenarios_match_fresh_evaluation_across_components(self):
+        self.node("BASE")
+        self.node("CONTEXT", assumptions=["H"])
+        self.equivalence(contexts={"A": ["CONTEXT"]})
+        self.rule("ground", ["BASE"], "A")
+        self.rule("via-component", ["B"])
+        self.node("OTHER")
+        self.rule("alternative", ["OTHER"], source="alternative")
+        self.node("INDEPENDENT")
+        (self.root / "alternative.md").write_text("Changed proof")
+        graph = self.graph()
+        baseline = graph.evaluate(distinct_blockers=True)
+        for overrides in ({"BASE": "open"}, {"B": "proved"}, {"A": "stale"},
+                          {"A": "falsified", "OTHER": "open"}, {"CONTEXT": "open"}):
+            with self.subTest(overrides=overrides):
+                actual = graph._evaluate(overrides, distinct_blockers=True, baseline=baseline)
+                self.assertIs(actual["INDEPENDENT"], baseline["INDEPENDENT"])
+                self.assertEqual(actual, graph.evaluate(overrides, distinct_blockers=True))
+                self.assertEqual(actual, graph.simulate(overrides)["nodes"])
+        self.assertEqual(baseline, graph.evaluate(distinct_blockers=True))
+
     def test_equivalent_open_goals_cannot_prove_each_other(self):
         self.equivalence()
         graph = self.graph()

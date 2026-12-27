@@ -123,13 +123,9 @@ def declarations(path: Path) -> list[dict]:
     return found
 
 
-def coverage_state(data: dict, graph, paths: list[str] | None = None) -> dict:
-    """Return omissions and freshness, without changing files or recorded states."""
-    root, repository = graph.root, graph.repository
-    wanted = set(inventory_paths(root, repository) if paths is None else paths)
-    _, external = artifact_manifest(repository)
+def _coverage_index(data, wanted):
     coverage = data.get("graph", {}).get("coverage", {})
-    errors, rows = [], []
+    errors = []
     if coverage.get("schema_version") != 1:
         errors.append("missing or unsupported graph.coverage schema")
     records = coverage.get("documents", [])
@@ -149,6 +145,24 @@ def coverage_state(data: dict, graph, paths: list[str] | None = None) -> dict:
         errors.append("unmapped retained document: " + value)
     for value in sorted(indexed.keys() - wanted):
         errors.append("coverage document outside current inventory: " + value)
+    return indexed, errors
+
+
+def check_inventory(data, root, repository):
+    """Report unregistered additions and deletions before hashing the evidence."""
+    paths = inventory_paths(root, repository)
+    _, errors = _coverage_index(data, set(paths))
+    _require_complete(errors)
+    return paths
+
+
+def coverage_state(data: dict, graph, paths: list[str] | None = None) -> dict:
+    """Return omissions and freshness, without changing files or recorded states."""
+    root, repository = graph.root, graph.repository
+    wanted = set(inventory_paths(root, repository) if paths is None else paths)
+    _, external = artifact_manifest(repository)
+    indexed, errors = _coverage_index(data, wanted)
+    rows = []
     known = set(graph.nodes)
     for value in sorted(wanted & indexed.keys()):
         record = indexed[value]
@@ -206,15 +220,19 @@ def coverage_state(data: dict, graph, paths: list[str] | None = None) -> dict:
 
 def check_coverage(data: dict, graph, paths: list[str] | None = None) -> dict:
     state = coverage_state(data, graph, paths)
-    if state["errors"]:
-        shown = state["errors"][:25]
-        suffix = "\n... " + str(len(state["errors"]) - 25) + " further issues" if len(state["errors"]) > 25 else ""
-        raise CoverageError("research coverage is incomplete or stale:\n" + "\n".join(shown) + suffix)
+    _require_complete(state["errors"])
     return state
 
 
-def render_coverage(data: dict, graph) -> str:
-    state = coverage_state(data, graph)
+def _require_complete(errors):
+    if errors:
+        suffix = f"\n... {len(errors) - 25} further issues" if len(errors) > 25 else ""
+        raise CoverageError("research coverage is incomplete or stale:\n" + "\n".join(errors[:25]) + suffix)
+
+
+def render_coverage(data: dict, graph, *, state=None) -> str:
+    if state is None:
+        state = coverage_state(data, graph)
     lines = ["# Research source coverage", "",
              "<!-- Generated from MATH_STATUS.json; run make render-navigation. -->", "",
              "This index maps the retained current research and paper sources to graph statements, "

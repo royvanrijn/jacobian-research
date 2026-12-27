@@ -942618,7 +942618,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Retained collection/tooling information; it asserts no independent mathematical result.",
-          "sha256": "f15b3f9fa690b4f9bf59a58b6a9112791e24a6b152721e7d6f4a3f2228b0b394"
+          "sha256": "6d1292b874e73c2aa14cc50a43be2df0f6bdbf12b87acceffe4f02fb051c350a"
         },
         {
           "path": "arithmetic/ABC_ABSOLUTE_JACOBI_SHARPNESS.md",

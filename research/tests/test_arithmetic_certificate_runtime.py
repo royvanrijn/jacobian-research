@@ -37,7 +37,9 @@ class CertificateRuntimeTests(unittest.TestCase):
                 with self.subTest(checker=name, mode=mode):
                     env = os.environ.copy()
                     env.pop("PYTHONOPTIMIZE", None)
-                    command = [sys.executable]
+                    # Avoid site-installed crash reporters for these 54 expected
+                    # exceptions. -S still honors PYTHONOPTIMIZE and -O/-OO.
+                    command = [sys.executable, "-S"]
                     if mode == "environment":
                         env["PYTHONOPTIMIZE"] = "1"
                     else:
