@@ -3222,6 +3222,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two integral spin factors for the full K3 lattice | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
 | Explicit uniform geometric Brauer bounds for all K3 surfaces | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
 | A degree-only torsion level and at most 21 Brauer–Manin tests | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
+| A Frey–Mazur principle for K3 surfaces at every Picard rank | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
+| Two limits on the pairing in K3 congruences | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
+| A polynomial count of K3 Hodge partners and congruent K-forms | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | A uniform Selmer height over number fields of bounded degree | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Two rational points with invariant one half at both 61 and 8689 | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Infinitely many common twists near each rational point on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
@@ -3248,7 +3251,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Polynomial Brauer bounds in every hyperkähler deformation type | Internal result | proved | [Source](HYPERKAHLER_BRAUER.md) |
 | Fixed Brauer classes at two and three on a generalized Kummer fourfold | Internal result | proved | [Source](HYPERKAHLER_BRAUER.md) |
 
-**Computed obligations:** 266 unresolved; 99 resolved within their exact scope.
+**Computed obligations:** 267 unresolved; 99 resolved within their exact scope.
 
 
 Scope limits:
@@ -3478,6 +3481,7 @@ Scope limits:
 - For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 - The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
 - For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
+- One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
 
 Tracked obligations (computed states):
 
@@ -3672,5 +3676,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
 - **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
 - **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
+- **verification / open:** [Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.](K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

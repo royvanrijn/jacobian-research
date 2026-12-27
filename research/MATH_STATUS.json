@@ -165333,6 +165333,112 @@
           ]
         },
         {
+          "id": "ARITH-K3-FREY-MAZUR",
+          "title": "A Frey–Mazur principle for K3 surfaces at every Picard rank",
+          "state": "proved",
+          "scope": "For K3 surfaces X,Y over a number field K of degree at most D, each G_K-equivariant cup isometry on full H² mod ℓ for ℓ>C(D) lifts to an integral Hodge map of index prime to ℓ compatible at all primes, and to an exact isometry in the ℓ-adic completion of that lattice of maps. One such prime is equivalent to infinitely many and to a compatible rational Hodge isomorphism on full H². This restricts to the transcendental parts. At rank one with scalar Hodge endomorphisms the multiplier class is the ratio of primitive degrees.",
+          "canonical_source": "arithmetic/K3_FREY_MAZUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the imported Lean theorem or the example point counts. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "locator": "Theorem (Uniform lifting and recurrence). Equations (1)–(5)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient cutoff for K3 residual isometry lifting",
+              "domain": "full twisted H² of pairs over a common number field of degree at most D, all geometric Picard ranks",
+              "parameters": {
+                "D": "positive integer bounding absolute field degrees"
+              },
+              "sense": "upper",
+              "expression": "3^(484²) + 512R, R as in (1)",
+              "units": "prime cutoff"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-FREY-MAZUR-SHARPNESS",
+          "title": "Two limits on the pairing in K3 congruences",
+          "state": "proved",
+          "scope": "Fixed pairs over number fields with infinitely many full Galois cup isometries modulo primes. At geometric Picard rank one and Hodge endomorphism field Q the multiplier can be 2 up to squares. At rank 16 the transcendental rational forms can have determinant ratio 7³ up to squares, precluding even similarity. Fields are allowed to enlarge once for each pair.",
+          "canonical_source": "arithmetic/K3_FREY_MAZUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the imported Lean theorem or the example point counts. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "locator": "Sharpness over number fields, both propositions and the common field argument"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-HODGE-PARTNERS",
+          "title": "A polynomial count of K3 Hodge partners and congruent K-forms",
+          "state": "proved",
+          "scope": "One polynomial in D bounds the number of K-isomorphism classes congruent to a fixed X/K at some prime above C(D), with [K:Q]≤D and the prime varying. It also bounds the geometric classes admitting any model of degree ≤D with transcendental rational Hodge structure isomorphic to that of a fixed complex projective K3, without a pairing condition.",
+          "canonical_source": "arithmetic/K3_FREY_MAZUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the imported Lean theorem or the example point counts. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "locator": "Theorem (Uniform partner count). Short spin maps through Counting and descent, (6)–(9)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "K3 congruence partners over K",
+              "domain": "fixed X/K with [K:Q]≤D, union over all primes ℓ>C(D) of full G_K-equivariant cup congruences",
+              "parameters": {
+                "D": "positive integer bounding absolute field degrees"
+              },
+              "sense": "upper",
+              "expression": "P_FM(D) of (9)",
+              "units": "K-isomorphism classes"
+            },
+            {
+              "quantity": "K3 partners with isomorphic transcendental rational Hodge structure",
+              "domain": "fixed complex projective K3, partners with a model over any number field of degree at most D",
+              "parameters": {
+                "D": "positive integer bounding absolute field degrees"
+              },
+              "sense": "upper",
+              "expression": "P_FM(D) of (9)",
+              "units": "geometric isomorphism classes"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-UNIFORM-SELMER-HEIGHT",
           "title": "A uniform Selmer height over number fields of bounded degree",
           "state": "proved",
@@ -167327,6 +167433,12 @@
           "kind": "verification",
           "question": "Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.",
           "source": "arithmetic/HYPERKAHLER_BRAUER.md"
+        },
+        {
+          "node": "VERIFY-ARITH-K3-FREY-MAZUR",
+          "kind": "verification",
+          "question": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
+          "source": "arithmetic/K3_FREY_MAZUR.md"
         }
       ],
       "scope_notes": [
@@ -167554,7 +167666,8 @@
         "For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.",
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
-        "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument."
+        "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
+        "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -167921,7 +168034,8 @@
         "GAP-ARITH-HK-ALL-TYPES",
         "VERIFY-ARITH-HK-SHAFAREVICH",
         "VERIFY-ARITH-K3-ISOGENY-CLASSES",
-        "VERIFY-ARITH-HK-BRAUER"
+        "VERIFY-ARITH-HK-BRAUER",
+        "VERIFY-ARITH-K3-FREY-MAZUR"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -516330,6 +516444,139 @@
         "next_action": "Check the level-three lift at 2 and primes dividing the polarization, the cohomology conventions and trace factor, then the mixed determinant cancellation and local root adjustment."
       },
       {
+        "id": "EXT-K3-ABSOLUTE-HODGE",
+        "title": "Absolute Hodge morphisms on K3 cohomology",
+        "scope": "Madapusi Pera v3, §§1.1–1.4 and Proposition 4.6(3). Over an algebraically closed characteristic-zero field in C, primitive K3 cohomology belongs to the category generated by abelian motives for absolute Hodge cycles. Betti realization there is fully faithful and conjugation agrees with the étale realizations.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+            "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+            "locator": "§§1.1–1.4 and Proposition 4.6(3) in characteristic zero"
+          },
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "The Galois action on Hodge maps"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-PERIOD-AND-MODULI",
+        "title": "Realization and moduli for polarized K3 surfaces",
+        "scope": "Huybrechts, Lectures on K3 surfaces, Chapters 1 §3, 5 Theorem 1.2 and 7 Theorem 4.1. Marked period surjectivity, projectivity from a positive class and coarse moduli for a fixed primitive degree in characteristic zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "Sharpness over number fields and Counting and descent"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-VAN-LUIJK-QUARTIC",
+        "title": "Rank-one quartic with two cyclotomic eigenvalues at 3",
+        "scope": "Van Luijk, math/0506416v2, Theorem 3.1 and proof pp. 4–6. The quartic with h=x⁴ is smooth of geometric rank one with good reduction at 3 and exactly two root-of-unity eigenvalues counted with multiplicity on twisted second cohomology there.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "Proposition (Rank one and multiplier two)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-ELSENHANS-JAHNEL-RM",
+        "title": "A rank-six transcendental structure with real multiplication",
+        "scope": "Elsenhans–Jahnel, 1402.4555v2, Theorems 5.12 and 6.6. For t=392 the rational K3 surface X^(2,t) has Picard rank 16 and real multiplication by Q(√2), since t−1=17·23.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "Proposition (Failure of rational similarity)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-SPIN-ADJOINT",
+        "title": "Metric adjoints on the sum of the two spin lattices",
+        "scope": "With the positive metric of an ample class v and the period, vector adjoints act by the corresponding involution. Metric adjoints of integral spin Hodge maps become integral Hodge maps after multiplication by |q(v)| for the source class.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "Lemma (Integral control of adjoints)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-SHORT-HODGE-MAP",
+        "title": "Short integral Hodge maps of full rank",
+        "scope": "Two K3 surfaces admitting models of degrees ≤D and isomorphic rational Hodge structures have a full-rank integral Hodge map of norm ≤M in (6) for the chosen bounded ample metrics. If the isomorphism is compatible over a common K of degree ≤D, the short map may be taken compatible over K.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "Short spin maps and Lemma (A bounded Hodge map)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-K3-FREY-MAZUR",
+        "title": "Review the K3 congruence and partner theorems",
+        "scope": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "locator": "Scope of review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the adjoint identity (7), the conjugates of the spin implementer, and the Galois action on maps before auditing the final packing estimate."
+      },
+      {
         "id": "SRC-HECKE-KUMMER-431-DIAGONAL",
         "title": "Exact initial twists and local groups for the nonzero Kummer diagonal",
         "scope": "Two global witnesses, both reduction groups with the sign criterion, all 16 labels on six rational twists with formal steps at both primes, and 18 ordinate-ratio tests. No assumption on global rank computations.",
@@ -803753,6 +804000,93 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-FREY-MAZUR",
+        "premises": [
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "ARITH-K3-UNIFORM-BRAUER"
+        ],
+        "conclusion": "ARITH-K3-FREY-MAZUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "locator": "Theorem (Uniform lifting and recurrence). Inputs through the square class criterion (5)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-FREY-MAZUR-SHARPNESS",
+        "premises": [
+          "EXT-K3-ABSOLUTE-HODGE",
+          "EXT-K3-PERIOD-AND-MODULI",
+          "EXT-K3-GLOBAL-TORELLI",
+          "EXT-K3-VAN-LUIJK-QUARTIC",
+          "EXT-K3-ELSENHANS-JAHNEL-RM"
+        ],
+        "conclusion": "ARITH-K3-FREY-MAZUR-SHARPNESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "locator": "Recurrence from (4) and Sharpness over number fields. No uniform discriminant input for the examples."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SPIN-ADJOINT",
+        "premises": [
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+        ],
+        "conclusion": "ARITH-K3-SPIN-ADJOINT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "locator": "Lemma (Integral control of adjoints)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SHORT-HODGE-MAP",
+        "premises": [
+          "ARITH-K3-SPIN-ADJOINT",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "ARITH-K3-UNIFORM-BRAUER",
+          "ARITH-K3-INVARIANT-NEF",
+          "ARITH-K3-AMPLE-UPGRADE",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT"
+        ],
+        "conclusion": "ARITH-K3-SHORT-HODGE-MAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "locator": "Short spin maps, the two covolumes and the proof of the bounded Hodge map, including (4) and (8)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-HODGE-PARTNERS",
+        "premises": [
+          "ARITH-K3-FREY-MAZUR",
+          "ARITH-K3-SHORT-HODGE-MAP",
+          "EXT-K3-GLOBAL-TORELLI"
+        ],
+        "conclusion": "ARITH-K3-HODGE-PARTNERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "locator": "Counting and descent, (9) and the marked triple."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-ISOGENY-CLASS",
         "premises": [
           "ARITH-HECKE-GRAPH-DISCRIMINANT",
@@ -914115,7 +914449,8 @@
           "title": "On the Picard number of K3 surfaces over number fields",
           "citation": "F. Charles, arXiv:1111.4117.",
           "urls": [
-            "https://arxiv.org/pdf/1111.4117"
+            "https://arxiv.org/pdf/1111.4117",
+            "https://arxiv.org/pdf/1111.4117v1#page=7"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -914128,6 +914463,14 @@
                 "EXT-CM-SS-K3-HODGE",
                 "CM-SS-RATIONAL-ADJOINT-ORDER",
                 "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Rank one and multiplier two, odd-dimensional Frobenius obstruction",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
               ]
             }
           ]
@@ -934603,6 +934946,16 @@
                 "ARITH-HK-BRAUER-AMBIENT",
                 "ARITH-HK-BRAUER-RANK-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Inputs and cutoff, dimension 1024, both regular discriminant bounds",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-UNIFORM-END-RINGS",
+                "ARITH-K3-FREY-MAZUR",
+                "ARITH-K3-SHORT-HODGE-MAP"
+              ]
             }
           ],
           "verification": "source_read",
@@ -934705,6 +935058,16 @@
               "nodes": [
                 "EXT-ARITH-K3-GRAPH-DETERMINANT",
                 "ARITH-HK-BRAUER-AMBIENT"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Inputs and cutoff, §4 graph obstruction and geometric product identity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT",
+                "ARITH-K3-FREY-MAZUR",
+                "ARITH-K3-SHORT-HODGE-MAP"
               ]
             }
           ],
@@ -934931,6 +935294,17 @@
                 "EXT-ARITH-K3-PERIOD-AND-SPIN",
                 "ARITH-K3-INTEGRAL-SPIN-FACTORS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "The Galois action on Hodge maps, Proposition 4.6(3) with §§1.1–1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABSOLUTE-HODGE",
+                "ARITH-K3-FREY-MAZUR",
+                "ARITH-K3-FREY-MAZUR-SHARPNESS",
+                "ARITH-K3-SHORT-HODGE-MAP"
+              ]
             }
           ],
           "verification": "source_read",
@@ -934969,6 +935343,16 @@
               "nodes": [
                 "EXT-ARITH-K3-PERIOD-AND-SPIN",
                 "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "From an isometry to an integral lift and Integral control of adjoints, Lemma 1.7 and §§3.1, 3.4–3.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+                "ARITH-K3-FREY-MAZUR",
+                "ARITH-K3-SPIN-ADJOINT"
               ]
             }
           ],
@@ -935272,7 +935656,8 @@
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=150",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=135",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=29",
-            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=27"
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=27",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
           ],
           "resource_type": "book",
           "uses": [
@@ -935303,6 +935688,17 @@
                 "ARITH-K3-PLANE-CERTIFICATES",
                 "ARITH-K3-QUADRATIC-DEGREE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Sharpness over number fields and Counting and descent, Chapters 1 §3, 5 Theorem 1.2 and 7 Theorems 4.1 and 5.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-PERIOD-AND-MODULI",
+                "EXT-K3-GLOBAL-TORELLI",
+                "ARITH-K3-FREY-MAZUR-SHARPNESS",
+                "ARITH-K3-HODGE-PARTNERS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -935313,7 +935709,8 @@
           "title": "Neighbors and arithmetic of isogenous K3 surfaces",
           "citation": "D. Valloni, arXiv:2206.02560v1, Introduction, Conjecture 1.4 and Theorem 1.6.",
           "urls": [
-            "https://arxiv.org/pdf/2206.02560#page=3"
+            "https://arxiv.org/pdf/2206.02560#page=3",
+            "https://arxiv.org/pdf/2206.02560v1#page=3"
           ],
           "resource_type": "paper",
           "uses": [
@@ -935323,6 +935720,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Scope of review, comparison with isometric partners",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-HODGE-PARTNERS"
               ]
             }
           ],
@@ -935334,7 +935739,8 @@
           "title": "Hodge similarities, algebraic classes, and Kuga–Satake varieties",
           "citation": "M. Varesco, arXiv:2304.02519v3, Definitions 1.1–1.2, Proposition 3.1 and Lemmas 3.2–3.3.",
           "urls": [
-            "https://arxiv.org/pdf/2304.02519#page=11"
+            "https://arxiv.org/pdf/2304.02519#page=11",
+            "https://arxiv.org/pdf/2304.02519v3#page=11"
           ],
           "resource_type": "paper",
           "uses": [
@@ -935344,6 +935750,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-SIMILAR-PERIODS"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Transporting a full lattice, comparison with even Clifford functoriality",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-SHORT-HODGE-MAP"
               ]
             }
           ],
@@ -935355,7 +935769,8 @@
           "title": "Real multiplication on K3 surfaces and Kuga Satake varieties",
           "citation": "B. van Geemen, arXiv:math/0609839v1, §§4.1–4.3, 4.7 and 5.1.",
           "urls": [
-            "https://arxiv.org/pdf/math/0609839#page=13"
+            "https://arxiv.org/pdf/math/0609839#page=13",
+            "https://arxiv.org/pdf/math/0609839#page=23"
           ],
           "resource_type": "paper",
           "uses": [
@@ -935365,6 +935780,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-CLIFFORD-CHANGE-OF-FORM"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Failure of rational similarity, twist by a totally positive element",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
               ]
             }
           ],
@@ -936032,6 +936455,71 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-K3-FM-VAN-LUIJK",
+          "title": "K3 surfaces with Picard number one and infinitely many rational points",
+          "citation": "R. van Luijk, arXiv:math/0506416v2, Theorem 3.1, pp. 4–6.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0506416v2#page=4"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Rank one and multiplier two, quartic with h=x⁴",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-VAN-LUIJK-QUARTIC",
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the family equation and the proof using the normalized degree-twenty factors at 2 and 3. The Frobenius polynomial at 3 has only two root-of-unity roots. Counts not replayed."
+        },
+        {
+          "id": "REF-K3-FM-ELSENHANS-JAHNEL",
+          "title": "Examples of K3 surfaces with real multiplication",
+          "citation": "A.-S. Elsenhans and J. Jahnel, arXiv:1402.4555v2, Theorems 5.12 and 6.6.",
+          "urls": [
+            "https://arxiv.org/pdf/1402.4555v2#page=17"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Failure of rational similarity, t=392",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ELSENHANS-JAHNEL-RM",
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the equation, the two valuation conditions and the argument with reductions at 17 and 23 and the quadratic subfield giving real multiplication. Counts not replayed."
+        },
+        {
+          "id": "REF-K3-FM-FU-VIAL",
+          "title": "A motivic global Torelli theorem for isogenous K3 surfaces",
+          "citation": "L. Fu and C. Vial, arXiv:1907.10868v2, Appendix A, Theorem A.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1907.10868v2#page=25"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Rank one and multiplier two, complex comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the complex Hodge algebra comparison and the Picard rank 20 construction in §A.3."
         }
       ],
       "internal_citations": [
@@ -946718,6 +947206,69 @@
               "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
               "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
               "locator": "Order, traceDiscr, HasEndRing and the geometric conclusion of UniformEndRings"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-K3-FREY-MAZUR",
+          "title": "K3 congruences, pairing obstructions and uniform counts",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-FREY-MAZUR",
+            "ARITH-K3-FREY-MAZUR-SHARPNESS",
+            "ARITH-K3-HODGE-PARTNERS"
+          ],
+          "application": "Apply graph lifting blockwise to the spin matrix and its inverse. Use absolute Hodge morphisms for descent, geometric mixed determinants for the short maps and strong Torelli for the two counts.",
+          "inspection_scope": "Read the graph determinant proof, both regular discriminant clauses and the bridge, the spin norm and period motive statements, the two example constructions and the Torelli hypotheses.",
+          "novelty_limit": "The graph formula, period theory, polarization twists and the input surfaces are prior results. No priority claim for the transfer or bounds.",
+          "remaining_obligation": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
+              "locator": "Lemma 4.1, (4.5), Theorem 4.3",
+              "statement": "The square of the torsion lifting obstruction order divides the quotient of homological discriminants."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-ORIENTED-PERIOD",
+              "locator": "Proposition 4.6(3), Theorem 1.3",
+              "statement": "Over the algebraic closure, the primitive motive belongs to the abelian category with fully faithful Betti realization for absolute Hodge cycles."
+            },
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "UniformEndRings, Order and traceDiscr",
+              "statement": "The same power bounds both regular discriminants."
+            },
+            {
+              "paper_id": "REF-K3-VALLONI-NEIGHBORS",
+              "locator": "Conjecture 1.4 and Theorem 1.6",
+              "statement": "The geometric isometry count is proposed uniformly. The fixed-reference finiteness theorem assumes integral Hodge endomorphism ring Z."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+              "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+              "locator": "§§1.1–1.4 and Proposition 4.6(3) in characteristic zero"
+            },
+            {
+              "path": "arithmetic/sources/madapusi-pera-1212.1243v6.pdf",
+              "sha256": "7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294",
+              "locator": "§§1.3, 1.6–1.7, 3.1 and 3.4–3.6"
+            },
+            {
+              "path": "arithmetic/sources/pineda-montoya-hexagon2612.02301v1.pdf",
+              "sha256": "a0750f03dc054cb651487b50c7bf8f9893218580fa1a1b215e7cfef911b20bfb",
+              "locator": "§4, Lemma 4.1, (4.5), Theorem 4.3"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "UniformEndRings and Order"
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "locator": "Equations (1)–(9) and the two sharpness propositions"
             }
           ]
         }
@@ -1291642,6 +1292193,97 @@
               "title": "Corollary (A uniform Brauer–Manin level).",
               "nodes": [
                 "ARITH-K3-BRAUER-MANIN-LEVEL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-FREY-MAZUR",
+            "ARITH-K3-FREY-MAZUR-SHARPNESS",
+            "ARITH-K3-HODGE-PARTNERS",
+            "ARITH-K3-SPIN-ADJOINT",
+            "ARITH-K3-SHORT-HODGE-MAP"
+          ],
+          "dependencies": [
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-PERIOD-AND-MODULI",
+            "EXT-K3-GLOBAL-TORELLI",
+            "EXT-K3-VAN-LUIJK-QUARTIC",
+            "EXT-K3-ELSENHANS-JAHNEL-RM",
+            "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "ARITH-K3-INVARIANT-NEF",
+            "ARITH-K3-AMPLE-UPGRADE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-FREY-MAZUR"
+          ],
+          "explanation": "Full spin transfer, recurrence, the two pairing obstructions and uniform counting by transporting an ample class with the full lattice.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform lifting and recurrence).",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (Uniform lifting and recurrence).",
+              "nodes": [
+                "ARITH-K3-FREY-MAZUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform partner count).",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem (Uniform partner count).",
+              "nodes": [
+                "ARITH-K3-HODGE-PARTNERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Rank one and multiplier two).",
+              "kind": "proposition",
+              "line": 268,
+              "title": "Proposition (Rank one and multiplier two).",
+              "nodes": [
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Failure of rational similarity).",
+              "kind": "proposition",
+              "line": 306,
+              "title": "Proposition (Failure of rational similarity).",
+              "nodes": [
+                "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Integral control of adjoints).",
+              "kind": "lemma",
+              "line": 368,
+              "title": "Lemma (Integral control of adjoints).",
+              "nodes": [
+                "ARITH-K3-SPIN-ADJOINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (A bounded Hodge map).",
+              "kind": "lemma",
+              "line": 438,
+              "title": "Lemma (A bounded Hodge map).",
+              "nodes": [
+                "ARITH-K3-SHORT-HODGE-MAP"
               ],
               "mapping_kind": "exact-statement"
             }
