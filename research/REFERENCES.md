@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2655 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2656 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1012,6 +1012,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Endomorphisms of Weyl Algebra and p-Curvatures](https://ir.library.osaka-u.ac.jp/repo/ouka/all/7472/1700ojm.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-POSITIONAL-INVERSE-DEGREE-BOUND, EXT-PLANE-POLYNOMIAL-INVERSE-DEGREE |
 | [Energy bounds, bilinear sums and their applications in function fields](https://arxiv.org/pdf/2112.02257#page=4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY |
 | [Engelsma 447-tuple of diameter 3158](https://math.mit.edu/~primegaps/tuples/admissible_447_3158.txt) | dataset | source_read | not retained; citation/application boundary recorded | 1 uses; HL2-ENGELSMA-447-CRT |
+| [Entropy and set cardinality inequalities for partition-determined functions](https://arxiv.org/pdf/0901.0055) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-COLLISION-COPY-TRANSFER |
 | [Equal Gaussian cells: the sharp simplex first-moment theorem](https://github.com/mxym/math/releases/tag/gaussian-balanced-simplex-all-k-v1) | paper | source_read | [plurality-stability/sources/zhang-equal-gaussian-cells-ebfd905.md](plurality-stability/sources/zhang-equal-gaussian-cells-ebfd905.md) :: Sections1--5, Theorem1, Lemma2, Theorem3, equations13--14 | 6 uses; EXT-PIS-ZHANG-ALL-CELL-COVARIANCE-ARGUMENT, EXT-PIS-ZHANG-BALANCED-COVARIANCE-DEFICIT, EXT-PIS-ZHANG-EQUAL-GAUSSIAN-FIRST-MOMENT, PIS-ALL-CELL-FIRST-MOMENT-INTERFACE-KERNEL, PIS-ALL-CELL-FULL-RANK-CENTROIDAL-WINNER-RIGIDITY, PIS-ALL-CELL-MEASURABLE-LOCAL-FIRST-MOMENT-RIGIDITY, PIS-ALL-CELL-SMALL-CORRELATION-OPTIMALITY, PIS-EQUAL-GAUSSIAN-PARTITION-STABILITY, PIS-FIXED-CELL-SMALL-CORRELATION-RIGIDITY, PIS-FOUR-CELL-EXPLICIT-POSITIVE-INTERVAL, PIS-FOUR-CELL-FR4-EXPLICIT-BAND, PIS-NEAR-UNIFORM-GAUSSIAN-COVARIANCE-COERCIVITY, PIS-PAPER-SIMPLEX-FIRST-MOMENT |
 | [Equidistribution of Heegner points and ternary quadratic forms](https://arxiv.org/abs/0908.3905) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-FREY-TORIC-DYADIC-SATURATION |
 | [Equivalence of the Four-Variable Hessian and Planar Jacobian Conjectures](https://hexagonmath.org/2611.00156v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-HC4-TANG-V2-INDEPENDENT-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER, OWN-TANG-STRUCTURAL-AUDIT |
