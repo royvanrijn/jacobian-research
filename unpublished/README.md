@@ -6,7 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields](greenberg-complex-cubics/) | draft |
+| [Greenberg's conjectures at two in families of cubic fields](greenberg-complex-cubics/) | draft |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | ready for author review and Hexagon upload |
 | [Finite Tests for Mixed Moments of Regular Functions](finite-tests-for-mixed-moments/) | draft |

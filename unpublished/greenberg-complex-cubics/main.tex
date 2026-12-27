@@ -4,9 +4,10 @@
 \usepackage[expansion=false]{microtype}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
-\hypersetup{pdftitle={Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields},pdfauthor={Roy van Rijn}}
+\hypersetup{pdftitle={Greenberg's conjectures at two in families of cubic fields},pdfauthor={Roy van Rijn}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}{Corollary}[theorem]
 \newtheorem{lemma}[theorem]{Lemma}
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\Q}{\mathbb Q}
@@ -20,133 +21,192 @@
 \DeclareMathOperator{\Aut}{Aut}
 \DeclareMathOperator{\Disc}{Disc}
 \newcommand{\tor}{\mathrm{tors}}
-\title[Greenberg's generalized conjecture at two]{Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields}
+\title[Greenberg's conjectures at two in cubic fields]{Greenberg's conjectures at two\\ in families of cubic fields}
 \author{Roy van Rijn}
 \subjclass[2020]{11R23, 11R45, 11R16}
-\keywords{Iwasawa modules, complex cubic fields, quadratic characters, quartic fields}
+\keywords{Iwasawa modules, cubic fields, quadratic characters, quartic fields}
 \begin{document}
 \begin{abstract}
-The lower density of complex cubic fields satisfying Greenberg's
-generalized conjecture at two is at least \(1/2\) when fields are
-ordered by absolute discriminant. The same bound holds for each prescribed dyadic algebra,
-also with squarefree odd part of the discriminant imposed.
-When two splits completely
-we obtain simultaneously \(\mu=0\) and \(\lambda=1\) for the ordinary
-cyclotomic class module. We detect generation by the dyadic primes in
-every cyclotomic layer using a single group of quadratic characters.
-Counting its nonzero elements by quartic fields requires allowing a
-ramified quadratic character at two. Its discriminant contribution
-cancels the change of scale in the quartic count.
+The lower density of totally real cubic fields satisfying Greenberg's
+conjecture at two is at least \(3/4\) by discriminant, even for each
+prescribed dyadic algebra and with squarefree odd discriminant part.
+We use the unit rank theorem in OpenAI's preprint on Leopoldt's
+conjecture only at complete splitting. Independently of this input,
+we obtain Greenberg's generalized conjecture in lower density at
+least \(3/4\) for totally real cubics and \(1/2\) for complex cubics
+in the same families. Quadratic characters detect generation of the
+class groups modulo squares by dyadic primes throughout the tower.
+Their first moment is a ratio of archimedean masses, since at two the
+quartic discriminant weight cancels the change of counting range.
 \end{abstract}
 \maketitle
 
-\section{The result}
+\section{The results}
 
-Let \(L\) be a cubic field of signature \((1,1)\). Write
-\(K=L\Q_\infty\), where \(\Q_\infty\) is the cyclotomic \(\Z_2\)-extension
-of \(\Q\), and write \(\Lt\) for the compositum of all \(\Z_2\)-extensions
-of \(L\). For an algebraic extension \(D\) of \(L\), let \(X(D)\) be the
-Galois group of its maximal abelian pro-\(2\) extension unramified at
-finite places and split at real places. We also consider \(X^+(D)\),
-where real ramification is allowed. Actions are by conjugation.
-Greenberg's generalized conjecture asks that \(X(\Lt)\) be pseudo-null
-over \(\Lambda=\Z_2[[\Gal(\Lt/L)]]\), that is, finitely generated
-with zero localization at all primes of height at most one
-\cite[Conjecture~1.13]{Yan}.
+For a totally real field Greenberg's conjecture at two predicts bounded
+orders of the two-parts of the ordinary ideal class groups in its
+cyclotomic \(\Z_2\)-extension. Let \(L\) be a cubic field,
+\(K=L\Q_\infty\) its cyclotomic \(\Z_2\)-extension and \(\Lt\) the
+compositum of all its \(\Z_2\)-extensions.
 
-We count fields up to isomorphism by \(|\Disc L|\). All proportions
-below are lower limits of ratios of counts with the same bound.
-Put
+Write
+\(X(D)\) for the Galois group of the maximal abelian pro-\(2\)
+extension of \(D\) unramified at finite places and split at real places,
+and \(X^+(D)\) for the variant allowing real ramification. Actions
+are by conjugation. Greenberg's generalized conjecture asks that
+\(X(\Lt)\) be pseudo-null over \(\Lambda=\Z_2[[\Gal(\Lt/L)]]\),
+that is, finitely generated with zero localization at all primes
+of height at most one \cite[Conjecture~1.13]{Yan}.
+
+We count isomorphism classes by \(|\Disc L|\). A lower proportion is
+the lower limit of the ratio of counts with the same bound. Set
 \[
  R_L=L\otimes\Q_2,\qquad
  \exc=\Q_2\times\Q_2(\sqrt2),\qquad
  K_m=L\Q(\zeta_{2^{m+2}})^+ .
 \]
-Thus \(K_m\) is the compositum of \(L\) with the maximal real subfield
-of \(\Q(\zeta_{2^{m+2}})\), and \([K_m:L]=2^m\) by coprimality.
-Say that \(L\) satisfies \emph{strict vanishing} if
+Here the superscript \(+\) denotes the maximal real subfield and
+\([K_m:L]=2^m\) by coprimality. Let \(\Cl_*\) denote the ordinary
+class group for \(L\) totally real and the narrow class group for
+\(L\) complex, with the same convention at every layer. Consider the test
 \begin{equation}\label{eq:strict}
- \Cl^+(K_m)\big/
- \left(\Cl^+(K_m)^2\langle [w]:w\mid 2\rangle\right)=0
- \qquad(m\ge0),
+ \Cl_*(K_m)\big/
+ \left(\Cl_*(K_m)^2\langle [w]:w\mid 2\rangle\right)=0
+ \qquad(m\ge0).
 \end{equation}
-where \(\Cl^+\) is the narrow class group.
 
 \begin{theorem}\label{thm:main}
-The lower proportion of complex cubic fields satisfying
-\eqref{eq:strict} and Greenberg's generalized conjecture at two for both
-conventions at infinity is at least \(1/2\). For each fixed \'etale cubic \(\Q_2\)-algebra
-\(R\), the lower proportion within \(R_L\simeq R\) is at least
-\(1/2\). This last bound also holds upon requiring squarefree odd part
-of the discriminant.
+The lower proportion of cubic fields satisfying \eqref{eq:strict}
+and Greenberg's generalized conjecture at two is at least
+\[
+ \begin{cases}
+  3/4 & \text{among totally real cubic fields},\\
+  1/2 & \text{among complex cubic fields}.
+ \end{cases}
+\]
+Both bounds hold within \(R_L\simeq R\) for each \'etale cubic
+\(\Q_2\)-algebra \(R\), also with squarefree odd part of the discriminant. On these subfamilies \(X(K)\) is finite
+outside complete splitting at two, giving lower proportion at least
+\(19/28\) for the original conjecture among all totally real cubics.
+For complex cubics the assertions extend to \(X^+\), and at complete
+splitting both cyclotomic modules have \(\mu=0,\ \lambda=1\).
 \end{theorem}
 
-The key to the implication from \eqref{eq:strict} is that the
-dyadic Frobenius elements generate the unramified cyclotomic module.
-Each is fixed as soon as the corresponding prime stops splitting.
-This lets us compute the rank by abelian class field theory over a
-finite layer. When two splits completely, the rank-one
-quotient \(\Gal(\Lt/K)\) already realizes the resulting upper bound. The extra
-direction therefore removes the entire free part over \(\Z_2\).
-In the other cases the cyclotomic module itself is finite, and the
-remaining issue is relative ramification in \(\Lt/K\).
-
 \newpage
+\begin{corollary}\label{cor:real}
+Among totally real cubic fields the lower proportion satisfying
+both the original and the generalized conjectures of Greenberg at two
+is at least \(3/4\), with the same options on \(R_L\) and the discriminant.
+On the subfamily satisfying \eqref{eq:strict} one has
+\(\mu=\lambda=0\) for the ordinary cyclotomic class module.
+\end{corollary}
+
+The additional input in Corollary~\ref{cor:real} is the rank of the
+dyadic logarithms of two independent units of a totally real cubic
+field in which two splits completely. We use the Leopoldt assertion
+of OpenAI \cite[Theorem~1.2(i)]{LG} in precisely this case.
+Theorem~\ref{thm:main} is independent of that result.
+
+\subsection{How the test works}
+A failure in any layer produces a quadratic character over \(L\).
+Its extension splits locally in the cyclotomic tower at two and is
+unramified at all odd primes. We normalize its squareclass to have
+square norm. In the totally real case the ordinary class group forces
+positivity at all three real places. In the complex case a square norm
+already forces positivity at the single real place. Consequently the
+corresponding quartics are totally real in the first case and have
+signature \((2,1)\) in the second. After summing the local choices at
+two with their correct discriminant bounds, the mean numbers of
+nontrivial characters are \(6/24\) and \(2/4\), respectively, for
+non-Galois cubics.
+
+Under \eqref{eq:strict} the dyadic Frobenius elements generate the
+cyclotomic class module. Once the dyadic primes stop splitting, the
+cyclotomic action fixes these generators. Thus we can bound the rank
+using abelian class field theory over a finite layer. At complete
+splitting the answer depends on the number of independent
+\(\Z_2\)-extensions. Write
+\[
+ \Gamma=\Gal(K/L),\quad H=\Gal(\Lt/K),\quad
+ r=\dim_{\Q_2}\operatorname{span}_{\Q_2}
+ \{(\log_2 u)_{v\mid2}:u\in\mathcal O_L^\times\}.
+\]
+Here \(\log_2\) is the dyadic logarithm. In particular \(r=1\) for
+complex cubics and \(1\le r\le2\) for totally real cubics.
+
 \begin{theorem}\label{thm:tower}
-Suppose \(L\) satisfies \eqref{eq:strict}.
-Then \(X(\Lt)\) and \(X^+(\Lt)\) are pseudo-null. Write
-\(\Gamma=\Gal(K/L)\) and \(H=\Gal(\Lt/K)\).
-Then \(X(\Lt)_H\) is finite. The action of \(\Gamma\) on \(X(K)\)
-is trivial if \(R_L\not\simeq\exc\).
+Suppose \(L\) satisfies \eqref{eq:strict}. Then
+\(H\simeq\Z_2^{\,2-r}\), \(X(\Lt)_H\) is finite and \(X(\Lt)\)
+is pseudo-null. The action of \(\Gamma\) on \(X(K)\) is trivial
+unless \(R_L\simeq\exc\).
 \begin{enumerate}
 \item If two splits completely, there is an exact sequence
 \[
  0\longrightarrow X(\Lt)_H\longrightarrow X(K)
    \longrightarrow H\longrightarrow0
 \]
-in which \(H\simeq\Z_2\) and \(X(\Lt)_H=X(K)_{\tor}\) is finite.
-In particular the ordinary cyclotomic invariants are \(\mu=0,\ \lambda=1\).
+with \(X(\Lt)_H=X(K)_{\tor}\). Thus \(\mu=0,\ \lambda=2-r\).
 \item Otherwise \(X(K)\) is finite, so \(\mu=\lambda=0\).
 \end{enumerate}
-The same statements hold with \(X^+\) throughout.
+For complex cubics the same statements hold with \(X^+\) throughout.
 \end{theorem}
 
-In the completely split case the characteristic ideal downstairs is
-\((\gamma-1)\) for a generator \(\gamma\) of \(\Gamma\). Its single
-linear factor comes from the second \(\Z_2\)-direction itself.
-When two has fewer primes, a relative inertia group can take its place
-in the descent from \(\Lt\). The algebra \(\exc\) requires a separate unit calculation,
-since the quadratic completion splits into two primes on passing to
-\(K_1\).
+In every splitting type, finiteness of \(X(K)\) gives boundedness
+directly. The maximal ordinary unramified abelian two-extension of
+\(K_m\) is disjoint from \(K\) over \(K_m\), since a dyadic prime of
+odd local degree in \(L\) is totally ramified throughout the tower.
+Indeed, after local base change by an odd degree the ramification
+index must still be divisible by the full cyclotomic two-power.
+Base change to \(K\) thus exhibits the two-part of
+\(\Cl(K_m)\) as a quotient of \(X(K)\).
 
-For comparison, Yanagisawa's criterion for one complex place
+\begin{proof}[Proof of Corollary~\ref{cor:real}]
+By Theorems~\ref{thm:main} and~\ref{thm:tower} it remains to obtain
+\(r=2\) at complete splitting. For a totally real \(L\) of degree
+three, \cite[Theorem~1.2(i) and \S2.3]{LG} gives injectivity of
+\[
+ \mathcal O_L^\times\otimes_{\Z}\Q_2\longrightarrow
+ \prod_{v\mid2} L_v,\qquad u\longmapsto(\log_2 u)_{v\mid2}.
+\]
+The domain has dimension two by Dirichlet's theorem. At complete
+splitting the local traces used below are the identity maps, so
+this is exactly the required rank.
+\end{proof}
+
+\subsection{Related results}
+For totally real fields satisfying Leopoldt, Jaulent
+\cite[Theorem~B and \S1.3]{Jau} gives triviality of the logarithmic
+class group as a sufficient condition for Greenberg's conjecture.
+At complete splitting his Theorem~17 relates this to the first
+layer of the tower. Our proof gives the quadratic characters to count
+and treats the ranks directly, including when a dyadic prime splits
+at the first step.
+
+For one complex place, Yanagisawa's criterion
 \cite[Corollary~1.19]{Yan} assumes an odd completely split prime,
 a class number condition, local unit conditions and finite splitting
 in a restricted extension. This is Corollary~1.17 in the June version.
 See also the complex cubic result of Kataoka stated in
-\cite[Theorem~1.15]{Yan}. Our hypothesis concerns the ordinary
-cyclotomic direction through the dyadic primes in the narrow class
-groups. The coinvariant arguments below are instances of
-\cite[Lemmas~2.1 and~8.5]{Yan}. We give them explicitly to keep track
-of relative inertia and the real primes.
+\cite[Theorem~1.15]{Yan}. Our coinvariant arguments are instances of
+\cite[Lemmas~2.1 and~8.5]{Yan}. We give them explicitly to account for
+relative inertia and the real primes.
 
-On the counting side, Klagsbrun \cite[Theorem~4(ii)]{Kla} computes
-the average size of the two-torsion of the class group modulo the
-primes over a prescribed set. When two splits completely, the mean
-number of nonidentity classes for the set \(\{2\}\) is \(1/8\).
-A quadratic extension that splits at two after climbing the tower
-can already be ramified at two downstairs. We will see three further
-local choices with combined contribution \(3/8\). The resulting
-first moment suffices for the theorem.
+Klagsbrun \cite[Theorem~4(i),(ii)]{Kla} computes the mean size of
+the two-torsion of the ordinary class group modulo the primes over
+a prescribed set. At complete splitting and for the set \(\{2\}\),
+the mean number of nonidentity classes is \(1/16\) in the totally
+real case and \(1/8\) in the complex case. Our tower test admits
+three more local choices, each already ramified at two downstairs.
+They account for three quarters of the first moment in this example.
 
 \section{A test over the cubic field}
 
-Let \(W(L)\) be the group of squareclasses \(a\in L^\times/L^{\times2}\)
-that satisfy
+Let \(W(L)\) consist of the \emph{totally positive} squareclasses
+\(a\in L^\times/L^{\times2}\) satisfying
 \begin{equation}\label{eq:test}
  N_{L/\Q}a=1\ \text{in }\Q^\times/\Q^{\times2},\qquad
  v(a)\equiv0\pmod2\ (v\nmid2\infty),\qquad
- a_v\in C_v\subset L_v^\times/L_v^{\times2}\ (v\mid2).
+ a_v\in C_v\ (v\mid2).
 \end{equation}
 Here \(C_v\) consists of the two quadratic characters (including the identity) killed by the local
 cyclotomic \(\Z_2\)-extension, written as squareclasses. Explicitly
@@ -161,23 +221,27 @@ layer \(\Q_2(\sqrt2)\), and its next layer adjoins \(\sqrt{2+\sqrt2}\).
 The two signs of \(\sqrt2\) give the same class since the product
 is \(2\). The group \(W(L)\) is finite by the unit
 theorem and finiteness of the class group, applied after inverting two.
-A square norm forces positivity at the unique real place.
+For a totally real cubic, square norm
+alone would still allow two negative signs.
 
 \begin{proposition}\label{prop:test}
-For every complex cubic field, strict vanishing is equivalent to
-\(W(L)=1\), and it suffices to check \eqref{eq:strict} at \(m=1\) if \(R_L\not\simeq\exc\), or at
-\(m=2\) in all cases.
-Under these conditions \(X^+(K)\) is topologically generated by the
-Frobenius elements at the primes over two.
+For either signature, \eqref{eq:strict} is equivalent to \(W(L)=1\).
+It suffices to check \eqref{eq:strict} at \(m=1\) if
+\(R_L\not\simeq\exc\), or at \(m=2\) in all cases.
+Under these conditions the dyadic Frobenius elements topologically
+generate \(X(K)\), and also \(X^+(K)\) in the complex case.
 \end{proposition}
 
 \begin{proof}
 By ray class reciprocity \cite[V, \S3]{CFT}, the dual over \(\F_2\)
 of the quotient in \eqref{eq:strict} consists of quadratic characters
-unramified at all finite places and trivial at each dyadic place.
-The analogous characters over \(K\) annihilate all dyadic Frobenius
-elements in \(X^+(K)\). We show that a nonzero such character at
-any level, finite or infinite, produces a nonidentity member of \(W(L)\).
+unramified at all finite places and trivial at each dyadic place,
+with splitting at every real place required in the ordinary case.
+At the infinite level these conditions describe the characters of
+the corresponding module annihilating the dyadic Frobenius elements.
+For complex cubics the ordinary module is a quotient of the narrow
+one. We show that a nonzero character at any level, finite or infinite,
+produces a nonidentity member of \(W(L)\).
 
 Write \(D=K_m\) or \(K\). The space of characters in question is stable
 under \(P=\Gal(D/L)\). Every character has a finite orbit, also at the
@@ -195,6 +259,12 @@ The decomposition group in \(B/L\) maps isomorphically to \(P\) by
 dyadic splitting over \(D\). This gives a direct product, hence
 \(B=D(\sqrt a)\) with \(a\in L^\times\).
 
+If \(L\) is totally real, each of its real embeddings extends to a
+real embedding of \(D\), since every cyclotomic layer here is totally
+real. Splitting of \(B/D\) there forces the corresponding value of
+\(a\) to be positive. For complex \(L\) we will deduce the sign from
+the norm.
+
 At odd primes the tower is unramified, so the valuations of \(a\)
 are even. An odd valuation would still be odd after any unramified
 base change and would give ramification in \(B/D\). At a dyadic \(v\), the quadratic character becomes trivial
@@ -203,24 +273,37 @@ Thus the rational squareclass \(Na\) lies in \(\langle-1,2\rangle\).
 Locally at two it lies in \(\langle2\rangle\), including in the exceptional
 case because \(N(2+\sqrt2)=2\). Hence \(Na=1\) or \(2\) globally.
 Multiplying \(a\) by \(2\) in the latter case gives square norm since
-the degree is odd. This preserves the local conditions and leaves
+the degree is odd. This preserves all real signs. In the complex
+case the sign of the norm is the sign at the unique real place, so
+the normalized class is again totally positive. The twist preserves the
+dyadic conditions since \(2\) is a square in the exceptional factor
+and belongs to \(C_v\) elsewhere. It leaves
 \(B\) unchanged if \(D\supset K_1\). Even for \(D=L\) the normalized
 class is nontrivial, since \(L(\sqrt2)/L\) ramifies at the odd-degree
 dyadic place, whereas \(B/L\) in that case is unramified there.
 
 Conversely, a nonidentity member of \(W(L)\) stays nonsquare in \(K\).
 The only quadratic subextension is \(K_1\), and \(2\) has nonsquare
-norm. The corresponding extension is unramified away from two at
-finite primes and splits above two at the indicated test layer and
-thereafter. This proves the equivalences. Finally, any nonzero
+norm. The corresponding extension splits at all real places by positivity,
+is unramified at odd primes and splits above two at the indicated
+test layer and thereafter. Indeed the exceptional factor contains
+\(\sqrt2\) already and requires the next cyclotomic square root. This proves the equivalences. Finally, any nonzero
 pro-\(2\) abelian quotient by the closed subgroup generated by dyadic
 Frobenius elements would admit a nonzero quadratic character as above.
 \end{proof}
 
+In fact restriction identifies \(W(L)\) with the \(\Gamma\)-fixed
+quadratic characters of the indicated module over \(K\) that kill
+all dyadic Frobenius elements. The descent proves surjectivity, and
+the norm condition excludes the only possible kernel class \(2\).
+This explains the connection with the coinvariants of the class
+module modulo the dyadic primes in \cite[\S1.3]{Jau}.
+
 \section{The cyclotomic and second directions}
 
 In this section write \(M(D)\) for the field defining \(X(D)\).
-The proof works throughout with either convention for real places.
+Use the ordinary convention for totally real fields. For complex
+cubics the proof works with either convention at real places.
 The defining ramification conditions are invariant under conjugation,
 so \(M(K)\) and \(M(\Lt)\) are Galois over \(L\).
 Real places stay real in a \(\Z_2^d\)-extension, since their inertia
@@ -243,26 +326,29 @@ with \(\Q_2\), the logarithm identifies their spaces with \(B_v\),
 as it is an isomorphism on sufficiently deep principal units.
 In particular its kernel on units consists of roots of unity.
 
-For \(B=L\) the local dimension is three. The global unit rank is
-one \cite[Theorem~5.1]{ANT}, and a nontorsion unit has nonzero logarithm
-at every dyadic place. The rank is thus two. Killing torsion gives
-exactly \(\Gal(\Lt/L)\), since the maps to \(\Z_2\) separate a free
-\(\Z_2\)-module. Consequently \(H\simeq\Z_2\).
+For \(B=L\) the local dimension is three. A nontorsion unit exists
+by \cite[Theorem~5.1]{ANT} and has nonzero logarithm at every
+dyadic place, since each embedding is injective. This also proves
+the asserted elementary bounds on \(r\). Killing torsion gives
+exactly \(\Gal(\Lt/L)\) of rank \(3-r\), since the maps to \(\Z_2\)
+separate a free \(\Z_2\)-module. Consequently \(H\simeq\Z_2^{\,2-r}\).
 At a degree-one dyadic place the inertia in \(\Lt/L\) has rank one
 and maps onto cyclotomic inertia. It therefore maps injectively,
 so there is no relative ramification at such a place in \(\Lt/K\).
 
 \begin{lemma}\label{lem:cyclo}
-Assume strict vanishing. Put \(B=L\) unless \(R_L\simeq\exc\), in
+Assume \eqref{eq:strict}. Put \(B=L\) unless \(R_L\simeq\exc\), in
 which case put \(B=K_1\). Then \(M(K)/B\) is abelian.
-The \(\Z_2\)-rank of \(X(K)\) is one when two splits completely in
-\(L\), and zero otherwise.
+The \(\Z_2\)-rank of \(X(K)\) is \(2-r\) when two splits completely
+in \(L\), and zero otherwise.
 \end{lemma}
 
 \begin{proof}
 Every prime over two in \(B\) has a unique prolongation to \(K\).
 For \(B=L\) this follows by intersecting the completion with the
-cyclotomic tower of \(\Q_2\). For \(B=K_1\) all three completions
+cyclotomic tower of \(\Q_2\). A nontrivial intersection would
+contain \(\Q_2(\sqrt2)\), and a factor of a cubic algebra containing
+this field must equal it. For \(B=K_1\) all three completions
 are \(\Q_2(\sqrt2)\), with the first cyclotomic layer already in the
 base. Thus \(\Gal(K/B)\) fixes each dyadic Frobenius in \(X(K)\).
 Indeed conjugation transports arithmetic Frobenius to arithmetic
@@ -288,43 +374,56 @@ is open and the trace is nonzero. Relations include the vectors of
 these traces for global units. The resulting dimension bound includes
 the one dimension of \(\Gal(K/B)\).
 
-For three split places the bound is \(3-1=2\), and equality holds
-since \(\Lt/K\) is everywhere unramified. In fact in this case
-\(\Lt\subset M(K)\). For one place the bound is already one.
-For two places with \(B=L\), the degree-one coordinate of a fundamental
-unit is nonzero, giving the bound \(2-1=1\).
+For three split places the traces are identities and the bound is
+\(3-r\). Equality holds because \(\Lt/K\) is everywhere unramified,
+so \(\Lt\subset M(K)\) and the quotient \(\Gal(\Lt/L)\) already
+has this rank. Subtracting the cyclotomic dimension gives \(2-r\).
+For one place the bound is already one. For two places with \(B=L\),
+the degree-one coordinate of a nontorsion unit is nonzero, giving
+the bound \(2-1=1\).
 
 For \(B=K_1\) write \(F=\Q(\sqrt2)\) and \(E=\Q_2(\sqrt2)\).
 Label the primes \(v_0,v_+,v_-\), the first over the rational
 completion of \(L\) and the other two over \(E\). A nontorsion unit
 of \(L\) has nonzero trace of its logarithm at \(v_0\).
 We need a second independent relation. Let \(\sigma\) be the
-nontrivial automorphism of \(B/L\). Since \(B\) has signature
-\((2,2)\), its unit rank is three. The unit norm to \(L\) contains all squares of units of \(L\)
-in its image, so its kernel has rank two. Since \(F\) has unit rank
-one, we can take a unit \(u\) in this kernel with no positive power in \(F\). We have \(\sigma u=u^{-1}\), giving trace zero at
-\(v_0\) and opposite traces at \(v_+\) and \(v_-\).
+nontrivial automorphism of \(B/L\). The unit rank of \(B\) is five for
+totally real cubics and three for complex cubics. The image of the
+unit norm contains the squares of all units of \(L\), so its kernel
+has rank three or two, respectively. Since \(F\) has unit rank one,
+we may choose a unit \(u\) in that kernel with no positive power in
+\(F\). We have \(\sigma u=u^{-1}\), giving trace zero at \(v_0\)
+and opposite traces at \(v_+\) and \(v_-\).
 
-The trace at \(v_+\) is nonzero. Embed the normal closure of \(B\)
-at this prime. Its completion is \(E\), since the three roots of a
-defining cubic already lie in \(E\). In the global group
-\(S_3\times\langle\sigma\rangle\) (the quadratic resolvent is imaginary)
-the local involution is \(\tau\sigma\), where \(\tau\) interchanges
-the two cubic embeddings belonging to the quadratic factor. Thus
+Suppose the trace at \(v_+\) vanished. The local norm of \(u\)
+from \(E\) to \(\Q_2\) would be a root of unity. For some \(n>0\)
+the local conjugate of \(u^n\) would therefore equal \(u^{-n}\).
+The element
 \[
- \operatorname{Tr}_{E/\Q_2}(\log u)=\log(u/\tau u).
+                        b=u^n+u^{-n}
 \]
-If this vanished, some positive power of \(u\) would be fixed by
-\(\tau\). It is also fixed by the stabilizer in \(S_3\) of the chosen
-cubic embedding. That stabilizer is a different transposition, so
-the power lies in \(F\), a contradiction. This proves the bound
-\(3-2=1\) and finishes the rank calculation.
+belongs to \(L\) by \(\sigma\)-invariance and has image in \(\Q_2\)
+at \(v_+\). Any nonrational element of \(L\) generates the cubic
+field, so its image must generate \(E\) over \(\Q_2\) at this place.
+Thus \(b\in\Q\) and \(u^n\) satisfies \(T^2-bT+1=0\).
+The only quadratic subfield of \(B\) is \(F\), since two distinct
+ones would give a degree-four subfield of a sextic field. This
+contradicts the choice of \(u\). In particular the argument also
+works when \(F\) is the quadratic resolvent of \(L\).
+The two trace relations are independent, giving the bound \(3-2=1\)
+and completing the proof.
 \end{proof}
 
 \subsection{Coinvariants}
 
 \begin{proof}[Proof of Theorem~\ref{thm:tower}]
-Put \(Y=X(\Lt)\) and let \(A\) be the Galois group of the maximal
+Put \(Y=X(\Lt)\). If \(H=0\), then \(r=2\) and
+Lemma~\ref{lem:cyclo} gives finiteness of \(Y=X(K)\).
+A finite module over \(\Z_2[[\Gamma]]\) is supported at most at the
+maximal ideal of height two, proving pseudo-nullity. All the other
+assertions follow at once from the lemma and its proof.
+
+We may thus suppose \(H\simeq\Z_2\). Let \(A\) be the Galois group of the maximal
 subextension of \(M(\Lt)\) abelian over \(K\), taken over \(K\).
 Equivalently, \(A=\Gal(M(\Lt)/K)^{\mathrm{ab}}\), with its natural
 \(\Gamma\)-action.
@@ -343,7 +442,7 @@ is unramified over \(K\), and conversely \(M(K)\) contains \(\Lt\)
 and is included in \(M(\Lt)\). Lemma~\ref{lem:cyclo} and
 \eqref{eq:coinv} now identify \(Y_H\) with the finite
 \(\Z_2\)-torsion in \(X(K)\). The quotient by this torsion is a
-trivial \(\Gamma\)-module of rank one over \(\Z_2\). The characteristic
+trivial \(\Gamma\)-module of rank one over \(\Z_2\). For a generator \(\gamma\) of \(\Gamma\) the characteristic
 ideal is therefore \((\gamma-1)\), since finite modules over the
 one-variable Iwasawa algebra have support only at its maximal ideal.
 
@@ -358,7 +457,7 @@ so \(A\) has rank at most one and \(Y_H\) is finite.
 
 Suppose now that \(R_L\simeq\exc\). Keep \(B,E,v_0,v_+,v_-,u\)
 from the lemma. The two possible inertia groups generate an open
-subgroup of \(A\). Each is stable under \(\Gal(K/B)\), and the action
+subgroup of \(A\), since the quotient is finite. Each is stable under \(\Gal(K/B)\), and the action
 is trivial on it by the injection into \(H\) and commutativity of
 \(\Gal(\Lt/L)\). Hence \(\Gal(K/B)\) acts trivially on \(A/A_{\tor}\).
 After killing \(A_{\tor}\), the extension over \(B\) is again abelian,
@@ -375,12 +474,11 @@ entire local spaces. The possible inertia thus comes from
  b\longmapsto
  (\operatorname{Tr}_{E/\Q_2}\log b_0,\log b_+,\log b_-).
 \]
-The three global units used here are a fundamental unit of \(L\),
-the unit \(u\), and a fundamental unit of \(F\). Their images are
-independent. The first is detected by the first coordinate, the
-second by taking the trace of the middle coordinate on the last
-two vectors, and the third has nonzero middle coordinate of trace
-zero. Thus the rank is at most \(5-3=2\), as claimed. In particular
+Take a nontorsion unit of \(L\), the unit \(u\), and a fundamental
+unit of \(F\). Only the first has nonzero first coordinate. Of the
+other two, only \(u\) has nonzero trace in the middle coordinate.
+The unit of \(F\) has nonzero middle coordinate, of trace zero
+because its norm is \(\pm1\). This proves independence. Thus the rank is at most \(5-3=2\), as claimed. In particular
 \(Y_H\) is finite in this case too.
 
 Finally write \(\Lambda=\Z_2[[S,T]]\), with \(S=h-1\) for a generator
@@ -404,10 +502,10 @@ pseudo-nullity.
 \section{Counting the characters}
 
 \begin{proposition}\label{prop:mean}
-Fix any \'etale cubic \(\Q_2\)-algebra \(R\). Among complex cubic
-fields with \(R_L\simeq R\), the mean of \(\#W(L)-1\) is \(1/2\).
-The same holds if the odd part of the discriminant is required to
-be squarefree.
+Fix any \'etale cubic \(\Q_2\)-algebra \(R\). Among \(S_3\)-cubic
+fields with \(R_L\simeq R\), the limiting mean of \(\#W(L)-1\) is
+\(1/4\) for totally real fields and \(1/2\) for complex fields.
+The same holds with squarefree odd part of the discriminant.
 \end{proposition}
 
 \subsection{From squareclasses to quartic fields}
@@ -427,7 +525,7 @@ which on squareclasses is the norm. Indeed, take square roots
 of the conjugates of a representative. Their product is a square
 root of its norm, and its sign character sums the coordinate signs.
 
-The embedding action \(\rho\) has image \(S_3\) by the signature.
+We now assume the embedding action \(\rho\) has image \(S_3\).
 A cocycle \(c\) lifts it to the action
 \(x\mapsto\rho(g)x+c(g)\) on the four points of \(V\).
 The affine group \(V\rtimes S_3\) is \(S_4\), and projection to \(S_3\)
@@ -444,8 +542,14 @@ gives such a lift after identifying its projection with \(\rho\).
 The centralizer of the image of \(\rho\) in \(S_3\) is trivial,
 so the only remaining conjugacies are translations. This proves a
 bijection for isomorphism classes with no marking of \(L\).
-Complex conjugation projects to a transposition, hence is a
-transposition in \(S_4\) and the quartic signature is \((2,1)\).
+For complex \(L\), complex conjugation projects to a transposition,
+hence is a transposition in \(S_4\) and the quartic signature is
+\((2,1)\). For totally real \(L\) it acts by translation. The
+translation vector records the three signs of the squareclass
+under the real embeddings, with a negative sign represented by one.
+Total positivity is exactly the zero vector, hence selects signature
+\((4,0)\). The other possible signature \((0,2)\) would come from
+a nonzero translation, a double transposition.
 
 \subsection{Local conditions and masses}
 For a finite prime \(p\) and an \'etale algebra \(D/\Q_p\), write
@@ -527,10 +631,16 @@ dyadic weight is
       =\frac1{d_2(R)|\Aut R|}
 \]
 by \eqref{eq:mass}. At every odd prime the masses already agree
-after summing over the allowed cubic algebras. The ratio of the
-archimedean factors is \(2/4=1/2\), from
-\(\R\times\C\) and \(\R^2\times\C\).
-The quartic count is exactly the sum of \(\#W(L)-1\), proving the claim.
+after summing over the allowed cubic algebras. It remains to divide the archimedean weights.
+For the two allowed pairs the ratios are
+\[
+ \frac{|\Aut(\R^3)|}{|\Aut(\R^4)|}=\frac6{24}=\frac14,
+ \qquad
+ \frac{|\Aut(\R\times\C)|}{|\Aut(\R^2\times\C)|}
+ =\frac24=\frac12.
+\]
+The quartic count is exactly the sum of \(\#W(L)-1\) over the
+corresponding \(S_3\)-cubics. This proves the proposition.
 \end{proof}
 
 For example, when \(R=\Q_2^3\), the nonzero local choices translate
@@ -539,12 +649,12 @@ of \(E=\Q_2(\sqrt2)\). These translations are double transpositions.
 The two possible algebras give the following contributions, including
 the archimedean ratio.
 \[
-\begin{array}{ccccc}
+\begin{array}{cccccc}
 \toprule
- J & |\Aut J| & d_2(J) & \text{quartic cutoff} & \text{mean contribution}\\
+ J & |\Aut J| & d_2(J) & \text{quartic cutoff} & \text{real mean} & \text{complex mean}\\
 \midrule
- \Q_2^4 &24&1&x&1/8\\
- E\times E &8&64&64x&3/8\\
+ \Q_2^4 &24&1&x&1/16&1/8\\
+ E\times E &8&64&64x&3/16&3/8\\
 \bottomrule
 \end{array}
 \]
@@ -552,26 +662,65 @@ In particular the ramified row counts one local algebra, with the
 multiplicity of the three translations already reflected in its weight.
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-By Proposition~\ref{prop:mean}, the fraction with \(W(L)\ne1\)
-is at most \(1/2+o(1)\), since each contributes at least one.
-Proposition~\ref{prop:test} and Theorem~\ref{thm:tower} give the result
-in each specified family. The finite partition by dyadic algebras gives
-the same lower bound for all complex cubic fields. In particular,
-within the completely split squarefree family the cubic count is
+For \(S_3\)-cubics in each family, Proposition~\ref{prop:mean}
+bounds the upper proportion with \(W(L)\ne1\) by \(1/4\) or \(1/2\),
+respectively, since each such field contributes at least one.
+Proposition~\ref{prop:test} and Theorem~\ref{thm:tower} now give
+the conclusions for \(S_3\)-cubics.
+
+Cyclic cubics have density zero in each of the totally real families.
+For a cyclic cubic of discriminant at most \(x\), let \(d\) be
+the product of the ramified primes other than three. Each prime
+dividing \(d\) is
+totally and tamely ramified, so \(d^2\le x\).
+By ray class reciprocity over \(\Q\) \cite[V, \S\S1,3]{CFT} such a
+field is cut out by a cubic character. At \(p\ne3\) a ramified
+component factors through \(\F_p^\times\), with at most two choices,
+and at three the character on units factors through reduction modulo
+nine since \(1+9\Z_3=(1+3\Z_3)^3\). The real component is trivial.
+Thus the number of fields is
 \[
- \frac14\cdot\frac1{12}\prod_{p>2}(1-p^{-2})\,x+o(x)
-     =\frac{x}{36\zeta(2)}+o(x).
+ \ll\sum_{d\le\sqrt x}2^{\omega(d)}
+ \le\sum_{d\le\sqrt x}\sum_{a\mid d}1
+ \ll\sqrt x\log(2x),
 \]
-Here the odd local factors follow from \cite[(49)]{Bha}.
-Hence the lower limit of the simultaneous count divided by \(x\)
-is at least \(1/(72\zeta(2))\) even with these two restrictions.
+where \(\omega(d)\) counts distinct prime factors. Every specified
+\(S_3\)-family has positive linear main term. Hence cyclic fields can
+be discarded in the proportion, without estimating their character
+groups. Summing over the finite partition by dyadic algebras gives
+the unrestricted bounds.
+
+For the bound \(19/28\), the unnormalized dyadic cubic mass
+is \(1+1/2+1/4=7/4\). Indeed, the three unramified types contribute
+\(1/6+1/2+1/3=1\). The products of \(\Q_2\) with a ramified quadratic field contribute
+\(2/(2\cdot4)+4/(2\cdot8)=1/2\). The odd radicands \(-1,-5\)
+have discriminant exponent two and the even radicands
+\(\pm2,\pm10\) have exponent three, by the quadratic discriminant
+formula. The remaining type is the totally ramified cubic
+\(\Q_2(\sqrt[3]{2})\). In any such extension \(2\) divided by a
+uniformizer cubed is a unit, hence a cube by Hensel's lemma.
+This field has no nontrivial automorphisms and tame discriminant
+exponent two. Thus complete splitting has proportion
+\((1/6)/(7/4)=2/21\). The other types already give
+\((1-2/21)\cdot3/4=19/28\), using the disjointness argument after
+Theorem~\ref{thm:tower} for boundedness.
 \end{proof}
 
-The first moment does not determine the frequency of nontrivial
-groups of order at least four. Thus the bound above gives no exact
-density. The argument also allows finite torsion in the split
-cyclotomic module and does not assert vanishing of the module over
-\(\Lt\).
+\subsection{The completely split squarefree family}
+With complete splitting and squarefree discriminant,
+the cubic main term for archimedean algebra \(D_\infty\) is
+\[
+ \frac{1}{2|\Aut D_\infty|}\cdot\frac1{12}
+ \prod_{p>2}(1-p^{-2})\,x
+ =\frac{x}{18|\Aut D_\infty|\zeta(2)}
+\]
+by \cite[(49)]{Bha}. The lower limits of the simultaneous counts
+divided by \(x\) are therefore at least \(1/(144\zeta(2))\) for
+Corollary~\ref{cor:real} and \(1/(72\zeta(2))\) for complex cubics
+in Theorem~\ref{thm:main}. The first moment does not determine the
+frequency of character groups of order at least four, so gives no
+exact density. The argument allows finite torsion in \(X(K)\) and
+does not assert vanishing of \(X(\Lt)\).
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -582,6 +731,8 @@ exposition, proof review and verification code.
 \bibitem{Bha} M. Bhargava, \emph{The geometric sieve and the density of
 squarefree values of invariant polynomials},
 \href{https://arxiv.org/abs/1402.0031v1}{arXiv:1402.0031v1} (2014).
+\bibitem{Jau} J.-F. Jaulent, \emph{Note sur la conjecture de Greenberg},
+\href{https://arxiv.org/abs/1612.00718v3}{arXiv:1612.00718v3} (2018).
 \bibitem{Kla} Z. Klagsbrun, \emph{Two-torsion subgroups of class groups
 of cubic fields},
 \href{https://arxiv.org/abs/1701.02838v3}{arXiv:1701.02838v3} (2017).
@@ -589,6 +740,8 @@ of cubic fields},
 \href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{version 3.08} (2020).
 \bibitem{CFT} J. S. Milne, \emph{Class Field Theory},
 \href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{version 4.03} (2020).
+\bibitem{LG} OpenAI, \emph{The conjectures of Leopoldt and Gross--Kuz'min},
+\href{https://github.com/openai/math/blob/0a7d702ba75d/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf}{preprint of 8 December 2026}, Theorem~1.2(i).
 \bibitem{Yan} T. Yanagisawa, \emph{On finiteness properties of the
 unramified Iwasawa module of a \(\Z_p\)-extension with restricted ramification},
 \href{https://arxiv.org/abs/2606.22324v2}{arXiv:2606.22324v2} (2026).

@@ -1,30 +1,30 @@
 {
-  "title": "Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields",
+  "title": "Greenberg's conjectures at two in families of cubic fields",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Strict vanishing implies pseudo-nullity at two. A first moment of quadratic characters gives lower density at least one half in every dyadic type by absolute discriminant.",
+  "summary": "By absolute discriminant, at least three quarters of totally real cubic fields in lower density satisfy both Greenberg conjectures at two. The generalized conjecture holds in lower density at least one half for complex cubics. Both bounds persist in each dyadic type.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-27",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "The lower density of complex cubic fields satisfying Greenberg's\ngeneralized conjecture at two is at least \\(1/2\\) when fields are\nordered by absolute discriminant. The same bound holds for each prescribed dyadic algebra,\nalso with squarefree odd part of the discriminant imposed.\nWhen two splits completely\nwe obtain simultaneously \\(\\mu=0\\) and \\(\\lambda=1\\) for the ordinary\ncyclotomic class module. We detect generation by the dyadic primes in\nevery cyclotomic layer using a single group of quadratic characters.\nCounting its nonzero elements by quartic fields requires allowing a\nramified quadratic character at two. Its discriminant contribution\ncancels the change of scale in the quartic count.",
+  "abstract": "The lower density of totally real cubic fields satisfying Greenberg's\nconjecture at two is at least \\(3/4\\) by discriminant, even for each\nprescribed dyadic algebra and with squarefree odd discriminant part.\nWe use the unit rank theorem in OpenAI's preprint on Leopoldt's\nconjecture only at complete splitting. Independently of this input,\nwe obtain Greenberg's generalized conjecture in lower density at\nleast \\(3/4\\) for totally real cubics and \\(1/2\\) for complex cubics\nin the same families. Quadratic characters detect generation of the\nclass groups modulo squares by dyadic primes throughout the tower.\nTheir first moment is a ratio of archimedean masses, since at two the\nquartic discriminant weight cancels the change of counting range.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal written proof review of descent at the odd-degree dyadic place, the relative unit trace in the first cyclotomic layer, inertia and coinvariants, local lift multiplicities and the change of discriminant cutoff. Inspected Bhargava Theorem 1.3 and §4.3. Compared Yanagisawa v1 Corollary 1.17 and v2 Corollary 1.19, and Klagsbrun v3 Theorem 4(ii). Built with latexmk 4.83, checked log and inspected all seven rendered pages.",
+    "scope": "Internal written review of positivity in descent, the exceptional unit trace without a resolvent restriction, the two possible ranks of H, local lift masses and cutoffs, and removal of cyclic cubics from proportions only. Inspected Bhargava Theorem 1.3, §4.3 and (49), OpenAI Theorem 1.2(i) and §2.3, and Sutherland's challenge statement and report. Compared Jaulent v3 Theorems B and 17 and Klagsbrun v3 Theorem 4(i)–(ii). Retained comparison with Yanagisawa v1 Corollary 1.17 and v2 Corollary 1.19. Built with latexmk 4.83, checked log and inspected all nine rendered pages.",
     "sha256": {
-      "main.tex": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
-      "paper.pdf": "2b7e5e86b5185ae246b14b1825c63373d12b52fcaeb4470487f5af0c53c59f13"
+      "main.tex": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+      "paper.pdf": "70debd392d2419e14ced9acecfdb89b17f9c2ee3cba6dcfb7194d74553244143"
     },
-    "limits": "No independent specialist review, PDF-only blind-reader test, formalization, or priority determination. The proof does not depend on numerical experiments."
+    "limits": "No independent specialist review, isolated PDF-only reading, local replay of the imported Lean proof, formalization of this manuscript, or priority determination. The field count has no experimental premise."
   },
   "next_steps": [
-    "Independently check the two real-place conventions and both rank bounds over L(sqrt(2)), including the removal of torsion before descent.",
-    "Audit the global and local S4 lift counts, the exceptional cyclotomic squareclass and the acceptable specifications at odd primes.",
-    "Obtain a PDF-only reading and specialist review, including comparison with the full complex cubic literature, before considering submission."
+    "Independently audit the rank and inertia arguments for both signatures and the ordinary real-place condition. Check the precise use of the Leopoldt preprint at complete splitting.",
+    "Review the S4 correspondence, local masses and cutoff, and the density-zero treatment of cyclic fields.",
+    "Obtain a PDF-only reading and specialist review before considering submission."
   ]
 }
