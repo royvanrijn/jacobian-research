@@ -34096,7 +34096,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 149 independently of the earlier conditional degree-124 census. Through 150 the remaining normalized row has degrees (100,150) with one square face at (10,40).
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 164 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40437,6 +40437,146 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
+
+### JAC-PLANE-REGULAR-INFINITY-GROUPS
+
+[Regular groups of sheets and the order of the second output at infinity](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** For the specified group of a Keller pair with A/b>1 the regular charts have final slopes at least A/b. On the first level the second function has exact decay to its limit of order R-1. The lemma also gives boundedness in the stated monomial chart.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SQUARE-NINE-SHEETS
+
+[The last degree-150 face would have nine sheets and genus at least fifteen](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** For the residual normalized square face, on the completion of a general complex first fibre, Q has three poles of order three. The 20 regular sheets on the other side give ramification contribution at least 40, forcing genus at least 15.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and python-flint 0.9.
+
+### JAC-PLANE-SQUARE-POLE-VALUES
+
+[Leading values of the approximate square root on six scalar lifts](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** In the degree-150 square case the diagonal polynomial part of the square root is nonconstant and has at most simple poles on the three-point divisor. Its six leading values in a pole chart are proportional to the values of the cubic polynomial part at the scalar roots, with one common multiplier.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-CONSECUTIVE-SCALAR-VALUES
+
+[Leading values of the approximate root for consecutive scalar degrees](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** Let p and q be monic of degrees md and (m+1)d in characteristic zero, with m at least two and nonzero constant bracket m p q' minus (m+1) p' q. If q agrees at all roots of p with one multiple of the (m+1)-st power of the polynomial part of the monic m-th root of p, then d is one. The lemma classifies equality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SQUARE-CUBIC-OBSTRUCTION
+
+[The six leading values obstruct cubic factorization on the general first fibre](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** In this normalized nine-sheet case the pole and genus bounds force Q to be a cubic in the approximate root on a single general fibre. Reduction at the six scalar roots would contradict the constant leading bracket. This is a shape-specific obstruction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and python-flint 0.9.
+
+### JAC-PLANE-TOTAL-DEGREE-150
+
+[Planar inversion through total degree 150](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** Over any characteristic-zero field every plane Keller pair whose two total degrees are at most 150 generates the polynomial ring. Coverage uses the direct normalized recursion, independently of transcription of the GGHV Section 6 census. No general nine-sheet classification is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-164-ROWS
+
+[Eight additional normalized rows through degree 164](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** Among 974 initial states of maximum degree 151 to 164 eight rows remain after recursion. Scalar denominators and the gcd-four partial quotient floor reduce them to three rows at degrees 156, 160 and 162.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and python-flint 0.9.
+
+### JAC-PLANE-DEGREE-156-EXCLUSION
+
+[A quartic change and a Laurent square exclude the row at (13,39)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** In the indicated degree-156 row the transformed polynomials have partial degrees 2 and 3 in one variable and 6 and 9 in the other. The fourth Laurent identity has an odd-degree right side.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-164-TRACE-EXCLUSIONS
+
+[Trace obstructions at degrees 160 and 162](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** The remaining (8,32) and (12,42) rows are impossible. Additional low roots have bounded second output. A nonzero local second moment would give a single pole of order one or two, incompatible with the expansion at infinity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and python-flint 0.9.
+
+### JAC-PLANE-TOTAL-DEGREE-164
+
+[Planar inversion through total degree 164](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md)
+
+**Exact scope:** Over any characteristic-zero field all plane polynomial maps of nonzero constant Jacobian and maximum component total degree at most 164 have polynomial inverses. This is an internal research result with a separate direct degree-150 theorem.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
 
 ### Supporting statements and targets
 
