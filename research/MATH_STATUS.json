@@ -163083,6 +163083,152 @@
               "locator": "Theorem (Two-power near-companions)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "title": "Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b",
+          "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. At each prime of Q or R the toric valuation is even, the others have one common parity z. The toric unit bit w satisfies w=0 for positive sign, w=z for negative sign and n_p=2 mod 4, and z=0 for negative sign and 4 dividing n_p. Together with the other local conditions of the proposition these compute Sel_2(E). In particular sel2(E) ≤ 1+d+h2+t+r−b.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "proof_type": "written",
+          "verification_note": "Direct local descent including the twisted Tate condition. The estimate without b recovers the semistable Brumer–Kramer bound as quoted by Klagsbrun, Sherman and Weigandt. No independent review.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Proposition (One valuation bit and the remaining unit equation)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+          "title": "Watkins divisibility for k+t+b ≥ 1+h2 with any number of completely split bad primes",
+          "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. For the optimal modular degree, v2(m_E) ≥ sum_Q (1+v2(n_q))+k+d+r. Thus v2(m_E)−sel2(E) ≥ sum_Q v2(n_q)+k−1−h2+b. In particular 2^sel2(E) divides m_E if k+t+b ≥ 1+h2. No parameter presentation at the minimal level is required.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "proof_type": "written",
+          "verification_note": "Internal proof using Volume I. The sign action is on forms with both scalar translates retained. Only the functional supported on the elliptic factor needs an eigencharacter. No independent review.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Theorem (Watkins bound including completely split primes)."
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Lemma (Signed evaluation on a free lattice)."
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Proposition (Degree bound from the unrestricted scalar signs)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+          "title": "Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431",
+          "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Assume 2 splits completely in K and the minimal ordinary block satisfies the refined isomorphism and marked dyadic parameter presentation of Volume I, paper 2, Type under scalar level raising. Imposing newness at p in Q or R after any preceding new cuts reduces the exponent by v2(n_p). After all these cuts, imposing signs at Q and R and at k−1+d original primes removes k−1+d+t+r more, leaving exponent at least one. Thus v2(m_E)−sel2(E) ≥ sum over Q and R of v2(n_p)+k−1−h2+b. In particular 2^(sel2(E)+t+r) divides m_E for the residual field of x^3−x−8 at 431.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "proof_type": "written",
+          "verification_note": "Internal proof via a split injection over a local parameter ring and regularity on its cokernel after the global cuts. Depends on the simultaneous mixed presentation in Volume I. No independent review.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Lemma (Congruence ideal across a nonprincipal cut)."
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Theorem (Exact change of congruence ideal at scalar primes)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-BLOCKS",
+          "title": "Full, new and signed congruence exponents at 17671 and 26291",
+          "scope": "For [1,1,0,8,−37] and [1,1,0,13,−32] of conductor 17671 the exponents in the full order, new image at 41 and image with its sign fixed are (4,3,2) and (5,4,3). For [1,0,0,358,−26101] of conductor 26291 at 61 they are (5,4,3). In each case the annihilator of U_p^2−1 needs three generators with character image (2). The Selmer dimensions are 0,1,1.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes. PARI/GP checks the Kummer matrices. No independent review.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
+          "artifact_hash": "sha256:547f794c46d92dcb020925499647674b9aac4ded5910e772d032f9d110b1cbad",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
+            "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+            "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py",
+            "arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py",
+            "arithmetic/hecke-slice-profiles/replay/watkins_split_descent.gp",
+            "arithmetic/hecke-slice-profiles/data/watkins_split_descent.txt"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Proposition (Congruence and Kummer calculations at 41 and 61)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-SURVEY",
+          "title": "The split-prime bound covers all 27 outstanding survey classes",
+          "scope": "For the two finite sets of models in Survey coverage, 228 rows give 227 distinct classes. The older comparison covers 200 classes. Of the 27 others, 9, 12 and 6 have Selmer dimensions 0, 1 and 2. Exact descent suffices for 24 with the former degree bound. The strengthened bounds cover all 227. Including the base-level set gives 513 distinct classes. No claim of representativeness.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal PARI/GP 2.15.4 enumeration with certified class groups for the first two parts. Exact matrices for 29 rows and one control agree with ell2cover. Repeated keys checked by identical models. No numerical modular degrees used. No independent review.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/watkins_split_descent.gp",
+          "artifact_hash": "sha256:8fb0c192e07021f74b51b23901b9ac801ff6eb47293435d041cf45db6cdc0504",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/watkins_split_descent.gp",
+            "arithmetic/hecke-slice-profiles/data/watkins_split_descent.txt"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "locator": "Proposition (The 27 remaining classes)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -164111,6 +164257,12 @@
           "kind": "mathematical",
           "question": "Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?",
           "source": "arithmetic/HECKE_RADO_FAMILY.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
+          "kind": "mathematical",
+          "question": "Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?",
+          "source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md"
         }
       ],
       "scope_notes": [
@@ -164660,7 +164812,8 @@
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
-        "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
+        "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
+        "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -511602,6 +511755,115 @@
           }
         ],
         "next_action": "Check the isogeny comparison on the paired Weil restrictions and the common distribution for all off-diagonal terms, then reconstruct the local Kummer comparison and the uniform dimension bound."
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SPLIT",
+        "title": "Written arguments for completely split bad primes in Watkins's conjecture",
+        "scope": "Local Tate equations, evaluation of a signed functional on a free lattice, and the inertia annihilator modulo powers of two under the mixed presentation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "locator": "The local equations"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "locator": "A sign on forms with both old translates"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "locator": "The exact formula"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SPLIT-BLOCKS",
+        "title": "Integral block computations over 431 at 41 and 61",
+        "scope": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
+            "sha256": "547f794c46d92dcb020925499647674b9aac4ded5910e772d032f9d110b1cbad",
+            "locator": "check, congruence, kernel"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+            "sha256": "c744b340737865c2f3764518d1edae6795e777629db65e9a4bccc4906786e268",
+            "locator": "Signed modular symbol lift and linear algebra"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py",
+            "sha256": "ca5ec7b1cabc318c9928ae0c7b2cf2bd1ebed00ee4fd7815840f79621674f115",
+            "locator": "Signed modular symbol lift and linear algebra"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py",
+            "sha256": "2816a0dbb944634591ce93f9175620dac8063fd9c90d3d1cfd740525cab3b7b6",
+            "locator": "Signed modular symbol lift and linear algebra"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py",
+            "sha256": "935b0c0a92ba32f8aa77eff0fbf22cf4c9ad8a5c9af145a3e82ba17dbfadf6f5",
+            "locator": "Signed modular symbol lift and linear algebra"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SPLIT-SURVEY",
+        "title": "Kummer matrices and class overlaps in the Watkins survey",
+        "scope": "Internal PARI/GP 2.15.4 enumeration with certified class groups for the first two parts. Exact matrices for 29 rows and one control agree with ell2cover. Repeated keys checked by identical models. No numerical modular degrees used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/watkins_split_descent.gp",
+            "sha256": "8fb0c192e07021f74b51b23901b9ac801ff6eb47293435d041cf45db6cdc0504",
+            "locator": "localtest, check and model generation"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/watkins_split_descent.txt",
+            "sha256": "31b68604d04abb7c3e90689582f334b1d41483f2892429c18c0dd96216df6e6a",
+            "locator": "Local matrices, counts and overlaps"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
+        "title": "Inertia annihilators beyond the minimal parameter presentation",
+        "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation? Here p is in R and any subset of the other primes of Q and R may already be required new. The sign bound and all 27 outstanding survey cases are independent of this question.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "locator": "Remaining questions"
+          }
+        ],
+        "next_action": "Compare the kernel of multiplication by the tuple of inertia entries with the image of U_p^2−1 modulo two after imposing the earlier cuts, starting with bases outside the known comparison."
       }
     ],
     "implications": [
@@ -795895,6 +796157,98 @@
           "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
           "locator": "Deduction for near-companions"
         }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-DESCENT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SCALAR-DESCENT",
+          "SRC-HECKE-WATKINS-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "locator": "Proposition (One valuation bit and the remaining unit equation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-DEGREE",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-BRANCHES",
+          "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+          "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+          "ARITH-HECKE-ADDED-SIGN-LATTICE",
+          "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "EXT-HECKE-KATZ-AND-STABLE-MODELS",
+          "EXT-HECKE-ORDINARY-REDUCTION",
+          "SRC-HECKE-WATKINS-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "locator": "Theorem (Watkins bound including completely split primes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-EXACT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-MINIMAL-DIHEDRAL",
+          "ARITH-HECKE-WATKINS-431-CONTROLS",
+          "SRC-HECKE-WATKINS-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "locator": "Theorem (Exact change of congruence ideal at scalar primes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-BLOCKS",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-NEW-TYPE-431",
+          "ARITH-HECKE-ADDED-SIGN-LATTICE",
+          "ARITH-HECKE-SCALAR-POLARISATION",
+          "SRC-HECKE-WATKINS-SPLIT",
+          "SRC-HECKE-WATKINS-SPLIT-BLOCKS",
+          "SRC-HECKE-WATKINS-SPLIT-SURVEY"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-BLOCKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "locator": "Proposition (Congruence and Kummer calculations at 41 and 61)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-SURVEY",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+          "SRC-HECKE-WATKINS-SPLIT",
+          "SRC-HECKE-WATKINS-SPLIT-SURVEY"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-SURVEY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "locator": "Proposition (The 27 remaining classes)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -882854,6 +883208,16 @@
               "nodes": [
                 "EXT-HECKE-ORDINARY-REDUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Tate parametrisation and inertia entries",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+                "ARITH-HECKE-WATKINS-SPLIT-EXACT"
+              ]
             }
           ]
         },
@@ -883350,6 +883714,15 @@
                 "ARITH-HECKE-MS-NEW-QUOTIENT",
                 "ARITH-HECKE-MS-REAL-DERIVED"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Theorem 2.1 and Remark 5.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+                "ARITH-HECKE-WATKINS-SPLIT-BLOCKS"
+              ]
             }
           ]
         },
@@ -883464,7 +883837,8 @@
             "https://arxiv.org/pdf/2108.09729#page=8",
             "https://arxiv.org/abs/2108.09729v2",
             "https://arxiv.org/pdf/2108.09729v2#page=3",
-            "https://arxiv.org/pdf/2108.09729v2#page=27"
+            "https://arxiv.org/pdf/2108.09729v2#page=27",
+            "https://arxiv.org/pdf/2108.09729v2"
           ],
           "local_sources": [
             {
@@ -883573,6 +883947,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-PRIME-WILES-DEFECT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Theorem 1.1 and §5, odd residue characteristic",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-EXACT"
               ]
             }
           ]
@@ -909060,6 +909442,14 @@
               "nodes": [
                 "EXT-HECKE-KATZ-AND-STABLE-MODELS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Theorem 1, the doubled form",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ]
             }
           ]
         },
@@ -909203,6 +909593,14 @@
                 "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
                 "ARITH-HECKE-VISIBILITY-JACOBIAN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Proposition 2.2 and equations (2.3)–(2.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ]
             }
           ]
         },
@@ -909271,7 +909669,8 @@
             "https://arxiv.org/pdf/1501.01344#page=25",
             "https://arxiv.org/pdf/1501.01344#page=28",
             "https://arxiv.org/pdf/1501.01344#page=27",
-            "https://arxiv.org/pdf/1501.01344#page=24"
+            "https://arxiv.org/pdf/1501.01344#page=24",
+            "https://arxiv.org/pdf/1501.01344"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -909440,6 +909839,14 @@
               "role": "context",
               "nodes": [
                 "SRC-HECKE-ATKIN-LEHNER-FREENESS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Lemma 6.6(3), transvection with positive sign",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
               ]
             }
           ]
@@ -915401,6 +915808,14 @@
               "locator": "bibitem I.1-AllenWatkins",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Theorem 1.2, conductor exactly divisible by two",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ]
             }
           ]
         },
@@ -916822,6 +917237,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "Proposition 2.2 and Lemmas 5.4 and 5.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
               ]
             }
           ]
@@ -923998,6 +924421,50 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Inspected the opening-page statement for positive squarefree twists conditional on base μ=0. No claim about the full theorem beyond that statement or priority for negative twists."
+        },
+        {
+          "id": "REF-HECKE-WATKINS-BRUMER-KRAMER",
+          "title": "The rank of elliptic curves",
+          "citation": "A. Brumer and K. Kramer, Duke Math. J. 44 (1977), 715–743.",
+          "urls": [
+            "https://doi.org/10.1215/S0012-7094-77-04431-3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "citation_only",
+          "verification_basis": "Proposition 7.1 as quoted in Klagsbrun–Sherman–Weigandt, Proposition 3.1. Original unavailable. The bound is proved directly here.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "The local equations",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-WATKINS-KSW",
+          "title": "The Elkies Curve has Rank 28 Subject only to GRH",
+          "citation": "Zev Klagsbrun, Travis Sherman and James Weigandt, arXiv:1606.07178 (2016).",
+          "urls": [
+            "https://arxiv.org/pdf/1606.07178"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read Proposition 3.1 for the quoted Brumer–Kramer bound and its multiplicative prime count. No GRH-dependent computation is used.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+              "locator": "The local equations",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1277075,6 +1277542,146 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+            "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+            "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+            "ARITH-HECKE-WATKINS-SPLIT-BLOCKS",
+            "ARITH-HECKE-WATKINS-SPLIT-SURVEY",
+            "SRC-HECKE-WATKINS-SPLIT",
+            "SRC-HECKE-WATKINS-SPLIT-BLOCKS",
+            "SRC-HECKE-WATKINS-SPLIT-SURVEY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-ADDED-SIGN-LATTICE",
+            "ARITH-HECKE-BRANCHES",
+            "ARITH-HECKE-MINIMAL-DIHEDRAL",
+            "ARITH-HECKE-NEW-TYPE-431",
+            "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-SCALAR-POLARISATION",
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-WATKINS-431-CONTROLS",
+            "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+            "ARITH-HECKE-WATKINS-SCALAR-DESCENT",
+            "EXT-HECKE-KATZ-AND-STABLE-MODELS",
+            "EXT-HECKE-ORDINARY-REDUCTION"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR"
+          ],
+          "explanation": "Local Kummer conditions, sign bound, exact formula under the two base hypotheses, integral congruence exponents and finite survey.",
+          "statements": [
+            {
+              "locator": "Theorem (Watkins bound including completely split primes).",
+              "kind": "theorem",
+              "line": 48,
+              "title": "Theorem (Watkins bound including completely split primes).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One valuation bit and the remaining unit equation).",
+              "kind": "proposition",
+              "line": 108,
+              "title": "Proposition (One valuation bit and the remaining unit equation).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Signed evaluation on a free lattice).",
+              "kind": "lemma",
+              "line": 212,
+              "title": "Lemma (Signed evaluation on a free lattice).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Degree bound from the unrestricted scalar signs).",
+              "kind": "proposition",
+              "line": 228,
+              "title": "Proposition (Degree bound from the unrestricted scalar signs).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Congruence ideal across a nonprincipal cut).",
+              "kind": "lemma",
+              "line": 358,
+              "title": "Lemma (Congruence ideal across a nonprincipal cut).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-EXACT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact change of congruence ideal at scalar primes).",
+              "kind": "theorem",
+              "line": 377,
+              "title": "Theorem (Exact change of congruence ideal at scalar primes).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-EXACT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Congruence and Kummer calculations at 41 and 61).",
+              "kind": "proposition",
+              "line": 498,
+              "title": "Proposition (Congruence and Kummer calculations at 41 and 61).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The 27 remaining classes).",
+              "kind": "proposition",
+              "line": 561,
+              "title": "Proposition (The 27 remaining classes).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-SURVEY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
+          "sha256": "547f794c46d92dcb020925499647674b9aac4ded5910e772d032f9d110b1cbad",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-WATKINS-SPLIT-BLOCKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/watkins_split_descent.txt",
+          "sha256": "31b68604d04abb7c3e90689582f334b1d41483f2892429c18c0dd96216df6e6a",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-WATKINS-SPLIT-SURVEY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Internal PARI/GP 2.15.4 enumeration with certified class groups for the first two parts. Exact matrices for 29 rows and one control agree with ell2cover. Repeated keys checked by identical models. No numerical modular degrees used.",
+          "statements": []
         }
       ]
     },

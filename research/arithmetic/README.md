@@ -3143,8 +3143,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full lifting on one curve by twists at three-cycle primes | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Unbounded difference in the number of cyclic factors of maximal order | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Two-power Selmer near-companionship detects one extra division level over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
+| Watkins divisibility for k+t+b ≥ 1+h2 with any number of completely split bad primes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
+| Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
+| Full, new and signed congruence exponents at 17671 and 26291 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
+| The split-prime bound covers all 27 outstanding survey classes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 
-**Computed obligations:** 246 unresolved; 95 resolved within their exact scope.
+**Computed obligations:** 247 unresolved; 95 resolved within their exact scope.
 
 
 Scope limits:
@@ -3527,5 +3532,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
 - **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
+- **mathematical / open:** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](HECKE_WATKINS_SPLIT_PRIMES.md) — GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

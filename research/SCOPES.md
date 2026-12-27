@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 244 open; 94 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 245 open; 94 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -112603,6 +112603,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal induction from Volume III and the bounded comparison on multiples of finite abelian groups. Specialist review, independent verification and priority assessment remain outstanding.
 
+### ARITH-HECKE-WATKINS-SPLIT-DESCENT
+
+[Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. At each prime of Q or R the toric valuation is even, the others have one common parity z. The toric unit bit w satisfies w=0 for positive sign, w=z for negative sign and n_p=2 mod 4, and z=0 for negative sign and 4 dividing n_p. Together with the other local conditions of the proposition these compute Sel_2(E). In particular sel2(E) ≤ 1+d+h2+t+r−b.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct local descent including the twisted Tate condition. The estimate without b recovers the semistable Brumer–Kramer bound as quoted by Klagsbrun, Sherman and Weigandt. No independent review.
+
+### ARITH-HECKE-WATKINS-SPLIT-DEGREE
+
+[Watkins divisibility for k+t+b ≥ 1+h2 with any number of completely split bad primes](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. For the optimal modular degree, v2(m_E) ≥ sum_Q (1+v2(n_q))+k+d+r. Thus v2(m_E)−sel2(E) ≥ sum_Q v2(n_q)+k−1−h2+b. In particular 2^sel2(E) divides m_E if k+t+b ≥ 1+h2. No parameter presentation at the minimal level is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using Volume I. The sign action is on forms with both scalar translates retained. Only the functional supported on the elliptic factor needs an eigencharacter. No independent review.
+
+### ARITH-HECKE-WATKINS-SPLIT-EXACT
+
+[Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Assume 2 splits completely in K and the minimal ordinary block satisfies the refined isomorphism and marked dyadic parameter presentation of Volume I, paper 2, Type under scalar level raising. Imposing newness at p in Q or R after any preceding new cuts reduces the exponent by v2(n_p). After all these cuts, imposing signs at Q and R and at k−1+d original primes removes k−1+d+t+r more, leaving exponent at least one. Thus v2(m_E)−sel2(E) ≥ sum over Q and R of v2(n_p)+k−1−h2+b. In particular 2^(sel2(E)+t+r) divides m_E for the residual field of x^3−x−8 at 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof via a split injection over a local parameter ring and regularity on its cokernel after the global cuts. Depends on the simultaneous mixed presentation in Volume I. No independent review.
+
+### ARITH-HECKE-WATKINS-SPLIT-BLOCKS
+
+[Full, new and signed congruence exponents at 17671 and 26291](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
+
+**Exact scope:** For [1,1,0,8,−37] and [1,1,0,13,−32] of conductor 17671 the exponents in the full order, new image at 41 and image with its sign fixed are (4,3,2) and (5,4,3). For [1,0,0,358,−26101] of conductor 26291 at 61 they are (5,4,3). In each case the annihilator of U_p^2−1 needs three generators with character image (2). The Selmer dimensions are 0,1,1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes. PARI/GP checks the Kummer matrices. No independent review.
+
+### ARITH-HECKE-WATKINS-SPLIT-SURVEY
+
+[The split-prime bound covers all 27 outstanding survey classes](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
+
+**Exact scope:** For the two finite sets of models in Survey coverage, 228 rows give 227 distinct classes. The older comparison covers 200 classes. Of the 27 others, 9, 12 and 6 have Selmer dimensions 0, 1 and 2. Exact descent suffices for 24 with the former degree bound. The strengthened bounds cover all 227. Including the base-level set gives 513 distinct classes. No claim of representativeness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 enumeration with certified class groups for the first two parts. Exact matrices for 29 rows and one control agree with ell2cover. Repeated keys checked by identical models. No numerical modular degrees used. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115842,6 +115912,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
+- **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; open): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation? Here p is in R and any subset of the other primes of Q and R may already be required new. The sign bound and all 27 outstanding survey cases are independent of this question.
 
 Tracked obligations from the catalogue:
 
@@ -116016,6 +116087,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
+- **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR — mathematical; open.** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
 
 ## Combinatorics
 
