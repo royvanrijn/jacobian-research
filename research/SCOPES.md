@@ -58468,6 +58468,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof.
 
+### FACTORIAL-SFC-ONE-MISSING-DEGREE-SWAPS
+
+[Factorial nonlifting for alternating pairs with one missing degree](factorial/image-rigidity/SFC_SECOND_GAUSSIAN_TEST_FOR_SWAPS.md)
+
+**Exact scope:** For s=2h terms as in (1), with h>=2 degree pairs in two disjoint variable pairs, equal translation heights within each variable pair, degree labels forming an arithmetic progression with one omission, and types alternating by the original label, the length s factorial window holds at each n>=2(3s)^s+2 for all sufficiently large integral translations. Includes every persistent paired example of the preceding variance test. No shorter-window assertion for deletions is made.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-SECOND-GAUSSIAN-SWAP-TEST
+
+[A second Gaussian test for two types of variable pairs](factorial/image-rigidity/SFC_SECOND_GAUSSIAN_TEST_FOR_SWAPS.md)
+
+**Exact scope:** For (1) with arbitrary distinct degrees, at n>=2(3s)^s+2 the three signed evaluation conditions of Theorem 2 imply a good factorial window at all sufficiently large integral heights, with computable cutoff. Odd orders force exact differences. Even orders then use a Gamma mixture and Hermite field isolation at half the order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-HIGH-GAUSSIAN-CENTERING
+
+[Centering every high Gaussian solution at rational paired data](factorial/image-rigidity/SFC_SECOND_GAUSSIAN_TEST_FOR_SWAPS.md)
+
+**Exact scope:** For the rational single and doubled degree Gaussian equations at n>=2(3s)^s+2, every projective solution has zero mean coefficients. This holds even in the presence of positive-dimensional common zeros of the even variance system.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)
