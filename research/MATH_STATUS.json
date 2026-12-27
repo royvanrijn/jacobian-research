@@ -51407,7 +51407,7 @@
       "id": "jacobian",
       "title": "Jacobian and Keller maps",
       "summary": "Polynomial Keller maps, their fibres, monodromy and boundary geometry.",
-      "status": "Explicit ordinary characteristic-zero Keller collisions give an internal failure of the unrestricted Jacobian conjecture under the retained proofs. JC2, universal classifications and minimum bounds remain open; external review remains separate. For the Orevkov class, the boundary theorem and numerical relations of Adachi I imply at least fifteen sheets. The degree formula and conditional plane inversion through 124 raise this to twenty-one using the ruled surface and partial-degree arguments. The rulings exclude G and H, the simple pole excludes J and the differential equality case excludes the last row at 22. There is no row at 23. This gives at least twenty-four sheets under the same hypotheses as twenty-one. One label remains at 24. With both degree tests the profile bound through 120 is 342 without the Adachi IV pencil minimum or 334 with it. Neither route uses the three local tests of III. Cubic homogeneous cube-zero Jacobians now have sharp dimension-independent inverse degree29; the cubic length-three shuffle threshold is exactly15. Higher nilpotency-index cases remain open. A standalone48-variable rational cubic now attains inverse degree29 with exact Jacobian nilpotency index3; its complete direct symbolic check takes under one second. At cubic Jacobian nilpotency index4 an explicit58-variable map has inverse degree207, so every dimension-uniform bound is>=207; a uniform bound or an unbounded family remains open. Small7/9 maps obstruct affine/quadratic fibre reduction over cube-zero bases in every linear frame. The explicit index-four block now has exact localized scalar-extension criteria: after its degree207 coordinate, independence ofS plus the pre-S joint-kernel condition is necessary and sufficient; independence alone fails. Infinite parallel repeatability remains open. The homogeneous exact-index17 collision now yields explicit triangular jet families of unbounded inverse degree, so all-path cubic uniformity is false; fixed4 remains open. A separate repeatable index4 block has exact inverse reset and bounded degree207, and two full cubic-helper restart fibres admit no old polynomial correction.",
+      "status": "Explicit ordinary characteristic-zero Keller collisions give an internal failure of the unrestricted Jacobian conjecture under the retained proofs. Plane inversion holds internally through maximum total degree 139. JC2, universal classifications and minimum bounds remain open; external review remains separate. For the Orevkov class, the boundary theorem and numerical relations of Adachi I imply at least fifteen sheets. The degree formula and plane inversion through 124 raise this to twenty-one using the ruled surface and partial-degree arguments. The rulings exclude G and H, the simple pole excludes J and the differential equality case excludes the last row at 22. There is no row at 23. This gives at least twenty-four sheets under the same hypotheses as twenty-one. One label remains at 24. With both degree tests the profile bound through 120 is 342 without the Adachi IV pencil minimum or 334 with it. Neither route uses the three local tests of III. Cubic homogeneous cube-zero Jacobians now have sharp dimension-independent inverse degree29; the cubic length-three shuffle threshold is exactly15. Higher nilpotency-index cases remain open. A standalone48-variable rational cubic now attains inverse degree29 with exact Jacobian nilpotency index3; its complete direct symbolic check takes under one second. At cubic Jacobian nilpotency index4 an explicit58-variable map has inverse degree207, so every dimension-uniform bound is>=207; a uniform bound or an unbounded family remains open. Small7/9 maps obstruct affine/quadratic fibre reduction over cube-zero bases in every linear frame. The explicit index-four block now has exact localized scalar-extension criteria: after its degree207 coordinate, independence ofS plus the pre-S joint-kernel condition is necessary and sufficient; independence alone fails. Infinite parallel repeatability remains open. The homogeneous exact-index17 collision now yields explicit triangular jet families of unbounded inverse degree, so all-path cubic uniformity is false; fixed4 remains open. A separate repeatable index4 block has exact inverse reset and bounded degree207, and two full cubic-helper restart fibres admit no old polynomial correction.",
       "readme": "jacobian/README.md",
       "results": [
         {
@@ -59949,6 +59949,179 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-135-CHARTS",
+          "title": "Opposite charts for the last degree-135 face",
+          "scope": "At the specified degree-135 first face and partition 8+1+1+1 both outputs obey (1). They are polynomial in the chart or regular after both square-root substitutions (2).",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-135-QUARTIC",
+          "title": "The degree-135 mate constrains the four simple roots",
+          "scope": "The normalized quartic in the degree-135 chart has linear coefficient one after scaling. Its other coefficients are constrained by a quintic and exclude the two stated square identities.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+          "title": "Laurent coefficients exclude the polynomial degree-135 chart",
+          "scope": "With the degree-135 mate and support (1), a polynomial chart would give a square identity contradicted by the quartic restriction.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+          "title": "Simultaneous polynomiality in two square-root charts excludes the fractional case",
+          "scope": "At the specified degree-135 face the two signs in (2) force a divisibility test on every Laurent row. The first five bracket layers with these constraints and the quartic relation have unit ideal after inverting the nonzero branch parameter.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-143-FIRST-FACES",
+          "title": "Two further first faces through total degree 143",
+          "scope": "For a minimum plane counterexample of maximum total degree between 136 and 143, the direct recursion on 388 additional initial states leaves the two degree-140 rows at (7,21).",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-TOTAL-DEGREE-139",
+          "title": "Planar inversion through total degree 139",
+          "scope": "Over any characteristic-zero field every plane Keller pair whose two total degrees are at most 139 generates the polynomial ring. The reduction from 135 uses simultaneous admission at both signs of a square root or a Laurent expansion in a polynomial chart.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit.",
+          "bounds": [
+            {
+              "quantity": "total-degree",
+              "domain": "Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree",
+              "sense": "lower",
+              "value": 140
+            }
+          ]
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-140-SYSTEMS",
+          "title": "Two explicit systems at the degree-140 corner (7,21)",
+          "scope": "The (56,140) and (84,140) rows have the polynomial charts, scalar weights and bracket of (6). In the double-root case the second root is three halves the first in the variable x^2 y^7, and a Laurent shift must be allowed.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+          "title": "Degree-140 F11 admission and rational exclusion",
+          "scope": "The (56,140) row of the first-face census satisfies the polynomial equations of Section 6 of Niedbala Giraudin 2611.00717v1 without importing the successor assumption. The exact rational elimination forces 840 to vanish.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-143-RESIDUAL",
+          "title": "The single normalized case through total degree 143",
+          "scope": "Any plane counterexample through total degree 143 admits a normalized representative of degrees (84,140), partial degrees (21,35) with primitive base proportional to x(x^2 y^7-C)^2(x^2 y^7-3C/2), C nonzero. No existence assertion or exclusion of this case.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -60065,7 +60238,7 @@
         "Alternating Laurent extensions have surjective etale Jacobian-one charts over the whole affine target, but no polynomial affine-space realization over the displayed affine base, by normalization units. This does not exclude their abstract A_n actions through different extensions.",
         "One fixed rational determinant-one A3 map carries infinitely many whole A10 field fibres of the original paired pencil. Arala known concentrated-inertia pencils extend this root-field transfer overQ to every admissible n=m²+1, oddm>=3, with genericS_n and coordinate degree<=20n-54. Arbitrary rational finite-etale families have a fixed A4 compiler; each minimum-rank concentrated Arala Hasse product family of rank 2^(n-2) occurs in one fixed A3 map with generic S_(2^(n-2)).",
         "Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).",
-        "Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The reported Laurent exclusions give a route through degree 124 under reduction, transcription and certificate assumptions.",
+        "Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 139 independently of the earlier conditional degree-124 census. Through 143 the remaining normalized row has degrees (84,140).",
         "A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.",
         "The classical index-four cyclic model has nonzero words in every internal grade, yet inverse degree seven. Whole-piece extinction is therefore unavailable at every Engel index p>=4; the remaining fixed-p4 problem concerns the weighted inverse sums.",
         "The complete new replay through grade55 supplies the remaining cube-zero tail and proves total dimension235, sharp cyclic odd-leaf threshold39, and the exact p<=3 versus p>=4 boundary for universal one-generator nilpotence. The positive cube-zero theorem and negative index-four example have separate proof routes.",
@@ -368971,7 +369144,7 @@
         "origin": "internal",
         "gap_kind": "verification",
         "evidence_type": "source_audit",
-        "next_action": "Use the separate all-root coverage through 134. For (90,135) with partial degrees (24,36), test the remaining 8+1+1+1 face. Audit the other rows through 150 including polynomial admission or supply separate direct exclusions."
+        "next_action": "Use the direct bound through 139. Through 143 only (84,140) with partial degrees (21,35) remains. Test both sides of the r=2 system in (6) allowing the reciprocal shift. Audit the rows through 150 including polynomial admission or supply separate direct exclusions."
       },
       {
         "id": "EXT-OREVKOV-LOCAL-MULTIPLICITY-EQUALS-INDEX",
@@ -491200,6 +491373,222 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-135-CHARTS",
+        "title": "Evidence for opposite charts for the last degree-135 face",
+        "kind": "source",
+        "status": "proved",
+        "scope": "At the specified degree-135 first face and partition 8+1+1+1 both outputs obey (1). They are polynomial in the chart or regular after both square-root substitutions (2).",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Lemma PlanarDegree135Charts."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "locator": "opposite"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-135-QUARTIC",
+        "title": "Evidence for the degree-135 mate constrains the four simple roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "The normalized quartic in the degree-135 chart has linear coefficient one after scaling. Its other coefficients are constrained by a quintic and exclude the two stated square identities.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Lemma PlanarDegree135Quartic."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "locator": "quartic"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+        "title": "Evidence for laurent coefficients exclude the polynomial degree-135 chart",
+        "kind": "source",
+        "status": "proved",
+        "scope": "With the degree-135 mate and support (1), a polynomial chart would give a square identity contradicted by the quartic restriction.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Proposition PlanarDegree135PolynomialExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "locator": "laurent"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+        "title": "Evidence for simultaneous polynomiality in two square-root charts excludes the fractional case",
+        "kind": "source",
+        "status": "proved",
+        "scope": "At the specified degree-135 face the two signs in (2) force a divisibility test on every Laurent row. The first five bracket layers with these constraints and the quartic relation have unit ideal after inverting the nonzero branch parameter.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Proposition PlanarDegree135FractionalExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "locator": "fractional"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-143-FIRST-FACES",
+        "title": "Evidence for two further first faces through total degree 143",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a minimum plane counterexample of maximum total degree between 136 and 143, the direct recursion on 388 additional initial states leaves the two degree-140 rows at (7,21).",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Proposition PlanarDegree143FirstFaces."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "locator": "census"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_134.py",
+            "sha256": "5c2236d602c8f3fcc269458d0f20253506449826dfb68c79ab952d367dd927b2",
+            "locator": "options and partitions"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TOTAL-DEGREE-139",
+        "title": "Evidence for planar inversion through total degree 139",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over any characteristic-zero field every plane Keller pair whose two total degrees are at most 139 generates the polynomial ring. The reduction from 135 uses simultaneous admission at both signs of a square root or a Laurent expansion in a polynomial chart.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Theorem PlanarTotalDegree139."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-140-SYSTEMS",
+        "title": "Evidence for two explicit systems at the degree-140 corner (7,21)",
+        "kind": "source",
+        "status": "proved",
+        "scope": "The (56,140) and (84,140) rows have the polynomial charts, scalar weights and bracket of (6). In the double-root case the second root is three halves the first in the variable x^2 y^7, and a Laurent shift must be allowed.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Lemma PlanarDegree140Systems."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+        "title": "Evidence for degree-140 f11 admission and rational exclusion",
+        "kind": "source",
+        "status": "proved",
+        "scope": "The (56,140) row of the first-face census satisfies the polynomial equations of Section 6 of Niedbala Giraudin 2611.00717v1 without importing the successor assumption. The exact rational elimination forces 840 to vanish.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Proposition PlanarF11Degree140Exclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "locator": "replay_140"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00717v1.pdf",
+            "sha256": "6ed8017e18c7e6ad9a8c748737b63e5b3d50f16ea2642cc1a099438b80a44d85",
+            "locator": "Section 6, Lemma 6.1 and Proposition 6.2"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00717v1.zip",
+            "sha256": "02a7bc0813c591a3e00fd7c23fb3ba7bb18d810e5f31c47cfebe83a2e11e9415",
+            "locator": "anc/verify_56_140.py"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-143-RESIDUAL",
+        "title": "Evidence for the single normalized case through total degree 143",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Any plane counterexample through total degree 143 admits a normalized representative of degrees (84,140), partial degrees (21,35) with primitive base proportional to x(x^2 y^7-C)^2(x^2 y^7-3C/2), C nonzero. No existence assertion or exclusion of this case.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "locator": "Corollary PlanarDegree143Residual."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -764814,6 +765203,157 @@
           "sha256": "266ad1596eaf9081c841e4a8b3273a7ba557b0d16a4fb39e1f7779746b067c32",
           "locator": "Proposition (Uniform transport with sixteen fixed earlier masks)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-135-CHARTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-135-CHARTS",
+          "JAC-PLANE-DEGREE-135-RESIDUAL",
+          "JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-135-CHARTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Lemma PlanarDegree135Charts."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-135-QUARTIC",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-135-QUARTIC",
+          "JAC-PLANE-DEGREE-135-CHARTS"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-135-QUARTIC",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Lemma PlanarDegree135Quartic."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+          "JAC-PLANE-DEGREE-135-CHARTS",
+          "JAC-PLANE-DEGREE-135-QUARTIC",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Proposition PlanarDegree135PolynomialExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+          "JAC-PLANE-DEGREE-135-CHARTS",
+          "JAC-PLANE-DEGREE-135-QUARTIC",
+          "JAC-PLANE-DEGREE-132-SYSTEM-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Proposition PlanarDegree135FractionalExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-143-FIRST-FACES",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-143-FIRST-FACES",
+          "JAC-PLANE-DEGREE-135-FIRST-FACES",
+          "JAC-PLANE-ALL-ROOT-RECURSION"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-143-FIRST-FACES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Proposition PlanarDegree143FirstFaces."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TOTAL-DEGREE-139",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TOTAL-DEGREE-139",
+          "JAC-PLANE-TOTAL-DEGREE-134",
+          "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+          "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+          "JAC-PLANE-DEGREE-143-FIRST-FACES"
+        ],
+        "conclusion": "JAC-PLANE-TOTAL-DEGREE-139",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Theorem PlanarTotalDegree139."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-140-SYSTEMS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-140-SYSTEMS",
+          "JAC-PLANE-DEGREE-143-FIRST-FACES",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-COPRIME-SCALAR-EDGE"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-140-SYSTEMS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Lemma PlanarDegree140Systems."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+          "JAC-PLANE-DEGREE-140-SYSTEMS"
+        ],
+        "conclusion": "JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Proposition PlanarF11Degree140Exclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-143-RESIDUAL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-143-RESIDUAL",
+          "JAC-PLANE-TOTAL-DEGREE-139",
+          "JAC-PLANE-DEGREE-143-FIRST-FACES",
+          "JAC-PLANE-DEGREE-140-SYSTEMS",
+          "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-143-RESIDUAL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "locator": "Corollary PlanarDegree143Residual."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -802329,6 +802869,14 @@
               "role": "context",
               "nodes": [
                 "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "The polynomial case, adaptation of Section 5",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION"
               ]
             }
           ],
@@ -844822,6 +845370,14 @@
               "nodes": [
                 "JAC-PLANE-DEGREE-132-SYSTEM-EXCLUSION"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "Two square-root charts, order zero of Lemma 6.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -844957,11 +845513,19 @@
               "nodes": [
                 "DIX-POLYNOMIAL-WEYL-BERNSTEIN-FIFTY-SIX-PLANAR-SYSTEMS"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "Beyond degree 135, Section 6 rational elimination with anc/verify_56_140.py",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Primary theorem and standing data inspected; exact ancillary script internally replayed, without independent proof audit."
+          "verification_basis": "The degree-140 argument derives entry into (S1)–(S2) directly. Section 6 and the ancillary script inspected, both rational elimination and optional unit ideal replayed internally. Only the rational route is required by the retained checker."
         },
         {
           "id": "EXT-PAPER-JC2-GIRAUDIN-2611-00896V1",
@@ -845987,6 +846551,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-FOURTH-SLOPE-OPPOSITE-CHART"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "The degree-135 chart and Beyond degree 135, Theorem 2.6 and Corollary 7.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-CHARTS",
+                "JAC-PLANE-DEGREE-140-SYSTEMS"
               ]
             }
           ],
@@ -889037,6 +889610,14 @@
               "nodes": [
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "The degree-135 chart, slope one and Corollary 1.6",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-CHARTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -889264,6 +889845,15 @@
               "nodes": [
                 "JAC-PLANE-DEGREE-135-FIRST-FACES",
                 "JAC-PLANE-F24-TRACE-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "Opening comparison with Section 6",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-DEGREE-143-FIRST-FACES",
+                "JAC-PLANE-DEGREE-140-SYSTEMS"
               ]
             }
           ],
@@ -1231970,6 +1232560,132 @@
             }
           ],
           "explanation": "Adaptive transport keeps the earlier carry probabilities and uses support growth of matched sections to contract the high collision at a prescribed lower label."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-DEGREE-135-CHARTS",
+            "JAC-PLANE-DEGREE-135-QUARTIC",
+            "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-143-FIRST-FACES",
+            "JAC-PLANE-TOTAL-DEGREE-139",
+            "JAC-PLANE-DEGREE-140-SYSTEMS",
+            "JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+            "JAC-PLANE-DEGREE-143-RESIDUAL"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-DEGREE-135-CHARTS",
+            "JAC-PLANE-DEGREE-135-RESIDUAL",
+            "JAC-PLANE-COPRIME-SCALAR-EDGE",
+            "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "EVIDENCE-JAC-PLANE-DEGREE-135-QUARTIC",
+            "JAC-PLANE-DEGREE-135-CHARTS",
+            "EVIDENCE-JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-135-QUARTIC",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-132-SYSTEM-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-DEGREE-143-FIRST-FACES",
+            "JAC-PLANE-DEGREE-135-FIRST-FACES",
+            "JAC-PLANE-ALL-ROOT-RECURSION",
+            "EVIDENCE-JAC-PLANE-TOTAL-DEGREE-139",
+            "JAC-PLANE-TOTAL-DEGREE-134",
+            "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-143-FIRST-FACES",
+            "EVIDENCE-JAC-PLANE-DEGREE-140-SYSTEMS",
+            "EVIDENCE-JAC-PLANE-F11-DEGREE-140-EXCLUSION",
+            "JAC-PLANE-DEGREE-140-SYSTEMS",
+            "EVIDENCE-JAC-PLANE-DEGREE-143-RESIDUAL",
+            "JAC-PLANE-TOTAL-DEGREE-139",
+            "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlanarDegree135Charts.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-CHARTS"
+              ]
+            },
+            {
+              "locator": "Lemma PlanarDegree135Quartic.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-QUARTIC"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarDegree135PolynomialExclusion.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarDegree135FractionalExclusion.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarDegree143FirstFaces.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-143-FIRST-FACES"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarTotalDegree139.",
+              "nodes": [
+                "JAC-PLANE-TOTAL-DEGREE-139"
+              ]
+            },
+            {
+              "locator": "Lemma PlanarDegree140Systems.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-140-SYSTEMS"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarF11Degree140Exclusion.",
+              "nodes": [
+                "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarDegree143Residual.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-143-RESIDUAL"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Degree-135 charts, simultaneous divisibility and Laurent exclusions, further census through 143 and direct entry into the degree-140 F11 system."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-DEGREE-135-CHARTS",
+            "JAC-PLANE-DEGREE-135-QUARTIC",
+            "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+            "JAC-PLANE-DEGREE-143-FIRST-FACES",
+            "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-DEGREE-135-CHARTS",
+            "EVIDENCE-JAC-PLANE-DEGREE-135-QUARTIC",
+            "EVIDENCE-JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-DEGREE-143-FIRST-FACES",
+            "EVIDENCE-JAC-PLANE-F11-DEGREE-140-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Opposite splits, quartic constraints, four Laurent coefficients, five bracket layers with both signs, 388 additional census states and the 17 rational checks for (56,140)."
         }
       ]
     },

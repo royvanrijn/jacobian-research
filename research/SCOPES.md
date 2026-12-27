@@ -34087,7 +34087,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The reported Laurent exclusions give a route through degree 124 under reduction, transcription and certificate assumptions.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 139 independently of the earlier conditional degree-124 census. Through 143 the remaining normalized row has degrees (84,140).
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40098,6 +40098,132 @@ Tracked obligations from the catalogue:
 [The single remaining degree-135 first face and its root partition](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
 
 **Exact scope:** Any plane counterexample of maximum total degree at most 135 admits a normalized representative with total degrees (90,135), common partial degrees (24,36), and (3,-1) base x H(xy^3) with nonzero roots of multiplicities 8,1,1,1. No existence assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-135-CHARTS
+
+[Opposite charts for the last degree-135 face](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** At the specified degree-135 first face and partition 8+1+1+1 both outputs obey (1). They are polynomial in the chart or regular after both square-root substitutions (2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-135-QUARTIC
+
+[The degree-135 mate constrains the four simple roots](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** The normalized quartic in the degree-135 chart has linear coefficient one after scaling. Its other coefficients are constrained by a quintic and exclude the two stated square identities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION
+
+[Laurent coefficients exclude the polynomial degree-135 chart](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** With the degree-135 mate and support (1), a polynomial chart would give a square identity contradicted by the quartic restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-135-FRACTIONAL-EXCLUSION
+
+[Simultaneous polynomiality in two square-root charts excludes the fractional case](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** At the specified degree-135 face the two signs in (2) force a divisibility test on every Laurent row. The first five bracket layers with these constraints and the quartic relation have unit ideal after inverting the nonzero branch parameter.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-143-FIRST-FACES
+
+[Two further first faces through total degree 143](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** For a minimum plane counterexample of maximum total degree between 136 and 143, the direct recursion on 388 additional initial states leaves the two degree-140 rows at (7,21).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-TOTAL-DEGREE-139
+
+[Planar inversion through total degree 139](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** Over any characteristic-zero field every plane Keller pair whose two total degrees are at most 139 generates the polynomial ring. The reduction from 135 uses simultaneous admission at both signs of a square root or a Laurent expansion in a polynomial chart.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-140-SYSTEMS
+
+[Two explicit systems at the degree-140 corner (7,21)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** The (56,140) and (84,140) rows have the polynomial charts, scalar weights and bracket of (6). In the double-root case the second root is three halves the first in the variable x^2 y^7, and a Laurent shift must be allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-F11-DEGREE-140-EXCLUSION
+
+[Degree-140 F11 admission and rational exclusion](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** The (56,140) row of the first-face census satisfies the polynomial equations of Section 6 of Niedbala Giraudin 2611.00717v1 without importing the successor assumption. The exact rational elimination forces 840 to vanish.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-143-RESIDUAL
+
+[The single normalized case through total degree 143](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** Any plane counterexample through total degree 143 admits a normalized representative of degrees (84,140), partial degrees (21,35) with primitive base proportional to x(x^2 y^7-C)^2(x^2 y^7-3C/2), C nonzero. No existence assertion or exclusion of this case.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
