@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2674 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2675 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -328,6 +328,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A Constraint Solving Approach to Parikh Images of Regular Languages](https://doi.org/10.1145/3649855) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-SFC-FIXED-WINDOW-DIGIT-RESULTANT-TESTS-DECISION |
 | [A construction for irregular discriminants](https://www.i-repository.net/contents/osakacu/sugaku/111F0000002-01402-7.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-PRIME-PROGRESSION-COHERENT-NORMS-AND-INDEPENDENT-CLASSES, ARITH-SQUAREFREE-SEXTIC-TWO-INDEPENDENT-CUBIC-NORMS |
 | [A continuous link between the disk and half-plane cases of Grace's theorem](https://doi.org/10.1016/j.crma.2014.10.017) | paper | source_read | [factorial/image-rigidity/sources/lamprecht-grace-2015.pdf](factorial/image-rigidity/sources/lamprecht-grace-2015.pdf) :: Actual published Theorem1.3, printed13; general open or closed circular disc | 2 uses; FACT-ITERATED-GRACE-MOVING-CENTER-REAL-RECURRENCE, FACTORIAL-MULTIVARIATE-MIRRORED-UNIT-CORE-ANGULAR-TRANSPORT, FACTORIAL-POLYNOMIAL-GRACE-GLOBAL-ROOT-STRIP |
+| [A convex approach to minimal partitions](https://cvg.cit.tum.de/_media/spezial/bib/chambolle_et_al_siims12.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE |
 | [A counterexample to the Jacobian conjecture](https://www.ulam.ai/research/jacobian.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 11 uses;  |
 | [A counterexample to the Pellian equation conjecture of Mordell](https://arxiv.org/pdf/2402.09827) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ERDOS-364-PELL-MINIMAL-REPAIR |
 | [A Course in Arithmetic](https://doi.org/10.1007/978-1-4684-9884-4) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL, CM-RM-SPLIT-DISCRIMINANT-COFACTOR-VARYING-QUADRATIC-NORM |

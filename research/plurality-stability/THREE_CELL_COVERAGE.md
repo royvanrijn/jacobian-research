@@ -112,6 +112,17 @@ endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_
 
 ## A test over the whole open interval
 
+[Paired polar flow PPF1–PPF6](THREE_CELL_PAIRED_POLAR_FLOW.md)
+tests the original circular widths of a minimum-ratio witness by
+one radial price field. The angular tour and radial transport share
+the same budget. This excludes a family of log-sinusoidal profiles
+and their TV neighborhoods through angle .003. A direct triangle
+bound on blurred widths recovers the leading cost on the translated
+core where independent pair optimization fails. Even optimizing all prices
+in the two tests with simplex ceilings leaves every profile within
+Euclidean width distance \(.3\sqrt{2(1-r)}\) of equality at every
+radius, including after halving the Taylor allowance.
+
 If either the value or equality statement fails, take a nonsimplex
 minimizer of the ratio of candidate to simplex disagreement, jointly
 over partitions and angles. The same candidate satisfies exact slope

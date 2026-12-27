@@ -407824,7 +407824,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "da19c06550ca4032185a76f36f0fe12876f1ef9bf462be26b87700eabaa46a5a",
+            "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -408976,11 +408976,16 @@
             "path": "plurality-stability/THREE_CELL_SIGNED_CENTERS.md",
             "sha256": "77cecddadf5968f9b64625170a5e83e464202a243b738a12ca7c49ab66d7e2fe",
             "locator": "SCT1–SCT4 control signed transfers by section centers, bound the moving gradient error and give unrestricted three-cell optimality on the interval of width 8.82 times 10^(-16) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414429,7 +414434,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "da19c06550ca4032185a76f36f0fe12876f1ef9bf462be26b87700eabaa46a5a",
+            "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415581,9 +415586,14 @@
             "path": "plurality-stability/THREE_CELL_SIGNED_CENTERS.md",
             "sha256": "77cecddadf5968f9b64625170a5e83e464202a243b738a12ca7c49ab66d7e2fe",
             "locator": "SCT1–SCT4 control signed transfers by section centers, bound the moving gradient error and give unrestricted three-cell optimality on the interval of width 8.82 times 10^(-16) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454466,7 +454476,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "da19c06550ca4032185a76f36f0fe12876f1ef9bf462be26b87700eabaa46a5a",
+            "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -454668,10 +454678,15 @@
             "path": "plurality-stability/THREE_CELL_SIGNED_CENTERS.md",
             "sha256": "77cecddadf5968f9b64625170a5e83e464202a243b738a12ca7c49ab66d7e2fe",
             "locator": "SCT1–SCT4 control signed transfers by section centers, bound the moving gradient error and give unrestricted three-cell optimality on the interval of width 8.82 times 10^(-16) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -499732,6 +499747,146 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+        "title": "A joint radial and angular price for original circular widths",
+        "kind": "claim",
+        "scope": "For ordinary balanced planar partitions at 0 < theta < pi/4, (1) tests radial prices with an angular tour and seven possible retained label sets. At a minimum disagreement ratio over the gap, (2) and (3) bound the joint price and total radial deviation with explicit costs for missing labels.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF1–PPF2 (1)–(3)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_paired_polar_flow.py",
+            "sha256": "1deb480b8170a4bb05526b076d35292a7cdae46e7ddf4a591fd6ea3621e4da1b",
+            "locator": "Directed scalar checks for PPF1–PPF2 (1)–(3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
+            "locator": "RR1, RR8–RR9 and RR12"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md",
+            "sha256": "bc7bc2cf8225c555ffa5e054ab337634ad9d126c7ca8fee3d80faea72e3f0c64",
+            "locator": "PF1 interface slicing"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
+        "title": "Uniform exclusion around an oscillating width family",
+        "kind": "claim",
+        "scope": "For any phase the clipped log-sinusoidal widths of amplitude .18 and log frequency 4 in PPF3, including the radial mean TV neighborhood of radius .00043, cannot occur at a minimum-ratio witness with angle <= .003. No new unrestricted interval.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF3 finite exclusion"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_paired_polar_flow.py",
+            "sha256": "1deb480b8170a4bb05526b076d35292a7cdae46e7ddf4a591fd6ea3621e4da1b",
+            "locator": "Directed scalar checks for PPF3 finite exclusion"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE",
+        "title": "A Gaussian triangle bound for the diameter-one gradient support function",
+        "kind": "claim",
+        "scope": "For any measurable ordinary three-label planar coloring and 0 < r < 1, (4) bounds the integrated gradient support function of its Gaussian convolution by disagreement with explicit finite errors. The test allows a different extreme tuple at each point.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF4 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md",
+            "sha256": "3eb2d8e34b3834682dd59c7a8c5a51a89a3c1925076148cfa50cda3006659946",
+            "locator": "Related equilateral calibration for a fixed tripod"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-PAIRED-POLAR-BLUR",
+        "title": "A shared radial and angular test on blurred widths",
+        "kind": "claim",
+        "scope": "Under PPF4, (6) uses only Gaussian-blurred circular means and a retained label set. It recovers the sharp leading cost for the fixed translated core in AK3 and the opposite transfer density for positive widths as r tends to one. No uniform assertion for rapidly varying widths.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF5 (6) and sharpness tests"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FULL_ANGULAR_PAIR_LIMIT.md",
+            "sha256": "17ab933b27c93fca68204c21c2f617c60c4d3cef68782c8952702c485e229acd",
+            "locator": "AK3 balanced translated core"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md",
+            "sha256": "bc7bc2cf8225c555ffa5e054ab337634ad9d126c7ca8fee3d80faea72e3f0c64",
+            "locator": "PF2–PF3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_OPPOSITE_TRANSFER_ANGULAR_LIMIT.md",
+            "sha256": "20a4ea73fa111fc5bf6d07086403b3c7a237a3ff41d917edd806032f18eafa2d",
+            "locator": "OT5–OT6 and OT8"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE.md",
+            "sha256": "4484006e88afea603c0c8457d257c5b10a5c6ffa2ccd2bd95aea3ecb99273d6a",
+            "locator": "Gaussian multi-bubble uniqueness"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION",
+        "title": "A uniform obstruction for all radial prices in both tests",
+        "kind": "claim",
+        "scope": "Throughout the middle gap every profile within Euclidean distance .4 sqrt(2(1-r)) of equal widths a.e. passes (1) and (6) with the simplex ceilings for all admissible choices. With the Taylor error halved, radius .3 sqrt(2(1-r)) still suffices. This concerns relaxed tests only.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+            "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+            "locator": "PPF6 (7)–(9) and halved allowance"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_paired_polar_flow.py",
+            "sha256": "1deb480b8170a4bb05526b076d35292a7cdae46e7ddf4a591fd6ea3621e4da1b",
+            "locator": "Directed scalar checks for PPF6 (7)–(9) and halved allowance"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
+            "locator": "RR8–RR9 and RR12 second derivative formula"
+          }
+        ]
       }
     ],
     "implications": [
@@ -741313,7 +741468,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "da19c06550ca4032185a76f36f0fe12876f1ef9bf462be26b87700eabaa46a5a",
+          "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -741328,7 +741483,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "da19c06550ca4032185a76f36f0fe12876f1ef9bf462be26b87700eabaa46a5a",
+          "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -778386,6 +778541,73 @@
           "sha256": "41156211fe77a6c8851208b785e7981cbedf9635fa25ff7be206e465331dc8a2",
           "locator": "Proposition (One frequency passing prescribed separated runs)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+        "premises": [
+          "PIS-THREE-CELL-POLAR-PERIMETER-FLOW",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+        ],
+        "conclusion": "PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+          "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+          "locator": "PPF1–PPF2 (1)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
+        "premises": [
+          "PIS-THREE-CELL-PAIRED-POLAR-FLOW"
+        ],
+        "conclusion": "PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+          "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+          "locator": "PPF3 finite exclusion"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PAIRED-POLAR-BLUR",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT",
+          "PIS-THREE-CELL-NEAR-ONE-MOVING-COMPACTNESS",
+          "PIS-THREE-CELL-OPPOSITE-TRANSFER-ANGULAR-LIMITS",
+          "PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE",
+          "PIS-THREE-CELL-POLAR-PERIMETER-FLOW"
+        ],
+        "conclusion": "PIS-THREE-CELL-PAIRED-POLAR-BLUR",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+          "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+          "locator": "PPF5 (6) and sharpness tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-PAIRED-POLAR-BLUR",
+          "PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+        ],
+        "conclusion": "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+          "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+          "locator": "PPF6 (7)–(9) and halved allowance"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -903865,6 +904087,26 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Checked title, shifted rank-one definition and the dual-frequency integration test in Section 5, Lemma 6 (20). The proof here includes the finite geometric-sum argument and establishes the required absence of short relations separately."
+        },
+        {
+          "id": "CHAMBOLLE-CREMERS-POCK-MINIMAL-PARTITIONS",
+          "title": "A convex approach to minimal partitions",
+          "citation": "Antonin Chambolle, Daniel Cremers and Thomas Pock, A convex approach to minimal partitions, manuscript of 12 October 2011, Proposition 3.3 and (29)–(30).",
+          "verification": "source_read",
+          "urls": [
+            "https://cvg.cit.tum.de/_media/spezial/bib/chambolle_et_al_siims12.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+              "locator": "PPF4 definition of the diameter-one support function, Proposition 3.3 and (29)–(30). The finite Gaussian estimate is proved directly.",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1193120,7 +1193362,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "da19c06550ca4032185a76f36f0fe12876f1ef9bf462be26b87700eabaa46a5a",
+          "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1193608,7 +1193850,12 @@
             "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-SCT",
             "PIS-THREE-CELL-CONTACT-JUNCTION-SCT",
             "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-16-SCT",
-            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-16-SCT"
+            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-16-SCT",
+            "PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+            "PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
+            "PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE",
+            "PIS-THREE-CELL-PAIRED-POLAR-BLUR",
+            "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1251307,6 +1251554,53 @@
             }
           ],
           "explanation": "A short-relation bound for the exact factorial recurrence gives two-sided counts for linked tests, concentration of the legal spectrum at failure and an obstruction to using separated bands alone."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
+          "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+            "PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
+            "PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE",
+            "PIS-THREE-CELL-PAIRED-POLAR-BLUR",
+            "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT",
+            "PIS-THREE-CELL-NEAR-ONE-MOVING-COMPACTNESS",
+            "PIS-THREE-CELL-OPPOSITE-TRANSFER-ANGULAR-LIMITS",
+            "PIS-THREE-CELL-POLAR-PERIMETER-FLOW",
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_paired_polar_flow.py",
+          "sha256": "1deb480b8170a4bb05526b076d35292a7cdae46e7ddf4a591fd6ea3621e4da1b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-PAIRED-POLAR-FLOW",
+            "PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
+            "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+            "PIS-THREE-CELL-POLAR-PERIMETER-FLOW"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed bounds on the PPF2 constants, PPF3 all-phase costs and TV neighborhood and PPF6 obstruction constants."
         }
       ]
     },
