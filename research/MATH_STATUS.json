@@ -163298,6 +163298,70 @@
           ]
         },
         {
+          "id": "ARITH-GREENBERG-CUBIC-PROPAGATION",
+          "title": "Generalized Greenberg ascends through every finite layer of a complex cubic tower",
+          "state": "proved",
+          "scope": "For any complex cubic L write T for its maximal multiple Z₂-extension. Pseudo-nullity over T/L implies pseudo-nullity over N/F for every finite L ⊆ F ⊆ T and every Z₂^r-extension N/F containing T, in particular the maximal one over F. This holds separately for each real-place convention.",
+          "canonical_source": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "A possible rank-one dyadic decomposition group is handled by restricted ramification in finite abelian layers. The transfer uses neither the four exponentials input nor Leopoldt over F.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+              "locator": "Theorem 1 and (1)–(3), through Excluding the remaining primes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GREENBERG-CUBIC-LAYERS",
+          "title": "Distinct fields of every degree 3·2^n satisfying generalized Greenberg at two",
+          "state": "proved",
+          "scope": "Strict vanishing for a complex cubic L gives both conventions simultaneously throughout its maximal multiple tower. For n≥0 it gives 2^(n+1)−1 pairwise nonisomorphic fields of degree 3·2^n and signature (2^n,2^n) per base. For each fixed n the count up to absolute discriminant X is ≫_n X^(1/2^n). The lower proportion 1/2 is for cubic bases overall and in each dyadic type, also with squarefree odd part.",
+          "canonical_source": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The discriminant bound uses the real cyclotomic subfamily alone. The count across bases uses uniqueness of the cubic subfield. No positive proportion among all higher-degree fields is inferred.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+              "locator": "Theorem 1 application and Corollary 3"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Lower proportion with generalized Greenberg at two throughout the maximal multiple tower",
+              "domain": "Complex cubic bases by absolute discriminant, overall and for each fixed dyadic algebra, optionally with squarefree odd part. Both real-place conventions at every finite layer.",
+              "sense": "lower",
+              "expression": "1/2",
+              "units": "proportion"
+            },
+            {
+              "quantity": "Number of nonisomorphic fields of degree 3·2^n in one successful cubic tower",
+              "domain": "Each complex cubic L satisfying strict vanishing and each integer n≥0. Fields between L and its maximal multiple Z₂-extension.",
+              "sense": "exact",
+              "expression": "2^(n+1)−1",
+              "units": "fields"
+            }
+          ]
+        },
+        {
           "id": "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
           "title": "Both Greenberg conjectures at two for at least three quarters of totally real cubic fields in lower density",
           "state": "proved",
@@ -166501,6 +166565,12 @@
           "source": "../unpublished/greenberg-complex-cubics/README.md"
         },
         {
+          "node": "VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION",
+          "kind": "verification",
+          "question": "Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.",
+          "source": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-KUMMER-ORDER-32",
           "kind": "mathematical",
           "question": "Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?",
@@ -166763,6 +166833,7 @@
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
+        "Generalized Greenberg at two for a complex cubic propagates to all finite layers in its maximal multiple Z₂-extension for either real-place convention. There are 2^(n+1)−1 nonisomorphic fields per base in degree 3·2^n. The separate rank-two decomposition argument uses 2-adic four exponentials only at degree-one places.",
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. A presentation from the binary graph and marked characters alone is known through degree four.",
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
@@ -167118,6 +167189,7 @@
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
         "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
         "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+        "VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION",
         "GAP-ARITH-HECKE-KUMMER-ORDER-32",
         "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
         "VERIFY-ARITH-K3-UNIFORM-BRAUER",
@@ -514853,6 +514925,100 @@
         "next_action": "Obtain an independent proof review of the descent, logarithmic unit relations and weighted field count. Record a separate PDF-only reading."
       },
       {
+        "id": "ARITH-GREENBERG-CUBIC-RESTRICTED",
+        "title": "Restricted ramification at one degree-one dyadic place",
+        "scope": "For any complex cubic L with L_v=Q₂ and every finite B in its maximal multiple Z₂-extension, the maximal abelian pro-2 extension of B unramified at finite places away from v is finite, allowing real ramification.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+            "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+            "locator": "Lemma 2, cyclic quotients and unit logarithms"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GREENBERG-CUBIC-DETERMINANT",
+        "title": "Dyadic inertia lines and the exact decomposition determinant",
+        "scope": "In the maximal multiple Z₂-extension of a complex cubic, local degrees two and three have inertia rank two. At degree one inertia is a direct summand, with distinct lines at different places. Decomposition rank two there is equivalent to nonvanishing of the determinant of logarithms of a fundamental unit and a generator of a power of the prime at the complementary embeddings.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+            "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+            "locator": "(1), inertia table and Proposition 4 through the determinant test"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GREENBERG-CUBIC-DECOMPOSITION",
+        "title": "Decomposition rank two from 2-adic four exponentials",
+        "scope": "For every complex cubic, all dyadic primes have rank-two decomposition in the maximal multiple Z₂-extension, subject at linear places to the explicit four exponentials input. Independent of strict vanishing.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+            "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+            "locator": "Proposition 4, rational independence and scaling into the exponential disc"
+          },
+          {
+            "path": "arithmetic/sources/openai-leopoldt-gross-kuzmin-0a7d702ba75d.pdf",
+            "sha256": "01113843367e510fdae19f705d1236bc8b427ff62c4947778062b66af6ef00e6",
+            "locator": "Corollary 1.3 at p=2 and §12.1, deduction from Theorem 1.1. Only a premise of the separate decomposition assertion."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GREENBERG-CUBIC-MINUS23",
+        "title": "An explicit tower from the cubic of discriminant −23",
+        "scope": "For θ³=θ+1 the complex cubic Q(θ) has W(L)=1 and both generalized Greenberg conventions hold at every finite intermediate field in its maximal multiple Z₂-extension.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+            "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+            "locator": "Example (Discriminant −23), local square test and Theorem 1"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION",
+        "title": "Review propagation in the complex cubic tower",
+        "scope": "Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+            "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+            "locator": "Review scope and Theorem 1 through Proposition 4"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "evidence_type": "verification_obligation",
+        "next_action": "Audit (2) for arbitrary rank and (3) in the mixed dyadic case. Check the exponentials input separately from the transfer."
+      },
+      {
         "id": "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
         "title": "Uniform regular discriminant of ground-field endomorphisms of abelian surfaces",
         "scope": "Alpöge, Anonymous and Claude, project 01, TorsionPoints.uniformEndRings. In Sutherland’s edition d4095ece, the ground-field conclusion of AbelianVarietyEndomorphismRings.Statement gives absolute regular trace discriminant at most (ad)^a for every abelian surface over a number field of degree at most d, a=ack(6,11). The statement, bridge, proof entry and external checks were inspected without a local Lean replay.",
@@ -800957,6 +801123,100 @@
         }
       },
       {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-RESTRICTED",
+        "premises": [
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-RESTRICTED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "locator": "Lemma 2, finite-index logarithms via all cyclic quotients"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-DETERMINANT",
+        "premises": [
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-DETERMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "locator": "(1), inertia lines and the uniformizer calculation in Proposition 4"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-DECOMPOSITION",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-DETERMINANT"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-DECOMPOSITION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "locator": "Proposition 4, the two rationally independent pairs after taking powers"
+        },
+        "assumptions": [
+          "2-adic four exponentials on the open disc, OpenAI Corollary 1.3 (8 December 2026)"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-PROPAGATION",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-RESTRICTED",
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-PROPAGATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "locator": "Theorem 1, (1)–(3) and the height-one specialization argument"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-LAYERS",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-PROPAGATION",
+          "ARITH-GREENBERG-CUBIC-TOWER",
+          "ARITH-GREENBERG-CUBIC-DENSITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-LAYERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "locator": "Application of Theorem 1 to strict vanishing and Corollary 3, field and discriminant counts"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-MINUS23",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-PROPAGATION",
+          "ARITH-GREENBERG-CUBIC-TOWER",
+          "ARITH-GREENBERG-CUBIC-STRICT",
+          "EXT-PRIMITIVE-NORM-MILNE-ANT308",
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-MINUS23",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "locator": "Example (Discriminant −23), Minkowski and seventh powers modulo four"
+        }
+      },
+      {
         "id": "RULE-ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
         "premises": [
           "ARITH-GREENBERG-CUBIC-DENSITY",
@@ -834814,6 +835074,16 @@
                 "ARITH-GREENBERG-CUBIC-DENSITY",
                 "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
               ]
+            },
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "locator": "Lemma 2, (1) and Proposition 4. I 1.1 and V 1.7, 3.5–6, 5.2–3, local units, ray groups and principal idèles.",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-RESTRICTED",
+                "ARITH-GREENBERG-CUBIC-PROPAGATION",
+                "ARITH-GREENBERG-CUBIC-DETERMINANT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -842097,6 +842367,17 @@
                 "ARITH-GREENBERG-CUBIC-RANK",
                 "ARITH-GREENBERG-CUBIC-TOWER",
                 "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "locator": "Lemma 2, (1) and the discriminant −23 example. Theorems 4.3 and 5.1, Example 4.7.",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-RESTRICTED",
+                "ARITH-GREENBERG-CUBIC-PROPAGATION",
+                "ARITH-GREENBERG-CUBIC-DETERMINANT",
+                "ARITH-GREENBERG-CUBIC-MINUS23"
               ]
             }
           ],
@@ -930649,13 +930930,16 @@
           "urls": [
             "https://arxiv.org/abs/2606.22324v2",
             "https://arxiv.org/pdf/2606.22324v1#page=6",
-            "https://arxiv.org/pdf/2606.22324v2#page=6"
+            "https://arxiv.org/pdf/2606.22324v2#page=6",
+            "https://arxiv.org/pdf/2606.22324v2#page=16",
+            "https://arxiv.org/pdf/2606.22324v2#page=17",
+            "https://arxiv.org/pdf/2606.22324v2#page=21"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected v1 Corollary 1.17 and v2 Corollary 1.19, both for odd p, as well as v2 Conjecture 1.13, Theorem 1.15 as a secondary statement of Kataoka, and Lemmas 2.1 and 8.5. Coinvariant arguments are given directly in the paper.",
+          "verification_basis": "Inspected v1 Corollary 1.17 and v2 Corollary 1.19, both for odd p, as well as v2 Conjecture 1.13, Theorem 1.15 as a secondary statement of Kataoka, and Lemmas 2.1 and 8.5. Coinvariant arguments are given directly in the paper. Inspected v2 Lemma 8.2 and the restricted ramification and determinant arguments in §8 for comparison. The dyadic proofs are given separately.",
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
@@ -930664,6 +930948,40 @@
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-TOWER",
                 "ARITH-GREENBERG-CUBIC-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "locator": "Theorem 1, Lemma 2 and Proposition 4. Compare v2 Lemma 8.2 (secondary statement of Maire), Theorem 8.7 and Propositions 8.10 and 8.17.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-RESTRICTED",
+                "ARITH-GREENBERG-CUBIC-PROPAGATION",
+                "ARITH-GREENBERG-CUBIC-DETERMINANT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-GREENBERG-CUBIC-BANDINI",
+          "title": "Greenberg’s conjecture and capitulation in Z_p^d-extensions",
+          "citation": "Andrea Bandini, J. Number Theory 122 (2007), 121–134, Theorem 3.6.",
+          "urls": [
+            "https://doi.org/10.1016/j.jnt.2006.04.004",
+            "https://www.researchgate.net/publication/243003472_Greenberg%27s_conjecture_and_capitulation_in_Z_p_d_-extensions"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the author upload, abstract and Theorem 3.6 with its inertia argument. Odd prime and rank at least two at every prime above p in the smaller extension. The dyadic proof accounts for the commutators of lifts.",
+          "uses": [
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "locator": "Theorem 1 and (2), comparison with the odd-prime lifting criterion",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-PROPAGATION"
               ]
             }
           ]
@@ -930728,12 +931046,17 @@
               "path": "arithmetic/sources/openai-leopoldt-gross-kuzmin-0a7d702ba75d.pdf",
               "sha256": "01113843367e510fdae19f705d1236bc8b427ff62c4947778062b66af6ef00e6",
               "locator": "Theorem 1.2(i), p. 3, and §2.3, pp. 11–12, ordinary units, specialized to a split totally real cubic at p=2"
+            },
+            {
+              "path": "arithmetic/sources/openai-leopoldt-gross-kuzmin-0a7d702ba75d.pdf",
+              "sha256": "01113843367e510fdae19f705d1236bc8b427ff62c4947778062b66af6ef00e6",
+              "locator": "Corollary 1.3 at p=2 and §12.1, deduction from Theorem 1.1. Only a premise of the separate decomposition assertion."
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected Theorem 1.2(i), the cubic example in §1.2 and the ordinary-unit argument in §2.3 using Corollary 2.3. At p=2 and complete splitting the three logarithm coordinates are the local traces. Only the unit rank, independent of the p-unit assertion, is used. No independent audit of the full transcendence proof.",
+          "verification_basis": "Inspected Theorem 1.2(i), the cubic example in §1.2 and the ordinary-unit argument in §2.3 using Corollary 2.3. At p=2 and complete splitting the three logarithm coordinates are the local traces. The cubic manuscript uses only the unit rank. No independent audit of the full transcendence proof. Read Corollary 1.3 and §12.1, the deduction from Theorem 1.1. The separate decomposition rank statement uses four exponentials as an explicit assumption.",
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
@@ -930742,6 +931065,14 @@
               "nodes": [
                 "EXT-GREENBERG-CUBIC-LEOPOLDT",
                 "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "locator": "Proposition 4 only, Corollary 1.3 at two on the strict convergence disc.",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-DECOMPOSITION"
               ]
             }
           ]
@@ -930757,7 +931088,7 @@
           "verification": "source_read",
           "resource_type": "verification_report",
           "title_status": "source_title",
-          "verification_basis": "Read the scope caveat and the PadicLogarithms.leopoldt challenge on fundamental units. All checks reported passing. No local Lean replay or formal verification of the density argument.",
+          "verification_basis": "Read the scope caveat and the PadicLogarithms.leopoldt challenge on fundamental units. All checks reported passing. No local Lean replay or formal verification of the density argument. Compared the displayed PadicLogarithms.fourExponentials statement and the reported checks with the separate decomposition argument.",
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/README.md",
@@ -930766,6 +931097,14 @@
               "nodes": [
                 "EXT-GREENBERG-CUBIC-LEOPOLDT",
                 "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+              "locator": "Proposition 4, scope of reported checks of fourExponentials at 0a7d702ba75d.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-DECOMPOSITION"
               ]
             }
           ]
@@ -1286346,15 +1286685,83 @@
           "statements": []
         },
         {
+          "path": "arithmetic/GREENBERG_CUBIC_PROPAGATION.md",
+          "sha256": "e3bd75203041b1f9d7f369225c6554cd3f9bc855fe148f421a34d204b89f1fed",
+          "role": "proof",
+          "claims": [
+            "ARITH-GREENBERG-CUBIC-PROPAGATION",
+            "ARITH-GREENBERG-CUBIC-RESTRICTED",
+            "ARITH-GREENBERG-CUBIC-LAYERS",
+            "ARITH-GREENBERG-CUBIC-MINUS23",
+            "ARITH-GREENBERG-CUBIC-DETERMINANT",
+            "ARITH-GREENBERG-CUBIC-DECOMPOSITION"
+          ],
+          "dependencies": [
+            "EXT-GREENBERG-CUBIC-RECIPROCITY",
+            "ARITH-GREENBERG-CUBIC-TOWER",
+            "ARITH-GREENBERG-CUBIC-DENSITY",
+            "ARITH-GREENBERG-CUBIC-STRICT",
+            "EXT-PRIMITIVE-NORM-MILNE-ANT308"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION"
+          ],
+          "explanation": "Propagation via a uniform rank bound, distinct higher-degree fields, the discriminant −23 example and an independent four exponentials criterion for dyadic decomposition.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Propagation).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem 1 (Propagation).",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-PROPAGATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (Restricted ramification).",
+              "kind": "lemma",
+              "line": 43,
+              "title": "Lemma 2 (Restricted ramification).",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-RESTRICTED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 3 (Distinct fields).",
+              "kind": "corollary",
+              "line": 258,
+              "title": "Corollary 3 (Distinct fields).",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-LAYERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (Separate logarithmic criterion).",
+              "kind": "proposition",
+              "line": 323,
+              "title": "Proposition 4 (Separate logarithmic criterion).",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-DETERMINANT",
+                "ARITH-GREENBERG-CUBIC-DECOMPOSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "arithmetic/sources/openai-leopoldt-gross-kuzmin-0a7d702ba75d.pdf",
           "sha256": "01113843367e510fdae19f705d1236bc8b427ff62c4947778062b66af6ef00e6",
           "role": "reference",
           "claims": [
-            "EXT-GREENBERG-CUBIC-LEOPOLDT"
+            "EXT-GREENBERG-CUBIC-LEOPOLDT",
+            "ARITH-GREENBERG-CUBIC-DECOMPOSITION"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Primary preprint for the ordinary unit rank at complete splitting in Corollary 1.1.",
+          "explanation": "Primary preprint for the ordinary unit rank at complete splitting in Corollary 1.1. Corollary 1.3 supplies the explicit hypothesis for the separate dyadic decomposition result.",
           "statements": []
         },
         {
