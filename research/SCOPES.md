@@ -34120,7 +34120,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 167 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 170 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40747,6 +40747,160 @@ Tracked obligations from the catalogue:
 [Planar inversion through total degree 167](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
 
 **Exact scope:** Over any characteristic-zero field all plane polynomial maps of nonzero constant Jacobian and maximum component total degree at most 167 have polynomial inverses. This internal proof uses the direct normalized census.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-168-ROWS
+
+[Seven normalized rows beyond 167 through total degree 170](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** Among 374 additional states only seven rows survive the all-root recursion, all at maximum degree 168. The scalar denominator test further removes one row and several partitions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-168-SHORT-EXCLUSIONS
+
+[Trace, opposite powers and constant lines in the degree-168 census](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** At (16,40) the three triple roots give a forbidden simple pole. At (6,18) and (21,35) the given leading data force the collapse of an affine line. Only the (12,44) and (14,42) rows remain.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-168-SQUARE-PATHS
+
+[Nine sheets and three residual square paths at (14,42)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** The first slope 1/4 forces a degree-nine function on a fibre of genus at least nine and contradicts the scalar values. At 2/7 the remaining splits are 5+1, 3+3 or five conjugate roots and zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-QUADRATIC-JACOBIAN-CHART
+
+[Quadratic Jacobian and two boundary constraints for the square paths](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** The three paths at slope 2/7 admit a polynomial chart with Jacobian proportional to z squared plus a linear polynomial in z and S, with nonzero S coefficient. Both outputs are bounded in a second chart at S infinity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-168-FIVE-ONE
+
+[A sextic discriminant excludes the split 5+1](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** Two vanishing negative coefficients in the centered expansion constrain the discriminant of the quadratic Jacobian. Its order at zero and degree five at infinity are incompatible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-168-THREE-THREE
+
+[A forced symmetry excludes the two triple roots](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** A cubic factor of the fixed septic must be odd by the two scalar values and all 35 factor choices modulo 263. This forces even discriminant, contradicting the nonzero linear term in S.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-168-FIVE-ORBIT
+
+[A quartic calculation excludes the five-root orbit and zero](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** The scalar orders and original-source bounds on the depressed quartic give incompatible coefficients through order eleven in the Jacobian equation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-168-OCTIC-CHART
+
+[An octic chart for the partition with one root of multiplicity seven](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** At (12,44) the allowed opposite splits give polynomial outputs of degrees eight and twelve in v. Their leading coefficients are powers of z to the seventh times a squarefree quintic constrained by a cubic mate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-OCTIC-SQUARE-CONDITION
+
+[Laurent coefficients of an octic force a square indexed by a cubic divisor](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** For the specified octic chart, regularity before centering and the first five negative coefficients give a divisor of the cubic mate and a necessary polynomial square with nonzero mixed coefficient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-168-SQUARE-TEST
+
+[Eight projective square tests exclude the octic chart](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** The mate has a septic coefficient field. For each of the eight divisors of its cubic the square locus has only the two known points by a tangent calculation and the Hilbert function modulo 83.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-TOTAL-DEGREE-170
+
+[Planar inversion through total degree 170](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
+
+**Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 170 has a polynomial inverse. The argument is an internal proof using the normalized census.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
