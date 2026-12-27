@@ -34120,7 +34120,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 170 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 174 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40901,6 +40901,76 @@ Tracked obligations from the catalogue:
 [Planar inversion through total degree 170](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_170.md)
 
 **Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 170 has a polynomial inverse. The argument is an internal proof using the normalized census.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SIMPLE-ROOT-LAURENT-ORDER
+
+[An order bound for the first negative Laurent coefficient at a simple root](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_174.md)
+
+**Exact scope:** In a degree-2m polynomial chart at a simple base root with bounded outputs at width v to the power minus m, the negative square-root coefficients through order m minus one are regular. For m at least two the scaled coefficient at minus one vanishes to order at least 2m+1 even after rational translation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-EIGHTFOLD-OPPOSITE
+
+[A double pole forces an integral opposite chart for the eightfold-root family](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_174.md)
+
+**Exact scope:** Under the specified rectangular supports with vertices u(a,3a-3) for u=2,3 and the single eightfold root with d=a-8 simple roots, d at least seven, the only d are 7, 10 and 13. A trace rules out the strict splits and gives a polynomial chart for all three cases.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-EIGHTFOLD-EXCLUSION
+
+[Exclusion of the eightfold-root shapes at 171, 207 and 243](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_174.md)
+
+**Exact scope:** The prescribed rectangular family with one eightfold root and at least seven simple roots admits no Keller pair. The first negative coefficient has prescribed order at every simple root, leaving a single square test. The conclusions at 207 and 243 require the specified shapes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-DEGREE-171-ROW
+
+[Only the eightfold-root row remains through degree 174 after scalar cuts](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_174.md)
+
+**Exact scope:** Beyond degree 170 the 273 additional states leave one row at (15,42) with quotient degrees two and three and only the partition (8,1,1,1,1,1,1) of the nonzero orbits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-TOTAL-DEGREE-174
+
+[Planar inversion through total degree 174](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_174.md)
+
+**Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 174 has a polynomial inverse. This is an internal proof using the normalized census.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
