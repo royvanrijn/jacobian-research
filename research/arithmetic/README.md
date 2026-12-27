@@ -3202,6 +3202,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The maximal two-part of the endomorphism discriminant recovers the congruence depth | Internal result | proved | [Source](HECKE_UNIFORM_KUMMER_EXPONENT.md) |
 | One exceptional residue detects a lift and determines the possible trace densities | Internal result | proved | [Source](HECKE_UNIFORM_KUMMER_EXPONENT.md) |
 | Two local tests for lifting a Tate marking from 32 to 64 | Internal result | proved | [Source](HECKE_UNIFORM_KUMMER_EXPONENT.md) |
+| Coleman and qualitative Brauer uniformity for every K3 surface | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
+| Two integral spin factors for the full K3 lattice | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
+| Explicit uniform geometric Brauer bounds for all K3 surfaces | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
+| A degree-only torsion level and at most 21 Brauer–Manin tests | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
 | A uniform Selmer height over number fields of bounded degree | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Two rational points with invariant one half at both 61 and 8689 | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Infinitely many common twists near each rational point on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
@@ -3212,7 +3216,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Effective unpolarized K3 Shafarevich count over K (Goel 7.1) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 | Norm-free count of geometric K3 classes across bounded extensions (Goel 8.3) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 
-**Computed obligations:** 257 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 258 unresolved; 97 resolved within their exact scope.
 
 
 Scope limits:
@@ -3433,6 +3437,7 @@ Scope limits:
 - The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
 - For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.
 - For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
+- All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 
 Tracked obligations (computed states):
 
@@ -3614,6 +3619,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.](../../unpublished/greenberg-complex-cubics/README.md) — VERIFY-ARITH-GREENBERG-CUBIC-DENSITY
 - **mathematical / open:** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](HECKE_UNIFORM_KUMMER_EXPONENT.md) — GAP-ARITH-HECKE-KUMMER-ORDER-32
 - **verification / open:** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](HECKE_UNIFORM_KUMMER_EXPONENT.md) — VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT
+- **verification / open:** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](UNIFORM_K3_BRAUER.md) — VERIFY-ARITH-K3-UNIFORM-BRAUER
 - **mathematical / open:** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](HECKE_INTEGRAL_SELMER_TOWER.md) — GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS
 - **mathematical / open:** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](HECKE_KUMMER_DIAGONAL.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL

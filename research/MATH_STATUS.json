@@ -164721,6 +164721,162 @@
           ]
         },
         {
+          "id": "ARITH-K3-BRAUER-QUALITATIVE",
+          "title": "Coleman and qualitative Brauer uniformity for every K3 surface",
+          "state": "proved",
+          "scope": "The all-dimensional finite lists in uniformEndRings imply both forms of Coleman. OSZ then gives bounded geometric Picard discriminants, Br(AV) and Br(K3) over number fields of bounded degree. This implication is due to OSZ.",
+          "canonical_source": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the cited sources. The external Lean theorem was not replayed locally. Independent review and priority assessment remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+              "locator": "Corollary (Qualitative uniformity)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "title": "Two integral spin factors for the full K3 lattice",
+          "state": "proved",
+          "scope": "Over an extension of relative degree at most 4·3^484 the geometric Picard action is trivial and two abelian varieties of dimension 512 realize opposite integral Clifford maps on full twisted second cohomology. Their trace pairing is 512 times minus cup product, compatibly at every prime.",
+          "canonical_source": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the cited sources. The external Lean theorem was not replayed locally. Independent review and priority assessment remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+              "locator": "Proposition (Two spin factors)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-UNIFORM-BRAUER",
+          "title": "Explicit uniform geometric Brauer bounds for all K3 surfaces",
+          "state": "proved",
+          "scope": "For any K3 surface over a number field of degree at most D and geometric Picard rank ρ, put a=ack(6,1033), R=floor(sqrt(2^2048 (4·3^484 a D)^a)). The absolute Picard discriminant is at most 512^ρ R. The Galois-invariant geometric Brauer group has exponent at most 512R and order at most (512R)^(22−ρ), simultaneously at all primes. Only a ground-field discriminant input in dimension 1024 is needed.",
+          "canonical_source": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the cited sources. The external Lean theorem was not replayed locally. Independent review and priority assessment remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+              "locator": "Theorem (Uniform bound)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "order of the Galois-invariant geometric Brauer group",
+              "domain": "all K3 surfaces over number fields of degree at most D",
+              "parameters": {
+                "D": "positive integer",
+                "ρ": "geometric Picard rank",
+                "R": "floor(sqrt(2^2048 (4·3^484 a D)^a)), a=ack(6,1033)"
+              },
+              "sense": "upper",
+              "expression": "(512R)^(22−ρ)",
+              "units": "integer"
+            },
+            {
+              "quantity": "exponent of the Galois-invariant geometric Brauer group",
+              "domain": "all K3 surfaces over number fields of degree at most D",
+              "parameters": {
+                "D": "positive integer",
+                "ρ": "geometric Picard rank",
+                "R": "floor(sqrt(2^2048 (4·3^484 a D)^a)), a=ack(6,1033)"
+              },
+              "sense": "upper",
+              "expression": "512R",
+              "units": "integer"
+            },
+            {
+              "quantity": "absolute geometric Picard discriminant of a K3 surface",
+              "domain": "all K3 surfaces over number fields of degree at most D",
+              "parameters": {
+                "D": "positive integer",
+                "ρ": "geometric Picard rank",
+                "R": "floor(sqrt(2^2048 (4·3^484 a D)^a)), a=ack(6,1033)"
+              },
+              "sense": "upper",
+              "expression": "512^ρ R",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-BRAUER-MANIN-LEVEL",
+          "title": "A degree-only torsion level and at most 21 Brauer–Manin tests",
+          "state": "proved",
+          "scope": "With R as in the uniform K3 bound and h=|GL₂₀(F₃)|, Br(X)/Br₀(X) has order at most (512R)^21. At most 21 classes killed by 512h lcm(1,…,R) cut out the full Brauer–Manin set. It is effectively computable from projective equations. No practical complexity bound or sufficiency for rational points is claimed.",
+          "canonical_source": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the cited sources. The external Lean theorem was not replayed locally. Independent review and priority assessment remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+              "locator": "Corollary (A uniform Brauer–Manin level)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "order of Br(X) modulo constants for a K3 surface",
+              "domain": "all K3 surfaces over number fields of degree at most D",
+              "parameters": {
+                "D": "positive integer",
+                "ρ": "geometric Picard rank",
+                "R": "floor(sqrt(2^2048 (4·3^484 a D)^a)), a=ack(6,1033)",
+                "h": "|GL₂₀(F₃)|"
+              },
+              "sense": "upper",
+              "expression": "h^(ρ−1) (512R)^(22−ρ)",
+              "units": "integer"
+            },
+            {
+              "quantity": "number of Brauer classes needed for the full Brauer–Manin test",
+              "domain": "all K3 surfaces over number fields",
+              "sense": "upper",
+              "expression": "21",
+              "units": "classes"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-UNIFORM-SELMER-HEIGHT",
           "title": "A uniform Selmer height over number fields of bounded degree",
           "state": "proved",
@@ -166103,6 +166259,12 @@
           "source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-UNIFORM-BRAUER",
+          "kind": "verification",
+          "question": "Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.",
+          "source": "arithmetic/UNIFORM_K3_BRAUER.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
           "kind": "mathematical",
           "question": "In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?",
@@ -166343,7 +166505,8 @@
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.",
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.",
-        "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions."
+        "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
+        "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -166696,6 +166859,7 @@
         "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
         "GAP-ARITH-HECKE-KUMMER-ORDER-32",
         "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+        "VERIFY-ARITH-K3-UNIFORM-BRAUER",
         "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -514531,6 +514695,197 @@
         "next_action": "Compare the original regular trace with the product lattice calculation and check the local and global tests independently of the external Lean checks."
       },
       {
+        "id": "EXT-ARITH-K3-UNIFORM-END-RINGS",
+        "title": "Uniform endomorphism rings in every dimension",
+        "scope": "Alpöge, Anonymous and Claude, project 01, uniformEndRings in Sutherland’s edition d4095ece. For dimension g and degree at most d one finite list covers both geometric and rational rings. Absolute regular discriminants are at most (ad)^a for a=ack(6,g+9). No local Lean replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+            "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+            "locator": "UniformEndRings, Order, traceDiscr and HasEndRing in both branches, all dimensions"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "The import and the existing implication"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-OSZ-IMPLICATION",
+        "title": "OSZ transfers from Coleman",
+        "scope": "Orr–Skorobogatov–Zarhin v3, §§3–6. Coleman in all dimensions bounds geometric Picard discriminants and invariant geometric Brauer groups of abelian varieties, hence of K3 surfaces over number fields of bounded degree.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+            "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+            "locator": "§1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22)"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Corollary (Qualitative uniformity)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-KUMMER-DUALITY",
+        "title": "Kummer sequence and the dual transcendental lattice",
+        "scope": "OSZ v3 (21)–(22) for K3 surfaces in characteristic zero identify geometric Brauer torsion equivariantly with the dual transcendental lattice modulo each prime power.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+            "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+            "locator": "§1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22)"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Proof of (1), Kummer and comparison"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-PERIOD-AND-SPIN",
+        "title": "Oriented K3 periods, spin levels and Siegel realizations",
+        "scope": "Madapusi Pera in characteristic zero. The oriented primitive period over Q has the compatible integral twisted realizations. Spin and Siegel level towers realize the Clifford representation and compatible Hodge and étale maps. Only the period and general level construction are imported. The two lattices and the index are proved here.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+            "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+            "locator": "§§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1)"
+          },
+          {
+            "path": "arithmetic/sources/madapusi-pera-1212.1243v6.pdf",
+            "sha256": "7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294",
+            "locator": "§§3.1–3.6 and 3.7–3.11, especially Lemma 3.6 and proof of Proposition 3.11"
+          },
+          {
+            "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+            "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+            "locator": "§1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22)"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Proposition (Two spin factors)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-GRAPH-DETERMINANT",
+        "title": "Torsion graph and mixed trace determinants",
+        "scope": "Pineda Montoya v1, §4. For a Galois map of n-torsion of two abelian varieties over a number field the square of its order modulo actual homomorphisms divides the homological endomorphism discriminant ratio of the graph quotient to the product. No point-count hypothesis.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/pineda-montoya-hexagon2612.02301v1.pdf",
+            "sha256": "a0750f03dc054cb651487b50c7bf8f9893218580fa1a1b215e7cfef911b20bfb",
+            "locator": "Lemma 4.1, Proposition 4.2, (4.5), Theorem 4.3 and Corollary 4.7"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Lemma (Graph estimate)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-PICARD-ALGORITHM",
+        "title": "Divisor representatives for the geometric Picard group of a K3 surface",
+        "scope": "Poonen–Testa–van Luijk v4, Theorems 8.33 and 8.38, compute geometric Néron–Severi with divisor representatives for a projective K3 over a number field.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/poonen-testa-van-luijk-1210.3720v4.pdf",
+            "sha256": "6ee015d81a293b3725695366f40a7643b48f2524f98dd2531e777d0fdace3377",
+            "locator": "Theorems 8.33(a,b) with proof, 8.38 and Remark 8.34"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Corollary (A uniform Brauer–Manin level)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-ADELIC-ALGORITHM",
+        "title": "Effective adelic test at a prescribed torsion level",
+        "scope": "Kresch–Tschinkel v1, Theorem 1. Given homogeneous equations of a smooth projective geometrically irreducible surface over a number field, explicit generators of its torsion-free geometric Picard group and n>0, compute an adelic subset between the full and n-torsion Brauer sets.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/kresch-tschinkel-1005.4331v1.pdf",
+            "sha256": "49640febf9a222ffbbac97c837429f95dba7b51e269041d512225f20db9e8ba8",
+            "locator": "§1, Theorem 1 and §4, steps 1–6"
+          },
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Corollary (A uniform Brauer–Manin level)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-K3-UNIFORM-BRAUER",
+        "title": "Review the integral spin transfer and the adelic test",
+        "scope": "Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+            "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+            "locator": "Scope of review"
+          }
+        ],
+        "next_action": "Check the level-three lift at 2 and primes dividing the polarization, the cohomology conventions and trace factor, then the mixed determinant cancellation and local root adjustment."
+      },
+      {
         "id": "SRC-HECKE-KUMMER-431-DIAGONAL",
         "title": "Exact initial twists and local groups for the nonzero Kummer diagonal",
         "scope": "Two global witnesses, both reduction groups with the sign criterion, all 16 labels on six rational twists with formal steps at both primes, and 18 ordinate-ratio tests. No assumption on global rank computations.",
@@ -800248,6 +800603,68 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-BRAUER-QUALITATIVE",
+        "premises": [
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-OSZ-IMPLICATION"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-QUALITATIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+          "locator": "Corollary (Qualitative uniformity)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-INTEGRAL-SPIN-FACTORS",
+        "premises": [
+          "EXT-ARITH-K3-PERIOD-AND-SPIN"
+        ],
+        "conclusion": "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+          "locator": "Proposition (Two spin factors)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-UNIFORM-BRAUER",
+        "premises": [
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "EXT-ARITH-K3-KUMMER-DUALITY"
+        ],
+        "conclusion": "ARITH-K3-UNIFORM-BRAUER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+          "locator": "Theorem (Uniform bound)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-MANIN-LEVEL",
+        "premises": [
+          "ARITH-K3-UNIFORM-BRAUER",
+          "EXT-ARITH-K3-PICARD-ALGORITHM",
+          "EXT-ARITH-K3-ADELIC-ALGORITHM"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-MANIN-LEVEL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+          "locator": "Corollary (A uniform Brauer–Manin level)."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-ISOGENY-CLASS",
         "premises": [
           "ARITH-HECKE-GRAPH-DISCRIMINANT",
@@ -929729,10 +930146,20 @@
                 "EXT-K3-REGULAR-GEOMETRIC-END",
                 "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "The import and the existing implication",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-UNIFORM-END-RINGS",
+                "ARITH-K3-BRAUER-QUALITATIVE",
+                "ARITH-K3-UNIFORM-BRAUER"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the exact Mathlib statement, definition identifications in the bridge, line 114 of TorsionConjecture and Sutherland’s 16 December 2026 verification report. The regular trace discriminant bound in Order applies to End_K on the second branch. No local replay of the external proof. For the K3 application, checked the geometric pullback, first branch and regular trace against the pinned file and bridge.",
+          "verification_basis": "Read the exact Mathlib statement, definition identifications in the bridge, line 114 of TorsionConjecture and Sutherland’s 16 December 2026 verification report. The regular trace discriminant bound in Order applies to End_K on the second branch. No local replay of the external proof. For the K3 application, checked the geometric pullback, first branch and regular trace against the pinned file and bridge. Checked both finite-list clauses and the regular trace for arbitrary g, including the ground-field bound for g=1024.",
           "local_sources": [
             {
               "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
@@ -929773,10 +930200,29 @@
                 "ARITH-K3-FIXED-LEVEL-LIFT",
                 "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Qualitative uniformity, the spin level and (1)–(7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-OSZ-IMPLICATION",
+                "ARITH-K3-BRAUER-QUALITATIVE",
+                "EXT-ARITH-K3-PERIOD-AND-SPIN",
+                "ARITH-K3-UNIFORM-BRAUER",
+                "EXT-ARITH-K3-KUMMER-DUALITY"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Checked the orthogonal and spin morphisms and integral splitting in Proposition 5.1 and Theorem 5.2. The K3 note supplies explicit degrees and trace factors."
+          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Checked the orthogonal and spin morphisms and integral splitting in Proposition 5.1 and Theorem 5.2. The K3 note supplies explicit degrees and trace factors. Checked the large-prime and fixed-prime hypotheses, auxiliary dimensions, both K3 transfers, level construction, trace comparison and Kummer sequence.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+              "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+              "locator": "§1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22)"
+            }
+          ]
         },
         {
           "id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
@@ -929795,10 +930241,26 @@
                 "ARITH-HECKE-GRAPH-DISCRIMINANT",
                 "ARITH-HECKE-UNIFORM-FREY-MAZUR"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Lemma (Graph estimate).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT",
+                "ARITH-K3-UNIFORM-BRAUER"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the graph quotient (4.2), the homological trace convention and determinant argument in §4, the point count hypothesis and the nonisogenous case over Q. No general uniform lifting theorem is imported."
+          "verification_basis": "Checked the graph quotient (4.2), the homological trace convention and determinant argument in §4, the point count hypothesis and the nonisogenous case over Q. No general uniform lifting theorem is imported. Checked the index calculation for arbitrary torsion maps, the product identity and the precise order modulo lifts.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/pineda-montoya-hexagon2612.02301v1.pdf",
+              "sha256": "a0750f03dc054cb651487b50c7bf8f9893218580fa1a1b215e7cfef911b20bfb",
+              "locator": "Lemma 4.1, Proposition 4.2, (4.5), Theorem 4.3 and Corollary 4.7"
+            }
+          ]
         },
         {
           "id": "REF-HECKE-GOEL-GEOMETRIC-FREY-MAZUR",
@@ -929974,7 +930436,8 @@
           "title": "The Tate conjecture for K3 surfaces in odd characteristic",
           "citation": "K. Madapusi Pera, arXiv:1301.6326v3, §§2–4.",
           "urls": [
-            "https://arxiv.org/pdf/1301.6326#page=16"
+            "https://arxiv.org/pdf/1301.6326#page=16",
+            "https://arxiv.org/pdf/1301.6326v3"
           ],
           "resource_type": "paper",
           "uses": [
@@ -929986,17 +930449,34 @@
                 "EXT-K3-ORIENTED-PERIOD",
                 "ARITH-K3-FIXED-LEVEL-LIFT"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Proposition (Two spin factors).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-PERIOD-AND-SPIN",
+                "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4."
+          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4. Checked the relative Picard convention, discriminant kernel, rational period map and comparison at every prime in characteristic zero.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+              "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+              "locator": "§§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1)"
+            }
+          ]
         },
         {
           "id": "REF-ARITH-K3-SPIN",
           "title": "Integral canonical models for Spin Shimura varieties",
           "citation": "K. Madapusi Pera, arXiv:1212.1243v6, §§1, 3.",
           "urls": [
-            "https://arxiv.org/pdf/1212.1243#page=16"
+            "https://arxiv.org/pdf/1212.1243#page=16",
+            "https://arxiv.org/pdf/1212.1243v6"
           ],
           "resource_type": "paper",
           "uses": [
@@ -930008,10 +930488,26 @@
                 "EXT-K3-SPIN-SIEGEL",
                 "ARITH-K3-FIXED-LEVEL-LIFT"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Proposition (Two spin factors).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-PERIOD-AND-SPIN",
+                "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the Clifford normalization and rational spin representation in §§1.1–1.7 and the Hodge and Siegel realizations in §§3.1–3.10. The integral lifting proof at two is supplied separately. Inspected PDF SHA-256 7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294."
+          "verification_basis": "Read the Clifford normalization and rational spin representation in §§1.1–1.7 and the Hodge and Siegel realizations in §§3.1–3.10. The integral lifting proof at two is supplied separately. Inspected PDF SHA-256 7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294. Checked the central cover, weight-one polarization and level tower description of the cohomology. The integral calculation at 2 is separate.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/madapusi-pera-1212.1243v6.pdf",
+              "sha256": "7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294",
+              "locator": "§§3.1–3.6 and 3.7–3.11, especially Lemma 3.6 and proof of Proposition 3.11"
+            }
+          ]
         },
         {
           "id": "REF-ARITH-K3-TAKAMATSU",
@@ -930097,7 +930593,8 @@
             "https://hexagonmath.org/pdf/2612.01120v1#page=14",
             "https://hexagonmath.org/pdf/2612.01120v1#page=15",
             "https://hexagonmath.org/pdf/2612.01120v1#page=18",
-            "https://hexagonmath.org/pdf/2612.01120v1#page=30"
+            "https://hexagonmath.org/pdf/2612.01120v1#page=30",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=13"
           ],
           "resource_type": "paper",
           "uses": [
@@ -930127,10 +930624,18 @@
                 "ARITH-K3-FIXED-LEVEL-LIFT",
                 "ARITH-K3-INVARIANT-NEF"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Scope of review",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the Picard functor and model conventions, §§3–4 transfer, geometric fibers, descent and Enriques argument. The polarized count imports the prior and companion results in §2. Inspected PDF SHA-256 14de99eeb9c3edc2c1ec8484547d0ee228ca9764ecfdf9b950812e8099fcb2cc."
+          "verification_basis": "Checked the Picard functor and model conventions, §§3–4 transfer, geometric fibers, descent and Enriques argument. The polarized count imports the prior and companion results in §2. Inspected PDF SHA-256 14de99eeb9c3edc2c1ec8484547d0ee228ca9764ecfdf9b950812e8099fcb2cc. Compared the level index depending on the discriminant of the primitive lattice and the argument with central idèles."
         },
         {
           "id": "REF-ARITH-K3-GOEL-NORM-FREE",
@@ -930154,6 +930659,85 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked Theorem 1.2(1), §7.1 and Conjecture 8.3. This count uses the bounded-degree truncated Vojta input, with no assertion of effective constants. Inspected PDF SHA-256 651c89025e1269e7165f7fa5c604a24fe39af38e027f77ef1c7f861161a6f39f."
+        },
+        {
+          "id": "REF-K3-BR-PTVL",
+          "title": "Computing Néron–Severi groups and cycle class groups",
+          "citation": "Bjorn Poonen, Damiano Testa and Ronald van Luijk, arXiv:1210.3720v4, Theorems 8.33 and 8.38.",
+          "urls": [
+            "https://arxiv.org/pdf/1210.3720v4"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Corollary (A uniform Brauer–Manin level).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-PICARD-ALGORITHM",
+                "ARITH-K3-BRAUER-MANIN-LEVEL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked characteristic zero, unconditional K3 case and the construction of divisor generators in the proof.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/poonen-testa-van-luijk-1210.3720v4.pdf",
+              "sha256": "6ee015d81a293b3725695366f40a7643b48f2524f98dd2531e777d0fdace3377",
+              "locator": "Theorems 8.33(a,b) with proof, 8.38 and Remark 8.34"
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-BR-KT",
+          "title": "Effectivity of Brauer–Manin obstructions on surfaces",
+          "citation": "Andrew Kresch and Yuri Tschinkel, arXiv:1005.4331v1, Theorem 1 and §4.",
+          "urls": [
+            "https://arxiv.org/pdf/1005.4331v1"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Corollary (A uniform Brauer–Manin level).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-ADELIC-ALGORITHM",
+                "ARITH-K3-BRAUER-MANIN-LEVEL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the geometric Picard input, the two inclusions for actual torsion and the descent and evaluation steps.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/kresch-tschinkel-1005.4331v1.pdf",
+              "sha256": "49640febf9a222ffbbac97c837429f95dba7b51e269041d512225f20db9e8ba8",
+              "locator": "§1, Theorem 1 and §4, steps 1–6"
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-BR-BJN",
+          "title": "Explicit uniform bounds for Brauer groups of singular K3 surfaces",
+          "citation": "Francesca Balestrieri, Alexis Johnson and Rachel Newton, arXiv:2006.14907v4, Remark 1.4 and Theorems 7.7–7.8.",
+          "urls": [
+            "https://arxiv.org/pdf/2006.14907#page=32"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "locator": "Corollary (A uniform Brauer–Manin level).",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-BRAUER-MANIN-LEVEL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the use of the two algorithms for specific families and the conditional scope of Theorem 7.8."
         }
       ],
       "internal_citations": [
@@ -940524,6 +941108,60 @@
               "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
               "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
               "locator": "Corollary (Distribution of the excess)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-K3-UNIFORM-BRAUER",
+          "title": "Uniformity from Coleman and the dimension-1024 graph estimate",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-BRAUER-QUALITATIVE",
+            "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "ARITH-K3-BRAUER-MANIN-LEVEL"
+          ],
+          "application": "Apply both finite lists to OSZ. For explicit bounds use the full K3 lattice and both spin factors. The mixed Hom determinant clears the projection and occurs squared in the product discriminant.",
+          "inspection_scope": "Checked the order predicate and bridge, OSZ auxiliary hypotheses, polarized period and Siegel realizations, mixed trace identity, divisor representatives and the adelic inclusions.",
+          "novelty_limit": "The qualitative implication is OSZ’s, the graph formula is Pineda Montoya’s and the algorithmic combination has special-case precedents. No priority claim for the quantitative transfer.",
+          "remaining_obligation": "Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "UniformEndRings and Order",
+              "statement": "Both ground-field and geometric rings are covered with a regular discriminant bound."
+            },
+            {
+              "paper_id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
+              "locator": "Theorems 4.1, 4.10, 5.2 and 6.2",
+              "statement": "Coleman supplies both inputs needed for qualitative Br(K3)."
+            },
+            {
+              "paper_id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
+              "locator": "Lemma 4.1, (4.5) and Theorem 4.3",
+              "statement": "The square of the lifting obstruction order divides a ratio of homological discriminants."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "UniformEndRings, Order, traceDiscr and HasEndRing in both branches, all dimensions"
+            },
+            {
+              "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+              "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+              "locator": "§1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22)"
+            },
+            {
+              "path": "arithmetic/sources/pineda-montoya-hexagon2612.02301v1.pdf",
+              "sha256": "a0750f03dc054cb651487b50c7bf8f9893218580fa1a1b215e7cfef911b20bfb",
+              "locator": "Lemma 4.1, Proposition 4.2, (4.5), Theorem 4.3 and Corollary 4.7"
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+              "locator": "Integral spin factors over a bounded extension through What can be tested adelically"
             }
           ]
         }
@@ -1284923,16 +1285561,94 @@
           ]
         },
         {
+          "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+          "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-BRAUER-QUALITATIVE",
+            "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "ARITH-K3-BRAUER-MANIN-LEVEL"
+          ],
+          "dependencies": [
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "EXT-ARITH-K3-OSZ-IMPLICATION",
+            "EXT-ARITH-K3-PERIOD-AND-SPIN",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "EXT-ARITH-K3-PICARD-ALGORITHM",
+            "EXT-ARITH-K3-ADELIC-ALGORITHM",
+            "EXT-ARITH-K3-KUMMER-DUALITY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "The Coleman deduction, integral spin lattices, projection by the mixed determinant, graph quotient and Brauer–Manin torsion level.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform bound).",
+              "kind": "theorem",
+              "line": 18,
+              "title": "Theorem (Uniform bound).",
+              "nodes": [
+                "ARITH-K3-UNIFORM-BRAUER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Qualitative uniformity).",
+              "kind": "corollary",
+              "line": 66,
+              "title": "Corollary (Qualitative uniformity).",
+              "nodes": [
+                "ARITH-K3-BRAUER-QUALITATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two spin factors).",
+              "kind": "proposition",
+              "line": 100,
+              "title": "Proposition (Two spin factors).",
+              "nodes": [
+                "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Graph estimate).",
+              "kind": "lemma",
+              "line": 254,
+              "title": "Lemma (Graph estimate).",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A uniform Brauer–Manin level).",
+              "kind": "corollary",
+              "line": 371,
+              "title": "Corollary (A uniform Brauer–Manin level).",
+              "nodes": [
+                "ARITH-K3-BRAUER-MANIN-LEVEL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
           "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
           "role": "reference",
           "claims": [
             "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
-            "EXT-K3-REGULAR-GEOMETRIC-END"
+            "EXT-K3-REGULAR-GEOMETRIC-END",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS"
           ],
           "dependencies": [],
           "gaps": [
-            "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+            "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
           ],
           "explanation": "Exact Mathlib statement of the project 01 additional theorem in Sutherland’s edition d4095ece, Git blob 2332a2849656341037a40c25636f7e8e7de6ad02. The proof and bridge are external.",
           "statements": []
@@ -1285116,6 +1285832,92 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+          "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-K3-OSZ-IMPLICATION",
+            "EXT-ARITH-K3-PERIOD-AND-SPIN",
+            "EXT-ARITH-K3-KUMMER-DUALITY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "Primary source for the uniform K3 argument. §1, Lemma 3.1, Proposition 3.2, Theorems 4.1(d), 4.10, 5.2 and 6.2, §5 pp. 24–25 and (21)–(22).",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+          "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-K3-PERIOD-AND-SPIN"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "Primary source for the uniform K3 argument. §§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1).",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/madapusi-pera-1212.1243v6.pdf",
+          "sha256": "7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-K3-PERIOD-AND-SPIN"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "Primary source for the uniform K3 argument. §§3.1–3.6 and 3.7–3.11, especially Lemma 3.6 and proof of Proposition 3.11.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/pineda-montoya-hexagon2612.02301v1.pdf",
+          "sha256": "a0750f03dc054cb651487b50c7bf8f9893218580fa1a1b215e7cfef911b20bfb",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-K3-GRAPH-DETERMINANT"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "Primary source for the uniform K3 argument. Lemma 4.1, Proposition 4.2, (4.5), Theorem 4.3 and Corollary 4.7.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/poonen-testa-van-luijk-1210.3720v4.pdf",
+          "sha256": "6ee015d81a293b3725695366f40a7643b48f2524f98dd2531e777d0fdace3377",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-K3-PICARD-ALGORITHM"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "Primary source for the uniform K3 argument. Theorems 8.33(a,b) with proof, 8.38 and Remark 8.34.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/kresch-tschinkel-1005.4331v1.pdf",
+          "sha256": "49640febf9a222ffbbac97c837429f95dba7b51e269041d512225f20db9e8ba8",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-K3-ADELIC-ALGORITHM"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-BRAUER"
+          ],
+          "explanation": "Primary source for the uniform K3 argument. §1, Theorem 1 and §4, steps 1–6.",
+          "statements": []
         }
       ]
     },
