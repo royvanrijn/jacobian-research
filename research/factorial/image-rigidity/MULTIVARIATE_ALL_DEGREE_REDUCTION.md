@@ -341,6 +341,8 @@ excludes unequal total degrees through
 \(Y\le1+1/(5(N-1)^{1/3})\). Also exclude profiles passing either
 radius inequality with its corresponding degree condition in (3)
 of that theorem.
+For \(N-1\ge10^{51}\), [cancellation at fixed queue length](MULTIVARIATE_SUPERCRITICAL_MARK_CANCELLATION.md)
+excludes all degrees through \(Y\le1+1/(5(N-1)^{1/3})\).
 For \(Y>1\) exclude
 \[
                   \tau=\min(1,Y-1),\qquad (N-1)\tau^4\ge10^{13}(1+\log(5/(2\tau))).
