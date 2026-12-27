@@ -4621,7 +4621,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 264 unresolved; 98 resolved within their exact scope.
+**Computed obligations:** 265 unresolved; 98 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7855,6 +7855,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Effective finite lists for geometric Picard lattices](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | For any fixed projective hyperkähler deformation type with b₂>3 and fields of degree ≤D, the algorithm after (5) gives a finite list covering all geometric Picard lattices from b₂, the even normalized determinant and D. This is the indicated range of FLTZ Conjecture 1.8. Realizability is not decided. |
 | [Effective unpolarized Shafarevich counts for four hyperkähler types](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D. For smooth proper models locally outside S the K-isomorphism count is at most exp(Φτ(D) N_{K,S}) with coefficient computed from (10). No polarization of the models is required. Other deformation types need additional data. |
 | [Geometric hyperkähler counts across bounded-degree extensions](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | With Goel 2612.01683v1 Thm 1.2(1), for each fixed K, one of the four types, u and ε>0, all extensions of degree ≤u unramified outside S together give at most C exp(ε card S) geometric classes with good reduction outside the places over S. No effective C is asserted. |
+| [Polynomial Brauer bounds in every hyperkähler deformation type](arithmetic/HYPERKAHLER_BRAUER.md) | proved | proved | Smooth projective geometrically irreducible symplectic X of fixed deformation type over a number field of degree ≤D. With wτ the order of integral H³ torsion, the fixed geometric Brauer group has order ≤wτ B(D) and Br(X)/Br₀(X) has order ≤\|GL_{b−2}(F₃)\|^(ρ−1) wτ B(D). For b=b₂>3 use B=δ(gR)^(b−ρ) from (2), and for b=3 use (3). No CM, polarization degree or reduction condition. |
+| [Fixed Brauer classes at two and three on a generalized Kummer fourfold](arithmetic/HYPERKAHLER_BRAUER.md) | proved | proved | Take E over Q given by y²=x³−x+1, C any cyclic subgroup of order six, K=Q(C) of degree 12 and X=K₂(E × E/C). The fixed geometric Brauer group has two-primary part (Z/2)² and zero three-primary part. The corresponding fixed parts on T tensored with Q/Z are Z/4 and Z/3, both mapping to zero. |
 
 Tracked obligations (computed states):
 
@@ -8047,6 +8049,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](arithmetic/HYPERKAHLER_SHAFAREVICH.md) — GAP-ARITH-HK-ALL-TYPES
 - **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](arithmetic/HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
 - **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](arithmetic/K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
+- **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](arithmetic/HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
 
 ## Combinatorics
 

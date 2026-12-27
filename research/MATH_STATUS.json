@@ -165909,6 +165909,72 @@
               "units": "geometric isomorphism classes"
             }
           ]
+        },
+        {
+          "id": "ARITH-HK-UNIFORM-BRAUER",
+          "title": "Polynomial Brauer bounds in every hyperkähler deformation type",
+          "state": "proved",
+          "scope": "Smooth projective geometrically irreducible symplectic X of fixed deformation type over a number field of degree ≤D. With wτ the order of integral H³ torsion, the fixed geometric Brauer group has order ≤wτ B(D) and Br(X)/Br₀(X) has order ≤|GL_{b−2}(F₃)|^(ρ−1) wτ B(D). For b=b₂>3 use B=δ(gR)^(b−ρ) from (2), and for b=3 use (3). No CM, polarization degree or reduction condition.",
+          "canonical_source": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The external uniformEndRings theorem was not replayed locally. The two branches require independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+              "locator": "Theorem (Uniformity in every deformation type)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "order of the Galois-invariant geometric Brauer group",
+              "domain": "Smooth projective geometrically irreducible symplectic X of fixed deformation type over a number field of degree ≤D",
+              "expression": "wτ B(D) from (1)–(3)",
+              "sense": "upper",
+              "units": "integer"
+            },
+            {
+              "quantity": "order of the arithmetic Brauer group modulo constants",
+              "domain": "Smooth projective geometrically irreducible symplectic X of fixed deformation type over a number field of degree ≤D",
+              "expression": "|GL_{b−2}(F₃)|^(ρ−1) wτ B(D)",
+              "sense": "upper",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HK-KUMMER-FOURFOLD-BRAUER",
+          "title": "Fixed Brauer classes at two and three on a generalized Kummer fourfold",
+          "state": "proved",
+          "scope": "Take E over Q given by y²=x³−x+1, C any cyclic subgroup of order six, K=Q(C) of degree 12 and X=K₂(E × E/C). The fixed geometric Brauer group has two-primary part (Z/2)² and zero three-primary part. The corresponding fixed parts on T tensored with Q/Z are Z/4 and Z/3, both mapping to zero.",
+          "canonical_source": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "checker": "arithmetic/check_hyperkahler_brauer.py",
+          "artifact_hash": "sha256:b5d28b205bbda8fd105eef4aebbdf05dcb131986fa61362e5d861ba427fdf974",
+          "evidence": [
+            "arithmetic/check_hyperkahler_brauer.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written all-level proof. Python 3.12.3 internal replay covers the two point counts, six levels and the stated lattice markings only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+              "locator": "Proposition (A cyclic six-isogeny example)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -167045,6 +167111,12 @@
           "kind": "verification",
           "question": "Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.",
           "source": "arithmetic/K3_ISOGENY_CLASSES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HK-BRAUER",
+          "kind": "verification",
+          "question": "Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.",
+          "source": "arithmetic/HYPERKAHLER_BRAUER.md"
         }
       ],
       "scope_notes": [
@@ -167270,7 +167342,8 @@
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
         "For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.",
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
-        "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity."
+        "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
+        "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -167634,7 +167707,8 @@
         "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION",
         "GAP-ARITH-HK-ALL-TYPES",
         "VERIFY-ARITH-HK-SHAFAREVICH",
-        "VERIFY-ARITH-K3-ISOGENY-CLASSES"
+        "VERIFY-ARITH-K3-ISOGENY-CLASSES",
+        "VERIFY-ARITH-HK-BRAUER"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -516986,6 +517060,233 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Verify (1) at bad lattice primes and the spin fiber, then check (2)–(10) and the two external Lean theorem applications independently."
+      },
+      {
+        "id": "EXT-HK-BRAUER-COHOMOLOGY",
+        "title": "Hyperkähler Chern classes and integral cohomology",
+        "scope": "FLTZ 2203.10391v2 (2.5)–(2.6), Lefschetz (1,1) and integral comparison over characteristic zero. The geometric Picard lattice is saturated, with compatible first Chern classes. No assertion identifying finite-coefficient H² with a lattice quotient.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Lemma (Cohomology and gluing)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
+        "title": "Frobenius compatibility and de Rham comparison",
+        "scope": "Deligne Weil I (1.6) at smooth projective good fibres gives integral prime-independent characteristic polynomials before twisting. Scholze 1205.3463v2 Theorem 1.6 and Corollary 1.8 on proper smooth analytifications give the filtered realization over finite extensions of Q_l.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (Rank-two bound)."
+          },
+          {
+            "path": "arithmetic/sources/deligne-weil-I.pdf",
+            "locator": "Théorème (1.6)",
+            "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-BRAUER-RAY-CLASSES",
+        "title": "Ray classes and Frobenius in finite quotients",
+        "scope": "Milne CFT v4.03 V.3.5–3.6 and Lenstra Theorem 3.1. Ray class reciprocity over the imaginary quadratic field and positive density of any finite Galois conjugacy class over F.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (Rank-two bound)."
+          },
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "locator": "Chapter V, Theorems 3.5 and 3.6",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5"
+          },
+          {
+            "path": "arithmetic/sources/lenstra-chebotarev-density-notes.pdf",
+            "locator": "Theorem 3.1, pp. 3–4",
+            "sha256": "695466dfe7053b18957adf0e17207bc6829cccf9b51c320fe93f93e3dbc9cd94"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-BRAUER-ELLIPTIC-ORDERS",
+        "title": "Elliptic CM orbits and integrality",
+        "scope": "Milne MF v1.31, 12.6–12.8 and 12.15. An imaginary quadratic maximal order occurs on h_E complex elliptic isomorphism classes with algebraic j. A nonintegral j over Q precludes CM.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (Rank-two bound)."
+          },
+          {
+            "path": "arithmetic/sources/milne-modular-functions-131.pdf",
+            "locator": "Proposition 12.6, Corollary 12.7, Theorem 12.8 and Corollary 12.15",
+            "sha256": "977f06a4e838c43c77a7c9398c090789e60d67f64e013e1dcd9bcce0e0c27b8d"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-KUMMER-FOURFOLD-COHOMOLOGY",
+        "title": "Cohomology of a generalized Kummer fourfold",
+        "scope": "Kapfer–Menet 1607.03431v2 Proposition 5.12, Notation 5.13 and Proposition 6.1 for three points on an abelian surface, with 1907.07031v1 Theorem 1. H² splits as the surface lattice and an exceptional class of square −6. H³ is free of rank eight.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (A cyclic six-isogeny example)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-KUMMER-FOURFOLD-TATE",
+        "title": "Tate uniformization for the inertia calculation",
+        "scope": "Tate (17)–(18), Theorem 1 and the description of torsion. For a Tate parameter of valuation one at 23, prime-to-23 division points use roots of that parameter and roots of unity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (A cyclic six-isogeny example)."
+          },
+          {
+            "path": "arithmetic/sources/tate-nonarchimedean-uniformization.pdf",
+            "locator": "(17)–(18), Theorem 1, description of E_t[m]",
+            "sha256": "29e37b003c56ccc5ea7615a68d55950ea7114eb9d59e1178e2d53730de24ffa2"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-HK-BRAUER-GLUING",
+        "title": "Two finite losses in geometric Brauer groups",
+        "scope": "For a projective hyperkähler variety in characteristic zero, the divisible group from H²(1)/NS has index wτ, the order of integral H³ torsion. For b₂>3 its map to the divisible group on T dual has kernel order dividing the even normalized determinant δ.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Lemma (Cohomology and gluing)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-BRAUER-AMBIENT",
+        "title": "Torsion on the dual transcendental lattice",
+        "scope": "For b₂=b>3, dimension g=2^(2+8b), over the uniform level field F the invariants on T dual tensored with Q/Z have exponent ≤gR and order ≤(gR)^(b−ρ) with R from (2). The projection and graph use one ground-field trace determinant in dimension 2g.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (Ambient bound)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-BRAUER-RANK-TWO",
+        "title": "Ray class bound for second Betti number three",
+        "scope": "For b₂=3 the fixed divisible-lattice contribution over number fields of degree ≤D has order at most (2 a₁ J D)^(2a₁) (1152 D²)^2 in (3). No existence claim. The ramified loss uses the geometric endomorphism discriminant in dimension one.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Proposition (Rank-two bound)."
+          }
+        ]
+      },
+      {
+        "id": "SRC-HK-KUMMER-FOURFOLD-MATRICES",
+        "title": "Finite matrix actions for the cyclic six-isogeny",
+        "scope": "Counts over F₃ and F₅, all stabilizer pairs at levels 2,4,8,3,9,27 on the mixed block and four primitive markings at those levels and 36. No infinite-image inference.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Exact checks and review scope"
+          },
+          {
+            "path": "arithmetic/check_hyperkahler_brauer.py",
+            "sha256": "b5d28b205bbda8fd105eef4aebbdf05dcb131986fa61362e5d861ba427fdf974",
+            "locator": "check_frobenius, stabilizer_pairs, check_mixed and check_marking"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "VERIFY-ARITH-HK-BRAUER",
+        "title": "Review both Brauer bounds and the fourfold example",
+        "scope": "Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+            "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+            "locator": "Exact checks and review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (4)–(6) without invariant lifts, the simultaneous degree-one Frobenius construction in (8) and the two different lattices in (9). Replay the finite checker separately."
       }
     ],
     "implications": [
@@ -803561,6 +803862,89 @@
           "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
           "locator": "Corollary (Varying fields, using Goel's principally polarized count)."
         }
+      },
+      {
+        "id": "RULE-ARITH-HK-BRAUER-GLUING",
+        "premises": [
+          "EXT-HK-BRAUER-COHOMOLOGY"
+        ],
+        "conclusion": "ARITH-HK-BRAUER-GLUING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+          "locator": "Lemma (Cohomology and gluing)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-BRAUER-AMBIENT",
+        "premises": [
+          "ARITH-HK-UNIFORM-LIFT",
+          "EXT-HK-EVEN-SPIN",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-HK-BRAUER-AMBIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+          "locator": "Proposition (Ambient bound)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-BRAUER-RANK-TWO",
+        "premises": [
+          "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
+          "EXT-HK-BRAUER-RAY-CLASSES",
+          "EXT-HK-BRAUER-ELLIPTIC-ORDERS",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS"
+        ],
+        "conclusion": "ARITH-HK-BRAUER-RANK-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+          "locator": "Proposition (Rank-two bound)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-UNIFORM-BRAUER",
+        "premises": [
+          "ARITH-HK-BRAUER-GLUING",
+          "ARITH-HK-BRAUER-AMBIENT",
+          "ARITH-HK-BRAUER-RANK-TWO"
+        ],
+        "conclusion": "ARITH-HK-UNIFORM-BRAUER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+          "locator": "Theorem (Uniformity in every deformation type)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-KUMMER-FOURFOLD-BRAUER",
+        "premises": [
+          "ARITH-HK-BRAUER-GLUING",
+          "EXT-HK-KUMMER-FOURFOLD-COHOMOLOGY",
+          "EXT-HK-KUMMER-FOURFOLD-TATE",
+          "EXT-HK-BRAUER-ELLIPTIC-ORDERS",
+          "SRC-HK-KUMMER-FOURFOLD-MATRICES"
+        ],
+        "conclusion": "ARITH-HK-KUMMER-FOURFOLD-BRAUER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+          "locator": "Proposition (A cyclic six-isogeny example)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -833943,6 +834327,15 @@
               "nodes": [
                 "EXT-HECKE-PAIR-DEGREE-BOUND"
               ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Théorème (1.6), smooth projective good fibres before twisting",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
+                "ARITH-HK-BRAUER-RANK-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -835154,6 +835547,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ELLIPTIC-CM-ENDOMORPHISMS-AND-INTEGRAL-J"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "12.6–12.8, orbit of the maximal order, and 12.15, nonintegral j for the example",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-BRAUER-ELLIPTIC-ORDERS",
+                "ARITH-HK-BRAUER-RANK-TWO",
+                "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
               ]
             }
           ],
@@ -837001,6 +837404,15 @@
                 "ARITH-GREENBERG-CUBIC-RESTRICTED",
                 "ARITH-GREENBERG-CUBIC-PROPAGATION",
                 "ARITH-GREENBERG-CUBIC-DETERMINANT"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "V.3.5–3.6, ray class field of modulus m in (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-BRAUER-RAY-CLASSES",
+                "ARITH-HK-BRAUER-RANK-TWO"
               ]
             }
           ],
@@ -840138,6 +840550,15 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Theorem 3.1, degree-one primes over F in (8) and quadratic splitting tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-BRAUER-RAY-CLASSES",
+                "ARITH-HK-BRAUER-RANK-TWO"
               ]
             }
           ],
@@ -877675,7 +878096,8 @@
           "title": "p-adic Hodge theory for rigid-analytic varieties",
           "citation": "Peter Scholze, Forum of Mathematics, Pi 1 (2013), e1.",
           "urls": [
-            "https://arxiv.org/pdf/1205.3463"
+            "https://arxiv.org/pdf/1205.3463",
+            "https://arxiv.org/pdf/1205.3463v2#page=4"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -877687,6 +878109,15 @@
               "nodes": [
                 "CM-RM-TORIC-TENSOR-ABELIAN-REALIZATIONS",
                 "CM-RM-PROJECTIVE-CONSTITUENT-ISOGENY-FACTOR"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "1205.3463v2 Theorem 1.6, Corollary 1.8, filtered comparison for the rank-two argument",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
+                "ARITH-HK-BRAUER-RANK-TWO"
               ]
             }
           ]
@@ -890710,6 +891141,15 @@
                 "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
                 "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
                 "ARITH-HECKE-WATKINS-SPLIT-EXACT"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "(17)–(18), Theorem 1 and torsion description at 23",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-KUMMER-FOURFOLD-TATE",
+                "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
               ]
             }
           ]
@@ -933282,6 +933722,16 @@
                 "ARITH-PPAV-ISOGENY-TARGETS",
                 "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES"
               ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Project 01 uniformEndRings, ground-field branch in (6) and geometric branch in dimension one after (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-UNIFORM-END-RINGS",
+                "ARITH-HK-BRAUER-AMBIENT",
+                "ARITH-HK-BRAUER-RANK-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -933375,6 +933825,15 @@
               "nodes": [
                 "EXT-ARITH-K3-GRAPH-DETERMINANT",
                 "ARITH-K3-UNIFORM-BRAUER"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Lemma 4.1 and Theorem 4.3 with equal factors in (6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT",
+                "ARITH-HK-BRAUER-AMBIENT"
               ]
             }
           ],
@@ -934279,7 +934738,8 @@
             "https://arxiv.org/pdf/2203.10391v2#page=22",
             "https://arxiv.org/pdf/2203.10391v2#page=24",
             "https://arxiv.org/pdf/2203.10391v2#page=26",
-            "https://arxiv.org/pdf/2203.10391v2#page=6"
+            "https://arxiv.org/pdf/2203.10391v2#page=6",
+            "https://arxiv.org/pdf/2203.10391v2#page=7"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -934302,6 +934762,23 @@
               "nodes": [
                 "ARITH-HK-GOEL-7-2",
                 "ARITH-HK-PICARD-LIST"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Corollary 1.12 and pp. 37–38, uniformity for CM varieties with b₂≥4",
+              "role": "context",
+              "nodes": [
+                "ARITH-HK-UNIFORM-BRAUER"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "(2.5)–(2.6), comparison of integral Chern classes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-BRAUER-COHOMOLOGY",
+                "ARITH-HK-BRAUER-GLUING"
               ]
             }
           ]
@@ -934346,6 +934823,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HK-PARALLEL-TRANSPORT"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Theorem 3.1, Table 1, ranks and determinants in the four cases",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HK-UNIFORM-BRAUER"
               ]
             }
           ]
@@ -934601,6 +935086,69 @@
               "nodes": [
                 "ARITH-HK-HEIGHT-TRANSLATION",
                 "ARITH-HK-AMBIENT-COUNT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-SCHUETT",
+          "title": "Fields of definition of singular K3 surfaces",
+          "citation": "M. Schütt, Fields of definition of singular K3 surfaces. Theorem 15 and Corollary 16, genus over a Galois extension of the CM field.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0612396v2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Theorem 15 and Corollary 16, genus over a Galois extension of the CM field",
+              "role": "context",
+              "nodes": [
+                "ARITH-HK-BRAUER-RANK-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-KAPFER-MENET",
+          "title": "Integral cohomology of the generalized Kummer fourfold",
+          "citation": "S. Kapfer and G. Menet, Integral cohomology of the generalized Kummer fourfold. Proposition 5.12, Notation 5.13 and Proposition 6.1, three points on an abelian surface.",
+          "urls": [
+            "https://arxiv.org/pdf/1607.03431v2",
+            "https://arxiv.org/pdf/1607.03431v2#page=13"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Proposition 5.12, Notation 5.13 and Proposition 6.1, three points on an abelian surface",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-KUMMER-FOURFOLD-COHOMOLOGY",
+                "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-KAPFER-MENET-ERRATUM",
+          "title": "Erratum to Integral cohomology of the generalized Kummer fourfold",
+          "citation": "S. Kapfer and G. Menet, Erratum to Integral cohomology of the generalized Kummer fourfold. Theorem 1 and Lemmas 1–3, fourfold torsion-freeness.",
+          "urls": [
+            "https://arxiv.org/pdf/1907.07031v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+              "locator": "Theorem 1 and Lemmas 1–3, fourfold torsion-freeness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-KUMMER-FOURFOLD-COHOMOLOGY",
+                "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
               ]
             }
           ]
@@ -1290767,6 +1291315,103 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HYPERKAHLER_BRAUER.md",
+          "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
+          "role": "proof",
+          "claims": [
+            "ARITH-HK-BRAUER-GLUING",
+            "ARITH-HK-BRAUER-AMBIENT",
+            "ARITH-HK-BRAUER-RANK-TWO",
+            "ARITH-HK-UNIFORM-BRAUER",
+            "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
+          ],
+          "dependencies": [
+            "EXT-HK-BRAUER-COHOMOLOGY",
+            "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
+            "EXT-HK-BRAUER-RAY-CLASSES",
+            "EXT-HK-BRAUER-ELLIPTIC-ORDERS",
+            "EXT-HK-KUMMER-FOURFOLD-COHOMOLOGY",
+            "EXT-HK-KUMMER-FOURFOLD-TATE",
+            "ARITH-HK-UNIFORM-LIFT",
+            "EXT-HK-EVEN-SPIN",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "EXT-K3-ABELIAN-REALIZATION",
+            "SRC-HK-KUMMER-FOURFOLD-MATRICES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HK-BRAUER"
+          ],
+          "explanation": "Integral gluing, ambient Clifford projection, rank-two Frobenius argument, arithmetic quotient and an exact generalized Kummer fourfold example.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniformity in every deformation type).",
+              "kind": "theorem",
+              "line": 18,
+              "title": "Theorem (Uniformity in every deformation type).",
+              "nodes": [
+                "ARITH-HK-UNIFORM-BRAUER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Cohomology and gluing).",
+              "kind": "lemma",
+              "line": 100,
+              "title": "Lemma (Cohomology and gluing).",
+              "nodes": [
+                "ARITH-HK-BRAUER-GLUING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Ambient bound).",
+              "kind": "proposition",
+              "line": 147,
+              "title": "Proposition (Ambient bound).",
+              "nodes": [
+                "ARITH-HK-BRAUER-AMBIENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Rank-two bound).",
+              "kind": "proposition",
+              "line": 266,
+              "title": "Proposition (Rank-two bound).",
+              "nodes": [
+                "ARITH-HK-BRAUER-RANK-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A cyclic six-isogeny example).",
+              "kind": "proposition",
+              "line": 439,
+              "title": "Proposition (A cyclic six-isogeny example).",
+              "nodes": [
+                "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/check_hyperkahler_brauer.py",
+          "sha256": "b5d28b205bbda8fd105eef4aebbdf05dcb131986fa61362e5d861ba427fdf974",
+          "role": "evidence",
+          "claims": [
+            "SRC-HK-KUMMER-FOURFOLD-MATRICES",
+            "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HK-BRAUER"
+          ],
+          "explanation": "Point counts, finite stabilizer actions on two lattices and four gluing tests.",
+          "statements": []
         }
       ]
     },

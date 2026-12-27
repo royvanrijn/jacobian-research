@@ -3238,8 +3238,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Effective finite lists for geometric Picard lattices | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 | Effective unpolarized Shafarevich counts for four hyperkähler types | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 | Geometric hyperkähler counts across bounded-degree extensions | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
+| Polynomial Brauer bounds in every hyperkähler deformation type | Internal result | proved | [Source](HYPERKAHLER_BRAUER.md) |
+| Fixed Brauer classes at two and three on a generalized Kummer fourfold | Internal result | proved | [Source](HYPERKAHLER_BRAUER.md) |
 
-**Computed obligations:** 264 unresolved; 98 resolved within their exact scope.
+**Computed obligations:** 265 unresolved; 98 resolved within their exact scope.
 
 
 Scope limits:
@@ -3467,6 +3469,7 @@ Scope limits:
 - For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.
 - For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 - The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
+- For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
 
 Tracked obligations (computed states):
 
@@ -3659,5 +3662,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](HYPERKAHLER_SHAFAREVICH.md) — GAP-ARITH-HK-ALL-TYPES
 - **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
 - **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
+- **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

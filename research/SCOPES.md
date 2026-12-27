@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 262 open; 96 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 263 open; 96 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68672,6 +68672,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 
 **Authored scope assessment:** The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
+
+**Authored scope assessment:** For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -113971,6 +113973,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Separate written deduction using the imported principally polarized count including its truncated Vojta input. No review or local replay of that input claimed.
 
+### ARITH-HK-UNIFORM-BRAUER
+
+[Polynomial Brauer bounds in every hyperkähler deformation type](arithmetic/HYPERKAHLER_BRAUER.md)
+
+**Exact scope:** Smooth projective geometrically irreducible symplectic X of fixed deformation type over a number field of degree ≤D. With wτ the order of integral H³ torsion, the fixed geometric Brauer group has order ≤wτ B(D) and Br(X)/Br₀(X) has order ≤|GL_{b−2}(F₃)|^(ρ−1) wτ B(D). For b=b₂>3 use B=δ(gR)^(b−ρ) from (2), and for b=3 use (3). No CM, polarization degree or reduction condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The external uniformEndRings theorem was not replayed locally. The two branches require independent review.
+
+### ARITH-HK-KUMMER-FOURFOLD-BRAUER
+
+[Fixed Brauer classes at two and three on a generalized Kummer fourfold](arithmetic/HYPERKAHLER_BRAUER.md)
+
+**Exact scope:** Take E over Q given by y²=x³−x+1, C any cyclic subgroup of order six, K=Q(C) of degree 12 and X=K₂(E × E/C). The fixed geometric Brauer group has two-primary part (Z/2)² and zero three-primary part. The corresponding fixed parts on T tensored with Q/Z are Z/4 and Z/3, both mapping to zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written all-level proof. Python 3.12.3 internal replay covers the two point counts, six levels and the stated lattice markings only.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -114861,6 +114891,8 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-ORDINARY-LATTICE | claim | proved / complete | For a full trivial-character local Hecke order at two of odd level with ordinary divisible group, its multiplicative connected Tate lattice is free of rank one and the quotient is its twisted dual by the Fricke-modified Weil pairing. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex): lem:ordinary-lattice |
 | ARITH-HECKE-ELEMENTARY-VISIBILITY | claim | proved / complete | For an elliptic curve over Q every elementary subgroup of its Tate–Shafarevich group of even binary dimension is killed by one inclusion into a modular quotient. Glue the surfaces for pairs in a basis. No prescribed level is asserted. | [arithmetic/HECKE_RANK_ZERO_VISIBILITY.md](arithmetic/HECKE_RANK_ZERO_VISIBILITY.md): The first test, elementary groups |
 | ARITH-HEIMRATH-SINGULAR-SERIES | claim | proved / partial | For each distinct k-tuple the normalized local factor product converges absolutely among its nonzero factors, is taken to be zero if any factor vanishes, and is O_(k,d)((log log(\|Delta\|+3))^(k-1)). | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Local regularity and singular-series convergence; Heimrath Corollary 7.2 |
+| ARITH-HK-BRAUER-GLUING | claim | proved / partial | For a projective hyperkähler variety in characteristic zero, the divisible group from H²(1)/NS has index wτ, the order of integral H³ torsion. For b₂>3 its map to the divisible group on T dual has kernel order dividing the even normalized determinant δ. | [arithmetic/HYPERKAHLER_BRAUER.md](arithmetic/HYPERKAHLER_BRAUER.md): Lemma (Cohomology and gluing). |
+| ARITH-HK-BRAUER-RANK-TWO | claim | proved / partial | For b₂=3 the fixed divisible-lattice contribution over number fields of degree ≤D has order at most (2 a₁ J D)^(2a₁) (1152 D²)^2 in (3). No existence claim. The ramified loss uses the geometric endomorphism discriminant in dimension one. | [arithmetic/HYPERKAHLER_BRAUER.md](arithmetic/HYPERKAHLER_BRAUER.md): Proposition (Rank-two bound). |
 | ARITH-HK-HEIGHT-TRANSLATION | claim | proved / partial | Over a number field of degree j with good reduction outside T the stable Faltings height in the original metric is at most (g/2+1)N_{K,T}+ack(28,g+j+5). For Deligne normalization add (g/2)log π. | [arithmetic/HYPERKAHLER_SHAFAREVICH.md](arithmetic/HYPERKAHLER_SHAFAREVICH.md): Lemma (Abelian height input). |
 | ARITH-HK-UNIFORM-LIFT | claim | proved / partial | For b₂=b>3 and even normalized determinant δ, an ambient even Kuga–Satake lift exists over degree at most (96δ)^(b²). The extension is unramified and the abelian variety has good reduction off S enlarged at 96δ if X has smooth proper models off S. | [arithmetic/HYPERKAHLER_SHAFAREVICH.md](arithmetic/HYPERKAHLER_SHAFAREVICH.md): Proposition (Uniform level three). |
 | ARITH-HK-TWIST-COUNT | claim | proved / partial | For the four types with local smooth proper models outside S, each geometric ample pair yields at most C_tw in (9) K-forms, independently of the ample degree. | [arithmetic/HYPERKAHLER_SHAFAREVICH.md](arithmetic/HYPERKAHLER_SHAFAREVICH.md): Lemma (Twists without integral polarizations). |
@@ -115325,6 +115357,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-MANIN-CONNECTED | claim | proved / complete | For an ordinary full block at two of odd level and trivial character, the discrepancy at a rational idempotent equals the colength of the projected multiplicative Tate lattice in its saturation. This quotient and the local differential quotient for an optimal newform are killed by two. With new support the discrepancy is at most the binary dimension of the projected order modulo 2 and the square of T2 minus one. | [../results/hecke-algebras-and-arithmetic-at-2/volume-ii/P4.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-ii/P4.tex): th:maninconnected |
 | ARITH-HEIMRATH-THEOREM-7-3 | claim | proved / partial | For every fixed negative discriminant, genus and order k, the sum of S_R over strictly increasing integer k-tuples in (0,H) equals (H^k/k!)(1+O_(k,d)(1/log log H)). | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): The CRT average and Theorem 7.3; Heimrath Theorem 7.3 |
 | ARITH-HK-AMBIENT-COUNT | claim | proved / partial | The geometric polarized abelian images of the uniform lift number at most C_ab in (8). Torsion interpolation at the stated large even level bounds fibers without a moduli degree. | [arithmetic/HYPERKAHLER_SHAFAREVICH.md](arithmetic/HYPERKAHLER_SHAFAREVICH.md): Lemma (Counting polarized abelian images). |
+| ARITH-HK-BRAUER-AMBIENT | claim | proved / partial | For b₂=b>3, dimension g=2^(2+8b), over the uniform level field F the invariants on T dual tensored with Q/Z have exponent ≤gR and order ≤(gR)^(b−ρ) with R from (2). The projection and graph use one ground-field trace determinant in dimension 2g. | [arithmetic/HYPERKAHLER_BRAUER.md](arithmetic/HYPERKAHLER_BRAUER.md): Proposition (Ambient bound). |
 | ARITH-HK-TRACE-PROJECTION | claim | proved / partial | For b₂>3, the geometric Picard discriminant is at most P₀=δg^s(2g)^((2g)^2)(c_g m₀D)^c_g without any reduction hypothesis. Each polarized ambient image yields at most C_Σ integral transcendental Hodge lattices by (2). | [arithmetic/HYPERKAHLER_SHAFAREVICH.md](arithmetic/HYPERKAHLER_SHAFAREVICH.md): Proposition (Trace projection and Picard discriminant). |
 | ARITH-HL-EULER-COSET-MARGINALS | claim | proved / partial | For Eulerindicators coprimetoL, first-prime supportS positive and arbitraryhigher0/1rules, maximalratio r_eta=prod F_p(eta(p)/p)/F_p(1/p) is absconvergent/nonzero. Independentprime-squaredefects define π onG/<S>, and eachunitclassa has leadingmass c_f π(aH)/\|H\|. L10example hasunequal positive1/9masses, so H alone is not a uniformmask. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem EulerCosetMarginals H.4-H.5 andL10 example |
 | ARITH-HL-UNIFORM-PERIODIC-AP | claim | proved / partial | Uniform H.6 for q<=log^C X containingL/fullprimorial and y∈[sqrtX,X]. SW/Halasz excludes every nonmax inducedcharacter withrealpartgapDelta; 2018Cor4.2 retainsbounded3kterms; maximalfiniteEulerderivative/Hankelbounds verify moving-qGamma-normalizedcoprimality. AP=>stablemeans=>F=>fixedW is noncircular. No multivariable logarithmicrate inferred. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Section3 complete Delta/HMT/3k/partialEuler proof |
@@ -117268,6 +117301,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HK-ALL-TYPES** (mathematical; open): Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.
 - **VERIFY-ARITH-HK-SHAFAREVICH** (verification; open): Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.
 - **VERIFY-ARITH-K3-ISOGENY-CLASSES** (verification; open): Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.
+- **VERIFY-ARITH-HK-BRAUER** (verification; open): Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.
 
 Tracked obligations from the catalogue:
 
@@ -117460,6 +117494,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HK-ALL-TYPES — mathematical; open.** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](arithmetic/HYPERKAHLER_SHAFAREVICH.md)
 - **VERIFY-ARITH-HK-SHAFAREVICH — verification; open.** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](arithmetic/HYPERKAHLER_SHAFAREVICH.md)
 - **VERIFY-ARITH-K3-ISOGENY-CLASSES — verification; open.** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](arithmetic/K3_ISOGENY_CLASSES.md)
+- **VERIFY-ARITH-HK-BRAUER — verification; open.** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](arithmetic/HYPERKAHLER_BRAUER.md)
 
 ## Combinatorics
 
