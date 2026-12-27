@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21313 claim/source nodes, 17310 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 739; proved: 20340.
+The graph contains 21315 claim/source nodes, 17311 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 739; proved: 20342.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 137 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -5869,6 +5869,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-MULTIVARIATE-TWO-GAMMA-ONE-HEIGHT](factorial/image-rigidity/MULTIVARIATE_TWO_GAMMA_VELOCITY.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-TWO-GAMMA-HEIGHT-BOUND](factorial/image-rigidity/MULTIVARIATE_TWO_GAMMA_HEIGHT_BOUND.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-TWO-GAMMA-TRANSFER](factorial/image-rigidity/MULTIVARIATE_TWO_GAMMA_TRANSFER.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-MIXED-GAMMA-INTERPOLATION](factorial/image-rigidity/MULTIVARIATE_MIXED_GAMMA_INTERPOLATION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-LINKED-BETA-ALL-ORDERS](factorial/image-rigidity/LINKED_BETA_ALL_ORDERS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-SHARED-HERMITE-MOTION](factorial/image-rigidity/MULTIVARIATE_SHARED_HERMITE_MOTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY](factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md) | proved | partial | none in declared routes |
@@ -7040,7 +7041,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4065 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4067 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2657 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2658 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7565 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7566 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2232,6 +2232,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Real forms of some Gizatullin surfaces and Koras-Russell threefolds](https://algebra.dmi.unibas.ch/bot/publmat.pdf) | paper | source_read | [foundations/extended-geometry/quadric_orbit_sources/blanc_bot_poloni2023.pdf](foundations/extended-geometry/quadric_orbit_sources/blanc_bot_poloni2023.pdf) :: Theorems3.5-3.6 printed860-862; Lemma3.9 printed863-864 | 1 uses; HOD-CLASSICAL-QUADRATIC-AUT-GENERATION, HOD-REDUCED-ALL-AUT-WORDS, SRC-HOPF-QUADRATIC-AUTOMORPHISM-GENERATION-BBP2023 |
 | [Real homotopy theory of semi-algebraic sets](https://arxiv.org/abs/0806.0476v3) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [Real Liouvillian extensions of partial differential fields](https://doi.org/10.3842/SIGMA.2021.095) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Real roots of hypergeometric polynomials via finite free convolution](https://arxiv.org/abs/2309.10970) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-MIXED-GAMMA-INTERPOLATION |
 | [Realizability of branched coverings of surfaces](https://courses.mai.liu.se/GU/TA1022/Edmonds-Branched%20coverings.pdf) | paper | source_read | [arithmetic/sources/edmonds-kulkarni-stong-branched-1984.pdf](arithmetic/sources/edmonds-kulkarni-stong-branched-1984.pdf) :: Proposition5.3, printed pp784-785, PDFpp12-13 | 1 uses; EXT-EKS-LAURENT-PASSPORT-REALIZABILITY |
 | [Realization of Vizing’s aggregate minimizing segment](https://github.com/1337isnot1337/solved-conjectures/blob/d2cd4d3738570244ee1830c1d02236d93ecac11c/research/vizing-conjecture/README.md) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-POWERFUL-FIXED-OFFSET-STRICT-CARDINALITY-OBSTRUCTION |
 | [Realizations of exponential sheaves and Fourier transform](https://arxiv.org/abs/2605.14904v4) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
