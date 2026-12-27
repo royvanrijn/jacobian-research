@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 241 open; 93 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 242 open; 93 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68630,6 +68630,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
 
 **Authored scope assessment:** At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
+
+**Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. A one-layer test proves the central comparison for six models and the graph for five. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -112317,6 +112319,120 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Exact internal replay of 21 pairs with Python 3.12.3, PARI/GP 2.15.4 and g++ 13.3.0. Checked every unit bit and compared three complete GP sums including a vanishing control. No distribution or arbitrary-prefix claim.
 
+### ARITH-HECKE-RADO-FAMILY-TYPES
+
+[An exact finite test for the Rado graph on all transposition primes](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** For any E/Q with S3 image on E[2], the signed pair graph with edges at zero two-Selmer is Rado iff W_c vanishes for each sum of two old local types. All fixed neighbourhoods have relative prime density 2^(-m) in every compatible progression. One type alone needs exactly base vanishing. Unchanged old conditions and base vanishing give a common matrix on all supports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The obstruction uses one prime for each possible new type. The positive direction uses independently ramified classes even if the old conditions differ. No analytic input.
+
+### ARITH-HECKE-RADO-FAMILY-SEMISTABLE
+
+[The necessary and sufficient conditions at odd semistable conductor](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** For S3 two-torsion and odd squarefree conductor, the full transposition graph is Rado iff the base two-Selmer group is trivial, the discriminant is negative and all Tamagawa numbers are odd. Then every finite signed product satisfies the adjacency kernel formula.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A multiplicative prime of even valuation or two real components allows a single old local change of odd distance. The curve of discriminant −53 fails base vanishing.
+
+### ARITH-HECKE-RADO-FAMILY-HEIGHT
+
+[Positive lower density by height for the full Selmer graph](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** By naive height a positive lower proportion of all rational elliptic curves have S3 image, good ordinary reduction at two, negative discriminant and the full transposition Selmer graph and kernel law. Only 3 and 5 may be additive. Prime conductor has height density zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The mean strict size minus one is 1/2. Switching an injective set of auxiliary coordinates gives an injection of successful inputs into outputs of height at most 15^6 times the input height. No central valuation is inferred.
+
+### ARITH-HECKE-RADO-FAMILY-ORDINARY
+
+[A one-layer sufficient test for the ordinary two-part on all odd twists](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** Let E have odd squarefree conductor N, negative discriminant with odd bad valuations, ordinary reduction at two and S3 image. If d=1+dim B_n<2^n and either ord_t R_n=d or the primitive plus symbol at zero has valuation one, the normalized central valuation equals full two-primary Selmer length for every odd fundamental discriminant prime to N including 1, with infinity allowed. The symbol unit test then characterizes base vanishing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses an optimal elliptic quotient and the ordinary comparison argument with no assumption that the local sequence splits. Kato only supplies rational divisibility. The sufficient conditions have no claimed height frequency.
+
+### ARITH-HECKE-RADO-FAMILY-LAYERS
+
+[Ordinary comparisons at six levels and five central-value graphs](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** The six indicated models at 307,431,433,503,537,741 satisfy the ordinary comparison on all odd twists away from the level. All except 433 give the full Rado graph with pair threshold v2(L/Ω)=2 and the matching rule. The 433 model has central value zero and fails the graph test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay with PARI/GP 2.15.4 and Python 3.12.3 including rejected wrong first bit and wrong Hilbert rank at 307. The extension to all twists is by the written criterion.
+
+### ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY
+
+[Density of central-value graphs in each certified twist family](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** For any successful ordinary seed with base unit, among positive squarefree d ordered by size and locally square at 2 and the bad primes, the exact limiting proportion giving the central graph on the specified progression modulo 8Nd is the product over j≥1 of (1−2^(1−2j)). Includes the five indicated seeds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Smith II in the trivial local tuple and even parity. The vertex progression may vary with d. No inference to all curves by height.
+
+### ARITH-HECKE-RADO-FAMILY-WEIGHTS
+
+[Arbitrary pair valuations and Jacobi signs beyond level 431](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** On the five successful curves and successful base twists in the stated progressions, a sequence of coprime squarefree labels realizes every countable nonnegative integer array as half the normalized pair valuation on a subsequence, with independent Jacobi signs. Weight k gives two cyclic factors of order 2^k.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the general common S3 module pairing theorems. The density of extensions is along constructed labels. No bare prime or theta-series claim.
+
+### ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD
+
+[Conditional positive lower density by height for the central-value graph](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** Under the corank-zero exact BSD input the height family gives the full transposition graph by normalized unit central values, the matching law and countable squarefree weights.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** Only the zero-corank case at two is needed for finite Selmer. Nonvanishing implies finiteness by Kato. The leading-term input retains its conditional status.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115552,6 +115668,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-TWO-NONEDGES** (mathematical; conditional): Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
+- **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
 
 Tracked obligations from the catalogue:
 
@@ -115723,6 +115840,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS — mathematical; open.** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
+- **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
 
 ## Combinatorics
 

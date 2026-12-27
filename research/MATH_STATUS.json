@@ -162577,6 +162577,215 @@
               "locator": "COMMON, LOCAL_TESTS and gp"
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "title": "An exact finite test for the Rado graph on all transposition primes",
+          "state": "proved",
+          "scope": "For any E/Q with S3 image on E[2], the signed pair graph with edges at zero two-Selmer is Rado iff W_c vanishes for each sum of two old local types. All fixed neighbourhoods have relative prime density 2^(-m) in every compatible progression. One type alone needs exactly base vanishing. Unchanged old conditions and base vanishing give a common matrix on all supports.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The obstruction uses one prime for each possible new type. The positive direction uses independently ramified classes even if the old conditions differ. No analytic input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Theorem (A finite criterion, including additive reduction)."
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_VALUES.md",
+              "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
+              "locator": "Density with prescribed congruences, evaluation on independent classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-SEMISTABLE",
+          "title": "The necessary and sufficient conditions at odd semistable conductor",
+          "state": "proved",
+          "scope": "For S3 two-torsion and odd squarefree conductor, the full transposition graph is Rado iff the base two-Selmer group is trivial, the discriminant is negative and all Tamagawa numbers are odd. Then every finite signed product satisfies the adjacency kernel formula.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "A multiplicative prime of even valuation or two real components allows a single old local change of odd distance. The curve of discriminant −53 fails base vanishing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Corollary (Odd semistable conductor)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "title": "Positive lower density by height for the full Selmer graph",
+          "state": "proved",
+          "scope": "By naive height a positive lower proportion of all rational elliptic curves have S3 image, good ordinary reduction at two, negative discriminant and the full transposition Selmer graph and kernel law. Only 3 and 5 may be additive. Prime conductor has height density zero.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The mean strict size minus one is 1/2. Switching an injective set of auxiliary coordinates gives an injection of successful inputs into outputs of height at most 15^6 times the input height. No central valuation is inferred.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Theorem (A family of base curves)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+          "title": "A one-layer sufficient test for the ordinary two-part on all odd twists",
+          "state": "proved",
+          "scope": "Let E have odd squarefree conductor N, negative discriminant with odd bad valuations, ordinary reduction at two and S3 image. If d=1+dim B_n<2^n and either ord_t R_n=d or the primitive plus symbol at zero has valuation one, the normalized central valuation equals full two-primary Selmer length for every odd fundamental discriminant prime to N including 1, with infinity allowed. The symbol unit test then characterizes base vanishing.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses an optimal elliptic quotient and the ordinary comparison argument with no assumption that the local sequence splits. Kato only supplies rational divisibility. The sufficient conditions have no claimed height frequency.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Theorem (Finite ordinary criterion)."
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+              "locator": "Measure identities (7)–(8), fibre (9), control and specialization (10)–(15), rational divisibility conventions"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-LAYERS",
+          "title": "Ordinary comparisons at six levels and five central-value graphs",
+          "state": "proved",
+          "scope": "The six indicated models at 307,431,433,503,537,741 satisfy the ordinary comparison on all odd twists away from the level. All except 433 give the full Rado graph with pair threshold v2(L/Ω)=2 and the matching rule. The 433 model has central value zero and fails the graph test.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
+          "artifact_hash": "sha256:4530cb75ba1e6e8f95c3f662a822905825728e4aa85471df2a0766a086225994",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_rado_family.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact replay with PARI/GP 2.15.4 and Python 3.12.3 including rejected wrong first bit and wrong Hilbert rank at 307. The extension to all twists is by the written criterion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Proposition (Quartic layer certificates)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY",
+          "title": "Density of central-value graphs in each certified twist family",
+          "state": "proved",
+          "scope": "For any successful ordinary seed with base unit, among positive squarefree d ordered by size and locally square at 2 and the bad primes, the exact limiting proportion giving the central graph on the specified progression modulo 8Nd is the product over j≥1 of (1−2^(1−2j)). Includes the five indicated seeds.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Smith II in the trivial local tuple and even parity. The vertex progression may vary with d. No inference to all curves by height.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Corollary (A central-value family)."
+            },
+            {
+              "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex",
+              "sha256": "a76da4b42e9905622d03399ecbfa9ed5119d56e47001abe2cf9b551f9229d2ce",
+              "locator": "Two details of the distribution input"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-WEIGHTS",
+          "title": "Arbitrary pair valuations and Jacobi signs beyond level 431",
+          "state": "proved",
+          "scope": "On the five successful curves and successful base twists in the stated progressions, a sequence of coprime squarefree labels realizes every countable nonnegative integer array as half the normalized pair valuation on a subsequence, with independent Jacobi signs. Weight k gives two cyclic factors of order 2^k.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the general common S3 module pairing theorems. The density of extensions is along constructed labels. No bare prime or theta-series claim.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Corollary (Prescribed weights)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD",
+          "title": "Conditional positive lower density by height for the central-value graph",
+          "state": "proved",
+          "scope": "Under the corank-zero exact BSD input the height family gives the full transposition graph by normalized unit central values, the matching law and countable squarefree weights.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Only the zero-corank case at two is needed for finite Selmer. Nonvanishing implies finiteness by Kato. The leading-term input retains its conditional status.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "locator": "Corollary (Conditional transfer by height)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -163587,6 +163796,12 @@
           "kind": "mathematical",
           "question": "Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?",
           "source": "arithmetic/HECKE_RADO_COLOURS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
+          "kind": "mathematical",
+          "question": "Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?",
+          "source": "arithmetic/HECKE_RADO_FAMILY.md"
         }
       ],
       "scope_notes": [
@@ -163791,7 +164006,8 @@
         "At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.",
         "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.",
         "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.",
-        "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input."
+        "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.",
+        "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. A one-layer test proves the central comparison for six models and the graph for five. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -164130,7 +164346,8 @@
         "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
         "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
-        "GAP-ARITH-HECKE-RADO-COMMON-BUDGET"
+        "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
+        "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -510520,6 +510737,99 @@
           }
         ],
         "next_action": "First test every positive stopping height on one fixed nonedge with a bounded number of factors. The existing H and conditional H−1 budgets are sufficient bounds only."
+      },
+      {
+        "id": "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+        "title": "Corestriction Selmer average in a large family",
+        "scope": "Paterson v1, Proposition 2.9 and Corollary 5.14. For a fixed multiquadratic field, the Selmer group with local intersections of twist Kummer images has mean size minus one equal to twice the product of the local masses in the stated large family height limit.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_FAMILY.md",
+            "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+            "locator": "Positive lower density by height, K = Q(√−3,√5)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+        "title": "Large families ordered by short Weierstrass height",
+        "scope": "Bhargava–Shankar v3, Proposition 3.16 and Theorem 3.17. Uniform square-divisibility tail and the archimedean volume times the finite masses with error o(X^(5/6)) for a large family.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_FAMILY.md",
+            "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+            "locator": "Positive lower density by height, C_F and the squarefree tail"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+        "title": "Modularity for semistable elliptic curves over Q",
+        "scope": "Wiles, Theorem 0.4. Every semistable elliptic curve over Q is modular.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/wiles-modular-elliptic-curves-1995.pdf",
+            "sha256": "a477ef682c93ce97f84caf7d20e5b94aa710a5c3573cb42d27db1288a72278e2",
+            "locator": "Theorem 0.4"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CERT-HECKE-RADO-FAMILY-LAYERS",
+        "title": "Primitive symbols and projected two-units at six conductors",
+        "scope": "At N=307,431,433,503,537,741 in this order the primitive values have absolute sizes 2,2,0,2,2,2. Modulo two the four differences have orders 3,2,2,2,2,3. Certified dyadic class generation and Hilbert ranks give the six inputs in the quartic table.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
+            "sha256": "4530cb75ba1e6e8f95c3f662a822905825728e4aa85471df2a0766a086225994",
+            "locator": "SCRIPT, six calls of ordinarytest with exact models and expected data"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
+        "title": "Central-value graph by height without a general leading-term assumption",
+        "scope": "Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_FAMILY.md",
+            "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+            "locator": "Open question (Unconditional central values by height)."
+          }
+        ],
+        "next_action": "Control the joint frequency of strict vanishing and the finite ordinary comparison in the auxiliary semistable family, or supply an independent valuation theorem. The fixed-twist density does not give a height estimate."
       }
     ],
     "implications": [
@@ -794366,6 +794676,144 @@
           "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
           "locator": "What remains on prime vertices, specialize to weights zero and one"
         }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-TYPES",
+        "premises": [
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-TYPES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Theorem (A finite criterion, including additive reduction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-SEMISTABLE",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-ISOTROPIC-SWITCH"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-SEMISTABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Corollary (Odd semistable conductor)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-HEIGHT",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+          "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+          "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION",
+          "EXT-HECKE-RADO-TATE-CUBIC"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Theorem (A family of base curves)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-ORDINARY",
+        "premises": [
+          "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+          "EXT-COMB-MANIN-OPTIMAL-ODD",
+          "EXT-HECKE-431-KATO-ORDINARY",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Theorem (Finite ordinary criterion)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-LAYERS",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+          "CERT-HECKE-RADO-FAMILY-LAYERS",
+          "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-LAYERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Proposition (Quartic layer certificates)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-TWIST-DENSITY",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+          "ARITH-HECKE-RADO-FAMILY-LAYERS",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Corollary (A central-value family)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-WEIGHTS",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Corollary (Prescribed weights)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-HEIGHT-BSD",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+          "EXT-HECKE-SHA-KATO",
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "locator": "Corollary (Conditional transfer by height)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -830857,6 +831305,14 @@
                 "COMB-CODE-THETA-UNITS",
                 "COMB-CODE-THETA-SYNDROME"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Evaluation with fixed congruences",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-TYPES"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -862395,6 +862851,15 @@
                 "EXT-HECKE-SEMISTABLE-MODULAR",
                 "ARITH-HECKE-RADO-EXAMPLES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Theorem 0.4, normalizing the two signs",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+                "ARITH-HECKE-RADO-FAMILY-ORDINARY"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -882637,6 +883102,15 @@
                 "EXT-HECKE-RADO-TATE-CUBIC",
                 "COMB-CODE-THETA-NEGATIVE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Indices at the new primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+                "ARITH-HECKE-RADO-FAMILY-ORDINARY"
+              ]
             }
           ]
         },
@@ -883608,6 +884082,14 @@
               "nodes": [
                 "EXT-COMB-MANIN-OPTIMAL-ODD",
                 "COMB-CODE-THETA-UNITS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Normalizing the two signs, Theorem 1.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-ORDINARY"
               ]
             }
           ],
@@ -885127,7 +885609,8 @@
             "https://arxiv.org/pdf/0904.3709",
             "https://arxiv.org/abs/0904.3709",
             "https://arxiv.org/pdf/0904.3709#page=9",
-            "https://arxiv.org/pdf/0904.3709#page=7"
+            "https://arxiv.org/pdf/0904.3709#page=7",
+            "https://arxiv.org/pdf/0904.3709#page=8"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -885360,6 +885843,16 @@
               "nodes": [
                 "COMB-THETA-RADO",
                 "EXT-HECKE-RADO-UNCHANGED-PLACES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Lemmas 2.9–11 and 3.2, local conditions and selected coordinates",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-TYPES",
+                "ARITH-HECKE-RADO-FAMILY-SEMISTABLE",
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT"
               ]
             }
           ],
@@ -888093,6 +888586,14 @@
               "nodes": [
                 "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
                 "ARITH-HECKE-RADO-SUBPRODUCT-BSD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Conditional transfer by height, Theorem 1.1 at corank zero",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
               ]
             }
           ],
@@ -911369,6 +911870,15 @@
                 "EXT-HECKE-431-KATO-ORDINARY",
                 "ARITH-HECKE-431-ORDINARY-TWO-PART"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Rational divisibility and nonvanishing implies finiteness",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
+              ]
             }
           ],
           "verification": "source_read",
@@ -911546,6 +912056,15 @@
                 "EXT-HECKE-SHA-TWIST-LINES",
                 "EXT-HECKE-ISOTROPIC-SWITCH",
                 "ARITH-HECKE-RADO-SELMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Parity and common local quadratic forms",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-TYPES",
+                "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
               ]
             }
           ],
@@ -914189,6 +914708,14 @@
               "locator": "bibitem IV-SmithII",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Theorem 2.14 and Example 3.3, trivial local tuple in even parity",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY"
+              ]
             }
           ]
         },
@@ -922023,6 +922550,65 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Inspected the experimental comparison to independent class frequencies."
+        },
+        {
+          "id": "REF-RADO-PATERSON",
+          "title": "Quadratic Twists as Random Variables",
+          "citation": "Ross Paterson, Quadratic Twists as Random Variables, arXiv:2401.08836v1.",
+          "identifiers": {
+            "arxiv": "2401.08836v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2401.08836v1",
+            "https://arxiv.org/pdf/2401.08836v1",
+            "https://arxiv.org/pdf/2401.08836v1#page=18",
+            "https://arxiv.org/pdf/2401.08836v1#page=27"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Definitions 4.3–6, Theorem 5.11, Proposition 2.9, Lemma 5.13 and Corollary 5.14. Apply the corestriction result for a fixed biquadratic extension and a large family. The constant 1/2 is computed locally in the application.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Positive lower density by height, strict Selmer average",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-RADO-BHARGAVA-SHANKAR",
+          "title": "Binary quartic forms having bounded invariants, and the boundedness of the average rank of elliptic curves",
+          "citation": "Manjul Bhargava and Arul Shankar, Binary quartic forms having bounded invariants, and the boundedness of the average rank of elliptic curves, arXiv:1006.1002v3.",
+          "identifiers": {
+            "arxiv": "1006.1002v3"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1006.1002v3",
+            "https://arxiv.org/pdf/1006.1002v3",
+            "https://arxiv.org/pdf/1006.1002v3#page=32"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected §3 on large families, (49), Proposition 3.16 and Theorem 3.17 for the counting measure and square divisibility tail. The strict average comes separately from Paterson.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Positive lower density by height, squarefree sieve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1274601,6 +1275187,149 @@
           ],
           "gaps": [],
           "explanation": "Exact continued fraction summation for the bare prime row witnesses.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "ARITH-HECKE-RADO-FAMILY-SEMISTABLE",
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+            "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+            "ARITH-HECKE-RADO-FAMILY-LAYERS",
+            "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY",
+            "ARITH-HECKE-RADO-FAMILY-WEIGHTS",
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
+          ],
+          "dependencies": [
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+            "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+            "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+            "EXT-COMB-MANIN-OPTIMAL-ODD",
+            "EXT-HECKE-431-KATO-ORDINARY",
+            "EXT-HECKE-431-TOWER-DUALITY",
+            "CERT-HECKE-RADO-FAMILY-LAYERS",
+            "EXT-HECKE-SMITH-ALTERNATING-LAW",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "EXT-HECKE-SHA-KATO",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
+          ],
+          "explanation": "Finite Selmer obstruction, auxiliary switches by height, ordinary comparison, six base calculations and density in fixed twist families.",
+          "statements": [
+            {
+              "locator": "Theorem (A finite criterion, including additive reduction).",
+              "kind": "theorem",
+              "line": 54,
+              "title": "Theorem (A finite criterion, including additive reduction).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Odd semistable conductor).",
+              "kind": "corollary",
+              "line": 132,
+              "title": "Corollary (Odd semistable conductor).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A family of base curves).",
+              "kind": "theorem",
+              "line": 176,
+              "title": "Theorem (A family of base curves).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Finite ordinary criterion).",
+              "kind": "theorem",
+              "line": 292,
+              "title": "Theorem (Finite ordinary criterion).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-ORDINARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Quartic layer certificates).",
+              "kind": "proposition",
+              "line": 473,
+              "title": "Proposition (Quartic layer certificates).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-LAYERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A central-value family).",
+              "kind": "corollary",
+              "line": 549,
+              "title": "Corollary (A central-value family).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Prescribed weights).",
+              "kind": "corollary",
+              "line": 606,
+              "title": "Corollary (Prescribed weights).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditional transfer by height).",
+              "kind": "corollary",
+              "line": 660,
+              "title": "Corollary (Conditional transfer by height).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Unconditional central values by height).",
+              "kind": "open question",
+              "line": 675,
+              "title": "Open question (Unconditional central values by height).",
+              "nodes": [
+                "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
+          "sha256": "4530cb75ba1e6e8f95c3f662a822905825728e4aa85471df2a0766a086225994",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-HECKE-RADO-FAMILY-LAYERS"
+          ],
+          "gaps": [],
+          "explanation": "Primitive plus symbols and quartic norm projections at six conductors.",
           "statements": []
         }
       ]

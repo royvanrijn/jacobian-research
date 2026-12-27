@@ -3123,8 +3123,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One quartic residue symbol for each sum of moving first pairings | Internal result | proved | [Source](HECKE_RADO_PRIME_ROWS.md) |
 | Bare first-pairing rows and valuation-two nonedges under (C) | Internal result | conditional | [Source](HECKE_RADO_PRIME_ROWS.md) |
 | Nine bare rows on 13 and 3461 and all graphs through three vertices | Internal result | proved | [Source](HECKE_RADO_PRIME_ROWS.md) |
+| An exact finite test for the Rado graph on all transposition primes | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| The necessary and sufficient conditions at odd semistable conductor | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Positive lower density by height for the full Selmer graph | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Ordinary comparisons at six levels and five central-value graphs | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Density of central-value graphs in each certified twist family | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Arbitrary pair valuations and Jacobi signs beyond level 431 | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Conditional positive lower density by height for the central-value graph | Internal result | conditional | [Source](HECKE_RADO_FAMILY.md) |
 
-**Computed obligations:** 243 unresolved; 94 resolved within their exact scope.
+**Computed obligations:** 244 unresolved; 94 resolved within their exact scope.
 
 
 Scope limits:
@@ -3331,6 +3339,7 @@ Scope limits:
 - The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.
 - Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
 - At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
+- At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. A one-layer test proves the central comparison for six models and the graph for five. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
 Tracked obligations (computed states):
 
@@ -3502,5 +3511,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-ROWS
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
+- **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
