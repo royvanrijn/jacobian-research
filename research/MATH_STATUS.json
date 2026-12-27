@@ -405304,7 +405304,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "9d4790ef2e6641859d8c3c1aebbe888ca2af2d9889c909c495e3fbcbe717dd96",
+            "sha256": "59d0250dd05a67064edade4b705c586a7e1eaac0c578694442a4998fe041c9d7",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -406406,11 +406406,16 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
             "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
             "locator": "ACA1–ACA4 absorb the first angular moment of a three-spoke replacement and use two clipping radii to prove unrestricted three-cell optimality on the interval of width 1.25 times 10^(-17) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+            "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+            "locator": "SCM1–SCM3 control the signed original cut and net mass change by the same angular integral, giving a quadratic density allowance and signed mixed integral below .14."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-9), control the signed angular moment of the original cut in ACA2 (3) and replace the full area debit in ACA3 (4) by a cost on changed interfaces. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-9), extend SCM1–SCM2 to the three flat sides of the recuts and absorb the full area debit in ACA3 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -411859,7 +411864,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "9d4790ef2e6641859d8c3c1aebbe888ca2af2d9889c909c495e3fbcbe717dd96",
+            "sha256": "59d0250dd05a67064edade4b705c586a7e1eaac0c578694442a4998fe041c9d7",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -412961,9 +412966,14 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
             "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
             "locator": "ACA1–ACA4 absorb the first angular moment of a three-spoke replacement and use two clipping radii to prove unrestricted three-cell optimality on the interval of width 1.25 times 10^(-17) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+            "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+            "locator": "SCM1–SCM3 control the signed original cut and net mass change by the same angular integral, giving a quadratic density allowance and signed mixed integral below .14."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-9), control the signed angular moment of the original cut in ACA2 (3) and replace the full area debit in ACA3 (4) by a cost on changed interfaces. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-9), extend SCM1–SCM2 to the three flat sides of the recuts and absorb the full area debit in ACA3 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -451846,7 +451856,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "9d4790ef2e6641859d8c3c1aebbe888ca2af2d9889c909c495e3fbcbe717dd96",
+            "sha256": "59d0250dd05a67064edade4b705c586a7e1eaac0c578694442a4998fe041c9d7",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -451998,10 +452008,15 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
             "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
             "locator": "ACA1–ACA4 absorb the first angular moment of a three-spoke replacement and use two clipping radii to prove unrestricted three-cell optimality on the interval of width 1.25 times 10^(-17) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+            "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+            "locator": "SCM1–SCM3 control the signed original cut and net mass change by the same angular integral, giving a quadratic density allowance and signed mixed integral below .14."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-9), control the signed angular moment of the original cut in ACA2 (3) and replace the full area debit in ACA3 (4) by a cost on changed interfaces. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 5 times 10^(-9), extend SCM1–SCM2 to the three flat sides of the recuts and absorb the full area debit in ACA3 (4). On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -490900,6 +490915,137 @@
             "units": "correlation",
             "sense": "lower",
             "expression": "1.25*10^(-17)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIGNED-CUT-MOMENT",
+        "title": "One angular integral for the original cut moment and the label areas",
+        "kind": "claim",
+        "scope": "At adjusted triple ties in B_6.3 of ordinary balanced planar three-cell maximizers for 0 < e=sqrt(2(1-r)) <= 5 times 10^(-9), on disks of radius 4000 <= q <= 1232000 in noise units, the first midpoint moment truncated at displacement 32 and label area deviations satisfy (4) and (5) with the same integral L(q) over three-run circles.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+            "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+            "locator": "SCM1 (2)–(5)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_cut_moment.py",
+            "sha256": "ee200f3255f59e3dd71233cb6a8fc67cb5392ab7d9a7ff7c70b5f259ec0cfd21",
+            "locator": "Directed scalar checks for SCM1 (2)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
+            "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
+            "locator": "ACA1–ACA2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SECTOR_ANCHORS.md",
+            "sha256": "fe5c4aa2e6eae0970b4e7c78ab7264b7609ddf1e3a7c5295db5e84c9b66677da",
+            "locator": "SAH2 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRANSVERSE_REFITTING.md",
+            "sha256": "01c390573a4e15decafce9156a4024bcc02b6af0da9a69439686b0c8356e819a",
+            "locator": "TRF (3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md",
+            "sha256": "0e7df09a8d56fb9682cfeb0057d535be2ffae896aa42ae287f90e2f33482e734",
+            "locator": "Sharp smoothing"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md",
+            "sha256": "688670ae82bed6149bdebee8fdd32b173572ff9aa3c2b6c3f32e0d8179cce0d1",
+            "locator": "MF4"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-QUADRATIC-DISK-COST",
+        "title": "A uniform comparison without a linear density debit on disks",
+        "kind": "claim",
+        "scope": "At adjusted triple ties in B_6.3 of ordinary balanced planar three-cell maximizers for 0 < e=sqrt(2(1-r)) <= 5 times 10^(-9), for any three-jump trace at radius 4000 <= q <= 1232000 with jump direction sum of norm w and TRF exterior mismatch T, K(q)/(2f)-3q+830+qw^2/12 <= 1820(1+e^2 q^3)+3.28T. Equation (8) gives the refined allowance.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+            "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+            "locator": "SCM2 (6)–(8)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_cut_moment.py",
+            "sha256": "ee200f3255f59e3dd71233cb6a8fc67cb5392ab7d9a7ff7c70b5f259ec0cfd21",
+            "locator": "Directed scalar checks for SCM2 (6)–(8)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
+            "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
+            "locator": "ACA1–ACA2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SECTOR_ANCHORS.md",
+            "sha256": "fe5c4aa2e6eae0970b4e7c78ab7264b7609ddf1e3a7c5295db5e84c9b66677da",
+            "locator": "SAH2 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRANSVERSE_REFITTING.md",
+            "sha256": "01c390573a4e15decafce9156a4024bcc02b6af0da9a69439686b0c8356e819a",
+            "locator": "TRF (3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md",
+            "sha256": "0e7df09a8d56fb9682cfeb0057d535be2ffae896aa42ae287f90e2f33482e734",
+            "locator": "Sharp smoothing"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md",
+            "sha256": "688670ae82bed6149bdebee8fdd32b173572ff9aa3c2b6c3f32e0d8179cce0d1",
+            "locator": "MF4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARED_RADIAL_BUDGET.md",
+            "sha256": "0db7dae508755cc7775fc23a82a03b4e445cf349b46c6118d72ede0de004d44a",
+            "locator": "SRB2 net mass estimate"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIGNED-CUT-FIT",
+        "title": "Sorting and signed mixed integral from the joint disk bound",
+        "kind": "claim",
+        "scope": "At adjusted triple ties in B_6.3 of ordinary balanced planar three-cell maximizers for 0 < e=sqrt(2(1-r)) <= 5 times 10^(-9), there exists a tripod fit with H in [38000,56000] in noise units, circular sorting excess below .179 and positive signed mixed integral below .14.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+            "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+            "locator": "SCM3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_cut_moment.py",
+            "sha256": "ee200f3255f59e3dd71233cb6a8fc67cb5392ab7d9a7ff7c70b5f259ec0cfd21",
+            "locator": "Directed scalar checks for SCM3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
+            "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
+            "locator": "ACA2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_SECTOR_CHANGES.md",
+            "sha256": "1691c1ec6a0510edc90961d24d627781442de43845d19acd3b47201730af476e",
+            "locator": "PSC2 (5)"
           }
         ]
       }
@@ -732470,7 +732616,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "9d4790ef2e6641859d8c3c1aebbe888ca2af2d9889c909c495e3fbcbe717dd96",
+          "sha256": "59d0250dd05a67064edade4b705c586a7e1eaac0c578694442a4998fe041c9d7",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -732485,7 +732631,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "9d4790ef2e6641859d8c3c1aebbe888ca2af2d9889c909c495e3fbcbe717dd96",
+          "sha256": "59d0250dd05a67064edade4b705c586a7e1eaac0c578694442a4998fe041c9d7",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -764371,6 +764517,69 @@
           "path": "plurality-stability/THREE_CELL_ANGULAR_CANCELLATION.md",
           "sha256": "f5826b87cebd458750945cc6d1fa5447c67bfa666e111ea472103ad63cac1ff1",
           "locator": "ACA4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIGNED-CUT-MOMENT",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-CANCELLATION",
+          "PIS-THREE-CELL-ANGULAR-FIT",
+          "PIS-THREE-CELL-FULL-VARIANCE-TRIPOD-FIT",
+          "PIS-THREE-CELL-GEOMETRIC-MEAN-RADIAL-CUT",
+          "PIS-THREE-CELL-NEAR-ONE-AVERAGED-ANNULAR-GLUING",
+          "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+          "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+          "PIS-THREE-CELL-PRICED-JUNCTION-RANK",
+          "PIS-THREE-CELL-RADIAL-SORTING-AT-TIE",
+          "PIS-THREE-CELL-RADIAL-TRACE-AT-TIE",
+          "PIS-THREE-CELL-SECTOR-ANCHOR-FIT",
+          "PIS-THREE-CELL-SECTOR-DENSITY",
+          "PIS-THREE-CELL-SHARED-RADIAL-VARIANCE",
+          "PIS-THREE-CELL-SIGNED-TRANSFER-FIT",
+          "PIS-THREE-CELL-TWO-SIDED-FIT",
+          "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+          "PIS-THREE-CELL-WINNER-TRACE-AT-TIE"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CUT-MOMENT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+          "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+          "locator": "SCM1 (2)–(5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-QUADRATIC-DISK-COST",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-CANCELLATION",
+          "PIS-THREE-CELL-ANGULAR-FIT",
+          "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+          "PIS-THREE-CELL-SIGNED-CUT-MOMENT"
+        ],
+        "conclusion": "PIS-THREE-CELL-QUADRATIC-DISK-COST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+          "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+          "locator": "SCM2 (6)–(8)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIGNED-CUT-FIT",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-FIT",
+          "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+          "PIS-THREE-CELL-QUADRATIC-DISK-COST"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CUT-FIT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+          "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+          "locator": "SCM3"
         },
         "dependency_coverage": "partial"
       }
@@ -1177474,7 +1177683,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "9d4790ef2e6641859d8c3c1aebbe888ca2af2d9889c909c495e3fbcbe717dd96",
+          "sha256": "59d0250dd05a67064edade4b705c586a7e1eaac0c578694442a4998fe041c9d7",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1177907,7 +1178116,10 @@
             "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-ACA",
             "PIS-THREE-CELL-ANGULAR-TILT",
             "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-17-ACA",
-            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-17-ACA"
+            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-17-ACA",
+            "PIS-THREE-CELL-SIGNED-CUT-MOMENT",
+            "PIS-THREE-CELL-QUADRATIC-DISK-COST",
+            "PIS-THREE-CELL-SIGNED-CUT-FIT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1231314,6 +1231526,74 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for angular cancellation, disk comparison, refitting and both clippings in ACA1–ACA4."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CUT_MOMENT.md",
+          "sha256": "36a6ba6ef4bb85f0d783270c73efc01f9a1dfae6877465d66dd242610b7350eb",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CUT-MOMENT",
+            "PIS-THREE-CELL-QUADRATIC-DISK-COST",
+            "PIS-THREE-CELL-SIGNED-CUT-FIT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-CANCELLATION",
+            "PIS-THREE-CELL-ANGULAR-FIT",
+            "PIS-THREE-CELL-FULL-VARIANCE-TRIPOD-FIT",
+            "PIS-THREE-CELL-GEOMETRIC-MEAN-RADIAL-CUT",
+            "PIS-THREE-CELL-NEAR-ONE-AVERAGED-ANNULAR-GLUING",
+            "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+            "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+            "PIS-THREE-CELL-PRICED-JUNCTION-RANK",
+            "PIS-THREE-CELL-RADIAL-SORTING-AT-TIE",
+            "PIS-THREE-CELL-RADIAL-TRACE-AT-TIE",
+            "PIS-THREE-CELL-SECTOR-ANCHOR-FIT",
+            "PIS-THREE-CELL-SECTOR-DENSITY",
+            "PIS-THREE-CELL-SHARED-RADIAL-VARIANCE",
+            "PIS-THREE-CELL-SIGNED-TRANSFER-FIT",
+            "PIS-THREE-CELL-TWO-SIDED-FIT",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-WINNER-TRACE-AT-TIE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "SCM1–SCM3 control the signed original cut and net mass change by the same angular integral, giving a quadratic density allowance and signed mixed integral below .14."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_cut_moment.py",
+          "sha256": "ee200f3255f59e3dd71233cb6a8fc67cb5392ab7d9a7ff7c70b5f259ec0cfd21",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CUT-MOMENT",
+            "PIS-THREE-CELL-QUADRATIC-DISK-COST",
+            "PIS-THREE-CELL-SIGNED-CUT-FIT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-CANCELLATION",
+            "PIS-THREE-CELL-ANGULAR-FIT",
+            "PIS-THREE-CELL-FULL-VARIANCE-TRIPOD-FIT",
+            "PIS-THREE-CELL-GEOMETRIC-MEAN-RADIAL-CUT",
+            "PIS-THREE-CELL-NEAR-ONE-AVERAGED-ANNULAR-GLUING",
+            "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+            "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+            "PIS-THREE-CELL-PRICED-JUNCTION-RANK",
+            "PIS-THREE-CELL-RADIAL-SORTING-AT-TIE",
+            "PIS-THREE-CELL-RADIAL-TRACE-AT-TIE",
+            "PIS-THREE-CELL-SECTOR-ANCHOR-FIT",
+            "PIS-THREE-CELL-SECTOR-DENSITY",
+            "PIS-THREE-CELL-SHARED-RADIAL-VARIANCE",
+            "PIS-THREE-CELL-SIGNED-TRANSFER-FIT",
+            "PIS-THREE-CELL-TWO-SIDED-FIT",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-WINNER-TRACE-AT-TIE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed scalar bounds for the common integral, absorption and three disk comparisons in SCM1–SCM3."
         }
       ]
     },

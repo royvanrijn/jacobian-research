@@ -943,6 +943,12 @@ partition. The integrated correction remains open.
    [ACA1–ACA4](THREE_CELL_ANGULAR_CANCELLATION.md) reach
    \(e=5\cdot10^{-9}\) by canceling the first angular moment of the
    replacement and using two clipping radii.
+   [SCM1–SCM3](THREE_CELL_SIGNED_CUT_MOMENT.md) use the same jump
+   directions for the original cut and net label imbalance. The
+   disk comparison now has error of order \(1+T+e^2q^3\) at
+   radius \(q\) and exterior mismatch \(T\). The signed mixed
+   integral is below .14. Extending this control to the recuts
+   with three flat sides remains open.
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops
