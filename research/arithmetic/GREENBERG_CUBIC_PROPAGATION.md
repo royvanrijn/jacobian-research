@@ -382,6 +382,12 @@ bound at \(p=2\) is the one used above. The rank
 conclusion at degree one uses that specific result.
 The propagation theorem, count and example are independent of it.
 
+For all number fields with a complex place and all primes,
+[the general decomposition theorem](GREENBERG_DECOMPOSITION.md)
+gives the rank bound using Corollary 2.3 of the same preprint.
+It also gives a second route to inheritance and a capitulation result.
+The proof of Theorem 1 here retains its independence from that input.
+
 ## Review scope
 
 Internal written argument. Independent review should check the
