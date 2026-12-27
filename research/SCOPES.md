@@ -57220,6 +57220,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-REMOVAL-TO-COLLINEAR-TRIPLE
+
+[Growing factorial windows after successive removal down to a collinear triple](factorial/image-rigidity/SFC_TRANSLATED_SUPPORTS_WITH_A_COLLINEAR_TRIPLE.md)
+
+**Exact scope:** For a fixed homogeneous list in any dimension admitting successive removal by rows down to a collinear triple, all positive integral translation rays outside a proper algebraic exception in reciprocal directions have good windows whenever log T >= D M^2, with D depending on the data. Uniform on compact positive sets avoiding the exception, including sublists with their actual length. The added columns may overlap the triple.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-CONSTRAINED-CUMULANT-TEST
+
+[A constrained cumulant test at a collinear triple](factorial/image-rigidity/SFC_TRANSLATED_SUPPORTS_WITH_A_COLLINEAR_TRIPLE.md)
+
+**Exact scope:** At any fixed homogeneous list with three collinear offsets and at least one further column, the two stationary tests in Section 1 imply a good full window for log T >= D M^2, uniformly on compact positive sets passing the tests. The tests persist near each passing weight. They need no row separation hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-ONE-POLE-QUANTITATIVE-INVERSE
+
+[A quantitative inverse estimate for a polynomial plus one pole](factorial/image-rigidity/SFC_TRANSLATED_SUPPORTS_WITH_A_COLLINEAR_TRIPLE.md)
+
+**Exact scope:** For D(z)=1-lambda z and A of the form in Lemma 1 with polynomial degree at most k plus W z^(k+1)/D, fixed k>=1, the scaled coefficients of D^(-1/2) exp(mA) at order m have maximum modulus at least exp(-D0 n^2) over k+2 consecutive orders starting at n. The maximum parameter modulus must be bounded above and separated from zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-STATIONARY-LINE-COEFFICIENT
+
+[Removing the stationary singularity at the affine dependence](factorial/image-rigidity/SFC_TRANSLATED_SUPPORTS_WITH_A_COLLINEAR_TRIPLE.md)
+
+**Exact scope:** For C=1, a polynomial adjustment of B in the other coefficients V gives (5) with the constrained stationary values as the lowest terms and a universal quadratic coefficient 1/2. Under the second test this gives the lower bound (6) near the affine dependence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-TRIANGULAR-GEOMETRIC-EXCLUSION
+
+[Triangular cumulants cannot reproduce a constant sequence at separated weights](factorial/image-rigidity/SFC_TRANSLATED_SUPPORTS_WITH_A_COLLINEAR_TRIPLE.md)
+
+**Exact scope:** For any lower triangular array of r signed integral offsets with nonzero diagonal, there exist positive row weights where any r stationary forms among orders 2 through r+3 have no common nonzero vector, and equality of all r+2 values forces the zero vector.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-TRANSLATION-GRID-WINDOWS
+
+[Simultaneous factorial windows on integer translation grids](factorial/image-rigidity/SFC_TRANSLATION_GRID_WINDOWS.md)
+
+**Exact scope:** If every prescribed window on each sublist has some complex height witness with no common projective zero of the stripped forms, the probability of any failure up to terminal M on independent N-element integer grids is at most D 2^s s^(s-1) M^(s+1)/N. Applies from start one to arbitrary triples, successively removable homogeneous lists down to one or a collinear triple, and lists with at most one pair and otherwise distinct degrees.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-DISTINCT-MINIMUM-ROWS
+
+[Distinct rows with successive strict minima give generic good windows](factorial/image-rigidity/SFC_TRANSLATION_GRID_WINDOWS.md)
+
+**Exact scope:** If each column down to the last can be removed at a strict minimum among remaining columns using a distinct row each time, every sublist of size h>=2 has a regular complex specialization for each n>=max(1,h-2), giving the grid bound there. Degrees are unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)
