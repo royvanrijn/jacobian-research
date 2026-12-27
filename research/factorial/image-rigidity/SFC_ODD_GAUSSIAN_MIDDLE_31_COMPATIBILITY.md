@@ -307,5 +307,6 @@ complete normalized inventory. The retained
 [receipt](sfc_odd_gaussian_middle_31_verification.json) records the actual run.
 The all-exponent conclusion follows from the written cutoff and block
 arguments. This is internal exact evidence, without independent mathematical
-review, external review or formal verification. The unrestricted odd-start
-Gaussian window remains open.
+review, external review or formal verification. The
+[logarithmic inverse argument](SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+proves the quadratic Gaussian window at every start.

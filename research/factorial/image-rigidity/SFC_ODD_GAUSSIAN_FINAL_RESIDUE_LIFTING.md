@@ -5,7 +5,9 @@ The quadratic Gaussian window is zero-free for every
 \(p>4k+2\). No quadratic-character or final-resultant exception
 remains in this dominant initial-prime family. In particular both
 \(q=5\cdot13^e\) and \(q=9\cdot89^e\) are covered at every
-positive exponent. The unrestricted odd-start problem remains open.
+positive exponent. The
+[logarithmic inverse argument](SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+covers every odd start by a different method.
 
 At nonresidue primes, one secondary layer separates the two final
 Hermite equations. When \(2\) is a quadratic residue, that layer
@@ -440,6 +442,4 @@ next-layer ratio of one at prime 89 is rejected. These finite
 controls support the written uniform digit proof; they do not
 replace it or constitute independent mathematical review.
 
-The unrestricted odd-start problem, starts without a dominant prime
-as in (1), and unrestricted trinomial resultant positivity remain
-separate open questions.
+Unrestricted trinomial resultant positivity remains open.

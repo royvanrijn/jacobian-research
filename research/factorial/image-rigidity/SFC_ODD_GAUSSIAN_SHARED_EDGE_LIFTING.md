@@ -242,10 +242,9 @@ The valuation method is classical; no historical priority claim is
 made. The final-slope resultant argument retains its separate Schur
 input as documented in the original note.
 
-The unrestricted odd-start problem remains open outside the stated
-dominant initial and middle prime-power families and verified finite
-domain. The character restriction on the initial shared edges is
-removed and is no longer a remaining obstruction.
+The [logarithmic inverse argument](SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+covers all starts, including those outside the prime-power families
+and verified finite domain.
 
 The final-slope family \(q=5\cdot13^e\) is excluded for every
 \(e\ge1\) by the [same-residue compatibility proof](SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md#5-the-requested-family-and-the-next-boundary).
@@ -258,5 +257,4 @@ at \(Z=64\). The [next layer](SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md#6-the-se
 has normalized odd/even ratio two, forcing Wronskian valuation
 \(46/89<1\) against a lower bound of one. This excludes every
 exponent in that family and removes the remaining dominant
-initial-prime final-residue exceptions. Unrestricted odd starts
-remain separate.
+initial-prime final-residue exceptions.

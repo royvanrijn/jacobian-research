@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21808 claim/source nodes, 17665 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 740; proved: 20825.
+The graph contains 21816 claim/source nodes, 17672 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 739; proved: 20834.
 
 The complete endpoint inventory contains 927 records. Curated topic obligation lists omit 139 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -34,13 +34,13 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Moments and vanishing | 141 | 40 | 17 | 84 | 22 | 68 |
 | Jacobian and Keller maps | 62 | 18 | 0 | 44 | 14 | 19 |
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
-| Factorial moments and rigidity | 204 | 83 | 2 | 119 | 34 | 32 |
+| Factorial moments and rigidity | 204 | 84 | 2 | 118 | 34 | 31 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 429 | 131 | 1 | 297 | 55 | 132 |
 | Combinatorics | 1 | 0 | 0 | 1 | 0 | 1 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 927 | 289 | 25 | 613 | 139 | 287 |
+| **Distinct endpoints** | 927 | 290 | 25 | 612 | 139 | 286 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -5066,7 +5066,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 85 open; 52 proved / discharged.
+**Computed obligation progress:** 2 falsified; 84 open; 53 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -5318,17 +5318,17 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 **Authored scope assessment:** Gaussian common zeros need not prevent a fixed-window corner theorem. For offsets (0,9k),(3k,6k),(4k,5k),(9k,0) at every fixed positive integer k, two genuine Gaussian zeros cannot lift: the integral forced difference is k+2k^3 and the fifth jet is nonzero. A nonreal next height correction excludes real gamma heights as well. Orders 1,2,3,5 are not consecutive, and no numerical or uniform-in-k cutoff is claimed.
 
-**Authored scope assessment:** The four-column nonlifting family has an explicit sufficient cutoff H(k). At k=1, both heights greater than 2^373029362779174993920000137 ensure nonvanishing among orders 1,2,3,5. This enormous theoretical bound follows from Basu–Roy and does not compute the exceptional set. Every already excluded odd-start trinomial Gaussian window also has an explicit support-dependent cutoff; all remaining odd starts stay open.
+**Authored scope assessment:** The four-column nonlifting family has an explicit sufficient cutoff H(k). At k=1, both heights greater than 2^373029362779174993920000137 ensure nonvanishing among orders 1,2,3,5. This enormous theoretical bound follows from Basu–Roy and does not compute the exceptional set. Every odd-start trinomial Gaussian window has an explicit support-dependent cutoff by the all-start quadratic Gaussian theorem.
 
-**Authored scope assessment:** Every dominant initial-prime start q=(2k+1)p^e with k>=0,e>=1 and p>4k+2 has a zero-free quadratic Gaussian window, without character or resultant exceptions. The second secondary layer excludes the positive-character cases, including every q=9*89^e. Fixed homogeneous trinomial supports inherit computable corner cutoffs at those starts. Unrestricted odd starts remain open.
+**Authored scope assessment:** Every dominant initial-prime start q=(2k+1)p^e with k>=0,e>=1 and p>4k+2 has a zero-free quadratic Gaussian window, without character or resultant exceptions. The second secondary layer excludes the positive-character cases, including every q=9*89^e. Fixed homogeneous trinomial supports inherit computable corner cutoffs at those starts.
 
 **Authored scope assessment:** The initial homogeneous trinomial window is also excluded at span 81 for a=1,2,40,80: the full remainder gcd is harmless and the reduced S is positive. The universal harmless-gcd assertion and finite-candidate exclusion at other supports remain open.
 
 **Authored scope assessment:** The finite-zeta determinant comparison identifies a missing common-factor transfer lemma. An exact fully shared profile at N=15,p=127 has zero moments 14,15 and a full-rank marked Hankel matrix. Coefficient multiplication preserves the original gcd corank. The global common-factor amplification remains open; ordinary univariate binomials remain closed.
 
-**Authored scope assessment:** The dominant initial-prime Gaussian closure propagates to finite independent-height decisions, separated clusters with a homogeneous tripled class at its assigned start, and the explicit corner formula with s=3,M=q+2. It includes every 9*89^e. Offsets and starts remain fixed when applying these cutoffs; unrestricted odd starts stay open.
+**Authored scope assessment:** The dominant initial-prime Gaussian closure propagates to finite independent-height decisions, separated clusters with a homogeneous tripled class at its assigned start, and the explicit corner formula with s=3,M=q+2. It includes every 9*89^e. Offsets and starts remain fixed when applying these cutoffs.
 
-**Authored scope assessment:** Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix. This leaves the unrestricted odd-start Gaussian gate open.
+**Authored scope assessment:** Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix.
 
 **Authored scope assessment:** Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters.
 
@@ -6377,6 +6377,12 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-MULTIVARIATE-UNPAIRED-ENVELOPE-MULTISCALE-MARKS](factorial/image-rigidity/MULTIVARIATE_UNPAIRED_ENVELOPE_MULTISCALE_MARKS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-OVERLAPPING-OPPOSED-WINDOWS-INDEPENDENT-COUNTS](factorial/image-rigidity/MULTIVARIATE_OVERLAPPING_OPPOSED_WINDOWS_INDEPENDENT_COUNTS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-HOMOGENEOUS-TERNARY-SHIFTED-GATE-REDUCTION](factorial/image-rigidity/SFC_HOMOGENEOUS_TERNARY_SHIFTED_GATES.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-LOGARITHMIC-INVERSE-RIGIDITY](factorial/image-rigidity/SFC_LOGARITHMIC_INVERSE_RIGIDITY.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-RATIONAL-EXPONENTIAL-WINDOWS](factorial/image-rigidity/SFC_LOGARITHMIC_INVERSE_RIGIDITY.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-QUADRATIC-GAUSSIAN-ALL-STARTS](factorial/image-rigidity/SFC_LOGARITHMIC_INVERSE_RIGIDITY.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-LEADING-CUMULANT-CRITERION](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-SUCCESSIVE-ROW-SEPARATION](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-BINARY-QUADRATIC-QUARTER-GRID-NONPOLYNOMIAL-ALL-CONSTANT-SIX-WINDOW](factorial/image-rigidity/BINARY_QUADRATIC_QUARTER_GRID_ALL_CONSTANT_NONPOLYNOMIAL_RESIDUE_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-DENSE-BINARY-QUADRATIC-QUARTER-GRID-STRONG-FACTORIAL](factorial/image-rigidity/BINARY_QUADRATIC_QUARTER_GRID_ALL_CONSTANT_NONPOLYNOMIAL_RESIDUE_WINDOWS.md) | proved | partial | none in declared routes |
@@ -6618,7 +6624,6 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-SFC-HOMOGENEOUS-TRINOMIAL-SHIFTED-AXIS-TERMINAL | mathematical | open | partial | For every higher start n>=3 and homogeneous bivariate trinomial axis profile, establish a nonzero rational decoupled resultant at n,n+1,n+2, or find an identically vanishing profile. Established cases include a unique maximum on the two-column side, a sufficiently separated unique maximum, and the specified residue and gap conditions at even starts. | GAP-SFC-HOMOGENEOUS-TRINOMIAL-SHIFTED-AXIS-TERMINAL (open) |
 | GAP-SFC-ISOLATED-SLOPE-TOWER-ADJACENT-GERMS | mathematical | open | partial | For each fixed bivariate phase with unique least slope, prove that at least one full expansion (7) is nonzero across every window of s consecutive integer centers, where s is the actual support size, or give a counterexample to that formal separation. This would prove eventual support-size windows for the specified prime-power approaches. General starts and tied minimum slopes remain separate. | GAP-SFC-ISOLATED-SLOPE-TOWER-ADJACENT-GERMS (open) |
 | GAP-SFC-MARKED-DELETED-FACE-WINDOWS | mathematical | open | partial | On three-term bivariate supports with a unique minimum in an exponent row, obtain nonvanishing marks in the unresolved ranges of the fractional and integer reductions. In particular cover odd starts with a varying unmarked row and even starts below the digit-width separation. Prove that actual baseline candidates never collide, uniformly in the starting order and exponent profile, or find a counterexample. The arbitrary-support determinant handles a face with variation in only the marked row, up to finitely many missed starts per face width profile. | GAP-SFC-MARKED-DELETED-FACE-WINDOWS (open) |
-| GAP-SFC-ODD-QUADRATIC-GAUSSIAN-WINDOW | mathematical | open | partial | For every odd start outside the established prefix and prime-local families, prove that the three order-dependent quadratic Gaussian moment forms have no nonzero common projective coefficient direction, or exhibit an actual common root. Such a root would be an obstruction to this translation proof, with a separate physical lifting problem. | GAP-SFC-ODD-QUADRATIC-GAUSSIAN-WINDOW (open) |
 | GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT | mathematical | open | partial | For characteristic-zero normalized polynomial pairs a,H with H' dividing gcd(a,a'), deg a>deg H>=2 and K(a,H)=K(z), prove ord_0(H-b(a))<=n+deg a-deg H for all n>=1 and deg b<=n. This is the primitive polynomial target for the all-start monomial-linear support-size window. | GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT (open) |
 | GAP-SIX-ACTUAL-COUPLED-RANK-CERTIFICATE | mathematical | open | partial | For every terminal n formerly required by GAP-ORDINARY-DEGREE-SEVEN-RESIDUAL-TESTS, show that the actual normalized matrix M_n(v) has at most one distinct rank-drop point on O_C7^times, retaining the coupled actual seed data. A uniform saturation and affine Laurent minor certificate meeting prop:affine-saturation-criterion is a sufficient option; the proved stage and finite window do not provide it. This is an optional sufficient method obligation, not a redefinition of the all-binomial goal. | GAP-SIX-ACTUAL-COUPLED-RANK-CERTIFICATE (open) |
 | GAP-SIX-ACTUAL-SPECTRAL-CRITICAL-EXCLUSION | mathematical | open | partial | For every terminal N formerly required by GAP-ORDINARY-DEGREE-SEVEN-RESIDUAL-TESTS, use the ACTUAL seed s_N and its seven coupled eigensections, together with the physical moment/critical constraints and coefficient lifts, to exclude any algebraic multiple root of T_(N,N,6) with u=-1/t=7v and v a unit. The 42 formal raising patterns do not give a finite actual-seed closure. The required target is actual critical-root exclusion; it does not require universal full rank of normalized residue matrices, which is false. This is an optional method obligation, not a new definition of the main SFC goal. | GAP-SIX-ACTUAL-SPECTRAL-CRITICAL-EXCLUSION (open) |
@@ -6650,6 +6655,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-FIXED-BAD-PRIME-SUPPORT | mathematical | proved / discharged | partial | Let B(xi) consist of rational primes p>=5 such that v(xi)>0 at every place over p. For each fixed finite set S of rational primes, one can compute a finite superset of indices k where an EIT VI remainder vanishes for some nonzero algebraic xi with B(xi) contained in S, uniformly in the degree and height of xi. | none in declared routes |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION | mathematical | proved / discharged | partial | Let p>=5 be prime and k=p+j with 0<=j<p. If the two coordinates at j are coprime over F_p[t], and 2j+7 is nonzero modulo p for p=1 mod 3 or j(j+7)+27 is nonzero modulo p for p=2 mod 3, then the rational recurrence coordinates at k have no common complex root. | none in declared routes |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198 | mathematical | proved / discharged | partial | The EIT VI recurrence coordinates over Q[t] are coprime at every 0<=k<=198, by full-degree reduction modulo 1000003 in the basis used in the note. This is the initial interval for the reported nearby-prime computation. | none in declared routes |
+| GAP-SFC-ODD-QUADRATIC-GAUSSIAN-WINDOW | mathematical | proved / discharged | partial | Exclude any common projective zero of the three order-dependent quadratic Gaussian moment forms at every odd positive start outside the prefix and prime-local families. | none in declared routes |
 | GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS | goal | open | partial | Every ordinary nonzero monomial-linear frame over a characteristic-zero field with nonnegative exponents and polynomial primitive H has a nonzero factorial moment in every window of length equal to its actual support. | GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT (open); FACTORIAL-GENERAL-SFC (open) |
 | GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | mathematical | open | partial | At prime 41, lift the anchored target through all remaining jumps of size at least thirteen. Uniform twelve-digit coverage holds at every boundary divisible by 41^12. A single compatible prefix carry and suffix residue suffice at each larger jump. | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open); GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open); GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS (open); GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES (open); GAP-FACT-ERDOS404-UNIFORM-DENSE-FIBRES (open); GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION (open) |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN | mathematical | proved / discharged | partial | For every rational prime p and each integer 0<=j<=10, the EIT VI recurrence coordinates over Q[t] are coprime at k=p+j. The reported route combines a resultant factorization for the eleven offsets, exact replacement-prime checks and the base interval through 198. | none in declared routes |
@@ -7222,7 +7228,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4191 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4199 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -9,7 +9,9 @@ At least one factorial moment of orders \(1,2,3,5\) is nonzero for
 the translated offsets \((0,9),(3,6),(4,5),(9,0)\) whenever both
 common integer heights exceed (1). This also holds for real gamma
 heights. The bound is deliberately enormous. It does not enumerate
-exceptional heights or settle the unrestricted odd-start Gaussian problem.
+exceptional heights. The
+[logarithmic inverse argument](SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+proves the quadratic Gaussian exclusion for every start.
 
 ## 1. Quantitative transfer and its hypothesis
 

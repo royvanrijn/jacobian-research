@@ -44003,7 +44003,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 85 open; 52 proved / discharged.
+**Computed obligation progress:** 2 falsified; 84 open; 53 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -44255,17 +44255,17 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Gaussian common zeros need not prevent a fixed-window corner theorem. For offsets (0,9k),(3k,6k),(4k,5k),(9k,0) at every fixed positive integer k, two genuine Gaussian zeros cannot lift: the integral forced difference is k+2k^3 and the fifth jet is nonzero. A nonreal next height correction excludes real gamma heights as well. Orders 1,2,3,5 are not consecutive, and no numerical or uniform-in-k cutoff is claimed.
 
-**Authored scope assessment:** The four-column nonlifting family has an explicit sufficient cutoff H(k). At k=1, both heights greater than 2^373029362779174993920000137 ensure nonvanishing among orders 1,2,3,5. This enormous theoretical bound follows from Basu–Roy and does not compute the exceptional set. Every already excluded odd-start trinomial Gaussian window also has an explicit support-dependent cutoff; all remaining odd starts stay open.
+**Authored scope assessment:** The four-column nonlifting family has an explicit sufficient cutoff H(k). At k=1, both heights greater than 2^373029362779174993920000137 ensure nonvanishing among orders 1,2,3,5. This enormous theoretical bound follows from Basu–Roy and does not compute the exceptional set. Every odd-start trinomial Gaussian window has an explicit support-dependent cutoff by the all-start quadratic Gaussian theorem.
 
-**Authored scope assessment:** Every dominant initial-prime start q=(2k+1)p^e with k>=0,e>=1 and p>4k+2 has a zero-free quadratic Gaussian window, without character or resultant exceptions. The second secondary layer excludes the positive-character cases, including every q=9*89^e. Fixed homogeneous trinomial supports inherit computable corner cutoffs at those starts. Unrestricted odd starts remain open.
+**Authored scope assessment:** Every dominant initial-prime start q=(2k+1)p^e with k>=0,e>=1 and p>4k+2 has a zero-free quadratic Gaussian window, without character or resultant exceptions. The second secondary layer excludes the positive-character cases, including every q=9*89^e. Fixed homogeneous trinomial supports inherit computable corner cutoffs at those starts.
 
 **Authored scope assessment:** The initial homogeneous trinomial window is also excluded at span 81 for a=1,2,40,80: the full remainder gcd is harmless and the reduced S is positive. The universal harmless-gcd assertion and finite-candidate exclusion at other supports remain open.
 
 **Authored scope assessment:** The finite-zeta determinant comparison identifies a missing common-factor transfer lemma. An exact fully shared profile at N=15,p=127 has zero moments 14,15 and a full-rank marked Hankel matrix. Coefficient multiplication preserves the original gcd corank. The global common-factor amplification remains open; ordinary univariate binomials remain closed.
 
-**Authored scope assessment:** The dominant initial-prime Gaussian closure propagates to finite independent-height decisions, separated clusters with a homogeneous tripled class at its assigned start, and the explicit corner formula with s=3,M=q+2. It includes every 9*89^e. Offsets and starts remain fixed when applying these cutoffs; unrestricted odd starts stay open.
+**Authored scope assessment:** The dominant initial-prime Gaussian closure propagates to finite independent-height decisions, separated clusters with a homogeneous tripled class at its assigned start, and the explicit corner formula with s=3,M=q+2. It includes every 9*89^e. Offsets and starts remain fixed when applying these cutoffs.
 
-**Authored scope assessment:** Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix. This leaves the unrestricted odd-start Gaussian gate open.
+**Authored scope assessment:** Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix.
 
 **Authored scope assessment:** Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters.
 
@@ -56941,13 +56941,97 @@ Tracked obligations from the catalogue:
 
 [Universal Gaussian tests for fixed shifted homogeneous ternary windows](factorial/image-rigidity/SFC_HOMOGENEOUS_TERNARY_SHIFTED_GATES.md)
 
-**Exact scope:** Along every positive integral common-height translation, repeated failure of a prescribed ternary homogeneous window implies a solution of the stated cubic inverse-exponential or quadratic Gaussian test according to the affine rank of the offsets. Exact algebra excludes both gates for orders 2, 3, 4. The arbitrary-start gate family stays open.
+**Exact scope:** Along every positive integral common-height translation, repeated failure of a prescribed ternary homogeneous window implies a solution of the stated cubic inverse-exponential or quadratic Gaussian test according to the affine rank of the offsets. Exact algebra excludes both gates for orders 2, 3, 4. The logarithmic inverse proof treats both tests at all starts.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
 **Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-LOGARITHMIC-INVERSE-RIGIDITY
+
+[Gaps in logarithms of inverse germs by rational approximation](factorial/image-rigidity/SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+
+**Exact scope:** For rational R,S regular at zero with R(0)=S(0)=0 and R prime at zero one, except (t,0), let f=R exp(-S). If R(1-S/N)^N sends infinity to zero or infinity and has at most d critical values outside zero and infinity for all large integers N, the positive coefficients of log(f inverse(z)/z) have no d consecutive zeros, d>=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-RATIONAL-EXPONENTIAL-WINDOWS
+
+[Consecutive exponential coefficients for rational phases](factorial/image-rigidity/SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+
+**Exact scope:** For nonzero rational P vanishing at zero the coefficients [z^m]exp(mP(z)) have a nonzero member in every positive window of length equal to the pole order at infinity plus the sum of one plus the pole order at each finite pole. For polynomials the degree length is sharp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-QUADRATIC-GAUSSIAN-ALL-STARTS
+
+[Quadratic Gaussian moments at every positive start](factorial/image-rigidity/SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+
+**Exact scope:** For Z_m centered normal of variance 1/m and any nonzero complex polynomial p of degree at most two, E p(Z_m)^m cannot vanish at three consecutive positive orders. Length three is necessary. Includes all odd starts without any arithmetic restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-LEADING-CUMULANT-CRITERION
+
+[Leading cumulants give growing windows at arbitrary support size](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md)
+
+**Exact scope:** On any compact positive weight set where (1) has no common projective zero through h=s for a fixed equal-degree list, the sharp factorial window holds at weights T/L_i when log T >= D M^s log(2M) for terminal M. Effective on rational semialgebraic compact sets. Apply to each sublist for its actual length.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-SUCCESSIVE-ROW-SEPARATION
+
+[Successive separation by rows gives regularity for generic directions](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md)
+
+**Exact scope:** If homogeneous offsets can be successively removed using a row constant on all remaining columns but different on the removed one, the leading cumulant test holds on all sublists outside a proper algebraic set of weights. The growing windows hold for a proportion tending to one of common integer translations in [T,2T]^r when M^s log(2M)=o(log T).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES
+
+[Growing factorial windows for every translated triple on a fixed ray](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md)
+
+**Exact scope:** For fixed offsets of any degrees through three terms and every positive integral common translation ray, log T >= D M^s log(2M) gives good factorial windows including subsets with their own lengths. Homogeneous triples allow the whole comparable box. Collinear homogeneous triples in arbitrary dimension have the absolute sufficient distance bound (3), giving finite decisions in both heights at every fixed bivariate homogeneous triple and prescribed start.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
 
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
@@ -57817,7 +57901,7 @@ Tracked obligations from the catalogue:
 
 [Quadratic Gaussian windows at all odd prime powers and dominant divisors](factorial/image-rigidity/SFC_ODD_GAUSSIAN_LOCAL_WINDOW_TESTS.md)
 
-**Exact scope:** Every odd start through 12001, every odd prime-power start, and the stated dominant initial and middle prime-power families have no simultaneous projective zero over characteristic zero. The full initial family q=(2k+1)p^e requires only k>=0,e>=1,p>4k+2, without character or resultant exceptions; every q=5*13^e and q=9*89^e is included. The finite coverage and intermediate-prime lifting controls retain their existing scopes. The unrestricted odd-start problem remains open. The exceptional middle family n=6*31^e is also covered for every e>=1; hence all n=6*p^e with p>12 are covered.
+**Exact scope:** Every odd start through 12001, every odd prime-power start, and the stated dominant initial and middle prime-power families have no simultaneous projective zero over characteristic zero. The full initial family q=(2k+1)p^e requires only k>=0,e>=1,p>4k+2, without character or resultant exceptions; every q=5*13^e and q=9*89^e is included. The finite coverage and intermediate-prime lifting controls retain their existing scopes. The exceptional middle family n=6*31^e is also covered for every e>=1; hence all n=6*p^e with p>12 are covered.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -60589,7 +60673,7 @@ Tracked obligations from the catalogue:
 | FACTORIAL-SFC-HOMOGENEOUS-AXIS-WINDOWS-2-3-Q-FIBER | claim | proved / partial | Every fixed homogeneous trinomial axis profile has a computable finite list of degrees at which factorial moments at orders 2,3,q can have a common zero, for any q at least four. This includes the consecutive window beginning at two. | [factorial/image-rigidity/SFC_HOMOGENEOUS_AXIS_WINDOWS_2_3_Q.md](factorial/image-rigidity/SFC_HOMOGENEOUS_AXIS_WINDOWS_2_3_Q.md): Section 3, rational resultant and exponential mixed-term comparison |
 | FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-DEGREE-SIEVE-ABSOLUTE | claim | proved / partial | The uniform interior exclusion admits effective nested angular, exponent and width cutoffs. Combining it with the finite test for every bounded axis profile gives a computable absolute degree bound for all failed initial homogeneous bivariate trinomial windows. The bound has not been evaluated. | [factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md): Section 3, uniform model margins and the nested cutoff construction |
 | SFC-FACTORIAL-POLYNOMIAL-AUTOMORPHISM-RIGIDITY | claim | proved / partial | For every d>=1, the C-algebra automorphisms phi of C[x1,...,xd] satisfying L(phi(f))=L(f) for EVERY polynomial f are exactly coordinate permutations. The invariant-derivation rank-drop locus forces permutation of coordinate hyperplanes; first moments remove scalings; d1 follows by adjoining a fixed variable. This does not follow from moments on C[F] alone and does not resolve FC/SFC. | [factorial/image-rigidity/UNRESTRICTED_SFC_MECHANISMS.tex](factorial/image-rigidity/UNRESTRICTED_SFC_MECHANISMS.tex): prop:automorphisms and its complete proof |
-| FACTORIAL-SFC-ODD-GAUSSIAN-SIX-THIRTY-ONE-POWERS | claim | proved / partial | For every integer e>=1, G_(6*31^e-1), G_(6*31^e), G_(6*31^e+1) have no common nonzero projective coefficient direction over any characteristic-zero field. Exponents one and two use the established finite prefix, and every e>=3 uses the uniform normalized valuation-one residue20. Combined with the dominant-middle theorem this covers n=6*p^e for every prime p>12 and e>=1. The unrestricted odd-start Gaussian problem remains open. | [factorial/image-rigidity/SFC_ODD_GAUSSIAN_MIDDLE_31_COMPATIBILITY.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_MIDDLE_31_COMPATIBILITY.md): Theorem Middle31 and Sections 1-5 |
+| FACTORIAL-SFC-ODD-GAUSSIAN-SIX-THIRTY-ONE-POWERS | claim | proved / partial | For every integer e>=1, G_(6*31^e-1), G_(6*31^e), G_(6*31^e+1) have no common nonzero projective coefficient direction over any characteristic-zero field. Exponents one and two use the established finite prefix, and every e>=3 uses the uniform normalized valuation-one residue20. Combined with the dominant-middle theorem this covers n=6*p^e for every prime p>12 and e>=1. | [factorial/image-rigidity/SFC_ODD_GAUSSIAN_MIDDLE_31_COMPATIBILITY.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_MIDDLE_31_COMPATIBILITY.md): Theorem Middle31 and Sections 1-5 |
 | FACTORIAL-SFC-ODD-GAUSSIAN-POSITIVE-CHARACTER-SECOND-LAYER | claim | proved / partial | For k>=1,e>=2,p>4k+2 and (2/p)=1, on the final shared slope the exact identity B_prime*P_k(Z)-A_prime*P_k(2Z)=W absorbs the first secondary compatibility into (1+epsilon)W. The next coefficient is -2*z*A_prime(z)*B_prime(z), a unit at every common residue. Thus v(W)=(p+3)/(2p)<1, contradicting v(W)>=1 from the squared common residue factor. This excludes all such final common Gaussian lifts, including every q=9*89^e,e>=2, with no resultant exception. | [factorial/image-rigidity/SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md): Section 6, The first compatibility is exactly the Wronskian; (14)-(15); [factorial/image-rigidity/verify_sfc_odd_gaussian_final_layer.py](factorial/image-rigidity/verify_sfc_odd_gaussian_final_layer.py): exact_differential_identities and check_second_layer; [factorial/image-rigidity/sfc_odd_gaussian_final_layer_verification.json](factorial/image-rigidity/sfc_odd_gaussian_final_layer_verification.json): Exact first compatibility and prime-89 coefficient 15; seven second-layer controls |
 | FACT-ALL-EXPONENTS-AND-LARGE-EXPONENT-CUTOFF-THM-LARGE | claim | proved / partial | In the exact notation/hypotheses of factorial/image-rigidity/ALL_EXPONENTS_AND_LARGE_EXPONENT_CUTOFF.tex: For every pair of positive integers $n,m$, \[ \boxed{2^m\ge4n^2\quad\Longrightarrow\quad F_{n,m}\text{ is squarefree}.} \] The conclusion holds over $\C$, and hence over $\Q$. | [factorial/image-rigidity/ALL_EXPONENTS_AND_LARGE_EXPONENT_CUTOFF.tex](factorial/image-rigidity/ALL_EXPONENTS_AND_LARGE_EXPONENT_CUTOFF.tex): thm:large;line64 |
 | FACTORIAL-ORDINARY-CONSTANT-SUPPORT-SQUAREFREE-ALL-TERMINALS | claim | proved / complete | Q_(N,1,d) is squarefree for all integers N>=2 and d>=1. For every such pair this is equivalent to the ordinary constant-plus-power consecutive test. | [factorial/image-rigidity/ORDINARY_BINOMIAL_INTERMEDIATE_SHAPE_MULTIPLICITY.md](factorial/image-rigidity/ORDINARY_BINOMIAL_INTERMEDIATE_SHAPE_MULTIPLICITY.md): Uniform multiplicity bound, a=0 |
@@ -61044,7 +61128,7 @@ Tracked obligations from the catalogue:
 | FACTORIAL-SFC-DEEPEST-RATIONAL-ORDER-WINDOWS-WEIGHTED | claim | proved / partial | The moving-center expansion and minor obstruction remain valid with threshold (1-epsilon) times the least effective slope cost per pole multiplicity, computed by (12) from support and coefficient valuations. The quantitative upper bound (13) on some minor would contradict the necessary divisibility at every sufficiently large eligible depth. | [factorial/image-rigidity/SFC_DEEPEST_RATIONAL_ORDER_WINDOWS.md](factorial/image-rigidity/SFC_DEEPEST_RATIONAL_ORDER_WINDOWS.md): Section 7, weighted tail estimate and minor target (13) |
 | FACTORIAL-SFC-DYADIC-SHALLOW-WINDOWS-RAMIFICATION | claim | proved / partial | For t+x^(2^b)y^(2^c) the shallow test and the deep theorem together force any common root to have normalized dyadic valuation in [31/16,2) at every place above 2. It follows that its degree and every dyadic ramification index are at least sixteen, uniformly in b,c and the starting order. | [factorial/image-rigidity/SFC_DYADIC_SHALLOW_WINDOWS.md](factorial/image-rigidity/SFC_DYADIC_SHALLOW_WINDOWS.md): Introduction, inequality (1) and the algebraic consequence |
 | FACTORIAL-SFC-MIXED-ANCHOR-CONSTANT-SHIFT-BINARY-WINDOWS | claim | proved / partial | For every bivariate polynomial F=c(xy+P) with v([x^i y^j]P)>=2/(p-1), all consecutive pairs contain a nonzero moment and the exact quantitative bound (2) holds. The assumption covers all exponents and the threshold boundary over fields admitting the localized valuation. | [factorial/image-rigidity/SFC_MIXED_ANCHOR_CONSTANT_SHIFT.md](factorial/image-rigidity/SFC_MIXED_ANCHOR_CONSTANT_SHIFT.md): Section 4, critical point, scalar value and prepared factorization, followed by Sections 1–3 |
-| FACTORIAL-SFC-ODD-GAUSSIAN-LOCAL-WINDOW-TESTS-PRIME-POWER-START | claim | proved / partial | The quadratic Gaussian gate closes at every q=(2k+1)p^e with k>=0,e>=1 and odd prime p>4k+2, over every characteristic-zero field. No character or final-resultant condition is imposed. This includes all odd prime powers, every q=5*13^e and every q=9*89^e. The unrestricted odd-start problem remains separate. | [factorial/image-rigidity/SFC_ODD_GAUSSIAN_LOCAL_WINDOW_TESTS.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_LOCAL_WINDOW_TESTS.md): Section 7, dominant initial prime powers and compressed residual coefficients; [factorial/image-rigidity/SFC_ODD_GAUSSIAN_SHARED_EDGE_LIFTING.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_SHARED_EDGE_LIFTING.md): Section 1, Prime-power window theorem; Sections 2–4 close the residue shared edges; [factorial/image-rigidity/SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md): Sections 1-6, final-residue theorem and second-layer removal of every positive-character exception |
+| FACTORIAL-SFC-ODD-GAUSSIAN-LOCAL-WINDOW-TESTS-PRIME-POWER-START | claim | proved / partial | The quadratic Gaussian gate closes at every q=(2k+1)p^e with k>=0,e>=1 and odd prime p>4k+2, over every characteristic-zero field. No character or final-resultant condition is imposed. This includes all odd prime powers, every q=5*13^e and every q=9*89^e. | [factorial/image-rigidity/SFC_ODD_GAUSSIAN_LOCAL_WINDOW_TESTS.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_LOCAL_WINDOW_TESTS.md): Section 7, dominant initial prime powers and compressed residual coefficients; [factorial/image-rigidity/SFC_ODD_GAUSSIAN_SHARED_EDGE_LIFTING.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_SHARED_EDGE_LIFTING.md): Section 1, Prime-power window theorem; Sections 2–4 close the residue shared edges; [factorial/image-rigidity/SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md](factorial/image-rigidity/SFC_ODD_GAUSSIAN_FINAL_RESIDUE_LIFTING.md): Sections 1-6, final-residue theorem and second-layer removal of every positive-character exception |
 | FACT-PHYSICAL-PRIME-RAISING-CALCULUS-COR-CONTINUOUS | claim | proved / partial | With the definitions of factorial/image-rigidity/PHYSICAL_PRIME_RAISING_CALCULUS.tex: [Continuous calculus and the residue tree] The polynomial calculus extends uniquely to a contractive unital algebra homomorphism \[ C(\mathbb Z_p,\mathbb Q_p)\longrightarrow \mathcal B(\mathbb Q_p\langle v\rangle^q),\qquad f\mapsto f(L). \] The characteristic functions of residue classes give bounded orthogonal projectors$P_{a,r}$, summing to one and satisfying $P_{a,r}=\sum_{b\bmod p^{r+1},\,b\equiv a\bmod p^r}P_{b,r+1}$. | [factorial/image-rigidity/PHYSICAL_PRIME_RAISING_CALCULUS.tex](factorial/image-rigidity/PHYSICAL_PRIME_RAISING_CALCULUS.tex): cor:continuous |
 | FACT-PHYSICAL-PRIME-RAISING-CALCULUS-COR-EXTRA-CONTENT | claim | proved / partial | With the definitions of factorial/image-rigidity/PHYSICAL_PRIME_RAISING_CALCULUS.tex: [Additional divisibility] For $m\ge0$ and every integer-valued $Q\in\mathbb Q_p[X]$ on $\mathbb Z_p$, \[ V_{N,a}((X^p-X)^m Q;v)\in p^{e_a+m}\mathbb Z_p[v]. \] | [factorial/image-rigidity/PHYSICAL_PRIME_RAISING_CALCULUS.tex](factorial/image-rigidity/PHYSICAL_PRIME_RAISING_CALCULUS.tex): cor:extra-content |
 | FACT-BINOMIAL-RESIDUAL-ARITHMETIC-COR-QUINTIC-N64-TWO-PRIME | claim | proved / partial | With the exact definitions and parameter domains in factorial/image-rigidity/BINOMIAL_RESIDUAL_LIFTING.tex: [A complete two-prime certificate at $n=64$] The pair $P_{64},P_{65}$ is coprime, although neither order has an eligible no-carry prime-power part. | [factorial/image-rigidity/BINOMIAL_RESIDUAL_LIFTING.tex](factorial/image-rigidity/BINOMIAL_RESIDUAL_LIFTING.tex): cor:quintic-n64-two-prime |
@@ -61293,7 +61377,7 @@ Tracked obligations from the catalogue:
 | FACT-ERDOS404-SUFFIX-POOL-MASS | claim | proved / complete | Assuming all-divisible earlier covers through R-1 on the 257 sliding schedule, a pool of order sqrt(W) outside the inherited cover permits a fixed law with matched absolute tail bounds (4) simultaneously at every tested suffix scale at every prescribed target. | [factorial/ERDOS_404_MATCHED_FREQUENCY_PATHS.md](factorial/ERDOS_404_MATCHED_FREQUENCY_PATHS.md): Proposition (A spare pool and suffix estimates without inherited deletions). |
 | FACT-ERDOS404-SWITCHING-TEMPLATE-CHARGES | claim | proved / complete | At 257 the scalar sliding cost bound with exponent 0.63 holds simultaneously over all aligned subintervals for words changing templates between chunks of a^2 layers. The frozen short tests use the exact factorial multiplier and at most one template change. | [factorial/ERDOS_404_RECIPROCAL_DEFICIT.md](factorial/ERDOS_404_RECIPROCAL_DEFICIT.md): Lemma (Common digit charges for changing templates). |
 | FACT-MULTIVARIATE-LARGER-SADDLE-STOKES-ISOLATION | claim | proved / partial | The exact compact contour can be flowed into a saddle rectangle plus a strict sublevel whenever the two heights differ. The resulting integer coefficient of that saddle is locally constant, including across connecting downward paths, and nonzero on both complementary regions of the supercritical graph. | [factorial/image-rigidity/MULTIVARIATE_SHARED_SUPERCRITICAL_EVENTUAL_COPRIMALITY.md](factorial/image-rigidity/MULTIVARIATE_SHARED_SUPERCRITICAL_EVENTUAL_COPRIMALITY.md): Isolation of the larger saddle through transitions |
-| FACTORIAL-SFC-INDEPENDENT-COMMON-HEIGHT-DECISION-HOMOGENEOUS | claim | proved / partial | For a fixed homogeneous bivariate trinomial offset support, both independent common heights sufficiently large exclude a common zero at the three consecutive orders starting at every even start and every odd start through 12001 and every other odd start covered by the registered prime-local Gaussian theorems, including every q=(2k+1)p^e with k>=0,e>=1 and odd prime p>4k+2, without character or resultant restrictions. The cutoff depends on the fixed offsets and start. The same implication holds at any other specified start once its Gaussian gate is proved zero-free; unrestricted odd starts remain open. | [factorial/image-rigidity/SFC_INDEPENDENT_COMMON_HEIGHT_DECISION.md](factorial/image-rigidity/SFC_INDEPENDENT_COMMON_HEIGHT_DECISION.md): Section 3, uniform Gaussian reduction |
+| FACTORIAL-SFC-INDEPENDENT-COMMON-HEIGHT-DECISION-HOMOGENEOUS | claim | proved / partial | For a fixed homogeneous bivariate trinomial offset support, both independent common heights sufficiently large exclude a common zero at the three consecutive orders starting at every even start and every odd start through 12001 and every other odd start covered by the registered prime-local Gaussian theorems, including every q=(2k+1)p^e with k>=0,e>=1 and odd prime p>4k+2, without character or resultant restrictions. The cutoff depends on the fixed offsets and start. The same implication holds at any other specified start once its Gaussian gate is proved zero-free. | [factorial/image-rigidity/SFC_INDEPENDENT_COMMON_HEIGHT_DECISION.md](factorial/image-rigidity/SFC_INDEPENDENT_COMMON_HEIGHT_DECISION.md): Section 3, uniform Gaussian reduction |
 | FACT-PHYSICAL-PRIME-ACTUAL-SEED-RECURSION-THM-MATRIX | claim | proved / partial | With the definitions of factorial/image-rigidity/PHYSICAL_PRIME_ACTUAL_SEED_RECURSION.tex: [A finite recursion at every precision] Put $w=T/(1+T)$ and denote by $M(w)$ the vector whose component $a$ is $a!\mathcal C_{q,a}(\exp(zw);pv)$. The formal transform satisfies \[ \int_{\mathbb Z_p}(1+T)^x\,d\mu(x)=M(T/(1+T)). \] Let $E_p(X)$ be the integral Artin--Hasse series from \texttt{lem:artin-hasse-closure} of the \href{ARITHMETIC_FRONTIER_TERMINAL_ORDERS.tex}{arithmetic note}. Set \[ E_i=\frac{p^i-1}{q},\qquad \chi(w)=-\sum_{i\ge1}p^{E_i-i}v^{E_i}w^{p^i},\qquad P(w)=E_p(wJ_*). \] Then, over $\mathbb Z_p[v][[w]]$, \[ M(w)=P(w)M(\chi(w)),\qquad M(0)=e_0 . \] Modulo $p^K$, $P$ has degree at most $qK-1$ and $\chi$ is a polynomial. To compute $M$ through degree $m$ modulo $p^K$ one may use $\prod_{i=0}^{r-1}P(\chi^{\circ i}(w))e_0$, in that order, for any $r$ with $p^r>m$. | [factorial/image-rigidity/PHYSICAL_PRIME_ACTUAL_SEED_RECURSION.tex](factorial/image-rigidity/PHYSICAL_PRIME_ACTUAL_SEED_RECURSION.tex): thm:matrix |
 | BPT-UNRESTRICTED-FOURTH-START | claim | proved / partial | For every characteristic-zero field and Bde!=0, the moments at4,5,6 cannot all vanish: native T6 reduction and both quartic and quadratic factor exclusions exhaust all possible c. | see incoming proof routes |
 | BPC-COUNTEREXAMPLE-NECESSARY-LATE-START-AND-NONREAL-CONJUGATES | claim | proved / partial | Conditional necessity only: if Bde!=0 over a char0field and a length3 factorial zero block of f=BXY+dX+eY starts at q>=1, then q>=4 (middle index n=q+1>=5), and r=B2/(de) is algebraic over Q with NO real conjugates and even minimal-polynomial degree. This follows contrapositively from both new principals. It does not assert existence of a counterexample, full purecross closure, an equivalence or any converse. | see incoming proof routes |
@@ -61986,7 +62070,7 @@ Tracked obligations from the catalogue:
 - **GAP-SFC-DEEPEST-ORDER-JET-MINORS** (mathematical; open): For bivariate phases with a strictly isolated effective slope, exclude actual support-size zero windows at high-depth starts through shifted local expansions or an equivalent quantitative separation. The literal monomial-cost upper bound on leading-column minors is falsified. A valid threshold must account for cancellation or allow later jet columns when the initial columns have high valuation. Bounded-depth starts and phases with tied slopes still require separate arguments.
 - **GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS** (mathematical; open): At prime 41, lift the anchored target through all remaining jumps of size at least thirteen. Uniform twelve-digit coverage holds at every boundary divisible by 41^12. A single compatible prefix carry and suffix residue suffice at each larger jump.
 - **GAP-SFC-MARKED-DELETED-FACE-WINDOWS** (mathematical; open): On three-term bivariate supports with a unique minimum in an exponent row, obtain nonvanishing marks in the unresolved ranges of the fractional and integer reductions. In particular cover odd starts with a varying unmarked row and even starts below the digit-width separation. Prove that actual baseline candidates never collide, uniformly in the starting order and exponent profile, or find a counterexample. The arbitrary-support determinant handles a face with variation in only the marked row, up to finitely many missed starts per face width profile.
-- **GAP-SFC-ODD-QUADRATIC-GAUSSIAN-WINDOW** (mathematical; open): For every odd start outside the established prefix and prime-local families, prove that the three order-dependent quadratic Gaussian moment forms have no nonzero common projective coefficient direction, or exhibit an actual common root. Such a root would be an obstruction to this translation proof, with a separate physical lifting problem.
+- **GAP-SFC-ODD-QUADRATIC-GAUSSIAN-WINDOW** (mathematical; proved / discharged): Exclude any common projective zero of the three order-dependent quadratic Gaussian moment forms at every odd positive start outside the prefix and prime-local families.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-SHIFTED-AXIS-TERMINAL** (mathematical; open): For every higher start n>=3 and homogeneous bivariate trinomial axis profile, establish a nonzero rational decoupled resultant at n,n+1,n+2, or find an identically vanishing profile. Established cases include a unique maximum on the two-column side, a sufficiently separated unique maximum, and the specified residue and gap conditions at even starts.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS** (mathematical; open): Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 on the exact finite residual of homogeneous bivariate trinomials with smaller exponent below 2 times 10^30 in every column and shifted angular diameter less than 44. The proposed full residual is executable and unrun.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN** (mathematical; open): Prove R(L,H;a,d)<0 in the chart eliminating column 2 for every real L,H>=0 and integer d>=2, 0<a<d. The all-height test covers d<=80 and the leading height part gives a fixed-support interior sign threshold. Coefficientwise nonpositivity is a sufficient route.

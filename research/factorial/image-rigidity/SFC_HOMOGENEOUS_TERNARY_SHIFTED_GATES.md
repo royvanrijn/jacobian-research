@@ -24,8 +24,11 @@ Both are ordinary finite polynomial tests with rational
 coefficients. In the first test homogeneity permits \(C=1\).
 The thresholds refer to the prescribed fixed window. In either
 case, failure on an unbounded sequence of translations forces
-a solution of the respective test. These implications leave
-open the uniform family of tests as the start varies. For collinear
+a solution of the respective test. The
+[logarithmic inverse argument](SFC_LOGARITHMIC_INVERSE_RIGIDITY.md)
+excludes both systems at every positive start. The
+[growing window bound](SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md)
+also controls multiple starts at once. For collinear
 offsets, the [dyadic Gaussian comparison](SFC_COLLINEAR_TERNARY_EVEN_START_AND_DYADIC_REDUCTION.md)
 excludes every even start and reduces odd starts to one valuation
 pair.
