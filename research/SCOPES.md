@@ -42351,6 +42351,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The order and family theorems use separate written arguments.
 
+### JAC-PLANE-GGV-DYADIC-RESTRICTIONS
+
+[Dyadic denominators, degree loss and root multiplicities in the gcd-16 equation](jacobian/monodromy-theory/GGV_DYADIC.md)
+
+**Exact scope:** For (5) over the dyadic algebraic closure, d >= 2, degrees 2d,d and nr nonzero, normalize n=r=1. The squared unit Gauss norm of u exceeds 2, and exceeds 4 for a=0. At (11) the reduction loses degree for d congruent to 2 modulo 4. For a=0 full degree there requires j congruent to 7 modulo 12. Under (12) nonzero roots have multiplicity at least three, with every even multiplicity divisible by four. No exclusion of all remaining indices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal checks in Python 3.12.3 and SymPy 1.14.0 cover the algebra, the low jet and a mixed initial form. The norm, degree and root arguments use the written proof.
+
 ### JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION
 
 [Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md)

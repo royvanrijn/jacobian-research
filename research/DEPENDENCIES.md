@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22508 claim/source nodes, 18116 implication rules and 152 documented equivalence components. conditional: 207; falsified: 50; open: 788; proved: 21463.
+The graph contains 22510 claim/source nodes, 18117 implication rules and 152 documented equivalence components. conditional: 207; falsified: 50; open: 788; proved: 21465.
 
 The complete endpoint inventory contains 992 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3894,6 +3894,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-FORMAL-TIME-CRITERION](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-FORMAL-TIME-GROWTH](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-FORMAL-TIME-CONTROLS](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-GGV-DYADIC-RESTRICTIONS](jacobian/monodromy-theory/GGV_DYADIC.md) | proved | partial | none in declared routes |
 | [JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
@@ -4436,7 +4437,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1624 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1626 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

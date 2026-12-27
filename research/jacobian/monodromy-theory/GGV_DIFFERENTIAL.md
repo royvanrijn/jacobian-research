@@ -374,5 +374,9 @@ Can (5) have polynomial solutions with \(nr\ne0\) at \(d=j+1\)
 for \(j\ge8,\ 3\nmid j\)? If \(d\equiv0\bmod3\), the derivative
 of the leading term can vanish on reduction. If \(d\equiv2\bmod3\),
 the degree \(2e+1\) term used in (10) would no longer survive the
-projection for \(e\equiv2\bmod3\). A further obstruction must handle
-these cases. There is no conclusion here that \(B>20\).
+projection for \(e\equiv2\bmod3\). The [dyadic argument](GGV_DYADIC.md) forces
+denominators after normalizing both parameters to one. It classifies
+the first reductions, forces a degree drop for \(d\equiv2\bmod4\)
+and restricts the multiplicities at larger radii. Controlling the
+intervening changes of degree remains open. There is no conclusion
+here that \(B>20\).

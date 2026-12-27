@@ -62724,6 +62724,25 @@
           "verification_note": "Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The order and family theorems use separate written arguments."
         },
         {
+          "id": "JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
+          "title": "Dyadic denominators, degree loss and root multiplicities in the gcd-16 equation",
+          "scope": "For (5) over the dyadic algebraic closure, d >= 2, degrees 2d,d and nr nonzero, normalize n=r=1. The squared unit Gauss norm of u exceeds 2, and exceeds 4 for a=0. At (11) the reduction loses degree for d congruent to 2 modulo 4. For a=0 full degree there requires j congruent to 7 modulo 12. Under (12) nonzero roots have multiplicity at least three, with every even multiplicity divisible by four. No exclusion of all remaining indices.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "checker": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
+          "artifact_hash": "sha256:a37407b2aada3fecc5c58f2adc5319f3c6f6933806c088c4c36e77f7380ff3c0",
+          "evidence": [
+            "jacobian/monodromy-theory/verify_ggv_dyadic.py"
+          ],
+          "proof_type": "Written dyadic argument with symbolic algebra checks",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal checks in Python 3.12.3 and SymPy 1.14.0 cover the algebra, the low jet and a mixed initial form. The norm, degree and root arguments use the written proof."
+        },
+        {
           "id": "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
           "title": "Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three",
           "scope": "In characteristic zero the polynomial normal form of Guccione, Guccione and Valqui, Theorem 8.12 with nonzero constant Jacobian coefficient is impossible for every positive j divisible by three and for 1 <= j <= 7. Both boundary equalities are required. No Orevkov assumptions. The minimum degree gcd 16 remains open.",
@@ -520308,7 +520327,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
             "locator": "Splitting the fibre differential and Exactness and variation of the parameter"
           }
         ]
@@ -520325,7 +520344,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
             "locator": "A uniform obstruction at 3, equations (8) through (10)"
           }
         ]
@@ -520342,7 +520361,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
             "locator": "Finite calculation, including transfer argument and table"
           },
           {
@@ -520365,7 +520384,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
             "locator": "Restricted exclusion, equations (4) and (5) and the uniform lemma"
           }
         ]
@@ -520382,8 +520401,35 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
             "locator": "Restricted exclusion, equations (4) and (5) and the finite lemma"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GGV-DYADIC-FORMS",
+        "title": "Parity splitting and successive dyadic reductions of equation (5)",
+        "scope": "For (5) over the dyadic algebraic closure, d >= 2, degrees 2d,d and nr nonzero, normalize n=r=1. The squared unit Gauss norm of u exceeds 2, and exceeds 4 for a=0. At (11) the reduction loses degree for d congruent to 2 modulo 4. For a=0 full degree there requires j congruent to 7 modulo 12. Under (12) nonzero roots have multiplicity at least three, with every even multiplicity divisible by four. No exclusion of all remaining indices.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
+            "sha256": "62c6afe98ec3d900819a808773050233388bd4d630af791a898ca941567fd104",
+            "locator": "Theorem (dyadic restrictions), equations (11)–(20)"
+          },
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
+            "locator": "Equation (5) and boundary conditions"
+          },
+          {
+            "path": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
+            "sha256": "a37407b2aada3fecc5c58f2adc5319f3c6f6933806c088c4c36e77f7380ff3c0",
+            "locator": "residual and identities"
           }
         ]
       },
@@ -520399,14 +520445,19 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
             "locator": "Open question (remaining indices)"
+          },
+          {
+            "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
+            "sha256": "62c6afe98ec3d900819a808773050233388bd4d630af791a898ca941567fd104",
+            "locator": "What remains"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Control the possible loss of the derivative at d divisible by three and the missing projected highest term in (10) at d congruent to two."
+        "next_action": "Control the reappearance of coefficients above the reduced degree between dyadic radii (11) and (12), including the extra terms in (18) and the repeated mixed roots permitted by (19)–(20)."
       },
       {
         "id": "SRC-HECKE-WATKINS-LOCAL-DEFECT",
@@ -809095,7 +809146,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
           "locator": "(4), (5) and the lemma for indices divisible by three"
         },
         "dependency_coverage": "partial"
@@ -809110,8 +809161,22 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
           "locator": "(4), (5) and the lemma for indices one through seven"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
+        "premises": [
+          "SRC-GGV-DYADIC-FORMS"
+        ],
+        "conclusion": "JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "sha256": "62c6afe98ec3d900819a808773050233388bd4d630af791a898ca941567fd104",
+          "locator": "Theorem (dyadic restrictions) and proofs of its three assertions"
         },
         "dependency_coverage": "partial"
       },
@@ -809125,7 +809190,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
           "locator": "Theorem (restricted exclusion) and conclusion after the finite lemma"
         },
         "dependency_coverage": "partial"
@@ -1301003,8 +1301068,49 @@
           "statements": []
         },
         {
+          "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "sha256": "62c6afe98ec3d900819a808773050233388bd4d630af791a898ca941567fd104",
+          "role": "proof",
+          "claims": [
+            "SRC-GGV-DYADIC-FORMS",
+            "JAC-PLANE-GGV-DYADIC-RESTRICTIONS"
+          ],
+          "dependencies": [
+            "SRC-GGV-FIBRE-EXACTNESS"
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-GGV-REMAINING-INDICES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (dyadic restrictions).",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (dyadic restrictions).",
+              "nodes": [
+                "JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
+                "SRC-GGV-DYADIC-FORMS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Necessary dyadic norm bounds, first reductions, degree loss and outer root multiplicities for (5)."
+        },
+        {
+          "path": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
+          "sha256": "a37407b2aada3fecc5c58f2adc5319f3c6f6933806c088c4c36e77f7380ff3c0",
+          "role": "evidence",
+          "claims": [
+            "SRC-GGV-DYADIC-FORMS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Symbolic algebra checks for the dyadic restrictions and the mixed initial form."
+        },
+        {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "sha256": "d83a74e6e4d184a0b8bcd7f8d53741fe7bdeaa16409c35b6a855db93cf481f12",
           "role": "proof",
           "claims": [
             "SRC-GGV-FIBRE-EXACTNESS",

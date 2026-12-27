@@ -584,6 +584,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Uniform degree detects algebraization of a formal time primitive | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 | Sharp linear growth of formal primitive degrees despite vanishing derivative periods | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 | Direct tests of both degree growth extremes and a terminating coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
+| Dyadic denominators, degree loss and root multiplicities in the gcd-16 equation | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 | Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 
 **Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
