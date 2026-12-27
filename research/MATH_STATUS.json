@@ -166332,7 +166332,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
               "locator": "Theorem (Selmer divisibility from the minimal comparison)."
             }
           ]
@@ -166356,7 +166356,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
               "locator": "Lemma (Changing the parameter cut)."
             }
           ]
@@ -166380,7 +166380,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
               "locator": "Proposition (Minimal comparison outside the split imaginary case)."
             }
           ]
@@ -166404,7 +166404,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
               "locator": "Lemma (Tangent directions surviving newness)."
             }
           ]
@@ -166428,7 +166428,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
               "locator": "Proposition (Class directions modulo unit corrections)."
             }
           ]
@@ -166452,8 +166452,80 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
               "locator": "Proposition (Finiteness at split imaginary discriminant)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3",
+          "title": "The Watkins Selmer bound at odd squarefree conductor with S3 image",
+          "scope": "Let E/Q have odd squarefree conductor N′ and image S3 on E[2]. Then v2(m_E)≥dim Sel_2(E)+ω(N′)−1 for the optimal modular degree, with no restriction on the cubic discriminant or class number. At ramified two the full and simultaneous new defects are twice the sum of scalar depths at completely split added odd primes. The proof uses the October 2026 Fontaine–Mazur preprint.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "proof_type": "written",
+          "verification_note": "Internal written argument joining the two unramified and two ramified dyadic cases. Depends on preprint results for ramified two and general split imaginary discriminant. Neither the preprint nor this argument has an independent verification recorded here.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+              "locator": "Theorem (Selmer divisibility for odd squarefree conductor)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+          "title": "The supersingular crystalline tangent projects onto the local Kummer line",
+          "scope": "At good supersingular reduction over Q_2 the fixed-determinant crystalline tangent maps onto the Kummer image in H¹(Q_2,E[2]) under projection from trace-zero matrices modulo scalars.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "proof_type": "written",
+          "verification_note": "Written local calculation comparing the cyclic order-four subgroups of two explicit lifts with the formal parameter 2. Uses the KW irreducible weight-two ring.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+              "locator": "Lemma (The supersingular crystalline tangent projects onto the Kummer line)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON",
+          "title": "Minimal integral comparison for ramified two-division at good reduction",
+          "scope": "Let E/Q have odd squarefree conductor N′ and image S3 on E[2]. If E[2] ramifies at 2 the weight-two minimal ring at its odd Artin conductor is a flat parameter quotient and equals the integral Hecke order. Covers the ordinary and supersingular charts with the cited preprint inputs.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "proof_type": "written",
+          "verification_note": "Uses the characteristic-two component argument of the October 2026 Fontaine–Mazur preprint and the completed forms support at one fixed tame level. The irreducible local calculation uses compact coinvariants. Internal proof only.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+              "locator": "Proposition (Minimal comparison at ramified two)."
             }
           ]
         }
@@ -167827,7 +167899,7 @@
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
         "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.",
-        "For odd squarefree conductor and S3 image with odd cubic discriminant D, the Selmer inequality has ω(N′)−1 additional factors of two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. The class-direction test is independent of comparison. Even cubic discriminant is outside this calculation."
+        "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -478812,7 +478884,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Remaining questions"
           }
         ],
@@ -496522,7 +496594,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Statement"
           }
         ],
@@ -515806,7 +515878,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Lifting the comparison and measuring the defect"
           }
         ],
@@ -518236,32 +518308,32 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Defect of a determinantal presentation"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "The two dyadic charts"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Finiteness and the integral comparison"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Lifting the comparison and measuring the defect"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "From descent to cotangent length"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Which class directions are needed"
           }
         ]
@@ -518284,7 +518356,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Finiteness and the integral comparison"
           }
         ]
@@ -518302,7 +518374,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "Finiteness and the integral comparison"
           }
         ]
@@ -518320,7 +518392,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "The split imaginary case and characteristic-two support"
           }
         ]
@@ -518338,8 +518410,87 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
             "locator": "The split imaginary case and characteristic-two support"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-RAMIFIED-TWO",
+        "title": "Ramified dyadic tangent tests and passage to the integral order",
+        "scope": "Internal argument for the ramified ordinary chart, comparison of cyclic subgroups of order four, compact coinvariants in completed forms and global scalar choices.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "The local problems"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "Supersingular support in completed forms"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "Generic fibre and the integral order"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "Proof of the degree bound"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+        "title": "Weight-two crystalline charts and infinitesimal points at two",
+        "scope": "Khare–Wintenberger II gives the smooth fixed-determinant crystalline ring in the irreducible weight-two case and the ordinary description at ramified reducible residue. Kisin gives the crystalline condition over finite local coefficient algebras.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/khare-wintenberger-serre-ii.pdf",
+            "sha256": "53f45f8be3b3c7de19f42417920d34a809e908412826490ebed90f07c8e86ed4",
+            "locator": "Lemma 3.5 and §§3.2.2–5, including the Frobenius matrix in §3.2.3"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "The local problems"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "Generic fibre and the integral order"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
+        "title": "Locally algebraic vectors for regular de Rham irreducible parameters",
+        "scope": "The irreducible nonordinary Banach representation attached to a regular de Rham absolutely irreducible two-dimensional parameter over Q_2 has nonzero locally algebraic vectors. Uses PT Proposition 6.11, Colmez Theorem 0.20 and Colmez–Dospinescu–Paškūnas Theorems 1.1 and 1.3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "Supersingular support in completed forms"
           }
         ]
       }
@@ -805339,7 +805490,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Theorem (Selmer divisibility from the minimal comparison)."
         }
       },
@@ -805353,7 +805504,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Lemma (Changing the parameter cut)."
         }
       },
@@ -805376,7 +805527,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Proposition (Minimal comparison outside the split imaginary case)."
         }
       },
@@ -805396,7 +805547,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Lemma (Tangent directions surviving newness)."
         }
       },
@@ -805413,7 +805564,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Proposition (Class directions modulo unit corrections)."
         }
       },
@@ -805433,7 +805584,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Proposition (Finiteness at split imaginary discriminant)."
         }
       },
@@ -805447,7 +805598,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Statement"
         }
       },
@@ -805461,8 +805612,69 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "locator": "Lifting the comparison and measuring the defect"
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-ODD-SQUAREFREE-S3",
+        "premises": [
+          "ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON",
+          "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+          "ARITH-HECKE-WATKINS-LOCAL-DEFECT",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-NEW-QUOTIENT",
+          "SRC-HECKE-WATKINS-RAMIFIED-TWO"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+          "locator": "Theorem (Selmer divisibility for odd squarefree conductor)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+        "premises": [
+          "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "SRC-HECKE-WATKINS-RAMIFIED-TWO"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+          "locator": "Lemma (The supersingular crystalline tangent projects onto the Kummer line)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-RAMIFIED-COMPARISON",
+        "premises": [
+          "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+          "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
+          "EXT-HECKE-WATKINS-FM-PROPAGATION",
+          "EXT-HECKE-WATKINS-PT-BLOCK",
+          "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON",
+          "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "EXT-HECKE-SAITO-COMPATIBILITY",
+          "SRC-HECKE-WATKINS-RAMIFIED-TWO"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+          "locator": "Proposition (Minimal comparison at ramified two)."
         }
       }
     ],
@@ -920095,7 +920307,7 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Read Corollary 7.5 on freeness at auxiliary level and passage to coinvariants. Used as context for the direct scalar twist proof. P10.1 uses only the local crystalline results. Checked Lemma 3.5, §3.2.2, Proposition 3.6 and its ordinary-line construction. Checked §3.3.4, Lemmas 4.3 and 4.6 and Theorem 10.1 with the nonsolvable-image restriction for P10.2. Its finiteness theorem uses patching via Proposition 9.3. In P13 checked Lemma 4.3(2) on projective image in characteristic two and the trace field argument.",
+          "verification_basis": "Read Corollary 7.5 on freeness at auxiliary level and passage to coinvariants. Used as context for the direct scalar twist proof. P10.1 uses only the local crystalline results. Checked Lemma 3.5, §3.2.2, Proposition 3.6 and its ordinary-line construction. Checked §3.3.4, Lemmas 4.3 and 4.6 and Theorem 10.1 with the nonsolvable-image restriction for P10.2. Its finiteness theorem uses patching via Proposition 9.3. In P13 checked Lemma 4.3(2) on projective image in characteristic two and the trace field argument. For ramified two in the Watkins argument also checked §§3.2.3–4, including the p=2 irreducible weight-two case and the displayed integral filtered-module matrix.",
           "uses": [
             {
               "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
@@ -920155,13 +920367,21 @@
               "locator": "bibitem I.2-KhWII",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "locator": "The local problems",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-CRYSTALLINE-TWO"
+              ]
             }
           ],
           "local_sources": [
             {
               "path": "arithmetic/sources/khare-wintenberger-serre-ii.pdf",
               "sha256": "53f45f8be3b3c7de19f42417920d34a809e908412826490ebed90f07c8e86ed4",
-              "locator": "Corollary 7.5, pp. 65–66"
+              "locator": "Corollary 7.5, pp. 65–66, Lemma 3.5 and §§3.2.2–5"
             }
           ]
         },
@@ -937206,6 +937426,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-FM-PROPAGATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "locator": "The minimal comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-PROPAGATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -937229,10 +937457,18 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-PT-BLOCK"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "locator": "Supersingular support in completed forms",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-PT-BLOCK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked block (vi), the character quotient, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.10(3). The last is used at generic characteristic-zero specialisations only.",
+          "verification_basis": "Checked block (vi), the character quotient, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.10(3). The last is used at generic characteristic-zero specialisations only. In the supersingular case also checked Proposition 6.6 and Proposition 6.11 and the matrix algebra in Proposition 4.18.",
           "local_sources": [],
           "identifiers": {
             "arxiv": "2104.08948v2"
@@ -937259,6 +937495,75 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the generic-block hypothesis and proof of Proposition 8.8 and the deduction of Theorem 8.9. The scalar block here requires a separate argument.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-KISIN-SEMISTABLE-ICM",
+          "title": "The structure of potentially semi-stable deformation rings",
+          "citation": "Mark Kisin, ICM Hyderabad, 2010, Theorem 1.2.2.",
+          "urls": [
+            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "locator": "Generic fibre and the integral order",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-CRYSTALLINE-TWO"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the crystalline quotient characterization for finite local coefficient algebras, with the type and Hodge conditions in §1.1.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-COLMEZ-GL2-PHI-GAMMA",
+          "title": "Représentations de GL2(Qp) et (φ, Γ)-modules",
+          "citation": "Pierre Colmez, Astérisque 330, 2010, Theorem 0.20.",
+          "urls": [
+            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=17"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "locator": "Supersingular support in completed forms",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the de Rham distinct-weight criterion for locally algebraic vectors in the irreducible case. Here the residue is absolutely irreducible.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-CDP-PADIC-LL",
+          "title": "The p-adic local Langlands correspondence for GL2(Qp)",
+          "citation": "Pierre Colmez, Gabriel Dospinescu and Vytautas Paškūnas, Cambridge Journal of Mathematics 2 (2014), Theorems 1.1 and 1.3.",
+          "urls": [
+            "https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+              "locator": "Supersingular support in completed forms",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the correspondence for absolutely irreducible nonordinary Banach representations and the unitary completion statement, including the discussion at 2.",
           "local_sources": []
         }
       ],
@@ -1293986,7 +1294291,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
-          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-LOCAL-DEFECT",
@@ -1294082,6 +1294387,68 @@
               "title": "Proposition (Class directions modulo unit corrections).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CLASS-QUOTIENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3",
+            "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+            "ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON",
+            "SRC-HECKE-WATKINS-RAMIFIED-TWO",
+            "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+            "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-NEW-QUOTIENT",
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+            "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+            "ARITH-HECKE-WATKINS-LOCAL-DEFECT",
+            "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+            "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+            "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+            "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-SAITO-COMPATIBILITY",
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-PT-BLOCK"
+          ],
+          "gaps": [],
+          "explanation": "Ramified ordinary and supersingular comparisons, the local Kummer line and the Selmer inequality for odd squarefree conductor with S3 image.",
+          "statements": [
+            {
+              "locator": "Theorem (Selmer divisibility for odd squarefree conductor).",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (Selmer divisibility for odd squarefree conductor).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (The supersingular crystalline tangent projects onto the Kummer line).",
+              "kind": "lemma",
+              "line": 153,
+              "title": "Lemma (The supersingular crystalline tangent projects onto the Kummer line).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Minimal comparison at ramified two).",
+              "kind": "proposition",
+              "line": 243,
+              "title": "Proposition (Minimal comparison at ramified two).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON"
               ],
               "mapping_kind": "exact-statement"
             }

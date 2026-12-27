@@ -1047,6 +1047,7 @@ The general argument here uses FM. An independent proof in this
 range could instead establish finiteness of the minimal special
 fibre and detect its three socle classes on forms as in P10.1.
 
-Odd squarefree conductor alone also permits even cubic discriminant,
-where the unramified dyadic charts and the descent used here
-do not apply.
+Odd squarefree conductor alone also permits even cubic discriminant.
+The [ramified calculation](HECKE_WATKINS_RAMIFIED_TWO.md#statement)
+uses different dyadic charts and proves the same degree bound in
+both remaining cases, again using FM.

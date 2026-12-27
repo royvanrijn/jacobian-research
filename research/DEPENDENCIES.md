@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22381 claim/source nodes, 18048 implication rules and 152 documented equivalence components. conditional: 206; falsified: 50; open: 773; proved: 21352.
+The graph contains 22387 claim/source nodes, 18051 implication rules and 152 documented equivalence components. conditional: 206; falsified: 50; open: 773; proved: 21358.
 
 The complete endpoint inventory contains 976 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9306,7 +9306,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
 
-**Authored scope assessment:** For odd squarefree conductor and S3 image with odd cubic discriminant D, the Selmer inequality has ω(N′)−1 additional factors of two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. The class-direction test is independent of comparison. Even cubic discriminant is outside this calculation.
+**Authored scope assessment:** For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -12558,6 +12558,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-NEW-TANGENT](arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-CLASS-QUOTIENT](arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON](arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -13465,7 +13468,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7624 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7630 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

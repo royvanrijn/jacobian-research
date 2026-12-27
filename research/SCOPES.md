@@ -68699,7 +68699,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
 
-**Authored scope assessment:** For odd squarefree conductor and S3 image with odd cubic discriminant D, the Selmer inequality has ω(N′)−1 additional factors of two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. The class-direction test is independent of comparison. Even cubic discriminant is outside this calculation.
+**Authored scope assessment:** For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -114250,6 +114250,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal argument using the October 2026 Fontaine–Mazur preprint, including its special-fibre component result, and Paškūnas–Tung. The preprint and the new scalar-block argument have not been independently checked here.
+
+### ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3
+
+[The Watkins Selmer bound at odd squarefree conductor with S3 image](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md)
+
+**Exact scope:** Let E/Q have odd squarefree conductor N′ and image S3 on E[2]. Then v2(m_E)≥dim Sel_2(E)+ω(N′)−1 for the optimal modular degree, with no restriction on the cubic discriminant or class number. At ramified two the full and simultaneous new defects are twice the sum of scalar depths at completely split added odd primes. The proof uses the October 2026 Fontaine–Mazur preprint.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument joining the two unramified and two ramified dyadic cases. Depends on preprint results for ramified two and general split imaginary discriminant. Neither the preprint nor this argument has an independent verification recorded here.
+
+### ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE
+
+[The supersingular crystalline tangent projects onto the local Kummer line](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md)
+
+**Exact scope:** At good supersingular reduction over Q_2 the fixed-determinant crystalline tangent maps onto the Kummer image in H¹(Q_2,E[2]) under projection from trace-zero matrices modulo scalars.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written local calculation comparing the cyclic order-four subgroups of two explicit lifts with the formal parameter 2. Uses the KW irreducible weight-two ring.
+
+### ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON
+
+[Minimal integral comparison for ramified two-division at good reduction](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md)
+
+**Exact scope:** Let E/Q have odd squarefree conductor N′ and image S3 on E[2]. If E[2] ramifies at 2 the weight-two minimal ring at its odd Artin conductor is a flat parameter quotient and equals the integral Hecke order. Covers the ordinary and supersingular charts with the cited preprint inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the characteristic-two component argument of the October 2026 Fontaine–Mazur preprint and the completed forms support at one fixed tame level. The irreducible local calculation uses compact coinvariants. Internal proof only.
 
 ### Supporting statements and targets
 

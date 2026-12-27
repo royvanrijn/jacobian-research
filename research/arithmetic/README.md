@@ -3256,6 +3256,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Selmer directions in the simultaneous new quotient | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
 | Exact surviving cubic class directions after unit corrections | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
 | Finiteness and minimal comparison at split imaginary discriminant | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
+| The Watkins Selmer bound at odd squarefree conductor with S3 image | Internal result | proved | [Source](HECKE_WATKINS_RAMIFIED_TWO.md) |
+| The supersingular crystalline tangent projects onto the local Kummer line | Internal result | proved | [Source](HECKE_WATKINS_RAMIFIED_TWO.md) |
+| Minimal integral comparison for ramified two-division at good reduction | Internal result | proved | [Source](HECKE_WATKINS_RAMIFIED_TWO.md) |
 
 **Computed obligations:** 265 unresolved; 101 resolved within their exact scope.
 
@@ -3488,7 +3491,7 @@ Scope limits:
 - The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
 - For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
 - One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
-- For odd squarefree conductor and S3 image with odd cubic discriminant D, the Selmer inequality has ω(N′)−1 additional factors of two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. The class-direction test is independent of comparison. Even cubic discriminant is outside this calculation.
+- For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 
 Tracked obligations (computed states):
 
