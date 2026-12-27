@@ -3294,8 +3294,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | CM order discriminants and a polynomial-size list of integral periods | Internal result | proved | [Source](CM_K3_FINITENESS.md) |
 | A finite covering list of CM K3 equations and recursive heights | Internal result | proved | [Source](CM_K3_EQUATIONS.md) |
 | Covering equations and recursive heights for four CM hyperkähler types | Internal result | proved | [Source](CM_K3_EQUATIONS.md) |
+| Joint split and inert images for real multiplication | Internal result | proved | [Source](ABELIAN_SURFACE_ADELIC_IMAGE.md) |
+| Adelic index for all abelian surfaces with extra geometric endomorphisms | Internal result | proved | [Source](ABELIAN_SURFACE_ADELIC_IMAGE.md) |
+| Trivial inertia on the orthogonal tensor factor at the residual prime | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) |
+| Uniform residual images for semistable threefolds over Q and an unramified alternative | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) |
 
-**Computed obligations:** 276 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 279 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3536,6 +3540,8 @@ Scope limits:
 - Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.
 - CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.
 - At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.
+- For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.
+- Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.
 
 Tracked obligations (computed states):
 
@@ -3740,5 +3746,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.](CM_K3_FINITENESS.md) — VERIFY-ARITH-CM-PERIOD-LIST
 - **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
 - **verification / open:** [Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.](HECKE_ARBITRARY_RANK_VISIBILITY.md) — VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY
+- **verification / open:** [Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.](ABELIAN_SURFACE_ADELIC_IMAGE.md) — VERIFY-ARITH-SERRE-ADELIC
+- **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
+- **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

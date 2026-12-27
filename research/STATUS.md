@@ -4623,7 +4623,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 276 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 279 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7913,6 +7913,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [CM order discriminants and a polynomial-size list of integral periods](arithmetic/CM_K3_FINITENESS.md) | proved | proved | CM K3 surfaces and each of the four fixed higher-dimensional types, projective, with some model of degree ≤ D. For T of rank r, the field and the integral Hodge endomorphism order have discriminants ≤ U_g(e)^(4r). A polynomial-size list covers integral Hodge lattices with a small primitive ample vector. This uses only the regular discriminant clause. |
 | [A finite covering list of CM K3 equations and recursive heights](arithmetic/CM_K3_EQUATIONS.md) | proved | proved | Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees. A terminating algorithm returns polynomially many projective models over number fields covering the geometric classes and a recursive coefficient height bound. It can include extra classes. No bound on runtime or descent to degree D is claimed. |
 | [Covering equations and recursive heights for four CM hyperkähler types](arithmetic/CM_K3_EQUATIONS.md) | proved | proved | Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D. A terminating algorithm returns polynomially many projective models over number fields covering the geometric classes and a recursive coefficient height bound. It can include extra classes. No bound on runtime or descent to degree D is claimed. |
+| [Joint split and inert images for real multiplication](arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md) | proved | proved | For geometric real multiplication on a surface over degree ≤d, after defining the endomorphisms the projected closed commutator is all SL₂(O_E ⊗ Z_p) at p above (4), without a base ramification condition. The corresponding derived groups in the table are obtained uniformly at large p. |
+| [Adelic index for all abelian surfaces with extra geometric endomorphisms](arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md) | proved | proved | For [K:Q]≤d and End_geom(A)≠Z, the intersection with the integral Mumford–Tate group on the actual lattice equals the image over the endomorphism field and has index bounded in terms of d. Full containment holds precisely when all endomorphisms are defined over K. |
+| [Trivial inertia on the orthogonal tensor factor at the residual prime](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) | proved | proved | For semistable abelian threefolds over finite extensions of Q_p of absolute ramification e, p>max(11,3e+1), inertia acts trivially on the projective three-space factor of any stable 2 by 3 tensor structure over F_p. Principal Sym⁵ normalization is excluded even over the algebraic closure. |
+| [Uniform residual images for semistable threefolds over Q and an unramified alternative](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) | proved | proved | For full Mumford–Tate threefolds over [K:Q]≤d, a sufficiently large exceptional prime p forces a 2 by 3 tensor with projective orthogonal image PSL₂(F_p) or PGL₂(F_p), unramified wherever semistable. This persists over extensions of any fixed bounded degree with adjusted cutoff. In particular the image contains Sp₆ uniformly for everywhere semistable threefolds over Q. |
 
 Tracked obligations (computed states):
 
@@ -8117,6 +8121,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.](arithmetic/CM_K3_FINITENESS.md) — VERIFY-ARITH-CM-PERIOD-LIST
 - **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](arithmetic/CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
 - **verification / open:** [Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.](arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md) — VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY
+- **verification / open:** [Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.](arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md) — VERIFY-ARITH-SERRE-ADELIC
+- **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
+- **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 
 ## Combinatorics
 

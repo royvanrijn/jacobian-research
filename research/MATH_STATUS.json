@@ -167674,6 +167674,126 @@
               "units": "absolute logarithmic projective height"
             }
           ]
+        },
+        {
+          "id": "ARITH-SERRE-JOINT-RM",
+          "title": "Joint split and inert images for real multiplication",
+          "state": "proved",
+          "scope": "For geometric real multiplication on a surface over degree ≤d, after defining the endomorphisms the projected closed commutator is all SL₂(O_E ⊗ Z_p) at p above (4), without a base ramification condition. The corresponding derived groups in the table are obtained uniformly at large p.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The project 01 endomorphism input is imported without a local Lean replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+              "locator": "Proposition (Joint large-prime image)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient prime cutoff for joint real multiplication image",
+              "domain": "geometric real multiplication on abelian surfaces over number fields of degree at most d, after defining endomorphisms",
+              "parameters": {
+                "d": "positive integer"
+              },
+              "sense": "upper",
+              "expression": "max(5,D₂(2d),D₄(120d)), D_g(b)=(ack(6,g+9)b)^ack(6,g+9)",
+              "units": "prime cutoff"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-ADELIC-SURFACES",
+          "title": "Adelic index for all abelian surfaces with extra geometric endomorphisms",
+          "state": "proved",
+          "scope": "For [K:Q]≤d and End_geom(A)≠Z, the intersection with the integral Mumford–Tate group on the actual lattice equals the image over the endomorphism field and has index bounded in terms of d. Full containment holds precisely when all endomorphisms are defined over K.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The project 01 endomorphism input is imported without a local Lean replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+              "locator": "Theorem (Adelic index with extra endomorphisms), types, adelic assembly and CM and mixed surfaces."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-TENSOR-INERTIA",
+          "title": "Trivial inertia on the orthogonal tensor factor at the residual prime",
+          "state": "proved",
+          "scope": "For semistable abelian threefolds over finite extensions of Q_p of absolute ramification e, p>max(11,3e+1), inertia acts trivially on the projective three-space factor of any stable 2 by 3 tensor structure over F_p. Principal Sym⁵ normalization is excluded even over the algebraic closure.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written rank-six argument using the cited semistable comparison theorems. No uniformity input or independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+              "locator": "Proposition (Inertia on a tensor factor), through The symmetric fifth."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient local prime cutoff for trivial projective inertia and symmetric fifth exclusion",
+              "domain": "semistable abelian threefolds over finite extensions of Q_p of absolute ramification e",
+              "parameters": {
+                "e": "positive integer"
+              },
+              "sense": "upper",
+              "expression": "max(11,3e+1)",
+              "units": "prime cutoff"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "title": "Uniform residual images for semistable threefolds over Q and an unramified alternative",
+          "state": "proved",
+          "scope": "For full Mumford–Tate threefolds over [K:Q]≤d, a sufficiently large exceptional prime p forces a 2 by 3 tensor with projective orthogonal image PSL₂(F_p) or PGL₂(F_p), unramified wherever semistable. This persists over extensions of any fixed bounded degree with adjusted cutoff. In particular the image contains Sp₆ uniformly for everywhere semistable threefolds over Q.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The project 01 endomorphism input is imported without a local Lean replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+              "locator": "Theorem (Threefold uniformity with an unramified alternative), global deduction and root discriminant test."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -168882,6 +169002,24 @@
           "kind": "verification",
           "question": "Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.",
           "source": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-ADELIC",
+          "kind": "verification",
+          "question": "Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.",
+          "source": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-TENSOR",
+          "kind": "verification",
+          "question": "Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md"
+        },
+        {
+          "node": "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
+          "kind": "mathematical",
+          "question": "Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md"
         }
       ],
       "scope_notes": [
@@ -169120,7 +169258,9 @@
         "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.",
         "Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.",
         "CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.",
-        "At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term."
+        "At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.",
+        "For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.",
+        "Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -169500,7 +169640,10 @@
         "VERIFY-ARITH-LOMBARDO-VERZOBIO",
         "VERIFY-ARITH-CM-PERIOD-LIST",
         "VERIFY-ARITH-CM-EQUATIONS",
-        "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+        "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+        "VERIFY-ARITH-SERRE-ADELIC",
+        "VERIFY-ARITH-SERRE-TENSOR",
+        "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -521135,6 +521278,242 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the cycle action, all simultaneous combinatorial constraints, change of ample vector, monodromy cosets and the OLS smooth-support opens."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-SURFACE-TYPES",
+        "title": "Lefschetz and monodromy descriptions for abelian surfaces",
+        "scope": "FKRS v2, Theorem 2.16, Proposition 2.17, §4.1. In dimensions one and two the Hodge group equals the connected Lefschetz group, connected monodromy equals Mumford–Tate after scalar extension, and the component group records the endomorphism field. The surface types are A through F.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "Types and integral groups, and CM and mixed surfaces"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-CM-OPEN",
+        "title": "Fixed CM adelic openness with Hodge maximality",
+        "scope": "Cadoret–Moonen v1, Theorem A(ii) and §§2.2–2.3. Over a number field with image in the integral group, ordinary Mumford–Tate and Hodge maximality imply adelic openness. For a torus maximality amounts to integral generation by the conjugate cocharacters.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "CM and mixed surfaces, Hodge cocharacters"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-PGL2",
+        "title": "Projective subgroups in degrees one and two over the prime field",
+        "scope": "Faber v4, Theorem D for odd p>5 over F_p or F_(p²). Up to conjugacy a subgroup is of PSL₂ or PGL₂ subfield type, fixes a point over the algebraic closure after index at most two, or has order at most 60.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "The two places at a split prime, projective projections"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-HEIGHT-ONE",
+        "title": "Height-one lattice and comparison on the uniformizer tower",
+        "scope": "Gunton v3, Example 3.4, Liu revised §2.1, Theorem 2.1.1, Remark 2.1.2(1) and Example 3.2.3, Bartlett v2, §1.1 and Proposition 4.1.5. For a semistable abelian variety over a finite extension of Q_p with p>2, the prescribed Tate lattice restricted to the uniformizer tower comes from height one. The cyclotomic rank-one multiplier is E(u)/c₀, and the field-of-norms action identifies the two absolute Galois groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "locator": "From semistability to six Smith exponents"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-JORDAN",
+        "title": "Jordan bound for subgroups of order prime to p",
+        "scope": "Larsen–Pink, Theorem 0.4. A finite subgroup of GL₆ in characteristic p of order prime to p has an abelian normal subgroup of index at most J′(6).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "locator": "The finite image in dimension six, full symplectic case"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-SEMISTABILITY",
+        "title": "Semistable reduction and inertia on torsion",
+        "scope": "Silverberg–Zarhin, Theorems 3.3 and 3.5. Away from the residual prime, inertia on semistable Tate modules acts trivially on the quotient by invariants. Rational n-torsion for n≥3 prime to the residue characteristic suffices for semistability.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "locator": "From the local invariant to a global obstruction, adjoining torsion and the away-from-p step"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-SERRE-RESIDUAL-SPLITTING",
+        "title": "Uniform semisimplicity and lifting of torsion maps",
+        "scope": "In every dimension g over fields of degree ≤b and p>D_{2g}(b), X[p] is semisimple and its commutant equals End_L(X)/p, also after scalar extension.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "Lemma (Residual splitting and lifting)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-RETURN-MAP",
+        "title": "Bounded loss in a return map at one fixed prime",
+        "scope": "For fixed p, dimension g and number field degree bound b, every L-isogenous pair admits mutually inverse maps up to a common scalar p^c in the completed L-Hom groups with c uniform.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "Lemma (A return map at a fixed prime)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-SMALL-DEPTH",
+        "title": "Uniform small-prime commutator depth",
+        "scope": "For each p and degree bound, the closed commutator contains a uniform local principal congruence subgroup of the derived group for every no-CM row in the table, after defining endomorphisms.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "Proposition (Uniform depth)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-SIX-ALTERNATIVES",
+        "title": "Asymptotic alternatives for six-dimensional similitudes",
+        "scope": "Along primes tending to infinity, if every subgroup of each fixed bounded index eventually acts absolutely irreducibly, then eventually each image in GSp₆ contains Sp₆, normalizes a principal Lie algebra, or has a prime-field tensor structure with orthogonal projection containing PSL₂(F_p).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "locator": "Lemma (Six-dimensional alternatives)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-ADELIC",
+        "title": "Audit adelic uniformity with extra endomorphisms",
+        "scope": "Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+            "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the two completed Hom corners in (3) and their use before taking the limit."
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-TENSOR",
+        "title": "Audit the rank-six projector and finite image argument",
+        "scope": "Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "locator": "What remains for arbitrary fields"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the fixed basis over the unramified constants, cyclotomic conjugation and prime-field descent."
+      },
+      {
+        "id": "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
+        "title": "Goel 8.1 in dimension three over general bounded-degree fields",
+        "scope": "Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "locator": "What remains for arbitrary fields"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Use compatibility with the two-dimensional factor to obstruct the large projective orthogonal quotient unramified over K(A[12]). Its root discriminant is not bounded here."
       }
     ],
     "implications": [
@@ -809303,6 +809682,133 @@
           "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
           "locator": "Theorem (Geometric covering algorithm)."
         }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-RESIDUAL-SPLITTING",
+        "premises": [
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT"
+        ],
+        "conclusion": "ARITH-SERRE-RESIDUAL-SPLITTING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+          "locator": "Lemma (Residual splitting and lifting), opposite corners and graph discriminant ratio"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-RETURN-MAP",
+        "premises": [
+          "EXT-ARITH-K3-UNIFORM-END-RINGS"
+        ],
+        "conclusion": "ARITH-SERRE-RETURN-MAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+          "locator": "Lemma (A return map at a fixed prime), integral conjugacy of nearby idempotents"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-JOINT-RM",
+        "premises": [
+          "ARITH-SERRE-RESIDUAL-SPLITTING",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-SERRE-SURFACE-TYPES",
+          "EXT-ARITH-SERRE-PGL2"
+        ],
+        "conclusion": "ARITH-SERRE-JOINT-RM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+          "locator": "Proposition (Joint large-prime image)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SMALL-DEPTH",
+        "premises": [
+          "ARITH-SERRE-RETURN-MAP",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "EXT-ARITH-SERRE-SURFACE-TYPES"
+        ],
+        "conclusion": "ARITH-SERRE-SMALL-DEPTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+          "locator": "Uniform depth, kernel recovery and logarithms"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-ADELIC-SURFACES",
+        "premises": [
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-SERRE-SURFACE-TYPES",
+          "EXT-ARITH-SERRE-CM-OPEN",
+          "ARITH-SERRE-JOINT-RM",
+          "ARITH-SERRE-SMALL-DEPTH"
+        ],
+        "conclusion": "ARITH-SERRE-ADELIC-SURFACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+          "locator": "Theorem (Adelic index with extra endomorphisms), types, adelic assembly and CM and mixed surfaces."
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-TENSOR-INERTIA",
+        "premises": [
+          "EXT-ARITH-SERRE-HEIGHT-ONE"
+        ],
+        "conclusion": "ARITH-SERRE-TENSOR-INERTIA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "locator": "Proposition (Inertia on a tensor factor), through The symmetric fifth."
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SIX-ALTERNATIVES",
+        "premises": [
+          "EXT-ARITH-SERRE-JORDAN",
+          "EXT-ARITH-SERRE-PGL2"
+        ],
+        "conclusion": "ARITH-SERRE-SIX-ALTERNATIVES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "locator": "The finite image in dimension six, algebraic closure, descent and polynomial grid count"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+        "premises": [
+          "ARITH-SERRE-RESIDUAL-SPLITTING",
+          "ARITH-SERRE-TENSOR-INERTIA",
+          "ARITH-SERRE-SIX-ALTERNATIVES",
+          "EXT-ARITH-SERRE-SEMISTABILITY"
+        ],
+        "conclusion": "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "locator": "Theorem (Threefold uniformity with an unramified alternative), global deduction and root discriminant test."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -880607,7 +881113,8 @@
           "title": "Explicit surjectivity of Galois representations for abelian surfaces and GL2-varieties",
           "citation": "D. Lombardo, J. Algebra (2016), Theorem 1.4.",
           "urls": [
-            "https://arxiv.org/pdf/1411.1703"
+            "https://arxiv.org/pdf/1411.1703",
+            "https://arxiv.org/pdf/1411.1703#page=17"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -880733,8 +881240,17 @@
               ],
               "locator": "Theorem 1.4 on large auxiliary images",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "Lemmas 4.9 and 4.21, Theorem 4.22",
+              "nodes": [
+                "ARITH-SERRE-JOINT-RM"
+              ],
+              "role": "context"
             }
-          ]
+          ],
+          "verification_basis": "Checked the subfield argument and quadratic graph step of Lemmas 4.18–4.21 and the ramification and height hypotheses of Theorem 4.22 in v3. Inspected PDF SHA-256 7dfc9ab76772db6b778aca036381f93029fdb68e9d9dfa1ec86fa08d70196372."
         },
         {
           "id": "EXT-CM-NEWTON-SERRE-ALMOST-INDEPENDENCE",
@@ -939803,6 +940319,18 @@
                 "ARITH-CM-ABELIAN-ISOGENY-COUNT",
                 "ARITH-CM-PERIOD-LIST"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "Uniform control of subspaces and maps, project 01, ground-field and geometric orders",
+              "nodes": [
+                "ARITH-SERRE-RESIDUAL-SPLITTING",
+                "ARITH-SERRE-RETURN-MAP",
+                "ARITH-SERRE-JOINT-RM",
+                "ARITH-SERRE-SMALL-DEPTH",
+                "ARITH-SERRE-ADELIC-SURFACES"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -940048,6 +940576,15 @@
                 "EXT-ARITH-K3-GRAPH-DETERMINANT",
                 "ARITH-K3-SPIN-TORSION-TESTS"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "Residual splitting and lifting and Uniform depth, Lemma 4.1 and Theorem 4.3",
+              "nodes": [
+                "ARITH-SERRE-RESIDUAL-SPLITTING",
+                "ARITH-SERRE-SMALL-DEPTH"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -942238,7 +942775,9 @@
             "https://hexagonmath.org/pdf/2612.04096v3#page=2",
             "https://hexagonmath.org/pdf/2612.04096v3#page=17",
             "https://hexagonmath.org/pdf/2612.04096v3#page=14",
-            "https://hexagonmath.org/pdf/2612.04096v3#page=16"
+            "https://hexagonmath.org/pdf/2612.04096v3#page=16",
+            "https://hexagonmath.org/pdf/2612.04096v3#page=19",
+            "https://hexagonmath.org/pdf/2612.04096v3#page=9"
           ],
           "resource_type": "paper",
           "uses": [
@@ -942260,10 +942799,29 @@
                 "ARITH-K3-FIXED-PRIME-DEPTH",
                 "ARITH-K3-UNIFORM-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "Question 8.3, §§6.2–6.4 and Theorem C",
+              "nodes": [
+                "ARITH-SERRE-ADELIC-SURFACES",
+                "ARITH-SERRE-JOINT-RM",
+                "ARITH-SERRE-SMALL-DEPTH"
+              ],
+              "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "Conjecture 8.1 and §§4.1–4.3",
+              "nodes": [
+                "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+                "ARITH-SERRE-TENSOR-INERTIA"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the statements and §§2.1 and 7. The projective statement at inert primes leaves a scalar to control. Comparison only. Read the finite-level tests, fixed-prime limits, logarithms and adelic argument on pp. 14–17. The K3 argument adapts the method and gives its own proof. Inspected PDF SHA-256 4971f9463620f060f0b3e2fde75583d4d8b55b5941b529508e9ed864f6ee3057."
+          "verification_basis": "Read the statements and §§2.1 and 7. The projective statement at inert primes leaves a scalar to control. Comparison only. Read the finite-level tests, fixed-prime limits, logarithms and adelic argument on pp. 14–17. The K3 argument adapts the method and gives its own proof. Inspected PDF SHA-256 4971f9463620f060f0b3e2fde75583d4d8b55b5941b529508e9ed864f6ee3057. Checked Lemmas 4.2–4.4, projector transport, §§6–7 and the precise questions on pp. 19–20. The rank-six comparison and inertia argument are supplied separately."
         },
         {
           "id": "REF-K3-CADORET-MOONEN-ADELIC",
@@ -942271,7 +942829,8 @@
           "citation": "A. Cadoret and B. Moonen, arXiv:1508.06426v1, Theorem B. Also the author version with both root systems in Proposition 6.2, and Theorem 6.6.",
           "urls": [
             "https://arxiv.org/pdf/1508.06426#page=2",
-            "https://webusers.imj-prg.fr/~anna.cadoret/IntegralAdelicMT.pdf"
+            "https://webusers.imj-prg.fr/~anna.cadoret/IntegralAdelicMT.pdf",
+            "https://arxiv.org/pdf/1508.06426#page=1"
           ],
           "resource_type": "paper",
           "uses": [
@@ -942291,10 +942850,18 @@
                 "EXT-K3-BRAUER-MT",
                 "ARITH-K3-BRAUER-GROWTH-CONNECTED"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "CM and mixed surfaces, Theorem A(ii) and §§2.2–2.3",
+              "nodes": [
+                "EXT-ARITH-SERRE-CM-OPEN"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology.",
+          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here.",
           "local_sources": [
             {
               "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
@@ -942500,6 +943067,192 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the determinant definition, genericity and primitive polarization hypotheses, vector conditions and resolution types. Inspected PDF SHA-256 43b5b90baeed06b193e3934ee94f540e04bf4e91bb0e08314a196e0484d4bf4a."
+        },
+        {
+          "id": "REF-SERRE-FKRS-SURFACES",
+          "title": "Sato-Tate distributions and Galois endomorphism modules in genus 2",
+          "citation": "F. Fité, K. S. Kedlaya, V. Rotger and A. V. Sutherland, arXiv:1110.6638v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1110.6638#page=11"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "Theorem 2.16, Proposition 2.17 and §4.1",
+              "nodes": [
+                "EXT-ARITH-SERRE-SURFACE-TYPES"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Inspected the connected Lefschetz and component assertions, their cited Banaszak–Kedlaya input and the six absolute types. Inspected PDF SHA-256 d5e70f9e1e96e0c8200c36698fd3e070e634b9bd5ea6f557fddfdea02ab95862.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-FABER",
+          "title": "Finite p-irregular subgroups of PGL₂(k)",
+          "citation": "X. Faber, arXiv:1112.1999v4, Theorem D.",
+          "urls": [
+            "https://arxiv.org/pdf/1112.1999v4#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "locator": "The two places at a split prime, Theorem D",
+              "nodes": [
+                "EXT-ARITH-SERRE-PGL2"
+              ],
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "The finite image in dimension six, orthogonal projection",
+              "nodes": [
+                "ARITH-SERRE-SIX-ALTERNATIVES"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Read the finite-field classification including the subfield cases, fixed-point groups and prime-to-p cases. Inspected PDF SHA-256 2c32c6ec0cef4f6a5d92fba5cf899e67d16c2413ccbb517df1c03be5ab3f1e00.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-BISATT-LOMBARDO",
+          "title": "Explicit open image theorems for abelian varieties with trivial endomorphism ring",
+          "citation": "M. Bisatt and D. Lombardo, arXiv:1508.01293v3.",
+          "urls": [
+            "https://arxiv.org/pdf/1508.01293#page=33"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "Comparison following the main theorem, §§5 and 9.5–9.7",
+              "nodes": [
+                "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+                "ARITH-SERRE-SIX-ALTERNATIVES"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Checked the Frobenius tests in §§5, 9.5–9.7 and the scope of the maximal-subgroup reduction. Inspected PDF SHA-256 382a16ebaec9ff26bb6ba4dca4d282f17b6fd39449bb8591b807cf3afea5d1fe.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-GUNTON",
+          "title": "Semistable abelian varieties and maximal torsion 1-crystalline submodules",
+          "citation": "C. Gunton, arXiv:1812.07936v3, Example 3.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1812.07936v3#page=12"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "From semistability to six Smith exponents, Example 3.4",
+              "nodes": [
+                "EXT-ARITH-SERRE-HEIGHT-ONE"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the positive cyclotomic weight convention and the semistable Tate-module statement, including general semistable reduction. Inspected PDF SHA-256 711252b9aff015d2c8bd1f93c27e29bb0bdb6427e97f3bad9781ac513514e922.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-LIU-LATTICES",
+          "title": "A note on lattices in semi-stable representations",
+          "citation": "T. Liu, Math. Ann. 346 (2010), revised manuscript, §§2.1, 2.3, Example 3.2.3.",
+          "urls": [
+            "https://www.math.purdue.edu/~tongliu/pub/latticesnew2.pdf#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "Theorem 2.1.1, Remark 2.1.2(1) and Example 3.2.3",
+              "nodes": [
+                "EXT-ARITH-SERRE-HEIGHT-ONE"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the ring of values, prescribed lattice remark, height bound and cyclotomic module. Inspected PDF SHA-256 40d9ad5c586dca503e35a4385ce0fd0437edeb6154309721119cf9d461a19f70.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-BARTLETT",
+          "title": "Inertial and Hodge–Tate weights of crystalline representations",
+          "citation": "R. Bartlett, arXiv:1811.10260v2, §1.1 and Proposition 4.1.5.",
+          "urls": [
+            "https://arxiv.org/pdf/1811.10260v2#page=10"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "From semistability to six Smith exponents, proof of Proposition 4.1.5",
+              "nodes": [
+                "EXT-ARITH-SERRE-HEIGHT-ONE"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the field-of-norms identification in the proof, with arbitrary absolute ramification in §1.1. Inspected PDF SHA-256 68e733c7c7a9be600eac778f584b20adeffd321f969832681813853fba712919.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-LARSEN-PINK",
+          "title": "Finite subgroups of algebraic groups",
+          "citation": "M. J. Larsen and R. Pink, JAMS 24 (2011), Theorem 0.4.",
+          "urls": [
+            "https://people.math.ethz.ch/~pinkri/ftp/LP5.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "The finite image in dimension six, order prime to p",
+              "nodes": [
+                "EXT-ARITH-SERRE-JORDAN"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked Theorem 0.4 and its deduction from Theorem 0.2. Only the trivial Sylow p case is used. Inspected PDF SHA-256 47562746d32316b878e70a76409008b3a9061ef692c3953d921fec33ce62b967.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-SILVERBERG-ZARHIN",
+          "title": "Semistable reduction and torsion subgroups of abelian varieties",
+          "citation": "A. Silverberg and Yu. G. Zarhin, Ann. Inst. Fourier 45 (1995), Theorems 3.3 and 3.5.",
+          "urls": [
+            "https://www.numdam.org/article/AIF_1995__45_2_403_0.pdf#page=4",
+            "https://www.numdam.org/article/AIF_1995__45_2_403_0.pdf#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "locator": "From the local invariant to a global obstruction, torsion fields and inertia",
+              "nodes": [
+                "EXT-ARITH-SERRE-SEMISTABILITY"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the Grothendieck and Raynaud criteria, residue characteristic exclusions and SGA 7 references. Inspected PDF SHA-256 fc62ba1c9d1315a0c441a3dd7de46a254f379289e630c407a3336c0230d91052.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -953637,6 +954390,70 @@
           "application": "Compute all ranks directly in the K3 representation, keep the exact finite orders at equality and treat the finitely many exceptional lattices by Cayley coordinates.",
           "novelty_limit": "The general slope method and fixed-prime index principle have precedents. The abelian-variety statement does not give the K3 leading term. No priority claim.",
           "remaining_obligation": "Independent review of the K3 application, especially the component and product arguments."
+        },
+        {
+          "id": "REVIEW-SERRE-RM-JOINT",
+          "title": "The projective graph at a split prime and the degree-only bound",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-SERRE-JOINT-RM",
+            "ARITH-SERRE-ADELIC-SURFACES"
+          ],
+          "application": "Apply Goursat to the derived image, remove a quadratic twist and use uniform graph lifting on the two different coefficient blocks.",
+          "inspection_scope": "Read the graph argument and subfield cutoff in Lombardo and the endomorphism and compactness arguments of Goel.",
+          "novelty_limit": "The graph mechanism is already in Lombardo. No priority claim for the uniform deduction.",
+          "remaining_obligation": "Independent audit of the field and order bounds and small-prime passage.",
+          "references": [
+            {
+              "paper_id": "EXT-CM-NEWTON-LOMBARDO-GL2-SURJECTIVITY",
+              "locator": "v3, Lemma 4.21 and Theorem 4.22",
+              "statement": "Pairwise product and local surjectivity with the stated height and ramification restrictions."
+            },
+            {
+              "paper_id": "REF-LV-GOEL-SERRE-SURFACES",
+              "locator": "§§6–7 and Question 8.3",
+              "statement": "Uniform projective prime-field subgroup separately at each place, and the adelic method for generic surfaces."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+              "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+              "locator": "The two places at a split prime and The finitely many small primes"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-SERRE-THREEFOLD-TENSOR",
+          "title": "Tensor inertia versus principal symmetric powers",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-TENSOR-INERTIA"
+          ],
+          "application": "Transport the normalized matrix algebra and show its centralizer has unit Frobenius, then descend inertia from the uniformizer tower.",
+          "inspection_scope": "Checked the height-one lattice, integral projector and exponents in Goel and the good-place tests in Bisatt–Lombardo.",
+          "novelty_limit": "Goel gives the integral transport method and identifies the tensor obstruction. The conclusion here uses unramifiedness under semistability. No general exclusion or priority claim.",
+          "remaining_obligation": "Exclude the large unramified factor over the varying fields of semistability.",
+          "references": [
+            {
+              "paper_id": "REF-LV-GOEL-SERRE-SURFACES",
+              "locator": "§4 and Conjecture 8.1",
+              "statement": "For a surface the principal Lie algebra forces impossible Smith exponents, whereas the threefold tensor weights fit."
+            },
+            {
+              "paper_id": "REF-SERRE-BISATT-LOMBARDO",
+              "locator": "v3, §5 and §9.5",
+              "statement": "A good Frobenius can detect a tensor image by multiplicative relations."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+              "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+              "locator": "The local calculation and From the local invariant to a global obstruction"
+            }
+          ]
         }
       ]
     },
@@ -1300735,6 +1301552,135 @@
               "title": "Lemma (Reference members).",
               "nodes": [
                 "ARITH-CM-REFERENCE-MEMBERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md",
+          "sha256": "5a49da02118f2b3914bf6a5dc145f5a6c99ce44978c48e8aa9698e1bc75aaf48",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-ADELIC-SURFACES",
+            "ARITH-SERRE-RESIDUAL-SPLITTING",
+            "ARITH-SERRE-RETURN-MAP",
+            "ARITH-SERRE-JOINT-RM",
+            "ARITH-SERRE-SMALL-DEPTH"
+          ],
+          "dependencies": [
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "EXT-ARITH-SERRE-SURFACE-TYPES",
+            "EXT-ARITH-SERRE-CM-OPEN",
+            "EXT-ARITH-SERRE-PGL2"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-SERRE-ADELIC"
+          ],
+          "explanation": "Uniform graph lifting, Goursat, compactness over completed orders and CM descent for Goel 8.3.",
+          "statements": [
+            {
+              "locator": "Theorem (Adelic index with extra endomorphisms).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (Adelic index with extra endomorphisms).",
+              "nodes": [
+                "ARITH-SERRE-ADELIC-SURFACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Residual splitting and lifting).",
+              "kind": "lemma",
+              "line": 52,
+              "title": "Lemma (Residual splitting and lifting).",
+              "nodes": [
+                "ARITH-SERRE-RESIDUAL-SPLITTING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (A return map at a fixed prime).",
+              "kind": "lemma",
+              "line": 82,
+              "title": "Lemma (A return map at a fixed prime).",
+              "nodes": [
+                "ARITH-SERRE-RETURN-MAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Joint large-prime image).",
+              "kind": "proposition",
+              "line": 148,
+              "title": "Proposition (Joint large-prime image).",
+              "nodes": [
+                "ARITH-SERRE-JOINT-RM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Uniform depth).",
+              "kind": "proposition",
+              "line": 239,
+              "title": "Proposition (Uniform depth).",
+              "nodes": [
+                "ARITH-SERRE-SMALL-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
+          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-TENSOR-INERTIA",
+            "ARITH-SERRE-SIX-ALTERNATIVES"
+          ],
+          "dependencies": [
+            "ARITH-SERRE-RESIDUAL-SPLITTING",
+            "EXT-ARITH-SERRE-HEIGHT-ONE",
+            "EXT-ARITH-SERRE-PGL2",
+            "EXT-ARITH-SERRE-JORDAN",
+            "EXT-ARITH-SERRE-SEMISTABILITY"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
+            "VERIFY-ARITH-SERRE-TENSOR"
+          ],
+          "explanation": "The centralizer becomes unramified, yielding a restricted threefold theorem and a remaining global obstruction.",
+          "statements": [
+            {
+              "locator": "Theorem (Threefold uniformity with an unramified alternative).",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (Threefold uniformity with an unramified alternative).",
+              "nodes": [
+                "ARITH-SERRE-THREEFOLD-ALTERNATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Inertia on a tensor factor).",
+              "kind": "proposition",
+              "line": 54,
+              "title": "Proposition (Inertia on a tensor factor).",
+              "nodes": [
+                "ARITH-SERRE-TENSOR-INERTIA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Six-dimensional alternatives).",
+              "kind": "lemma",
+              "line": 238,
+              "title": "Lemma (Six-dimensional alternatives).",
+              "nodes": [
+                "ARITH-SERRE-SIX-ALTERNATIVES"
               ],
               "mapping_kind": "exact-statement"
             }
