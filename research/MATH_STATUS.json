@@ -165361,9 +165361,9 @@
         },
         {
           "id": "ARITH-K3-FREY-MAZUR",
-          "title": "A Frey–Mazur principle for K3 surfaces at every Picard rank",
+          "title": "K3 recognition from a single residual representation or Frobenius traces",
           "state": "proved",
-          "scope": "For K3 surfaces X,Y over a number field K of degree at most D, each G_K-equivariant cup isometry on full H² mod ℓ for ℓ>C(D) lifts to an integral Hodge map of index prime to ℓ compatible at all primes, and to an exact isometry in the ℓ-adic completion of that lattice of maps. One such prime is equivalent to infinitely many and to a compatible rational Hodge isomorphism on full H². This restricts to the transcendental parts. At rank one with scalar Hodge endomorphisms the multiplier class is the ratio of primitive degrees.",
+          "scope": "For K3 surfaces X,Y over K of degree ≤D, at any prime ℓ>C(D) an arbitrary equivariant isomorphism on full H² mod ℓ, equal residual Frobenius traces on a density-one set of good places, a K-compatible rational Hodge isomorphism and residual isometries at infinitely many primes are equivalent. Under these conditions reduction identifies the compatible integral Hodge maps modulo ℓⁿ with all equivariant maps at that level for every n≥1. Isometries lift isometrically in the completion. At rank one with scalar Hodge endomorphisms the isometry criterion retains the multiplier square class.",
           "canonical_source": "arithmetic/K3_FREY_MAZUR.md",
           "checker": null,
           "artifact_hash": null,
@@ -165378,13 +165378,13 @@
           "sources": [
             {
               "path": "arithmetic/K3_FREY_MAZUR.md",
-              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
-              "locator": "Theorem (Uniform lifting and recurrence). Equations (1)–(5)."
+              "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+              "locator": "Theorem (Uniform lifting and recurrence). Semisimplicity, coefficient extension, recovery, Frobenius and (1)–(5)."
             }
           ],
           "bounds": [
             {
-              "quantity": "sufficient cutoff for K3 residual isometry lifting",
+              "quantity": "sufficient cutoff for K3 residual recognition and lifting",
               "domain": "full twisted H² of pairs over a common number field of degree at most D, all geometric Picard ranks",
               "parameters": {
                 "D": "positive integer bounding absolute field degrees"
@@ -165414,7 +165414,7 @@
           "sources": [
             {
               "path": "arithmetic/K3_FREY_MAZUR.md",
-              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
               "locator": "Sharpness over number fields, both propositions and the common field argument"
             }
           ]
@@ -165423,7 +165423,7 @@
           "id": "ARITH-K3-HODGE-PARTNERS",
           "title": "A polynomial count of K3 Hodge partners and congruent K-forms",
           "state": "proved",
-          "scope": "One polynomial in D bounds the number of K-isomorphism classes congruent to a fixed X/K at some prime above C(D), with [K:Q]≤D and the prime varying. It also bounds the geometric classes admitting any model of degree ≤D with transcendental rational Hodge structure isomorphic to that of a fixed complex projective K3, without a pairing condition.",
+          "scope": "One polynomial in D bounds the number of K-isomorphism classes with full H² isomorphic as a residual G_K-module to that of a fixed X/K at some prime above C(D), with [K:Q]≤D and the prime varying. It also bounds the geometric classes admitting any model of degree ≤D with transcendental rational Hodge structure isomorphic to that of a fixed complex projective K3, without a pairing condition.",
           "canonical_source": "arithmetic/K3_FREY_MAZUR.md",
           "checker": null,
           "artifact_hash": null,
@@ -165438,14 +165438,14 @@
           "sources": [
             {
               "path": "arithmetic/K3_FREY_MAZUR.md",
-              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
               "locator": "Theorem (Uniform partner count). Short spin maps through Counting and descent, (6)–(9)."
             }
           ],
           "bounds": [
             {
               "quantity": "K3 congruence partners over K",
-              "domain": "fixed X/K with [K:Q]≤D, union over all primes ℓ>C(D) of full G_K-equivariant cup congruences",
+              "domain": "fixed X/K with [K:Q]≤D, union over all primes ℓ>C(D) of full residual G_K-module isomorphisms without a pairing condition",
               "parameters": {
                 "D": "positive integer bounding absolute field degrees"
               },
@@ -165462,6 +165462,42 @@
               "sense": "upper",
               "expression": "P_FM(D) of (9)",
               "units": "geometric isomorphism classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-UNIFORM-IMAGE",
+          "title": "Uniform residual and adelic images for rank-one K3 surfaces",
+          "state": "proved",
+          "scope": "For projective K3 surfaces over number fields of degree ≤D with geometric Picard rank one and End_Hdg(T_Q)=Q, the residual image on twisted T contains Ω at every ℓ>C_im(D). The closed commutator contains the simultaneous product of the preimages of Ω there and uniform congruence subgroups at the remaining primes. The intersection of the adelic image with the product of integral special orthogonal stabilizers has uniformly bounded index. The small-prime depths are existential.",
+          "canonical_source": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the dimension-1024 endomorphism discriminant, the spin construction, the connected classification and Finis–Lapid. No replay of the external Lean input or independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+              "locator": "Theorem (Uniform residual and adelic image). Equations (1)–(4) and Simultaneous containment and index."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient cutoff for residual Ω containment",
+              "domain": "geometric rank-one projective K3 over K with [K:Q]≤D and scalar rational Hodge endomorphisms of T",
+              "parameters": {
+                "D": "positive integer bounding absolute field degrees"
+              },
+              "sense": "upper",
+              "expression": "max{b₀,512R(cD),R(2JcD)} as in (3), with absolute group constants",
+              "units": "prime cutoff"
             }
           ]
         },
@@ -168128,8 +168164,14 @@
         {
           "node": "VERIFY-ARITH-K3-FREY-MAZUR",
           "kind": "verification",
-          "question": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
+          "question": "Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.",
           "source": "arithmetic/K3_FREY_MAZUR.md"
+        },
+        {
+          "node": "VERIFY-ARITH-K3-UNIFORM-IMAGE",
+          "kind": "verification",
+          "question": "Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.",
+          "source": "arithmetic/K3_UNIFORM_IMAGE.md"
         },
         {
           "node": "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
@@ -168388,7 +168430,8 @@
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
-        "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.",
+        "For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.",
+        "For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
         "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.",
@@ -168761,6 +168804,7 @@
         "VERIFY-ARITH-K3-ISOGENY-CLASSES",
         "VERIFY-ARITH-HK-BRAUER",
         "VERIFY-ARITH-K3-FREY-MAZUR",
+        "VERIFY-ARITH-K3-UNIFORM-IMAGE",
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
         "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
@@ -517206,7 +517250,7 @@
           },
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "The Galois action on Hodge maps"
           }
         ],
@@ -517224,7 +517268,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "Sharpness over number fields and Counting and descent"
           }
         ],
@@ -517242,7 +517286,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "Proposition (Rank one and multiplier two)."
           }
         ],
@@ -517260,7 +517304,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "Proposition (Failure of rational similarity)."
           }
         ],
@@ -517278,7 +517322,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "Lemma (Integral control of adjoints)."
           }
         ],
@@ -517296,7 +517340,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "Short spin maps and Lemma (A bounded Hodge map)."
           }
         ],
@@ -517305,7 +517349,7 @@
       {
         "id": "VERIFY-ARITH-K3-FREY-MAZUR",
         "title": "Review the K3 congruence and partner theorems",
-        "scope": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
+        "scope": "Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -517314,13 +517358,195 @@
         "sources": [
           {
             "path": "arithmetic/K3_FREY_MAZUR.md",
-            "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
             "locator": "Scope of review"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the adjoint identity (7), the conjugates of the spin implementer, and the Galois action on maps before auditing the final packing estimate."
+        "next_action": "Check the Clifford trace on the common kernel, the isometry span on dual pairs and the descent at every torsion level, then the short maps and packing."
+      },
+      {
+        "id": "VERIFY-ARITH-K3-UNIFORM-IMAGE",
+        "title": "Review the uniform K3 image theorem",
+        "scope": "Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "Scope of review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the B-type ambient rows in Table 3, the scalar discrepancy on the pullback of the finite subgroup, and stabilization of the spin lattices and commutators at fixed p."
+      },
+      {
+        "id": "ARITH-K3-SPIN-NORM",
+        "title": "Spin similitude on both K3 factors",
+        "scope": "Over the common spin field of an individual surface the Clifford norm on the two half-spin realizations equals the cyclotomic character or its inverse in a consistent convention. This also identifies the reduced norm at all good odd primes.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+            "locator": "From an isometry to an integral lift, reversion and the norm following (2)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+        "title": "Semisimplicity of full residual K3 cohomology",
+        "scope": "For every K3 over a number field of degree ≤D and ℓ>C(D) of (1), the full twisted second cohomology modulo ℓ is semisimple over the algebraic closure of the coefficient field.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_FREY_MAZUR.md",
+            "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+            "locator": "Lemma (Residual semisimplicity)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "EXT-K3-SCALAR-HODGE-GROUP",
+        "title": "Zarhin’s Hodge group theorem in the scalar case",
+        "scope": "Huybrechts, Chapter 3, Theorem 3.9 (Zarhin). An irreducible polarized rational Hodge structure of K3 type with endomorphism field Q has full special orthogonal Hodge group.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "The spin module and two torsion tests, Hodge group and even Clifford invariants."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-CONNECTED-CLASSIFICATION",
+        "title": "Connected classification for restricted irreducible modules",
+        "scope": "Burness–Testerman v2, Theorem 4.1 and Table 3. For a simply connected simple algebraic group over an algebraically closed field, the tensor indecomposable restricted irreducible modules (excluding the classical natural and dual modules) remaining irreducible on a proper closed connected subgroup are the listed triples, with the characteristic-zero convention.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "Lemma (Connected spin obstruction). The ambient B rows of Table 3."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-FINIS-LAPID",
+        "title": "Bounded index reduction and lifting for a fixed simply connected group",
+        "scope": "Finis–Lapid v4, §2.1, (2.1), Proposition 3.3 and Lemma 5.13(1,4). For fixed split simply connected B₁₀ with a fixed rational embedding, at large primes each proper residual subgroup has a uniformly bounded-index subgroup in a proper connected algebraic subgroup. Integral reduction is surjective, proper open subgroups have proper reductions and proper normal subgroups of the finite spin group are central.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "Connected subgroups and the finite image, (3), and Integral images, (4)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-SPIN-TORSION-TESTS",
+        "title": "Uniform tests for a stable summand and an extra spin endomorphism",
+        "scope": "For geometric rank one with scalar Hodge endomorphisms of T, either a nontrivial proper stable free summand or a commuting endomorphism nonscalar modulo p on spin torsion at p^m, over a spin field extension of absolute degree ≤e, gives p^m≤R(e).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "The spin module and two torsion tests, including the scalar commutant."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-CONNECTED-SPIN",
+        "title": "The spin obstruction for connected subgroups of type B₁₀",
+        "scope": "In characteristic zero or odd characteristic no proper closed connected subgroup of Spin₂₁ acts irreducibly on spin. The inverse image of the unordered 7+7+7 stabilizer is a disconnected example irreducible on vectors and spin.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "Lemma (Connected spin obstruction) and the unordered decomposition."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-RESIDUAL-IMAGE",
+        "title": "Uniform Ω containment for rank-one K3 surfaces",
+        "scope": "Under the hypotheses of (1), the vector image over the spin field contains Ω modulo every ℓ above (3). Its closed local commutator is the whole integral preimage of Ω.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "Connected subgroups and the finite image through (4)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-FIXED-PRIME-DEPTH",
+        "title": "Uniform depth of the local K3 commutator at each fixed prime",
+        "scope": "Under the hypotheses of (1), for each fixed p and D the vector commutator over the spin field contains K_p(h(p,D)), including p=2 and primes dividing the primitive degree.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+            "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+            "locator": "Lemma (Uniform depth at a fixed prime)."
+          }
+        ],
+        "evidence_type": "written"
       },
       {
         "id": "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
@@ -805566,15 +805792,18 @@
           "EXT-ARITH-K3-UNIFORM-END-RINGS",
           "EXT-ARITH-K3-GRAPH-DETERMINANT",
           "EXT-K3-ABSOLUTE-HODGE",
-          "ARITH-K3-UNIFORM-BRAUER"
+          "ARITH-K3-UNIFORM-BRAUER",
+          "ARITH-K3-SPIN-NORM",
+          "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
         ],
         "conclusion": "ARITH-K3-FREY-MAZUR",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_FREY_MAZUR.md",
-          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
-          "locator": "Theorem (Uniform lifting and recurrence). Inputs through the square class criterion (5)."
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+          "locator": "Theorem (Uniform lifting and recurrence). Equations (1)–(5), polar normalization, isometry span, lifting modulo powers and Recognition by Frobenius."
         }
       },
       {
@@ -805591,7 +805820,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_FREY_MAZUR.md",
-          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
           "locator": "Recurrence from (4) and Sharpness over number fields. No uniform discriminant input for the examples."
         }
       },
@@ -805605,7 +805834,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_FREY_MAZUR.md",
-          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
           "locator": "Lemma (Integral control of adjoints)."
         }
       },
@@ -805626,7 +805855,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_FREY_MAZUR.md",
-          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
           "locator": "Short spin maps, the two covolumes and the proof of the bounded Hodge map, including (4) and (8)."
         }
       },
@@ -805642,8 +805871,119 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_FREY_MAZUR.md",
-          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
           "locator": "Counting and descent, (9) and the marked triple."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SPIN-NORM",
+        "premises": [
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-PERIOD-AND-SPIN"
+        ],
+        "conclusion": "ARITH-K3-SPIN-NORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+          "locator": "From an isometry to an integral lift, reversion and the norm following (2)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+        "premises": [
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS"
+        ],
+        "conclusion": "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_FREY_MAZUR.md",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+          "locator": "Lemma (Residual semisimplicity)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SPIN-TORSION-TESTS",
+        "premises": [
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-K3-SCALAR-HODGE-GROUP",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT"
+        ],
+        "conclusion": "ARITH-K3-SPIN-TORSION-TESTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+          "locator": "The spin module and two torsion tests, including the scalar commutant."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-CONNECTED-SPIN",
+        "premises": [
+          "EXT-K3-CONNECTED-CLASSIFICATION"
+        ],
+        "conclusion": "ARITH-K3-CONNECTED-SPIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+          "locator": "Lemma (Connected spin obstruction) and the unordered decomposition."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-RESIDUAL-IMAGE",
+        "premises": [
+          "ARITH-K3-SPIN-TORSION-TESTS",
+          "ARITH-K3-UNIFORM-BRAUER",
+          "ARITH-K3-CONNECTED-SPIN",
+          "EXT-K3-FINIS-LAPID"
+        ],
+        "conclusion": "ARITH-K3-RESIDUAL-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+          "locator": "Connected subgroups and the finite image through (4)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-FIXED-PRIME-DEPTH",
+        "premises": [
+          "ARITH-K3-SPIN-TORSION-TESTS",
+          "ARITH-K3-UNIFORM-BRAUER",
+          "ARITH-K3-CONNECTED-SPIN"
+        ],
+        "conclusion": "ARITH-K3-FIXED-PRIME-DEPTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+          "locator": "Lemma (Uniform depth at a fixed prime)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-UNIFORM-IMAGE",
+        "premises": [
+          "ARITH-K3-RESIDUAL-IMAGE",
+          "ARITH-K3-FIXED-PRIME-DEPTH",
+          "ARITH-K3-SPIN-NORM",
+          "EXT-K3-FINIS-LAPID"
+        ],
+        "conclusion": "ARITH-K3-UNIFORM-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+          "locator": "Simultaneous containment and index, the order comparison and spinor square classes."
         }
       },
       {
@@ -843593,6 +843933,15 @@
               "nodes": [
                 "EXT-HK-BRAUER-RAY-CLASSES",
                 "ARITH-HK-BRAUER-RANK-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Recognition by Frobenius, Theorem 3.1 for the finite joint residual image",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-K3-FREY-MAZUR"
               ]
             }
           ],
@@ -937172,6 +937521,15 @@
                 "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
                 "ARITH-LV-RESIDUAL-ENDOMORPHISMS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "The spin module and two torsion tests, dimension 1024 over each bounded extension",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-UNIFORM-END-RINGS",
+                "ARITH-K3-SPIN-TORSION-TESTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -937228,10 +937586,26 @@
                 "ARITH-K3-UNIFORM-BRAUER",
                 "EXT-ARITH-K3-KUMMER-DUALITY"
               ]
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "locator": "Semisimplicity at the same cutoff, comparison with Theorem 4.1(b,c)",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-RESIDUAL-SEMISIMPLICITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "The spin module and two torsion tests, qualitative comparison with Theorem 4.1(b,c)",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-SPIN-TORSION-TESTS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Checked the orthogonal and spin morphisms and integral splitting in Proposition 5.1 and Theorem 5.2. The K3 note supplies explicit degrees and trace factors. Checked the large-prime and fixed-prime hypotheses, auxiliary dimensions, both K3 transfers, level construction, trace comparison and Kummer sequence.",
+          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Checked the orthogonal and spin morphisms and integral splitting in Proposition 5.1 and Theorem 5.2. The K3 note supplies explicit degrees and trace factors. Checked the large-prime and fixed-prime hypotheses, auxiliary dimensions, both K3 transfers, level construction, trace comparison and Kummer sequence. Checked Theorem 4.1(b,c) and the quotient and idempotent argument on pp. 15–16. The two K3 notes give direct dimension-1024 arguments.",
           "local_sources": [
             {
               "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
@@ -937293,6 +937667,15 @@
               "nodes": [
                 "EXT-ARITH-K3-GRAPH-DETERMINANT",
                 "ARITH-LV-RESIDUAL-ENDOMORPHISMS"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "Two torsion tests, opposite blocks and the graph obstruction at arbitrary powers",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT",
+                "ARITH-K3-SPIN-TORSION-TESTS"
               ]
             }
           ],
@@ -937587,6 +937970,15 @@
                 "ARITH-K3-INTEGRAL-SPIN-FACTORS",
                 "ARITH-K3-FREY-MAZUR",
                 "ARITH-K3-SPIN-ADJOINT"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "The spin module and two torsion tests, §1.2 and Lemma 1.7 for the vector action and norm",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-K3-SPIN-NORM",
+                "ARITH-K3-INTEGRAL-SPIN-FACTORS"
               ]
             }
           ],
@@ -937891,7 +938283,8 @@
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=135",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=29",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=27",
-            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=55"
           ],
           "resource_type": "book",
           "uses": [
@@ -937942,10 +938335,19 @@
                 "EXT-K3-GLOBAL-TORELLI",
                 "ARITH-K3-NOETHER-LEFSCHETZ-LIST"
               ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "The spin module and two torsion tests, Chapter 3 Theorem 3.9 for endomorphism field Q",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-SCALAR-HODGE-GROUP",
+                "ARITH-K3-SPIN-TORSION-TESTS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287. Read the integral Hodge and Kähler class hypotheses and proof in Chapter 7, §§5.2–5.5. Also checked the linear system statements in Chapter 2, Theorem 2.7 and Proposition 3.5."
+          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287. Read the integral Hodge and Kähler class hypotheses and proof in Chapter 7, §§5.2–5.5. Also checked the linear system statements in Chapter 2, Theorem 2.7 and Proposition 3.5. Checked the irreducibility, polarization and endomorphism-field hypotheses of Chapter 3 Theorem 3.9 on p. 55."
         },
         {
           "id": "REF-K3-VALLONI-NEIGHBORS",
@@ -939330,7 +939732,9 @@
           "citation": "D. Goel, Hexagon 2612.04096v3, Theorems A and C and Lemma 7.1.",
           "urls": [
             "https://hexagonmath.org/pdf/2612.04096v3#page=2",
-            "https://hexagonmath.org/pdf/2612.04096v3#page=17"
+            "https://hexagonmath.org/pdf/2612.04096v3#page=17",
+            "https://hexagonmath.org/pdf/2612.04096v3#page=14",
+            "https://hexagonmath.org/pdf/2612.04096v3#page=16"
           ],
           "resource_type": "paper",
           "uses": [
@@ -939342,10 +939746,108 @@
                 "ARITH-LOMBARDO-VERZOBIO",
                 "ARITH-LV-NONCM-EIGENVALUE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "Opening comparison, uniform depth and simultaneous containment",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-SPIN-TORSION-TESTS",
+                "ARITH-K3-FIXED-PRIME-DEPTH",
+                "ARITH-K3-UNIFORM-IMAGE"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the statements and §§2.1 and 7. The projective statement at inert primes leaves a scalar to control. Comparison only."
+          "verification_basis": "Read the statements and §§2.1 and 7. The projective statement at inert primes leaves a scalar to control. Comparison only. Read the finite-level tests, fixed-prime limits, logarithms and adelic argument on pp. 14–17. The K3 argument adapts the method and gives its own proof. Inspected PDF SHA-256 4971f9463620f060f0b3e2fde75583d4d8b55b5941b529508e9ed864f6ee3057."
+        },
+        {
+          "id": "REF-K3-CADORET-MOONEN-ADELIC",
+          "title": "Integral and adelic aspects of the Mumford-Tate conjecture",
+          "citation": "A. Cadoret and B. Moonen, arXiv:1508.06426v1, Theorem B.",
+          "urls": [
+            "https://arxiv.org/pdf/1508.06426#page=2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "Opening comparison, Theorem B after the initial field extension",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-UNIFORM-IMAGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c."
+        },
+        {
+          "id": "REF-K3-GOEL-INTEGRAL-MT",
+          "title": "The integral Mumford–Tate conjecture holds across all primes. Arithmetic Brauer groups are finite",
+          "citation": "D. Goel, Hexagon 2612.09259v1, Theorem 1.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.09259v1#page=3"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "Opening comparison, Theorem 1.1 for a fixed finite collection",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-UNIFORM-IMAGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the setup on pp. 2–3 and the independence of the prime for the local indices. No result of this preprint is assumed. Inspected PDF SHA-256 1e964238545906f1ed1b4987e59a8490d2abc15c83c30b59650ecaa33789f4c0."
+        },
+        {
+          "id": "REF-K3-FINIS-LAPID",
+          "title": "An approximation principle for congruence subgroups",
+          "citation": "T. Finis and E. Lapid, arXiv:1308.3604v4, (2.1), Proposition 3.3 and Lemma 5.13(1,4).",
+          "urls": [
+            "https://arxiv.org/pdf/1308.3604#page=21",
+            "https://arxiv.org/pdf/1308.3604#page=11"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "Connected subgroups and the finite image and Integral images, (3)–(4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-FINIS-LAPID",
+                "ARITH-K3-RESIDUAL-IMAGE",
+                "ARITH-K3-UNIFORM-IMAGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read §2.1, the open subgroup assertion on p. 11, the simply connected hypothesis and Nori and Jordan argument on pp. 21–23, and the normal subgroup assertion on p. 48. Applied only to a fixed split spin group. Inspected PDF SHA-256 969fcaef8193d729e309829ee46287ec103a87f742dfecdc6f0139b2d82dd820."
+        },
+        {
+          "id": "REF-K3-BURNESS-TESTERMAN",
+          "title": "Irreducible subgroups of simple algebraic groups – a survey",
+          "citation": "T. C. Burness and D. M. Testerman, arXiv:1803.01174v2, Theorem 4.1 and Table 3.",
+          "urls": [
+            "https://arxiv.org/pdf/1803.01174#page=11"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "locator": "Connected spin obstruction, ambient type B₁₀",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-CONNECTED-CLASSIFICATION",
+                "ARITH-K3-CONNECTED-SPIN"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the corrected classification statement, conventions and B rows on pp. 11–14 and 25–28. Checked the characteristic-zero inclusion on the printed page. The underlying classification is imported. Inspected PDF SHA-256 cc6f1729ea13c02f7f94a43d717dbb1abb98a32115e0911955f6b20c8c791b6d."
         }
       ],
       "internal_citations": [
@@ -950044,10 +950546,10 @@
             "ARITH-K3-FREY-MAZUR-SHARPNESS",
             "ARITH-K3-HODGE-PARTNERS"
           ],
-          "application": "Apply graph lifting blockwise to the spin matrix and its inverse. Use absolute Hodge morphisms for descent, geometric mixed determinants for the short maps and strong Torelli for the two counts.",
-          "inspection_scope": "Read the graph determinant proof, both regular discriminant clauses and the bridge, the spin norm and period motive statements, the two example constructions and the Torelli hypotheses.",
+          "application": "Apply graph lifting blockwise to the spin matrix and its inverse. Use absolute Hodge morphisms for descent, geometric mixed determinants for the short maps and strong Torelli for the two counts. Use the quotient projector and the Clifford trace to obtain semisimplicity, span by isometries after scalar extension, then descend and compare traces.",
+          "inspection_scope": "Read the graph determinant proof, both regular discriminant clauses and the bridge, the spin norm and period motive statements, the two example constructions and the Torelli hypotheses. Checked OSZ Theorem 4.1 and Lenstra Theorem 3.1 and the application to joint residual images.",
           "novelty_limit": "The graph formula, period theory, polarization twists and the input surfaces are prior results. No priority claim for the transfer or bounds.",
-          "remaining_obligation": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
+          "remaining_obligation": "Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.",
           "references": [
             {
               "paper_id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
@@ -950068,6 +950570,16 @@
               "paper_id": "REF-K3-VALLONI-NEIGHBORS",
               "locator": "Conjecture 1.4 and Theorem 1.6",
               "statement": "The geometric isometry count is proposed uniformly. The fixed-reference finiteness theorem assumes integral Hodge endomorphism ring Z."
+            },
+            {
+              "paper_id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
+              "locator": "Theorem 4.1(b,c)",
+              "statement": "Uniform discriminants in all dimensions imply qualitative residual semisimplicity and the commutant theorem for abelian varieties."
+            },
+            {
+              "paper_id": "EXT-MOONSHOT-LENSTRA-CHEBOTAREV-NATURAL-DENSITY",
+              "locator": "Theorem 3.1",
+              "statement": "Every conjugacy class in the finite Galois quotient occurs with positive density."
             }
           ],
           "proof_sources": [
@@ -950093,8 +950605,18 @@
             },
             {
               "path": "arithmetic/K3_FREY_MAZUR.md",
-              "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+              "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
               "locator": "Equations (1)–(9) and the two sharpness propositions"
+            },
+            {
+              "path": "arithmetic/sources/lenstra-chebotarev-density-notes.pdf",
+              "sha256": "695466dfe7053b18957adf0e17207bc6829cccf9b51c320fe93f93e3dbc9cd94",
+              "locator": "Theorem 3.1, pp. 3–4"
+            },
+            {
+              "path": "arithmetic/sources/orr-skorobogatov-zarhin-1809.01440v3.pdf",
+              "sha256": "ed1073c4843c50c084ae78e89910be42f313f3f5efbfa121bbdd48e72eeec967",
+              "locator": "Theorem 4.1, pp. 15–16"
             }
           ]
         },
@@ -950188,6 +950710,71 @@
               "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
               "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
               "locator": "Equations (1)–(3), both image cases and quartic cosets"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-K3-UNIFORM-IMAGE",
+          "title": "From bounded extensions to a uniform orthogonal image",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-SPIN-TORSION-TESTS",
+            "ARITH-K3-CONNECTED-SPIN",
+            "ARITH-K3-RESIDUAL-IMAGE",
+            "ARITH-K3-FIXED-PRIME-DEPTH",
+            "ARITH-K3-UNIFORM-IMAGE"
+          ],
+          "application": "Apply the connected classification to the inverse image of the vector image in Spin after bounded index. At a fixed prime apply it to the limit of spin images. Compare the finite simple quotients, then account for the cyclotomic square classes.",
+          "inspection_scope": "Checked the fixed-variety scopes, the spin norm and discriminant hypotheses, Finis–Lapid §3.2 and the B-type rows of the corrected classification. Read Goel’s fixed-prime argument for abelian surfaces and checked the adaptation to the orthogonal lattices.",
+          "novelty_limit": "Cadoret–Moonen treats an individual K3. Goel’s integral theorem concerns fixed cohomology and his abelian surface paper supplies the compactness method. No priority claim.",
+          "remaining_obligation": "Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.",
+          "references": [
+            {
+              "paper_id": "REF-K3-CADORET-MOONEN-ADELIC",
+              "locator": "Theorem B",
+              "statement": "Adelic openness for a fixed K3."
+            },
+            {
+              "paper_id": "REF-K3-GOEL-INTEGRAL-MT",
+              "locator": "Theorem 1.1",
+              "statement": "Uniform local indices for fixed cohomology."
+            },
+            {
+              "paper_id": "REF-LV-GOEL-SERRE-SURFACES",
+              "locator": "Theorem B, §§6.1–6.4",
+              "statement": "Bounded-degree adelic image for tuples of abelian surfaces under the stated geometric endomorphism and nonisogeny hypotheses."
+            },
+            {
+              "paper_id": "REF-K3-FINIS-LAPID",
+              "locator": "Proposition 3.3",
+              "statement": "Put a bounded-index subgroup of a proper finite subgroup in a proper connected subgroup for a fixed simply connected group at large primes."
+            },
+            {
+              "paper_id": "REF-K3-BURNESS-TESTERMAN",
+              "locator": "Theorem 4.1 and Table 3",
+              "statement": "Connected irreducible triples in characteristic zero and positive characteristic for the specified restricted modules."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-HUYBRECHTS",
+              "locator": "Chapter 3 Theorem 3.9",
+              "statement": "Scalar endomorphism field gives the special orthogonal Hodge group."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+              "locator": "Two torsion tests through Simultaneous containment and index."
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+              "locator": "Spin norm following (2)."
+            },
+            {
+              "path": "arithmetic/UNIFORM_K3_BRAUER.md",
+              "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
+              "locator": "Integral spin factors and (4)–(5)."
             }
           ]
         }
@@ -1295226,14 +1295813,16 @@
         },
         {
           "path": "arithmetic/K3_FREY_MAZUR.md",
-          "sha256": "30232facadf1ac88fd33c6c0555a467cc6ea6d501164b9f0a1320678d2976d81",
+          "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
           "role": "proof",
           "claims": [
             "ARITH-K3-FREY-MAZUR",
             "ARITH-K3-FREY-MAZUR-SHARPNESS",
             "ARITH-K3-HODGE-PARTNERS",
             "ARITH-K3-SPIN-ADJOINT",
-            "ARITH-K3-SHORT-HODGE-MAP"
+            "ARITH-K3-SHORT-HODGE-MAP",
+            "ARITH-K3-SPIN-NORM",
+            "ARITH-K3-RESIDUAL-SEMISIMPLICITY"
           ],
           "dependencies": [
             "EXT-K3-ABSOLUTE-HODGE",
@@ -1295246,12 +1295835,13 @@
             "EXT-ARITH-K3-GRAPH-DETERMINANT",
             "ARITH-K3-UNIFORM-BRAUER",
             "ARITH-K3-INVARIANT-NEF",
-            "ARITH-K3-AMPLE-UPGRADE"
+            "ARITH-K3-AMPLE-UPGRADE",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
           ],
           "gaps": [
             "VERIFY-ARITH-K3-FREY-MAZUR"
           ],
-          "explanation": "Full spin transfer, recurrence, the two pairing obstructions and uniform counting by transporting an ample class with the full lattice.",
+          "explanation": "Clifford trace semisimplicity, lifting arbitrary residual isomorphisms, Frobenius recognition, recurrence, pairing examples and counting.",
           "statements": [
             {
               "locator": "Theorem (Uniform lifting and recurrence).",
@@ -1295266,7 +1295856,7 @@
             {
               "locator": "Theorem (Uniform partner count).",
               "kind": "theorem",
-              "line": 30,
+              "line": 42,
               "title": "Theorem (Uniform partner count).",
               "nodes": [
                 "ARITH-K3-HODGE-PARTNERS"
@@ -1295274,9 +1295864,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Residual semisimplicity).",
+              "kind": "lemma",
+              "line": 146,
+              "title": "Lemma (Residual semisimplicity).",
+              "nodes": [
+                "ARITH-K3-RESIDUAL-SEMISIMPLICITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Rank one and multiplier two).",
               "kind": "proposition",
-              "line": 268,
+              "line": 420,
               "title": "Proposition (Rank one and multiplier two).",
               "nodes": [
                 "ARITH-K3-FREY-MAZUR-SHARPNESS"
@@ -1295286,7 +1295886,7 @@
             {
               "locator": "Proposition (Failure of rational similarity).",
               "kind": "proposition",
-              "line": 306,
+              "line": 458,
               "title": "Proposition (Failure of rational similarity).",
               "nodes": [
                 "ARITH-K3-FREY-MAZUR-SHARPNESS"
@@ -1295296,7 +1295896,7 @@
             {
               "locator": "Lemma (Integral control of adjoints).",
               "kind": "lemma",
-              "line": 368,
+              "line": 520,
               "title": "Lemma (Integral control of adjoints).",
               "nodes": [
                 "ARITH-K3-SPIN-ADJOINT"
@@ -1295306,10 +1295906,78 @@
             {
               "locator": "Lemma (A bounded Hodge map).",
               "kind": "lemma",
-              "line": 438,
+              "line": 590,
               "title": "Lemma (A bounded Hodge map).",
               "nodes": [
                 "ARITH-K3-SHORT-HODGE-MAP"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+          "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-UNIFORM-IMAGE",
+            "ARITH-K3-SPIN-TORSION-TESTS",
+            "ARITH-K3-CONNECTED-SPIN",
+            "ARITH-K3-RESIDUAL-IMAGE",
+            "ARITH-K3-FIXED-PRIME-DEPTH"
+          ],
+          "dependencies": [
+            "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+            "ARITH-K3-SPIN-NORM",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "EXT-K3-SCALAR-HODGE-GROUP",
+            "EXT-K3-CONNECTED-CLASSIFICATION",
+            "EXT-K3-FINIS-LAPID"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-IMAGE"
+          ],
+          "explanation": "Spin torsion tests over bounded extensions, connected and disconnected cases, uniform large-prime and fixed-prime images and adelic index.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform residual and adelic image).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (Uniform residual and adelic image).",
+              "nodes": [
+                "ARITH-K3-UNIFORM-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Two torsion tests).",
+              "kind": "lemma",
+              "line": 92,
+              "title": "Lemma (Two torsion tests).",
+              "nodes": [
+                "ARITH-K3-SPIN-TORSION-TESTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Connected spin obstruction).",
+              "kind": "lemma",
+              "line": 127,
+              "title": "Lemma (Connected spin obstruction).",
+              "nodes": [
+                "ARITH-K3-CONNECTED-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Uniform depth at a fixed prime).",
+              "kind": "lemma",
+              "line": 236,
+              "title": "Lemma (Uniform depth at a fixed prime).",
+              "nodes": [
+                "ARITH-K3-FIXED-PRIME-DEPTH"
               ],
               "mapping_kind": "exact-statement"
             }

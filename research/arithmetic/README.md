@@ -3222,9 +3222,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two integral spin factors for the full K3 lattice | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
 | Explicit uniform geometric Brauer bounds for all K3 surfaces | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
 | A degree-only torsion level and at most 21 Brauer–Manin tests | Internal result | proved | [Source](UNIFORM_K3_BRAUER.md) |
-| A Frey–Mazur principle for K3 surfaces at every Picard rank | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
+| K3 recognition from a single residual representation or Frobenius traces | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | Two limits on the pairing in K3 congruences | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | A polynomial count of K3 Hodge partners and congruent K-forms | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
+| Uniform residual and adelic images for rank-one K3 surfaces | Internal result | proved | [Source](K3_UNIFORM_IMAGE.md) |
 | The local–global conjecture of Lombardo and Verzobio for abelian surfaces | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
 | A simultaneous nonsplit element over every bounded extension | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
 | An exact test for simple quartic CM counterexamples | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
@@ -3274,7 +3275,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Counting bounded-degree Picard jumps on curves in K3 moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 | Counting bounded-degree special points on curves in cubic fourfold moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 
-**Computed obligations:** 270 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 271 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3504,7 +3505,8 @@ Scope limits:
 - For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 - The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
 - For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
-- One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
+- For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.
+- For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 - At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
@@ -3701,7 +3703,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
 - **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
 - **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
-- **verification / open:** [Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.](K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
+- **verification / open:** [Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.](K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
+- **verification / open:** [Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.](K3_UNIFORM_IMAGE.md) — VERIFY-ARITH-K3-UNIFORM-IMAGE
 - **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE

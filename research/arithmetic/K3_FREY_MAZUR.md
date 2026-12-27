@@ -10,15 +10,27 @@ A Hodge isomorphism by itself carries no condition on the pairing.
 
 **Theorem (Uniform lifting and recurrence).**
 
-Let \([K:\mathbb Q]\le D\), \(X,Y/K\) be K3 surfaces, and \(\ell>C(D)\)
-prime, with (1) below. Every \(G_K\)-equivariant isometry
-\(u:H_X/\ell\to H_Y/\ell\) lifts to an element of \(L_K(X,Y)\) of index
-prime to \(\ell\). It also lifts to an exact isometry in
-\(L_K(X,Y)\otimes\mathbb Z_\ell\). In particular the following are equivalent.
+Let \([K:\mathbb Q]\le D\), let \(X,Y/K\) be K3 surfaces and fix
+**any** prime \(\ell>C(D)\) with (1) below. The following are equivalent.
 
-1. Such a residual isometry exists for **one** prime above the cutoff.
+1. \(H_X/\ell\simeq H_Y/\ell\) as \(G_K\)-modules, with no pairing condition.
 2. There is a \(K\)-compatible rational Hodge isomorphism on full cohomology.
-3. Such residual isometries exist for infinitely many primes.
+3. Equivariant residual **isometries** exist for infinitely many primes.
+4. The two residual Frobenius traces at this \(\ell\) agree on a set of
+   common good places of density one away from \(\ell\). Equivalently,
+   the residual characteristic polynomials agree at almost all good places.
+
+In particular one prime in condition 1 implies **every** prime above
+the cutoff. When these conditions hold, for every \(n\ge1\) reduction gives
+\[
+ L_K(X,Y)/\ell^n \ \xrightarrow{\ \sim\ }\
+ \operatorname{Hom}_{G_K}(H_X/\ell^n,H_Y/\ell^n).
+\]
+Thus every given equivariant isomorphism lifts to an integral compatible
+Hodge map of index prime to \(\ell\). An isometry also lifts to an exact
+isometry in \(L_K(X,Y)\otimes\mathbb Z_\ell\). Existence of an isometry
+at the **specified** prime has an extra square-class condition in the
+rank-one scalar case below.
 
 In particular \(T_{X,\mathbb Q}\simeq T_{Y,\mathbb Q}\) as Hodge structures,
 compatibly over \(K\), and the Picard ranks agree. This holds at every
@@ -39,15 +51,18 @@ The polynomial \(P_{\rm FM}(D)\) in (9) below bounds both of the following count
   degree at most \(D\) and \(T_{Y,\mathbb Q}\simeq T_{X_0,\mathbb Q}\)
   as Hodge structures. The isomorphism need have no arithmetic compatibility.
 
-For the first count we use the descent information in condition 2.
-Both counts allow every polarization degree. We count surfaces, forgetting
+The first count also covers condition 4 with the prime varying. We use
+the descent information in condition 2. Both counts allow every polarization degree. We count surfaces, forgetting
 all maps and primes. The [geometric Hodge count](K3_ISOGENY_CLASSES.md)
 also follows from the rank-28 polarized Clifford construction. Here
 dimension 1024 suffices for the discriminant bound, and the same
 estimate retains the ground-field forms in the first count.
 
-The lifting argument uses a single matrix on the **sum** of the two spin
-modules. Lift this matrix and its inverse separately, then pair their
+Over the algebraic closure of the residue field, polar normalization
+gives an equivariant isometry. The equivariant isometries span the full
+space of maps in this situation, so linear descent recovers even the
+original map. To lift an isometry use a single matrix on the **sum**
+of the two spin modules. Lift this matrix and its inverse separately, then pair their
 composite with Clifford vectors. For counting, the lifts themselves can
 be arbitrarily large. We find short maps spanning the two spin Hom spaces,
 and use their pairings to transport an entire marked lattice to the fixed
@@ -92,7 +107,8 @@ We use the following inputs.
 These are written deductions with the indicated uniform endomorphism
 input. The proof works with any uniform regular discriminant bound in
 dimension 1024 substituted for \((aE)^a\). The polynomial dependence
-uses the stated power bound.
+uses the stated power bound. The [uniform image theorem](K3_UNIFORM_IMAGE.md)
+uses the same spin factors and discriminant input in the rank-one scalar case.
 
 ## The Galois action on Hodge maps
 
@@ -126,14 +142,80 @@ the bilinear adjoint \(^*\) for \(b\), since it does so étale locally.
 Every rational Hodge map takes \(N\) to \(N\) by Lefschetz \((1,1)\),
 and takes \(T\) to \(T\) by applying this also to its adjoint.
 
+## Semisimplicity at the same cutoff
+
+**Lemma (Residual semisimplicity).**
+
+The representation \(H_X/\ell\)
+is semisimple, also after extension to \(k=\overline{\mathbb F}_\ell\).
+
+For comparison [Orr–Skorobogatov–Zarhin v3, Theorem 4.1(b,c)](sources/orr-skorobogatov-zarhin-1809.01440v3.pdf#page=15)
+gives qualitative semisimplicity and the commutant for abelian torsion
+under discriminant bounds in all dimensions. Here is a direct proof
+retaining dimension 1024 and (1).
+
+Work over the spin field \(F\). For any abelian variety \(A/F\) of
+dimension 512 and stable subspace \(W\subset A[\ell]\), let
+\(\alpha:A\to B=A/W\) be the quotient over \(F\). The trace pairing
+on \(\operatorname{End}_F(A\times B)\) has determinant of absolute value
+\[
+                  \Delta(A)\Delta(B)D(A,B)^2
+\]
+by pairing opposite blocks, in the [mixed trace notation](UNIFORM_K3_BRAUER.md#one-determinant-for-the-projection-and-the-graph).
+This is at most \(2^{2048}(aE)^a\), so \(D(A,B)\le R\).
+Applying the same bound to \(A^2,B^2\) bounds \(\Delta(A)^4,\Delta(B)^4\)
+by that number. Thus each factor is prime to \(\ell\). Modulo \(\ell\)
+this endomorphism algebra is semisimple. Indeed its Jacobson radical
+is nilpotent, so every product with a member of the radical acts
+nilpotently on torsion and has zero trace. The reduced homological
+trace is exactly this trace by comparison, and the pairing is perfect.
+
+In a product of matrix rings over division rings every matrix \(a_0\)
+admits \(b_0\) with \(a_0 b_0 a_0=a_0\), by splitting image and kernel.
+Apply this to the off-diagonal block \(\alpha\) and take the opposite
+block \(\beta\) of the resulting inverse on the image. On \(A[\ell]\),
+\(1-\beta\alpha\) is an equivariant projector onto \(W\). This proves
+semisimplicity, and gives it for the duals and hence the sum \(S_X/\ell\).
+
+Here is a Clifford argument for passing to \(V=H_X/\ell\). Every
+nondegenerate stable subspace splits orthogonally. A simple submodule
+with degenerate pairing is totally isotropic, say \(U\). Write \(\gamma\)
+for vector multiplication on \(S_X/\ell\). Take an equivariant projector
+\(e\) onto
+\[
+                 S_0=\bigcap_{u\in U}\ker \gamma(u).
+\]
+This stable space has dimension \(r=2^{11-\dim U}\), by completing \(U\)
+over \(k\) to a maximal isotropic space and using the exterior model.
+Define the equivariant \(P\) by
+\[
+             b(Px,y)=r^{-1}\operatorname{Tr}(\gamma(y)\gamma(x)e).
+\]
+Then \(P|_U=0\) and \(P+P^*=1\), so \(P\) acts by 1 modulo \(U^\perp\).
+For \(x,y\in U^\perp\) both operators preserve \(S_0\), by anticommutation
+with \(\gamma(U)\). The trace in the formula is the trace on \(S_0\), symmetric
+in \(x,y\) by cyclicity. Hence \(P\) acts by \(1/2\) on \(U^\perp/U\).
+Thus \(P\) induces an automorphism of \(V/U\) while killing \(U\),
+so \(\operatorname{im}P\) complements \(U\). Every simple
+submodule thus splits, which gives semisimplicity by induction (a
+retraction restricts to any submodule containing its target).
+
+An equivariant retraction over \(F\) onto a \(G_K\)-submodule can be
+averaged over the cosets of \(G_F\), since \([F:K]\le c<\ell\) with
+\(c\) as in (1). Finally the finite-dimensional image algebra of the
+group algebra on a semisimple module is semisimple, and stays so over
+\(k\) since the base field is perfect. \(\square\)
+
 ## From an isometry to an integral lift
 
+First work over \(k\) and take any equivariant isometry
+\(u:H_X\otimes k\to H_Y\otimes k\). Galois acts trivially on coefficients.
 Over the compositum of the spin fields let \(g_X,g_Y\) denote the
-residual actions on the sums \(S_X/\ell,S_Y/\ell\). By comparison
-\(H_X/\ell\) is the twisted second étale cohomology in the question
+residual actions on the sums \(S_X\otimes k,S_Y\otimes k\). By comparison
+\(H_X/\ell\) is the twisted second étale cohomology
 (the integral third cohomology vanishes). The isometry \(u\) induces
 an isomorphism of Clifford algebras, implemented by an invertible matrix
-\(U:S_X/\ell\to S_Y/\ell\), unique up to scalar. Indeed the images of
+\(U:S_X\otimes k\to S_Y\otimes k\), unique up to scalar. Indeed the images of
 the matrix units provide a basis by transporting a generator of the
 first diagonal line. We have
 \[
@@ -158,25 +240,70 @@ reduce the equal units, so no assertion about perfection of a reduced
 polarization is needed. Taking norms of \(g_Y=\chi U g_X U^{-1}\)
 now gives the claim.
 
-Kill \(\chi\) at cost at most two. The absolute degree is at most
-\(2c^2 D\le E\). Lift all blocks of \(U\) and \(U^{-1}\) by the graph
-estimate, obtaining integral Hodge maps \(A:S_X\to S_Y\) and
-\(B:S_Y\to S_X\). Define the integral Hodge map \(\Phi(A,B)\) by
+Kill \(\chi\) at cost at most two, even over \(k\). The absolute degree
+is at most \(2c^2D\le E\). Each block of \(U,U^{-1}\) is now a linear
+combination over \(k\) of equivariant blocks over \(\mathbb F_\ell\),
+since equivariance is a system of linear equations over that field.
+Lift the latter blocks by the graph estimate. Thus \(U,U^{-1}\) are
+reductions with coefficients in \(k\) of integral spin Hodge maps in
+the two directions. For such integral maps \(A,B\), define the integral
+Hodge map \(\Phi(A,B)\) by
 \[
  b_Y(\Phi(A,B)x,y)=
       \operatorname{Tr}_{S_Y}\big(c_Y(y)A c_X(x)B\big).              \tag{3}
 \]
-Unimodularity gives integrality. The two traces of 512 in the spin
-construction give \(\Phi(A,B)\equiv1024u\bmod\ell\). We used the
-inverse identity only after reduction.
+Unimodularity gives integrality. Extend the reduction of (3) bilinearly
+to \(k\). The two traces of 512 give \(\overline\Phi(U,U^{-1})=1024u\).
+Sum the integral maps (3) over the finite image on \(L\) before
+extending coefficients. Since \(u\) is equivariant, the same combination
+of the sums reduces to \(1024s u\), where \(s\le G\) is the order of
+that image. Hence \(u\) lies in the image of \(L_K(X,Y)\otimes k\).
 
-Sum (3) over the finite image on \(L\), of order \(s\le G\). Every
-summand reduces to \(1024u\) because \(u\) is defined over \(K\).
-Multiply by an integer inverse of \(1024s\bmod\ell\). The resulting
-\(F\in L_K(X,Y)\) reduces to \(u\) and has nonzero determinant prime
-to \(\ell\). This proves the integral assertion without dividing by
-a Picard discriminant. For the local isometry, \(F^*F=1+Z\) with
-\(Z\equiv0\bmod\ell\). Then
+## Recovering the original map
+
+Let \(f\) be any equivariant residual isomorphism. The self-adjoint
+\(a_0=f^*f\) is invertible. Over \(k\) choose a polynomial \(p\) with
+\(p(a_0)^2=a_0^{-1}\). At a root \(\lambda\ne0\) of the minimal
+polynomial choose a square root of \(\lambda^{-1}\) and lift it
+successively modulo the powers of \(t-\lambda\) to a square root of
+\(t^{-1}\). The derivative in the unknown is a unit. Combine the
+solutions by Chinese remainders. This includes nontrivial Jordan blocks.
+With the adjoint extended linearly, \(u=f p(a_0)\) is an equivariant
+isometry over \(k\).
+
+In fact all equivariant maps over \(k\) lie in the span of such
+isometries. Via \(u\) it suffices to show that the isometries in the
+commutant on \(V_k=H_X\otimes k\) span that commutant. By semisimplicity
+and Schur's lemma the commutant is a product of matrix algebras on
+multiplicity spaces. The pairing couples only dual simple types. On a
+self-dual type the unique invariant form on the simple factor, up to
+scale, is symmetric or alternating by transposition. The multiplicity
+form has the same symmetry. The isometries on this block are therefore
+a full orthogonal or symplectic group. On a pair of distinct dual types
+they are \((g,g^{-t})\) in dual bases.
+
+The span is an algebra. Changing sign on one block or dual pair isolates
+its identity by subtraction and division by two. Orthogonal sign changes
+in an orthonormal basis give all coordinate projections, and permutations
+give all matrix units. In a symplectic block the transvections minus the
+identity give \(x\mapsto\langle x,v\rangle v\). Products give every
+\(x\mapsto\langle x,w\rangle v\) up to scalar, inserting a vector pairing
+nontrivially with both when necessary. In a dual pair use
+\((zI,z^{-1}I)\) with \(z^2\ne1\) to separate its two identities.
+Invertible matrices span each algebra, since adding a suitable scalar
+makes any matrix invertible. This proves the span assertion.
+
+Consequently reduction of \(L_K(X,Y)\) is surjective already over
+\(\mathbb F_\ell\), since its cokernel vanishes over \(k\). It is
+injective modulo \(\ell\) by saturation. At level \(\ell^n\) successively
+subtract an integral lift of the reduction and divide the difference by
+\(\ell\) to get an equivariant map at level \(\ell^{n-1}\). This proves
+the stated bijection at every depth. An integral lift \(F\) of an
+isomorphism has nonzero determinant prime to \(\ell\), proving
+\(1\Rightarrow2\).
+
+For an isometry at level \(\ell^n\), we have \(F^*F=1+Z\) with
+\(Z\equiv0\bmod\ell^n\). Then
 \[
                   F(1+Z)^{-1/2}
 \]
@@ -185,6 +312,28 @@ denominators, and \(Z\) is self-adjoint. The limit lies in the claimed
 lattice since \(L_K\) is saturated in integral maps (the defining
 conditions are rational linear or torsion-free) and is closed after
 completion.
+
+## Recognition by Frobenius
+
+Condition 2 gives equal characteristic polynomials for every Galois
+element on rational \(\ell\)-adic cohomology. These polynomials are
+integral at \(\ell\) and thus agree after reduction, giving 4. Conversely
+apply [Chebotarev, Lenstra Theorem 3.1](sources/lenstra-chebotarev-density-notes.pdf#page=3)
+to the finite Galois extension cut out by the two residual actions
+together. Each conjugacy class has positive density, so 4 gives equal
+traces on the whole joint image. Either Frobenius convention works.
+
+Over \(k\) the image of the group algebra on the direct sum of the two
+modules is a product of full matrix algebras by semisimplicity. The
+trace functionals agree on this algebra by linearity. On a diagonal
+matrix unit in each factor they read off the two multiplicities modulo
+\(\ell\). Since each is at most \(22<\ell\), they agree as integers.
+This gives an isomorphism over \(k\). The determinant on the space of
+equivariant maps over \(\mathbb F_\ell\) is therefore a nonzero polynomial
+of degree at most 22, and cannot vanish on that whole vector space by
+univariate interpolation in each variable. This gives 1. In particular
+\(2\Rightarrow1\) works at **each** allowed prime, and 3 implies 2 by
+choosing any sufficiently large isometry prime.
 
 ## Recurrence and the square class
 
@@ -228,7 +377,7 @@ by unimodular gluing, and taking determinants gives (5) since
 is a scalar multiple of \(f_0\). Thus a rational Hodge isometry exists
 exactly for the trivial square class.
 
-For each \(\ell>C(D)\), congruence is equivalent to existence of
+For each \(\ell>C(D)\), **isometric** congruence is equivalent to existence of
 \(f_0\) as above, \(K\)-compatibility of \(f_0\), and
 \(m_0\in\mathbb Z_\ell^{\times2}\). In fact \(d_X,d_Y\le512R\) by the
 [rank-one discriminant bound](UNIFORM_K3_BRAUER.md), so both orthogonal
@@ -238,6 +387,9 @@ Here \(m_0\) is \(\ell\)-integral by the perfect local pairings, hence
 a square unit by Hensel. Conversely rescale \(f_0\) locally, and match the
 two trivial Picard lines using (5). In particular, if the primitive
 degrees agree, one such congruence forces a rational Hodge isometry.
+For the multiplier-two example below, condition 1 holds at every large
+prime, including primes where 2 is a nonsquare and no residual isometry
+exists over the prime field.
 
 ## Sharpness over number fields
 
@@ -562,7 +714,8 @@ fields is asserted.
 
 This is an internal written proof. Independent review should check the
 spin similitude and integral level input, absolute Hodge descent, the
-normalization in (7), the coefficient argument after (4), and the
-passage from the marked triples to \(K\)-forms. The imported endomorphism
+quotient projector and Clifford trace on \(S_0\), the span over \(k\),
+the multiplicity argument, the normalization in (7), the coefficient
+argument after (4), and the passage from the marked triples to \(K\)-forms. The imported endomorphism
 theorem and the published examples' point counts were not replayed here.
 There is no claim of external review, formal verification or priority.
