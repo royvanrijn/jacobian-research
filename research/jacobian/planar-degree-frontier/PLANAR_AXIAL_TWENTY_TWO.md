@@ -393,8 +393,9 @@ gives geometric degree \(21r\) and leading coefficient degree
 gives the corollary by the
 [partial-degree reduction](PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md)
 and [numerical Weyl transfer](PARTIAL_DEGREE_FOURTEEN_AND_WEYL_TRANSFER.md#the-weyl-to-plane-transfer-with-partial-degrees).
-This leaves \(r=26\) and further counts open. It does not give
-an unrestricted partial-degree-\(24\) theorem.
+The [forced split](PLANAR_AXIAL_TWENTY_SIX.md) and
+[large-group exclusion](PLANAR_AXIAL_LARGE_GROUP.md) treat
+\(r=26\). Unrestricted partial degree 24 remains open.
 
 Run `python3 verify_axial_twenty_two.py` here with python-flint.
 The checker imports the preceding partition enumeration and

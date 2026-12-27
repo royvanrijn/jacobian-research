@@ -35,8 +35,8 @@ choices of the residue equations,
  v\left(\sum_{A_0(y_i)=0} y_i^j D_i^{-6/5}V_i\right)
                     =(53/5-j)\delta\qquad(0\le j\le11).
 \]
-This imposes twelve conditions on the remaining group. Existence
-of a pair realizing the split is open.
+The [large-group exclusion](PLANAR_AXIAL_LARGE_GROUP.md) uses
+these twelve conditions to rule out the split.
 
 ## Inputs and notation
 

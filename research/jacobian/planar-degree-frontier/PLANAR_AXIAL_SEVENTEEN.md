@@ -594,8 +594,8 @@ The [partial-degree reduction](PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md)
 and [numerical Weyl transfer](PARTIAL_DEGREE_FOURTEEN_AND_WEYL_TRANSFER.md#the-weyl-to-plane-transfer-with-partial-degrees)
 therefore give the corollary at \(84\cdot22=1848\).
 The collision proposition remains available at larger sizes.
-The six-row list and its exclusions do not settle \(r=22\)
-or unrestricted partial degree 24.
+The [next exclusion](PLANAR_AXIAL_TWENTY_TWO.md) treats \(r=22\).
+Unrestricted partial degree 24 remains open.
 
 Run `python3 verify_axial_seventeen.py` here with python-flint.
 The internal replay used Python 3.12.3 and python-flint 0.9.0.

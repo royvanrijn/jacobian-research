@@ -39642,7 +39642,7 @@ Tracked obligations from the catalogue:
 
 [Twenty-six axial roots force a split into twenty-four and two at seventeen](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md)
 
-**Exact scope:** For the noninvertible characteristic-zero planar (16,24) profile with 26 roots of A, at every colliding place above 17 the two residue classes have counts (24,60) and (2,5) after normalizing a maximally distant pair of roots of AU. With T=v(t) and delta the minimum difference valuation in the larger class, T=85 delta. The smaller class has all distances of valuation T/6. The next split in the larger class must include an unbalanced group, by a Laurent coefficient obstruction for each of the three balanced alternatives. Realization remains open.
+**Exact scope:** For the noninvertible characteristic-zero planar (16,24) profile with 26 roots of A, at every colliding place above 17 the two residue classes have counts (24,60) and (2,5) after normalizing a maximally distant pair of roots of AU. With T=v(t) and delta the minimum difference valuation in the larger class, T=85 delta. The smaller class has all distances of valuation T/6. The next split in the larger class must include an unbalanced group, by a Laurent coefficient obstruction for each of the three balanced alternatives.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -39656,7 +39656,7 @@ Tracked obligations from the catalogue:
 
 [The two exterior roots fix twelve moment valuations on the larger group](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md)
 
-**Exact scope:** Under the twenty-six-root split hypotheses write x_i=pi y_i with v(pi)=delta for the larger group, with one of its roots at zero and a small-group root at one. Use the derivative of its monic A-factor in y multiplied by the two actual exterior factors to form D_i. The unit scalar entries and consistent fifth-root choices force v(sum y_i^j D_i^(-6/5) V_i)=(53/5-j) delta for 0<=j<=11. These necessary conditions leave the split open.
+**Exact scope:** Under the twenty-six-root split hypotheses write x_i=pi y_i with v(pi)=delta for the larger group, with one of its roots at zero and a small-group root at one. Use the derivative of its monic A-factor in y multiplied by the two actual exterior factors to form D_i. The unit scalar entries and consistent fifth-root choices force v(sum y_i^j D_i^(-6/5) V_i)=(53/5-j) delta for 0<=j<=11.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -39665,6 +39665,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-EXCLUSION
+
+[The prescribed exterior moments exclude twenty-six axial roots](jacobian/planar-degree-frontier/PLANAR_AXIAL_LARGE_GROUP.md)
+
+**Exact scope:** In the noninvertible characteristic-zero planar (16,24) profile with h=A^28 the squarefree A cannot have 26 roots. The forced 24 plus 2 split leaves 38 lists of counts inside the large group. Residue tests, phase and scalar variations, and a primitive determining the coefficient at index 68 exclude all of them. The earlier exclusions including 28 now force even r=deg A at least 30 and geometric degree 21r at least 630.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2520
+
+[Common partial degree 24 with leading-coefficient degree below 2520](jacobian/planar-degree-frontier/PLANAR_AXIAL_LARGE_GROUP.md)
+
+**Exact scope:** Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 2520 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer.
 
 ### Supporting statements and targets
 
