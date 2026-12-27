@@ -115738,11 +115738,13 @@ The m+2 prime bound covers every pair in the marked graph. Subset queries on the
 
 For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 
-On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.
+On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. The limiting law fixes the old primes.
 
-A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
+A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.
 
 Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
+
+At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 
 ### COMB-PETERSEN-52
 
@@ -116265,6 +116267,104 @@ Any fixed list of words occurs on prime progressions with relative frequency |C|
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Uniform O(N) intercept application, quadratic character count and finite control of all 431 target residues. No numerical onset.
+
+### COMB-THETA-PARITY-FIELDS
+
+[The degree and discriminant of one 431 adjacency parity](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** A nonempty parity T is read by affine fixed points in one S4 field of degree 24, equally split over transpositions even at fixed compatible cyclotomic action. The absolute discriminant is 2^(24 eta_T)(431 P_T)^12. Adjoining i gives degree 48 and discriminant 2^48(431 P_T)^24.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Inertia, norm-square descent and the different at two. Internal PARI check on 31 fields and their composita with Q(i), with 3379 Frobenius tests.
+
+### COMB-THETA-UNIFORM-COUNTS
+
+[Uniform word counts for arbitrary linear readings of the 431 graph](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For arbitrary finite prefix S, compatible reduced a mod m and z >= exp(4), every rank-b linear reading of the fresh column on (z,2z] has counts 2^(-b)M on the image up to absolute error M epsilon, with the same bound in Euclidean norm. M and epsilon are given by (4). All words occur if 2^b epsilon < 1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** One class-weighted Chebotarev estimate per Walsh character, with all old vertices excluded. Uses the imported Dedekind ERH theorem. No local formal replay.
+
+### COMB-THETA-COMMON-INTERVAL
+
+[One interval for every extension of any bounded 431 prefix](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For h >= 1, Z=2^(2h+64)h^6 and any set of at most h vertices <=2Z, every adjacency pattern occurs among fresh primes in (Z,2Z] in each class 1 and 3 modulo four. All labelled graphs on h+1 vertices occur there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply (7) to the identity map, allowing deletion of old primes even in the same interval.
+
+### COMB-THETA-SHORT-WITNESSES
+
+[Prescribed graphs whose neighbourhoods all have short prime witnesses](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For h >= 2 and 0 <= s <= h integral, any labelled graph on h vertices admits data primes in P_1 in (Y,2Y] as in (8). Each neighbourhood has frequency 2^(-h) times a factor between exp(−6·2^(-s)) and exp(6·2^(-s)) among P_3 primes in (X,2X], X=2^(h+4s+40)h^2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Repeated splits by conditional even moments with variable order. The chosen data may depend on the target interval.
+
+### COMB-THETA-SHORT-CODEWORDS
+
+[Every codeword from one moving prime of h + O(log h) bits](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For h >= 2 a single pool of at most 6h primes of at most 6h+O(log h) bits works for all binary codes of dimension <= h in any length. Every word has a moving prime q <= 2^(h+41)h^2 for the squarefree readings c(M_j q)/2^h modulo two. A second pool gives uniform O(1/h) relative error at q in (X,2X] with 2X <= 2^(h+45)h^6.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Empty graph on the selected data, repeated auxiliary columns and the existing matching determinant. Inherits the ordinary comparison. The finite example uses five data primes, 16 auxiliary primes and 109 moving primes.
+
+### COMB-THETA-ENCODING-COST
+
+[Counting bounds for prime encodings of words, graphs and codes](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** A fixed decoder with a single word-dependent prime for 2^b outputs needs b+log_2 b−O(1) bits in the worst case. Ordered n-prime descriptions of every labelled n-vertex graph need Omega(n^2) total bits. Shared-pool descriptions of all labelled l-coordinate dimension-b codes need b(l−b) bits in the worst case.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct counts in three separate models. No lower bound of order h^2 is claimed for storing the pool alone.
+
+### COMB-THETA-ALL-CUTOFFS
+
+[One pool with uniform relative error at every larger cutoff](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For h >= 2 the same pool of at most 6h primes of 6h+O(log h) bits gives q <= 2^(h+41)h^2 for every word and relative error O(1/h) for every z >= 2^(h+40)h^7, both up to z and on (z,2z] in P_3. Uniform in length, dimension b <= h, code and word.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Simultaneous splits on ordered blocks of eligible primes, a two-boundary-block estimate and the fixed-prefix tail. The data are chosen for the dimension bound.
 
 ### COMB-CDC-431
 

@@ -165548,6 +165548,271 @@
           ]
         },
         {
+          "id": "COMB-THETA-PARITY-FIELDS",
+          "title": "The degree and discriminant of one 431 adjacency parity",
+          "state": "proved",
+          "scope": "A nonempty parity T is read by affine fixed points in one S4 field of degree 24, equally split over transpositions even at fixed compatible cyclotomic action. The absolute discriminant is 2^(24 eta_T)(431 P_T)^12. Adjoining i gives degree 48 and discriminant 2^48(431 P_T)^24.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": "combinatorics/replay/check_theta_intervals.py",
+          "artifact_hash": "sha256:a45ac441fe0b147bc1637f5fa6de26b9b97cc5b4d066758c420831e0e5498129",
+          "evidence": [
+            "combinatorics/replay/check_theta_intervals.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Inertia, norm-square descent and the different at two. Internal PARI check on 31 fields and their composita with Q(i), with 3379 Frobenius tests.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Lemma (Degree and exact discriminant of a parity field)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Governing field degree",
+              "domain": "Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T",
+              "sense": "exact",
+              "expression": "24",
+              "units": "degree over Q"
+            },
+            {
+              "quantity": "Absolute governing field discriminant",
+              "domain": "Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T",
+              "sense": "exact",
+              "expression": "2^(24 eta_T)(431 P_T)^12",
+              "units": "absolute discriminant"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "COMMON, LOCAL_TESTS and gp"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-UNIFORM-COUNTS",
+          "title": "Uniform word counts for arbitrary linear readings of the 431 graph",
+          "state": "proved",
+          "scope": "For arbitrary finite prefix S, compatible reduced a mod m and z >= exp(4), every rank-b linear reading of the fresh column on (z,2z] has counts 2^(-b)M on the image up to absolute error M epsilon, with the same bound in Euclidean norm. M and epsilon are given by (4). All words occur if 2^b epsilon < 1.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "One class-weighted Chebotarev estimate per Walsh character, with all old vertices excluded. Uses the imported Dedekind ERH theorem. No local formal replay.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Theorem (Uniform linear readings)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Euclidean deviation of word counts from M/2^b",
+              "domain": "Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map",
+              "sense": "upper",
+              "expression": "4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z)",
+              "units": "primes"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-COMMON-INTERVAL",
+          "title": "One interval for every extension of any bounded 431 prefix",
+          "state": "proved",
+          "scope": "For h >= 1, Z=2^(2h+64)h^6 and any set of at most h vertices <=2Z, every adjacency pattern occurs among fresh primes in (Z,2Z] in each class 1 and 3 modulo four. All labelled graphs on h+1 vertices occur there.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Apply (7) to the identity map, allowing deletion of old primes even in the same interval.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Corollary (A common interval for arbitrary prefixes)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient common upper endpoint",
+              "domain": "All extensions of up to h old vertices at most 2Z at 431, h >= 1, Z as in the common interval corollary",
+              "sense": "upper",
+              "expression": "2^(2h+65) h^6",
+              "units": "prime size"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-SHORT-WITNESSES",
+          "title": "Prescribed graphs whose neighbourhoods all have short prime witnesses",
+          "state": "proved",
+          "scope": "For h >= 2 and 0 <= s <= h integral, any labelled graph on h vertices admits data primes in P_1 in (Y,2Y] as in (8). Each neighbourhood has frequency 2^(-h) times a factor between exp(−6·2^(-s)) and exp(6·2^(-s)) among P_3 primes in (X,2X], X=2^(h+4s+40)h^2.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Repeated splits by conditional even moments with variable order. The chosen data may depend on the target interval.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Theorem (A prescribed graph with all short witnesses)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Data prime upper endpoint",
+              "domain": "Chosen h-vertex induced graph at 431 with (9), h >= 2 and integral 0 <= s <= h",
+              "sense": "upper",
+              "expression": "2^(6h+4s+65) h^6",
+              "units": "prime size"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-SHORT-CODEWORDS",
+          "title": "Every codeword from one moving prime of h + O(log h) bits",
+          "state": "proved",
+          "scope": "For h >= 2 a single pool of at most 6h primes of at most 6h+O(log h) bits works for all binary codes of dimension <= h in any length. Every word has a moving prime q <= 2^(h+41)h^2 for the squarefree readings c(M_j q)/2^h modulo two. A second pool gives uniform O(1/h) relative error at q in (X,2X] with 2X <= 2^(h+45)h^6.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": "combinatorics/replay/check_theta_intervals.py",
+          "artifact_hash": "sha256:a45ac441fe0b147bc1637f5fa6de26b9b97cc5b4d066758c420831e0e5498129",
+          "evidence": [
+            "combinatorics/replay/check_theta_intervals.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Empty graph on the selected data, repeated auxiliary columns and the existing matching determinant. Inherits the ordinary comparison. The finite example uses five data primes, 16 auxiliary primes and 109 moving primes.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Corollary (A universal pool with a short moving prime)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime upper endpoint",
+              "domain": "Universal 6h-prime coefficient pool at 431 chosen as in (8) with s=0 for all codes of dimension at most h, h >= 2",
+              "sense": "upper",
+              "expression": "2^(h+41) h^2",
+              "units": "prime size"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "COMMON, LOCAL_TESTS and gp"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-ENCODING-COST",
+          "title": "Counting bounds for prime encodings of words, graphs and codes",
+          "state": "proved",
+          "scope": "A fixed decoder with a single word-dependent prime for 2^b outputs needs b+log_2 b−O(1) bits in the worst case. Ordered n-prime descriptions of every labelled n-vertex graph need Omega(n^2) total bits. Shared-pool descriptions of all labelled l-coordinate dimension-b codes need b(l−b) bits in the worst case.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Direct counts in three separate models. No lower bound of order h^2 is claimed for storing the pool alone.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Proposition (Counting lower bounds)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Worst-case word-dependent prime length",
+              "domain": "Any fixed decoder from one prime onto a binary code of dimension b >= 1",
+              "sense": "lower",
+              "expression": "b+log_2 b−O(1)",
+              "units": "bits"
+            },
+            {
+              "quantity": "Worst-case code-dependent description length",
+              "domain": "All length-l labelled binary codes of dimension b, 0 <= b <= l, shared pool",
+              "sense": "lower",
+              "expression": "b(l−b)",
+              "units": "bits"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-ALL-CUTOFFS",
+          "title": "One pool with uniform relative error at every larger cutoff",
+          "state": "proved",
+          "scope": "For h >= 2 the same pool of at most 6h primes of 6h+O(log h) bits gives q <= 2^(h+41)h^2 for every word and relative error O(1/h) for every z >= 2^(h+40)h^7, both up to z and on (z,2z] in P_3. Uniform in length, dimension b <= h, code and word.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Simultaneous splits on ordered blocks of eligible primes, a two-boundary-block estimate and the fixed-prefix tail. The data are chosen for the dimension bound.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "locator": "Corollary (A single pool for every larger cutoff)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient cutoff for uniform O(1/h) relative frequency error",
+              "domain": "Cumulative and dyadic P_3 samples for all codes of dimension at most h >= 2 under the single pool of (14)",
+              "sense": "upper",
+              "expression": "2^(h+40)h^7",
+              "units": "prime size"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_cycle_covers.py",
           "artifact_hash": "sha256:1aa257c8bb6514f55f142bd55366bf7d437c8dfe595dc186aba8969296e63d86",
           "independent_replay": false,
@@ -166833,9 +167098,10 @@
         "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
         "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.",
         "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.",
-        "On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.",
-        "A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.",
-        "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed."
+        "On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. The limiting law fixes the old primes.",
+        "A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.",
+        "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.",
+        "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime."
       ]
     },
     {
@@ -489866,6 +490132,40 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+        "title": "Explicit unramified Chebotarev counts on Dedekind GRH",
+        "scope": "Grenié–Molteni, Corollary 1.2, second inequality, specialized to a finite Galois extension of Q and a single class. Under Dedekind GRH the scaled unramified prime count for every x >= 2 satisfies (3).",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_INTERVALS.md",
+            "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+            "locator": "The analytic input, equation (3)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-COMB-THETA-COUNTING",
+        "title": "Counting possible inputs to a fixed decoder",
+        "scope": "The dyadic binomial coefficient bound gives O(2^B/B) primes of at most B bits. Distinct labelled graphs, systematic row spaces and decoded words require distinct descriptions.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_INTERVALS.md",
+            "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+            "locator": "Counting lower bounds, binomial and systematic counts"
+          }
+        ]
+      },
+      {
         "id": "EXT-COMB-PETERSEN-EXAMPLES",
         "title": "Petersen counterexamples on 52 vertices",
         "scope": "Neither of the two order-52 graphs assembled by cyclically joining three five-poles has a Petersen colouring.",
@@ -776721,6 +777021,113 @@
         }
       },
       {
+        "id": "RULE-COMB-THETA-PARITY-FIELDS",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-431-POINT-PLANE"
+        ],
+        "conclusion": "COMB-THETA-PARITY-FIELDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Lemma (Degree and exact discriminant of a parity field)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-UNIFORM-COUNTS",
+        "premises": [
+          "COMB-THETA-PARITY-FIELDS",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "conclusion": "COMB-THETA-UNIFORM-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Theorem (Uniform linear readings)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-COMMON-INTERVAL",
+        "premises": [
+          "COMB-THETA-UNIFORM-COUNTS"
+        ],
+        "conclusion": "COMB-THETA-COMMON-INTERVAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Corollary (A common interval for arbitrary prefixes)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-SHORT-WITNESSES",
+        "premises": [
+          "COMB-THETA-UNIFORM-COUNTS"
+        ],
+        "conclusion": "COMB-THETA-SHORT-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Theorem (A prescribed graph with all short witnesses)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-SHORT-CODEWORDS",
+        "premises": [
+          "COMB-THETA-SHORT-WITNESSES",
+          "COMB-THETA-UNIFORM-COUNTS",
+          "COMB-THETA-CODE-DISTRIBUTIONS",
+          "COMB-THETA-RADO"
+        ],
+        "conclusion": "COMB-THETA-SHORT-CODEWORDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Corollary (A universal pool with a short moving prime)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-ENCODING-COST",
+        "premises": [
+          "SRC-COMB-THETA-COUNTING"
+        ],
+        "conclusion": "COMB-THETA-ENCODING-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Proposition (Counting lower bounds)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-ALL-CUTOFFS",
+        "premises": [
+          "COMB-THETA-SHORT-WITNESSES",
+          "COMB-THETA-UNIFORM-COUNTS",
+          "COMB-THETA-SHORT-CODEWORDS",
+          "SRC-COMB-THETA-COUNTING"
+        ],
+        "conclusion": "COMB-THETA-ALL-CUTOFFS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "locator": "Corollary (A single pool for every larger cutoff)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -899273,6 +899680,15 @@
               ],
               "locator": "Definitions 3.2 and 5.3, Theorems 5.5, 5.6 and 9.2",
               "role": "context"
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Theorem 1.1 at revision 0a7d702ba75d for (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "COMB-THETA-UNIFORM-COUNTS"
+              ]
             }
           ]
         },
@@ -915268,6 +915684,101 @@
               "role": "context",
               "nodes": [
                 "COMB-THETA-CODE-DISTRIBUTIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+          "title": "An explicit Chebotarev density theorem under GRH",
+          "citation": "Loïc Grenié and Giuseppe Molteni, Journal of Number Theory 200 (2019), 441–485, DOI 10.1016/j.jnt.2018.12.005.",
+          "urls": [
+            "https://sites.unimi.it/molteni/research/papers-pdf/44-molteni-An_explicit_Chebotarev_density_theorem_under_GRH.pdf#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the unramified definition, Corollary 1.2 and the partial summation in §6. The estimate is used with the relative size of each class restored.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Corollary 1.2, second inequality, for L/Q in (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+                "COMB-THETA-UNIFORM-COUNTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SUTHERLAND-ERH",
+          "title": "Verification files for a Lean proof of the Riemann Hypothesis for Dedekind zeta functions",
+          "citation": "Andrew V. Sutherland, 12 December 2026 checks and 24 December 2026 isolated rerun, openai/math 0a7d702ba75d.",
+          "urls": [
+            "https://math.mit.edu/~drew/erh/"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "verification record",
+          "title_status": "source_title",
+          "verification_basis": "Checked the definitions IsDedekindZeta and ExtendedRiemannHypothesis, the target theorem and the scope of the recorded runs. No new replay.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "ExtendedRiemannHypothesis and the 24 December rerun",
+              "role": "context",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "COMB-THETA-UNIFORM-COUNTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-LI-QUADRATIC-RESIDUES",
+          "title": "The VC-dimension of quadratic residues: beyond the constant 1/2",
+          "citation": "Xiaoyu Li, Hexagon 2611.01475v1, Lemma 2.1, Theorem 1.2 and §4.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.01475v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the second-moment proof and the varying-modulus Legendre setting. Comparison only.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Lemma 2.1 and §4",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-UNIFORM-COUNTS",
+                "COMB-THETA-SHORT-WITNESSES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-BERG-QUADRATIC-RESIDUES",
+          "title": "On the VC Dimension of Quadratic Residues in Finite Fields",
+          "citation": "Chea Luke Berg, Hexagon 2611.01518v1, Theorem 1 and §5.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.01518v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the finite-field quantifiers and factorial moment expansion. Comparison only.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Theorem 1 and §5",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-SHORT-WITNESSES"
               ]
             }
           ]
@@ -1259223,6 +1259734,124 @@
           ],
           "gaps": [],
           "explanation": "Small conjugacy orbits, local residue tests, direct lattice and cubic computations on a progression and parallelogram.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "role": "proof",
+          "claims": [
+            "COMB-THETA-PARITY-FIELDS",
+            "COMB-THETA-UNIFORM-COUNTS",
+            "COMB-THETA-COMMON-INTERVAL",
+            "COMB-THETA-SHORT-WITNESSES",
+            "COMB-THETA-SHORT-CODEWORDS",
+            "COMB-THETA-ENCODING-COST",
+            "COMB-THETA-ALL-CUTOFFS",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+            "SRC-COMB-THETA-COUNTING"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "COMB-THETA-PARITY-FIELDS",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "COMB-THETA-UNIFORM-COUNTS",
+            "COMB-THETA-SHORT-WITNESSES",
+            "COMB-THETA-CODE-DISTRIBUTIONS",
+            "COMB-THETA-RADO",
+            "SRC-COMB-THETA-COUNTING",
+            "COMB-THETA-SHORT-CODEWORDS",
+            "COMB-THETA-CUTS",
+            "COMB-THETA-POTTS"
+          ],
+          "gaps": [],
+          "explanation": "Individual S4 discriminants, uniform Chebotarev counts and selection of a common pool by conditional moments. Includes the finite cut-law application and counting bounds.",
+          "statements": [
+            {
+              "locator": "Lemma (Degree and exact discriminant of a parity field).",
+              "kind": "lemma",
+              "line": 37,
+              "title": "Lemma (Degree and exact discriminant of a parity field).",
+              "nodes": [
+                "COMB-THETA-PARITY-FIELDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform linear readings).",
+              "kind": "theorem",
+              "line": 164,
+              "title": "Theorem (Uniform linear readings).",
+              "nodes": [
+                "COMB-THETA-UNIFORM-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A common interval for arbitrary prefixes).",
+              "kind": "corollary",
+              "line": 223,
+              "title": "Corollary (A common interval for arbitrary prefixes).",
+              "nodes": [
+                "COMB-THETA-COMMON-INTERVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A prescribed graph with all short witnesses).",
+              "kind": "theorem",
+              "line": 255,
+              "title": "Theorem (A prescribed graph with all short witnesses).",
+              "nodes": [
+                "COMB-THETA-SHORT-WITNESSES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A universal pool with a short moving prime).",
+              "kind": "corollary",
+              "line": 339,
+              "title": "Corollary (A universal pool with a short moving prime).",
+              "nodes": [
+                "COMB-THETA-SHORT-CODEWORDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Counting lower bounds).",
+              "kind": "proposition",
+              "line": 395,
+              "title": "Proposition (Counting lower bounds).",
+              "nodes": [
+                "COMB-THETA-ENCODING-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A single pool for every larger cutoff).",
+              "kind": "corollary",
+              "line": 429,
+              "title": "Corollary (A single pool for every larger cutoff).",
+              "nodes": [
+                "COMB-THETA-ALL-CUTOFFS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_theta_intervals.py",
+          "sha256": "a45ac441fe0b147bc1637f5fa6de26b9b97cc5b4d066758c420831e0e5498129",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-PARITY-FIELDS",
+            "COMB-THETA-SHORT-CODEWORDS"
+          ],
+          "gaps": [],
+          "explanation": "Five-data-prime example, exact splitting field discriminants, root counts, columns and determinant tests.",
           "statements": []
         },
         {

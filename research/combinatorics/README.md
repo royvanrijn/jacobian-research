@@ -45,6 +45,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Independent codewords on finite-complexity prime constellations | Internal result | proved | [Source](THETA_PATTERNS.md) |
 | Arbitrary ordered lists of codewords on prime progressions | Internal result | proved | [Source](THETA_PATTERNS.md) |
 | Three prescribed codewords at every large admissible prime sum | Internal result | proved | [Source](THETA_PATTERNS.md) |
+| The degree and discriminant of one 431 adjacency parity | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Uniform word counts for arbitrary linear readings of the 431 graph | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| One interval for every extension of any bounded 431 prefix | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Prescribed graphs whose neighbourhoods all have short prime witnesses | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Every codeword from one moving prime of h + O(log h) bits | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Counting bounds for prime encodings of words, graphs and codes | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| One pool with uniform relative error at every larger cutoff | Internal result | proved | [Source](THETA_INTERVALS.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
 | One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
@@ -104,9 +111,10 @@ Scope limits:
 - The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 - The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.
 - For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
-- On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.
-- A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
+- On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. The limiting law fixes the old primes.
+- A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.
 - Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
+- At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 
 Tracked obligations (computed states):
 
