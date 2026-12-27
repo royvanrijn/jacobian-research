@@ -162311,7 +162311,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_COLOURS.md",
-              "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
               "locator": "Proposition (One common auxiliary twist)."
             }
           ]
@@ -162335,7 +162335,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_COLOURS.md",
-              "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
               "locator": "Theorem (Countably many colours at 431)."
             }
           ]
@@ -162359,8 +162359,222 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_COLOURS.md",
-              "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
               "locator": "Corollary (All countable integer colourings at squarefree indices)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-SUBPRODUCT-RANKS",
+          "title": "Simultaneous analytic and rational ranks for both subproduct signs",
+          "state": "proved",
+          "scope": "Using the accepted external all-prime Selmer converse, on the same sequence for either choice of δ, every finite subproduct D = ε product b_i with ε = 1 or −3 has analytic and Mordell–Weil rank |S| mod 2 and finite entire Sha. This includes the empty set and gives nonzero first derivatives for all odd sets.",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Apply Theorem 1.1 at two to the full group in (3) pointwise. The prior acceptance of the converse is separate from its retrospective proof audit and the conditional leading term.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+              "locator": "Corollary (Simultaneous ranks from the Selmer converse)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-SUBPRODUCT-BSD",
+          "title": "Conditional exact leading terms on all subproducts",
+          "state": "proved",
+          "scope": "Under OpenAI low-corank exact BSD Theorem 1.1, for both signs ε = 1,−3 and every finite S on the same sequence, the two ranks are r = |S| mod 2, Sha is finite and L^(r)(E_D,1)/(r! Ω_D Reg_D) = 2^|S| #Sha(E_D).",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The October theorem and its normalization were inspected at pp. 3 and 91–92. The complete proof chain is unaudited. Torsion is trivial and each vertex contributes one factor two.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+              "locator": "Corollary (Conditional leading terms)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-DISJOINT-BUDGETS",
+          "title": "Disjoint auxiliary factors for a finite graph at 431",
+          "state": "proved",
+          "scope": "Fix a finite prime graph on primes 13 modulo 3448 and weights h_ij≥1 on its nonedges. Positive slot counts s_i with s_i+s_j≥h_ij suffice for disjoint individually admissible factors at each vertex, with normalized valuations 2h_ij and zero on edges. The joint proportion is 2^(−sum h_ij) in the specified separated boxes. In particular ceil(H/2) factors per vertex suffice through H≥1.",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the uniform omitted-variable box proof. No assertion about other subproducts, a common twist or an optimal budget.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+              "locator": "Proposition (Disjoint finite vertex budgets)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-SHORTER-BUDGET",
+          "title": "One fewer common auxiliary prime under short character sums",
+          "state": "proved",
+          "scope": "Under (C), H−1 common individually admissible three-cycle primes suffice in (4) for a largest requested height H≥2, in successive prime limits. After fixing the first labels the limiting proportion is 2^(−sum(h_ij−1)).",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Successive prime ranges, with the last growing first. Neither optimality nor a bound independent of H is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+              "locator": "Corollary (One fewer common prime under (C))."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-RELAXED-LIFT",
+          "title": "A four-torsion lift with a single local discrepancy",
+          "state": "proved",
+          "scope": "On a nonedge p,r in the progression 13 modulo 3448, a_p normalized to vanish at r lifts to a global E_pr[4] cocycle, four-Kummer off r and unramified with values in E[2] at r. Its Frobenius coinvariant at r is the first Cassels–Tate bit against a_r.",
+          "canonical_source": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the full preimage at r in the middle local condition. The strict right argument is the old line, and adding a_r removes ramification.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+              "locator": "Lemma (A lift away from one prime)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-QUARTIC-SPIN",
+          "title": "One quartic residue symbol for each sum of moving first pairings",
+          "state": "proved",
+          "scope": "On a fixed binary row against old primes 13 modulo 3448, every nonempty sum of nonedge first bits at q equals, in signs, a fixed marked Frobenius factor times one quadratic residue symbol. Its numerator generates a quotient of linear primes in the affine quartic field of the summed old class. Its denominator is the quadratic prime above q in that field.",
+          "canonical_source": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The sum of the singleton corrections differs from the correction for the sum by an old relaxed class whose localization at q vanishes. No analytic cancellation is asserted by the identity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+              "locator": "Proposition (Quartic residue formula)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-FIRST-ROWS",
+          "title": "Bare first-pairing rows and valuation-two nonedges under (C)",
+          "state": "proved",
+          "scope": "Under (C), given a binary row against m fixed primes 13 modulo 3448, its nonedge first bits are jointly uniform even on fixed positive-density Frobenius refinements. Specifying V=0, V=2 or V≥4 has density 2^(−m−number of nonedges) in the progression or a compatible subprogression. Every countable graph occurs with exact V=2 on all nonedges.",
+          "canonical_source": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "For each nonempty Fourier test an affine transformation and its inverse have different row readings. Use the directed-relation argument under (C). The last valuation bin includes infinity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+              "locator": "Theorem (First bits on bare rows under (C))."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-NINE-ROWS",
+          "title": "Nine bare rows on 13 and 3461 and all graphs through three vertices",
+          "state": "proved",
+          "scope": "On the progression 13 modulo 3448 a fresh prime realizes each normalized valuation row in {0,2,4}² against 13,3461. The old pair is a unit. The triangle 13,10357,75869 has V=2 throughout. Thus all three-vertex graphs occur with nonedges of exact valuation two, up to relabelling.",
+          "canonical_source": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_rado_prime_rows.py",
+          "artifact_hash": "sha256:366c8a8ef2fc5119977de27098a848adfa6317235c4c6641196cb2603459ce36",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_rado_prime_rows.py",
+            "arithmetic/hecke-slice-profiles/replay/rado_prime_rows.cpp",
+            "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact internal replay of 21 pairs with Python 3.12.3, PARI/GP 2.15.4 and g++ 13.3.0. Checked every unit bit and compared three complete GP sums including a vanishing control. No distribution or arbitrary-prefix claim.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+              "locator": "Proposition (A bounded exact row and all three-vertex graphs)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/rado_prime_rows.cpp",
+              "sha256": "8a511eaed97206b531b25a6ab4396f339e2249f146602a6ead1c27d7f17841df",
+              "locator": "Full integer path summation"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
+              "sha256": "f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
+              "locator": "CHECK"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "COMMON, LOCAL_TESTS and gp"
             }
           ]
         }
@@ -163351,6 +163565,24 @@
           "node": "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
         },
         {
+          "node": "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+          "kind": "mathematical",
+          "question": "Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?",
+          "source": "arithmetic/HECKE_RADO_COLOURS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
+          "kind": "mathematical",
+          "question": "For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?",
+          "source": "arithmetic/HECKE_RADO_COLOURS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
+          "kind": "mathematical",
+          "question": "For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?",
+          "source": "arithmetic/HECKE_RADO_COLOURS.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
           "kind": "mathematical",
           "question": "Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?",
@@ -163558,7 +163790,8 @@
         "Nam and Nam give n+1<2^456 in #366 and <2^172 for two cube-full terms. The width-three bound N<2^228 covers #137 and #364. Finite tests leave only fundamental traces in #364 and exclude a^r centers for r>=3 in both problems. Squares still require 2^76<=a<2^114. The base-two and three recorded Pell sweeps diverge. In #936 the binary exceptions are exactly 1 and 9. Direct certificates give 6, 9, 21 and 89 new primes respectively, exceeding the weighted count of eight at D=4099215. The other three exponential counts remain conditional.",
         "At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.",
         "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.",
-        "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here."
+        "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.",
+        "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -163894,7 +164127,10 @@
         "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
         "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS",
         "GAP-ARITH-HECKE-RADO-PAIR-VALUATION",
-        "GAP-ARITH-HECKE-RADO-PRIME-COLOURS"
+        "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
+        "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+        "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
+        "GAP-ARITH-HECKE-RADO-COMMON-BUDGET"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -509677,11 +509913,146 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_COLOURS.md",
-            "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+            "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
             "locator": "What remains on prime vertices"
           }
         ],
-        "next_action": "Study the first pairing on several surviving planes as one transposition prime varies. The geometric law for a common auxiliary product does not give that distribution."
+        "next_action": "Study exact rows against arbitrary prefixes, beginning with the second bit after the quartic first test. The common auxiliary budget fixes the old primes and is a separate question."
+      },
+      {
+        "id": "EXT-HECKE-RADO-RELAXED-LIFT",
+        "title": "Naturality and the local formula for a relaxed Selmer condition",
+        "scope": "Morgan–Smith, arXiv:2103.08530v3, Theorem 1.3, Example 1.4 and Definition 3.2. For an exact sequence of finite Galois modules with compatible local conditions, the pairing has left kernel equal to the liftable classes and is natural in morphisms of sequences. A global cocycle lift permits zero primitive and evaluation by local discrepancies.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+            "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+            "locator": "The local test, application of the exact-sequence theorem to the enlarged middle condition at r"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-RADO-DIRECTED-SPIN",
+        "title": "Cancellation for an asymmetric relation on embeddings under (C)",
+        "scope": "For a fixed field and a Galois-invariant loopless relation on its embeddings with an asymmetric edge, the prime sums of (6) with the fixed residue, sign and class weights there have a power saving under (C). The corrected value is required to be generator-independent on the counted primes.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_SPIN.md",
+            "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+            "locator": "The relation on embeddings through Bilinear sums and prime isolation, equations (6)–(8), including the use of (C) in (7)"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "CERT-HECKE-RADO-PRIME-ROWS",
+        "title": "Calibrated plus symbols for 21 bare pairs in the progression",
+        "scope": "For the explicit 21 positive products, exact integral Manin path sums give the 18 entries in the nine-row table, the old edge 9, the remaining triangle pair 1764 and the zero control. All unit bits agree with local cubic residues.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_rado_prime_rows.py",
+            "sha256": "366c8a8ef2fc5119977de27098a848adfa6317235c4c6641196cb2603459ce36",
+            "locator": "ROWS, EXTRA and check"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/rado_prime_rows.cpp",
+            "sha256": "8a511eaed97206b531b25a6ab4396f339e2249f146602a6ead1c27d7f17841df",
+            "locator": "symbol and main"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_rado_values.py",
+            "sha256": "f489f4ae5f3bfc202564a63fcff76dab7091121e04df680cdf5a359809b44927",
+            "locator": "CHECK including pairedplus, value, singleton"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, LOCAL_TESTS and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+        "title": "Bare graphs with all nonedges of normalized valuation two",
+        "scope": "Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_COLOURS.md",
+            "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+            "locator": "What remains on prime vertices, question 1"
+          }
+        ],
+        "next_action": "Remove (C) from the quartic spin argument, or prove existence directly. All graphs through three vertices have exact witnesses."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
+        "title": "Bounded exact rows against arbitrary old primes",
+        "scope": "For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_COLOURS.md",
+            "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+            "locator": "What remains on prime vertices, question 2"
+          }
+        ],
+        "next_action": "At H=1 remove the short-sum assumption. At H=2 control the second bit on a moving four-Selmer lift after the first bit vanishes. Nine rows are certified for a single prefix."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
+        "title": "A common auxiliary budget independent of height",
+        "scope": "For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_COLOURS.md",
+            "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+            "locator": "What remains on prime vertices, question 3"
+          }
+        ],
+        "next_action": "First test every positive stopping height on one fixed nonedge with a bounded number of factors. The existing H and conditional H−1 budgets are sufficient bounds only."
       }
     ],
     "implications": [
@@ -793140,7 +793511,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_COLOURS.md",
-          "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
           "locator": "Proposition (One common auxiliary twist)."
         }
       },
@@ -793160,7 +793531,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_COLOURS.md",
-          "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
           "locator": "Theorem (Countably many colours at 431)."
         }
       },
@@ -793175,8 +793546,207 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_COLOURS.md",
-          "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
           "locator": "Corollary (All countable integer colourings at squarefree indices)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-SUBPRODUCT-RANKS",
+        "premises": [
+          "ARITH-HECKE-RADO-COLOURS",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-SUBPRODUCT-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "Corollary (Simultaneous ranks from the Selmer converse)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-SUBPRODUCT-BSD",
+        "premises": [
+          "ARITH-HECKE-RADO-COLOURS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-SUBPRODUCT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "Corollary (Conditional leading terms)."
+        },
+        "assumptions": [
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-RADO-SUBPRODUCT-BSD-VIA-LOW-CORANK",
+        "premises": [
+          "ARITH-HECKE-RADO-COLOURS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-SUBPRODUCT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "Corollary (Conditional leading terms)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-DISJOINT-BUDGETS",
+        "premises": [
+          "ARITH-HECKE-RADO-GEOMETRIC",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "SRC-HECKE-SEL-OMITTED-COORDINATE"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-DISJOINT-BUDGETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "Proposition (Disjoint finite vertex budgets)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-SHORTER-BUDGET",
+        "premises": [
+          "ARITH-HECKE-RADO-GEOMETRIC",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SHORTER-LIFTS"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-SHORTER-BUDGET",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "Corollary (One fewer common prime under (C))."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-RADO-RELAXED-LIFT",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-RELAXED-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+          "locator": "Lemma (A lift away from one prime)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-QUARTIC-SPIN",
+        "premises": [
+          "ARITH-HECKE-RADO-RELAXED-LIFT",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-QUARTIC-SPIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+          "locator": "Proposition (Quartic residue formula)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FIRST-ROWS",
+        "premises": [
+          "ARITH-HECKE-RADO-QUARTIC-SPIN",
+          "SRC-HECKE-RADO-DIRECTED-SPIN",
+          "ARITH-HECKE-RADO-VALUES",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FIRST-ROWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+          "locator": "Theorem (First bits on bare rows under (C))."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-RADO-NINE-ROWS",
+        "premises": [
+          "CERT-HECKE-RADO-PRIME-ROWS",
+          "ARITH-HECKE-RADO-EXAMPLES",
+          "CERT-HECKE-RADO-SYMBOLS"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-NINE-ROWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+          "locator": "Proposition (A bounded exact row and all three-vertex graphs)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-FIRST-ROWS-TO-TWO-NONEDGES",
+        "premises": [
+          "ARITH-HECKE-RADO-FIRST-ROWS"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+          "locator": "The distribution under short character sums, increasing realization"
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-ROWS-TO-ARRAYS",
+        "premises": [
+          "GAP-ARITH-HECKE-RADO-PRIME-ROWS"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "What remains on prime vertices, finite row maximum at each step"
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-ARRAYS-TO-TWO-NONEDGES",
+        "premises": [
+          "GAP-ARITH-HECKE-RADO-PRIME-COLOURS"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
+          "locator": "What remains on prime vertices, specialize to weights zero and one"
         }
       }
     ],
@@ -826567,6 +827137,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "locator": "Chapter V Theorems 3.5–3.6, ray classes of marked primes and cyclic Artin labels",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-HECKE-RADO-QUARTIC-SPIN"
               ]
             }
           ],
@@ -886816,6 +887395,15 @@
                 "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
                 "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "locator": "Ranks on every subproduct, Theorem 1.1 at p=2 with full corank zero or one",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-RADO-SUBPRODUCT-RANKS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -886878,6 +887466,15 @@
                 "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
                 "COMB-CODE-L-VALUES",
                 "COMB-CODE-PAIRS-VALUES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "locator": "Conditional leading terms, Theorem 1.1 and (1.1)–(1.2) at p=2",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+                "ARITH-HECKE-RADO-SUBPRODUCT-BSD"
               ]
             }
           ],
@@ -911168,6 +911765,15 @@
                 "EXT-HECKE-SQUAREFREE-COCHAINS",
                 "COMB-CODE-POLYNOMIAL-CUBE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "locator": "The local test, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-RELAXED-LIFT",
+                "ARITH-HECKE-RADO-RELAXED-LIFT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -911987,6 +912593,14 @@
               "role": "context",
               "nodes": [
                 "COMB-CODE-POLYNOMIAL-CUBE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "locator": "The local test, Proposition 3.3 requires vanishing residual fixed space",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-RADO-RELAXED-LIFT"
               ]
             }
           ],
@@ -914483,6 +915097,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "locator": "The distribution under short character sums, §2.5 Conjecture Cn and Theorem 1 restrictions",
+              "role": "context",
+              "nodes": [
+                "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+                "ARITH-HECKE-RADO-FIRST-ROWS"
               ]
             }
           ]
@@ -930448,7 +931071,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_RADO_COLOURS.md",
-              "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+              "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
               "locator": "One sequence with all weights, Induced weighted graphs, Constructing the countable graph and Why the Jacobi signs are free"
             }
           ]
@@ -930482,6 +931105,49 @@
               "path": "arithmetic/QUADRATIC_TEN_MODELS.md",
               "sha256": "f5d73dab6e18330f56d20bea73c42d69ebf924d53c3536d541cf3c3284199483",
               "locator": "Evaluating the transgression and Forgetting the action and counting all models"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-RADO-PRIME-ROWS",
+          "title": "The first pairing with one moving ramified class",
+          "nodes": [
+            "ARITH-HECKE-RADO-RELAXED-LIFT",
+            "ARITH-HECKE-RADO-QUARTIC-SPIN",
+            "ARITH-HECKE-RADO-FIRST-ROWS"
+          ],
+          "relation": "classical_method",
+          "application": "Use the exact-sequence pairing with one relaxed local condition, transport the lift by an affine permutation cocycle and reduce each Fourier sign to a single quartic symbol. Apply the asymmetric relation estimate under (C).",
+          "inspection_scope": "Checked the local hypotheses of Proposition 3.3, both kernels and naturality in Theorem 1.3, the global cocycle case of Definition 3.2, and the short-sum conjecture against the directed relation proof.",
+          "novelty_limit": "The Selmer formalism and spin method have antecedents. No priority claim or independent verification.",
+          "remaining_obligation": "Remove (C) for the first bits and control subsequent lifts for moving transpositions.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-MS",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
+              "statement": "For an exact sequence of Selmer conditions the natural pairing detects global lifts. A cocycle lift reduces the pairing to local discrepancies."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-MORGAN-TWIST",
+              "locator": "Proposition 3.3",
+              "statement": "The formula for surviving fixed inputs assumes trivial residual fixed spaces at newly ramified primes, excluding the moving transposition."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-KOYMANS-MILOVIC-JOINT",
+              "locator": "Theorem 1 and §2.5",
+              "statement": "The Galois spin theorem has inverse exclusions. The short real character sum conjecture is a separate hypothesis."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+              "locator": "The local test through The distribution under short character sums"
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+              "locator": "Directed relation, linear sums, bilinear sums and prime isolation"
             }
           ]
         }
@@ -1272754,12 +1273420,16 @@
         },
         {
           "path": "arithmetic/HECKE_RADO_COLOURS.md",
-          "sha256": "1d82b1b2865e86b8d2e455d5cd735474ebc41b498d786df2287e973f8cbec761",
+          "sha256": "b592a38f44fefd4247cbf170366dfb66269cf0addf7bdd23f89002ec47222ad9",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-RADO-COLOURS",
             "ARITH-HECKE-RADO-GEOMETRIC",
-            "ARITH-HECKE-RADO-COEFFICIENTS"
+            "ARITH-HECKE-RADO-COEFFICIENTS",
+            "ARITH-HECKE-RADO-SUBPRODUCT-RANKS",
+            "ARITH-HECKE-RADO-SUBPRODUCT-BSD",
+            "ARITH-HECKE-RADO-DISJOINT-BUDGETS",
+            "ARITH-HECKE-RADO-SHORTER-BUDGET"
           ],
           "dependencies": [
             "ARITH-HECKE-RADO-SELMER",
@@ -1272769,12 +1273439,21 @@
             "ARITH-HECKE-SECOND-PAIRINGS",
             "ARITH-HECKE-GRAPH-FOUR",
             "COMB-CODE-THETA-FORM",
-            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "ARITH-HECKE-SHORTER-LIFTS",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
           ],
           "gaps": [
-            "GAP-ARITH-HECKE-RADO-PRIME-COLOURS"
+            "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
+            "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+            "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
+            "GAP-ARITH-HECKE-RADO-COMMON-BUDGET"
           ],
-          "explanation": "Finite geometric law, minimal corank on all subproducts, exact central and Fourier valuations, and independent Jacobi signs for induced weighted graphs.",
+          "explanation": "Finite geometric law, minimal corank on all subproducts, exact central and Fourier valuations, and independent Jacobi signs for induced weighted graphs. Separate rank and conditional BSD consequences, finite disjoint budgets and a conditional common-prime saving.",
           "statements": [
             {
               "locator": "Theorem (Countably many colours at 431).",
@@ -1272805,8 +1273484,148 @@
                 "ARITH-HECKE-RADO-COEFFICIENTS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Simultaneous ranks from the Selmer converse).",
+              "kind": "corollary",
+              "line": 315,
+              "title": "Corollary (Simultaneous ranks from the Selmer converse).",
+              "nodes": [
+                "ARITH-HECKE-RADO-SUBPRODUCT-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditional leading terms).",
+              "kind": "corollary",
+              "line": 337,
+              "title": "Corollary (Conditional leading terms).",
+              "nodes": [
+                "ARITH-HECKE-RADO-SUBPRODUCT-BSD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Disjoint finite vertex budgets).",
+              "kind": "proposition",
+              "line": 361,
+              "title": "Proposition (Disjoint finite vertex budgets).",
+              "nodes": [
+                "ARITH-HECKE-RADO-DISJOINT-BUDGETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (One fewer common prime under (C)).",
+              "kind": "corollary",
+              "line": 420,
+              "title": "Corollary (One fewer common prime under (C)).",
+              "nodes": [
+                "ARITH-HECKE-RADO-SHORTER-BUDGET"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+          "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-RADO-RELAXED-LIFT",
+            "ARITH-HECKE-RADO-QUARTIC-SPIN",
+            "ARITH-HECKE-RADO-FIRST-ROWS",
+            "ARITH-HECKE-RADO-NINE-ROWS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-RADO-VALUES",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "SRC-HECKE-RADO-DIRECTED-SPIN",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+            "CERT-HECKE-RADO-PRIME-ROWS",
+            "ARITH-HECKE-RADO-EXAMPLES",
+            "CERT-HECKE-RADO-SYMBOLS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
+            "GAP-ARITH-HECKE-RADO-PRIME-ROWS"
+          ],
+          "explanation": "Relaxed lift, quartic spin for each nonempty sum, conditional row law and exact small examples.",
+          "statements": [
+            {
+              "locator": "Lemma (A lift away from one prime).",
+              "kind": "lemma",
+              "line": 43,
+              "title": "Lemma (A lift away from one prime).",
+              "nodes": [
+                "ARITH-HECKE-RADO-RELAXED-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Quartic residue formula).",
+              "kind": "proposition",
+              "line": 118,
+              "title": "Proposition (Quartic residue formula).",
+              "nodes": [
+                "ARITH-HECKE-RADO-QUARTIC-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (First bits on bare rows under (C)).",
+              "kind": "theorem",
+              "line": 183,
+              "title": "Theorem (First bits on bare rows under (C)).",
+              "nodes": [
+                "ARITH-HECKE-RADO-FIRST-ROWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A bounded exact row and all three-vertex graphs).",
+              "kind": "proposition",
+              "line": 265,
+              "title": "Proposition (A bounded exact row and all three-vertex graphs).",
+              "nodes": [
+                "ARITH-HECKE-RADO-NINE-ROWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_rado_prime_rows.py",
+          "sha256": "366c8a8ef2fc5119977de27098a848adfa6317235c4c6641196cb2603459ce36",
+          "role": "evidence",
+          "claims": [
+            "CERT-HECKE-RADO-PRIME-ROWS"
+          ],
+          "dependencies": [
+            "CERT-HECKE-RADO-SYMBOLS"
+          ],
+          "gaps": [],
+          "explanation": "Nine-row witnesses, GP comparisons and integer path driver.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/rado_prime_rows.cpp",
+          "sha256": "8a511eaed97206b531b25a6ab4396f339e2249f146602a6ead1c27d7f17841df",
+          "role": "evidence",
+          "claims": [
+            "CERT-HECKE-RADO-PRIME-ROWS"
+          ],
+          "dependencies": [
+            "CERT-HECKE-RADO-SYMBOLS"
+          ],
+          "gaps": [],
+          "explanation": "Exact continued fraction summation for the bare prime row witnesses.",
+          "statements": []
         }
       ]
     },

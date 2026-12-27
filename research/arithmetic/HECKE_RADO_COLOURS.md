@@ -71,8 +71,8 @@ Moreover, for **every** finite set \(S\), simultaneously for
        = |S|\bmod2,\qquad
  L(E_D,1)\ne0\quad\Longleftrightarrow\quad |S|\text{ is even}.        \tag{3}
 \]
-For the even sets the rank is zero. No analytic rank one assertion
-is needed for odd sets. The sequence can depend on \(\delta\).
+The even sets have rank zero. The [rank consequence](#ranks-on-every-subproduct)
+uses a separate low-corank input. The sequence can depend on \(\delta\).
 The exact weights in (1) are prescribed for the chosen sign only.
 
 ### Induced weighted graphs
@@ -311,13 +311,169 @@ primes have positive sign, the vertex primes negative sign and
 \((-1/431)=-1\). The squarefree identity \(c(d)^2=L(E_{-d},1)/
 \Omega_{-d}\) applies. Now use (1) and (3).
 
+## Ranks on every subproduct
+
+**Corollary (Simultaneous ranks from the Selmer converse).**
+With the [all-prime Selmer converse, OpenAI, Theorem 1.1](sources/openai-selmer-converse-every-prime-2026-10-07.pdf#page=3)
+as external input, the very same sequence satisfies, for every
+finite \(S\) and both \(\epsilon=1,-3\),
+\[
+ \operatorname{ord}_{s=1}L(E_D,s)
+       =\operatorname{rank}E_D(\mathbb Q)=r,\qquad
+ \#\operatorname{Sha}(E_D)<\infty,\quad
+ D=\epsilon\prod_{i\in S}b_i,\qquad r=|S|\bmod2 .
+\]
+In particular every odd subproduct has \(L'(E_D,1)\ne0\).
+
+**Proof.** Equation (3) computes the corank of the **full**
+two-power Selmer group with Kummer conditions at every place.
+The cited theorem applies to each elliptic curve over \(\mathbb Q\)
+at the prime two in both coranks. This includes the empty set.
+There is no new choice of labels or intersection of infinitely
+many density-one events. The [existing acceptance and audit
+record](MORDELL_RAY_CASSELS_TATE_PAIRING.md) treats the converse
+as an external theorem. The construction through (3) is independent
+of that input.
+
+**Corollary (Conditional leading terms).**
+Assume [OpenAI, Exact Birch–Swinnerton-Dyer Formula from Low
+Selmer Corank, Theorem 1.1](sources/openai-exact-bsd-low-selmer-corank-2026-10-07.pdf#page=3)
+of 7 October 2026. Then the same ranks and finiteness hold and
+\[
+ \frac{L^{(r)}(E_D,1)}{r!\,\Omega_D\operatorname{Reg}(E_D)}
+                =2^{|S|}\#\operatorname{Sha}(E_D).
+\]
+Indeed (3) again supplies the sole low-corank hypothesis at two.
+Use the full real period and regulator of (1.1)–(1.2) there,
+with regulator one in rank zero. Torsion is trivial and the
+[Tamagawa product](HECKE_431_ORDINARY.md#notation-and-local-data)
+has one factor two per vertex and factors one at the three-cycles,
+including 3 when present. The exact formula is a separate
+conditional input. Neither corollary prescribes the pair weights
+for the other multiplier.
+
+## Counting auxiliary primes
+
+A common multiplier \(m\) in (4) and disjoint vertex factors
+\(m_i\) in (1) pose different budget questions. In particular
+one cannot put the same \(m\) into every vertex, since it then
+cancels from every pair squareclass.
+
+**Proposition (Disjoint finite vertex budgets).**
+Fix a finite binary graph already realized on primes
+\(p_i\equiv13\bmod3448\). Give every nonedge \(ij\) a weight
+\(h_{ij}\ge1\). Choose positive integers \(s_i\) with
+\(s_i+s_j\ge h_{ij}\) on nonedges. There exist pairwise coprime
+products \(m_i\) of exactly \(s_i\) new individually admissible
+three-cycle primes such that
+\[
+ V(p_i m_i p_j m_j)=
+ \begin{cases}0&ij\text{ an edge},\\2h_{ij}&ij\text{ a nonedge}.\end{cases}
+\]
+Thus \(\lceil H/2\rceil\) primes per vertex suffice for weights
+through \(H\ge1\). If all weights are zero, use bare primes.
+
+**Proof.** Use the union of the old places for every choice.
+Give the slots in the disjoint blocks an arbitrary fixed order
+\(a=1,\ldots,\sum s_i\). Independently sample each slot from
+the individually admissible primes in
+\([P_a,3P_a/2)\), \(P_a=\exp(X^a)\), and let \(X\) grow.
+The intervals separate, and each has a growing population by
+Chebotarev. In these boxes the limiting proportion is
+\(2^{-\sum h_{ij}}\), summed over the nonedges.
+
+Indeed on a nonedge let \(D_t\) indicate survival up to the
+domain of the \(t\)-th bit \(B_t\), with \(D_1=1\). Put
+\(f_t=D_t(-1)^{B_t}\), zero off this domain. Then
+\(D_{t+1}=(D_t+f_t)/2\) and first failure at \(h\) has indicator
+\((D_h-f_h)/2\). Its expansion has constant \(2^{-h}\) and
+one-coordinate terms in the \(f_t\) for \(t\le h\).
+In the product expansion select a pair \(ij\) carrying a term
+\(f_t\) with \(t\ge2\), if any. Freeze all slots outside these
+two blocks. Among their \(s_i+s_j\) slots take \(t\) active
+ones including the largest and meeting both blocks, and freeze
+the others. Every other pair omits a whole block and hence one
+active slot. Group their bounded factors by an omitted slot.
+
+The [box proof of Theorem H, P14, One small prime for each reduction](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+permits exactly this product of weights for a nonzero wedge on a
+specified earlier history. Here the wedge is \(a_{p_i}\wedge a_{p_j}\)
+and the earlier bits are zero. With \(a\) the largest slot in
+the two blocks, take \(Y=3P_a/2\). The earlier intervals lie in
+\([\log Y,Y^{1/\log\log Y}]\) for large \(X\). Subtract the
+large-prime estimates at \(Y\) and \(P_a\), both at least
+\(Y^{3/4}\). Only frozen slots **inside** the pair enter the
+curve, so the uniform estimate applies regardless of the sizes
+outside. This gives mean \(o(1)\). This use of
+[omitted variables](HECKE_PAIRING_CUBES.md#the-estimate-on-one-subset)
+needs the box estimate beyond the multiplicative weights in the
+theorem statement.
+
+If only first bits occur, a nonconstant term selects some pairs.
+Choose a slot of one of their vertices. The sum of the incident
+selected wedges is nonzero by independence. With other slots
+fixed, first-form additivity and Theorem G give a balanced sign
+in this slot, up to a constant sign. Hence again the mean tends
+to zero. Only the product of constants remains. This proves
+existence for a finite graph. There is no assertion about
+minimum corank on other products in this argument.
+
+**Corollary (One fewer common prime under (C)).**
+For a fixed list as in (4), let \(H\ge2\) be the largest requested
+weight. Under [the short-sum assumption (C)](HECKE_PRIME_SPIN.md#a-conditional-distribution-theorem),
+\(H-1\) common individually admissible primes suffice in successive
+prime limits. For \(H=1\) one already suffices without (C).
+
+**Proof.** Theorem G lets the first prime set all the required
+first bits and each remaining prime contribute zero change.
+These are fixed positive-density Frobenius sets. On this branch
+apply [the one-prime saving, (8)](HECKE_PRIME_SHORTER.md#from-a-single-spin-to-all-heights)
+with the graph curves, common old places and no initial comparison
+indices. For \(2\le j\le H\), any nonempty sum of surviving
+wedges is nonzero and \(H-1\ge j-1\). Zero extension off earlier
+histories and Fourier inversion give the joint fair bits at
+step \(j\). Inducting gives proportion \(2^{-\sum(h_{ij}-1)}\)
+within the chosen prime sets, with the last range growing first.
+This supplies existence and does not change the conductor-order
+range proved in (4).
+
+For countable arrays bounded by \(H\ge1\), one can also use
+**\(H\) factors per new vertex** without (C) if only the pair
+values are required. Choose a fresh \(p_j\) by the binary row
+law and apply (4) with \(d_{ij}=m_i\) and \(m=m_j\) on that row.
+Avoid earlier primes and choose the label larger than its
+predecessor. Under (C) the same argument uses \(\max(1,H-1)\)
+factors. The density-one argument for (3) uses unbounded counts,
+so it gives no such simultaneous budget.
+
 ## What remains on prime vertices
 
-The unmodified graph on prime vertices already gives every zero
-versus positive-or-infinite pattern. Does every finite array of
-exact finite weights occur with \(D_{ij}=p_i p_j\) alone, all
-\(p_i\equiv13\bmod3448\)? Even prescribing a row of exact positive
-weights requires new information about moving transposition primes.
-The auxiliary products in (4) instead move through three-cycle
-primes. Neither (2) nor (4) asserts a geometric law for the bare
-prime pairs.
+Use \(p_i,q\equiv13\bmod3448\), all distinct, and \(V=0\) for
+edges. Three intermediate questions separate the quantifiers.
+
+1. Can every finite graph be realized on bare primes with
+   \(V(p_ip_j)=2\) on **every** nonedge, unconditionally?
+   [The first pairing calculation](HECKE_RADO_PRIME_ROWS.md)
+   gives even countable graphs under (C), and exact examples
+   through three vertices without it.
+2. Fix \(H\) and an arbitrary finite prefix \(p_1,\ldots,p_m\).
+   For every \(0\le k_i\le H\), can one find arbitrarily large
+   \(q\) with \(V(p_iq)=2k_i\) simultaneously? One can start
+   with \(H=1\) without (C) or \(H=2\) under (C). The
+   [two-prime table](HECKE_RADO_PRIME_ROWS.md#nine-rows-on-two-fixed-primes)
+   settles existence for one prefix through \(H=2\).
+3. For each fixed finite prime graph, does some bound \(s\)
+   depending on the graph and its primes suffice for the **common**
+   \(m\) of (4), with \(d_{ij}=1\), for all positive weights on
+   the nonedges regardless of their maximum? A bound independent
+   of the graph is stronger. Even a single fixed nonedge would
+   require every finite positive stopping height with at most
+   \(s\) prime factors. The linear budgets above give no lower bound.
+
+The original target is every finite symmetric array of exact
+finite weights on bare pairs. A positive row theorem for all
+\(H\) would give even countable arrays by taking the finite row
+maximum at each step. The auxiliary question fixes the original
+primes, whereas bare array realization may choose them anew.
+Neither the geometric law in (4) nor the constructed density
+in (2) is a distribution theorem for higher bare-prime valuations.

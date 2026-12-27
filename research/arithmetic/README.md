@@ -3115,8 +3115,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact geometric valuations from one common auxiliary twist | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Countably many exact central valuations on a universal graph at 431 | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Every countable array of positive valuations in a fixed Fourier expansion | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
+| Simultaneous analytic and rational ranks for both subproduct signs | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
+| Conditional exact leading terms on all subproducts | Internal result | conditional | [Source](HECKE_RADO_COLOURS.md) |
+| Disjoint auxiliary factors for a finite graph at 431 | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
+| One fewer common auxiliary prime under short character sums | Internal result | conditional | [Source](HECKE_RADO_COLOURS.md) |
+| A four-torsion lift with a single local discrepancy | Internal result | proved | [Source](HECKE_RADO_PRIME_ROWS.md) |
+| One quartic residue symbol for each sum of moving first pairings | Internal result | proved | [Source](HECKE_RADO_PRIME_ROWS.md) |
+| Bare first-pairing rows and valuation-two nonedges under (C) | Internal result | conditional | [Source](HECKE_RADO_PRIME_ROWS.md) |
+| Nine bare rows on 13 and 3461 and all graphs through three vertices | Internal result | proved | [Source](HECKE_RADO_PRIME_ROWS.md) |
 
-**Computed obligations:** 240 unresolved; 94 resolved within their exact scope.
+**Computed obligations:** 243 unresolved; 94 resolved within their exact scope.
 
 
 Scope limits:
@@ -3322,6 +3330,7 @@ Scope limits:
 - At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.
 - The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.
 - Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
+- At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 
 Tracked obligations (computed states):
 
@@ -3489,6 +3498,9 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](HECKE_VISIBILITY_ORDER_FOUR.md) — GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR
 - **mathematical / open:** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.](HECKE_WATKINS_SCALAR_AT_TWO.md) — GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
+- **mathematical / conditional:** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-TWO-NONEDGES
+- **mathematical / open:** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-ROWS
+- **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 conditional; 1 falsified; 239 open; 93 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 241 open; 93 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68628,6 +68628,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.
 
 **Authored scope assessment:** Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
+
+**Authored scope assessment:** At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -112197,6 +112199,124 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The squarefree theta formula applies to the negative multiplier −3. The two Tamagawa factors on each pair give the shift by one after taking square roots.
 
+### ARITH-HECKE-RADO-SUBPRODUCT-RANKS
+
+[Simultaneous analytic and rational ranks for both subproduct signs](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** Using the accepted external all-prime Selmer converse, on the same sequence for either choice of δ, every finite subproduct D = ε product b_i with ε = 1 or −3 has analytic and Mordell–Weil rank |S| mod 2 and finite entire Sha. This includes the empty set and gives nonzero first derivatives for all odd sets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply Theorem 1.1 at two to the full group in (3) pointwise. The prior acceptance of the converse is separate from its retrospective proof audit and the conditional leading term.
+
+### ARITH-HECKE-RADO-SUBPRODUCT-BSD
+
+[Conditional exact leading terms on all subproducts](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** Under OpenAI low-corank exact BSD Theorem 1.1, for both signs ε = 1,−3 and every finite S on the same sequence, the two ranks are r = |S| mod 2, Sha is finite and L^(r)(E_D,1)/(r! Ω_D Reg_D) = 2^|S| #Sha(E_D).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open).
+
+**Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
+
+**Verification limits:** The October theorem and its normalization were inspected at pp. 3 and 91–92. The complete proof chain is unaudited. Torsion is trivial and each vertex contributes one factor two.
+
+### ARITH-HECKE-RADO-DISJOINT-BUDGETS
+
+[Disjoint auxiliary factors for a finite graph at 431](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** Fix a finite prime graph on primes 13 modulo 3448 and weights h_ij≥1 on its nonedges. Positive slot counts s_i with s_i+s_j≥h_ij suffice for disjoint individually admissible factors at each vertex, with normalized valuations 2h_ij and zero on edges. The joint proportion is 2^(−sum h_ij) in the specified separated boxes. In particular ceil(H/2) factors per vertex suffice through H≥1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the uniform omitted-variable box proof. No assertion about other subproducts, a common twist or an optimal budget.
+
+### ARITH-HECKE-RADO-SHORTER-BUDGET
+
+[One fewer common auxiliary prime under short character sums](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** Under (C), H−1 common individually admissible three-cycle primes suffice in (4) for a largest requested height H≥2, in successive prime limits. After fixing the first labels the limiting proportion is 2^(−sum(h_ij−1)).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Successive prime ranges, with the last growing first. Neither optimality nor a bound independent of H is claimed.
+
+### ARITH-HECKE-RADO-RELAXED-LIFT
+
+[A four-torsion lift with a single local discrepancy](arithmetic/HECKE_RADO_PRIME_ROWS.md)
+
+**Exact scope:** On a nonedge p,r in the progression 13 modulo 3448, a_p normalized to vanish at r lifts to a global E_pr[4] cocycle, four-Kummer off r and unramified with values in E[2] at r. Its Frobenius coinvariant at r is the first Cassels–Tate bit against a_r.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the full preimage at r in the middle local condition. The strict right argument is the old line, and adding a_r removes ramification.
+
+### ARITH-HECKE-RADO-QUARTIC-SPIN
+
+[One quartic residue symbol for each sum of moving first pairings](arithmetic/HECKE_RADO_PRIME_ROWS.md)
+
+**Exact scope:** On a fixed binary row against old primes 13 modulo 3448, every nonempty sum of nonedge first bits at q equals, in signs, a fixed marked Frobenius factor times one quadratic residue symbol. Its numerator generates a quotient of linear primes in the affine quartic field of the summed old class. Its denominator is the quadratic prime above q in that field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The sum of the singleton corrections differs from the correction for the sum by an old relaxed class whose localization at q vanishes. No analytic cancellation is asserted by the identity.
+
+### ARITH-HECKE-RADO-FIRST-ROWS
+
+[Bare first-pairing rows and valuation-two nonedges under (C)](arithmetic/HECKE_RADO_PRIME_ROWS.md)
+
+**Exact scope:** Under (C), given a binary row against m fixed primes 13 modulo 3448, its nonedge first bits are jointly uniform even on fixed positive-density Frobenius refinements. Specifying V=0, V=2 or V≥4 has density 2^(−m−number of nonedges) in the progression or a compatible subprogression. Every countable graph occurs with exact V=2 on all nonedges.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** For each nonempty Fourier test an affine transformation and its inverse have different row readings. Use the directed-relation argument under (C). The last valuation bin includes infinity.
+
+### ARITH-HECKE-RADO-NINE-ROWS
+
+[Nine bare rows on 13 and 3461 and all graphs through three vertices](arithmetic/HECKE_RADO_PRIME_ROWS.md)
+
+**Exact scope:** On the progression 13 modulo 3448 a fresh prime realizes each normalized valuation row in {0,2,4}² against 13,3461. The old pair is a unit. The triangle 13,10357,75869 has V=2 throughout. Thus all three-vertex graphs occur with nonedges of exact valuation two, up to relabelling.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact internal replay of 21 pairs with Python 3.12.3, PARI/GP 2.15.4 and g++ 13.3.0. Checked every unit bit and compared three complete GP sums including a vanishing control. No distribution or arbitrary-prefix claim.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115429,6 +115549,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS** (mathematical; open): Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].
 - **GAP-ARITH-HECKE-RADO-PAIR-VALUATION** (mathematical; proved / discharged): For every distinct pair of odd transposition primes at 431, v2(R(D_pq)/R(D0))=2 if and only if A_pq=1, without assuming the general leading-term formula.
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS** (mathematical; open): Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?
+- **GAP-ARITH-HECKE-RADO-TWO-NONEDGES** (mathematical; conditional): Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?
+- **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
+- **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 
 Tracked obligations from the catalogue:
 
@@ -115596,6 +115719,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR — mathematical; open.** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
 - **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO — mathematical; open.** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 \| m_E for N=1 mod 8.](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS — mathematical; open.** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in \[1/2,2\].](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
+- **GAP-ARITH-HECKE-RADO-TWO-NONEDGES — mathematical; conditional.** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](arithmetic/HECKE_RADO_COLOURS.md)
+- **GAP-ARITH-HECKE-RADO-PRIME-ROWS — mathematical; open.** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](arithmetic/HECKE_RADO_COLOURS.md)
+- **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 
 ## Combinatorics
