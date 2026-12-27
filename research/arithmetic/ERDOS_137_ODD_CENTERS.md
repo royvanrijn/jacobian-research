@@ -80,7 +80,9 @@ admissible Pell field's index sweep](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md#pri
 are unbounded. Stabilization of either product would yield an individually
 powerful triple by its order criterion. A bounded nondecreasing product
 of positive integers would stabilize. This implication gives no rate of
-growth. The unconditional existence questions remain open in this catalogue.
+growth. The [unconditional comparison](ERDOS_366_NAM_BOUND.md#consequences-for-the-sweeps)
+excludes base two and every nonfundamental Pell index. Existence at
+fundamental traces remains open.
 
 ### The weighted restriction
 
@@ -246,6 +248,8 @@ restricts the enumeration further, to \(Ns^3<5\cdot2^{129}\). The
 [odd nonsquare centers](ERDOS_366_EVEN_POWERS.md#odd-nonsquare-centers)
 section gives an exhaustive implementation at that height with a
 certified lower-neighbor witness for each survivor.
+The [unconditional height](ERDOS_366_NAM_BOUND.md#width-three)
+\(N<2^{228}\) leaves the range above this weighted search open.
 The step-two tables test \(N+2\) and do not supply this list.
 
 The [square and cube-full center exclusion](ERDOS_366_EVEN_POWERS.md#the-square-successor-equivalence)

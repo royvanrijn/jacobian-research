@@ -1289,8 +1289,16 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-ERDOS366-FOURTH-FULL-THROUGH-68 | proved | 4-full integer with a powerful neighbor | A>1 is 4-full and at least one of A-1,A+1 is powerful. | lower: A>=2^68 |  |
 | ARITH-ERDOS366-CUBES-THROUGH-88 | proved | cube with a powerful predecessor | A>1 a cube with A-1 powerful. | lower: A>=2^88 |  |
 | ARITH-ERDOS366-REMAINING-NONCUBES | conditional | cube-full successor under the relative unit-gap estimate | Assume (P48), n positive powerful, A=n+1 cube-full. | upper: A<2^80 | (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input |
-| ARITH-ERDOS366-ABC-HEIGHT-ALPOGE | proved | cube-full successor | n>=1 powerful and n+1 cube-full. | upper: n+1<T_3(151) |  |
-| ARITH-ERDOS366-ABC-HEIGHT-ALPOGE | proved | consecutive cube-full integers | n>=1 and both n and n+1 cube-full. | upper: n+1<T_3(115) |  |
+| ARITH-ERDOS366-ABC-HEIGHT-ALPOGE | proved | cube-full successor | n>=1 powerful and n+1 cube-full. | upper: n+1<T_3(151) (also n+1<2^456 when n>=1 powerful and n+1 cube-full. via ARITH-ERDOS366-NAM-HEIGHT) |  |
+| ARITH-ERDOS366-ABC-HEIGHT-ALPOGE | proved | consecutive cube-full integers | n>=1 and both n and n+1 cube-full. | upper: n+1<T_3(115) (also n+1<2^172 when n>=1 and both n and n+1 cube-full. via ARITH-ERDOS366-NAM-HEIGHT) |  |
+| ARITH-ERDOS364-FUNDAMENTAL-ONLY | proved | Pell radicand | D squarefree part of N^2-1 for N-1,N,N+1 individually powerful. | upper: D<2^152 |  |
+| ARITH-ERDOS137-PELL-INDICES | proved | Pell index | N>=2 with (N-1)N(N+1) powerful and D the squarefree part of N^2-1. | upper: 2 |  |
+| ARITH-ERDOS366-HIGHER-POWER-EXCLUSION | proved | square root of a square center | Integer a>=2 with a^4-1 powerful. | range: 2^76<=a<2^114 |  |
+| ARITH-ERDOS137-CENTER-VALUATION-BOUND | proved | width-three center | N>=2 powerful with N^2-1 cube-full. | upper: N<2^(346/5) |  |
+| ARITH-ERDOS137-WIDTH-THREE-NAM-HEIGHT | proved | width-three center | N>=2 with (N-1)N(N+1) powerful. | upper: N<2^228 |  |
+| ARITH-ERDOS366-NAM-HEIGHT | proved | cube-full successor | n>=1 powerful and n+1 cube-full. | upper: n+1<2^456 |  |
+| ARITH-ERDOS366-NAM-HEIGHT | proved | consecutive cube-full integers | n>=1 and both n and n+1 cube-full. | upper: n+1<2^172 |  |
+| ARITH-ERDOS366-NAM-HEIGHT | proved | larger neighbor | Adjacent positive a cube-full and b powerful, either order. | upper: max(a,b)<2^456 |  |
 | ARITH-ERDOS936-FOUR-CUTOFFS | proved | index of a powerful term | n>=1 with a positive powerful term among 2^n plus or minus one and n! plus or minus one. | upper: n<=9+4T_2(102) |  |
 | ARITH-ERDOS977-FACTORIAL-SHIFTS | proved | largest simple prime in n! plus or minus one | Either sign, as n tends to infinity. | lower: (1-O(1/log log n)) n log n |  |
 | ARITH-ERDOS977-COMMON-COFACTOR | proved | common cofactor of the two orders | For all large n and 1<=s<=L/C coprime pairs, L=log log n, via the rational multiplier with some absolute C>1. | upper: r<=exp(Cs) |  |

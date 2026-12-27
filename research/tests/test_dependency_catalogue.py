@@ -549,6 +549,32 @@ class RetainedDependencyTests(unittest.TestCase):
                                  (source, key))
             self.assertEqual(state["ARITH-ERDOS366-ABC-HEIGHT"]["state"], "proved")
 
+    def test_nam_bounds_and_finite_repair_have_distinct_scopes(self):
+        nam = "EXT-ARITH-ERDOS366-NAM-BOUNDS"
+        finite = "SRC-ARITH-ERDOS366-REPAIR-TEST"
+        signs = "SRC-ARITH-ERDOS936-BINARY-TEST"
+        binary = "ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS"
+        for missing in (None, nam, finite, signs):
+            state = self.graph.evaluate({missing: "open"} if missing else {})
+            for key in ("ARITH-ERDOS366-NAM-HEIGHT", "ARITH-ERDOS137-WIDTH-THREE-NAM-HEIGHT",
+                        "ARITH-ERDOS364-THREE-FIELD-EXCLUSION"):
+                self.assertEqual(state[key]["state"], "open" if missing == nam else "proved", key)
+            # The older conditional binary route also excludes a power-of-two center.
+            self.assertEqual(state["GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER"]["state"],
+                             "conditional" if missing == nam else "proved")
+            for key in ("ARITH-ERDOS366-HIGHER-POWER-EXCLUSION", "ARITH-ERDOS137-PELL-INDICES",
+                        "ARITH-ERDOS364-FUNDAMENTAL-ONLY", "ARITH-ERDOS364-SWEEP-DICHOTOMY"):
+                self.assertEqual(state[key]["state"], "open" if missing in (nam, finite) else "proved", key)
+            self.assertEqual(state[binary]["state"], "conditional" if missing in (nam, signs) else "proved")
+            self.assertEqual(state["ARITH-ERDOS364-CERTIFIED-CONTINUATIONS"]["state"], "proved")
+            for key in ("GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+                        "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE", "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+                        "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL"):
+                self.assertEqual(state[key]["state"], "open", key)
+            for key in ("ARITH-ERDOS364-FOUR-CONTINUATION-COUNTS",
+                        "ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION"):
+                self.assertEqual(state[key]["state"], "conditional", key)
+
     def test_order_growth_distinguishes_height_thresholds_and_weighted_counts(self):
         full = "EXT-ARITH-ERDOS364-EVEN-WEIGHT-TRIPLE"
         weighted = "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE"
@@ -563,7 +589,8 @@ class RetainedDependencyTests(unittest.TestCase):
                 self.assertEqual(state[key]["state"], "open" if rational in missing else "proved", key)
             self.assertEqual(state[power]["state"], "open" if full in missing else "conditional")
             self.assertEqual(state[four]["state"], "open" if len(missing) == 2 else "conditional")
-            self.assertEqual(state["GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER"]["state"], "open")
+            self.assertEqual(state["ARITH-ERDOS364-CERTIFIED-CONTINUATIONS"]["state"], "proved")
+            self.assertEqual(state["GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER"]["state"], "proved")
 
     def test_full_order_mass_separates_field_inputs_and_rational_cofactor(self):
         quantitative = "ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE"
@@ -581,8 +608,8 @@ class RetainedDependencyTests(unittest.TestCase):
             for key in ("ARITH-ERDOS977-COMMON-COFACTOR", "ARITH-ERDOS977-POWERS-BOTH-SIGNS",
                         "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT"):
                 self.assertEqual(state[key]["state"], "proved", key)
+            self.assertEqual(state["GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER"]["state"], "proved")
             for key in ("GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC",
-                        "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
                         "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"):
                 self.assertEqual(state[key]["state"], "open", key)
 
@@ -614,6 +641,8 @@ class RetainedDependencyTests(unittest.TestCase):
             "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN",
             "EXT-ERDOS364-PROGRESSION-STEPS", "EXT-ARITH-ERDOS364-JSP300-STEP-ONE",
             "EXT-ERDOS137-PROGRESSION-WEIGHT", "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES")}
+        # Isolate the older conditional binary route as well.
+        isolated["EXT-ARITH-ERDOS366-NAM-BOUNDS"] = "open"
         state = self.graph.evaluate({**isolated, first: "open"})
         self.assertEqual(state[full]["state"], "open")
         for key in (all_fourth, powers, trace, "ARITH-ERDOS366-REMAINING-NONCUBES",
@@ -715,8 +744,8 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (span, even, sweeps, square):
             self.assertEqual(state[key]["state"], "conditional", key)
         self.assertIn("JSP-000300-Lean", " ".join(state[square]["assumptions"]))
+        self.assertEqual(state["GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER"]["state"], "proved")
         for key in ("GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
-                    "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
                     "GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT"):
             self.assertEqual(state[key]["state"], "open", key)
         state = self.graph.evaluate({**block_sources, paper: "open", submission: "open", alternative: "open"})

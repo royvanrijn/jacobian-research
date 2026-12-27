@@ -1,6 +1,6 @@
 # Pell descent and a joint surface cover for Erdős #364
 
-Let \(C(X)\) count integers \(2\le n\le X\) for which \(n-1,n,n+1\) are all powerful. An integer is powerful if every positive prime valuation is at least two. The Pell reduction separates the candidates whose centers are fundamental Pell traces. The [averaged pair argument](ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md) gives exponent \(6/25-10^{-7}\) for \(C(X)\) using the stated fixed-shift estimates, improving the \(293/1220\) contact bound recorded below. The joint determinant gives a separate surface cover in every dyadic kernel box.
+Let \(C(X)\) count integers \(2\le n\le X\) for which \(n-1,n,n+1\) are all powerful. An integer is powerful if every positive prime valuation is at least two. The [index exclusion](ERDOS_366_NAM_BOUND.md#pell-indices) gives \(C(X)=F(X)\) at every height. All candidates must be fundamental Pell traces below \(2^{228}\). The estimates for nonfundamental indices below also describe what follows from the older repair argument alone. The [averaged pair argument](ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md) gives exponent \(6/25-10^{-7}\) for \(C(X)\) using the stated fixed-shift estimates, improving the \(293/1220\) contact bound recorded below. The joint determinant gives a separate surface cover in every dyadic kernel box.
 
 ## Pell descent and minimal repair
 
@@ -154,8 +154,8 @@ The [rational bound](ERDOS_364_FORCED_PRIME_GROWTH.md#what-rational-abc-gives)
 requires any stable index to be less than \(2\cdot 2^{2^{102}}+3\).
 [Theorem 6](ERDOS_364_FORCED_PRIME_GROWTH.md#four-recorded-products)
 forces at least \(2^{563}\) new primes beyond \(10^9\) under (F),
-or at least \(2^{331}\) under (W). Unconditional non-stabilization
-remains open here.
+or at least \(2^{331}\) under (W). The [center bound](ERDOS_366_NAM_BOUND.md#consequences-for-the-sweeps)
+now proves non-stabilization without either hypothesis.
 
 ## Prime orders for the Pell traces
 
@@ -362,8 +362,11 @@ also applies to these Pell tests. The
 [explicit comparison](ERDOS_364_FORCED_PRIME_GROWTH.md#four-recorded-products)
 forces at least \(2^{38}, 8, 2^{411}\) new primes respectively under
 either of two weighted estimates. The rational threshold lies above
-the computed ranges. Stabilization is still open here without the
-additional inputs.
+the computed ranges. The [finite center bound](ERDOS_366_NAM_BOUND.md#consequences-for-the-sweeps)
+excludes all three fields unconditionally.
+[Direct certificates](ERDOS_366_NAM_BOUND.md#certified-primes-beyond-the-four-cutoffs)
+give 9, 21 and 89 new primes respectively. Only the two exponential
+counts for the first and third fields still require a weighted estimate.
 
 ## Transfers from the preprint counting statements
 

@@ -11,6 +11,13 @@ exclude a 6-full neighbor of a cube-full integer. The
 [unit-gap comparisons](#unit-gaps-beyond-the-direct-tests) give separate
 conditional routes for general #366.
 
+The [Nam and Nam bounds](ERDOS_366_NAM_BOUND.md#the-imported-bounds)
+give \(n+1<2^{456}\) unconditionally in #366 and \(n+1<2^{172}\)
+when both terms are cube-full. They also give the
+[exact binary exceptions in #936](ERDOS_366_NAM_BOUND.md#both-binary-signs-in-936)
+with a separate finite check. The older effective bounds below retain
+their distinct proofs.
+
 **Theorem (Heights of full neighbors).**
 Let \(n\ge1\). If one of \(n,n+1\) is 3-full and the other is 6-full, then
 \(n+1<2^{65}\). If one is 3-full and the other is 5-full, then

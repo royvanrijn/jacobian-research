@@ -2,7 +2,9 @@
 
 The order tests in [Erdős #364](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 build a squarefree index \(M_B\) by visiting primes through \(B\).
-There are two ways to continue from a large product.
+The [finite center and index argument](ERDOS_366_NAM_BOUND.md#consequences-for-the-sweeps)
+forces at least one new prime by \(W_{M_B}\) whenever \(M_B>1\).
+Two quantitative estimates give more information about growth.
 
 * A simple prime of the current test value already forces a new
   factor of the index. This gives an explicit size estimate using
@@ -345,5 +347,9 @@ hypothesis. \(\square\)
 The [step-one exclusion](ERDOS_137_ODD_CENTERS.md#a-separate-lean-submission-for-step-one)
 already implies conditional divergence in all eligible fields. It
 does not quantify the number of primes forced in a single continuation.
-The estimates above leave the unconditional comparison with the four
-finite products open.
+The four products are now known to diverge by the
+[center bound and index certificates](ERDOS_366_NAM_BOUND.md#consequences-for-the-sweeps).
+[Direct certificates](ERDOS_366_NAM_BOUND.md#certified-primes-beyond-the-four-cutoffs)
+give 6, 9, 21 and 89 new primes respectively, and the four first-prime
+bounds, without (F) or (W). This exceeds eight at \(D=4099215\).
+The other three exponential counts in Theorem 6 still require (F) or (W).

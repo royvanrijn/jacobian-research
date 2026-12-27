@@ -5,6 +5,13 @@ powerful if \(P(m)=1\), and cube-full if each positive prime valuation is at
 least three. In [Erdős #366](https://www.erdosproblems.com/366) the larger
 number is cube-full and its predecessor is powerful.
 
+The [unconditional center bound](ERDOS_366_NAM_BOUND.md#width-three)
+and [finite power test](ERDOS_366_NAM_BOUND.md#a-common-finite-test)
+give the odd simple divisor below for every \(r\ge3\), and for
+\(r=2,\ a<2^{76}\). The unresolved square-center range is
+\(2^{76}\le a<2^{114}\). The progression hypotheses below would
+also cover this interval and cube-full centers that are not powers.
+
 **Proposition (Square and cube-full centers).**
 
 Assume the two progression inequalities specified below. If \(N>1\) is a square or cube-full, then \(N^2-1\)
@@ -501,6 +508,8 @@ remains open here.
 simple prime for every \(r\ge2\) under the two inequalities.
 The [4-full exclusion](ERDOS_366_FULL_NEIGHBORS.md#consequences-for-blocks-and-powers)
 also treats the odd exponents and the plus sign under other hypotheses.
+The [binary classification](ERDOS_366_NAM_BOUND.md#both-binary-signs-in-936)
+now covers all these exponents unconditionally.
 The factorial sequences in [#936](https://www.erdosproblems.com/936)
 are treated separately by the
 [bound for moving factorial shifts](ERDOS_936_977_SIMPLE_DIVISORS.md#moving-factorial-shifts).

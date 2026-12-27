@@ -48,9 +48,9 @@ Now \(F\le K(4^n\sqrt{2F})^{3/2}\), giving \(F\le8K^4 4^{6n}\).
 For \(n\ge2^{28}\), \(F\ge(n/2)^{n/2}\ge 2^{13.5n}\), hence
 \(2^n\le K^4\). Smaller indices already satisfy the bound. \(\square\)
 
-This leaves the exact exceptions undetermined. The separate
-[4-full neighbor argument](ERDOS_366_FULL_NEIGHBORS.md#consequences-for-blocks-and-powers)
-gives \(1,9\) for the powers of two under additional hypotheses.
+The [Nam bound and finite test](ERDOS_366_NAM_BOUND.md#both-binary-signs-in-936)
+now give exactly \(1,9\) for the powers of two. The factorial exceptions
+are outside that argument.
 At \(n=1\) the zero factorial term is irrelevant to finiteness.
 
 ## A uniform radical estimate

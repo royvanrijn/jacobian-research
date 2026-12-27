@@ -252,8 +252,9 @@ absolute bound in both tests. The
 gives explicit index thresholds and a rate for (5) with rational
 \(abc\) alone. At the four recorded indices a
 [conditional count](ERDOS_364_FORCED_PRIME_GROWTH.md#four-recorded-products)
-uses separate weighted estimates. The unconditional stabilization
-questions remain open here.
+uses separate weighted estimates. The
+[unconditional index test](ERDOS_366_NAM_BOUND.md#consequences-for-the-sweeps)
+rules out stabilization at any product greater than one.
 
 ## A trace bound for every consecutive powerful pair
 

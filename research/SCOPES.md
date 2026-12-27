@@ -67945,7 +67945,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 conditional; 1 falsified; 241 open; 89 proved / discharged.
+**Computed obligation progress:** 1 conditional; 1 falsified; 240 open; 90 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68219,7 +68219,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For every fixedk>=3 the explicit all-target prescribed-sum bound is33/(33k+35), with saving2/((k+1)(33k+35)) below1/(k+1). Primitive positive coefficients are uniform; original noncoprime values use exact gcd normalization. No coefficient1-to-uniform-primitive converse or carrier-capacity implication is asserted.
 
-**Authored scope assessment:** Erdos #364 uses consecutive integers. With the stated preprint inputs, the averaged pair count is O_epsilon(X^((6/25-10^-7)+epsilon)), its small-coefficient extension gives the same all-width exponent for Erdos #137, and Pell repair gives a nonfundamental exponent of (6/25-10^-7)/3. The fixed-quadratic transfer uses its own explicit chart inputs. The separate joint collision estimate remains open.
+**Authored scope assessment:** Erdos #364 uses consecutive integers. With the stated preprint inputs, the averaged pair count is O_epsilon(X^((6/25-10^-7)+epsilon)), its small-coefficient extension gives the same all-width exponent for Erdos #137, and the separate finite reduction excludes nonfundamental centers unconditionally. The fixed-quadratic transfer uses its own explicit chart inputs. The separate joint collision estimate remains open.
 
 **Authored scope assessment:** Consecutive powerful pairs satisfy N(X)=O_epsilon(X^(12127/49920+epsilon)), from a trace-to-cubic fixed fiber, the quadratic 3-torsion first moment and the original-width reduced determinant estimate at shift one. Both corner orientations and all dyadic windows are covered. The Erdős #365 polylogarithmic count remains open.
 
@@ -68305,7 +68305,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 
-**Authored scope assessment:** In #939 with joint coprimality, existence holds exactly for r≥5 among r≥4. At r=5 the imported truncated Vojta theorem gives a count O(X^(1/8)) through height X. Finiteness remains open. The Family 385 Lean height proof and two exact C++ searches give an internal computer-assisted exclusion at r=4. The progression paper remains a separate conditional input for #364 and #137. For #137 equation (15.21) gives log k<10^6 and log M<28400000 via a separate simple-prime theorem in a polynomial range. Even the odd-center search remains unfinished. The polylogarithmic count in #365 remains open.
+**Authored scope assessment:** In #939 with joint coprimality, existence holds exactly for r≥5 among r≥4. At r=5 the imported truncated Vojta theorem gives a count O(X^(1/8)) through height X. Finiteness remains open. The Family 385 Lean height proof and two exact C++ searches give an internal computer-assisted exclusion at r=4. The progression paper remains a separate conditional input for #364 and #137. For #137 equation (15.21) gives log k<10^6 and log M<28400000 via a separate simple-prime theorem in a polynomial range. The odd nonsquare lattice search covers N s^3<=5*2^129, leaving larger weighted heights open. The polylogarithmic count in #365 remains open.
 
 **Authored scope assessment:** At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
@@ -68341,7 +68341,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.
 
-**Authored scope assessment:** For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses.
+**Authored scope assessment:** Nam and Nam give n+1<2^456 in #366 and <2^172 for two cube-full terms. The width-three bound N<2^228 covers #137 and #364. Finite tests leave only fundamental traces in #364 and exclude a^r centers for r>=3 in both problems. Squares still require 2^76<=a<2^114. The base-two and three recorded Pell sweeps diverge. In #936 the binary exceptions are exactly 1 and 9. Direct certificates give 6, 9, 21 and 89 new primes respectively, exceeding the weighted count of eight at D=4099215. The other three exponential counts remain conditional.
 
 **Authored scope assessment:** At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.
 
@@ -93539,6 +93539,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
+### ARITH-ERDOS364-CERTIFIED-CONTINUATIONS
+
+[Direct lower counts for the four order sweeps](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** At the original cutoffs, M_(W_M)/M has at least 6, 9, 21 and 89 distinct prime factors in the base-two and three Pell rows respectively. The four first-prime bounds hold. This gives more than eight at D=4099215 without (W) or (F).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct integer verification of the three Pell certificate lists with Python 3.12.3, and the six existing base-two certificates. No independent replay or formal verification.
+
 ### ARITH-ERDOS364-FOUR-CONTINUATION-COUNTS
 
 [Conditional lower counts beyond four prime cutoffs](arithmetic/ERDOS_364_FORCED_PRIME_GROWTH.md)
@@ -103841,6 +103855,132 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
+### ARITH-ERDOS364-SWEEP-DICHOTOMY
+
+[An order sweep can stabilize only at one](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** In the even-base and admissible Pell sweeps, stabilization is equivalent to b^2-1 powerful or to R=1 and t powerful, respectively. If M=M_B>1, some prime in (B,W_M] is simple in W_M and forced into the product.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated inputs. No formal check, independent replay or external review of this deduction.
+
+### ARITH-ERDOS364-THREE-FIELD-EXCLUSION
+
+[No triple from any of the three certified Pell fields](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** For D=7, 4099215 or 39028039587479 no odd index gives a triple of individually powerful positive integers. All three Pell sweeps diverge.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated inputs. No formal check, independent replay or external review of this deduction.
+
+### ARITH-ERDOS364-FUNDAMENTAL-ONLY
+
+[Only fundamental Pell traces remain in #364](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** C(X)=F(X) for every X. Exactly the even powerful fundamental traces 10^19<=t<2^228 of squarefree D=7 mod 8 with D|u can give triples. Necessarily D<2^152.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated inputs. No formal check, independent replay or external review of this deduction.
+
+### ARITH-ERDOS137-PELL-INDICES
+
+[Only Pell indices one and two at width three](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** If N>=2 and (N-1)N(N+1) is powerful, write N^2-1=D Y^2 with D squarefree. The index of N+Y sqrt(D) in positive integral norm-one units is one or two. At two, N is odd and 2^76<=t<2^114 for the fundamental trace t.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** GCC 13.3.0 and Python 3.12.3. The full integer enumeration and final simple-prime tests are internal, outside Lean. The list alone does not establish coverage.
+
+### ARITH-ERDOS366-ODD-PRIME-ORDERS
+
+[Prescribed odd prime orders and all prime orders for base three](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** For every a>=2 with a^2-1 powerful and each odd prime q, some odd prime l has ord_l(a^2)=q and l^2 does not divide a^(l-1)-1. Also for q=2 if a<2^76.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated inputs. No formal check, independent replay or external review of this deduction.
+
+### ARITH-ERDOS366-HIGHER-POWER-EXCLUSION
+
+[Exclusion of every center a^r for r at least three](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** For a>=2, a^(2r)-1 has an odd simple prime whenever r>=3, and also for r=2 if a<2^76. A remaining square center a^2 at width three requires 2^76<=a<2^114.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** GCC 13.3.0 and Python 3.12.3. The full integer enumeration and final simple-prime tests are internal, outside Lean. The list alone does not establish coverage.
+
+### ARITH-ERDOS137-CENTER-VALUATION-BOUND
+
+[A valuation restriction on the two outer terms](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** For the same powerful product at N>=2, N^40 H(N^2-1)^3<2^2768 A(N^2-1)^135 in the Nam notation. Thus N<2^(346/5) if N^2-1 is cube-full.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated inputs. No formal check, independent replay or external review of this deduction.
+
+### ARITH-ERDOS137-WIDTH-THREE-NAM-HEIGHT
+
+[Width-three center below 2^228 in #137 and #364](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** For N>=2 with (N-1)N(N+1) powerful, N<2^228. Includes individually powerful triples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Lean 4.34.1 rebuilt the 43 Nam modules for Consecutive.lean at 786dd577ad972747f004230426daedb5290c8178, with compiled Mathlib d13f23b7 and 809 source-matched OAI modules at d8a83e95. Axiom lists contain only propext, Classical.choice and Quot.sound. No independent replay or kernel export. The local NamCenter.width_three was checked with the same axiom list.
+
+### ARITH-ERDOS366-NAM-HEIGHT
+
+[Nam and Nam bounds for adjacent powerful and cube-full integers](arithmetic/ERDOS_366_NAM_BOUND.md)
+
+**Exact scope:** Positive consecutive a,b with a cube-full and b powerful satisfy max(a,b)<2^456 in either order. If both are cube-full then max(a,b)<2^172.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Lean 4.34.1 rebuilt the 43 Nam modules for Consecutive.lean at 786dd577ad972747f004230426daedb5290c8178, with compiled Mathlib d13f23b7 and 809 source-matched OAI modules at d8a83e95. Axiom lists contain only propext, Classical.choice and Quot.sound. No independent replay or kernel export.
+
 ### ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION
 
 [Conditional perfect-power center exclusion in Erdős #364](arithmetic/ERDOS_366_EVEN_POWERS.md)
@@ -103891,35 +104031,31 @@ Tracked obligations from the catalogue:
 
 ### ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION
 
-[Conditional exclusion of even Mersenne exponents in Erdős #936](arithmetic/ERDOS_366_EVEN_POWERS.md)
+[Even Mersenne exponents in Erdős #936](arithmetic/ERDOS_366_EVEN_POWERS.md)
 
-**Exact scope:** Under the even-power exclusion, 2^(2r)-1 has a simple odd prime for every integer r>=2. Odd exponents, the plus sign and the factorial sequences remain outside this result.
+**Exact scope:** For every r>=2, 2^(2r)-1 has an odd simple prime.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
-
-**Verification limits:** Specialization at a=2.
+**Verification limits:** Follows from the binary classification. The general even-power exclusion provides a separate conditional route.
 
 ### ARITH-ERDOS936-POWER-OF-TWO-NEIGHBORS
 
-[Both exponential families in Erdős #936](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+[Both exponential families in Erdős #936](arithmetic/ERDOS_366_NAM_BOUND.md)
 
-**Exact scope:** Under the 4-full neighbor exclusion, the only powerful values of 2^m plus or minus one for m>=1 are 1 and 9. The factorial families are separate.
+**Exact scope:** The only powerful values of 2^m±1 for m>=1 are 2^1-1=1 and 2^3+1=9. This concerns the binary families alone.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
-
-**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+**Verification limits:** The unconditional route uses uniform in both orders and 908 simple-prime witnesses checked on Python integers. The 4-full exclusion remains a separate conditional route. No independent replay or formal verification of the finite check.
 
 ### ARITH-ERDOS936-FOUR-CUTOFFS
 
@@ -114679,10 +114815,10 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS943-CYCLES-INTERMEDIATE-COHERENT-GCD** (mathematical; proved / discharged): Bound by O_epsilon(T^(2+epsilon)) uniformly all selected-edge actual six-cycles with both original high kernel-side lcms and D_*>T^(1/2), in either the nonsingular sector or the singular sector T^(1/2)<g_*<(2T)^(43/12). All original residual restrictions continue to apply.
 - **GAP-ARITH-ERDOS943-CYCLES-THREE-EDGE-CONGRUENCE-RESIDUAL** (mathematical; proved / discharged): Bound by O_epsilon(T^(2+epsilon)) the original high-lcm, large-reduced-difference selected-edge cycles at every balanced target, requiring on the singular branch additionally T^(1/2)<g_*<(2T)^(41/12) and failure of (8) in both cyclic orientations. Keep the nonsingular branch and the original exact common-target conditions.
 - **GAP-ARITH-ERDOS943-CRITICAL-CONTINUATION-RESIDUAL** (mathematical; proved / discharged): In exactly the shaped graph and coefficient family of (H), show #E'_kappa(n)=O_epsilon(n^(26/51+epsilon)). Keep the previous high-lcm, low opposite-root-gcd and singular height lower bounds. Require D_*>n^(107/510). For a singular cycle also require g_*<16n^(6059/9180) and failure of two adjacent continuation multipliers at least n^(13/153) in both orientations.
-- **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE** (mathematical; open): Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.
+- **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE** (mathematical; open): Do there exist individually powerful N-1,N,N+1? Every witness is a fundamental Pell trace 10^19<=N<2^228 with squarefree D<2^152. No higher-power center a^r with r>=3 survives.
 - **GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT** (mathematical; open): Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.
 - **GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC** (mathematical; open): Can the project 11 rational inequality alone give p exactly dividing 2^n-1 with ord_p(2)=n and p >> phi(n)^2 for every sufficiently large n? Varying-field estimates supply such a prime. The remaining question is about the rational proof route.
-- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER** (mathematical; open): Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A stable index is below 2 T_2(102)+3. Either weighted estimate forces new primes already at 10^9, conditionally.
+- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER** (mathematical; proved / discharged): No triple of individually powerful integers has center 2^k, k>=1. The base-two order sweep is unbounded.
 - **GAP-ARITH-ERDOS943-JOINT-CONTINUATION-RESIDUAL** (mathematical; proved / discharged): In exactly the critical coefficient-shaped graph and coefficient gate of (H), bound the previous residual E'_kappa(n) by O_epsilon(n^(26/51+epsilon)) after retaining only cycles that fail both oriented joint continuation product tests, with singular g_*<16n^(2539/4080).
 - **GAP-ARITH-ERDOS943-MATCHING-RATIO-RESIDUAL** (mathematical; proved / discharged): In the critical coefficient-shaped graph and coefficient gate of (H), bound the joint-continuation residual after removing the budget-sized matching-ratio sectors pointwise by O_epsilon(n^(26/51+epsilon)). The canonical removal uses either matching of height at most n^(11/136) and the cube-ratio tests at the stated general and prime target cutoffs; any further budget-sized subpower family of squareclass tests can also be removed. If Sigma(n)>=n^(40/51), the proper-power full ratios and one specified squareclass of full ratios can also be removed.
 - **GAP-ARITH-ABC-FIFTH-RANK-ONE-LARGE-SMOOTH-QUOTIENT** (mathematical; open): At the fifth-power crossover V=Z^(7/4), save a fixed power of V over V^3 on occupied full-modulus rank-one records with all cofactor coordinates nonzero, smooth plane cubic (1), and |m|>V^(1/3) in the second-minimum plane. In balanced coefficient boxes require also lambda_2>V^(5/7). Keep actual coherent split-prime paths and the original field-window restrictions for either sign.
@@ -114822,9 +114958,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS** (mathematical; proved / discharged): Obtain ≫ X^(2/15)/(log X)^2 distinct pairs with the four LY11 splitting conditions in the variable cube-denominator box (4) for H of order X^(1/10). LY14 and LY15 give the stronger log-free bound via joint radicals.
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL** (mathematical; open): Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38).
 - **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS** (mathematical; open): Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.
-- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<T_3(151) (and n+1<T_3(115) for n cube-full), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well.
-- **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.
-- **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? The weighted inequality (W) alone, the restricted lists, the 4-full neighbor exclusion, either all-width claim of An, or the progression estimates with their searches would exclude this.
+- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<2^456 (and n+1<2^172 for n cube-full), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well.
+- **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137. The root must satisfy 10^19<=N<2^228 and have Pell index one or two.
+- **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer 10^19<=N<2^228? The weighted inequality (W) alone, the restricted lists, the 4-full neighbor exclusion, either all-width claim of An, or the progression estimates with their searches would exclude this.
 - **GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY** (verification; open): Reproduce in this checkout (a) the parsing and decoding of the Kilford–Wiese records into decoded_gf2_lexdesc.json, with a comparison against the package's own reconstruction or a Magma run, (b) the eight stored profiles in dimensions 24 and 26, and (c) the enumerations over F_4 of the originating session. The tables of T/2T at levels 431, 503, 2089, 4481 and 11321 were recomputed here from modular symbols; for the other 148 tables the database is the only source. An independent replay of the modular-symbols computation by another party is also outstanding.
 - **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES** (mathematical; proved / discharged): Describe over every extension of F_2 the tight ideals of the decoded table at level 3431, which number 87 over F_2. They are the isotropic subspaces of dimension 5 of V, of dimension 10, stable under the algebra generated by the slice operators, which is local of dimension 6 with radical powers of dimension 5, 2, 1. The Hecke algebra acts on V through a quotient of dimension 3. The families at levels 37087, 39023, 36191 and 18097 are described in the note. Completed by ARITH-HECKE-SLICE-TIGHT-IDEALS-3431: q^5+2q^4+2q^3+q^2+q+1 over F_q. The arithmetic meaning of the slice operators is carried by GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING.
 - **GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT** (mathematical; open): For the factors of ARITH-HECKE-SLICE-TWIST-GRADINGS-RECOMPUTED-FACTORS the deficit is (2^r - 1) 2 + 2^r delta_0 with r = omega(N) - 1 and delta_0 the deficit of the part A_0 of degree 0 for the twist gradings; at a prime level A_0 is the factor. Which A_0 fall short of their type bound? Known: 9 of the 140 database tables at prime levels (15641, 18097, 21737, 25409, 32009, 35401, 36191, 37087, 39023) and, among 17 composite levels computed, level 7223, the only one of them at which T_2 and all U_l have even degree; and levels 13823 and 14351, computed afterwards as tests of the prediction that the even part is deficient at the 13 further composite levels with that property (delta_0 = 2 at both; the even part has embedding dimension 5 at 13823, which the prediction file reads as weak support, and 4 at 14351, which it reads as support). That every non-Gorenstein factor at a composite level is deficient would follow from GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL and is not part of this question; for D < 0 the note proves it from quoted standard facts, in a proof that was not reviewed. The Selmer condition that singles out 25409, 32009 and 37087 among prime levels holds at no composite level of the list. Old forms do not enter, because the representation has conductor N. For negative discriminant the geometric maximum rank is now exactly 2^(omega(N)-1) times that of the even-character invariants B. Their embedding dimension equals e(A)-omega(N)+1+r4. The rational maximum needs its own attainment argument over F_2. The 4-rank alone does not force the extra deficit. The family in ARITH-HECKE-ONE-CYCLIC-FACTOR has no extra deficit in the invariant algebra even over F_2. The largest of the three presentations is forced by Atkin–Lehner freeness. At 38519 the maximum is 68 in dimension 72. At 14351 the index-two calculation now proves the length, second socle and maximum ranks arithmetically. The common second-socle certificate in the three stored tables coexists with distinct kernel products. The general prediction remains open. In the cyclic index-two family with m>=8 and the ramified unit condition, the integral trace forces the rank of Y^3 on the second kernel layer to be at least one. Rank two is equivalent to nonvanishing of Y^3hj. At 345991 the two products are independent, proving length 32. This does not compute the maximum slice rank.
@@ -114920,8 +115056,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY — mathematical; open.** [For all balanced integers N,T and every epsilon>0, cover the exact long complement at delta=1/8 by nonzero rational auxiliary curves with total capacity O_epsilon(T^(2-eta+epsilon)) for some fixed eta>0. Use the individual norm degrees and post-content moduli in a fixed bounded-bidegree class containing the degree-two-norm verticals, as in (41).](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md)
 - **GAP-HL2-PRIME-COUNTING-SUBADDITIVITY — mathematical; open.** [Decide whether pi(x+y) exceeds pi(x)+pi(y) for any integers x,y>=2. In particular, is the width-3159 factorial count of order 447 positive for some X?](arithmetic/SECOND_HARDY_LITTLEWOOD.md)
 - **GAP-ERDOS-364-JOINT-SURFACE-POINT-COUNT — mathematical; open.** [Can the remaining fundamental candidates after the component bounds meet the averaged cell budget?](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
-- **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER — mathematical; open.** [Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. A stable index is below 2 T_2(102)+3. Either weighted estimate forces new primes already at 10^9, conditionally.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
-- **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE — mathematical; open.** [Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
+- **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE — mathematical; open.** [Do there exist individually powerful N-1,N,N+1? Every witness is a fundamental Pell trace 10^19<=N<2^228 with squarefree D<2^152. No higher-power center a^r with r>=3 survives.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT — mathematical; open.** [Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.](arithmetic/ERDOS_364_FIXED_GAP_SPANS.md)
 - **GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC — mathematical; open.** [Can the project 11 rational inequality alone give p exactly dividing 2^n-1 with ord_p(2)=n and p >> phi(n)^2 for every sufficiently large n? Varying-field estimates supply such a prime. The remaining question is about the rational proof route.](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
 - **GAP-ERDOS-364-COUPLED-COLLISIONS — mathematical; open.** [Can the coupled count of distinct surviving fundamental centers in common cells reach 142/525 at width exponent 11/105?](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
