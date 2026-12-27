@@ -3,24 +3,191 @@
 Fix \(E_0=[1,-1,1,-9,-8]\) of conductor \(431\). For any binary
 linear code the labels of its coordinates can be kept in the indices
 of a family of quadratic twists. The decoder sees only the length
-and a function of subsets. It need not know a generator, a basis of
+and indexed readings. It need not know a generator, a basis of
 coordinates, the prime factorisations or even the dimension.
+
+For a code of dimension \(b\), a distinguished vertex marks a basis.
+Two rounds of pair readings then recover the generator in
+\(m+b(m-b)\) calls. The subset constructions below also prescribe
+Gram nullities on a Penrose cube or a path through it.
 
 The prime counts depend on the guarantee.
 
 | Required simultaneously | Primes in the union of the twist supports |
 |---|---|
+| [Every pair, rank zero and elementary Sha at two](#a-marked-graph-on-the-coordinates) | At most \(m+2\) |
 | Exhaustive unit tests, allowing vanishing | \(2b+2m\) |
-| The adaptive queries, including rejected tests | At most \(2b+3m+1\) |
+| Adaptive subset queries, including rejected tests | At most \(2b+3m+1\) |
 | The whole cube, with disjoint coordinate blocks | Polynomial in \(m+1\) |
 | Independent arbitrary first pairings on the whole cube | Exponential in the worst case in the graph model |
 
 These statements concern existence. They give no bound on prime
 sizes, conductor, work to find primes or work to evaluate an exact
 central value. The arithmetic constructions below use the internal
-431 graph and joint pairing theorems. The analytic translation uses
-an explicit external hypothesis. The polynomial construction in
-particular needs independent review of the local cochain argument.
+431 graph and joint pairing theorems. The general analytic
+translation uses an explicit external hypothesis. The polynomial
+construction needs independent review of the local cochain argument.
+
+## A marked graph on the coordinates
+
+Choose an information set \(B\) for \(C\leq\mathbb F_2^m\) and put
+\(N=[m]\setminus B\), \(b=|B|\). For example take the pivot columns
+in label order. Projection onto \(B\) is an isomorphism, so there is
+a unique generator \(G\) with rows indexed by \(B\) and
+\(G_{B,B}=I_b\). Write \(A=G_{B,N}\). The notation \([I_b\mid A]\)
+groups the columns for display only. Each column keeps its label.
+
+On \(\{*\}\cup[m]\) use the adjacency matrix in order \(*,B,N\)
+\[
+ \Gamma=\begin{pmatrix}
+  0&\mathbf1^{\mathsf T}&0\\
+  \mathbf1&0&A\\
+  0&A^{\mathsf T}&0
+ \end{pmatrix}.
+\]
+The graph on the coordinates alone is the standard bipartite graph
+of [Danielsen and Parker, Definition 5](https://arxiv.org/pdf/0710.2243#page=5).
+Their Theorem 1 relates an edge operation to a coordinate swap.
+Here the distinguished label \(*\) tells the reader which side
+provides the identity columns, even for isolated vertices. Without
+this information every coordinate subspace would give the same
+edgeless graph on \([m]\).
+
+**Theorem (All pairs on at most m+2 primes).**
+For \(m\ge1\) there are distinct odd primes \(p_u\) for the vertices
+and one further prime \(\ell\), all away from \(431\), fixed before any
+queries. Put \(p^*=(-1)^{(p-1)/2}p\). For all distinct \(u,v\) let
+\[
+ T_{uv}=E_0^{(\ell p_u^*p_v^*)},\qquad s_{uv}=2(1-\Gamma_{uv}).
+\]
+Simultaneously on every unordered pair,
+\[
+ \operatorname{rank}T_{uv}(\mathbb Q)=0,\qquad
+ \Sha(T_{uv}/\mathbb Q)[2^\infty]\simeq(\mathbb Z/2)^{s_{uv}} .
+\]
+One may even require all twisting parameters positive. The dimensions
+\(s_{uv}\) recover the labelled code in \(m+b(m-b)\) readings
+by the two rounds below, with no BSD assumption.
+
+**Proof.** For \(m=0\) the list is empty and no primes are needed.
+Otherwise realise \(\Gamma\) by the
+[graph theorem at 431](../arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks).
+The [simultaneous pair corollary](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
+applies directly. For the positive version use instead the
+[Selmer graph on all transposition primes](../arithmetic/HECKE_RADO_VALUES.md#why-half-of-all-primes-work),
+choosing each successive vertex in \(13\bmod1724\). This progression
+is compatible since \((13/431)=-1\), and gives \(p_u^*=p_u\).
+
+Here is the common argument. Before multiplication by \(\ell\),
+the marked two-Selmer space on a pair is the kernel of its principal
+matrix
+\(\left(\begin{smallmatrix}0&\Gamma_{uv}\\\Gamma_{uv}&0\end{smallmatrix}\right)\).
+The kernel vanishes on an edge. On a nonedge it is the plane of
+the two vertex classes. Separate ramification makes the vertex
+classes independent. Hence the exterior squares of the
+nonedge planes are distinct coordinate lines in an exterior basis,
+even for pairs sharing a vertex.
+
+All twists have the same marked two-torsion of image \(S_3\).
+Apply [the simultaneous pairing theorem](../arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings)
+to this nonempty list. Use a fresh three-cycle prime \(\ell\)
+locally square at two, infinity, \(431\) and all the vertex primes.
+It preserves the spaces. For each nonedge prescribe the change
+taking its initial pairing bit to one. The independent wedges allow
+all prescriptions at once, with relative density \(2^{-h}\) among
+admissible primes for these fixed vertices, where
+\(h=\binom{m+1}{2}-b-\operatorname{wt}(A)\) counts nonedges.
+The zero spaces already have perfect pairing. Thus every first
+pairing has zero radical. The image of four-Selmer in two-Selmer
+vanishes, so Kummer gives rank zero and no element of order four in Sha.
+There is no rational two-torsion, hence the whole two-primary
+group is the displayed kernel. The union of twist supports consists of the
+\(m+1\) vertex primes and \(\ell\) for \(m\ge1\).
+
+**Corollary (Two rounds of binary readings).**
+Assume the rank-zero BSD translation [specified below](#the-reading-and-the-code)
+on these twists. With the full real period and all finite factors,
+\[
+ a_{uv}=v_2\left(\frac{L(T_{uv},1)\,\#T_{uv}(\mathbb Q)_{\rm tors}^{\,2}}
+                        {\Omega_{T_{uv}}\prod_p c_p(T_{uv})}\right)
+          =s_{uv}\in\{0,2\}.
+\]
+A **zero valuation** signals an edge. Every central value is nonzero.
+The same decoder works unconditionally with two-Selmer dimensions
+or the dimensions of the two-primary groups.
+
+**Proof.** The regulator is one and the two-primary order is
+\(2^{s_{uv}}\). Kummer gives finite full two-power Selmer, so
+the low-corank alternative below also applies. Only nonvanishing and the two-part of the rank-zero
+formula are needed. Given \(m\) and the indexed readings alone, ask
+first for all \(m\) pairs through \(*\). Then
+\[
+ B=\{i:a_{*i}=0\},\qquad b=|B|.
+\]
+Ask next for all \(b(m-b)\) pairs in \(B\times N\). For \(i\in B\)
+output the row
+\[
+                  e_i+\sum_{j\in N:\ a_{ij}=0} e_j .
+\]
+These are exactly the rows of \(G\) in the original coordinates.
+The rule preserves zero columns and repetitions. For \(b=0\) or
+\(b=m\) the first round suffices, and for \(m=0\) it is empty.
+There is no dimension query. The recovered code determines every
+Gram nullity below by linear algebra. The twists here are indexed
+by pairs and supply no disjoint-block realisation of those subset
+nullities.
+
+**Sharpness for this encoding.** Fix the first independent columns
+as the encoder's rule. A deterministic decoder must work in every
+dimension and sees only pair valuations. At the coordinate subspace
+on \([b]\), changing membership of any one label gives another
+coordinate subspace differing in just that marker answer. Also,
+for each \(i\le b<j\), replacing \(e_i\) by \(e_i+e_j\) keeps the
+same pivots and changes just answer \(ij\). Omitting any of these
+pairs leaves an identical transcript on two different codes.
+Thus the worst case at each dimension requires \(m+b(m-b)\)
+queries, even adaptively. A fixed nonadaptive list needs every
+pair, by varying \(b\). This gives no lower bound for other encodings
+or for the number of primes.
+
+### Six exact values on five primes
+
+**Proposition (A labelled three-coordinate example).**
+Take \((p_*,p_1,p_2,p_3)=(47,113,31,43)\) and \(\ell=97\).
+The following are exact readings without a general BSD assumption.
+Write \(B(T)\) for the rational quotient inside the valuation.
+
+| Pair | Signed twist | \(B(T)\) | \(v_2(B(T))\) |
+|---|---:|---:|---:|
+| \(*1\) | \(-515167\) | 1 | 0 |
+| \(*2\) | \(141329\) | 196 | 2 |
+| \(*3\) | \(196037\) | 81 | 0 |
+| \(12\) | \(-339791\) | 49 | 0 |
+| \(13\) | \(-471323\) | 324 | 2 |
+| \(23\) | \(129301\) | 900 | 2 |
+
+All six twists have rank zero and elementary two-primary Sha
+of dimension given by the last column. The first three answers
+give \(B=\{1,3\}\). Pairs \(12,23\) give column 2 equal to
+\((1,0)^{\mathsf T}\), so the rows are
+\(110,001\). Pair \(13\) is unused.
+
+**Certificate.** The [replay](replay/check_code_pairs.py) checks
+the four transposition primes, admissibility of \(97\), and the
+[descent criterion](#eight-explicit-twists) on every pair. The
+first three entries of PARI's ellrank are \(0,0,s_{uv}\) throughout.
+Independently it computes the rational modular symbol sums of
+[the calibrated formula (5)](../arithmetic/HECKE_RADO_VALUES.md#exact-examples-without-the-general-bsd-assumption).
+That formula uses a fundamental discriminant prime to \(431\).
+Each signed product here is squarefree and one modulo four, so
+the same character sum and period scaling apply with the extra
+prime. In each sign the \(T_2=-1,T_3=3\) eigenspace at level
+\(431\) is one-dimensional. Divide the sum by the nonzero sum
+on the same line at \(1\) for positive twists and \(-3\) for
+negative twists. Both reference ratios \(L/\Omega\) are one by
+the small-conductor calibration there. The checked torsion order
+is one and the Tamagawa product is four on each new twist. Thus
+one divides the symbol ratio by four to obtain the table.
 
 ## The reading and the code
 
@@ -580,6 +747,22 @@ successful prime is needed for the eight assertions.
 
 ## Finite controls
 
+Run `python3 research/combinatorics/replay/check_code_pairs.py`
+from the root for the marked graph. The internal run with CPython
+3.12.3 tested all 3,290 codes of lengths zero through six, starting
+from a changed spanning list, computing pair kernels and recovering
+the labelled rows in 45,118 calls in total. It checked the single
+answer changes in the lower bound. PARI/GP 2.15.4 with a 768M stack,
+seed 1 and default descent effort verified the six twists above.
+
+For a bounded search append `--rows 110,001 --limit 1000000`.
+Rows are binary strings in coordinate order. The
+[graph search](../arithmetic/hecke-slice-profiles/replay/check_selmer_line.py)
+uses the original vertex tests. This run returned a second example,
+\((73,79,239,727)\) with common prime \(3593\), checked by descent
+on every pair. The limit applies separately to the vertex and
+common prime searches. Exhaustion gives no impossibility result.
+
 From the repository root run
 `python3 research/combinatorics/replay/check_code_l_values.py`.
 With CPython 3.12.3, the internal run enumerated all 3,290 reduced
@@ -617,7 +800,7 @@ BSD. These comparisons do not settle priority.
 Independent review should reconstruct the local lift comparison,
 especially (6), the parity correction in (3) and its vanishing
 against the new coordinates. It should also check that the list
-(7) is fixed before the graph is realised. The linear decoder
-bound and the original exponential construction do not depend
-on that calculation. Whether linear cost suffices on the full
-cube with disjoint blocks remains a separate question.
+(7) is fixed before the graph is realised. The pair encoding, the linear
+subset decoder and the original exponential construction are
+independent of that calculation. Whether linear cost suffices on
+the full cube with disjoint blocks remains a separate question.

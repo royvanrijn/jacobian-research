@@ -115551,7 +115551,7 @@ The order-52 result does not establish that these are the smallest counterexampl
 
 The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 
-Central readings use an explicitly assumed BSD input. The linear prime count covers the adaptive path. The whole-cube polynomial construction has a separate local pairing review obligation. Neither bounds conductors.
+The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.
 
 ### COMB-PETERSEN-52
 
@@ -115720,6 +115720,50 @@ Central readings use an explicitly assumed BSD input. The linear prime count cov
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Column independence and basis exchange give reconstruction. A pairwise-intersection bound excludes five cuts. This is outside the graph cycle-space hypothesis. No independent review or formal verification.
+
+### COMB-CODE-PAIRS
+
+[All pair twists for a labelled binary code on m+2 primes](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** For every binary linear code of length m and dimension b, mark an information set by a vertex adjacent to its b labels. At 431 one prime per vertex and one common three-cycle prime give rank zero simultaneously on every pair. The full two-primary Sha has dimension zero on edges and is (Z/2)^2 on nonedges. Positive twists are possible. The dimensions recover the code in m+b(m−b) calls without knowing b. No primes are needed at m=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Independent coordinate wedges for nonedges. The positive variant uses the transposition graph in a fixed progression. Internal binary tests on all 3,290 codes of lengths zero through six. No prime size bound, full subset cube, independent replay or formal verification.
+
+### COMB-CODE-PAIRS-VALUES
+
+[Two rounds of valuations in {0,2} recover the labelled code](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** Under rank-zero BSD on the pair twists, the full BSD-normalised valuation is zero on edges and two on nonedges. The m marker readings determine the information set B and b. Its b(m−b) cross pairs recover the systematic rows. With first independent columns and no dimension given, this count is worst-case sharp at each b for deterministic pair-valuation decoders. A fixed list needs every pair.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** Only nonvanishing and the two-part at rank zero are needed. Both BSD routes remain assumptions. The lower bound concerns this encoding and reading model only. Linear cost for the full disjoint-block cube remains open.
+
+### COMB-CODE-PAIRS-EXAMPLE
+
+[Six exact central values for a code on five primes](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** At 431 use marker 47, coordinates 113,31,43 and common prime 97. The normalised central values in marker-first lexicographic order are 1,196,81,49,324,900. All six twists have rank zero and elementary two-primary Sha of dimensions 0,2,0,0,2,2. Five readings recover rows 110 and 001.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 and PARI/GP 2.15.4 replay of signed modular symbol ratios, torsion, Tamagawa factors and ellrank. Absolute scale from the two small-conductor calibrations, without general BSD. No independent review or replay.
 
 ### COMB-CODE-L-VALUES
 

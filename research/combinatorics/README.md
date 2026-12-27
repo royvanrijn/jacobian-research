@@ -20,6 +20,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The Penrose terms as Selmer groups at 431 | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | A common prime making every term elementary and rank zero | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Recovering the binary code from indexed Selmer dimensions | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| All pair twists for a labelled binary code on m+2 primes | Internal result | proved | [Source](CODE_L_VALUES.md) |
+| Two rounds of valuations in {0,2} recover the labelled code | Internal result | conditional | [Source](CODE_L_VALUES.md) |
+| Six exact central values for a code on five primes | Internal result | proved | [Source](CODE_L_VALUES.md) |
 | Recovering labelled binary codes from normalised central values at 431 | Internal result | conditional | [Source](CODE_L_VALUES.md) |
 | Column bases from 2-adic units with no auxiliary prime | Internal result | conditional | [Source](CODE_L_VALUES.md) |
 | A linear number of primes for all adaptive queries | Internal result | proved | [Source](CODE_L_VALUES.md) |
@@ -82,7 +85,7 @@ Scope limits:
 
 - The order-52 result does not establish that these are the smallest counterexamples.
 - The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
-- Central readings use an explicitly assumed BSD input. The linear prime count covers the adaptive path. The whole-cube polynomial construction has a separate local pairing review obligation. Neither bounds conductors.
+- The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.
 
 Tracked obligations (computed states):
 
