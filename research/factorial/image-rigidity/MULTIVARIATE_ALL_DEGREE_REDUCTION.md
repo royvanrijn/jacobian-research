@@ -250,10 +250,14 @@ excludes a row \((J+1,J)\) for any \(J\ge1\) together with
 either \((h,h+2)\) for \(1\le h\le5\) or
 \((H,H+1),(K,K+1)\) for
 \((H,K)\in\{(0,1),(1,1),(1,2),(2,2),(2,3)\}\), again up to
-equal rows and reversal. With one private unit and two shared
-unit gaps of opposite signs, the
-[private mixed pair theorem](MULTIVARIATE_PRIVATE_MIXED_PAIR.md)
-excludes all positive heights on both shared rows.
+equal rows and reversal. The
+[private-variable comparison](MULTIVARIATE_PRIVATE_TWO_SHARED_UNITS.md)
+excludes every profile with a private row and
+\(\sum_{a_i b_i>0}|b_i-a_i|\le2\). It includes the
+[opposite shared gaps](MULTIVARIATE_PRIVATE_MIXED_PAIR.md)
+and both orientations of two units of shared increase.
+Thus every remaining profile at absolute gap three is fully
+shared.
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 After dropping equal rows, exclude the following profiles by the
