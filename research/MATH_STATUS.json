@@ -74930,6 +74930,23 @@
           "external_review": false
         },
         {
+          "id": "FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS",
+          "title": "Square root moments and an obstruction to comparison for balanced shared rows",
+          "state": "proved",
+          "scope": "For the monic reversals U,L padded at zero, a normalized two-measure comparison of U and L+h in either specified ordering is equivalent to a truncated Stieltjes moment sequence for the formal square root of the ordered reversed ratio. Every comparison suffices for ordinary binomial coprimality at the given orders. Even without normalization both orderings fail when the only private row is (1,0), shared signed gaps sum to zero, V=sum d_i^2/a_i on shared rows is positive and n>=1000(1+V). Formula (12) adds a fixed-profile obstruction when all a_i>0. These obstructions apply to the method only.",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_SQUARE_ROOT_MOMENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written finite spectral measure proof and coefficient estimates",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "The only imported step is cancellation for two positive measures. Failure of the comparison does not imply a common zero.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
           "id": "FACTORIAL-LINKED-BETA-ALL-ORDERS",
           "title": "All-order linked beta coprimality and the two-unit bound for SFC(2)",
           "state": "proved",
@@ -772558,6 +772575,20 @@
           "locator": "Theorem PlanarTotalDegree174."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-PRIVATE-INTERMEDIATE-POLYNOMIAL"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_SQUARE_ROOT_MOMENTS.md",
+          "sha256": "ab701bb91b8e13dddb60ce14406d68438d273bff93c656445d28bf23f4a92984",
+          "locator": "Theorem, reciprocal equivalence (4), geometric mean (5), polynomial reconstruction (6), variance bound (7), finite estimates (8) through (11) and limit (12)."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -979700,6 +979731,27 @@
             }
           ],
           "explanation": "For original independent exponent choices in sufficiently long, possibly different consecutive windows, an exponentially small exceptional proportion remains outside adaptive private-prime certificates or the absolute curvature theorem. The test allows arbitrary gaps, subject to the natural aggregate bound when curvature can be less than twelve, and a specified number of forbidden prime supports from a retained part. Balanced windows can approach any positive diffuse strength."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_SQUARE_ROOT_MOMENTS.md",
+          "sha256": "ab701bb91b8e13dddb60ce14406d68438d273bff93c656445d28bf23f4a92984",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-PRIVATE-INTERMEDIATE-POLYNOMIAL"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** For fixed \\(h\\) and ordering, a normalized comparison",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS"
+              ]
+            }
+          ],
+          "explanation": "For the monic reversals U,L padded at zero, a normalized two-measure comparison of U and L+h in either specified ordering is equivalent to a truncated Stieltjes moment sequence for the formal square root of the ordered reversed ratio. Every comparison suffices for ordinary binomial coprimality at the given orders. Even without normalization both orderings fail when the only private row is (1,0), shared signed gaps sum to zero, V=sum d_i^2/a_i on shared rows is positive and n>=1000(1+V). Formula (12) adds a fixed-profile obstruction when all a_i>0. These obstructions apply to the method only."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_STATIONARY_BIAS_CURVATURE_TRIANGLE.md",

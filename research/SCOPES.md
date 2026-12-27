@@ -51262,6 +51262,18 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Supplementary internal check in CPython 3.12.3 with python-flint 0.9.0. Verified 1794 Newton signs over 66 profile, order and test combinations, the coefficient identities and an exact negative witness outside the criteria.
 
+### FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS
+
+[Square root moments and an obstruction to comparison for balanced shared rows](factorial/image-rigidity/MULTIVARIATE_SQUARE_ROOT_MOMENTS.md)
+
+**Exact scope:** For the monic reversals U,L padded at zero, a normalized two-measure comparison of U and L+h in either specified ordering is equivalent to a truncated Stieltjes moment sequence for the formal square root of the ordered reversed ratio. Every comparison suffices for ordinary binomial coprimality at the given orders. Even without normalization both orderings fail when the only private row is (1,0), shared signed gaps sum to zero, V=sum d_i^2/a_i on shared rows is positive and n>=1000(1+V). Formula (12) adds a fixed-profile obstruction when all a_i>0. These obstructions apply to the method only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
 ### FACTORIAL-LINKED-BETA-ALL-ORDERS
 
 [All-order linked beta coprimality and the two-unit bound for SFC(2)](factorial/image-rigidity/LINKED_BETA_ALL_ORDERS.md)
