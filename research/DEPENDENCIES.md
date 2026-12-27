@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22264 claim/source nodes, 17981 implication rules and 152 documented equivalence components. conditional: 206; falsified: 49; open: 767; proved: 21242.
+The graph contains 22272 claim/source nodes, 17987 implication rules and 152 documented equivalence components. conditional: 206; falsified: 49; open: 767; proved: 21250.
 
 The complete endpoint inventory contains 966 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9288,6 +9288,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 
+**Authored scope assessment:** Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -12394,6 +12396,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SIMULTANEOUS-ELLIPTIC-TARGET](arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY](arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-RANK-ZERO-VISIBILITY](arithmetic/HECKE_RANK_ZERO_VISIBILITY.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-RANK-ZERO-205](arithmetic/HECKE_RANK_ZERO_VISIBILITY.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-WATKINS-DEFECT-CHAIN](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-WATKINS-SCALAR-DESCENT](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-WATKINS-CONDITIONAL](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
@@ -13407,7 +13411,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7514 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7522 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

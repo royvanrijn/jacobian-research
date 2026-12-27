@@ -3112,6 +3112,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A simultaneous elliptic target at two fewer digits | Internal result | proved | [Source](HECKE_SIMULTANEOUS_VISIBILITY.md) |
 | Full two-primary visibility on twists of 431a with two opposite-sign partners | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
 | Simultaneous visibility for every doubled two-group on rank-one twists of 431a | Internal result | proved | [Source](HECKE_SIMULTANEOUS_VISIBILITY.md) |
+| Modular visibility for every doubled two-group on rank-zero twists of 431a | Internal result | proved | [Source](HECKE_RANK_ZERO_VISIBILITY.md) |
+| Two independent visible classes on the rank-zero twist by 205 | Internal result | proved | [Source](HECKE_RANK_ZERO_VISIBILITY.md) |
 | Modular degree, cotangent space and Wiles defect | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Selmer form of Watkins's conjecture at odd prime conductor, conditional | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
@@ -3452,6 +3454,7 @@ Scope limits:
 - For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.
 - For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 - All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
+- Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.
 
 Tracked obligations (computed states):
 

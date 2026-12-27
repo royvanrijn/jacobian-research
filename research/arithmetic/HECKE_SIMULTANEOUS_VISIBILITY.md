@@ -8,6 +8,10 @@ level. The [mixed exponent theorem](#arbitrary-doubled-groups-on-the-elliptic-cu
 assigns partners to the steps where the elliptic Selmer filtration
 drops. For [orders four and eight](#orders-four-and-eight-together)
 two raising primes suffice.
+The [rank-zero theorem](HECKE_RANK_ZERO_VISIBILITY.md) realizes
+the same groups in modular quotients at higher level, with one
+unramified raising prime per partner. The twist by 205 gives
+two independent classes detected separately at 13 and 31.
 
 Three forms, one from each of three squarefree levels, can supply a
 basis of one Selmer group. On dividing out any one rational line, the

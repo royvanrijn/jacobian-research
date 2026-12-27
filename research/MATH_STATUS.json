@@ -162149,7 +162149,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+              "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
               "locator": "Lemma (Several first differences from one base)."
             }
           ]
@@ -162175,7 +162175,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+              "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
               "locator": "Theorem (Simultaneous visibility at several levels)."
             }
           ]
@@ -162199,7 +162199,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+              "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
               "locator": "Corollary (A simultaneous elliptic target)."
             }
           ]
@@ -162251,13 +162251,87 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+              "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
               "locator": "Theorem (Simultaneous visibility for every doubled two-group)."
             },
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
               "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
               "locator": "check_raise, check_prime and check_mixed"
+            }
+          ]
+        },
+        {
+          "canonical_source": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+          "artifact_hash": "sha256:c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+            "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "state": "proved",
+          "id": "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+          "title": "Modular visibility for every doubled two-group on rank-zero twists of 431a",
+          "scope": "For each finite abelian two-group B, including zero, a positive natural density subfamily among signed fundamental discriminants ordered by |d| consists of odd d prime to 431 with rank E^(d)(Q)=0 and full two-primary Sha B ⊕ B killed by one inclusion into a quotient of J₀(431d²∏q), E=[1,−1,1,−9,−8]. Fix 2 dim B[2] distinct raising primes q outside d before counting. For B=(Z/2^j)^m, visibility has relative density one within this rank and type among odd d prime to 431 when the primes may vary.",
+          "verification_note": "Internal written proof using strict local conditions, independent localization rows, one first difference on all tails and the December finiteness preprint for partner rational lines. The first test with primes 13 and 31 has sufficient relative density C/4. The mixed 4 and 8 example gives C/2^21. The finite checks cover the prime examples and 63 ordered plane partitions, not the limiting law or the external proofs. No primitive-level visibility or independent review is asserted.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+              "locator": "Theorem (Rank-zero visibility for every doubled two-group)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+              "sha256": "c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+              "locator": "RAISES, check_prime and check_forms"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
+              "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
+              "locator": "legendre and trace, imported by the rank-zero replay"
+            }
+          ]
+        },
+        {
+          "canonical_source": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+          "artifact_hash": "sha256:c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+            "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "state": "proved",
+          "id": "ARITH-HECKE-RANK-ZERO-205",
+          "title": "Two independent visible classes on the rank-zero twist by 205",
+          "scope": "For E=[1,−1,1,−9,−8], rank E^(205)(Q)=0 and Sha(E^(205)/Q)[2^∞]=(Z/2)^2. Both quartics split over Q(√−255) as genus-one torsors, so the entire group dies in the Weil restriction, a quotient of J₀(431·10455²). The localization rows at 13 and 31 give the identity in this basis.",
+          "verification_note": "Internal descent and common-value certificate. Python 3.12.3 with PARI/GP 2.15.4 and 2.17.3, seed one and effort zero. Both give [0,0,2,[]] and the same two quartics up to x ↦ −x. No partner finiteness input for this surface and no independent replay.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+              "locator": "Proposition (Two independent classes at 205)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+              "sha256": "c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+              "locator": "check_twist, d=205 and f₁(1)=f₂(0)=−255"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
+              "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
+              "locator": "legendre and trace, imported by the rank-zero replay"
             }
           ]
         },
@@ -166838,7 +166912,8 @@
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. A presentation from the binary graph and marked characters alone is known through degree four.",
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
-        "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points."
+        "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
+        "Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -495175,7 +495250,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-            "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+            "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
             "locator": "Lemma (Common integral realization)."
           }
         ]
@@ -495211,7 +495286,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-            "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+            "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
             "locator": "Lemma (The elliptic model)."
           },
           {
@@ -495234,13 +495309,121 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-            "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+            "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
             "locator": "Simultaneous transitions after a drop"
           },
           {
             "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
             "sha256": "1980487399340e17addeffebff14d0acd5bdb5421fd7ee611ab7e6bc336552c4",
             "locator": "Enough independent coordinates, step 1, and A restricted simultaneous grid test, (6)–(7)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+        "title": "One unramified raising prime gives a strict condition",
+        "scope": "In D_Q^+ at plus depth a≥j+1, nonzero localization on F_j forces marked partner 2^k-Selmer to be the strict elliptic group at q for k≤j. The residual images are the localization hyperplanes and forms restrict for k+1<a.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "locator": "Lemma (One unramified raising prime)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
+        "title": "The first difference restricted to the localization hyperplane",
+        "scope": "With a ramified depth-two reference prime and a partner of depth j+1 satisfying the strict lemma, the partner form at j is b_j+L restricted to the localization hyperplane in F_j, with one common reference difference L at every depth.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "locator": "The first difference on a hyperplane, (2)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-FIXED-LOCALIZATIONS",
+        "title": "Fixed localization rows and the elliptic lifting forms",
+        "scope": "For a fixed list of plus primes in D_Q^+ and fixed nonempty local refinements, condition on a fixed positive-mass dimension and a uniform initial basis. The localization rows are limiting independent uniform rows independent of the finite elliptic history. With the ramified depth-two reference the common initial difference is independently uniform alternating.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "locator": "Lemma (Fixed localizations and the elliptic history)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+        "title": "Pair visibility and the branch-point torsor of a binary quartic",
+        "scope": "Fisher, arXiv:2605.31488, Theorem 1.2 and end of §2. Two classes killed by two in Sha of one elliptic curve over a number field die in a common abelian surface. For a nonsingular binary quartic representing a two-Selmer class the branch points form its torsor above the identity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "locator": "The first test and The twist by 205, branch points"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-PARI-TWO-COVERS",
+        "title": "PARI two-cover bases and the Cassels rank",
+        "scope": "For rational elliptic curves ell2cover gives a basis of everywhere locally soluble two-covers. The third entry of ellrank is the dimension of Sha[2]/2Sha[4]. Used with PARI/GP 2.15.4 and 2.17.3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "locator": "The twist by 205, ell2cover and ellrank"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-ELEMENTARY-VISIBILITY",
+        "title": "Simultaneous modular visibility of elementary groups",
+        "scope": "For an elliptic curve over Q every elementary subgroup of its Tate–Shafarevich group of even binary dimension is killed by one inclusion into a modular quotient. Glue the surfaces for pairs in a basis. No prescribed level is asserted.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "locator": "The first test, elementary groups"
           }
         ]
       },
@@ -785332,7 +785515,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Lemma (Common integral realization)."
         }
       },
@@ -785349,7 +785532,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Lemma (The elliptic model)."
         }
       },
@@ -785371,7 +785554,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Lemma (Several first differences from one base)."
         }
       },
@@ -785392,7 +785575,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Theorem (Simultaneous visibility at several levels)."
         }
       },
@@ -785413,7 +785596,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Corollary (A simultaneous elliptic target)."
         }
       },
@@ -785455,7 +785638,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Simultaneous transitions after a drop"
         }
       },
@@ -785487,8 +785670,138 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "locator": "Theorem (Simultaneous visibility for every doubled two-group)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-UNRAMIFIED-RAISE-STRICT",
+        "premises": [
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL"
+        ],
+        "conclusion": "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "locator": "Lemma (One unramified raising prime)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
+        "premises": [
+          "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+          "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL"
+        ],
+        "conclusion": "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "locator": "The first difference on a hyperplane, (2)"
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-LOCALIZATIONS",
+        "premises": [
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-LOCALIZATIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "locator": "Lemma (Fixed localizations and the elliptic history)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ELEMENTARY-VISIBILITY",
+        "premises": [
+          "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+          "EXT-ABC-RATIONAL-ELLIPTIC-MODULARITY",
+          "EXT-HECKE-VISIBILITY-NEWFORMS"
+        ],
+        "conclusion": "ARITH-HECKE-ELEMENTARY-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "locator": "The first test, elementary groups"
+        }
+      },
+      {
+        "id": "RULE-HECKE-RANK-ZERO-205",
+        "premises": [
+          "EXT-HECKE-PARI-TWO-COVERS",
+          "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS"
+        ],
+        "conclusion": "ARITH-HECKE-RANK-ZERO-205",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "locator": "Proposition (Two independent classes at 205)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RANK-ZERO-VISIBILITY",
+        "premises": [
+          "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+          "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
+          "ARITH-HECKE-FIXED-LOCALIZATIONS",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "locator": "Theorem (Rank-zero visibility for every doubled two-group)."
         }
       },
       {
@@ -890784,6 +891097,16 @@
                 "EXT-HECKE-SEMISTABLE-IRREDUCIBILITY",
                 "ARITH-HECKE-431-TWIST-ISOGENY-CLASS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Theorem 1.22 and Remark 1.45, common multiple of newform levels",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+                "ARITH-HECKE-RANK-ZERO-205",
+                "ARITH-HECKE-ELEMENTARY-VISIBILITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -891210,6 +891533,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-COMMON-LEVEL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "§3.6, new conductor at odd twist primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+                "ARITH-HECKE-RANK-ZERO-205"
               ]
             }
           ],
@@ -894013,6 +894345,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-KUMMER-RESIDUE-PRODUCT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "ell2cover, basis of everywhere locally soluble covers at 205",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-205",
+                "EXT-HECKE-PARI-TWO-COVERS"
               ]
             }
           ],
@@ -898166,6 +898507,15 @@
                 "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
                 "COMB-CODE-TRIANGLE",
                 "COMB-CODE-PAIRS-EXAMPLE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "ellrank, technical explanation of s for 205",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-205",
+                "EXT-HECKE-PARI-TWO-COVERS"
               ]
             }
           ]
@@ -919580,6 +919930,14 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-RELAXED-LAW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Definitions 3.6, 3.10, 4.7, Proposition 4.8 and Theorem 6.2, fixed localizations",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LOCALIZATIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -920265,6 +920623,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Definition 3.2 and (3.7), local subtraction and dual obstruction",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+                "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
+                "ARITH-HECKE-FIXED-LOCALIZATIONS"
               ]
             }
           ],
@@ -922170,6 +922538,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-RELAXED-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Theorem 2.6, §5.2, Assumption 7.6, Proposition 7.7 and §§8–10, row and sign subsets",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LOCALIZATIONS"
               ]
             }
           ]
@@ -924344,6 +924720,14 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-SHA-FINITENESS",
                 "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Theorem 1.1, finiteness of marked groups for the raised factors",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY"
               ]
             }
           ]
@@ -928146,6 +928530,44 @@
                 "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
                 "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Conjecture 7.1.1 and the argument of Proposition 7.2.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ELEMENTARY-VISIBILITY",
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-FISHER-PAIR-VISIBILITY",
+          "title": "Visible 2-torsion in the Tate-Shafarevich group of an elliptic curve",
+          "citation": "Tom Fisher, Visible 2-torsion in the Tate-Shafarevich group of an elliptic curve, arXiv:2605.31488v1 (2026).",
+          "identifiers": {
+            "arxiv": "2605.31488"
+          },
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "urls": [
+            "https://arxiv.org/pdf/2605.31488#page=2",
+            "https://arxiv.org/pdf/2605.31488#page=4"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1.2, Lemma 2.1, the branch-point description in §2, the quadric construction, Theorem 4.1 and §6 including Proposition 6.2. Used for order two and for interpreting the quartic root tests.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Theorem 1.2 and §2, the fibre above the identity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+                "ARITH-HECKE-ELEMENTARY-VISIBILITY",
+                "ARITH-HECKE-RANK-ZERO-205"
+              ]
             }
           ]
         },
@@ -928182,6 +928604,14 @@
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
                 "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
                 "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Theorem 1.3.1, comparison at p>3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY"
               ]
             }
           ]
@@ -1273961,7 +1274391,7 @@
         },
         {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "sha256": "729f05ad7c216fc5dd4dc92d02980e8a31e67f1cbb2cd8d61c1380c85eb6a9f3",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
@@ -1274007,7 +1274437,7 @@
             {
               "locator": "Theorem (Simultaneous visibility at several levels).",
               "kind": "theorem",
-              "line": 86,
+              "line": 90,
               "title": "Theorem (Simultaneous visibility at several levels).",
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY"
@@ -1274017,7 +1274447,7 @@
             {
               "locator": "Lemma (Common integral realization).",
               "kind": "lemma",
-              "line": 124,
+              "line": 128,
               "title": "Lemma (Common integral realization).",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-COMMON-LEVEL"
@@ -1274027,7 +1274457,7 @@
             {
               "locator": "Lemma (Several first differences from one base).",
               "kind": "lemma",
-              "line": 284,
+              "line": 288,
               "title": "Lemma (Several first differences from one base).",
               "nodes": [
                 "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS"
@@ -1274037,7 +1274467,7 @@
             {
               "locator": "Corollary (A simultaneous elliptic target).",
               "kind": "corollary",
-              "line": 387,
+              "line": 391,
               "title": "Corollary (A simultaneous elliptic target).",
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-ELLIPTIC-TARGET"
@@ -1274047,7 +1274477,7 @@
             {
               "locator": "Lemma (The elliptic model).",
               "kind": "lemma",
-              "line": 425,
+              "line": 429,
               "title": "Lemma (The elliptic model).",
               "nodes": [
                 "ARITH-HECKE-431-TWIST-ISOGENY-CLASS"
@@ -1274057,7 +1274487,7 @@
             {
               "locator": "Theorem (Simultaneous visibility for every doubled two-group).",
               "kind": "theorem",
-              "line": 442,
+              "line": 446,
               "title": "Theorem (Simultaneous visibility for every doubled two-group).",
               "nodes": [
                 "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
@@ -1274067,6 +1274497,102 @@
           ]
         },
         {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+            "ARITH-HECKE-RANK-ZERO-205",
+            "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+            "ARITH-HECKE-FIXED-LOCALIZATIONS",
+            "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
+            "ARITH-HECKE-ELEMENTARY-VISIBILITY",
+            "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+            "EXT-HECKE-PARI-TWO-COVERS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-MS-TWIST-RANK-LAW",
+            "ARITH-HECKE-MS-PAIR-DEGREES",
+            "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+            "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+            "EXT-HECKE-TWIST-LOCAL-SIGNS",
+            "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "ARITH-HECKE-INVERSE-LEADING-TRACES",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+            "EXT-HECKE-SMITH-GRID-TESTS",
+            "EXT-HECKE-SMITH-ALTERNATING-LAW",
+            "EXT-ABC-RATIONAL-ELLIPTIC-MODULARITY",
+            "EXT-HECKE-VISIBILITY-NEWFORMS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-VISIBILITY-CONDUCTOR",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS"
+          ],
+          "gaps": [],
+          "explanation": "Strict comparison away from twist support, first difference on hyperplanes, fixed localization count, modular graph quotient and two simultaneous classes at 205.",
+          "statements": [
+            {
+              "locator": "Theorem (Rank-zero visibility for every doubled two-group).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Rank-zero visibility for every doubled two-group).",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two independent classes at 205).",
+              "kind": "proposition",
+              "line": 90,
+              "title": "Proposition (Two independent classes at 205).",
+              "nodes": [
+                "ARITH-HECKE-RANK-ZERO-205"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (One unramified raising prime).",
+              "kind": "lemma",
+              "line": 205,
+              "title": "Lemma (One unramified raising prime).",
+              "nodes": [
+                "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Fixed localizations and the elliptic history).",
+              "kind": "lemma",
+              "line": 318,
+              "title": "Lemma (Fixed localizations and the elliptic history).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LOCALIZATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
+          "sha256": "c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+            "ARITH-HECKE-RANK-ZERO-205"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Five raising primes, the descent and common quadratic value at 205, and radicals on 63 ordered partitions into blocks of planes.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
           "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
           "role": "evidence",
@@ -1274074,7 +1274600,9 @@
             "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
             "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
             "ARITH-HECKE-431-TWIST-ISOGENY-CLASS",
-            "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
+            "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY",
+            "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+            "ARITH-HECKE-RANK-ZERO-205"
           ],
           "dependencies": [],
           "gaps": [],
