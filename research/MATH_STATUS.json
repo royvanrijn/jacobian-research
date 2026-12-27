@@ -1274271,6 +1274271,22 @@
           "explanation": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
         },
         {
+          "path": "plurality-stability/THREE_CELL_SHARED_STRIP_COMPARISON.md",
+          "sha256": "9483c6dcd0f59c49f8bf62a3c934df33a1abc7956c3964117c4f415b7076361d",
+          "role": "scope",
+          "claims": [],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT",
+            "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
+            "PIS-THREE-CELL-POLAR-PERIMETER-FLOW"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "SSC1–SSC5 compare a shared strip across radii for specified moving cores and return bands. The unrestricted intermediate interval remains open."
+        },
+        {
           "path": "plurality-stability/check_three_cell_exact_angular_box.py",
           "sha256": "207136670c764195a32ec91e23d217f21ef370efb0f1df006ec20aa979d4e7ab",
           "role": "evidence",
