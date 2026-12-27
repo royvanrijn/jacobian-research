@@ -746,6 +746,17 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Displaced cores DAC1–DAC5](THREE_CELL_DISPLACED_CORE.md)
+price the return to balance outside any physical radius at
+any \(0<r<1\). Multiple radii can share one angular cost.
+For \(10^{-8}\le h=\sqrt{1-r^2}\le.01\) and \(h^3\le p\le.003\),
+the exterior condition (1) and central gain and flux test (5)
+give a deficit of at least \(.01hp^2\). The central test holds
+within Gaussian disagreement \(.002hp^2\) of a tripod translated
+by distance \(p\) on the disk of physical radius
+\(.46+h\sqrt{20\log(1/h)}\). This allows pure central circles.
+Verification of the tests for general maximizers remains open.
+
 [Independent Gaussian paths for skew widths SCP1–SCP5](THREE_CELL_SKEW_PATH.md)
 remove the projected mean test and all run conditions with a
 smaller central tolerance. For \(.93\le r<1\), put

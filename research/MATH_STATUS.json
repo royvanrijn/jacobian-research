@@ -408110,7 +408110,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
+            "sha256": "09cc85b5070c4da7a489f7c4f5a383068a5d694c5c823cc9a08d6e9ad9d1f779",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -409292,11 +409292,16 @@
             "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
             "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
             "locator": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC1–DAC5 control the cost of restoring balance outside a central disk by a radial flux test. The quantitative case covers displaced cores under (1), permitting pure inner circles. General central gain and missing-label control remain open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Control the central displacement and near-missing labels beyond SCP (1)–(2). SCP3 (7) already pays for the signed projection defect through an independent Gaussian path. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414745,7 +414750,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
+            "sha256": "09cc85b5070c4da7a489f7c4f5a383068a5d694c5c823cc9a08d6e9ad9d1f779",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415927,9 +415932,14 @@
             "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
             "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
             "locator": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC1–DAC5 control the cost of restoring balance outside a central disk by a radial flux test. The quantitative case covers displaced cores under (1), permitting pure inner circles. General central gain and missing-label control remain open."
           }
         ],
-        "next_action": "Control the central displacement and near-missing labels beyond SCP (1)–(2). SCP3 (7) already pays for the signed projection defect through an independent Gaussian path. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454812,7 +454822,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
+            "sha256": "09cc85b5070c4da7a489f7c4f5a383068a5d694c5c823cc9a08d6e9ad9d1f779",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -455044,10 +455054,15 @@
             "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
             "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
             "locator": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC1–DAC5 control the cost of restoring balance outside a central disk by a radial flux test. The quantitative case covers displaced cores under (1), permitting pure inner circles. General central gain and missing-label control remain open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Control the central displacement and near-missing labels beyond SCP (1)–(2). SCP3 (7) already pays for the signed projection defect through an independent Gaussian path. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -501019,6 +501034,121 @@
             "path": "plurality-stability/check_three_cell_relative_width_flow.py",
             "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
             "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EXTERIOR-RADIAL-FLUX",
+        "title": "The radial flux of smoothed widths pays a single angular cost across cuts",
+        "kind": "claim",
+        "scope": "For ordinary balanced planar three-cell partitions at any 0 < r < 1 and any physical cut b > 0, (3) and (4) control stability by the actual central gain, smoothed width flux and exterior conjugate cost. Multiple cuts may share the same cost.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC1 (3)–(4)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
+            "locator": "Centered arc midpoint and difference formula"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+        "title": "Central gain and an exterior return to balance",
+        "kind": "claim",
+        "scope": "With 10^(-8) <= h = sqrt(1-r^2) <= .01 and h^3 <= p <= .003, an ordinary balanced planar partition under (1) and (5) has Gaussian stability deficit at least .01 h p^2 from the tripod. No shape assumption on the central disk.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC2 (5)–(6)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_displaced_core.py",
+            "sha256": "c43808a63d5778e66125aa350ad1d874fe934fe2914dfbe42c386671a5f243e2",
+            "locator": "Directed scalar checks for DAC2 (5)–(6)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF1 scaled Bessel and positive coefficient bounds"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-DISPLACED-INNER-GAIN",
+        "title": "A translated tripod has bounded gain on the central disk",
+        "kind": "claim",
+        "scope": "In the DAC numerical range the unbalanced tripod translated a distance p has gain below .275 h p^2 on pairs whose first endpoint lies inside physical radius .46. This includes the motion of the cut and uses no expansion in p/h.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC3 (7)–(8)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_displaced_core.py",
+            "sha256": "c43808a63d5778e66125aa350ad1d874fe934fe2914dfbe42c386671a5f243e2",
+            "locator": "Directed scalar checks for DAC3 (7)–(8)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-DISPLACED-INNER-MASS",
+        "title": "A translated junction forces a smoothed radial mass discrepancy",
+        "kind": "claim",
+        "scope": "In the DAC numerical range the smoothed mass vector at physical radius .46 for the tripod shifted by p has component greater than .783p in the stated direction.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC4 (9) and integrated bound"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_displaced_core.py",
+            "sha256": "c43808a63d5778e66125aa350ad1d874fe934fe2914dfbe42c386671a5f243e2",
+            "locator": "Directed scalar checks for DAC4 (9) and integrated bound"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-DISPLACED-CORE",
+        "title": "Gaussian stability deficit for a displaced tripod core under measurable exterior repairs",
+        "kind": "claim",
+        "scope": "Under the DAC numerical hypotheses and (1), Gaussian disagreement at most .002 h p^2 from the tripod translated distance p inside physical radius .46 + h sqrt(20 log(1/h)) suffices for deficit at least .01 h p^2 for ordinary balanced planar partitions. Exterior angular fragmentation is unrestricted.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+            "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+            "locator": "DAC5 transfer and (2)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_displaced_core.py",
+            "sha256": "c43808a63d5778e66125aa350ad1d874fe934fe2914dfbe42c386671a5f243e2",
+            "locator": "Directed scalar checks for DAC5 transfer and (2)"
           }
         ]
       }
@@ -742607,7 +742737,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
+          "sha256": "09cc85b5070c4da7a489f7c4f5a383068a5d694c5c823cc9a08d6e9ad9d1f779",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -742622,7 +742752,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
+          "sha256": "09cc85b5070c4da7a489f7c4f5a383068a5d694c5c823cc9a08d6e9ad9d1f779",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -780309,6 +780439,51 @@
           "path": "factorial/image-rigidity/SFC_SEPARATION_WITH_SMALL_ENTRIES.md",
           "sha256": "e2026c770515c3d5df689fa1bd7b8544dff42e28b971a873b80b24988398d07d",
           "locator": "Theorem 2, two-variable automatic prefactor and triple tests, including axis columns."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXTERIOR-RADIAL-FLUX",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXTERIOR-RADIAL-FLUX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+          "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+          "locator": "DAC1 (3)–(4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+        "premises": [
+          "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+          "PIS-THREE-CELL-EXTERIOR-RADIAL-FLUX"
+        ],
+        "conclusion": "PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+          "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+          "locator": "DAC2 (5)–(6)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-DISPLACED-CORE",
+        "premises": [
+          "PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+          "PIS-THREE-CELL-DISPLACED-INNER-GAIN",
+          "PIS-THREE-CELL-DISPLACED-INNER-MASS"
+        ],
+        "conclusion": "PIS-THREE-CELL-DISPLACED-CORE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+          "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+          "locator": "DAC5 transfer and (2)"
         },
         "dependency_coverage": "partial"
       }
@@ -1195664,7 +1195839,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
+          "sha256": "09cc85b5070c4da7a489f7c4f5a383068a5d694c5c823cc9a08d6e9ad9d1f779",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1196181,7 +1196356,12 @@
             "PIS-THREE-CELL-SKEW-PATH-COST",
             "PIS-THREE-CELL-SKEW-REFLECTED-ROW",
             "PIS-THREE-CELL-SKEW-PATH",
-            "PIS-THREE-CELL-SKEW-PATH-EXAMPLE"
+            "PIS-THREE-CELL-SKEW-PATH-EXAMPLE",
+            "PIS-THREE-CELL-EXTERIOR-RADIAL-FLUX",
+            "PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+            "PIS-THREE-CELL-DISPLACED-INNER-GAIN",
+            "PIS-THREE-CELL-DISPLACED-INNER-MASS",
+            "PIS-THREE-CELL-DISPLACED-CORE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1254189,6 +1254369,47 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks of angular reserves, independent endpoints, decaying floors, central exception costs, absorption and the BPC4 example."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_DISPLACED_CORE.md",
+          "sha256": "a8597ee316963da4770cb720d44f6d6e6b8b7654720bdcb2b9c61ac4c655994d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-EXTERIOR-RADIAL-FLUX",
+            "PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+            "PIS-THREE-CELL-DISPLACED-INNER-GAIN",
+            "PIS-THREE-CELL-DISPLACED-INNER-MASS",
+            "PIS-THREE-CELL-DISPLACED-CORE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "DAC1–DAC5 control the cost of restoring balance outside a central disk by a radial flux test. The quantitative case covers displaced cores under (1), permitting pure inner circles. General central gain and missing-label control remain open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_displaced_core.py",
+          "sha256": "c43808a63d5778e66125aa350ad1d874fe934fe2914dfbe42c386671a5f243e2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-DISPLACED-GAIN-FLUX",
+            "PIS-THREE-CELL-DISPLACED-INNER-GAIN",
+            "PIS-THREE-CELL-DISPLACED-INNER-MASS",
+            "PIS-THREE-CELL-DISPLACED-CORE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of exterior price costs, the moving disk boundary, translated mass and measurable transfer in DAC2–DAC5."
         }
       ]
     },
