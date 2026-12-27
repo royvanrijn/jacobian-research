@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22456 claim/source nodes, 18084 implication rules and 152 documented equivalence components. conditional: 206; falsified: 50; open: 781; proved: 21419.
+The graph contains 22459 claim/source nodes, 18086 implication rules and 152 documented equivalence components. conditional: 206; falsified: 50; open: 782; proved: 21421.
 
-The complete endpoint inventory contains 985 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 986 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,10 +37,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 204 | 84 | 2 | 118 | 34 | 31 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 473 | 142 | 2 | 329 | 56 | 163 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 474 | 142 | 2 | 330 | 57 | 164 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 985 | 301 | 29 | 655 | 144 | 324 |
+| **Distinct endpoints** | 986 | 301 | 29 | 656 | 145 | 325 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9288,6 +9288,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.
 
+**Authored scope assessment:** For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.
+
 **Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, 19 and infinity. At 19 the rational maps act transitively above 400 reductions at every depth and reach the other 40 via local lifts. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.
 
 **Authored scope assessment:** The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.
@@ -12350,6 +12352,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SHA-INVARIANTS](arithmetic/HECKE_INFINITE_SHA.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SHA-PREFIX-MODULES](arithmetic/HECKE_INFINITE_SHA.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SHA-CUBE-RESTRICTIONS](arithmetic/HECKE_SHA_CUBE_RESTRICTIONS.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-RESTRICTION-HIERARCHY](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-BRAUER-MULTIPLIERS](arithmetic/HECKE_BRAUER_TOWER.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-TRACE-SECOND](arithmetic/HECKE_TWO_MARKS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-EXPLICIT-SUBFIELDS](arithmetic/HECKE_PROPER_SUBFIELDS.md) | proved | complete | none in declared routes |
@@ -12687,6 +12691,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-HECKE-RADO-HEIGHT-VALUES | mathematical | open | partial | Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula? | GAP-ARITH-HECKE-RADO-HEIGHT-VALUES (open) |
 | GAP-ARITH-HECKE-RADO-PRIME-ROWS | mathematical | open | partial | For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i? | GAP-ARITH-HECKE-RADO-PRIME-ROWS (open) |
 | GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS | mathematical | open | partial | For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height? | GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS (open) |
+| GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY | mathematical | open | partial | For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha? | GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY (open) |
 | GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS | mathematical | falsified | partial | The ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three for the integral tower. | none in declared routes |
 | GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH | mathematical | open | partial | Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q. | GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH (open) |
 | GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT | mathematical | open | partial | For the factors of ARITH-HECKE-SLICE-TWIST-GRADINGS-RECOMPUTED-FACTORS the deficit is (2^r - 1) 2 + 2^r delta_0 with r = omega(N) - 1 and delta_0 the deficit of the part A_0 of degree 0 for the twist gradings; at a prime level A_0 is the factor. Which A_0 fall short of their type bound? Known: 9 of the 140 database tables at prime levels (15641, 18097, 21737, 25409, 32009, 35401, 36191, 37087, 39023) and, among 17 composite levels computed, level 7223, the only one of them at which T_2 and all U_l have even degree; and levels 13823 and 14351, computed afterwards as tests of the prediction that the even part is deficient at the 13 further composite levels with that property (delta_0 = 2 at both; the even part has embedding dimension 5 at 13823, which the prediction file reads as weak support, and 4 at 14351, which it reads as support). That every non-Gorenstein factor at a composite level is deficient would follow from GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL and is not part of this question; for D < 0 the note proves it from quoted standard facts, in a proof that was not reviewed. The Selmer condition that singles out 25409, 32009 and 37087 among prime levels holds at no composite level of the list. Old forms do not enter, because the representation has conductor N. For negative discriminant the geometric maximum rank is now exactly 2^(omega(N)-1) times that of the even-character invariants B. Their embedding dimension equals e(A)-omega(N)+1+r4. The rational maximum needs its own attainment argument over F_2. The 4-rank alone does not force the extra deficit. The family in ARITH-HECKE-ONE-CYCLIC-FACTOR has no extra deficit in the invariant algebra even over F_2. The largest of the three presentations is forced by Atkin–Lehner freeness. At 38519 the maximum is 68 in dimension 72. At 14351 the index-two calculation now proves the length, second socle and maximum ranks arithmetically. The common second-socle certificate in the three stored tables coexists with distinct kernel products. The general prediction remains open. In the cyclic index-two family with m>=8 and the ramified unit condition, the integral trace forces the rank of Y^3 on the second kernel layer to be at least one. Rank two is equivalent to nonvanishing of Y^3hj. At 345991 the two products are independent, proving length 32. This does not compute the maximum slice rank. | GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT (open) |
@@ -13507,7 +13512,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7699 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7702 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

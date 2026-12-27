@@ -68681,6 +68681,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.
 
+**Authored scope assessment:** For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.
+
 **Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, 19 and infinity. At 19 the rational maps act transitively above 400 reductions at every depth and reach the other 40 via local lifts. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.
 
 **Authored scope assessment:** The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.
@@ -111201,6 +111203,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Existence proof using two-place evaluations over the first quadratic field. Python 3.12.3 internal checks of 307 affine spaces, 140 plane intersections, a deleted link, 128 cube cases and 1,024 untwisted cases. Replayed the base certificate with PARI/GP 2.15.4. No numerical tower construction or independent review.
 
+### ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION
+
+[A group-ring scalar classifies the two-block diagrams through every dimension](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md)
+
+**Exact scope:** For [1,-1,1,-9,-8] over Q with finite auxiliary character space D, two split blocks of sizes 1 and 2, local conditions and rational graph (1), the marked two-primary Sha diagrams with actions and signed traces through m≥2 agree exactly for equal scalars modulo I^(m−1) in F₂[Dᵛ], with I the augmentation ideal and Dᵛ the dual. All leading degree-d coefficients can be prescribed for 1≤d≤dim D. Distinct leading forms differ by restrictions alone in dimension d+2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof of (2) including all skew spaces. Internal Python 3.12.3 checks of 306 proper affine spaces, 30 hyperplanes, 1,500 cover inclusions, ranks 0 and 2 and a linear control. Replayed the base certificate with PARI/GP 2.15.4. Prime choices are existential.
+
+### ARITH-HECKE-SHA-RESTRICTION-HIERARCHY
+
+[An unbounded hierarchy of marked Tate–Shafarevich restrictions](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md)
+
+**Exact scope:** For every n≥2 and [1,-1,1,-9,-8] over Q, continuum many distinct totally real infinite multiquadratic fields have zero point group, zero vertex groups, identical rational graph, split labels and all finite affine abelian groups. Their marked two-primary Sha diagrams agree simultaneously through n including actions and traces. Signed restrictions distinguish them through n+1. The marked top actions differ, with two distinct even up to continuous relabelling. The top group is a countable direct sum of C₄ and C₂ with both multiplicities infinite.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written infinite extension by linear selection on fresh three-cycle generators and finite branching. Uses only the comparison argument from the infinite tower, without its divisibility hypothesis. No independent review or numerical field construction.
+
 ### ARITH-HECKE-BRAUER-MULTIPLIERS
 
 [Every two-power Brauer multiplier in the same tower](arithmetic/HECKE_BRAUER_TOWER.md)
@@ -115266,6 +115296,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-GENUS-THREE-COMPANION-ACTIVE-PRIMES-AND-CLASS-RANK | gap | open / partial | For unbounded r find nonsingular MCT16 members with the MC6 full rational minor and uniformly bounded c+n−m on those same members. | [arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md](arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md): Remaining uniform bound, sufficient conditions for unbounded r |
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | gap | open / partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Corollary W4, applications and the remaining genus-three problem |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | gap | open / partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | [arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md](arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md): Remaining construction and ML1, infinite parameter tuples |
+| GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY | gap | open / partial | For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha? | [arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md): Theorem (Restriction hierarchy) and The infinite actions |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | gap | open / partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Section 4, (P.9)–(P.10) |
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | gap | open / partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section 6: dependent shared-triple boundary and link to proved partial results; [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Sections 6-8: permutation and normalization obstruction, one-sided Fourier scope and precise completion target |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | gap | open / partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections5 and8 scope table and dependent-pattern cautions; [arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md): Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks; [arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md](arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md): Large inert primes and the lower-bound comparison |

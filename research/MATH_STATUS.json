@@ -160244,6 +160244,63 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION",
+          "title": "A group-ring scalar classifies the two-block diagrams through every dimension",
+          "state": "proved",
+          "scope": "For [1,-1,1,-9,-8] over Q with finite auxiliary character space D, two split blocks of sizes 1 and 2, local conditions and rational graph (1), the marked two-primary Sha diagrams with actions and signed traces through m≥2 agree exactly for equal scalars modulo I^(m−1) in F₂[Dᵛ], with I the augmentation ideal and Dᵛ the dual. All leading degree-d coefficients can be prescribed for 1≤d≤dim D. Distinct leading forms differ by restrictions alone in dimension d+2.",
+          "canonical_source": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_restriction_hierarchy.py",
+          "artifact_hash": "sha256:f0f966587636e9379e1795b1999d9d748e01cdb5dcd911e2790381649b168891",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_restriction_hierarchy.py",
+            "arithmetic/hecke-slice-profiles/replay/check_sha_cube_restrictions.py"
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_sha_cube_restrictions.py",
+              "sha256": "3580c7422503305b4a8d07096a6af56845da4692145c2a59d696a1233174efb2"
+            }
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Written proof of (2) including all skew spaces. Internal Python 3.12.3 checks of 306 proper affine spaces, 30 hyperplanes, 1,500 cover inclusions, ranks 0 and 2 and a linear control. Replayed the base certificate with PARI/GP 2.15.4. Prime choices are existential.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "sha256": "3603a1f391fbd9beae479942f69b1e8bb4e67d76f8bd8a600b7ebcb6c0cee352",
+              "locator": "Proposition (Classification with actions)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-RESTRICTION-HIERARCHY",
+          "title": "An unbounded hierarchy of marked Tate–Shafarevich restrictions",
+          "state": "proved",
+          "scope": "For every n≥2 and [1,-1,1,-9,-8] over Q, continuum many distinct totally real infinite multiquadratic fields have zero point group, zero vertex groups, identical rational graph, split labels and all finite affine abelian groups. Their marked two-primary Sha diagrams agree simultaneously through n including actions and traces. Signed restrictions distinguish them through n+1. The marked top actions differ, with two distinct even up to continuous relabelling. The top group is a countable direct sum of C₄ and C₂ with both multiplicities infinite.",
+          "canonical_source": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Written infinite extension by linear selection on fresh three-cycle generators and finite branching. Uses only the comparison argument from the infinite tower, without its divisibility hypothesis. No independent review or numerical field construction.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "sha256": "3603a1f391fbd9beae479942f69b1e8bb4e67d76f8bd8a600b7ebcb6c0cee352",
+              "locator": "Theorem (Restriction hierarchy)."
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -168613,6 +168670,7 @@
         "Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed smaller tower can lose rank. Capitulation and the stronger residual hypothesis for finite shifts are separate statements.",
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
+        "For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.",
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, 19 and infinity. At 19 the rational maps act transitively above 400 reductions at every depth and reach the other 40 via local lifts. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
@@ -493811,6 +493869,27 @@
         "assessment": "Refuted by ARITH-HECKE-SHA-CUBE-RESTRICTIONS. The rank in (1) distinguishes signed restrictions into a cube. Equations (6)–(7) also distinguish ordinary restrictions in dimension four."
       },
       {
+        "id": "GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY",
+        "title": "Arbitrary restriction depth with divisible two-primary Sha",
+        "scope": "For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+            "sha256": "3603a1f391fbd9beae479942f69b1e8bb4e67d76f8bd8a600b7ebcb6c0cee352",
+            "locator": "Theorem (Restriction hierarchy) and The infinite actions"
+          }
+        ],
+        "next_action": "Control the simultaneous signed norm images after adjoining further split blocks that give halves. The auxiliary extension in the hierarchy proof keeps the exponent at four."
+      },
+      {
         "id": "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
         "title": "Summing the central valuation law at a fixed valuation",
         "scope": "At 431, uniformly on the central λ fibres and for bounded normalized finite valuation on the even lattice, the absolute local errors summed over all groups at the same valuation tend to zero in the normalization of (9). This is (15), proved in the wider ranges of (17).",
@@ -788526,6 +788605,46 @@
         }
       },
       {
+        "id": "RULE-HECKE-SHA-TWO-BLOCK-CLASSIFICATION",
+        "premises": [
+          "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+          "ARITH-HECKE-SPECTRUM-431",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+          "sha256": "3603a1f391fbd9beae479942f69b1e8bb4e67d76f8bd8a600b7ebcb6c0cee352",
+          "locator": "Proposition (Classification with actions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-RESTRICTION-HIERARCHY",
+        "premises": [
+          "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION",
+          "ARITH-HECKE-SHA-INFINITE",
+          "ARITH-HECKE-SPECTRUM-431",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-RESTRICTION-HIERARCHY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+          "sha256": "3603a1f391fbd9beae479942f69b1e8bb4e67d76f8bd8a600b7ebcb6c0cee352",
+          "locator": "Theorem (Restriction hierarchy)."
+        }
+      },
+      {
         "id": "RULE-HECKE-BRAUER-MULTIPLIERS",
         "premises": [
           "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
@@ -899503,6 +899622,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-CUBE-RESTRICTIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "locator": "Prescribing the first nonzero term, Lemma 3.5 over the finite auxiliary field",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -925955,6 +926082,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-CUBE-RESTRICTIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "locator": "Arithmetic of the two blocks, proof of Theorem 3.9 and Propositions 5.8–5.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -930381,6 +930516,14 @@
                 "EXT-HECKE-CT-SUM-INTERSECTION",
                 "ARITH-HECKE-SELMER-GROWING-DEPTH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "locator": "Arithmetic of the two blocks, Corollary 4.9 in the signed norm formula (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
             }
           ]
         },
@@ -932375,6 +932518,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-CUBE-RESTRICTIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "locator": "Comparison and checks, Corollary 4.8",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
             }
           ]
         },
@@ -932426,6 +932577,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SHA-CUBE-RESTRICTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+              "locator": "Comparison and checks, Proposition 2.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
               ]
             }
           ]
@@ -1280844,6 +1281003,65 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Exact binary tests of cuts, intersections and the two restriction invariants in the first four directions.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md",
+          "sha256": "3603a1f391fbd9beae479942f69b1e8bb4e67d76f8bd8a600b7ebcb6c0cee352",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION",
+            "ARITH-HECKE-SHA-RESTRICTION-HIERARCHY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+            "ARITH-HECKE-SPECTRUM-431",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "ARITH-HECKE-SHA-INFINITE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY"
+          ],
+          "explanation": "The scalar of the four face maps, its augmentation powers, simultaneous signed norm images and infinite extension with the matrix fixed.",
+          "statements": [
+            {
+              "locator": "Theorem (Restriction hierarchy).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (Restriction hierarchy).",
+              "nodes": [
+                "ARITH-HECKE-SHA-RESTRICTION-HIERARCHY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Classification with actions).",
+              "kind": "proposition",
+              "line": 77,
+              "title": "Proposition (Classification with actions).",
+              "nodes": [
+                "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sha_restriction_hierarchy.py",
+          "sha256": "f0f966587636e9379e1795b1999d9d748e01cdb5dcd911e2790381649b168891",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Signed norms in the full group of exponent four and compatibility on the entire proper affine diagram.",
           "statements": []
         },
         {
