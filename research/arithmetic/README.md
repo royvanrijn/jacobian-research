@@ -3150,6 +3150,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full lifting on one curve by twists at three-cycle primes | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Unbounded difference in the number of cyclic factors of maximal order | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Two-power Selmer near-companionship detects one extra division level over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| A single two-power Selmer log-size difference detects the next torsion level | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Only the discriminant twist can work, with an exact Cartan test | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Rational quadratic twists with full S3 image at every Selmer height | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Exact last Selmer levels 2, 4, 8, 16 and both exceptional trace obstructions | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Sharp 32-Selmer isogeny test for geometrically isogenous rational curves | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Quadratic twists with cyclic cubic or reducible two-torsion | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Watkins divisibility for k+t+b ≥ 1+h2 with any number of completely split bad primes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
@@ -3158,7 +3164,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent two-primary heights at λ = 4 and 6 on the conductor-431 curve | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
 | Distribution of rank-zero two-primary Sha at fixed Iwasawa λ at 431 | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
 
-**Computed obligations:** 246 unresolved; 96 resolved within their exact scope.
+**Computed obligations:** 249 unresolved; 96 resolved within their exact scope.
 
 
 Scope limits:
@@ -3370,6 +3376,7 @@ Scope limits:
 - For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.
 - At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
 - At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
+- With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.
 
 Tracked obligations (computed states):
 
@@ -3542,6 +3549,9 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
 - **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
+- **mathematical / open:** [Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?](HECKE_FREY_MAZUR_TWISTS.md) — GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR
+- **mathematical / open:** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](HECKE_FREY_MAZUR_TWISTS.md) — GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS
+- **verification / open:** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](HECKE_FREY_MAZUR_TWISTS.md) — VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
 - **mathematical / open:** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](HECKE_WATKINS_SPLIT_PRIMES.md) — GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR
 

@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 244 open; 95 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 247 open; 95 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68640,6 +68640,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
 
 **Authored scope assessment:** At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
+
+**Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -112707,6 +112709,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal induction from Volume III and the bounded comparison on multiples of finite abelian groups. Specialist review, independent verification and priority assessment remain outstanding.
 
+### ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES
+
+[A single two-power Selmer log-size difference detects the next torsion level](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** Over a number field with one full S3 image, bounded absolute differences of log2 sizes of 2^h-Selmer on all common quadratic twists, h>=1 fixed, are equivalent to near-companionship and to 2^(h+1)-congruence. At common residual depth i from 1 to h, the two log sizes can be 2lm+O(1) and 2(i-1)m+O(1) simultaneously for i<=l<=h, in either order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the separation proof with h-1 steps of full lifting, still comparing at i-1. Inherits the internal proof and review limits. No density statement or converse for raw additive bounds.
+
+### ARITH-HECKE-SELMER-CARTAN-TEST
+
+[Only the discriminant twist can work, with an exact Cartan test](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** With S3 on E[2] over a number field, E and a nonidentity twist are 2^h-Selmer near-companions exactly for the sign class and containment modulo 2^h in a nonsplit Cartan normalizer. For a second arbitrary curve the possible relative twists form an empty set or a coset of size at most two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal centralizer argument at order three. The reverse torsion construction is Frengley Proposition 3.6 and is included in the proof.
+
+### ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION
+
+[Rational quadratic twists with full S3 image at every Selmer height](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** For full residual S3 over Q a nonidentity twist must be the discriminant twist. CM works at all heights. Otherwise the tests at 2,4,8,16 are respectively automatic, J(t), J(U(u)) for rational parameters, and the two exceptional j-values. No higher level works. Failed rows give unbounded log gaps of both signs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the prime-power exception clause and the published modular-curve data. The internal finite check of the generators does not replay the classification of rational points.
+
+### ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES
+
+[Exact last Selmer levels 2, 4, 8, 16 and both exceptional trace obstructions](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** Five rational nonisogenous discriminant-twist pairs have last Selmer levels 2,4,8,16,16. The last two have trace pairs (-16,16) at 79 and 89. At 32-Selmer the log sizes can be 10m+O(1) versus 8m+O(1), with either orientation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Python 3.12.3 internal replay passed. Trace obstructions give upper bounds. The two positive 32-congruences are imported, and unbounded separation uses the written proof.
+
+### ARITH-HECKE-GEOMETRIC-FREY-MAZUR
+
+[Sharp 32-Selmer isogeny test for geometrically isogenous rational curves](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** Over Q with one full residual S3, suppose the curves are geometrically isogenous, one has CM or one has an exceptional j. At 16-Selmer the only nonisogenous near-companions are the two exceptional pairs up to exchange and common twist. At 32-Selmer and higher powers of two the criterion is rational isogeny. It also holds with bounded log-size difference.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal descent and comparison of the two CM characters modulo eight. No general uniform cutoff for geometrically nonisogenous curves.
+
+### ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS
+
+[Quadratic twists with cyclic cubic or reducible two-torsion](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** Over a number field, cyclic cubic two-division field excludes every nonidentity twist at every two-power Selmer level. With rational two-torsion the relative class must lie in the subgroup generated by -1 and the discriminant. Outside the allowed classes one residual dimension can grow with the other bounded. This also separates log sizes at every fixed height.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal localization, reciprocity and Ramsey argument. Only necessary conditions in the reducible case. No use of the higher-pairing prescription.
+
 ### ARITH-HECKE-WATKINS-SPLIT-DESCENT
 
 [Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
@@ -116046,6 +116132,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.
+- **GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR** (mathematical; open): Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?
+- **GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS** (mathematical; open): For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?
+- **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS** (verification; open): Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; open): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation? Here p is in R and any subset of the other primes of Q and R may already be required new. The sign bound and all 27 outstanding survey cases are independent of this question.
 
@@ -116220,6 +116309,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+- **GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR — mathematical; open.** [Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+- **GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS — mathematical; open.** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+- **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS — verification; open.** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR — mathematical; open.** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
 

@@ -163252,6 +163252,158 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
+          "title": "A single two-power Selmer log-size difference detects the next torsion level",
+          "state": "proved",
+          "scope": "Over a number field with one full S3 image, bounded absolute differences of log2 sizes of 2^h-Selmer on all common quadratic twists, h>=1 fixed, are equivalent to near-companionship and to 2^(h+1)-congruence. At common residual depth i from 1 to h, the two log sizes can be 2lm+O(1) and 2(i-1)m+O(1) simultaneously for i<=l<=h, in either order.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the separation proof with h-1 steps of full lifting, still comparing at i-1. Inherits the internal proof and review limits. No density statement or converse for raw additive bounds.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "locator": "Theorem (Single-height size test)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SELMER-CARTAN-TEST",
+          "title": "Only the discriminant twist can work, with an exact Cartan test",
+          "state": "proved",
+          "scope": "With S3 on E[2] over a number field, E and a nonidentity twist are 2^h-Selmer near-companions exactly for the sign class and containment modulo 2^h in a nonsplit Cartan normalizer. For a second arbitrary curve the possible relative twists form an empty set or a coset of size at most two.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal centralizer argument at order three. The reverse torsion construction is Frengley Proposition 3.6 and is included in the proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "locator": "Proposition (The unique character and the Cartan test)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION",
+          "title": "Rational quadratic twists with full S3 image at every Selmer height",
+          "state": "proved",
+          "scope": "For full residual S3 over Q a nonidentity twist must be the discriminant twist. CM works at all heights. Otherwise the tests at 2,4,8,16 are respectively automatic, J(t), J(U(u)) for rational parameters, and the two exceptional j-values. No higher level works. Failed rows give unbounded log gaps of both signs.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the prime-power exception clause and the published modular-curve data. The internal finite check of the generators does not replay the classification of rational points.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "locator": "Theorem (Rational quadratic twists)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES",
+          "title": "Exact last Selmer levels 2, 4, 8, 16 and both exceptional trace obstructions",
+          "state": "proved",
+          "scope": "Five rational nonisogenous discriminant-twist pairs have last Selmer levels 2,4,8,16,16. The last two have trace pairs (-16,16) at 79 and 89. At 32-Selmer the log sizes can be 10m+O(1) versus 8m+O(1), with either orientation.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_frey_mazur_twists.py",
+          "artifact_hash": "sha256:1cc5aeae3ef53e2b147611412419c592d559d4c4876d6a4cc279d1f2e79770f1",
+          "evidence": [],
+          "proof_type": "written with exact finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Python 3.12.3 internal replay passed. Trace obstructions give upper bounds. The two positive 32-congruences are imported, and unbounded separation uses the written proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "locator": "Proposition (Witnesses at all four finite depths)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GEOMETRIC-FREY-MAZUR",
+          "title": "Sharp 32-Selmer isogeny test for geometrically isogenous rational curves",
+          "state": "proved",
+          "scope": "Over Q with one full residual S3, suppose the curves are geometrically isogenous, one has CM or one has an exceptional j. At 16-Selmer the only nonisogenous near-companions are the two exceptional pairs up to exchange and common twist. At 32-Selmer and higher powers of two the criterion is rational isogeny. It also holds with bounded log-size difference.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal descent and comparison of the two CM characters modulo eight. No general uniform cutoff for geometrically nonisogenous curves.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "largest power of two giving Selmer near-companionship",
+              "domain": "Non-Q-isogenous geometrically isogenous rational elliptic pairs with one full residual S3 image",
+              "sense": "exact",
+              "value": 16
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS",
+          "title": "Quadratic twists with cyclic cubic or reducible two-torsion",
+          "state": "proved",
+          "scope": "Over a number field, cyclic cubic two-division field excludes every nonidentity twist at every two-power Selmer level. With rational two-torsion the relative class must lie in the subgroup generated by -1 and the discriminant. Outside the allowed classes one residual dimension can grow with the other bounded. This also separates log sizes at every fixed height.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal localization, reciprocity and Ramsey argument. Only necessary conditions in the reducible case. No use of the higher-pairing prescription.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "locator": "Proposition (Cyclic cubic and reducible residual images)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
           "title": "Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b",
           "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. At each prime of Q or R the toric valuation is even, the others have one common parity z. The toric unit bit w satisfies w=0 for positive sign, w=z for negative sign and n_p=2 mod 4, and z=0 for negative sign and 4 dividing n_p. Together with the other local conditions of the proposition these compute Sel_2(E). In particular sel2(E) ≤ 1+d+h2+t+r−b.",
@@ -164485,6 +164637,24 @@
           "source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
+          "kind": "mathematical",
+          "question": "Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?",
+          "source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
+          "kind": "mathematical",
+          "question": "For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?",
+          "source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
+          "kind": "verification",
+          "question": "Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.",
+          "source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
           "kind": "mathematical",
           "question": "Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?",
@@ -164704,7 +164874,8 @@
         "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
         "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.",
-        "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit."
+        "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
+        "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -165047,6 +165218,9 @@
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+        "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
+        "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
+        "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR"
       ],
@@ -512051,6 +512225,140 @@
         "next_action": "Check the comparison on the paired Weil restrictions and the common distribution for all off-diagonal terms. Audit the signed Fourier inversion on successive radicals, then check the local comparison and the uniform dimension bound."
       },
       {
+        "id": "EXT-HECKE-YU-RESIDUAL-GROWTH",
+        "title": "One two-Selmer dimension grows and the other stays fixed",
+        "scope": "Yu, arXiv:1610.01195v2, Theorems 4.4 and 5.2. For distinct two-division fields of degrees divisible by three, either dimension can rise by two with the other fixed on common quadratic twists. With degrees one or two versus three or six, this holds for growth on the smaller-degree side.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Theorem (Single-height size test)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-FRENGLEY-TWIST-CLASSIFICATION",
+        "title": "Two-power twist congruences and the two exceptional rational j-invariants",
+        "scope": "Frengley, arXiv:2111.05813v2, Theorems 1.2–1.3, Example 3.8, Lemma 4.1 and Proposition 4.4. Over Q a nonidentity isogenous quadratic twist requires CM and the CM-field twist is isogenous. For nonisogenous quadratic twists, at 2^l with l>=5 only the two stated rational j-values at l=5 occur. The discriminant twists realize both.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Theorem (Rational quadratic twists)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-RZB-CARTAN-MAPS",
+        "title": "Rational maps for the nonsplit normalizers of levels four and eight",
+        "scope": "Rouse and Zureick-Brown, arXiv:1402.5997 §2.2, data X1, X7, X55. For j different from 0,1728, image containment up to conjugacy in these groups containing -I is tested by rational points above j. The covers X55 to X7 to X1 have maps U,J in the note.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Theorem (Rational quadratic twists)."
+          }
+        ]
+      },
+      {
+        "id": "CERT-HECKE-FREY-MAZUR-MODELS",
+        "title": "Five two-division cubics, trace pairs and two normalizer groups",
+        "scope": "Python 3.12.3 standard library. The five displayed integral models have nonsquare discriminants and cubics irreducible at 3,7,3,23,11 respectively. At 5,5,19,79,89 their two trace differences against the discriminant twists have valuations 2,3,4,5,5. The listed parameters reproduce the j-values. The level-four and level-eight generator groups normalize an order-three subgroup and have orders 24 and 96.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Proposition (Witnesses at all four finite depths)."
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_frey_mazur_twists.py",
+            "sha256": "1cc5aeae3ef53e2b147611412419c592d559d4c4876d6a4cc279d1f2e79770f1",
+            "locator": "ROWS, EXCEPTIONS, check_curve and check_normalizer"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
+        "title": "Uniform rational two-power Frey–Mazur height",
+        "scope": "Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Open question (Uniform rational height)."
+          }
+        ],
+        "next_action": "Exclude arbitrarily deep congruences with neither j exceptional. There is at most one possible relative twisting class at each such height."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
+        "title": "Surviving twists with rational two-torsion",
+        "scope": "For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Open question (Rational two-torsion)."
+          }
+        ],
+        "next_action": "Compare the surviving classes at primes not split in Q(i) and at transpositions. The trace-zero split-prime test does not distinguish them."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
+        "title": "Review the size and twist arguments",
+        "scope": "Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "locator": "Review boundary"
+          }
+        ],
+        "next_action": "Check the protected support at each lifting height, both normalizer conventions, the norm-five obstruction and the remaining symmetric off-diagonal blocks."
+      },
+      {
         "id": "SRC-HECKE-WATKINS-SPLIT",
         "title": "Written arguments for completely split bad primes in Watkins's conjecture",
         "scope": "Local Tate equations, evaluation of a signed functional on a free lattice, and the inertia annihilator modulo powers of two under the mixed presentation.",
@@ -796666,6 +796974,108 @@
         }
       },
       {
+        "id": "RULE-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
+        "premises": [
+          "EXT-HECKE-YU-RESIDUAL-GROWTH",
+          "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+          "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+          "ARITH-HECKE-SPECTRUM-NEAR",
+          "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+          "ARITH-HECKE-TWO-POWER-SEPARATION",
+          "SRC-HECKE-TWO-POWER-SEPARATION",
+          "ARITH-HECKE-COMMON-LIFT-DIFFERENCE"
+        ],
+        "conclusion": "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "locator": "Theorem (Single-height size test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-CARTAN-TEST",
+        "premises": [
+          "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-CARTAN-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "locator": "Proposition (The unique character and the Cartan test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION",
+        "premises": [
+          "ARITH-HECKE-SELMER-CARTAN-TEST",
+          "EXT-HECKE-FRENGLEY-TWIST-CLASSIFICATION",
+          "EXT-HECKE-RZB-CARTAN-MAPS",
+          "CERT-HECKE-FREY-MAZUR-MODELS"
+        ],
+        "conclusion": "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "locator": "Theorem (Rational quadratic twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FREY-MAZUR-TWIST-EXAMPLES",
+        "premises": [
+          "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION",
+          "CERT-HECKE-FREY-MAZUR-MODELS",
+          "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
+        ],
+        "conclusion": "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "locator": "Proposition (Witnesses at all four finite depths)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GEOMETRIC-FREY-MAZUR",
+        "premises": [
+          "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION",
+          "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES",
+          "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
+          "EXT-HECKE-FRENGLEY-TWIST-CLASSIFICATION"
+        ],
+        "conclusion": "ARITH-HECKE-GEOMETRIC-FREY-MAZUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SMALL-IMAGE-SELMER-TWISTS",
+        "premises": [
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "locator": "Proposition (Cyclic cubic and reducible residual images)."
+        }
+      },
+      {
         "id": "CLOSE-GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "premises": [
           "ARITH-HECKE-TWO-POWER-SEPARATION"
@@ -914084,7 +914494,8 @@
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=17",
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=16",
             "https://arxiv.org/pdf/1111.2321#page=7",
-            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=14"
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=14",
+            "https://arxiv.org/pdf/1111.2321#page=14"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -914269,10 +914680,18 @@
               "nodes": [
                 "ARITH-HECKE-FIXED-LAMBDA-SHA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Proposition (Cyclic cubic and reducible residual images).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked Lemma 5.2 on the theta group and Lemma 5.4 on isotropic images, at p=2 for local quadratic twists. Checked the parity formula on abstract Selmer structures and the unique ramified line in the published text. Checked the published Proposition 2.4 and Theorem 3.9 including the localisation image in its proof, Lemma 5.2 and the ramified-class bijection in Proposition 5.8 for coefficient prime two.",
+          "verification_basis": "Checked Lemma 5.2 on the theta group and Lemma 5.4 on isotropic images, at p=2 for local quadratic twists. Checked the parity formula on abstract Selmer structures and the unique ramified line in the published text. Checked the published Proposition 2.4 and Theorem 3.9 including the localisation image in its proof, Lemma 5.2 and the ramified-class bijection in Proposition 5.8 for coefficient prime two. Theorem 3.9 (the proof for Z), Lemma 3.7 and Propositions 5.8–5.9 in v4 apply to the split odd places in the small-image argument.",
           "local_sources": []
         },
         {
@@ -917879,13 +918298,14 @@
             "https://arxiv.org/pdf/1203.0620",
             "https://arxiv.org/pdf/1203.0620#page=16",
             "https://doi.org/10.1090/S0002-9947-2014-06114-X",
-            "https://arxiv.org/pdf/1203.0620#page=17"
+            "https://arxiv.org/pdf/1203.0620#page=17",
+            "https://arxiv.org/pdf/1203.0620#page=6"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1.",
+          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1. Question 4.2 concerns all moduli and a degree-only cutoff. The size argument uses Theorem 7.12 at every fixed two-power height.",
           "uses": [
             {
               "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
@@ -917973,6 +918393,22 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Theorem (Single-height size test).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "The uniform question",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR"
               ]
             }
           ]
@@ -918159,13 +918595,15 @@
             "https://arxiv.org/pdf/1610.01195",
             "https://arxiv.org/pdf/1610.01195#page=2",
             "https://doi.org/10.1090/tran/7563",
-            "https://arxiv.org/pdf/1610.01195#page=1"
+            "https://arxiv.org/pdf/1610.01195#page=1",
+            "https://arxiv.org/pdf/1610.01195#page=12",
+            "https://arxiv.org/pdf/1610.01195#page=13"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read Definition 1 and Theorem 2 in the arXiv text. Bounded differences for quadratic twists give isomorphic two-torsion over a number field without an image hypothesis. Volume III uses this implication. The published theorem number follows Minseok Kim, arXiv:2504.10896, p. 2, reference [11].",
+          "verification_basis": "Read Definition 1 and Theorem 2 in the arXiv text. Bounded differences for quadratic twists give isomorphic two-torsion over a number field without an image hypothesis. Volume III uses this implication. The published theorem number follows Minseok Kim, arXiv:2504.10896, p. 2, reference [11]. Theorems 4.4 and 5.2 of v2 and their proofs give growth by two with one dimension fixed. When the residual degrees are one or two versus three or six only growth on the smaller side is used.",
           "uses": [
             {
               "path": "arithmetic/HECKE_SELMER_INVERSE.md",
@@ -918205,6 +918643,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Theorem (Single-height size test).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-YU-RESIDUAL-GROWTH",
+                "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
               ]
             }
           ]
@@ -925096,6 +925543,109 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-FRENGLEY-TWISTS",
+          "title": "Congruences of elliptic curves arising from non-surjective mod N Galois representations",
+          "citation": "Sam Frengley, arXiv:2111.05813v2, Theorems 1.2–1.3, Propositions 3.6–3.7, Example 3.8, Lemma 4.1 and Proposition 4.4.",
+          "identifiers": {
+            "arxiv": "2111.05813"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2111.05813#page=3",
+            "https://arxiv.org/pdf/2111.05813#page=7",
+            "https://arxiv.org/pdf/2111.05813#page=9",
+            "https://arxiv.org/pdf/2111.05813#page=10",
+            "https://arxiv.org/pdf/2111.05813#page=13"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the nonsplit construction, equations and prime-power exception clause with the CM isogeny argument. The two-adic subgroup classification and the underlying rational points are imported without a new Magma replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Proposition (The unique character and the Cartan test).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SELMER-CARTAN-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Theorem (Rational quadratic twists).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FRENGLEY-TWIST-CLASSIFICATION",
+                "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Proposition (Witnesses at all four finite depths).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-GEOMETRIC-FREY-MAZUR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Open question (Rational two-torsion).",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-RZB-CARTAN-COVERS",
+          "title": "Elliptic curves over Q and 2-adic images of Galois",
+          "citation": "Jeremy Rouse and David Zureick-Brown, arXiv:1402.5997 §2.2 and accompanying 2-adic image data X1, X7, X55 and X441.",
+          "identifiers": {
+            "arxiv": "1402.5997"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1402.5997#page=7",
+            "https://users.wfu.edu/rouseja/2adic/X1.html",
+            "https://users.wfu.edu/rouseja/2adic/X7.html",
+            "https://users.wfu.edu/rouseja/2adic/X55.html",
+            "https://users.wfu.edu/rouseja/2adic/X441.html"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the moduli interpretation and transpose convention, the two rational maps and generators, and the level-sixteen point table. The checker verifies the generator groups, parameter witnesses and two non-CM j-values. No replay of the determination of all points.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Theorem (Rational quadratic twists).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RZB-CARTAN-MAPS",
+                "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "locator": "Proposition (Witnesses at all four finite depths).",
+              "role": "mathematical_input",
+              "nodes": [
+                "CERT-HECKE-FREY-MAZUR-MODELS",
+                "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES"
               ]
             }
           ]
@@ -1278559,6 +1279109,136 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
+            "ARITH-HECKE-SELMER-CARTAN-TEST",
+            "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION",
+            "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES",
+            "ARITH-HECKE-GEOMETRIC-FREY-MAZUR",
+            "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS",
+            "EXT-HECKE-YU-RESIDUAL-GROWTH",
+            "EXT-HECKE-FRENGLEY-TWIST-CLASSIFICATION",
+            "EXT-HECKE-RZB-CARTAN-MAPS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+            "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+            "ARITH-HECKE-SPECTRUM-NEAR",
+            "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+            "ARITH-HECKE-TWO-POWER-SEPARATION",
+            "CERT-HECKE-FREY-MAZUR-MODELS",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "SRC-HECKE-TWO-POWER-SEPARATION"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
+            "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
+            "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS"
+          ],
+          "explanation": "Single-height size proof, quadratic twist tests, the geometric isogeny criterion and the remaining uniform and reducible cases.",
+          "statements": [
+            {
+              "locator": "Theorem (Single-height size test).",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem (Single-height size test).",
+              "nodes": [
+                "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The unique character and the Cartan test).",
+              "kind": "proposition",
+              "line": 122,
+              "title": "Proposition (The unique character and the Cartan test).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-CARTAN-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Rational quadratic twists).",
+              "kind": "theorem",
+              "line": 188,
+              "title": "Theorem (Rational quadratic twists).",
+              "nodes": [
+                "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Witnesses at all four finite depths).",
+              "kind": "proposition",
+              "line": 251,
+              "title": "Proposition (Witnesses at all four finite depths).",
+              "nodes": [
+                "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values).",
+              "kind": "theorem",
+              "line": 306,
+              "title": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values).",
+              "nodes": [
+                "ARITH-HECKE-GEOMETRIC-FREY-MAZUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Uniform rational height).",
+              "kind": "open question",
+              "line": 421,
+              "title": "Open question (Uniform rational height).",
+              "nodes": [
+                "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Cyclic cubic and reducible residual images).",
+              "kind": "proposition",
+              "line": 433,
+              "title": "Proposition (Cyclic cubic and reducible residual images).",
+              "nodes": [
+                "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Rational two-torsion).",
+              "kind": "open question",
+              "line": 573,
+              "title": "Open question (Rational two-torsion).",
+              "nodes": [
+                "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_frey_mazur_twists.py",
+          "sha256": "1cc5aeae3ef53e2b147611412419c592d559d4c4876d6a4cc279d1f2e79770f1",
+          "role": "evidence",
+          "claims": [
+            "CERT-HECKE-FREY-MAZUR-MODELS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact checks of the five twist pairs and the two normalizer generator groups.",
+          "statements": []
         },
         {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
