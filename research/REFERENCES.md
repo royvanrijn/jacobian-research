@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2692 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2693 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2381,6 +2381,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Shimura curves and the abc conjecture](https://arxiv.org/abs/1705.09251) | paper | source_read | [arithmetic/sources/pasten-shimura-abc-1705.09251v4.pdf](arithmetic/sources/pasten-shimura-abc-1705.09251v4.pdf) :: Published numbering as in arXiv version 4, §§6 and 16 | 17 uses; ARITH-ABC-CUBIC-ADJOINT-SHIMURA-TRANSFER-IDENTITY, ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5, ARITH-ABC-FREY-MONODROMY-GCD-TRANSFER, ARITH-ABC-FREY-SIGNED-NEW-DEGREE-DIVISIBILITY, ARITH-ABC-FREY-TORIC-GLOBAL-PERIODS, ARITH-ABC-FREY-TORIC-PROJECTOR-EXACT, ARITH-ABC-FREY-UNIFORM-SHIMURA-DEGREE-HEIGHT, ARITH-ABC-RATIONAL-MODULAR-DEGREE-ADJOINT-QUOTIENT, ARITH-ABC-TOTALLY-REAL-CYCLIC-RADICAL-TRANSFER, ARITH-ABC-TOTALLY-REAL-TRACE-FREY-MODULARITY, ARITH-HECKE-JL-COMPONENTS, ARITH-HECKE-JL-MULTIPLICITY, EXT-HECKE-JL-CHARACTER-GROUPS, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-LEGENDRE-ISOGENY-POINTWISE-DISCRIMINANT, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT |
 | [Shimura varieties at level Γ₁(p^∞) and Galois representations](https://arxiv.org/pdf/1804.00136#page=49) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-BIANCHI-FULL, EXT-HECKE-BIANCHI-CGHJ |
 | [Shnidman and Weiss](https://arxiv.org/abs/2112.12864) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Short consecutive products cover every residue](https://itsdavis.com/solved-conjectures/results/erdos-404-factorial-sums/hankel/) | webpage | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-PRESCRIBED-PRODUCT-MINORS |
 | [Siegel modular forms (mod p) and algebraic modular forms](https://arxiv.org/abs/math/0306224) | paper | source_read | not retained; citation/application boundary recorded | 2 uses;  |
 | [Siegel's theorem via the Lawrence-Venkatesh method](https://arxiv.org/abs/2101.07111v2) | preprint | source_read | [arithmetic/sources/noordman-siegel-2101.07111v2.pdf](arithmetic/sources/noordman-siegel-2101.07111v2.pdf) :: Corollary4.3p9: finiteness of S-integral points on elliptic curves. Supports a scoped genus-one squareclass obstruction, not existence for675 | 1 uses; ARITH-ERDOS675-FINITE-SQUARECLASS-OBSTRUCTION, EXT-ERDOS675-SIEGEL-ELLIPTIC-INTEGRAL-POINTS |
 | [Sieve Methods](https://books.google.com/books?id=keKvAAAAQBAJ&pg=PA310) | book | citation_only | not retained; citation/application boundary recorded | 2 uses; GAP-ERDOS675-HR-NUMERICAL-CHOICE |
