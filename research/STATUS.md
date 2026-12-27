@@ -4623,7 +4623,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 271 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 273 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7893,6 +7893,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Polynomial bound for the least Hassett discriminant of a special cubic fourfold](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | Every smooth special cubic of absolute degree ≤D has geometric Hodge lattice determinant and least label at most Z(E)=P₀(E)/2 for K3^[2]. Use E=D for an equation and 3^35 D for coarse points. Larger labels meet this set only on intersections with smaller divisors. No rationality consequence. |
 | [Counting bounded-degree Picard jumps on curves in K3 moduli](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | On any geometrically integral curve of generic Picard rank one in primitive square H, (7) bounds all jumps of absolute point degree ≤D by O_H(deg(C) D^(21a/2)) in a fixed period embedding, a=ack(6,2^27+9). For rank exactly 1+j divide the exponent by j. |
 | [Counting bounded-degree special points on curves in cubic fourfold moduli](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) | proved | proved | On any geometrically integral generically nonspecial curve of smooth cubics, (7) bounds all special points of absolute degree ≤D by O(deg(C) D^(11c_g)) in a fixed period embedding, c_g=ack(6,2^186+9). For Hodge rank exactly 1+j divide the exponent by j. |
+| [Polynomial finiteness of CM K3 surfaces across all polarizations](arithmetic/CM_K3_FINITENESS.md) | proved | proved | Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees. The geometric count is at most 2^g(a_g cD)^a_g P(D) with g=2^27, c=2·3^784, a_j=ack(6,j+9) and the polynomial of the K3 isogeny proof. No reduction hypothesis. |
+| [Polynomial CM counts for four hyperkähler deformation types](arithmetic/CM_K3_FINITENESS.md) | proved | proved | Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D. Formula (4) counts geometric isomorphism classes, including different birational models. The principal trace normalization restricts integrally to the even Clifford block. |
+| [CM order discriminants and a polynomial-size list of integral periods](arithmetic/CM_K3_FINITENESS.md) | proved | proved | CM K3 surfaces and each of the four fixed higher-dimensional types, projective, with some model of degree ≤ D. For T of rank r, the field and the integral Hodge endomorphism order have discriminants ≤ U_g(e)^(4r). A polynomial-size list covers integral Hodge lattices with a small primitive ample vector. This uses only the regular discriminant clause. |
+| [A finite covering list of CM K3 equations and recursive heights](arithmetic/CM_K3_EQUATIONS.md) | proved | proved | Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees. A terminating algorithm returns polynomially many projective models over number fields covering the geometric classes and a recursive coefficient height bound. It can include extra classes. No bound on runtime or descent to degree D is claimed. |
+| [Covering equations and recursive heights for four CM hyperkähler types](arithmetic/CM_K3_EQUATIONS.md) | proved | proved | Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D. A terminating algorithm returns polynomially many projective models over number fields covering the geometric classes and a recursive coefficient height bound. It can include extra classes. No bound on runtime or descent to degree D is claimed. |
 
 Tracked obligations (computed states):
 
@@ -8092,6 +8097,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
 - **verification / open:** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md) — VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ
 - **verification / open:** [Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) — VERIFY-ARITH-LOMBARDO-VERZOBIO
+- **verification / open:** [Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.](arithmetic/CM_K3_FINITENESS.md) — VERIFY-ARITH-CM-PERIOD-LIST
+- **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](arithmetic/CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
 
 ## Combinatorics
 

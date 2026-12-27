@@ -3274,8 +3274,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Polynomial bound for the least Hassett discriminant of a special cubic fourfold | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 | Counting bounded-degree Picard jumps on curves in K3 moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 | Counting bounded-degree special points on curves in cubic fourfold moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
+| Polynomial finiteness of CM K3 surfaces across all polarizations | Internal result | proved | [Source](CM_K3_FINITENESS.md) |
+| Polynomial CM counts for four hyperkähler deformation types | Internal result | proved | [Source](CM_K3_FINITENESS.md) |
+| CM order discriminants and a polynomial-size list of integral periods | Internal result | proved | [Source](CM_K3_FINITENESS.md) |
+| A finite covering list of CM K3 equations and recursive heights | Internal result | proved | [Source](CM_K3_EQUATIONS.md) |
+| Covering equations and recursive heights for four CM hyperkähler types | Internal result | proved | [Source](CM_K3_EQUATIONS.md) |
 
-**Computed obligations:** 271 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 273 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3511,6 +3516,7 @@ Scope limits:
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 - At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
 - Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.
+- CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.
 
 Tracked obligations (computed states):
 
@@ -3710,5 +3716,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
 - **verification / open:** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](UNIFORM_NOETHER_LEFSCHETZ.md) — VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ
 - **verification / open:** [Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.](ABELIAN_SURFACE_LOCAL_GLOBAL.md) — VERIFY-ARITH-LOMBARDO-VERZOBIO
+- **verification / open:** [Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.](CM_K3_FINITENESS.md) — VERIFY-ARITH-CM-PERIOD-LIST
+- **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

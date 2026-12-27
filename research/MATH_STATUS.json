@@ -167024,6 +167024,185 @@
               "units": "geometric points"
             }
           ]
+        },
+        {
+          "id": "ARITH-CM-K3-COUNT",
+          "title": "Polynomial finiteness of CM K3 surfaces across all polarizations",
+          "state": "proved",
+          "scope": "Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees. The geometric count is at most 2^g(a_g cD)^a_g P(D) with g=2^27, c=2·3^784, a_j=ack(6,j+9) and the polynomial of the K3 isogeny proof. No reduction hypothesis.",
+          "canonical_source": "arithmetic/CM_K3_FINITENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the external project 01 theorem. No local Lean replay, independent review or execution of the covering searches.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+              "locator": "Theorem (Polynomial CM counts)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of CM K3 surfaces",
+              "domain": "Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees",
+              "sense": "upper",
+              "expression": "2^g(a_g cD)^a_g P(D) in (1)",
+              "units": "geometric isomorphism classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CM-HK-COUNT",
+          "title": "Polynomial CM counts for four hyperkähler deformation types",
+          "state": "proved",
+          "scope": "Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D. Formula (4) counts geometric isomorphism classes, including different birational models. The principal trace normalization restricts integrally to the even Clifford block.",
+          "canonical_source": "arithmetic/CM_K3_FINITENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the external project 01 theorem. No local Lean replay, independent review or execution of the covering searches.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+              "locator": "Theorem (Polynomial CM counts)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of CM hyperkähler varieties",
+              "domain": "Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D",
+              "sense": "upper",
+              "expression": "Pτ(D) in (4)",
+              "units": "geometric isomorphism classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CM-PERIOD-LIST",
+          "title": "CM order discriminants and a polynomial-size list of integral periods",
+          "state": "proved",
+          "scope": "CM K3 surfaces and each of the four fixed higher-dimensional types, projective, with some model of degree ≤ D. For T of rank r, the field and the integral Hodge endomorphism order have discriminants ≤ U_g(e)^(4r). A polynomial-size list covers integral Hodge lattices with a small primitive ample vector. This uses only the regular discriminant clause.",
+          "canonical_source": "arithmetic/CM_K3_FINITENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the external project 01 theorem. No local Lean replay, independent review or execution of the covering searches.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+              "locator": "Proposition (CM order and period bounds)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "absolute discriminant of the integral Hodge endomorphism order on T",
+              "domain": "CM K3 surfaces and each of the four fixed higher-dimensional types, projective, with some model of degree ≤ D",
+              "sense": "upper",
+              "expression": "U_g(e)^(4r) in (5)",
+              "units": "absolute discriminant"
+            },
+            {
+              "quantity": "primitive algebraic lattice discriminant for a selected ample class",
+              "domain": "CM K3 surfaces and each of the four fixed higher-dimensional types, projective, with some model of degree ≤ D",
+              "sense": "upper",
+              "expression": "Q P₀ in (6)",
+              "units": "absolute determinant"
+            },
+            {
+              "quantity": "period line height in the short independent coordinates",
+              "domain": "CM K3 surfaces and each of the four fixed higher-dimensional types, projective, with some model of degree ≤ D",
+              "sense": "upper",
+              "expression": "log(r! U² R_T^r) in (8)",
+              "units": "absolute logarithmic projective height"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CM-K3-EQUATIONS",
+          "title": "A finite covering list of CM K3 equations and recursive heights",
+          "state": "proved",
+          "scope": "Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees. A terminating algorithm returns polynomially many projective models over number fields covering the geometric classes and a recursive coefficient height bound. It can include extra classes. No bound on runtime or descent to degree D is claimed.",
+          "canonical_source": "arithmetic/CM_K3_EQUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the external project 01 theorem. No local Lean replay, independent review or execution of the covering searches.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+              "locator": "Theorem (Geometric covering algorithm)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "equation heights of chosen geometric representatives",
+              "domain": "Projective CM K3 surfaces admitting a model over any number field of degree ≤ D, all polarization degrees",
+              "sense": "upper",
+              "expression": "recursive maximum over the finite output",
+              "units": "absolute logarithmic projective height"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CM-HK-EQUATIONS",
+          "title": "Covering equations and recursive heights for four CM hyperkähler types",
+          "state": "proved",
+          "scope": "Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D. A terminating algorithm returns polynomially many projective models over number fields covering the geometric classes and a recursive coefficient height bound. It can include extra classes. No bound on runtime or descent to degree D is claimed.",
+          "canonical_source": "arithmetic/CM_K3_EQUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the external project 01 theorem. No local Lean replay, independent review or execution of the covering searches.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+              "locator": "Theorem (Geometric covering algorithm)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "equation heights of chosen geometric representatives",
+              "domain": "Projective CM varieties in a fixed K3^[n] or Kum_n type (n≥2), OG6 or OG10, admitting a number field model of degree ≤ D",
+              "sense": "upper",
+              "expression": "recursive maximum over the finite output",
+              "units": "absolute logarithmic projective height"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -168202,6 +168381,18 @@
           "kind": "verification",
           "question": "Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.",
           "source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md"
+        },
+        {
+          "node": "VERIFY-ARITH-CM-PERIOD-LIST",
+          "kind": "verification",
+          "question": "Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.",
+          "source": "arithmetic/CM_K3_FINITENESS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-CM-EQUATIONS",
+          "kind": "verification",
+          "question": "Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.",
+          "source": "arithmetic/CM_K3_EQUATIONS.md"
         }
       ],
       "scope_notes": [
@@ -168435,7 +168626,8 @@
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
         "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.",
-        "Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff."
+        "Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.",
+        "CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -168810,7 +169002,9 @@
         "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
         "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE",
         "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ",
-        "VERIFY-ARITH-LOMBARDO-VERZOBIO"
+        "VERIFY-ARITH-LOMBARDO-VERZOBIO",
+        "VERIFY-ARITH-CM-PERIOD-LIST",
+        "VERIFY-ARITH-CM-EQUATIONS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -519721,6 +519915,328 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the descent and lattice argument in (1)–(4), then verify the weight-one constant at neat level, the zero row of S and the pushforward in (5)–(7)."
+      },
+      {
+        "id": "EXT-CM-GEOMETRIC-RING-COUNT",
+        "title": "One bounded list of geometric endomorphism rings",
+        "scope": "UniformEndRings, S.card and geometricGrp branch, project 01 as retained in Sutherland d4095ece. At dimension g and degree at most e at most (a_g e)^a_g abstract geometric rings occur across all fields, a_g=ack(6,g+9). Imported without local replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+            "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+            "locator": "bound, HasEndRing and UniformEndRings, S.card before the field quantifier"
+          },
+          {
+            "path": "arithmetic/CM_K3_FINITENESS.md",
+            "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+            "locator": "From orders to isogeny classes, common quantifiers"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-SPIN-TORUS",
+        "title": "CM for uniform Kuga–Satake lifts",
+        "scope": "FLTZ 2203.10391v2 §9 Lemma 9.1. A commutative transcendental Mumford–Tate group gives CM abelian homology. The inverse image argument also covers the full representation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_FINITENESS.md",
+            "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+            "locator": "From orders to isogeny classes, inverse image in GSpin"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-LATTICE-IDENTIFICATION",
+        "title": "Indefinite lattice recognition by the discriminant form",
+        "scope": "Huybrechts Chapter 14, Theorem 1.5 after Nikulin. Even indefinite lattices with matching signature and discriminant form are isometric if rank is at least discriminant length plus two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_FINITENESS.md",
+            "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+            "locator": "Completing the list"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+        "title": "Counting CM isogeny classes by matrix blocks",
+        "scope": "At most 2^g(a_g e)^a_g complex isogeny classes of CM abelian g-folds have a member with a number field model of degree at most e. Multiplicities are fixed by the rational algebra.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_FINITENESS.md",
+            "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+            "locator": "Lemma (CM isogeny classes)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-CM-PERIOD-LIST",
+        "title": "Review the polynomial CM counts and period list",
+        "scope": "Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_FINITENESS.md",
+            "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+            "locator": "Scope of verification"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (1)–(8) against the lift lattices, including saturation at two and conjugate weight projections."
+      },
+      {
+        "id": "EXT-CM-BUSKIN",
+        "title": "Algebraic correspondences for rational K3 Hodge isometries",
+        "scope": "Buskin 1510.02852v3 Theorem 1.1 on projective complex K3 surfaces. An isometry of rational second cohomology respecting Hodge structures has algebraic class.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "K3 surfaces, norm-one generator and extension"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-K3-POLARIZED-PERIOD",
+        "title": "Realizing a primitive polarized K3 period",
+        "scope": "Huybrechts Chapter 6, Corollary 3.5 and Remark 3.7, Chapter 7, Theorems 4.1 and 5.3. A positive primitive algebraic class away from perpendicular roots can be made ample at the prescribed signed period.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "K3 surfaces, change of marking"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-BETTI-TRIANGULATION",
+        "title": "Effective Betti triangulation over algebraic numbers",
+        "scope": "Poonen–Testa–van Luijk 1210.3720v4, proof of Proposition 7.8. Finite semialgebraic triangulation gives integral cohomology. The witness proof supplies the simultaneous transfer and map tests.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/poonen-testa-van-luijk-1210.3720v4.pdf",
+            "sha256": "6ee015d81a293b3725695366f40a7643b48f2524f98dd2531e777d0fdace3377",
+            "locator": "Proposition 7.8 and first proof on page 9"
+          },
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Lemma (Algebraic witnesses)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-MOTIVATED-SQUARE",
+        "title": "Motivated classes on hyperkähler squares",
+        "scope": "Floccari–Fu–Zhang 1911.06572v4 Corollary 1.17(ii) on all powers of each known projective type, and Soldatenkov 1904.11320v3 §2.1 (2.1) for the Lefschetz expression.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Higher-dimensional correspondences and markings"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-MARKED-PATHS",
+        "title": "Marked components, period fibres and polarized paths",
+        "scope": "Markman 1101.4606v3 Theorems 2.2, 3.1, 5.16, Lemma 5.11, §4 and Corollaries 7.3–7.4. Periods are surjective per marked component with fixed orientation, very general positive directions occur as Kähler, bimeromorphic members are deformation equivalent and a common ample vector allows a marked polarized path.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Higher-dimensional correspondences and markings, Transport by projective families and Reference members"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-DISCRIMINANT-LIFTS",
+        "title": "Lifting all discriminant isometries",
+        "scope": "Huybrechts Chapter 14 Theorem 2.4. For an even indefinite lattice of rank at least discriminant length plus two the map onto discriminant form isometries is surjective.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Higher-dimensional correspondences and markings, finite marking choices"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-POLARIZED-HILBERT",
+        "title": "Smooth Hilbert base for sufficiently high polarized embeddings",
+        "scope": "Gritsenko–Hulek–Sankaran Lemma 1.3, the smooth fibre locus of the polarized Hilbert component at sufficiently high complete powers.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Lemma (Chains with the specified marking)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-OLS-RESOLUTION",
+        "title": "The O’Grady types from sheaf moduli",
+        "scope": "Perego–Rapagnetta 1008.0190 Theorem 1.6 for OLS triples. The resolutions of M_v on a K3 and K_v on an abelian surface are of type OG10 and OG6, respectively. Use their determinant definition of a_v.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Lemma (Reference members)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-CM-BETTI-WITNESSES",
+        "title": "Finite Betti certificates over algebraic numbers",
+        "scope": "A complex witness of the stated types has a real algebraic coordinate witness with the same finite Betti tests, via compatible triangulations and real closed field transfer.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Lemma (Algebraic witnesses)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-CM-PROJECTIVE-CHAINS",
+        "title": "Prescribing transport by chains of projective families",
+        "scope": "Two projective members in the same marked component of any of the four higher types can be joined with their markings by semialgebraic paths in smooth projective families and endpoint isomorphisms.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Lemma (Chains with the specified marking)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-CM-REFERENCE-MEMBERS",
+        "title": "Constructing hyperkähler reference members",
+        "scope": "Obtain one projective model for each of the four types by searching for a holomorphic symplectic quotient on dense opens, including rank-zero OLS sheaves of vector (0,2H,6).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Lemma (Reference members)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-CM-EQUATIONS",
+        "title": "Review the CM geometric covering algorithms",
+        "scope": "Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/CM_K3_EQUATIONS.md",
+            "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+            "locator": "Verification scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the cycle action, all simultaneous combinatorial constraints, change of ample vector, monodromy cosets and the OLS smooth-support opens."
       }
     ],
     "implications": [
@@ -807304,6 +807820,170 @@
           "sha256": "72065eec56796a17d4ac3426fe242fc496fa0ea3914742707e69ca16b6a83e3f",
           "locator": "Theorem (Arithmetic jump count)."
         }
+      },
+      {
+        "id": "RULE-ARITH-CM-ABELIAN-ISOGENY-COUNT",
+        "premises": [
+          "EXT-CM-GEOMETRIC-RING-COUNT",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_FINITENESS.md",
+          "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+          "locator": "Lemma (CM isogeny classes)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-K3-COUNT",
+        "premises": [
+          "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+          "EXT-CM-SPIN-TORUS",
+          "ARITH-K3-FIXED-LEVEL-LIFT",
+          "ARITH-K3-UNIFORM-DEGREE",
+          "ARITH-K3-PRINCIPAL-CLIFFORD",
+          "ARITH-PPAV-ISOGENY-TARGETS",
+          "ARITH-K3-POLARIZED-FIBRE"
+        ],
+        "conclusion": "ARITH-CM-K3-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_FINITENESS.md",
+          "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+          "locator": "Theorem (Polynomial CM counts)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-HK-COUNT",
+        "premises": [
+          "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+          "EXT-CM-SPIN-TORUS",
+          "ARITH-HK-UNIFORM-LIFT",
+          "ARITH-HK-TRACE-PROJECTION",
+          "ARITH-HK-AMPLITUDE",
+          "ARITH-HK-INTEGRAL-EXTENSIONS",
+          "ARITH-PPAV-ISOGENY-TARGETS"
+        ],
+        "conclusion": "ARITH-CM-HK-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_FINITENESS.md",
+          "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+          "locator": "Theorem (Polynomial CM counts)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-PERIOD-LIST",
+        "premises": [
+          "EXT-K3-REGULAR-GEOMETRIC-END",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-CM-SPIN-TORUS",
+          "ARITH-K3-FIXED-LEVEL-LIFT",
+          "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "ARITH-HK-UNIFORM-LIFT",
+          "ARITH-HK-TRACE-PROJECTION",
+          "ARITH-HK-SMALL-CHAMBER",
+          "EXT-HK-WALL-SQUARES",
+          "EXT-CM-LATTICE-IDENTIFICATION"
+        ],
+        "conclusion": "ARITH-CM-PERIOD-LIST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_FINITENESS.md",
+          "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+          "locator": "Proposition (CM order and period bounds)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-BETTI-WITNESSES",
+        "premises": [
+          "EXT-CM-BETTI-TRIANGULATION"
+        ],
+        "conclusion": "ARITH-CM-BETTI-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_EQUATIONS.md",
+          "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+          "locator": "Lemma (Algebraic witnesses)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-PROJECTIVE-CHAINS",
+        "premises": [
+          "EXT-CM-MARKED-PATHS",
+          "EXT-CM-POLARIZED-HILBERT",
+          "EXT-HK-WALL-SQUARES"
+        ],
+        "conclusion": "ARITH-CM-PROJECTIVE-CHAINS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_EQUATIONS.md",
+          "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+          "locator": "Lemma (Chains with the specified marking)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-REFERENCE-MEMBERS",
+        "premises": [
+          "ARITH-CM-BETTI-WITNESSES",
+          "EXT-CM-OLS-RESOLUTION",
+          "EXT-CM-MARKED-PATHS"
+        ],
+        "conclusion": "ARITH-CM-REFERENCE-MEMBERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_EQUATIONS.md",
+          "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+          "locator": "Lemma (Reference members)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-K3-EQUATIONS",
+        "premises": [
+          "ARITH-CM-PERIOD-LIST",
+          "ARITH-CM-BETTI-WITNESSES",
+          "EXT-CM-BUSKIN",
+          "EXT-CM-K3-POLARIZED-PERIOD",
+          "EXT-K3-GLOBAL-TORELLI"
+        ],
+        "conclusion": "ARITH-CM-K3-EQUATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_EQUATIONS.md",
+          "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+          "locator": "Theorem (Geometric covering algorithm)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-HK-EQUATIONS",
+        "premises": [
+          "ARITH-CM-PERIOD-LIST",
+          "ARITH-CM-BETTI-WITNESSES",
+          "EXT-CM-MOTIVATED-SQUARE",
+          "EXT-CM-MARKED-PATHS",
+          "ARITH-CM-PROJECTIVE-CHAINS",
+          "ARITH-CM-REFERENCE-MEMBERS",
+          "EXT-CM-DISCRIMINANT-LIFTS",
+          "EXT-HK-PARALLEL-TRANSPORT",
+          "EXT-HK-WALL-SQUARES"
+        ],
+        "conclusion": "ARITH-CM-HK-EQUATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CM_K3_EQUATIONS.md",
+          "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+          "locator": "Theorem (Geometric covering algorithm)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -880536,7 +881216,8 @@
           "title": "Finiteness theorems for K3 surfaces and abelian varieties of CM type",
           "citation": "M. Orr and A. Skorobogatov, Compos. Math. 154 (2018), Theorem A and Theorem 2.5.",
           "urls": [
-            "https://arxiv.org/abs/1704.01647"
+            "https://arxiv.org/abs/1704.01647",
+            "https://arxiv.org/pdf/1704.01647#page=2"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -880547,6 +881228,14 @@
               "role": "context",
               "nodes": [
                 "CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "locator": "Theorem B, §4 Lemma 4.3 and Proposition 4.4, qualitative common-period strategy",
+              "role": "context",
+              "nodes": [
+                "ARITH-CM-K3-COUNT"
               ]
             }
           ]
@@ -937530,6 +938219,17 @@
                 "EXT-ARITH-K3-UNIFORM-END-RINGS",
                 "ARITH-K3-SPIN-TORSION-TESTS"
               ]
+            },
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "locator": "UniformEndRings, common S.card, geometricGrp and regular trace in (1), (4) and (7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-GEOMETRIC-RING-COUNT",
+                "EXT-K3-REGULAR-GEOMETRIC-END",
+                "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+                "ARITH-CM-PERIOD-LIST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -938284,7 +938984,10 @@
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=29",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=27",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
-            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=55"
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=55",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=285",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=114",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=291"
           ],
           "resource_type": "book",
           "uses": [
@@ -938343,6 +939046,26 @@
               "nodes": [
                 "EXT-K3-SCALAR-HODGE-GROUP",
                 "ARITH-K3-SPIN-TORSION-TESTS"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "locator": "Chapter 14 Theorem 1.5, recognition of the full integral lattice",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-LATTICE-IDENTIFICATION",
+                "ARITH-CM-PERIOD-LIST"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "Chapter 6 Corollary 3.5 and Remark 3.7, Chapter 7 Theorems 4.1 and 5.3, Chapter 14 Theorem 2.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-K3-POLARIZED-PERIOD",
+                "ARITH-CM-K3-EQUATIONS",
+                "EXT-CM-DISCRIMINANT-LIFTS",
+                "ARITH-CM-HK-EQUATIONS"
               ]
             }
           ],
@@ -938614,6 +939337,15 @@
                 "EXT-ARITH-K3-PICARD-ALGORITHM",
                 "ARITH-K3-BRAUER-MANIN-LEVEL"
               ]
+            },
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "Proof of Proposition 7.8, integral Betti groups by semialgebraic triangulation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-BETTI-TRIANGULATION",
+                "ARITH-CM-BETTI-WITNESSES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -938687,7 +939419,8 @@
             "https://arxiv.org/pdf/2203.10391v2#page=24",
             "https://arxiv.org/pdf/2203.10391v2#page=26",
             "https://arxiv.org/pdf/2203.10391v2#page=6",
-            "https://arxiv.org/pdf/2203.10391v2#page=7"
+            "https://arxiv.org/pdf/2203.10391v2#page=7",
+            "https://arxiv.org/pdf/2203.10391v2#page=36"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -938727,6 +939460,24 @@
               "nodes": [
                 "EXT-HK-BRAUER-COHOMOLOGY",
                 "ARITH-HK-BRAUER-GLUING"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "locator": "Theorem 1.10, geometric birational and isomorphism conclusions",
+              "role": "context",
+              "nodes": [
+                "ARITH-CM-HK-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "locator": "§9 Lemma 9.1, commutative Mumford–Tate group and central extension",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SPIN-TORUS",
+                "ARITH-CM-K3-COUNT",
+                "ARITH-CM-HK-COUNT"
               ]
             }
           ]
@@ -938789,7 +939540,9 @@
           "citation": "E. Markman, A survey of Torelli and monodromy results for holomorphic-symplectic varieties. v3, Theorem 1.3(2) and Lemma 9.2.",
           "urls": [
             "https://arxiv.org/pdf/1101.4606v3",
-            "https://arxiv.org/pdf/1101.4606v3#page=4"
+            "https://arxiv.org/pdf/1101.4606v3#page=4",
+            "https://arxiv.org/pdf/1101.4606v3#page=16",
+            "https://arxiv.org/pdf/1101.4606v3#page=9"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -938800,6 +939553,18 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HK-PARALLEL-TRANSPORT"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "Theorems 1.3, 2.2, 3.1, 5.16, §4, Lemma 5.11(1) and Corollaries 7.3–7.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-MARKED-PATHS",
+                "EXT-HK-PARALLEL-TRANSPORT",
+                "ARITH-CM-PROJECTIVE-CHAINS",
+                "ARITH-CM-REFERENCE-MEMBERS",
+                "ARITH-CM-HK-EQUATIONS"
               ]
             }
           ]
@@ -938925,6 +939690,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HK-WALL-SQUARES"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "Theorem 1.19, Kähler chambers in the positive cone",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-WALL-SQUARES",
+                "ARITH-CM-PROJECTIVE-CHAINS",
+                "ARITH-CM-HK-EQUATIONS"
               ]
             }
           ]
@@ -939619,7 +940394,8 @@
           "title": "Effective unlikely intersections for K3 surfaces, hyperkähler manifolds, and cubic fourfolds",
           "citation": "D. Goel, Hexagon 2612.01229v1, Theorem 1.1.",
           "urls": [
-            "https://hexagonmath.org/pdf/2612.01229v1#page=4"
+            "https://hexagonmath.org/pdf/2612.01229v1#page=4",
+            "https://hexagonmath.org/pdf/2612.01229v1#page=25"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -939631,6 +940407,15 @@
               "nodes": [
                 "ARITH-K3-ARITHMETIC-JUMP-COUNT",
                 "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "locator": "Theorem 1.2, Remark 4.2 and Question 6.1(3), field and polarization quantifiers",
+              "role": "context",
+              "nodes": [
+                "ARITH-CM-K3-COUNT",
+                "ARITH-CM-PERIOD-LIST"
               ]
             }
           ],
@@ -939848,6 +940633,137 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the corrected classification statement, conventions and B rows on pp. 11–14 and 25–28. Checked the characteristic-zero inclusion on the printed page. The underlying classification is imported. Inspected PDF SHA-256 cc6f1729ea13c02f7f94a43d717dbb1abb98a32115e0911955f6b20c8c791b6d."
+        },
+        {
+          "id": "REF-CM-K3-HKT",
+          "title": "Effective computation of Picard groups and Brauer-Manin obstructions of degree two K3 surfaces over number fields",
+          "citation": "B. Hassett, A. Kresch and Y. Tschinkel, arXiv:1203.2214v1 §5, Assumption 18.",
+          "urls": [
+            "https://arxiv.org/pdf/1203.2214#page=8"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "B. Hassett, A. Kresch and Y. Tschinkel, arXiv:1203.2214v1 §5, Assumption 18.",
+              "role": "context",
+              "nodes": [
+                "ARITH-CM-K3-EQUATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the effective period space and evaluation hypothesis for arbitrary degree. Inspected PDF SHA-256 5b59cd1e5fe4d07289705f5a92c1076ed5a9952f54e7fc5870425545db50b0ca."
+        },
+        {
+          "id": "REF-CM-K3-BUSKIN",
+          "title": "Every rational Hodge isometry between two K3 surfaces is algebraic",
+          "citation": "N. Buskin, arXiv:1510.02852v3, Theorem 1.1 and CM corollary.",
+          "urls": [
+            "https://arxiv.org/pdf/1510.02852#page=2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "N. Buskin, arXiv:1510.02852v3, Theorem 1.1 and CM corollary.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-BUSKIN",
+                "ARITH-CM-K3-EQUATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked projectivity, rational Hodge isometry scope and the spanning argument. Inspected PDF SHA-256 0b495c4f193da22b887d58553d4edf4949e6689715f7a95aca5321467b5dfe0a."
+        },
+        {
+          "id": "REF-CM-K3-FFZ",
+          "title": "On the motive of O’Grady’s ten-dimensional hyper-Kähler varieties",
+          "citation": "S. Floccari, L. Fu and Z. Zhang, arXiv:1911.06572v4, Corollary 1.17(ii).",
+          "urls": [
+            "https://arxiv.org/pdf/1911.06572v4#page=7"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "S. Floccari, L. Fu and Z. Zhang, arXiv:1911.06572v4, Corollary 1.17(ii).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-MOTIVATED-SQUARE",
+                "ARITH-CM-HK-EQUATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the list of known projective types, Corollaries 1.16–1.17 and the deformation argument in §7. Inspected PDF SHA-256 f32e4936d3e2ca937835bbd4acf523bab30b24987dd9454209da4d70fe1cc10c."
+        },
+        {
+          "id": "REF-CM-K3-SOLDATENKOV",
+          "title": "Deformation principle and André motives of projective hyperkähler manifolds",
+          "citation": "A. Soldatenkov, arXiv:1904.11320v3 §2.1, equation (2.1).",
+          "urls": [
+            "https://arxiv.org/pdf/1904.11320v3#page=5"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "A. Soldatenkov, arXiv:1904.11320v3 §2.1, equation (2.1).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-MOTIVATED-SQUARE",
+                "ARITH-CM-HK-EQUATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the primitive Lefschetz involution, products and pushforward expression. Inspected PDF SHA-256 fc77e1344f126928b5b4088cb0ec0dc2e61d6bb507b7b4690896730112ad43f2."
+        },
+        {
+          "id": "REF-CM-K3-GHS",
+          "title": "Moduli spaces of irreducible symplectic manifolds",
+          "citation": "V. Gritsenko, K. Hulek and G. K. Sankaran, Lemma 1.3.",
+          "urls": [
+            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/051314B2C20743D9718756519529E2FA/S0010437X0900445Xa.pdf/moduli_spaces_of_irreducible_symplectic_manifolds.pdf#page=6"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "V. Gritsenko, K. Hulek and G. K. Sankaran, Lemma 1.3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-POLARIZED-HILBERT",
+                "ARITH-CM-PROJECTIVE-CHAINS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the high complete polarized embedding and smooth Hilbert locus proof. Inspected PDF SHA-256 79ac68c0199360ca6a5ca53a52c90eae5bf1c9463167798919b9ff4d8c3b13b2."
+        },
+        {
+          "id": "REF-CM-K3-PEREGO-RAPAGNETTA",
+          "title": "Deformation of the O’Grady moduli spaces",
+          "citation": "A. Perego and A. Rapagnetta, arXiv:1008.0190v1, Definitions 1.5 and 2.1, Theorem 1.6.",
+          "urls": [
+            "https://arxiv.org/pdf/1008.0190#page=3"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "locator": "A. Perego and A. Rapagnetta, arXiv:1008.0190v1, Definitions 1.5 and 2.1, Theorem 1.6.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-OLS-RESOLUTION",
+                "ARITH-CM-REFERENCE-MEMBERS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the determinant definition, genericity and primitive polarization hypotheses, vector conditions and resolution types. Inspected PDF SHA-256 43b5b90baeed06b193e3934ee94f540e04bf4e91bb0e08314a196e0484d4bf4a."
         }
       ],
       "internal_citations": [
@@ -950775,6 +951691,110 @@
               "path": "arithmetic/UNIFORM_K3_BRAUER.md",
               "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
               "locator": "Integral spin factors and (4)–(5)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-CM-PERIOD-LIST",
+          "title": "Effective CM finiteness via orders and integral periods",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+            "ARITH-CM-K3-COUNT",
+            "ARITH-CM-HK-COUNT",
+            "ARITH-CM-PERIOD-LIST"
+          ],
+          "application": "Count rational CM types from geometric endomorphism rings, then polarized targets and integral extensions. Independently clear the extreme Hodge projector and enumerate integral periods.",
+          "inspection_scope": "Inspected the qualitative theorems, field quantifiers, both geometric clauses of the retained statement and the full and even trace comparisons.",
+          "novelty_limit": "The common ambient period and lattice strategy is established. The comparison concerns explicit bounds across degrees and makes no priority claim.",
+          "remaining_obligation": "Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.",
+          "references": [
+            {
+              "paper_id": "EXT-CM-ORR-SKOROBOGATOV-CM-BOUNDED-DEGREE",
+              "locator": "Theorem B, Lemma 4.3 and Proposition 4.4",
+              "statement": "Qualitative K3 finiteness via a common period and integral extensions."
+            },
+            {
+              "paper_id": "REF-HK-FLTZ",
+              "locator": "Theorem 1.10 and Lemma 9.1",
+              "statement": "CM passes to the uniform lift. Isomorphism finiteness holds at b₂ at least five."
+            },
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "UniformEndRings, S.card and Order",
+              "statement": "One common finite set has bounded size and regular discriminants."
+            },
+            {
+              "paper_id": "REF-NL-GOEL",
+              "locator": "Theorem 1.2 and Question 6.1(3)",
+              "statement": "The proper subvariety bounds use a different degree parameter from bounded fields of definition of the surfaces."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/CM_K3_FINITENESS.md",
+              "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+              "locator": "Proofs and verification scope"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-CM-EQUATIONS",
+          "title": "Exact certificates for realizing CM periods",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-CM-BETTI-WITNESSES",
+            "ARITH-CM-PROJECTIVE-CHAINS",
+            "ARITH-CM-REFERENCE-MEMBERS",
+            "ARITH-CM-K3-EQUATIONS",
+            "ARITH-CM-HK-EQUATIONS"
+          ],
+          "application": "Use algebraic witnesses for a primitive element and finite topological data to recover geometric models. In higher dimension keep the marked component and ample chamber.",
+          "inspection_scope": "Checked the K3 correspondence theorem, the motivated-class expression and four-type hypothesis, polarized path and Torelli inputs and the OLS conditions.",
+          "novelty_limit": "This gives recursive heights of selected equations. No practical evaluation, original-field descent or arbitrary presentation height is asserted.",
+          "remaining_obligation": "Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.",
+          "references": [
+            {
+              "paper_id": "REF-CM-K3-BUSKIN",
+              "locator": "Theorem 1.1",
+              "statement": "Rational Hodge isometries of projective K3 surfaces are algebraic."
+            },
+            {
+              "paper_id": "REF-CM-K3-HKT",
+              "locator": "Assumption 18",
+              "statement": "The forward construction assumes an effective moduli space and evaluation in general degree."
+            },
+            {
+              "paper_id": "REF-CM-K3-FFZ",
+              "locator": "Corollary 1.17(ii)",
+              "statement": "Hodge classes on the square are motivated in the four types."
+            },
+            {
+              "paper_id": "REF-CM-K3-SOLDATENKOV",
+              "locator": "§2.1 (2.1)",
+              "statement": "Motivated classes admit a finite description by algebraic cycles and Lefschetz operations."
+            },
+            {
+              "paper_id": "REF-HK-MARKMAN",
+              "locator": "Theorems 1.3 and 5.16, Corollary 7.3",
+              "statement": "A polarized marked path exists for a common ample vector, and transport with an ample Hodge isometry gives isomorphism."
+            },
+            {
+              "paper_id": "REF-CM-K3-GHS",
+              "locator": "Lemma 1.3",
+              "statement": "High polarized embeddings give smooth Hilbert bases."
+            },
+            {
+              "paper_id": "REF-CM-K3-PEREGO-RAPAGNETTA",
+              "locator": "Theorem 1.6",
+              "statement": "Resolutions for OLS triples have the stated deformation types."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/CM_K3_EQUATIONS.md",
+              "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+              "locator": "Proofs and verification scope"
             }
           ]
         }
@@ -1297262,6 +1298282,146 @@
               "nodes": [
                 "ARITH-K3-ARITHMETIC-JUMP-COUNT",
                 "ARITH-CUBIC-ARITHMETIC-JUMP-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/CM_K3_FINITENESS.md",
+          "sha256": "4a75720f785611cbd1739765378e4bbeb6c9593d27e74a9a6546e889d6a173ec",
+          "role": "proof",
+          "claims": [
+            "ARITH-CM-ABELIAN-ISOGENY-COUNT",
+            "ARITH-CM-K3-COUNT",
+            "ARITH-CM-HK-COUNT",
+            "ARITH-CM-PERIOD-LIST"
+          ],
+          "dependencies": [
+            "EXT-CM-GEOMETRIC-RING-COUNT",
+            "EXT-CM-SPIN-TORUS",
+            "EXT-CM-LATTICE-IDENTIFICATION",
+            "EXT-K3-ABELIAN-REALIZATION",
+            "ARITH-K3-FIXED-LEVEL-LIFT",
+            "ARITH-K3-UNIFORM-DEGREE",
+            "ARITH-K3-PRINCIPAL-CLIFFORD",
+            "ARITH-PPAV-ISOGENY-TARGETS",
+            "ARITH-K3-POLARIZED-FIBRE",
+            "ARITH-HK-UNIFORM-LIFT",
+            "ARITH-HK-TRACE-PROJECTION",
+            "ARITH-HK-AMPLITUDE",
+            "ARITH-HK-INTEGRAL-EXTENSIONS",
+            "EXT-K3-REGULAR-GEOMETRIC-END",
+            "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+            "ARITH-HK-SMALL-CHAMBER",
+            "EXT-HK-WALL-SQUARES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-CM-PERIOD-LIST"
+          ],
+          "explanation": "Counts via the common endomorphism ring list and polarized fibres. Integral periods via the separate projector denominator argument.",
+          "statements": [
+            {
+              "locator": "Theorem (Polynomial CM counts).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (Polynomial CM counts).",
+              "nodes": [
+                "ARITH-CM-K3-COUNT",
+                "ARITH-CM-HK-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (CM isogeny classes).",
+              "kind": "lemma",
+              "line": 57,
+              "title": "Lemma (CM isogeny classes).",
+              "nodes": [
+                "ARITH-CM-ABELIAN-ISOGENY-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (CM order and period bounds).",
+              "kind": "proposition",
+              "line": 190,
+              "title": "Proposition (CM order and period bounds).",
+              "nodes": [
+                "ARITH-CM-PERIOD-LIST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/CM_K3_EQUATIONS.md",
+          "sha256": "778807b7c8352455da0f876f5c7b4c3ec85559a65facaf06f3354824d612aff7",
+          "role": "proof",
+          "claims": [
+            "ARITH-CM-BETTI-WITNESSES",
+            "ARITH-CM-PROJECTIVE-CHAINS",
+            "ARITH-CM-REFERENCE-MEMBERS",
+            "ARITH-CM-K3-EQUATIONS",
+            "ARITH-CM-HK-EQUATIONS"
+          ],
+          "dependencies": [
+            "EXT-CM-BUSKIN",
+            "EXT-CM-K3-POLARIZED-PERIOD",
+            "EXT-CM-BETTI-TRIANGULATION",
+            "EXT-CM-MOTIVATED-SQUARE",
+            "EXT-CM-MARKED-PATHS",
+            "EXT-CM-DISCRIMINANT-LIFTS",
+            "EXT-CM-POLARIZED-HILBERT",
+            "EXT-CM-OLS-RESOLUTION",
+            "EXT-HK-WALL-SQUARES",
+            "ARITH-CM-PERIOD-LIST",
+            "EXT-K3-GLOBAL-TORELLI",
+            "EXT-HK-PARALLEL-TRANSPORT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-CM-EQUATIONS"
+          ],
+          "explanation": "Finite algebraic certificates for the selected periods, polarized chains and effective reference members.",
+          "statements": [
+            {
+              "locator": "Theorem (Geometric covering algorithm).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Geometric covering algorithm).",
+              "nodes": [
+                "ARITH-CM-K3-EQUATIONS",
+                "ARITH-CM-HK-EQUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Algebraic witnesses).",
+              "kind": "lemma",
+              "line": 94,
+              "title": "Lemma (Algebraic witnesses).",
+              "nodes": [
+                "ARITH-CM-BETTI-WITNESSES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Chains with the specified marking).",
+              "kind": "lemma",
+              "line": 241,
+              "title": "Lemma (Chains with the specified marking).",
+              "nodes": [
+                "ARITH-CM-PROJECTIVE-CHAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Reference members).",
+              "kind": "lemma",
+              "line": 325,
+              "title": "Lemma (Reference members).",
+              "nodes": [
+                "ARITH-CM-REFERENCE-MEMBERS"
               ],
               "mapping_kind": "exact-statement"
             }
