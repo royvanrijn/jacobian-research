@@ -40,7 +40,10 @@ layer(f,m,split) = {
     P=matrix(1,#U,i,j,nfhilbert(L,2,U[j],F[1])*nfhilbert(L,2,U[j],O[1])<0);
     R=matrix(1,#U,i,j,nfhilbert(L,-1,U[j],F[1])*nfhilbert(L,-1,U[j],O[1])<0);
     require(rank2(matconcat([H;P;R]))==#U-2,"C must be trivial");
-    s=#U-2-rank2(matconcat([H;P])));
+    s=#U-2-rank2(matconcat([H;P]));
+    if(s==1,
+      R=matrix(1,#U,i,j,nfhilbert(L,5,U[j],F[1])*nfhilbert(L,5,U[j],O[1])<0);
+      require(rank2(matconcat([H;P;R]))==rank2(H),"formal unit on B0")));
   [#U,rank2(H),#U-(n+1)-rank2(H),s]
 };
 
@@ -54,9 +57,37 @@ test(v,N,s,expected) = {
   print(N," | ",s," | ",expected)
 };
 
+\\ Octic layer. Two explicit elements and three conjugates suffice.
+octic() = {
+  my(g=x^8-8*x^6+20*x^4-16*x^2+2,f=x^3+x^2+16*x-1536);
+  my(C=polcompositum(g,f,1));
+  require(#C==1 && poldegree(C[1][1])==24,"octic compositum");
+  my(L=nfinit(C[1][1]),p=C[1][2],r=C[1][3],D=idealprimedec(L,2));
+  require(subst(g,x,p)==0 && subst(f,x,r)==0 && L.sign==[8,8],"octic embeddings");
+  my(O=select(v->idealval(L,r,v)>0,D));
+  require(#D==3 && #O==2 && vecmin(apply(v->v.e,D))==8,"octic places");
+  my(z=[
+    [-240,-1696,6368,7680,-4320,-4144,704,592;
+     -185,68,600,332,-289,-227,37,35;
+     -9,4,56,28,-33,-19,5,3],
+    [1632,-2624,-3616,2624,1712,-864,-224,96;
+     4,496,12,-512,0,174,-2,-20;
+     20,32,-36,-64,16,30,-2,-4]]);
+  my(U=vector(5),q=p,W=[p,1+p,1+p^3,1+p^5,1+p^7],A,H);
+  for(j=1,5,
+    U[j]=sum(i=1,3,r^(i-1)*subst(Polrev(z[min(j,2)][i,]),x,q))/16;
+    A=idealfactor(L,U[j]);
+    require(vecmax(lift(Mod(A[,2],2)))==0,"octic ideal square");
+    if(j>=2,q=q^3-3*q));
+  H=matrix(5,5,i,j,prod(k=1,2,nfhilbert(L,W[i],U[j],O[k]))<0);
+  require(rank2(H)==5,"octic projected minor");
+  print("250599 | octic minor ",H)
+};
+
 {
 test([1,0,0,-2,1],61,-1,[[4,2,0],[6,3,0],[10,5,0]]);
 test([1,0,0,1,8],27143,0,[[5,3,0],[7,3,1],[11,5,1]]);
 test([1,0,0,1,-24],250599,1,[[5,2,1],[7,1,3],[11,1,5]]);
-print("three layer comparisons passed")
+octic();
+print("three layer comparisons and octic minor passed")
 }

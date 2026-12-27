@@ -1,16 +1,22 @@
 # Greenberg's test by height at two
 
-The [ordinary layer theorem](HECKE_RADO_FAMILY.md#an-algebraic-test-for-greenbergs-conjecture)
-asks for \(d_n=1+\dim B_n<2^n\). At the quadratic layer this selects a
-particular kind of **odd** two-Selmer rank. On a different family of
-positive density the cyclic quartic test is exactly the vanishing of a
-subgroup of a two-Selmer group **over the rationals**. Its mean order
-is two. The remaining distribution question is whether its order can
-concentrate at two. A smaller subgroup has mean order \(3/2\), giving
-positive density for the [fine Selmer conclusion](#a-height-count-for-residual-fields)
-unconditionally.
+A [positive lower proportion by height](#classical-vanishing-by-choosing-the-real-condition)
+of rational elliptic curves have good ordinary reduction at two,
+irreducible two-torsion and **classical** cyclotomic \(\mu=0\).
+The proof uses positive discriminant. Imposing zero at the real place
+brings a mean order down from two to \(3/2\). Reciprocity then lets
+us choose between a curve and its twist by \(-7\).
 
-Throughout, \(E/\mathbb Q\) has odd squarefree conductor, good ordinary
+The more restrictive [ordinary layer question](HECKE_RADO_FAMILY.md#six-tests-including-a-failure-of-base-vanishing)
+asks for negative discriminant and odd squarefree conductor.
+In the split family below the rational subgroup \(S\) detecting the
+quartic test has first and second moments two and six. Its bounded
+pair count remains open. A [second dyadic direction](#when-a-second-dyadic-direction-stops-growth)
+rules out permanent growth after strict vanishing, even when the
+quartic test fails, and determines the classical invariants at 250599.
+
+Except in the section choosing the real condition, \(E/\mathbb Q\)
+has odd squarefree conductor, good ordinary
 reduction at two, \(S_3\) image on \(V=E[2]\), and negative minimal
 discriminant \(\Delta\) of odd valuation at each bad prime. Write
 \(F_m=\mathbb Q(\zeta_{2^{m+2}})^+\), \(k_m=F_{m,2}\), and \(V^+\)
@@ -350,9 +356,269 @@ from the one-dimensional projection of \(K'\). In particular if
 there, and the twisted two-Selmer ranks one and two would each have
 limiting frequency \(1/2\). Indeed their mean group order tends to
 three by the same bundle theorem, and the bounded second moment
-removes the exceptional set from this first moment. These moment
-bounds allow that possibility. No nonconcentration estimate is
+removes the exceptional set from this first moment. These first
+moments and upper bounds allow that possibility. No nonconcentration estimate is
 assumed here.
+
+## Classical vanishing by choosing the real condition
+
+**Theorem (Positive density for classical vanishing).**
+A positive lower proportion of all rational elliptic curves by naive
+height have good ordinary reduction at two, \(S_3\) image on two-torsion,
+positive discriminant and
+\[
+ X_E=\operatorname{Sel}_{2^\infty}(E/F_\infty)^\vee
+ \quad\text{finitely generated over }\mathbb Z_2,\qquad
+ \dim_{\mathbb F_2}X_E/2X_E\le2 .
+\]
+In particular \(X_E\) is cyclotomic torsion with **classical**
+\(\mu=0\) and \(\lambda\le2\). The curves can be taken to have only
+\(I_1\) bad fibres away from seven. Every positive odd fundamental twist
+of an output curve also has classical \(\mu=0\).
+
+**The two signs.** Let \(\mathcal F_{\rm real}\) have exactly the finite
+conditions of \(\mathcal F\), now with \(4A^3+27B^2<0\). Its count
+below \(X\) is asymptotic to \(c_{\rm real}X^{5/6}\) with
+\(c_{\rm real}>0\), by the same sieve and the positive area around
+a negative \(A\) and small \(B\) in the scaled box. Modulo three the
+cubic is \(x(x^2+1)\), giving a transposition, and modulo seven it
+is irreducible. Thus the image is still \(S_3\). All finite local
+calculations for (1) apply.
+
+For \(\epsilon=+,-\) write \(D_+=1,\ D_-=-7\). Impose the Kummer
+line of \(E^{(D_\epsilon)}\) at **every** real place in \(A_m,B_m\)
+and use superscript \(\epsilon\) for the resulting spaces. Take \(S^\epsilon\)
+to impose \(I\) at two in \(A_0^\epsilon\). These are subgroups of
+\(\operatorname{Sel}_2(E^{(2D_\epsilon)}/\mathbb Q)\).
+Indeed \(-7\) is a square at two, the real sign is unchanged by two,
+and the only new odd prime possible is seven. There \(V\) is
+unramified with order-three Frobenius, so \(H^1(\mathbb Q_7,V)=0\)
+by local duality and the Euler characteristic. This holds also over
+every completion in the tower, since the residue degrees are powers
+of two.
+
+The two real lines are distinct. Order the roots \(e_1<e_2<e_3\)
+and use the three Kummer signs of \(x-e_i\) with product positive.
+On the bounded component the sign vector is \((+,-,-)\).
+Negative twisting reverses the root order, giving \((-,-,+)\) in
+the original labels. These lines pair nontrivially by local duality.
+But the localizations of \(S^++S^-\) pair trivially at every finite
+place, by the unramified conditions and isotropy of \(I\).
+Global reciprocity therefore permits at most one nonzero real image.
+Writing \(S^0\) for the same finite conditions with **zero** real
+localization gives
+\[
+ S^0=S^+\cap S^-,\qquad S^0=S^+\ \text{or}\ S^0=S^- .
+\]
+
+**The first moment.** On \(E^{(2)}\) use the same local selection as
+for \(S\) in (2), now with the type 1 real condition of
+[Paterson, Definition 5.1 and Remark 5.2](https://arxiv.org/pdf/2401.08836v1#page=21).
+A real linear factor selects the identity. The real mass is \(1/4\)
+because the two-torsion is real, the dyadic mass is \(4/4\), and
+the odd masses are one. Thus Theorem 5.11 gives
+\[
+ \operatorname{Avg}\#S^0=1+2\cdot\tfrac14=\tfrac32 .
+\]
+Consequently on at least half the inputs in lower density some
+\(S^\epsilon=0\). This estimate uses no tail hypothesis.
+
+**From the rational test to the tower.** Fix such a sign.
+The argument using two successive norms applies with these real lines.
+In detail, restriction to any real completion preserves the condition,
+and corestriction sums classes in the same line. All odd and real
+conditions are self-annihilating and totally singular, including the
+negative line by twist compatibility of the theta obstruction. Thus
+the relaxed dyadic image is again a totally singular Lagrangian by
+the localization argument above. In particular (5) still excludes a
+norm formal coordinate for a descended class with \(u=2\).
+
+Since \(s_0^\epsilon=0\), the fixed space in \(B_1^\epsilon\) has
+dimension one and the trace vanishes, so this is the whole group.
+Its generator comes from a rational class \((c,u)\) with
+\(u\in\langle2\rangle\) and \((c,2)_2=-1\), by (5) or exclusion
+from \(S^\epsilon\). It continues to violate the next norm condition
+at every layer. Indeed for \(m\ge1\) put
+\(\pi_m=\zeta_{2^{m+2}}+\zeta_{2^{m+2}}^{-1}\),
+\(\gamma_m=2+\pi_m=\pi_{m+1}^2\). The relation
+\(\pi_m^2=2+\pi_{m-1}\), with \(\pi_0=0\), gives
+\(N_{k_m/k_0}\gamma_m=2\) by successive conjugate products
+\(4-\pi_m^2=2-\pi_{m-1}\) and \(N(2-\pi_j)=2-\pi_{j-1}\)
+for each quadratic step. Hence \((c,\gamma_m)_{k_m}=-1\).
+Inductively \(s_m^\epsilon=0\) and the same fixed-space and trace
+argument gives
+\[
+                 \dim B_m^\epsilon=1\qquad(m\ge1).
+\]
+In particular the signed quartic test passes. No parity assertion
+for the positive-discriminant tower is needed.
+
+For \(E^{(D_\epsilon)}\) itself, classical two-Selmer differs in
+dimension from \(B_m^\epsilon\) by at most one, since only the
+dyadic condition changes and the Kummer projection is unramified.
+The [residual descent proof](HECKE_RADO_FAMILY.md#vanishing-by-residual-descent)
+identifies the union of these Selmer groups with the dual of the
+classical quotient modulo two for the chosen twist. Thus this quotient has dimension at
+most two. Compact Nakayama gives the assertion over \(\mathbb Z_2\),
+and the same residual criterion propagates vanishing to positive
+odd fundamental twists.
+
+**Returning to height.** Choose one successful sign per such input
+and output \(E^{(D_\epsilon)}\). These short pairs are still minimal
+under scaling. At seven the original \(B\) is a unit and the twisted
+one has valuation three, so the output determines the sign and the
+input. Heights increase by at most \(7^6\). The lower limit of the
+output count below \(X\), divided by \(X^{5/6}\), is at least
+\(c_{\rm real}/(2\cdot7^5)\). The negative choice can introduce
+additive reduction at seven. This proof neither fixes the sign in
+advance nor gives the negative-discriminant conclusion of (6).
+
+**A bounded pair count for the two signs.** Each \(\#S^\epsilon\)
+separately has mean two by taking the full real condition. For the
+minus sign use the family \(E^{(-14)}\), with the corresponding
+scaled conditions at two and seven. It is large by the same argument
+and its height multiplier is \(14^6\). Let \(Y\) denote the order
+for a uniformly chosen sign on a uniformly chosen input. Then
+\(\liminf\Pr(Y=1)\ge1/4\) and \(\limsup\mathbb E Y^2\le M<\infty\)
+by the all-curves bound on the two positive-density twist families.
+As in (6), for any fixed \(K>4M\),
+\[
+ \liminf\mathbb E[(Y-1)(Y-2)\mathbf1_{Y\le K}]
+ \ \ge\ 3(1/4-M/K)>0 .
+\]
+Indeed the excess above two on \(Y>K\) costs at most
+\(\mathbb E Y^2/K\), and on \(4\le Y\le K\) the multiplier
+\(Y-1\) is at least three. This truncation concerns the mixture.
+
+## The ordered pairs in the negative-discriminant family
+
+**Proposition (The untruncated pair moment).**
+In the original family \(\mathcal F\), let \(Q(y)=(y-1)(y-2)\).
+Then
+\[
+             \operatorname{Avg}Q(\#S)=2,\qquad
+             \operatorname{Avg}(\#S)^2=6 .
+\]
+This uses the pair sieve in the December preprint below. The classical
+height theorem for positive discriminant is independent of that sieve.
+
+**Which count applies.** If \(\alpha\) is a short cubic root, the
+polynomial discriminant is \(256\Delta\), as shown below in the
+field count. Thus the index is 16. The generator is primitive modulo
+integers, since an integer divisor \(d>1\) modulo constants would
+force \(d^3\mid16\), and at two the roots are not all congruent
+modulo two (the short cubic has a simple root modulo two).
+Its pair height is \(27H/(4\cdot16^2)\).
+Theorems 1 and 3 of [Bhargava–Shankar–Swaminathan,
+Hexagon 2612.08564v1](https://hexagonmath.org/pdf/2612.08564v1#page=3)
+give a second moment of six on the full complex index-16 family.
+That group imposes unramifiedness at two. Our plane \(I\) contains
+ramified classes. We use instead their **split orbit count** in
+[§§8–9, especially Lemmas 8.6 and 9.2–9.6](https://hexagonmath.org/pdf/2612.08564v1#page=50).
+We give the changes to the lower bound (9.5), since the stated
+Lemma 9.6 is for particular class-group conditions.
+
+Work on the scaled family \(E'=E^{(2)}\) from the height average.
+Put \(G=\operatorname{Sel}_2(E'/\mathbb Q)\), so \(S\) cuts out
+\(I\subset K'\) at two. For ordered independent pairs \((\xi,\zeta)\)
+in \(G\) separate the following three mutually exclusive local tests
+at two, with no change anywhere else:
+\[
+ (I,I),\qquad (I,K'\setminus I),\qquad(K'\setminus I,K').
+\]
+We claim their lower average counts are at least \(2,2,4\),
+respectively. In particular the first lower bound alone would
+not give a density.
+
+**Pair sieve and weights.** Here are the details of the specialization.
+Use the notation of §§8–9 of that preprint locally in this proof.
+
+* Replace Lemma 9.1 by the injective linear map
+  \((A',B')\mapsto z=(2^4(-3A'),2^6(-27B'))\) on the scaled
+  short pairs. With \(R^6\) the scaled height cutoff, use the
+  image of the sign-restricted unit height box for \(\Omega\)
+  and of the local conditions for \(\Lambda_p\). Equation (9.2)
+  follows from the same sieve as above, since the real determinant
+  cancels the product of its finite absolute values. Local membership
+  everywhere inverts to integral pairs in the family. For \(p>7\)
+  the linear transformation is a unit and the condition is precisely
+  \(p^2\nmid\Delta(z)\) in the invariant normalization. All rational
+  stabilizers in Lemma 9.2 are trivial by irreducibility at seven.
+* Use the soluble quartic \(g\) with invariants \(z\) and leading
+  coefficient \(a\ne0\), then the symmetric matrix with split first
+  form and resolvent \(g^{\rm mon}\), with the trace section and
+  orientation of Lemma 9.2. That proof gives one local orbit per
+  Kummer class at each stage and an injection of the rational orbits
+  satisfying the local tests into the indicated global classes,
+  the second injection for each fixed \(g\). It uses the Jacobian
+  of the soluble quartic, with the split representative supplied by
+  [the 2021 paper, (18)–(19) and Proposition 3.1](https://arxiv.org/pdf/2110.09063#page=13).
+  Changing orientation adds \(\xi\) to \(\zeta\). All three tests
+  are invariant under this operation. In particular one must keep
+  the full second choice in the third test.
+* At every sufficiently large prime the preliminary constraints
+  and absence of a bad prime in Definition 8.1 imply the required
+  squarefreeness, solubility and multiplicity one by Lemma 9.3.
+  Use \(k_0=1\) in Lemma 8.6. For primes up to the sieve cutoff
+  use the two reciprocal coset weights of Lemma 9.4 on its capped
+  domains. The extra dyadic tests are locally constant there by
+  the orbit sections of that lemma and the root labels in (1).
+  In (9.4) replace \(r_p^2\) by \(r_{1,p}r_{2,p}\), the two
+  selected cardinalities divided separately by \(\#E'[2](\mathbb Q_p)\).
+  Indeed disintegrating first at fixed \(g\) sums one stabilizer
+  reciprocal per selected second class, with constant cardinality
+  on the first selection. The coefficient Jacobian cancels
+  \(|a|_p^{-6}\). Disintegrating in \(g\) gives the other factor.
+  A complement of a subgroup works equally well in this calculation.
+  At infinity only the zero class occurs and each ratio is \(1/2\).
+* With the compact real kernels (9.6) and fixed caps, the weighted
+  sum after deleting dependent pairs is bounded above by the desired
+  count. Lemma 9.5 deletes \(o(R^5)\) using reductions at auxiliary
+  large primes without imposing the small-prime selections. For each
+  rational orbit the integral cosets contribute at most the product
+  of the local multiplicities, canceled by the weights, and the
+  disjoint fundamental-domain translates contribute at most one.
+  Apply this first to the second orbit for fixed \(g\). The number
+  of eligible second classes for a given first class depends only
+  on that class, even if its representative changes. Applying the
+  bound again to the first orbit therefore counts at most the
+  actual ordered pairs, as in Lemma 9.6.
+* Apply Lemma 8.6 for fixed cutoffs, then exhaust the valuation
+  caps, the second and first denominator bounds in that order,
+  and let the prime cutoff grow. The omitted product tends to
+  one since \(c_p=1+O(p^{-2})\). Exhaust the real domains as in
+  Lemma 9.6, removing \(a=0\) of measure zero. After division by
+  (9.2) the invariant volumes cancel, the rational Jacobian constants
+  cancel by the product formula, and (9.3) contributes \(2\cdot4\).
+  These are successive lower bounds, requiring no uniform exchange
+  of the height limit with the cutoffs. The result is
+  \(8(1/2)^2r_{1,2}r_{2,2}\), since all odd ratios are one.
+  The three dyadic products are \(1,1,2\), as claimed.
+
+**Matching upper bound.** The three counts sum to \(Q(\#G)\).
+The [2021 second moment bound, Theorem 1.1 and the family
+statement immediately following it](https://arxiv.org/pdf/2110.09063#page=2)
+gives upper average at most 15 for \((\#G)^2\). The proof in
+§7 treats the signs separately. One can first keep only finitely
+many prime conditions on the scaled family, always keeping the
+short minimality convention. Nonnegativity bounds the restricted
+sum by this larger sum, and the ratio of counts tends to one as
+the prime cutoff grows by the height sieve. Since the mean of
+\(\#G\) is three, the upper average for \(Q(\#G)\) is eight.
+All three lower bounds must therefore be equalities. The first
+count is \(Q(\#S)\), giving both assertions by \(y^2=Q(y)+3y-2\)
+and the first moment.
+
+For clarity, these two moments alone allow vanishing frequency
+tending to zero. On orders \(1,2,L\) for powers \(L\ge4\) of two
+put masses \(2/(L-1)\), the remaining mass, and
+\(2/((L-1)(L-2))\), respectively. The mean is two and the pair
+mean is two for every \(L\), yet the entire pair count escapes as
+\(L\to\infty\). By (6), the missing estimate in this family is
+equivalently a positive lower average of \(Q(\#S)\mathbf1_{\#S\le K}\)
+for some fixed \(K\). Indeed the excess beyond \(K\) costs at most
+\((6+o(1))/K\), and on the bounded range the multiplier \(\#S-1\)
+is bounded.
 
 ## A height count for residual fields
 
@@ -417,9 +683,9 @@ the curve measure by a uniform measure on all cubic fields.
 **Proposition (Strict vanishing with opposite quartic outcomes).**
 For all three rows \(U_m=0\) at every layer. The two split rows
 satisfy (1) and have \(C=0\), with opposite results in (4).
-The last row shows that even simultaneous strict vanishing does
-not force the classical quartic bound. Its eventual invariants
-are not determined here.
+Even simultaneous strict vanishing does not force the quartic bound.
+The classical invariants of the last row are determined
+[below](#when-a-second-dyadic-direction-stops-growth).
 
 | Conductor | Model | \(s\) | \(\dim B_0\) | \(\dim B_1\) | \(\dim B_2\) |
 |---:|:---|---:|---:|---:|---:|
@@ -434,14 +700,18 @@ with PARI/GP 2.15.4 from the repository root.
 gp -fq -s 512M research/arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp </dev/null
 ~~~
 
-Require empty stderr, all three rows and the final line
-“three layer comparisons passed”. A wrong projected rank at 27143
-and a repeated squareclass were rejected in internal negative controls.
+Require empty stderr, all three rows, the octic minor below and the
+final line “three layer comparisons and octic minor passed”.
+The matrices for the octic layer are fixed inputs. The checker uses
+only field arithmetic there. Changing the first entry from −240 to
+−239, repeating the second element in place of its conjugates, and
+replacing the extra Hilbert argument 5 by one at −1 were each rejected in
+separate internal controls.
 
 **Proof.** The checker verifies the conductors, discriminants, ordinarity
 and irreducibility. Put \(n=2^m\) and let \(D\) be the dyadic primes
 of \(LF_m\). In the cubic it certifies the class group and odd order
-after inverting two. At every tested level it exhibits \(2n+\#D\)
+after inverting two. At levels zero through two it exhibits \(2n+\#D\)
 independent squareclasses with even valuations outside two. It checks
 the valuations by ideal factorization and independence by the rank of
 local nonsquare tests at odd primes through 2000, stopping on full rank.
@@ -473,6 +743,139 @@ the witness count, the rank of \(H\), and their difference less
 descent but does not use (3) or (4) to infer the two split dimensions.
 These are checks of specific models, with no frequency inference.
 
+## When a second dyadic direction stops growth
+
+Return to negative discriminant and (1). Write \(R=\mathbb F_2[[t]]\)
+with \(1+t\) a generator of the cyclotomic group, \(W=\bigcup_m B_m\)
+under restriction and \(L_m\) for the image of the **étale projection**
+of \(A_m\) at two. Put \(h_m=\dim L_m\). The module
+\(N=N_\varnothing\) is the degree-two residual mapping fibre in
+[the ordinary theorem](HECKE_RADO_FAMILY.md#an-algebraic-test-for-greenbergs-conjecture).
+Write \(X\) here for the classical dual of the base curve. Its reduction
+modulo two need not have the same elementary divisors as \(N\).
+
+**Theorem (A local witness for stabilization after strict vanishing).**
+Assume every \(U_m=0\), equivalently \(C=0\). Then \(s\le1\).
+The case \(s=0\) is (4). For \(s=1\) there is one parameter
+\(2\le e\le\infty\), with \(R/(t^\infty)\) denoting \(R\), such that
+\[
+ W^\vee\simeq R/(t)\oplus R/(t^e),\qquad
+ \dim B_m=1+\min(2^m,e),\qquad h_m=1+2^m-\min(2^m,e)
+ \quad(m\ge1).
+\]
+In particular a free summand persists exactly when **every** \(L_m\)
+for \(m\ge1\) is the same restricted rational line. To rule it out
+it suffices to find one odd-unramified class whose projection at any
+such layer lies outside that line. A projection moved by a cyclotomic
+automorphism suffices. For example a single Hilbert symbol
+\((u,a/\sigma a)_{k_m}=-1\), with \(u\) the projection,
+\(a\in k_m^\times\) and \(\sigma\in\operatorname{Gal}(k_m/\mathbb Q_2)\),
+certifies this by invariance of the pairing. For \(h_m\ge2\) one has
+\[
+ e=2^m+1-h_m,\qquad \mu=0,\qquad \lambda=e+2 .
+\]
+This test can succeed even on the boundary where \(d_m\ge2^m\).
+It is a condition on localization of a global class. No local
+isomorphism type by itself is asserted to suffice.
+
+**Proof.** The condition \(C=0\) embeds \(S\) into the quotient of
+\(I\) by the line with \(c\in\langle2\rangle\), giving the bound
+on \(s\). Take \(s=1\). The argument for (3) gives
+\(\dim B_1=3\) and a class from \(A_0\) with \(u\in\langle2\rangle\)
+and \((c,2)_2=-1\). As in the real-sign proof, it restricts to
+\(B_m\) with \((c,\gamma_m)_{k_m}=-1\) for every \(m\ge1\).
+Thus \(s_m=\dim B_m-1\).
+
+By inflation–restriction \(W[t^{2^m}]\) is precisely the restriction
+of the classes of \(A_m\) with \(u\in\langle\gamma_m\rangle\).
+Indeed the unique local quadratic subextension above \(k_m\) kills
+exactly that line, and the condition is already sufficient at the
+next step. Its dimension is \(1+s_m\) by the fixed-space calculation.
+Hence \(W[t]\) has dimension two, and \(W[t^{2^m}]=B_m\) for every
+\(m\ge1\). In particular \(\dim W[t^2]=3\). Compact Nakayama gives
+finite generation of \(W^\vee\) over \(R\), and these two dimensions
+force two cyclic summands, exactly one of length one. This proves
+the formula for \(B_m\). Since \(U_m=0\), the Lagrangian dimension
+is \(\dim A_m=2^m+2\), giving \(h_m\).
+
+The image of \(L_0\) in \(k_m^\times/k_m^{\times2}\) has dimension
+one for \(m\ge1\). The inverse image of \(\langle2\rangle\) in
+\(A_0\) has dimension \(1+s=2\), and \(\dim A_0=3\). Thus the
+indicated line always occurs. For finite \(e\) the formula for
+\(d_m\) stabilizes at \(2+e\) and the ordinary theorem applies.
+For infinite \(e\), \(d_m=2+2^m\) forever, forcing a free summand
+of \(N\) by specialization. No argument here excludes that case
+from strict vanishing alone.
+
+**Corollary (Elementary divisors at 250599).**
+For the indicated model, the three residual modules have the following
+cyclic lengths over \(R\):
+\[
+\begin{array}{c|c}
+  W^\vee & 1,4\\
+  N & 2,4\\
+  X/2X & 1,1,4
+\end{array}
+\qquad
+ \dim B_m=5\ (m\ge2),\quad \mu=0,\quad\lambda=6 .
+\]
+In particular all odd fundamental twists have classical \(\mu=0\).
+
+**The octic certificate.** Put \(p=\pi_3\) and take \(r\) a root of
+\(x^3+x^2+16x-1536\). In the checker the two coefficient matrices
+give elements
+\[
+ z=\tfrac1{16}\sum_{i=0}^2\sum_{j=0}^7 z_{i+1,j+1}r^ip^j
+ \quad\text{of }\mathbb Q(r,p).
+\]
+Use the first and the first four conjugates (including the identity)
+of the second under \(p\mapsto p^3-3p\). All five principal ideals
+are squares by exact factorization. The same norm projection as
+above gives the following minor, with rows testing against
+\(p,1+p,1+p^3,1+p^5,1+p^7\):
+\[
+ \begin{pmatrix}
+ 1&0&0&0&0\\
+ 1&1&0&1&1\\
+ 0&0&0&1&1\\
+ 1&0&1&0&1\\
+ 0&1&1&1&1
+ \end{pmatrix}.
+\]
+It is invertible over \(\mathbb F_2\), so \(h_3\ge5\).
+Since \(B_2\) already has dimension five and \(\dim A_3=10\),
+equality holds. This proves \(e=4\) without computing a basis
+of the octic-layer global group or certifying a degree-24 class number.
+
+**Distinguishing the modules.** The dimensions of \(N/t^{2^m}N\)
+at \(m=0,1,2,3\) are \(2,4,6,6\). These numbers alone would allow
+lengths \(3,3\). By [exact specialization](HECKE_431_ORDINARY.md#a-group-with-exact-specialization)
+and [the vanishing before (11)](HECKE_431_ORDINARY.md#the-algebraic-degree),
+\(H^1(C_\infty(V))=0\) by boundedness, so multiplication by \(t^4\)
+identifies \(H^1(C_2(V))\) with \(N[t^4]\) by the connecting map.
+This is equivariant (inverting a generator does not affect lengths).
+The fibre sequence surjects from this degree-one group onto \(B_2\).
+Since \(B_2=W\) has a block of length four, the two lengths of \(N\)
+must be two and four.
+
+Finally let \(Y=(X/2X)^\vee\), the union of the classical two-Selmer
+groups under restriction. It has dimension six by the ordinary theorem.
+It contains \(W\), since a formal squareclass has even valuation
+after one ramified quadratic step. The formal Kummer intersection is
+the annihilator of the unramified character by self-duality, exactly
+the squareclasses of even valuation. In fact \(Y[t]\) is all of \(A_0\)
+under restriction. Descent gives containment in \(A_0\). Conversely
+the additional row in the cubic checker pairs \(c\) with \(5\)
+and does not raise rank on imposing \(B_0\). Thus its nonzero
+class has \(c=-1\) modulo squares, by \(S=B_0\) and \(C=0\).
+The Lagrangian relation gives \(L_0=(-1)^\perp=\langle2,5\rangle\).
+Every class of \(A_0\) therefore becomes Kummer over \(F_1\).
+Locally subtract a \(\mathbb Q_2\)-Kummer class with the same \(5\)-component
+of the projection. The \(2\)-component dies and the remaining formal
+coordinate is a unit upstairs. This proves \(\dim Y[t]=3\).
+Three blocks of total length six containing a block of length at
+least four force \(1,1,4\), as asserted.
+
 ## Scope of the comparison
 
 [Paterson, Theorems 1.2 and 2.4](https://arxiv.org/pdf/2401.08828)
@@ -487,8 +890,8 @@ families of monogenized pairs of fixed index. Here (7) also imposes
 splitting and ranges over the tower. The model at 250599 satisfies
 (7) with nonzero \(S\).
 
-The [height question for the classical group](HECKE_RADO_FAMILY.md#six-tests-including-a-failure-of-base-vanishing)
-remains open here. On (1) the missing statistic can be sought
-entirely over \(\mathbb Q\) via (6). The quadratic-layer route instead
+The [negative-discriminant height question](HECKE_RADO_FAMILY.md#six-tests-including-a-failure-of-base-vanishing)
+remains open here. On (1) the missing bounded pair statistic can be
+sought entirely over \(\mathbb Q\) via (6). The quadratic-layer route instead
 needs rank one with nonzero étale projection on the specified
 nonsplit residue classes.

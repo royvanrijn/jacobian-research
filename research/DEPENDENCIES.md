@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22188 claim/source nodes, 17937 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 759; proved: 21175.
+The graph contains 22193 claim/source nodes, 17941 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 759; proved: 21180.
 
 The complete endpoint inventory contains 958 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12406,11 +12406,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-GREENBERG-FIRST-LAYER](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-QUARTIC-DESCENT](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GREENBERG-QUARTIC-PAIRS](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-FINE-HEIGHT](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-GREENBERG-CUBIC-TOWER](../unpublished/greenberg-complex-cubics/main.tex) | proved | partial | none in declared routes |
 | [ARITH-GREENBERG-CUBIC-MEAN](../unpublished/greenberg-complex-cubics/main.tex) | proved | partial | none in declared routes |
 | [ARITH-GREENBERG-CUBIC-DENSITY](../unpublished/greenberg-complex-cubics/main.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GREENBERG-DYADIC-IMAGE](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GREENBERG-250599](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-TWO-SIX](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-ORDINARY](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-LAYERS](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
@@ -13346,7 +13350,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7438 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7443 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

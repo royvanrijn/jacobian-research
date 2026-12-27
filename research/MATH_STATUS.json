@@ -162901,7 +162901,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
               "locator": "Theorem (Odd parity at the first layer)."
             }
           ]
@@ -162925,7 +162925,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
               "locator": "Theorem (The quartic test over the rationals)."
             }
           ]
@@ -162949,8 +162949,56 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
               "locator": "Theorem (A quartic average and an exact density reduction)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+          "title": "Positive density by height of classical cyclotomic μ-vanishing at two",
+          "state": "proved",
+          "scope": "A positive lower proportion of all rational elliptic curves by naive height have positive discriminant, good ordinary reduction at two, S3 image, only I1 bad fibres away from seven and classical dual finitely generated over Z2 with dim X/2X at most two. Thus μ=0 and λ≤2. Positive odd fundamental twists also have μ=0. The input curve or its twist by −7 works on at least half the indicated real family in lower density.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The type 1 real condition has mean group order 3/2. Reciprocity chooses the sign, then successive norm obstructions keep the signed B_m one-dimensional from m=1. The negative-discriminant squarefree-conductor question stays open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+              "locator": "Theorem (Positive density for classical vanishing)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS",
+          "title": "Ordered independent pairs in the rational quartic kernel",
+          "state": "proved",
+          "scope": "For the negative-discriminant split height family the ordered independent pair count in S has mean two and the group order has second moment six. The three dyadic pair selections inside the full two-Selmer group of the twist by two have respective means 2, 2 and 4.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the split pair sieve from Hexagon 2612.08564v1 with the local partition proved in the note and the matching classical upper bound. This supplies no uniform integrability of the pair count.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+              "locator": "Proposition (The untruncated pair moment)."
             }
           ]
         },
@@ -162968,12 +163016,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Uses the smaller subgroup C and the exact strict localization sequence. The field count uses an embedding determinant on the large-discriminant portion. The classical height problem is separate.",
+          "verification_note": "Uses the smaller subgroup C and the exact strict localization sequence. This negative-discriminant estimate concerns the fine group.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
               "locator": "Theorem (Positive density for strict localization)."
             }
           ]
@@ -163082,7 +163130,7 @@
           "scope": "At conductors 61, 27143 and 250599 the indicated models have U_m=0 for every m. Dimensions of (B_0,B_1,B_2) are (0,0,0), (0,1,1), (1,3,5). On the two split rows C=0 in both cases and dim S is zero and one respectively.",
           "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp",
-          "artifact_hash": "sha256:be7432bbee5e23c72fb802140ac5ebf15e364748eb5ec5f7ee54223cf2537bcb",
+          "artifact_hash": "sha256:2a937d00ba6279f6e2b38d3cb52067db81f93e5541e7d9d4f2db8b9dd402d292",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp"
           ],
@@ -163091,13 +163139,63 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal PARI/GP 2.15.4 replay. Wrong image rank and duplicate witness rejected. Exhaustion upstairs follows from strict localization, with no degree-twelve class-group certification required. No claim about eventual classical invariants at 250599.",
+          "verification_note": "Internal PARI/GP 2.15.4 replay. Exhaustion through the quartic layer follows from strict localization. The octic argument is given separately.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-              "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
               "locator": "Proposition (Strict vanishing with opposite quartic outcomes)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-DYADIC-IMAGE",
+          "title": "A second dyadic direction forces classical stabilization",
+          "state": "proved",
+          "scope": "Under (1), negative discriminant and the ordinary layer hypotheses, if C=0 and dim S=1 then the dual of the union of B_m has cyclic lengths 1 and e with 2≤e≤∞. For m≥1 the étale image rank is 1+2^m−min(e,2^m). A single projection outside the restricted rational line forces e finite, μ=0 and λ=e+2.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The next norm obstruction identifies the fixed subspaces of the union. Strict vanishing on its own does not exclude the rank-one growth alternative in this proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+              "locator": "Theorem (A local witness for stabilization after strict vanishing)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-250599",
+          "title": "Residual elementary divisors and classical λ at conductor 250599",
+          "state": "proved",
+          "scope": "For [1,0,0,1,−24] the octic image rank is five. The dual of the union of B_m, the residual degree-two fibre N and the classical X/2X have cyclic lengths (1,4), (2,4) and (1,1,4) over F2[[t]]. The B_m have dimension five for m≥2. Classical μ=0 and λ=6, with μ=0 for all odd fundamental twists.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp",
+          "artifact_hash": "sha256:2a937d00ba6279f6e2b38d3cb52067db81f93e5541e7d9d4f2db8b9dd402d292",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 replay of the fixed octic witnesses and cubic unit row. A changed coefficient, repeated conjugate and wrong Hilbert argument were rejected separately. The block lengths use equivariant control as well as truncated dimensions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+              "locator": "Corollary (Elementary divisors at 250599)."
             }
           ]
         },
@@ -512754,7 +512852,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-            "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+            "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
             "locator": "Local masses, bundle conditions and the two selected dyadic subgroups"
           }
         ],
@@ -512763,7 +512861,7 @@
       {
         "id": "EXT-HECKE-GREENBERG-SELMER-MOMENT",
         "title": "Bounded second moment for classical two-Selmer size",
-        "scope": "Bhargava, Shankar and Swaminathan, arXiv:2110.09063v1 Theorem 1.1. The limsup of the second moment of the order of the classical two-Selmer group over all curves by short height is at most 15.",
+        "scope": "Bhargava, Shankar and Swaminathan, arXiv:2110.09063v1 Theorem 1.1 and the family statement following it, §7. Upper second moment 15 for classical two-Selmer order by short height, including either discriminant sign with fixed congruences.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -512772,16 +512870,34 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-            "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
-            "locator": "The remaining distribution problem, Cauchy–Schwarz on the scaled family"
+            "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+            "locator": "The remaining distribution problem and Matching upper bound, applying the bound first with finitely many local specifications"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-GREENBERG-PAIR-SIEVE",
+        "title": "Sieve for pairs of a soluble quartic and a split quaternary form",
+        "scope": "Bhargava, Shankar and Swaminathan, Hexagon 2612.08564v1, Lemma 8.6 for k_0=1 in compact ranges (8.1), with the caps and preliminary conditions there. The split orbit parametrization, weights and negligible dependent pairs of §§9.2–9.5 supply the ingredients of the lower bound. The dyadic partition is proved in the application.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+            "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+            "locator": "Pair sieve and weights, Lemmas 8.6, 9.2–9.5, (9.3)–(9.6) and the proof of Lemma 9.6"
           }
         ],
         "evidence_type": "external_theorem"
       },
       {
         "id": "CERT-HECKE-GREENBERG-HEIGHT",
-        "title": "Independent squareclass witnesses at three real cyclotomic levels",
-        "scope": "For the models at 61, 27143 and 250599 the cubic class number after inverting two is odd. At levels 0 through 2 the checker certifies independent odd-unramified squareclasses and formal image ranks (2,3,5), (3,3,5), (2,1,1) respectively. Adding both dyadic rows in the split cubics gives rank three.",
+        "title": "Squareclass witnesses through the quartic layer and a rank-five octic minor",
+        "scope": "For the models at 61, 27143 and 250599 the cubic class number after inverting two is odd. At levels 0 through 2 the checker certifies independent odd-unramified squareclasses and formal image ranks (2,3,5), (3,3,5), (2,1,1) respectively. Adding both dyadic rows in the split cubics gives rank three. At 250599 the formal unit test preserves rank two at the base. Five explicit elements in the degree-24 field have square ideals and give an invertible binary Hilbert minor of size five.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -512790,8 +512906,8 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_greenberg_height.gp",
-            "sha256": "be7432bbee5e23c72fb802140ac5ebf15e364748eb5ec5f7ee54223cf2537bcb",
-            "locator": "test, layer and checkclasses with all three inputs. Positive-layer bnf data are only witness generators."
+            "sha256": "2a937d00ba6279f6e2b38d3cb52067db81f93e5541e7d9d4f2db8b9dd402d292",
+            "locator": "test, layer, checkclasses and octic, including the two coefficient matrices. Only the cubic class group needs certification."
           }
         ],
         "evidence_type": "exact_certificate"
@@ -512906,11 +513022,11 @@
           },
           {
             "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-            "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
-            "locator": "What the height average decides, (6) and Scope of the comparison"
+            "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+            "locator": "What the height average decides, (6), the ordered pairs in the negative-discriminant family and Scope of the comparison"
           }
         ],
-        "next_action": "On the positive-density split family of (1)–(2), show that the étale kernel S on the twist by 2 has dimension at least two with positive lower frequency. This is equivalent to positive lower frequency of d_2<4 there by (4) and (6). Alternatively count rational rank-one two-Selmer groups with nonzero étale projection for Δ=3 or 5 mod 8. Fine μ alone does not settle the classical question."
+        "next_action": "For negative discriminant in the split family, bound the ordered independent pair count in S from below at some fixed size cutoff. Its untruncated mean is two. Alternatively force a second dyadic direction at a fixed layer on enough curves with C=0 and dim S=1. The real-sign selection proving positive density of classical vanishing uses positive discriminant and permits an additive prime."
       },
       {
         "id": "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
@@ -797897,7 +798013,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "locator": "Theorem (Odd parity at the first layer)."
         }
       },
@@ -797916,7 +798032,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "locator": "Theorem (The quartic test over the rationals)."
         }
       },
@@ -797933,8 +798049,44 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "locator": "Theorem (A quartic average and an exact density reduction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-GREENBERG-PATERSON-BUNDLE",
+          "EXT-HECKE-RADO-LARGE-FAMILY-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+          "locator": "Theorem (Positive density for classical vanishing)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-QUARTIC-PAIRS",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+          "EXT-HECKE-GREENBERG-SELMER-MOMENT",
+          "EXT-HECKE-GREENBERG-PAIR-SIEVE",
+          "EXT-HECKE-RADO-LARGE-FAMILY-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+          "locator": "Proposition (The untruncated pair moment)."
         }
       },
       {
@@ -797950,7 +798102,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "locator": "Theorem (Positive density for strict localization)."
         }
       },
@@ -797967,8 +798119,44 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "locator": "Proposition (Strict vanishing with opposite quartic outcomes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-DYADIC-IMAGE",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO",
+          "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+          "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+          "EXT-HECKE-431-TOWER-DUALITY"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-DYADIC-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+          "locator": "Theorem (A local witness for stabilization after strict vanishing)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-250599",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO",
+          "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES",
+          "ARITH-HECKE-GREENBERG-DYADIC-IMAGE",
+          "CERT-HECKE-GREENBERG-HEIGHT"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-250599",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
+          "locator": "Corollary (Elementary divisors at 250599)."
         }
       },
       {
@@ -916415,6 +916603,15 @@
                 "ARITH-HECKE-GREENBERG-FIRST-LAYER",
                 "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Theorem 3.9 localization argument and Lemmas 5.2 and 5.4 for either real line",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+                "ARITH-HECKE-GREENBERG-DYADIC-IMAGE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -927223,13 +927420,15 @@
           "title": "The second moment of the size of the 2-Selmer group of elliptic curves",
           "citation": "Manjul Bhargava, Arul Shankar and Ashvin A. Swaminathan, arXiv:2110.09063v1.",
           "urls": [
-            "https://arxiv.org/pdf/2110.09063"
+            "https://arxiv.org/pdf/2110.09063",
+            "https://arxiv.org/pdf/2110.09063#page=2",
+            "https://arxiv.org/pdf/2110.09063#page=13"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected Theorem 1.1 and the final bound in its proof. Only the all-curves limsup bound is needed, with the height rescaling handled in the note.",
+          "verification_basis": "Inspected Theorem 1.1 and the family qualification, the sign-separated calculation in §7 and its final upper bound, and the split local representative in Proposition 3.1.",
           "uses": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
@@ -927239,6 +927438,16 @@
                 "EXT-HECKE-GREENBERG-SELMER-MOMENT",
                 "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Theorem 1.1 and following family statement, §7.4, (18)–(19) and Proposition 3.1 for the split representatives",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GREENBERG-SELMER-MOMENT",
+                "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+                "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS"
+              ]
             }
           ]
         },
@@ -927247,13 +927456,15 @@
           "title": "The second moment of 2-torsion in class groups of n-monogenized cubic fields",
           "citation": "Manjul Bhargava, Arul Shankar and Ashvin A. Swaminathan, Hexagon 2612.08564v1.",
           "urls": [
-            "https://hexagonmath.org/pdf/2612.08564v1"
+            "https://hexagonmath.org/pdf/2612.08564v1",
+            "https://hexagonmath.org/pdf/2612.08564v1#page=3",
+            "https://hexagonmath.org/pdf/2612.08564v1#page=50"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected Theorems 1, 3 and 12.1 for the ordering, local restrictions and object averaged. No application to tower class groups is inferred.",
+          "verification_basis": "Inspected the index convention and Theorems 1, 3 and 12.1, the capped pair sieve (8.4) and the split lower bound including local orbit multiplicities, orientation and removal of dependent pairs. The application changes the local selections, without identifying S with class-group characters.",
           "uses": [
             {
               "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
@@ -927261,6 +927472,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Lemma 8.6 and §§9.2–9.5, including the proof of (9.5), restricted at two in Pair sieve and weights",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GREENBERG-PAIR-SIEVE",
+                "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS"
               ]
             }
           ]
@@ -927277,7 +927497,8 @@
             "https://arxiv.org/pdf/2401.08836v1",
             "https://arxiv.org/pdf/2401.08836v1#page=18",
             "https://arxiv.org/pdf/2401.08836v1#page=27",
-            "https://arxiv.org/pdf/2401.08836v1#page=24"
+            "https://arxiv.org/pdf/2401.08836v1#page=24",
+            "https://arxiv.org/pdf/2401.08836v1#page=21"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -927301,6 +927522,14 @@
               "nodes": [
                 "EXT-HECKE-GREENBERG-PATERSON-BUNDLE",
                 "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Definition 5.1(I), Remark 5.2 and Theorem 5.11 for the strict real condition",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT"
               ]
             }
           ]
@@ -927339,6 +927568,15 @@
               "nodes": [
                 "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
                 "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Proposition 3.16 and Theorem 3.17 for the two real regions and scaled families",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+                "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS"
               ]
             }
           ]
@@ -963876,14 +964114,18 @@
         },
         {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
-          "sha256": "74b4ddf442345fcaff5e014e7fb57648187ff6007aa6b9bb2492e339948b0a95",
+          "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-GREENBERG-FIRST-LAYER",
             "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
             "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+            "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
+            "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS",
             "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
-            "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES"
+            "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES",
+            "ARITH-HECKE-GREENBERG-DYADIC-IMAGE",
+            "ARITH-HECKE-GREENBERG-250599"
           ],
           "dependencies": [
             "ARITH-HECKE-GREENBERG-TWO",
@@ -963899,17 +964141,21 @@
             "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
             "EXT-HECKE-BT-RESIDUAL",
             "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
-            "CERT-HECKE-GREENBERG-HEIGHT"
+            "CERT-HECKE-GREENBERG-HEIGHT",
+            "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+            "EXT-HECKE-GREENBERG-PAIR-SIEVE",
+            "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES",
+            "ARITH-HECKE-GREENBERG-DYADIC-IMAGE"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
           ],
-          "explanation": "Quadratic and cyclic quartic descent, the two rational Selmer averages, strict localization and the remaining classical density question.",
+          "explanation": "Classical height theorem from two real conditions, separate negative-discriminant quartic moments and fine vanishing, a localization criterion and exact residual block computations.",
           "statements": [
             {
               "locator": "Theorem (Odd parity at the first layer).",
               "kind": "theorem",
-              "line": 30,
+              "line": 36,
               "title": "Theorem (Odd parity at the first layer).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-FIRST-LAYER"
@@ -963919,7 +964165,7 @@
             {
               "locator": "Theorem (The quartic test over the rationals).",
               "kind": "theorem",
-              "line": 161,
+              "line": 167,
               "title": "Theorem (The quartic test over the rationals).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT"
@@ -963929,7 +964175,7 @@
             {
               "locator": "Theorem (A quartic average and an exact density reduction).",
               "kind": "theorem",
-              "line": 268,
+              "line": 274,
               "title": "Theorem (A quartic average and an exact density reduction).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
@@ -963937,9 +964183,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Positive density for classical vanishing).",
+              "kind": "theorem",
+              "line": 364,
+              "title": "Theorem (Positive density for classical vanishing).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The untruncated pair moment).",
+              "kind": "proposition",
+              "line": 494,
+              "title": "Proposition (The untruncated pair moment).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Positive density for strict localization).",
               "kind": "theorem",
-              "line": 358,
+              "line": 624,
               "title": "Theorem (Positive density for strict localization).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
@@ -963949,10 +964215,30 @@
             {
               "locator": "Proposition (Strict vanishing with opposite quartic outcomes).",
               "kind": "proposition",
-              "line": 416,
+              "line": 682,
               "title": "Proposition (Strict vanishing with opposite quartic outcomes).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A local witness for stabilization after strict vanishing).",
+              "kind": "theorem",
+              "line": 756,
+              "title": "Theorem (A local witness for stabilization after strict vanishing).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-DYADIC-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Elementary divisors at 250599).",
+              "kind": "corollary",
+              "line": 809,
+              "title": "Corollary (Elementary divisors at 250599).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-250599"
               ],
               "mapping_kind": "exact-statement"
             }

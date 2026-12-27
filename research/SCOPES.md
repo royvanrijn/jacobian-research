@@ -112547,6 +112547,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Paterson is applied on the rational twist family. The all-curves second moment controls the exceptional set in a first moment. Nonconcentration at order two remains open.
 
+### ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT
+
+[Positive density by height of classical cyclotomic μ-vanishing at two](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** A positive lower proportion of all rational elliptic curves by naive height have positive discriminant, good ordinary reduction at two, S3 image, only I1 bad fibres away from seven and classical dual finitely generated over Z2 with dim X/2X at most two. Thus μ=0 and λ≤2. Positive odd fundamental twists also have μ=0. The input curve or its twist by −7 works on at least half the indicated real family in lower density.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The type 1 real condition has mean group order 3/2. Reciprocity chooses the sign, then successive norm obstructions keep the signed B_m one-dimensional from m=1. The negative-discriminant squarefree-conductor question stays open.
+
+### ARITH-HECKE-GREENBERG-QUARTIC-PAIRS
+
+[Ordered independent pairs in the rational quartic kernel](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** For the negative-discriminant split height family the ordered independent pair count in S has mean two and the group order has second moment six. The three dyadic pair selections inside the full two-Selmer group of the twist by two have respective means 2, 2 and 4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the split pair sieve from Hexagon 2612.08564v1 with the local partition proved in the note and the matching classical upper bound. This supplies no uniform integrability of the pair count.
+
 ### ARITH-HECKE-GREENBERG-FINE-HEIGHT
 
 [Positive density of fine Selmer μ-vanishing and strict localization in every layer](arithmetic/HECKE_GREENBERG_HEIGHT.md)
@@ -112559,7 +112587,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the smaller subgroup C and the exact strict localization sequence. The field count uses an embedding determinant on the large-discriminant portion. The classical height problem is separate.
+**Verification limits:** Uses the smaller subgroup C and the exact strict localization sequence. This negative-discriminant estimate concerns the fine group.
 
 ### ARITH-GREENBERG-CUBIC-TOWER
 
@@ -112615,7 +112643,35 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal PARI/GP 2.15.4 replay. Wrong image rank and duplicate witness rejected. Exhaustion upstairs follows from strict localization, with no degree-twelve class-group certification required. No claim about eventual classical invariants at 250599.
+**Verification limits:** Internal PARI/GP 2.15.4 replay. Exhaustion through the quartic layer follows from strict localization. The octic argument is given separately.
+
+### ARITH-HECKE-GREENBERG-DYADIC-IMAGE
+
+[A second dyadic direction forces classical stabilization](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** Under (1), negative discriminant and the ordinary layer hypotheses, if C=0 and dim S=1 then the dual of the union of B_m has cyclic lengths 1 and e with 2≤e≤∞. For m≥1 the étale image rank is 1+2^m−min(e,2^m). A single projection outside the restricted rational line forces e finite, μ=0 and λ=e+2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The next norm obstruction identifies the fixed subspaces of the union. Strict vanishing on its own does not exclude the rank-one growth alternative in this proof.
+
+### ARITH-HECKE-GREENBERG-250599
+
+[Residual elementary divisors and classical λ at conductor 250599](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** For [1,0,0,1,−24] the octic image rank is five. The dual of the union of B_m, the residual degree-two fibre N and the classical X/2X have cyclic lengths (1,4), (2,4) and (1,1,4) over F2[[t]]. The B_m have dimension five for m≥2. Classical μ=0 and λ=6, with μ=0 for all odd fundamental twists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 replay of the fixed octic witnesses and cubic unit row. A changed coefficient, repeated conjugate and wrong Hilbert argument were rejected separately. The block lengths use equivariant control as well as truncated dimensions.
 
 ### ARITH-HECKE-GREENBERG-TWO-SIX
 

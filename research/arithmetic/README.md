@@ -3138,11 +3138,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Odd Selmer parity and a cubic criterion for the first cyclotomic layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | A rational Selmer kernel detects the cyclic quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | A height average for the ordinary quartic condition and an exact frequency reduction | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| Positive density by height of classical cyclotomic μ-vanishing at two | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| Ordered independent pairs in the rational quartic kernel | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Positive density of fine Selmer μ-vanishing and strict localization in every layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Strict vanishing implies generalized Greenberg at two for complex cubic fields | Unpublished; independent review pending | proved | [Source](../../unpublished/greenberg-complex-cubics/README.md) |
 | Mean number of quadratic obstructions to strict vanishing | Unpublished; independent review pending | proved | [Source](../../unpublished/greenberg-complex-cubics/README.md) |
 | Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields | Unpublished; independent review pending | proved | [Source](../../unpublished/greenberg-complex-cubics/README.md) |
 | Strict vanishing at every layer with opposite outcomes of the quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| A second dyadic direction forces classical stabilization | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| Residual elementary divisors and classical λ at conductor 250599 | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Six irreducible twist families with classical μ equal to zero | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Ordinary comparisons at six levels and five central-value graphs | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
