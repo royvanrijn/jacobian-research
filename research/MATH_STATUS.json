@@ -164282,6 +164282,127 @@
           "bounds": []
         },
         {
+          "id": "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL",
+          "title": "A joint local limit for the Tamagawa sum and cyclotomic λ",
+          "state": "proved",
+          "scope": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. With L=log log X, t=2L/3, σ=√(7L/6), x_m=(m−5L/6)/σ, y_k=2k/t−log₂ t and θ=t/2^floor(log₂ t), (tσ/2) P(T=m, λ=λ(E)+2k)=φ(x_m) f_θ(y_k)+o(1) uniformly in m,k. Here T sums the fixed dimensions on E[2]. The same formula holds with λ shifted by B and prefactor Bσ/2 for bounded y_k and powers of two L^4≤B≤exp(L^(1/3)/2).",
+          "canonical_source": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written two-dimensional inversion on the prime interval boxes, accounting for the variation of the number of primes and the extra accuracy for one large contribution.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Theorem (Tamagawa sum and cyclotomic degree)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Joint mass of an exact Tamagawa sum and cyclotomic degree",
+              "domain": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. In the two ranges of (4), x_m→x, y_k→y and θ→θ₀.",
+              "sense": "exact",
+              "expression": "lim (uσ/2) P(T=m, λ=λ(E)+s) = φ(x) f_{θ₀}(y)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "title": "Central 2-adic valuations, cyclotomic λ and the full two-primary group on nonvanishing twists",
+          "state": "proved",
+          "scope": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Conditional on nonvanishing (density 1/2), the valuation V of L(E_D,1)/Ω has parity e with (−1)^e=w(E), even at 431. For L=log log X, (V−5L/6)/√(7L/6) is asymptotically standard normal. Equations (6)–(9) give the uniform local product for exact V, λ and group, total variation independence with the rounded Gaussian, St Petersburg phase law and even alternating chain, and the conditional laws on each exact central λ fibre and the stated translates. Summed local errors in (6) hold at common T=V−log₂|Sha[2^∞]|.",
+          "canonical_source": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the central specialization and the uniform Selmer estimate on each refined box before mixing parity. Kummer suffices on the nonvanishing branch. The finite layer replay checks only the six input certificates. A pointwise estimate summed over groups at common V is separate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Theorem (Joint local limit for nonvanishing twists)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Joint mass of an exact finite valuation, cyclotomic degree and two-primary group",
+              "domain": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Given nonvanishing, in the two ranges of (7), v≡e mod 2, x_v→x, y_k→y, θ→θ₀ and fixed G doubled.",
+              "sense": "exact",
+              "expression": "lim (uσ/4) P₀(V=v, λ=λ(E)+s, A≃G) = φ(x) f_{θ₀}(y) ν(G)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO",
+          "title": "The central valuation laws on twists of rational rank zero",
+          "state": "proved",
+          "scope": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Conditioning on rational rank zero gives the same joint local and total variation estimates (6)–(9), including every bounded central λ window and the indicated translates. Rank zero with vanishing central value has conditional probability o(1) on these fibres. No pointwise converse from rational rank alone is claimed.",
+          "canonical_source": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Imports the low-corank converse at two only for paths reaching one. A finite valuation keeps its numerator under the change in conditioning.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Corollary (Conditioning on rational rank zero)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+          "title": "The exact limiting excess of the central valuation over the Tamagawa sum",
+          "state": "proved",
+          "scope": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Given nonvanishing, the excess V−T=log₂|Sha[2^∞]| has limiting mass c·2^(−j)/∏_{i=1}^j(1−4^(−i)) at 2j for j≥0, where c=∏_{i≥1}(1−2^(1−2i)). Total variation convergence holds also on the indicated λ fibres and further conditioning on a central T of compatible parity. The joint local law holds with a prescribed exact group order.",
+          "canonical_source": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Derivation from the even chain by Schur complements and determinant expansion for Haar alternating matrices. No uniform integrability of the arithmetic excess is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Corollary (Distribution of the excess)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Limiting mass of a prescribed valuation excess over the Tamagawa sum",
+              "domain": "For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. On nonvanishing twists for fixed integer j≥0, including the conditional cases of (14).",
+              "sense": "exact",
+              "expression": "lim P₀(V−T=2j) = c 2^(−j)/∏_{i=1}^j(1−4^(−i))"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-CUP-RESIDUES",
           "title": "Exceptional residues of the twisted Kummer cup product",
           "state": "proved",
@@ -165922,6 +166043,12 @@
           "source": "arithmetic/HECKE_RADO_FAMILY.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
+          "kind": "mathematical",
+          "question": "On each central λ fibre at 431, can one sum the local errors over all two-primary groups at the same finite valuation v, uniformly for bounded (v−5L/6)/√(7L/6)? Equivalently, prove the diagonal tail estimate (15) for large groups.",
+          "source": "arithmetic/HECKE_CENTRAL_VALUATIONS.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
           "kind": "verification",
           "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.",
@@ -166209,6 +166336,7 @@
         "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. The prime 10687 works for s=2. For every fixed finite abelian two-group B there is a positive-density family of rank-one twists of 431a with full two-primary Sha B ⊕ B visible under one inclusion at the primitive level. Both signs at 10687 and 1663 give the mixed orders four and eight. The rational lines use the December finiteness preprint. No individual twist, general elliptic case or external review is claimed.",
         "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.",
+        "At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even and asymptotically Gaussian with centering 5L/6 and scale √(7L/6). The local law prescribes V, λ and the full two-primary group together. The Gaussian and even group laws persist on every central λ fibre. Rational rank zero uses the low-corank converse. Summing the local errors over groups at fixed V remains open.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
@@ -166556,6 +166684,7 @@
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
+        "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
         "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
@@ -491372,6 +491501,27 @@
         "next_action": "On an affine three-space compare the images of halves from intersecting planes in the common binary group, beyond the two parallel planes giving 2X."
       },
       {
+        "id": "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
+        "title": "Summing the central valuation law at a fixed valuation",
+        "scope": "On each central λ fibre at 431, can one sum the local errors over all two-primary groups at the same finite valuation v, uniformly for bounded (v−5L/6)/√(7L/6)? Equivalently, prove the diagonal tail estimate (15) for large groups.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+            "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+            "locator": "Open question (Local valuation after forgetting the group)."
+          }
+        ],
+        "next_action": "Control the joint contribution of T=v−2j and group order 2^(2j) for j beyond a fixed cutoff on an exact λ fibre. Qualitative total variation and the limiting geometric tail alone do not control this sum."
+      },
+      {
         "id": "SRC-HECKE-SHA-PENTAGON-SEED",
         "title": "Two pentagons at 431 through the first pairing",
         "scope": "Exact PARI/GP 2.15.4 cubic square classes, valuations, adjacency and ellrank on three nonempty products at 19417. Both Selmer dimensions and first pairings checked. No second-bit or rank-zero conclusion on these numerical twists.",
@@ -799790,6 +799940,69 @@
         }
       },
       {
+        "id": "RULE-HECKE-TAMAGAWA-LAMBDA-LOCAL",
+        "premises": [
+          "ARITH-HECKE-CYCLOTOMIC-MAIN-TWO",
+          "ARITH-HECKE-ST-PETERSBURG-LOCAL"
+        ],
+        "conclusion": "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+          "locator": "Theorem (Tamagawa sum and cyclotomic degree)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CENTRAL-VALUATIONS",
+        "premises": [
+          "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL",
+          "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+          "CERT-HECKE-RADO-FAMILY-LAYERS",
+          "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+          "ARITH-HECKE-TWIST-RANK-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-CENTRAL-VALUATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+          "locator": "Theorem (Joint local limit for nonvanishing twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CENTRAL-VALUATIONS-RANK-ZERO",
+        "premises": [
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+          "locator": "Corollary (Conditioning on rational rank zero)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CENTRAL-VALUATIONS-EXCESS",
+        "premises": [
+          "ARITH-HECKE-CENTRAL-VALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+          "locator": "Corollary (Distribution of the excess)."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-CUP-RESIDUES",
         "premises": [
           "EXT-HECKE-KUMMER-SZ-RESIDUES"
@@ -894192,6 +894405,15 @@
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-ST-PETERSBURG-LOCAL-SHA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "locator": "Theorem 1.1 at p=2, only for the rank-zero conditioning via the paths reaching one",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -923692,7 +923914,8 @@
           "urls": [
             "https://arxiv.org/abs/1403.7067",
             "https://arxiv.org/pdf/1403.7067",
-            "https://arxiv.org/pdf/1403.7067#page=7"
+            "https://arxiv.org/pdf/1403.7067#page=7",
+            "https://arxiv.org/pdf/1403.7067#page=12"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -923722,6 +923945,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "locator": "§5, Lemma 4 and Proposition 7 on the S3 prime sums and real logarithms",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL"
               ]
             }
           ]
@@ -928595,7 +928826,8 @@
             "https://arxiv.org/pdf/2611.11566v2#page=30",
             "https://arxiv.org/pdf/2611.11566v2#page=5",
             "https://arxiv.org/pdf/2611.11566v2#page=12",
-            "https://arxiv.org/pdf/2611.11566v2#page=4"
+            "https://arxiv.org/pdf/2611.11566v2#page=4",
+            "https://arxiv.org/pdf/2611.11566v2#page=16"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -928637,6 +928869,14 @@
               "nodes": [
                 "EXT-HECKE-BT-RESIDUAL",
                 "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "locator": "v2, §3.2 and Definition 3.3 on the local Tamagawa factors at new odd primes",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CENTRAL-VALUATIONS"
               ]
             }
           ]
@@ -929701,6 +929941,30 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ST-PETERSBURG-LOCAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-BKLPR-ALTERNATING",
+          "title": "Modeling the distribution of ranks, Selmer groups, and Shafarevich–Tate groups of elliptic curves",
+          "citation": "Manjul Bhargava, Daniel M. Kane, Hendrik W. Lenstra Jr., Bjorn Poonen and Eric Rains, arXiv:1304.3971v2, Theorem 3.9.",
+          "identifiers": {
+            "arxiv": "1304.3971v2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1304.3971#page=9"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorem 3.9 and its proof for the limiting symplectic group law with Haar alternating matrices of even size. The order calculation here is direct.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "locator": "Theorem 3.9, comparison with even Haar alternating cokernels at two",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS"
               ]
             }
           ]
@@ -940202,6 +940466,64 @@
               "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
               "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
               "locator": "One lift at fixed level through A geometric count over varying fields"
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-CENTRAL-VALUATIONS",
+          "title": "Prime Tamagawa sums, alternating cokernels and central valuations",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL",
+            "ARITH-HECKE-CENTRAL-VALUATIONS",
+            "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS"
+          ],
+          "application": "Apply two-dimensional Fourier inversion to the Tamagawa dimensions and prime contributions to λ. Select even paths on the refined boxes and translate by the exact group length.",
+          "inspection_scope": "Checked the local factor and normalization, the two S3 reciprocal sums and their role in the real moment calculation, the alternating cokernel law, and the Smith inputs to the refined-box estimate.",
+          "novelty_limit": "The prime densities, local factors and alternating group law are prior inputs or comparisons. No priority claim is made for the joint distribution.",
+          "remaining_obligation": "Independent review is outstanding. Summation over unbounded orders at a common valuation requires (15).",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-LOG-RS-MOMENTS",
+              "locator": "§5, Lemma 4 and Proposition 7",
+              "statement": "The two reciprocal sums for log Tamagawa factors have the S3 constants from densities 1/3, 1/2, 1/6. The real moment sum also includes an L-function prime polynomial."
+            },
+            {
+              "paper_id": "REF-HECKE-RADO-BURUNGALE-TIAN",
+              "locator": "v2, §3.2, pp. 16–17",
+              "statement": "For an admissible twist, the Tamagawa factor at a new odd prime is the size of the residual Frobenius-fixed subspace. The internal ordinary comparison supplies the valuation identity on the entire indicated family."
+            },
+            {
+              "paper_id": "REF-HECKE-BKLPR-ALTERNATING",
+              "locator": "Theorem 3.9",
+              "statement": "For Haar alternating matrices over the p-adic integers of growing even size, the limiting probability of a symplectic cokernel G is proportional to |G|/|Sp(G)|. Here the order probabilities follow directly by expanding a determinant."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Theorem 4.18 and Definition 4.19",
+              "statement": "Ready grid classes admit the higher alternating transitions. The refined-box proof uses this before mixing the two parities."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Case 2.13, Assumption 7.6 and Proposition 7.7",
+              "statement": "The first-layer moments on grids require the Frobenius frequencies and character bounds. Keeping T uses the same classes."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Theorem (Tamagawa sum and cyclotomic degree)."
+            },
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Theorem (Joint local limit for nonvanishing twists)."
+            },
+            {
+              "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+              "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+              "locator": "Corollary (Distribution of the excess)."
             }
           ]
         }
@@ -1284142,6 +1284464,83 @@
               "title": "Corollary (Rank and two-primary Sha on exact fibres).",
               "nodes": [
                 "ARITH-HECKE-ST-PETERSBURG-LOCAL-SHA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
+          "sha256": "f6c1c1d1ff6c16dd0c535263d9006b3e82b4444d68d20c63c4b3e12acbabc438",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL",
+            "ARITH-HECKE-CENTRAL-VALUATIONS",
+            "ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO",
+            "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CYCLOTOMIC-MAIN-TWO",
+            "ARITH-HECKE-ST-PETERSBURG-LOCAL",
+            "ARITH-HECKE-RADO-FAMILY-ORDINARY",
+            "CERT-HECKE-RADO-FAMILY-LAYERS",
+            "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM"
+          ],
+          "explanation": "Two-dimensional local estimate and its Selmer refinement with parity, actual rank, the order law and the remaining summation over large groups.",
+          "statements": [
+            {
+              "locator": "Theorem (Tamagawa sum and cyclotomic degree).",
+              "kind": "theorem",
+              "line": 100,
+              "title": "Theorem (Tamagawa sum and cyclotomic degree).",
+              "nodes": [
+                "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Joint local limit for nonvanishing twists).",
+              "kind": "theorem",
+              "line": 123,
+              "title": "Theorem (Joint local limit for nonvanishing twists).",
+              "nodes": [
+                "ARITH-HECKE-CENTRAL-VALUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditioning on rational rank zero).",
+              "kind": "corollary",
+              "line": 175,
+              "title": "Corollary (Conditioning on rational rank zero).",
+              "nodes": [
+                "ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Distribution of the excess).",
+              "kind": "corollary",
+              "line": 455,
+              "title": "Corollary (Distribution of the excess).",
+              "nodes": [
+                "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Local valuation after forgetting the group).",
+              "kind": "open question",
+              "line": 503,
+              "title": "Open question (Local valuation after forgetting the group).",
+              "nodes": [
+                "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM"
               ],
               "mapping_kind": "exact-statement"
             }

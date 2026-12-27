@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 254 open; 96 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 255 open; 96 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68642,6 +68642,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
 
 **Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.
+
+**Authored scope assessment:** At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even and asymptotically Gaussian with centering 5L/6 and scale √(7L/6). The local law prescribes V, λ and the full two-primary group together. The Gaussian and even group laws persist on every central λ fibre. Rational rank zero uses the low-corank converse. Summing the local errors over groups at fixed V remains open.
 
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
 
@@ -113227,6 +113229,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Corank zero uses Kummer. The corank-one identification imports the low-corank converse at two. No independent review of the extension to growing residues or of the imported preprint is claimed.
 
+### ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL
+
+[A joint local limit for the Tamagawa sum and cyclotomic λ](arithmetic/HECKE_CENTRAL_VALUATIONS.md)
+
+**Exact scope:** For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. With L=log log X, t=2L/3, σ=√(7L/6), x_m=(m−5L/6)/σ, y_k=2k/t−log₂ t and θ=t/2^floor(log₂ t), (tσ/2) P(T=m, λ=λ(E)+2k)=φ(x_m) f_θ(y_k)+o(1) uniformly in m,k. Here T sums the fixed dimensions on E[2]. The same formula holds with λ shifted by B and prefactor Bσ/2 for bounded y_k and powers of two L^4≤B≤exp(L^(1/3)/2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written two-dimensional inversion on the prime interval boxes, accounting for the variation of the number of primes and the extra accuracy for one large contribution.
+
+### ARITH-HECKE-CENTRAL-VALUATIONS
+
+[Central 2-adic valuations, cyclotomic λ and the full two-primary group on nonvanishing twists](arithmetic/HECKE_CENTRAL_VALUATIONS.md)
+
+**Exact scope:** For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Conditional on nonvanishing (density 1/2), the valuation V of L(E_D,1)/Ω has parity e with (−1)^e=w(E), even at 431. For L=log log X, (V−5L/6)/√(7L/6) is asymptotically standard normal. Equations (6)–(9) give the uniform local product for exact V, λ and group, total variation independence with the rounded Gaussian, St Petersburg phase law and even alternating chain, and the conditional laws on each exact central λ fibre and the stated translates. Summed local errors in (6) hold at common T=V−log₂|Sha[2^∞]|.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the central specialization and the uniform Selmer estimate on each refined box before mixing parity. Kummer suffices on the nonvanishing branch. The finite layer replay checks only the six input certificates. A pointwise estimate summed over groups at common V is separate.
+
+### ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO
+
+[The central valuation laws on twists of rational rank zero](arithmetic/HECKE_CENTRAL_VALUATIONS.md)
+
+**Exact scope:** For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Conditioning on rational rank zero gives the same joint local and total variation estimates (6)–(9), including every bounded central λ window and the indicated translates. Rank zero with vanishing central value has conditional probability o(1) on these fibres. No pointwise converse from rational rank alone is claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Imports the low-corank converse at two only for paths reaching one. A finite valuation keeps its numerator under the change in conditioning.
+
+### ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS
+
+[The exact limiting excess of the central valuation over the Tamagawa sum](arithmetic/HECKE_CENTRAL_VALUATIONS.md)
+
+**Exact scope:** For E satisfying the finite ordinary criterion, including the six quartic examples, take uniform odd fundamental discriminants |D|≤X prime to N, separately for either sign or together. Given nonvanishing, the excess V−T=log₂|Sha[2^∞]| has limiting mass c·2^(−j)/∏_{i=1}^j(1−4^(−i)) at 2j for j≥0, where c=∏_{i≥1}(1−2^(1−2i)). Total variation convergence holds also on the indicated λ fibres and further conditioning on a central T of compatible parity. The joint local law holds with a prescribed exact group order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Derivation from the even chain by Schur complements and determinant expansion for Haar alternating matrices. No uniform integrability of the arithmetic excess is assumed.
+
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 
 [Exceptional residues of the twisted Kummer cup product](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
@@ -116767,6 +116825,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
+- **GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM** (mathematical; open): On each central λ fibre at 431, can one sum the local errors over all two-primary groups at the same finite valuation v, uniformly for bounded (v−5L/6)/√(7L/6)? Equivalently, prove the diagonal tail estimate (15) for large groups.
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.
 - **GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR** (mathematical; proved / discharged): There is a fixed h≥5 at which bounded Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational elliptic curves with one full S3 image. The uniform Selmer height at degree one suffices.
@@ -116953,6 +117012,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
+- **GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM — mathematical; open.** [On each central λ fibre at 431, can one sum the local errors over all two-primary groups at the same finite valuation v, uniformly for bounded (v−5L/6)/√(7L/6)? Equivalently, prove the diagonal tail estimate (15) for large groups.](arithmetic/HECKE_CENTRAL_VALUATIONS.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
 - **GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS — mathematical; open.** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS — verification; open.** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
