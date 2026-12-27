@@ -3229,8 +3229,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent first pairings and prescribed rational Kummer classes on rank-one common twists | Internal result | proved | [Source](HECKE_KUMMER_LOCALIZATION.md) |
 | Switching one exceptional squareclass on the cubic pencil | Internal result | proved | [Source](HECKE_KUMMER_LOCALIZATION.md) |
 | All 3600 zero-diagonal binary patterns at 61 and 8689 on infinitely many twists | Internal result | proved | [Source](HECKE_KUMMER_LOCALIZATION.md) |
+| Uniform ample degrees on four hyperkähler deformation types | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
+| Effective finite lists for geometric Picard lattices | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
+| Effective unpolarized Shafarevich counts for four hyperkähler types | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
+| Geometric hyperkähler counts across bounded-degree extensions | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 
-**Computed obligations:** 260 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 262 unresolved; 97 resolved within their exact scope.
 
 
 Scope limits:
@@ -3455,6 +3459,7 @@ Scope limits:
 - For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 - All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 - Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.
+- For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 
 Tracked obligations (computed states):
 
@@ -3643,5 +3648,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
 - **verification / open:** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](K3_UNIFORM_POLARIZATIONS.md) — VERIFY-ARITH-K3-UNIFORM-DEGREE
 - **verification / open:** [Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.](HECKE_KUMMER_LOCALIZATION.md) — VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION
+- **mathematical / open:** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](HYPERKAHLER_SHAFAREVICH.md) — GAP-ARITH-HK-ALL-TYPES
+- **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

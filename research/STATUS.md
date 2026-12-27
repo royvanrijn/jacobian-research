@@ -4621,7 +4621,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 260 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 262 unresolved; 97 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7846,6 +7846,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Independent first pairings and prescribed rational Kummer classes on rank-one common twists](arithmetic/HECKE_KUMMER_LOCALIZATION.md) | proved | proved | In the localized law, conditional on a positive-mass L and strict dimension, both first Cassels–Tate forms in compatible random labels are independent uniform alternating forms in the limit. In every odd-odd family each pair of binary targets with zero total pairing is attained by the two rational Kummer generators on a positive-density subset with both first radicals lines and both ranks one. Uses the accepted low-corank converse. No density formula for all twists with given rational marks. |
 | [Switching one exceptional squareclass on the cubic pencil](arithmetic/HECKE_KUMMER_LOCALIZATION.md) | proved | proved | In either order p,q of 61,8689, each zero pattern on the nonsquare unit twist at p and each square or ramified pattern at q admit simultaneous approximation on the specified full disks at p and a nonempty open near the two-torsion representatives at q. Can include finitely many ramified primes above 9000 with at least one nonzero binary target per prime on nonempty opens. |
 | [All 3600 zero-diagonal binary patterns at 61 and 8689 on infinitely many twists](arithmetic/HECKE_KUMMER_LOCALIZATION.md) | proved | proved | For the 431 and 228442499 surface every compatible pair of local squareclasses and binary Kummer classes at 61 and 8689 occurs with arbitrary real approximation on infinitely many distinct common twists of positive rank on both sides. Each pair admits a product of nonempty finite opens with arbitrary precision there. This includes all 3600 zero pairs. The 1152 with opposite parities have density zero for simultaneous positive rank. Full adelic density remains open. |
+| [Uniform ample degrees on four hyperkähler deformation types](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D. Without restrictions on reduction, a primitive Galois-invariant ample class and an ample line bundle over K have square at most the polynomial Q₀(D) of (4). The descended bundle can be imprimitive. |
+| [Effective finite lists for geometric Picard lattices](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | For any fixed projective hyperkähler deformation type with b₂>3 and fields of degree ≤D, the algorithm after (5) gives a finite list covering all geometric Picard lattices from b₂, the even normalized determinant and D. This is the indicated range of FLTZ Conjecture 1.8. Realizability is not decided. |
+| [Effective unpolarized Shafarevich counts for four hyperkähler types](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D. For smooth proper models locally outside S the K-isomorphism count is at most exp(Φτ(D) N_{K,S}) with coefficient computed from (10). No polarization of the models is required. Other deformation types need additional data. |
+| [Geometric hyperkähler counts across bounded-degree extensions](arithmetic/HYPERKAHLER_SHAFAREVICH.md) | proved | proved | With Goel 2612.01683v1 Thm 1.2(1), for each fixed K, one of the four types, u and ε>0, all extensions of degree ≤u unramified outside S together give at most C exp(ε card S) geometric classes with good reduction outside the places over S. No effective C is asserted. |
 
 Tracked obligations (computed states):
 
@@ -8034,6 +8038,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
 - **verification / open:** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](arithmetic/K3_UNIFORM_POLARIZATIONS.md) — VERIFY-ARITH-K3-UNIFORM-DEGREE
 - **verification / open:** [Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.](arithmetic/HECKE_KUMMER_LOCALIZATION.md) — VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION
+- **mathematical / open:** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](arithmetic/HYPERKAHLER_SHAFAREVICH.md) — GAP-ARITH-HK-ALL-TYPES
+- **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](arithmetic/HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
 
 ## Combinatorics
 

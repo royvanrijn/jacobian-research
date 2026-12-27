@@ -165579,6 +165579,138 @@
               "locator": "Theorem (Binary approximation at both exceptional primes)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HK-AMPLITUDE",
+          "title": "Uniform ample degrees on four hyperkähler deformation types",
+          "state": "proved",
+          "scope": "Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D. Without restrictions on reduction, a primitive Galois-invariant ample class and an ample line bundle over K have square at most the polynomial Q₀(D) of (4). The descended bundle can be imprimitive.",
+          "canonical_source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument using the geometric uniformEndRings bound, period comparison, wall classifications and determinant descent. No local formal replay or independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+              "locator": "Corollary (Polarization over the ground field)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "minimum square of a K-ample bundle",
+              "domain": "Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D",
+              "expression": "Q₀(D) in (4)",
+              "sense": "upper",
+              "units": "Beauville–Bogomolov square"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HK-PICARD-LIST",
+          "title": "Effective finite lists for geometric Picard lattices",
+          "state": "proved",
+          "scope": "For any fixed projective hyperkähler deformation type with b₂>3 and fields of degree ≤D, the algorithm after (5) gives a finite list covering all geometric Picard lattices from b₂, the even normalized determinant and D. This is the indicated range of FLTZ Conjecture 1.8. Realizability is not decided.",
+          "canonical_source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written reduction to bounded integral matrices and subgroups. No list was computed. Uses the external geometric endomorphism theorem without local replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+              "locator": "Corollary (A finite list for geometric Picard lattices)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "geometric Picard discriminant",
+              "domain": "Even normalized form, fixed b₂>3, determinant δ, degree ≤D, arbitrary reduction",
+              "expression": "P₀(D) in the trace projection proposition",
+              "sense": "upper",
+              "units": "absolute determinant"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HK-GOEL-7-2",
+          "title": "Effective unpolarized Shafarevich counts for four hyperkähler types",
+          "state": "proved",
+          "scope": "Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D. For smooth proper models locally outside S the K-isomorphism count is at most exp(Φτ(D) N_{K,S}) with coefficient computed from (10). No polarization of the models is required. Other deformation types need additional data.",
+          "canonical_source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using external uniformEndRings and StableNeronHeightWith. The external checks do not certify these applications. Specialist review and independent verification pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+              "locator": "Theorem (Four deformation types)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "unpolarized Shafarevich count",
+              "domain": "Fixed K3^[n] or Kum_n with n≥2, OG6 or OG10 over a number field of degree D, smooth proper models outside S",
+              "expression": "exp(Φτ(D) N_{K,S}) from (10)",
+              "sense": "upper",
+              "units": "K-isomorphism classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HK-GEOMETRIC-COUNT",
+          "title": "Geometric hyperkähler counts across bounded-degree extensions",
+          "state": "proved",
+          "scope": "With Goel 2612.01683v1 Thm 1.2(1), for each fixed K, one of the four types, u and ε>0, all extensions of degree ≤u unramified outside S together give at most C exp(ε card S) geometric classes with good reduction outside the places over S. No effective C is asserted.",
+          "canonical_source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Separate written deduction using the imported principally polarized count including its truncated Vojta input. No review or local replay of that input claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+              "locator": "Corollary (Varying fields, using Goel's principally polarized count)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "geometric unpolarized count",
+              "domain": "Four fixed types, fixed K,u,ε>0, varying extensions of degree ≤u unramified off S, good reduction off S",
+              "expression": "C(K,τ,u,ε) exp(ε card S)",
+              "sense": "upper",
+              "units": "geometric isomorphism classes"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -166691,6 +166823,18 @@
           "kind": "verification",
           "question": "Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.",
           "source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md"
+        },
+        {
+          "node": "GAP-ARITH-HK-ALL-TYPES",
+          "kind": "mathematical",
+          "question": "Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.",
+          "source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HK-SHAFAREVICH",
+          "kind": "verification",
+          "question": "Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.",
+          "source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md"
         }
       ],
       "scope_notes": [
@@ -166913,7 +167057,8 @@
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
-        "Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input."
+        "Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.",
+        "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -167272,7 +167417,9 @@
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
         "VERIFY-ARITH-K3-UNIFORM-DEGREE",
-        "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION"
+        "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION",
+        "GAP-ARITH-HK-ALL-TYPES",
+        "VERIFY-ARITH-HK-SHAFAREVICH"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -515846,6 +515993,291 @@
           }
         ],
         "next_action": "Check the restricted test and signs on the intersection and independently reconstruct the cubic formal steps and simultaneous congruences."
+      },
+      {
+        "id": "EXT-HK-WALL-SQUARES",
+        "title": "Integral wall bounds in the four deformation types",
+        "scope": "Amerik–Verbitsky 1401.0479 Thm 1.19, Vikulova 2401.08456v3 Thms 1.7 and 1.9, Mongardi–Rapagnetta 1909.07173v2 Thm 1.2 and Mongardi–Onorati 2010.12511v3 Thm 5.5. Primitive negative normals for the ample chamber satisfy the four bounds B after clearing divisibility.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Geometric inputs, table and three source comparisons"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-PARALLEL-TRANSPORT",
+        "title": "Global Torelli and monodromy indices",
+        "scope": "Markman 1101.4606v3 Thm 1.3(2) and Lemma 9.2, 1805.11574v4 Thm 1.4, Mongardi–Rapagnetta Thm 1.4, Onorati 2002.04129v5 Thm 5.4 and Song 2101.04791v2 Table 1. An integral parallel transport Hodge isometry carrying a Kähler class to a Kähler class is induced by an isomorphism. The respective full orthogonal indices are at most 2δ, 4δ, 2 and 2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Geometric inputs, table and three source comparisons"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-POLARIZED-INERTIA",
+        "title": "Kernels and unramified isomorphisms of polarized pairs",
+        "scope": "FLTZ 2203.10391v2 Thm 2.8, Example 2.10, Lemmas 6.2 and A.3. Kernels on H² have orders 1, 2(n+1)^4, 256, 1. With smooth proper models of both underlying varieties over a henselian DVR and residue characteristic prime to the polarized group order, inertia fixes every geometric polarized isomorphism.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Geometric inputs and proof of (9)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-PERIOD",
+        "title": "Oriented hyperkähler periods in the orthogonal tower",
+        "scope": "For projective hyperkähler varieties with b₂>3 in characteristic zero, the oriented primitive orthogonal period has the H²(1) marking torsor. Bindt Thms 2.3.3, 4.2.4, 4.5.2 and FLTZ Prop 5.9, Lemma 5.11 and (5.8) supply comparison and the uniform primitive embedding.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Proposition (Uniform level three)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-EVEN-SPIN",
+        "title": "Even Clifford level and trace construction",
+        "scope": "FLTZ (5.5), Bindt (2.1), Lemma 2.1.3, Goel 2612.01120v1 §3.1, Thm 3.1 steps 1 and 3 and Lemma 3.2 at discriminant one. The ambient level 96 lifts into spin level 3, with the integral even Clifford Siegel realization and trace projector.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Uniform level three and proof of (2)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-NERON-HEIGHT",
+        "title": "External Néron height inequality",
+        "scope": "Alpöge–Anonymous–Claude, HeightConjecture.Statement, second conjunct StableNeronHeightWith, project 03 in Sutherland d4095ece. Apply to the regular top form model at parameter zero over sufficiently large extensions. Imported without local replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Abelian height input)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HK-THETA",
+        "title": "Theta height and translated basis",
+        "scope": "Pazuki 0907.1458v2, Cor 1.3(2), Prop 2.5 and Definition 2.6. Symmetric principal polarization, even r, translated theta coordinates of the origin with height bounded by the stated Faltings height comparison.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Counting polarized abelian images)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-HK-UNIFORM-LIFT",
+        "title": "An ambient level independent of the starting polarization",
+        "scope": "For b₂=b>3 and even normalized determinant δ, an ambient even Kuga–Satake lift exists over degree at most (96δ)^(b²). The extension is unramified and the abelian variety has good reduction off S enlarged at 96δ if X has smooth proper models off S.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Proposition (Uniform level three)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-TRACE-PROJECTION",
+        "title": "A trace index bounding the geometric Picard discriminant",
+        "scope": "For b₂>3, the geometric Picard discriminant is at most P₀=δg^s(2g)^((2g)^2)(c_g m₀D)^c_g without any reduction hypothesis. Each polarized ambient image yields at most C_Σ integral transcendental Hodge lattices by (2).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Proposition (Trace projection and Picard discriminant)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-SMALL-CHAMBER",
+        "title": "A bounded positive integral vector in every chamber",
+        "scope": "For any integral lattice of signature (1,r−1), r≤b and discriminant ≤P, every chamber cut by integral normals of negative square at least −C contains an integral positive vector of square ≤U(P,C) in (3).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Small vector in every chamber)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-INTEGRAL-EXTENSIONS",
+        "title": "Counting integral extensions of a transcendental period",
+        "scope": "For each transcendental Hodge lattice of (2) in the four types, geometric ample pairs of square at most Q* are bounded by C_ext(Q*) in (5), allowing all birational models.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Integral extensions with an ample vector)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-HEIGHT-TRANSLATION",
+        "title": "From the Néron inequality to a stable height bound",
+        "scope": "Over a number field of degree j with good reduction outside T the stable Faltings height in the original metric is at most (g/2+1)N_{K,T}+ack(28,g+j+5). For Deligne normalization add (g/2)log π.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Abelian height input)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-AMBIENT-COUNT",
+        "title": "Geometric count via high even theta level",
+        "scope": "The geometric polarized abelian images of the uniform lift number at most C_ab in (8). Torsion interpolation at the stated large even level bounds fibers without a moduli degree.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Counting polarized abelian images)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HK-TWIST-COUNT",
+        "title": "Counting forms without an integral polarization",
+        "scope": "For the four types with local smooth proper models outside S, each geometric ample pair yields at most C_tw in (9) K-forms, independently of the ample degree.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Lemma (Twists without integral polarizations)."
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HK-ALL-TYPES",
+        "title": "Goel 7.2 beyond the four deformation types",
+        "scope": "Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Open question (Arbitrary deformation type)."
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "For b₂>3 derive effective bounds for primitive wall squares, the parallel transport index and the kernel on H² from type data. For b₂=3 first replace the period input."
+      },
+      {
+        "id": "VERIFY-ARITH-HK-SHAFAREVICH",
+        "title": "Review the hyperkähler count and polarization bound",
+        "scope": "Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+            "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+            "locator": "Scope and remaining questions"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Verify (1) at bad lattice primes and the spin fiber, then check (2)–(10) and the two external Lean theorem applications independently."
       }
     ],
     "implications": [
@@ -801956,6 +802388,164 @@
           "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
           "locator": "Theorem (Binary approximation at both exceptional primes)."
         }
+      },
+      {
+        "id": "RULE-ARITH-HK-UNIFORM-LIFT",
+        "premises": [
+          "EXT-HK-PERIOD",
+          "EXT-HK-EVEN-SPIN"
+        ],
+        "conclusion": "ARITH-HK-UNIFORM-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Proposition (Uniform level three)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-TRACE-PROJECTION",
+        "premises": [
+          "ARITH-HK-UNIFORM-LIFT",
+          "EXT-K3-REGULAR-GEOMETRIC-END",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-HK-EVEN-SPIN"
+        ],
+        "conclusion": "ARITH-HK-TRACE-PROJECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Proposition (Trace projection and Picard discriminant)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-AMPLITUDE",
+        "premises": [
+          "ARITH-HK-TRACE-PROJECTION",
+          "ARITH-HK-SMALL-CHAMBER",
+          "EXT-HK-WALL-SQUARES"
+        ],
+        "conclusion": "ARITH-HK-AMPLITUDE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Corollary (Polarization over the ground field)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-INTEGRAL-EXTENSIONS",
+        "premises": [
+          "ARITH-HK-TRACE-PROJECTION",
+          "EXT-HK-PARALLEL-TRANSPORT"
+        ],
+        "conclusion": "ARITH-HK-INTEGRAL-EXTENSIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Lemma (Integral extensions with an ample vector)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-PICARD-LIST",
+        "premises": [
+          "ARITH-HK-TRACE-PROJECTION",
+          "ARITH-HK-SMALL-CHAMBER"
+        ],
+        "conclusion": "ARITH-HK-PICARD-LIST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Corollary (A finite list for geometric Picard lattices)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-HEIGHT-TRANSLATION",
+        "premises": [
+          "EXT-HK-NERON-HEIGHT"
+        ],
+        "conclusion": "ARITH-HK-HEIGHT-TRANSLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Lemma (Abelian height input)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-AMBIENT-COUNT",
+        "premises": [
+          "ARITH-HK-UNIFORM-LIFT",
+          "ARITH-HK-HEIGHT-TRANSLATION",
+          "EXT-HK-THETA",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-HK-AMBIENT-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Lemma (Counting polarized abelian images)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-TWIST-COUNT",
+        "premises": [
+          "EXT-HK-POLARIZED-INERTIA"
+        ],
+        "conclusion": "ARITH-HK-TWIST-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Lemma (Twists without integral polarizations)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-GOEL-7-2",
+        "premises": [
+          "ARITH-HK-AMPLITUDE",
+          "ARITH-HK-INTEGRAL-EXTENSIONS",
+          "ARITH-HK-AMBIENT-COUNT",
+          "ARITH-HK-TWIST-COUNT"
+        ],
+        "conclusion": "ARITH-HK-GOEL-7-2",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Theorem (Four deformation types)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HK-GEOMETRIC-COUNT",
+        "premises": [
+          "ARITH-HK-AMPLITUDE",
+          "ARITH-HK-INTEGRAL-EXTENSIONS",
+          "ARITH-HK-UNIFORM-LIFT",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-K3-GOEL-NORM-FREE-PPAV"
+        ],
+        "conclusion": "ARITH-HK-GEOMETRIC-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "locator": "Corollary (Varying fields, using Goel's principally polarized count)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -863323,6 +863913,16 @@
                 "EXT-K3-ABELIAN-REALIZATION",
                 "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
                 "ARITH-K3-GOEL-8-3"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "I §§2, 8, complex realization and polarized isogeny in (7)–(8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABELIAN-REALIZATION",
+                "ARITH-HK-AMBIENT-COUNT",
+                "ARITH-HK-GEOMETRIC-COUNT"
               ]
             }
           ],
@@ -931578,6 +932178,15 @@
                 "ARITH-K3-BRAUER-QUALITATIVE",
                 "ARITH-K3-UNIFORM-BRAUER"
               ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "Geometric order branch, regular determinant and homology multiplicities in the trace projection proposition",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-REGULAR-GEOMETRIC-END",
+                "ARITH-HK-TRACE-PROJECTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -932024,7 +932633,11 @@
             "https://hexagonmath.org/pdf/2612.01120v1#page=15",
             "https://hexagonmath.org/pdf/2612.01120v1#page=18",
             "https://hexagonmath.org/pdf/2612.01120v1#page=30",
-            "https://hexagonmath.org/pdf/2612.01120v1#page=13"
+            "https://hexagonmath.org/pdf/2612.01120v1#page=13",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=12",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=31",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=5",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=9"
           ],
           "resource_type": "paper",
           "uses": [
@@ -932062,6 +932675,25 @@
               "nodes": [
                 "ARITH-K3-INTEGRAL-SPIN-FACTORS"
               ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "§3.1, Theorem 3.1 Steps 1 and 3 and Lemma 3.2 at ambient discriminant one",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-EVEN-SPIN",
+                "ARITH-HK-UNIFORM-LIFT",
+                "ARITH-HK-TRACE-PROJECTION"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "Theorem 1.3 and Conjecture 7.2, scope and remaining questions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HK-GOEL-7-2",
+                "GAP-ARITH-HK-ALL-TYPES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -932084,6 +932716,15 @@
               "nodes": [
                 "EXT-K3-GOEL-NORM-FREE-PPAV",
                 "ARITH-K3-GOEL-8-3"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "Theorem 1.2(1) and §7.1, all bounded-degree fields, geometric consequence only",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GOEL-NORM-FREE-PPAV",
+                "ARITH-HK-GEOMETRIC-COUNT"
               ]
             }
           ],
@@ -932168,6 +932809,342 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the use of the two algorithms for specific families and the conditional scope of Theorem 7.8."
+        },
+        {
+          "id": "REF-HK-FLTZ",
+          "title": "Unpolarized Shafarevich conjectures for hyper-Kähler varieties",
+          "citation": "L. Fu, Z. Li, T. Takamatsu and H. Zou, Unpolarized Shafarevich conjectures for hyper-Kähler varieties. v2, Theorem 2.8, Example 2.10, Proposition 5.9, §§5.4–5.5, Lemmas 6.2 and A.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2203.10391v2",
+            "https://arxiv.org/pdf/2203.10391v2#page=11",
+            "https://arxiv.org/pdf/2203.10391v2#page=22",
+            "https://arxiv.org/pdf/2203.10391v2#page=24",
+            "https://arxiv.org/pdf/2203.10391v2#page=26",
+            "https://arxiv.org/pdf/2203.10391v2#page=6"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v2, Theorem 2.8, Example 2.10, Proposition 5.9, §§5.4–5.5, Lemmas 6.2 and A.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-POLARIZED-INERTIA",
+                "EXT-HK-PERIOD",
+                "EXT-HK-EVEN-SPIN",
+                "ARITH-HK-TWIST-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "Theorems 1.4 and 7.4 and Conjecture 1.8 on Picard lattices",
+              "role": "context",
+              "nodes": [
+                "ARITH-HK-GOEL-7-2",
+                "ARITH-HK-PICARD-LIST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-BINDT",
+          "title": "Hyperkähler varieties and their relation to Shimura stacks",
+          "citation": "W. P. Bindt, Hyperkähler varieties and their relation to Shimura stacks. 2021 thesis, (2.1), Lemma 2.1.3, Example 2.2.1, Theorems 2.2.2, 2.3.3, 4.2.4 and 4.5.2, Lemma 4.3.1.",
+          "urls": [
+            "https://pure.uva.nl/ws/files/54829137/Thesis.pdf",
+            "https://pure.uva.nl/ws/files/54829137/Thesis.pdf#page=46",
+            "https://pure.uva.nl/ws/files/54829137/Thesis.pdf#page=58"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "2021 thesis, (2.1), Lemma 2.1.3, Example 2.2.1, Theorems 2.2.2, 2.3.3, 4.2.4 and 4.5.2, Lemma 4.3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-PERIOD",
+                "EXT-HK-EVEN-SPIN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-SONG",
+          "title": "On the image of the period map for polarized hyperkähler manifolds",
+          "citation": "J. Song, On the image of the period map for polarized hyperkähler manifolds. v2, Theorem 3.1 and Table 1, lattice and monodromy descriptions.",
+          "urls": [
+            "https://arxiv.org/pdf/2101.04791v2",
+            "https://arxiv.org/pdf/2101.04791v2#page=9"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v2, Theorem 3.1 and Table 1, lattice and monodromy descriptions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-PARALLEL-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-MARKMAN",
+          "title": "A survey of Torelli and monodromy results for holomorphic-symplectic varieties",
+          "citation": "E. Markman, A survey of Torelli and monodromy results for holomorphic-symplectic varieties. v3, Theorem 1.3(2) and Lemma 9.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1101.4606v3",
+            "https://arxiv.org/pdf/1101.4606v3#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v3, Theorem 1.3(2) and Lemma 9.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-PARALLEL-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-MARKMAN-KUM",
+          "title": "The monodromy of generalized Kummer varieties and algebraic cycles on their intermediate Jacobians",
+          "citation": "E. Markman, The monodromy of generalized Kummer varieties and algebraic cycles on their intermediate Jacobians. v4, (1.3)–(1.4) and Theorem 1.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1805.11574v4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v4, (1.3)–(1.4) and Theorem 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-PARALLEL-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-OG6",
+          "title": "Monodromy and birational geometry of O’Grady’s sixfolds",
+          "citation": "G. Mongardi and A. Rapagnetta, Monodromy and birational geometry of O’Grady’s sixfolds. v2, Theorems 1.2(2) and 1.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1909.07173v2",
+            "https://arxiv.org/pdf/1909.07173v2#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v2, Theorems 1.2(2) and 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-PARALLEL-TRANSPORT",
+                "EXT-HK-WALL-SQUARES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-ONORATI",
+          "title": "On the monodromy group of desingularised moduli spaces of sheaves on K3 surfaces",
+          "citation": "C. Onorati, On the monodromy group of desingularised moduli spaces of sheaves on K3 surfaces. v5, Theorem 5.4.",
+          "urls": [
+            "https://arxiv.org/pdf/2002.04129v5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v5, Theorem 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-PARALLEL-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-OGUISO",
+          "title": "No cohomologically trivial non-trivial automorphism of generalized Kummer manifolds",
+          "citation": "K. Oguiso, No cohomologically trivial non-trivial automorphism of generalized Kummer manifolds. v4, Theorems 1.1 and 1.2 as recalled for the two series.",
+          "urls": [
+            "https://arxiv.org/pdf/1208.3750v4",
+            "https://arxiv.org/pdf/1208.3750"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v4, Theorems 1.1 and 1.2 as recalled for the two series",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-POLARIZED-INERTIA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-WANDEL",
+          "title": "Automorphisms of O’Grady’s manifolds acting trivially on cohomology",
+          "citation": "G. Mongardi and M. Wandel, Automorphisms of O’Grady’s manifolds acting trivially on cohomology. v2, Theorems 2.1 and 4.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1411.0759v2",
+            "https://arxiv.org/pdf/1411.0759"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v2, Theorems 2.1 and 4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-POLARIZED-INERTIA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-AMERIK",
+          "title": "Rational curves on hyperkähler manifolds",
+          "citation": "E. Amerik and M. Verbitsky, Rational curves on hyperkähler manifolds. v1, Theorem 1.19.",
+          "urls": [
+            "https://arxiv.org/pdf/1401.0479v1",
+            "https://arxiv.org/pdf/1401.0479"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v1, Theorem 1.19",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-WALL-SQUARES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-VIKULOVA",
+          "title": "An elementary description of nef cone for irreducible holomorphic symplectic manifolds",
+          "citation": "A. V. Vikulova, An elementary description of nef cone for irreducible holomorphic symplectic manifolds. v3, Theorems 1.7 and 1.9, bounds on dual squares.",
+          "urls": [
+            "https://arxiv.org/pdf/2401.08456v3",
+            "https://arxiv.org/pdf/2401.08456v3#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v3, Theorems 1.7 and 1.9, bounds on dual squares",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-WALL-SQUARES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-OG10",
+          "title": "Birational geometry of irreducible holomorphic symplectic tenfolds of O’Grady type",
+          "citation": "G. Mongardi and C. Onorati, Birational geometry of irreducible holomorphic symplectic tenfolds of O’Grady type. v3, Proposition 5.4 and Theorem 5.5.",
+          "urls": [
+            "https://arxiv.org/pdf/2010.12511v3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v3, Proposition 5.4 and Theorem 5.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-WALL-SQUARES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-NERON",
+          "title": "HeightConjecture.Statement",
+          "citation": "Alpöge, Anonymous and Claude, HeightConjecture.Statement. Sutherland d4095ece project 03, StableNeronHeightWith, ForAllVarieties, RegularOn and DegreeBelow.",
+          "urls": [
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/statements/HeightConjecture.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/03-effective-mordell-skolem-ridout/src/Statements/HeightConjectureProved.lean",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "Sutherland d4095ece project 03, StableNeronHeightWith, ForAllVarieties, RegularOn and DegreeBelow",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-NERON-HEIGHT",
+                "ARITH-HK-HEIGHT-TRANSLATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-PAZUKI",
+          "title": "Theta height and Faltings height",
+          "citation": "F. Pazuki, Theta height and Faltings height. v2, Corollary 1.3(2), §§2.2–2.3, Proposition 2.5 and Definition 2.6.",
+          "urls": [
+            "https://arxiv.org/pdf/0907.1458v2",
+            "https://arxiv.org/pdf/0907.1458v2#page=7"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "v2, Corollary 1.3(2), §§2.2–2.3, Proposition 2.5 and Definition 2.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HK-THETA",
+                "ARITH-HK-AMBIENT-COUNT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HK-GOEL-ABELIAN",
+          "title": "Effective Shafarevich, isogeny, and unfixed-conductor Northcott bounds for abelian varieties",
+          "citation": "D. Goel, Effective Shafarevich, isogeny, and unfixed-conductor Northcott bounds for abelian varieties. 2612.01092v1, Lemma 2.1 and §4, height normalization and counting strategy.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01092v1",
+            "https://hexagonmath.org/pdf/2612.01092v1#page=15",
+            "https://hexagonmath.org/pdf/2612.01092v1#page=9"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+              "locator": "2612.01092v1, Lemma 2.1 and §4, height normalization and counting strategy",
+              "role": "context",
+              "nodes": [
+                "ARITH-HK-HEIGHT-TRANSLATION",
+                "ARITH-HK-AMBIENT-COUNT"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1287850,6 +1288827,163 @@
           ],
           "explanation": "Exact cubic specializations, counts, derivatives and coverage of the switching labels.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HYPERKAHLER_SHAFAREVICH.md",
+          "sha256": "a458ea6d429d7b0b4616a3c7baa0d3f5c760b6f25b81c6dfd1d78291992244ba",
+          "role": "proof",
+          "claims": [
+            "ARITH-HK-UNIFORM-LIFT",
+            "ARITH-HK-TRACE-PROJECTION",
+            "ARITH-HK-SMALL-CHAMBER",
+            "ARITH-HK-AMPLITUDE",
+            "ARITH-HK-INTEGRAL-EXTENSIONS",
+            "ARITH-HK-PICARD-LIST",
+            "ARITH-HK-HEIGHT-TRANSLATION",
+            "ARITH-HK-AMBIENT-COUNT",
+            "ARITH-HK-TWIST-COUNT",
+            "ARITH-HK-GOEL-7-2",
+            "ARITH-HK-GEOMETRIC-COUNT"
+          ],
+          "dependencies": [
+            "EXT-HK-WALL-SQUARES",
+            "EXT-HK-PARALLEL-TRANSPORT",
+            "EXT-HK-POLARIZED-INERTIA",
+            "EXT-HK-PERIOD",
+            "EXT-HK-EVEN-SPIN",
+            "EXT-HK-NERON-HEIGHT",
+            "EXT-HK-THETA",
+            "EXT-K3-REGULAR-GEOMETRIC-END",
+            "EXT-K3-ABELIAN-REALIZATION",
+            "EXT-K3-GOEL-NORM-FREE-PPAV"
+          ],
+          "gaps": [
+            "GAP-ARITH-HK-ALL-TYPES",
+            "VERIFY-ARITH-HK-SHAFAREVICH"
+          ],
+          "explanation": "Uniform level, trace projection, prescribed chambers, bounded-degree Picard lists, arithmetic descent and two distinct Shafarevich counts.",
+          "statements": [
+            {
+              "locator": "Theorem (Four deformation types).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (Four deformation types).",
+              "nodes": [
+                "ARITH-HK-GOEL-7-2"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Uniform level three).",
+              "kind": "proposition",
+              "line": 114,
+              "title": "Proposition (Uniform level three).",
+              "nodes": [
+                "ARITH-HK-UNIFORM-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Trace projection and Picard discriminant).",
+              "kind": "proposition",
+              "line": 243,
+              "title": "Proposition (Trace projection and Picard discriminant).",
+              "nodes": [
+                "ARITH-HK-TRACE-PROJECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Small vector in every chamber).",
+              "kind": "lemma",
+              "line": 349,
+              "title": "Lemma (Small vector in every chamber).",
+              "nodes": [
+                "ARITH-HK-SMALL-CHAMBER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Polarization over the ground field).",
+              "kind": "corollary",
+              "line": 405,
+              "title": "Corollary (Polarization over the ground field).",
+              "nodes": [
+                "ARITH-HK-AMPLITUDE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Integral extensions with an ample vector).",
+              "kind": "lemma",
+              "line": 450,
+              "title": "Lemma (Integral extensions with an ample vector).",
+              "nodes": [
+                "ARITH-HK-INTEGRAL-EXTENSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A finite list for geometric Picard lattices).",
+              "kind": "corollary",
+              "line": 492,
+              "title": "Corollary (A finite list for geometric Picard lattices).",
+              "nodes": [
+                "ARITH-HK-PICARD-LIST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Abelian height input).",
+              "kind": "lemma",
+              "line": 531,
+              "title": "Lemma (Abelian height input).",
+              "nodes": [
+                "ARITH-HK-HEIGHT-TRANSLATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Counting polarized abelian images).",
+              "kind": "lemma",
+              "line": 619,
+              "title": "Lemma (Counting polarized abelian images).",
+              "nodes": [
+                "ARITH-HK-AMBIENT-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Twists without integral polarizations).",
+              "kind": "lemma",
+              "line": 703,
+              "title": "Lemma (Twists without integral polarizations).",
+              "nodes": [
+                "ARITH-HK-TWIST-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Varying fields, using Goel's principally polarized count).",
+              "kind": "corollary",
+              "line": 785,
+              "title": "Corollary (Varying fields, using Goel's principally polarized count).",
+              "nodes": [
+                "ARITH-HK-GEOMETRIC-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Arbitrary deformation type).",
+              "kind": "open question",
+              "line": 815,
+              "title": "Open question (Arbitrary deformation type).",
+              "nodes": [
+                "GAP-ARITH-HK-ALL-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },
