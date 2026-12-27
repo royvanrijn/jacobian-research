@@ -327,6 +327,8 @@ Thus for \(Y\le1\) retain only mixed lists satisfying
 \(\sum_{\rm shared}(b_i-a_i)=1\), including at the critical value.
 By the [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
 retain only \(N-1<10^{72}\) for **every** \(Y\).
+For \(Y\le1\) the [first mark comparison](MULTIVARIATE_CRITICAL_QUEUE.md)
+strengthens this to \(N-1<10^{51}\), including \(Y=1\).
 For \(Y<1\) exclude
 \[
                      (N-1)(1-Y)^3\ge2400Y
