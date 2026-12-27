@@ -115610,6 +115610,8 @@ The m+2 prime bound covers every pair in the marked graph. Subset queries on the
 
 For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 
+On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md)
@@ -115991,6 +115993,62 @@ For the weight-3/2 form at level 1724, a common square gives unconditional syndr
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The 431 ordinary comparison gives the valuation from full two-power Selmer length. The two BSD hypotheses give separate conditional routes. The syndrome theorem uses none of these inputs.
+
+### COMB-THETA-RADO
+
+[The Rado graph and perfect matchings in a single Fourier expansion](combinatorics/THETA_GRAPH.md)
+
+**Exact scope:** On every even set of 2s odd primes with (p/431)=−1 use the product n, multiplied by 23 exactly when the product is 1 modulo four. The level-1724 coefficient c(n) divided by 2^s is integral and its parity is the perfect matching parity of the 431 graph. On primes 13 modulo 1724, c(23pq)=2 modulo four gives the Rado graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses preservation of the marked two-Selmer conditions by −23, the internal ordinary comparison and the uniform theta formula. Direct lattice counts checked against cubic-field determinants at 78 indices with Sage 10.9.
+
+### COMB-THETA-CODE-DISTRIBUTIONS
+
+[Every binary linear code as a uniform distribution of squarefree coefficient bits](combinatorics/THETA_GRAPH.md)
+
+**Exact scope:** Varying one transposition prime in the matching test gives exactly uniform distributions on binary linear codes. For h>=2 a pool of at most 6h primes fixed before the code realizes every dimension b<=h in any length via c(M_j q)/2^h modulo two for q=3 modulo four with (q/431)=−1. Each M_j has 2h−1 distinct factors. Relative density 2^(−b) per word persists in compatible fixed progressions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Perfect matching expansion at the varying prime, then a determinant on two equal parts and a strong blocking set. Four explicit words checked by direct lattice counts. No uniform assertion for growing prefixes.
+
+### COMB-THETA-MATROID-BASES
+
+[All bases of any binary matroid from one coefficient bit per subset](combinatorics/THETA_GRAPH.md)
+
+**Exact scope:** One fixed product of b primes per positive rank b and one fresh prime per label suffice. A b-set is a basis exactly when the coefficient at the combined squarefree product is 2^b modulo 2^(b+1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply the determinant construction to a binary representation. Only one of the fixed primes is 3 modulo four.
+
+### COMB-THETA-NONZERO-LAWS
+
+[Uniform codeword laws with all coefficients nonzero](combinatorics/THETA_GRAPH.md)
+
+**Exact scope:** On the fixed squarefree blocks of the negative 431 coloured graph, c(3 times an even subproduct) never vanishes and after removing one factor of two per pair has the matching parity. Every binary linear code occurs uniformly by varying a single block. The joint law with the excess pair valuations k_a has mass 2^(−sum(k_a+1)) on the word determined by their zero indicators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the progression of underlying transposition primes and the constructed sequence density from the coloured graph. There is no higher valuation law here on bare prime pairs.
 
 ### COMB-CDC-431
 

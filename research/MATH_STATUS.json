@@ -164739,6 +164739,190 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_theta_graph.py",
+          "artifact_hash": "sha256:ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRAPH.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-RADO",
+          "title": "The Rado graph and perfect matchings in a single Fourier expansion",
+          "scope": "On every even set of 2s odd primes with (p/431)=−1 use the product n, multiplied by 23 exactly when the product is 1 modulo four. The level-1724 coefficient c(n) divided by 2^s is integral and its parity is the perfect matching parity of the 431 graph. On primes 13 modulo 1724, c(23pq)=2 modulo four gives the Rado graph.",
+          "proof_type": "written",
+          "verification_note": "Uses preservation of the marked two-Selmer conditions by −23, the internal ordinary comparison and the uniform theta formula. Direct lattice counts checked against cubic-field determinants at 78 indices with Sage 10.9.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+              "locator": "Theorem (The full graph and its matching congruences)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_graph.py",
+          "artifact_hash": "sha256:ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRAPH.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-CODE-DISTRIBUTIONS",
+          "title": "Every binary linear code as a uniform distribution of squarefree coefficient bits",
+          "scope": "Varying one transposition prime in the matching test gives exactly uniform distributions on binary linear codes. For h>=2 a pool of at most 6h primes fixed before the code realizes every dimension b<=h in any length via c(M_j q)/2^h modulo two for q=3 modulo four with (q/431)=−1. Each M_j has 2h−1 distinct factors. Relative density 2^(−b) per word persists in compatible fixed progressions.",
+          "proof_type": "written",
+          "verification_note": "Perfect matching expansion at the varying prime, then a determinant on two equal parts and a strong blocking set. Four explicit words checked by direct lattice counts. No uniform assertion for growing prefixes.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+              "locator": "Theorem (Classification of joint distributions)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRAPH.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-THETA-MATROID-BASES",
+          "title": "All bases of any binary matroid from one coefficient bit per subset",
+          "scope": "One fixed product of b primes per positive rank b and one fresh prime per label suffice. A b-set is a basis exactly when the coefficient at the combined squarefree product is 2^b modulo 2^(b+1).",
+          "proof_type": "written",
+          "verification_note": "Apply the determinant construction to a binary representation. Only one of the fixed primes is 3 modulo four.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+              "locator": "Corollary (Binary matroid bases)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRAPH.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-THETA-NONZERO-LAWS",
+          "title": "Uniform codeword laws with all coefficients nonzero",
+          "scope": "On the fixed squarefree blocks of the negative 431 coloured graph, c(3 times an even subproduct) never vanishes and after removing one factor of two per pair has the matching parity. Every binary linear code occurs uniformly by varying a single block. The joint law with the excess pair valuations k_a has mass 2^(−sum(k_a+1)) on the word determined by their zero indicators.",
+          "proof_type": "written",
+          "verification_note": "Use the progression of underlying transposition primes and the constructed sequence density from the coloured graph. There is no higher valuation law here on bare prime pairs.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+              "locator": "Corollary (Uniform codewords without vanishing)."
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_cycle_covers.py",
           "artifact_hash": "sha256:1aa257c8bb6514f55f142bd55366bf7d437c8dfe595dc186aba8969296e63d86",
           "independent_replay": false,
@@ -166023,7 +166207,8 @@
         "The order-52 result does not establish that these are the smallest counterexamples.",
         "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
         "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.",
-        "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD."
+        "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.",
+        "On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed."
       ]
     },
     {
@@ -775507,6 +775692,74 @@
         }
       },
       {
+        "id": "RULE-COMB-THETA-RADO",
+        "premises": [
+          "COMB-CODE-THETA-FORM",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-RADO-MATCHINGS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-RADO-TATE-CUBIC"
+        ],
+        "conclusion": "COMB-THETA-RADO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRAPH.md",
+          "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+          "locator": "Theorem (The full graph and its matching congruences)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-CODE-DISTRIBUTIONS",
+        "premises": [
+          "COMB-THETA-RADO",
+          "ARITH-HECKE-RADO-SELMER"
+        ],
+        "conclusion": "COMB-THETA-CODE-DISTRIBUTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRAPH.md",
+          "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+          "locator": "Theorem (Classification of joint distributions)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-MATROID-BASES",
+        "premises": [
+          "COMB-THETA-RADO",
+          "COMB-THETA-CODE-DISTRIBUTIONS",
+          "ARITH-HECKE-RADO-SELMER"
+        ],
+        "conclusion": "COMB-THETA-MATROID-BASES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRAPH.md",
+          "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+          "locator": "Corollary (Binary matroid bases)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-NONZERO-LAWS",
+        "premises": [
+          "COMB-THETA-RADO",
+          "COMB-THETA-CODE-DISTRIBUTIONS",
+          "ARITH-HECKE-RADO-COLOURS",
+          "ARITH-HECKE-RADO-COEFFICIENTS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "COMB-THETA-NONZERO-LAWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRAPH.md",
+          "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+          "locator": "Corollary (Uniform codewords without vanishing)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -883292,6 +883545,15 @@
                 "ARITH-HECKE-RADO-SELMER",
                 "ARITH-HECKE-RADO-EXAMPLES"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "locator": "Lemma 2.10 on unchanged local conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-THETA-RADO",
+                "EXT-HECKE-RADO-UNCHANGED-PLACES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -913752,6 +914014,32 @@
           ]
         },
         {
+          "id": "REF-COMB-STRONG-BLOCKING-EXPANDERS",
+          "title": "Strong blocking sets and minimal codes from expander graphs",
+          "citation": "Noga Alon, Anurag Bishnoi, Shagnik Das and Alessandro Neri, arXiv:2305.15297v1, §2.",
+          "identifiers": {
+            "arxiv": "2305.15297"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2305.15297#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Definition 2.6, Remark 2.7 and Theorems 2.8 and 2.11 on page 5. The binary existence bound used here is proved directly.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "locator": "Definition 2.6 and Theorems 2.8 and 2.11 on strong blocking sets and the binary bound",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-CODE-DISTRIBUTIONS"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-COMB-CHINBURG-ZHANG-HILBERT-CODES",
           "title": "Every Binary Self-Dual Code Arises From Hilbert Symbols",
           "citation": "Ted Chinburg and Ying Zhang, arXiv:1204.3115, Theorem 1.3, p. 2.",
@@ -919549,6 +919837,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-RADO-COLOURS"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "locator": "§§1.1–1.2 on the extension property",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-RADO"
               ]
             }
           ]
@@ -1257279,6 +1257575,86 @@
           ],
           "gaps": [],
           "explanation": "Exact counts on ten pair products and eight squarefree parts with four multipliers and exhaustive small binary decoder controls.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_GRAPH.md",
+          "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+          "role": "proof",
+          "claims": [
+            "COMB-THETA-RADO",
+            "COMB-THETA-CODE-DISTRIBUTIONS",
+            "COMB-THETA-MATROID-BASES",
+            "COMB-THETA-NONZERO-LAWS"
+          ],
+          "dependencies": [
+            "COMB-CODE-THETA-FORM",
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-RADO-MATCHINGS",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "COMB-THETA-RADO",
+            "COMB-THETA-CODE-DISTRIBUTIONS",
+            "ARITH-HECKE-RADO-COLOURS",
+            "ARITH-HECKE-RADO-COEFFICIENTS"
+          ],
+          "gaps": [],
+          "explanation": "The full Selmer graph at 431 in Fourier coefficients, the matching congruences, uniform codeword distributions and binary matroid bases.",
+          "statements": [
+            {
+              "locator": "Theorem (The full graph and its matching congruences).",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem (The full graph and its matching congruences).",
+              "nodes": [
+                "COMB-THETA-RADO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Classification of joint distributions).",
+              "kind": "theorem",
+              "line": 112,
+              "title": "Theorem (Classification of joint distributions).",
+              "nodes": [
+                "COMB-THETA-CODE-DISTRIBUTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Binary matroid bases).",
+              "kind": "corollary",
+              "line": 194,
+              "title": "Corollary (Binary matroid bases).",
+              "nodes": [
+                "COMB-THETA-MATROID-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Uniform codewords without vanishing).",
+              "kind": "corollary",
+              "line": 213,
+              "title": "Corollary (Uniform codewords without vanishing).",
+              "nodes": [
+                "COMB-THETA-NONZERO-LAWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_theta_graph.py",
+          "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-RADO",
+            "COMB-THETA-CODE-DISTRIBUTIONS"
+          ],
+          "gaps": [],
+          "explanation": "Direct theta counts against cubic-field determinants, including a complete four-word example.",
           "statements": []
         },
         {
