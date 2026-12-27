@@ -336,6 +336,11 @@ For \(Y<1\) exclude
 by the [marked queue calculation](MULTIVARIATE_SUBCRITICAL_EXPLORATION.md).
 This strengthens the [earlier subcritical bound](MULTIVARIATE_PRIVATE_ONE_SUBCRITICAL.md)
 on the remaining orders.
+The [root radius comparison](MULTIVARIATE_SUPERCRITICAL_ROOT_RADIUS.md)
+excludes unequal total degrees through
+\(Y\le1+1/(5(N-1)^{1/3})\). Also exclude profiles passing either
+radius inequality with its corresponding degree condition in (3)
+of that theorem.
 For \(Y>1\) exclude
 \[
                   \tau=\min(1,Y-1),\qquad (N-1)\tau^4\ge10^{13}(1+\log(5/(2\tau))).
