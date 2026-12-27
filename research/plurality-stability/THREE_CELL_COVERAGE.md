@@ -956,6 +956,11 @@ partition. The integrated correction remains open.
    threshold to a window with arbitrary three-label tails.
    The first recut coefficient in DPC2 (6) can be replaced
    by 11.8 across all 132 intervals.
+   [SSP1–SSP3](THREE_CELL_SIGNED_SPLICE.md) bound the first
+   midpoint moment for arbitrary compact tripod changes.
+   On the recuts the first-order drift uses net label transfers
+   and the remaining area cost is quadratic in the noise scale.
+   Together with BCW2 the terminal upper bound is below .03402.
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops

@@ -406039,7 +406039,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
+            "sha256": "ef5615f5ef9c74e560f0b0e06c18835a2fc0978b5fec6e9570f1b58ead40a177",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -407156,11 +407156,16 @@
             "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
             "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
             "locator": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+            "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+            "locator": "SSP1–SSP3 extract signed net transfers from the first midpoint moment for arbitrary compact tripod changes and improve the recut comparison."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), replace the area cost in DPC2 (7) by a signed comparison on the three flat sides using BCW1 and extend the MR2 winner-depth tests. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), use SSP2 (4) with common signed mass changes across recuts, recheck the first fit and sector tests and extend the MR2 winner-depth and DPC4 contact bounds. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -412609,7 +412614,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
+            "sha256": "ef5615f5ef9c74e560f0b0e06c18835a2fc0978b5fec6e9570f1b58ead40a177",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -413726,9 +413731,14 @@
             "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
             "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
             "locator": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+            "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+            "locator": "SSP1–SSP3 extract signed net transfers from the first midpoint moment for arbitrary compact tripod changes and improve the recut comparison."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), replace the area cost in DPC2 (7) by a signed comparison on the three flat sides using BCW1 and extend the MR2 winner-depth tests. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), use SSP2 (4) with common signed mass changes across recuts, recheck the first fit and sector tests and extend the MR2 winner-depth and DPC4 contact bounds. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -452611,7 +452621,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
+            "sha256": "ef5615f5ef9c74e560f0b0e06c18835a2fc0978b5fec6e9570f1b58ead40a177",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -452778,10 +452788,15 @@
             "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
             "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
             "locator": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+            "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+            "locator": "SSP1–SSP3 extract signed net transfers from the first midpoint moment for arbitrary compact tripod changes and improve the recut comparison."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), replace the area cost in DPC2 (7) by a signed comparison on the three flat sides using BCW1 and extend the MR2 winner-depth tests. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), use SSP2 (4) with common signed mass changes across recuts, recheck the first fit and sector tests and extend the MR2 winner-depth and DPC4 contact bounds. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -493373,6 +493388,142 @@
         "origin": "internal",
         "topics": [
           "jacobian"
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIGNED-SPLICE",
+        "title": "First midpoint moment of an arbitrary compact tripod change",
+        "kind": "claim",
+        "scope": "In noise units for a measurable change of a tripod supported in a disk of radius Q >= 1300 about its vertex, the signed first midpoint moment of the ordered cut plus 2 f times the sum of the score vectors weighted by the ordinary net label areas has norm at most 1.5 Q J + 19 sqrt(Q J), where J is the ordered relative cut.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+            "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+            "locator": "SSP1 (1) and (3)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_splice.py",
+            "sha256": "9a5a2e0f52290f4d3c3c248125a2b93a9bb4d4717bbbfe934f4a93e3ecaa5792",
+            "locator": "Directed scalar checks for SSP1 (1) and (3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TWO_SIDED_ANCHORS.md",
+            "sha256": "d6ce0b71d1d3783276ef17011dea31ae92824a388c8ca81e462db0eba69f1cb4",
+            "locator": "TSA1 (2)–(4)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
+            "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
+            "locator": "DPC2 area bound"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md",
+            "sha256": "0e12f730dee84d6c73ea443be8934b787379cf1f03db20da954405fd2fc968d0",
+            "locator": "MP3 affine drift extraction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md",
+            "sha256": "e0530a3f1d21493a4201596a6c9c30c97b52fc6e52ec5d6eaf827845c35cc2ec",
+            "locator": "EP3 bracket"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_TANGENTIAL_WEIGHT.md",
+            "sha256": "4f67dd622ea703c5ae22461a665c9f3c4481088dfcd186f9999589d9e0743894",
+            "locator": "TD2"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+        "title": "A weighted splice comparison with directional net transfers",
+        "kind": "claim",
+        "scope": "For the DPC2 maximizing-partition comparison with mixed integral through displacement 11, physical vertex norm <= 6.31, 1300 <= Q <= 50000 and 0 < e <= 2 times 10^(-8), (4) retains the signed net label drift and charges the total changed area only at order e^2. No assertion of existence of the initial fit on that whole range.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+            "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+            "locator": "SSP2 (4)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_splice.py",
+            "sha256": "9a5a2e0f52290f4d3c3c248125a2b93a9bb4d4717bbbfe934f4a93e3ecaa5792",
+            "locator": "Directed scalar checks for SSP2 (4)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
+            "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
+            "locator": "DPC2 (7)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARED_RADIAL_BUDGET.md",
+            "sha256": "0db7dae508755cc7775fc23a82a03b4e445cf349b46c6118d72ede0de004d44a",
+            "locator": "SRB2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_SECTOR_CHANGES.md",
+            "sha256": "1691c1ec6a0510edc90961d24d627781442de43845d19acd3b47201730af476e",
+            "locator": "PSC2 signed mixed cost"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIGNED-SPLICE-RECUT",
+        "title": "Sharper recuts by counting net losses and gains",
+        "kind": "claim",
+        "scope": "In SSP2 for J <= .0004 Q the coefficients in (2) are 12.3 and 490, improving 12.3 to 11.5 for Q >= 20000. With BCW2 the final root bound on the 132 DPC2 intervals is below .03402. No new correlation interval.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+            "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+            "locator": "SSP3 (2) and recursive check"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_splice.py",
+            "sha256": "9a5a2e0f52290f4d3c3c248125a2b93a9bb4d4717bbbfe934f4a93e3ecaa5792",
+            "locator": "Directed scalar checks for SSP3 (2) and recursive check"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
+            "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
+            "locator": "DPC2 area estimates and induction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TWO_SIDED_ANCHORS.md",
+            "sha256": "d6ce0b71d1d3783276ef17011dea31ae92824a388c8ca81e462db0eba69f1cb4",
+            "locator": "TSA1 moving anchor"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIRED_SECTOR_CHANGES.md",
+            "sha256": "1691c1ec6a0510edc90961d24d627781442de43845d19acd3b47201730af476e",
+            "locator": "PSC1 missing count"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+            "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+            "locator": "BCW2"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_double_projection.py",
+            "sha256": "aefbc80e51c0cee5c033875d3848f9d62d100ad3991b8a7c91033c901bf234bc",
+            "locator": "Original row checks"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_binary_windows.py",
+            "sha256": "8e97cdc5a99d1db3b9cc9a92c248db0fa65394014ca87071e5885e53b3465be5",
+            "locator": "First recut"
+          }
         ]
       }
     ],
@@ -734943,7 +735094,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
+          "sha256": "ef5615f5ef9c74e560f0b0e06c18835a2fc0978b5fec6e9570f1b58ead40a177",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -734958,7 +735109,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
+          "sha256": "ef5615f5ef9c74e560f0b0e06c18835a2fc0978b5fec6e9570f1b58ead40a177",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -767946,6 +768097,60 @@
           "locator": "Theorem PlanarTotalDegree164."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIGNED-SPLICE",
+        "premises": [
+          "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1558",
+          "PIS-THREE-CELL-NEAR-ONE-EXACT-GAUSSIAN-PINNING",
+          "PIS-THREE-CELL-NEAR-ONE-PRICED-MOVING-POSE-PINNING",
+          "PIS-THREE-CELL-TWO-SIDED-AREA"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-SPLICE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+          "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+          "locator": "SSP1 (1) and (3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+        "premises": [
+          "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+          "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+          "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+          "PIS-THREE-CELL-SIGNED-SPLICE"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+          "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+          "locator": "SSP2 (4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIGNED-SPLICE-RECUT",
+        "premises": [
+          "PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+          "PIS-THREE-CELL-DOUBLE-PROJECTION-FIT",
+          "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+          "PIS-THREE-CELL-PAIRED-SECTOR-AREA",
+          "PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+          "PIS-THREE-CELL-TWO-SIDED-AREA"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-SPLICE-RECUT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+          "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+          "locator": "SSP3 (2) and recursive check"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1181309,7 +1181514,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
+          "sha256": "ef5615f5ef9c74e560f0b0e06c18835a2fc0978b5fec6e9570f1b58ead40a177",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1181754,7 +1181959,10 @@
             "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-17-DPC",
             "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-17-DPC",
             "PIS-THREE-CELL-BINARY-WINDOWS",
-            "PIS-THREE-CELL-BINARY-WINDOW-RECUT"
+            "PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+            "PIS-THREE-CELL-SIGNED-SPLICE",
+            "PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+            "PIS-THREE-CELL-SIGNED-SPLICE-RECUT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1236131,6 +1236339,60 @@
           "statements": [],
           "gaps": [],
           "explanation": "Square-face sheet counts and scalar remainder, 974 further initial states, necessary continuations and a nonzero quadratic-field moment."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIGNED_SPLICE.md",
+          "sha256": "8d4ede84abcc6a53262b177551662a1d0fb77bf31e84514c696967c6248ad38d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-SPLICE",
+            "PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+            "PIS-THREE-CELL-SIGNED-SPLICE-RECUT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+            "PIS-THREE-CELL-DOUBLE-PROJECTION-FIT",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1558",
+            "PIS-THREE-CELL-NEAR-ONE-EXACT-GAUSSIAN-PINNING",
+            "PIS-THREE-CELL-NEAR-ONE-PRICED-MOVING-POSE-PINNING",
+            "PIS-THREE-CELL-PAIRED-SECTOR-AREA",
+            "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+            "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+            "PIS-THREE-CELL-TWO-SIDED-AREA"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "SSP1–SSP3 extract signed net transfers from the first midpoint moment for arbitrary compact tripod changes and improve the recut comparison."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_splice.py",
+          "sha256": "9a5a2e0f52290f4d3c3c248125a2b93a9bb4d4717bbbfe934f4a93e3ecaa5792",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-SPLICE",
+            "PIS-THREE-CELL-SIGNED-SPLICE-COMPARISON",
+            "PIS-THREE-CELL-SIGNED-SPLICE-RECUT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+            "PIS-THREE-CELL-DOUBLE-PROJECTION-FIT",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1558",
+            "PIS-THREE-CELL-NEAR-ONE-EXACT-GAUSSIAN-PINNING",
+            "PIS-THREE-CELL-NEAR-ONE-PRICED-MOVING-POSE-PINNING",
+            "PIS-THREE-CELL-PAIRED-SECTOR-AREA",
+            "PIS-THREE-CELL-PAIRED-SECTOR-FIT",
+            "PIS-THREE-CELL-PAIRED-WEIGHTED-CUT",
+            "PIS-THREE-CELL-TWO-SIDED-AREA"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of the affine error, weighted comparison, net transfer coefficients and all 132 recut ranges in SSP1–SSP3."
         }
       ]
     },
