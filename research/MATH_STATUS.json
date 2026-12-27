@@ -164282,6 +164282,88 @@
           "bounds": []
         },
         {
+          "id": "ARITH-HECKE-LAMBDA-TRANSITION",
+          "title": "Poisson thresholds and a relative count for individual cyclotomic degrees at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). The fibre count is asymptotic to C(U,1) X H(z) W_k/(2(log X)^(2/3)) with (2), (3), (8). Its vector of counts of contributions 2^j has total variation error o(1) from independent Poissons of means t/2^j conditioned on the weighted sum k. For k=o(t) the counts from j=2 on are within o(1) of independent tilted Poissons. At k/t^(1−1/w)→c finite for fixed j≥2 and w=2^(j−1), the j-th count tends to Poisson(2^(w−j)c^w) and all higher counts vanish in probability.",
+          "canonical_source": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof by logarithmic prime weighting, reciprocal draws and Poisson tilting. The exponent in the upper range is sufficient and no optimality is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+              "locator": "Theorem (Counts and the prime contributions)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Mean of the limiting Poisson count of contributions 2^j at its threshold",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). Fix j≥2, w=2^(j−1), k/t^(1−1/w)→c∈[0,∞).",
+              "sense": "exact",
+              "expression": "2^(w−j)c^w"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+          "title": "From fixed degree to the universal Selmer path at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). The joint law of the contribution counts and entire Selmer path differs in total variation by o(1) from Q_k times the alternating nullity chain started at k+Binomial(k,1/4) and observed after the first transition. The fair-parity universal path may replace this law exactly when k→∞.",
+          "canonical_source": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using a random alternating block at base Selmer dimension zero, Smith I on the denser fibres and higher pairings along three-cycle primes on sparse fibres. No uniform error from the fixed-degree theorem is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+              "locator": "Theorem (Selmer paths through the transition)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-LAMBDA-TRANSITION-SHA",
+          "title": "When the rank and two-primary group law becomes universal at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). The joint law of the counts, rational rank and full two-primary Sha differs by o(1) in total variation from Q_k times the group image of P_k in (5). The universal rank and group law (10) holds exactly when k→∞ within this range. Without an upper range, first-occurrence cutoffs disprove unrestricted universality.",
+          "canonical_source": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the low-corank converse at two to identify rank one and finite Sha on paths reaching one. No independent review of the extension or the imported preprint is recorded.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+              "locator": "Corollary (Rank and the whole two-primary group)."
+            }
+          ],
+          "bounds": []
+        },
+        {
           "id": "ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL",
           "title": "A joint local limit for the Tamagawa sum and cyclotomic λ",
           "state": "proved",
@@ -166498,6 +166580,7 @@
         "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. The prime 10687 works for s=2. For every fixed finite abelian two-group B there is a positive-density family of rank-one twists of 431a with full two-primary Sha B ⊕ B visible under one inclusion at the primitive level. Both signs at 10687 and 1663 give the mixed orders four and eight. The rational lines use the December finiteness preprint. No individual twist, general elliptic case or external review is claimed.",
         "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.",
+        "At 431, for λ=2+2k and log(2+k)=o(√L), the rank and two-primary group law is universal exactly when k→∞. The prime counts change separately. At k/√t→c with t=2L/3, the count of contributions of four tends to Poisson(c²).",
         "At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even and asymptotically Gaussian with centering 5L/6 and scale √(7L/6). The local law prescribes V, λ and the full two-primary group together. The Gaussian and even group laws persist on every central λ fibre. Rational rank zero uses the low-corank converse. Summing the local errors over groups at fixed V remains open.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
@@ -800295,6 +800378,61 @@
         }
       },
       {
+        "id": "RULE-HECKE-LAMBDA-TRANSITION",
+        "premises": [
+          "ARITH-HECKE-ST-PETERSBURG",
+          "ARITH-HECKE-FIXED-LAMBDA-SHA",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-LAMBDA-TRANSITION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+          "locator": "Theorem (Counts and the prime contributions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LAMBDA-TRANSITION-SELMER",
+        "premises": [
+          "ARITH-HECKE-LAMBDA-TRANSITION",
+          "ARITH-HECKE-FIXED-LAMBDA-SHA",
+          "ARITH-HECKE-FIXED-LAMBDA-FORMS",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+          "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+          "locator": "Theorem (Selmer paths through the transition)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LAMBDA-TRANSITION-SHA",
+        "premises": [
+          "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-LAMBDA-TRANSITION-SHA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+          "locator": "Corollary (Rank and the whole two-primary group)."
+        }
+      },
+      {
         "id": "RULE-HECKE-TAMAGAWA-LAMBDA-LOCAL",
         "premises": [
           "ARITH-HECKE-CYCLOTOMIC-MAIN-TWO",
@@ -872934,6 +873072,15 @@
                 "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
                 "ARITH-HECKE-ST-PETERSBURG"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "locator": "Theorems 1.4 and 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION",
+                "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -894830,6 +894977,14 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "locator": "Theorem 1.1 at p=2, p. 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION-SHA"
               ]
             }
           ],
@@ -918742,6 +918897,14 @@
                 "EXT-HECKE-SMITH-GRID-TESTS",
                 "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "locator": "v2, Propositions 3.16–17 and 3.22, (3.4), Example 4.4, Proposition 4.8, Definitions 4.17 and 4.19, Theorems 4.18 and 5.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -920283,6 +920446,14 @@
               "nodes": [
                 "ARITH-HECKE-FIXED-LAMBDA-FORMS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "locator": "Proposition 3.3, its proof (3.5)–(3.6), and Remark 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -921300,6 +921471,14 @@
                 "EXT-HECKE-SMITH-GRID-TESTS",
                 "ARITH-HECKE-ST-PETERSBURG-LOCAL",
                 "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "locator": "v2, Theorem 8.6 and Proposition 8.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
               ]
             }
           ]
@@ -929895,6 +930074,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ST-PETERSBURG"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "locator": "v2, §4, Theorem 4.1 and proof",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION"
               ]
             }
           ],
@@ -940993,6 +941180,69 @@
               "path": "arithmetic/HECKE_ST_PETERSBURG_LOCAL.md",
               "sha256": "c32c29b5412628cf13454bb4ff68061480e7529c15df8cbeb67a7d8bcf8e2400",
               "locator": "Theorem (Conditioning on rare payoff events)."
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-LAMBDA-TRANSITION",
+          "title": "Prescribed cyclotomic degree, grids and first pairings in the transition range",
+          "nodes": [
+            "ARITH-HECKE-LAMBDA-TRANSITION",
+            "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+            "ARITH-HECKE-LAMBDA-TRANSITION-SHA"
+          ],
+          "relation": "classical_method",
+          "application": "Count prime contributions on each fibre and check grid hypotheses there. Use the vanishing base group for the first matrix and three-cycle comparisons when identity coordinates are scarce.",
+          "inspection_scope": "Read the prescribed-degree hypotheses and construction, the symbol formula, bilinear and higher-layer hypotheses, prime theorem and exceptional-zero statements, the local cochain computation and the low-corank converse statement.",
+          "novelty_limit": "The imported arguments have their stated scopes. The moving-degree comparison and estimates within these fibres are internal arguments. No priority claim.",
+          "remaining_obligation": "Independent review of the relative profile count, partial matrix randomization and bounds on the restricted varieties in the sparse comparison.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-HATLEY-RAY-PRESCRIBED-LAMBDA",
+              "locator": "v2, §4, Theorem 4.1 and proof",
+              "statement": "A fixed-degree lower bound uses prescribed increasing primes under the ordinary squarefree-conductor hypotheses."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Propositions 3.16–17 and 3.22, (3.4), Example 4.4, Proposition 4.8, Definitions 4.17 and 4.19, Theorems 4.18 and 5.2",
+              "statement": "The double-coset formula and bilinear estimate control individual symbol tests. Higher transitions require ready grid classes."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Theorem 8.6 and Proposition 8.7",
+              "statement": "Effective Chebotarev with one possible exceptional quadratic field applies beyond a degree and discriminant threshold."
+            },
+            {
+              "paper_id": "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+              "locator": "Theorems 1.4 and 3.1",
+              "statement": "Abelian-subgroup Chebotarev gives explicit exceptional coefficients and a simple-zero region."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-MORGAN-TWIST",
+              "locator": "Proposition 3.3, its proof (3.5)–(3.6), and Remark 3.2",
+              "statement": "The cochain formula for the first pairing allows a local coboundary lift at primes of vanishing local cohomology."
+            },
+            {
+              "paper_id": "REF-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE-2026-10-07",
+              "locator": "Theorem 1.1 at p=2, p. 3",
+              "statement": "For a rational elliptic curve of full Selmer corank one at two the theorem gives rank one and finite Sha."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+              "locator": "Theorem (Counts and the prime contributions)."
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+              "locator": "Theorem (Selmer paths through the transition)."
+            },
+            {
+              "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+              "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+              "locator": "Corollary (Rank and the whole two-primary group)."
             }
           ]
         },
@@ -967025,6 +967275,65 @@
               "title": "Corollary (Elementary divisors at 250599).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-250599"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_LAMBDA_TRANSITION.md",
+          "sha256": "1d4f3f940b3b3baf8e831429e382a775fff6a741e8b6da30d5a8ca7a91a141c0",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-LAMBDA-TRANSITION",
+            "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+            "ARITH-HECKE-LAMBDA-TRANSITION-SHA"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-ST-PETERSBURG",
+            "ARITH-HECKE-FIXED-LAMBDA-SHA",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "ARITH-HECKE-FIXED-LAMBDA-FORMS",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SMITH-GRID-TESTS",
+            "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+            "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [],
+          "explanation": "Relative fibre counts, successive Poisson thresholds and the joint transition to universal Selmer, rank and group laws at 431.",
+          "statements": [
+            {
+              "locator": "Theorem (Counts and the prime contributions).",
+              "kind": "theorem",
+              "line": 49,
+              "title": "Theorem (Counts and the prime contributions).",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Selmer paths through the transition).",
+              "kind": "theorem",
+              "line": 75,
+              "title": "Theorem (Selmer paths through the transition).",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Rank and the whole two-primary group).",
+              "kind": "corollary",
+              "line": 90,
+              "title": "Corollary (Rank and the whole two-primary group).",
+              "nodes": [
+                "ARITH-HECKE-LAMBDA-TRANSITION-SHA"
               ],
               "mapping_kind": "exact-statement"
             }

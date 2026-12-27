@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22244 claim/source nodes, 17965 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 765; proved: 21225.
+The graph contains 22247 claim/source nodes, 17968 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 765; proved: 21228.
 
 The complete endpoint inventory contains 964 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9266,6 +9266,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.
 
+**Authored scope assessment:** At 431, for λ=2+2k and log(2+k)=o(√L), the rank and two-primary group law is universal exactly when k→∞. The prime counts change separately. At k/√t→c with t=2L/3, the count of contributions of four tends to Poisson(c²).
+
 **Authored scope assessment:** At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even and asymptotically Gaussian with centering 5L/6 and scale √(7L/6). The local law prescribes V, λ and the full two-primary group together. The Gaussian and even group laws persist on every central λ fibre. Rational rank zero uses the low-corank converse. Summing the local errors over groups at fixed V remains open.
 
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
@@ -12464,6 +12466,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-ST-PETERSBURG-LOCAL](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-ST-PETERSBURG-LOCAL-SHA](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-LAMBDA-TRANSITION](arithmetic/HECKE_LAMBDA_TRANSITION.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-LAMBDA-TRANSITION-SELMER](arithmetic/HECKE_LAMBDA_TRANSITION.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-LAMBDA-TRANSITION-SHA](arithmetic/HECKE_LAMBDA_TRANSITION.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL](arithmetic/HECKE_CENTRAL_VALUATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-CENTRAL-VALUATIONS](arithmetic/HECKE_CENTRAL_VALUATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-CENTRAL-VALUATIONS-RANK-ZERO](arithmetic/HECKE_CENTRAL_VALUATIONS.md) | proved | partial | none in declared routes |
@@ -13389,7 +13394,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7494 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7497 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

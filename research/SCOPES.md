@@ -68643,6 +68643,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.
 
+**Authored scope assessment:** At 431, for λ=2+2k and log(2+k)=o(√L), the rank and two-primary group law is universal exactly when k→∞. The prime counts change separately. At k/√t→c with t=2L/3, the count of contributions of four tends to Poisson(c²).
+
 **Authored scope assessment:** At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even and asymptotically Gaussian with centering 5L/6 and scale √(7L/6). The local law prescribes V, λ and the full two-primary group together. The Gaussian and even group laws persist on every central λ fibre. Rational rank zero uses the low-corank converse. Summing the local errors over groups at fixed V remains open.
 
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
@@ -113230,6 +113232,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Corank zero uses Kummer. The corank-one identification imports the low-corank converse at two. No independent review of the extension to growing residues or of the imported preprint is claimed.
+
+### ARITH-HECKE-LAMBDA-TRANSITION
+
+[Poisson thresholds and a relative count for individual cyclotomic degrees at 431](arithmetic/HECKE_LAMBDA_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). The fibre count is asymptotic to C(U,1) X H(z) W_k/(2(log X)^(2/3)) with (2), (3), (8). Its vector of counts of contributions 2^j has total variation error o(1) from independent Poissons of means t/2^j conditioned on the weighted sum k. For k=o(t) the counts from j=2 on are within o(1) of independent tilted Poissons. At k/t^(1−1/w)→c finite for fixed j≥2 and w=2^(j−1), the j-th count tends to Poisson(2^(w−j)c^w) and all higher counts vanish in probability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by logarithmic prime weighting, reciprocal draws and Poisson tilting. The exponent in the upper range is sufficient and no optimality is claimed.
+
+### ARITH-HECKE-LAMBDA-TRANSITION-SELMER
+
+[From fixed degree to the universal Selmer path at 431](arithmetic/HECKE_LAMBDA_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). The joint law of the contribution counts and entire Selmer path differs in total variation by o(1) from Q_k times the alternating nullity chain started at k+Binomial(k,1/4) and observed after the first transition. The fair-parity universal path may replace this law exactly when k→∞.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument using a random alternating block at base Selmer dimension zero, Smith I on the denser fibres and higher pairings along three-cycle primes on sparse fibres. No uniform error from the fixed-degree theorem is assumed.
+
+### ARITH-HECKE-LAMBDA-TRANSITION-SHA
+
+[When the rank and two-primary group law becomes universal at 431](arithmetic/HECKE_LAMBDA_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and t=2L/3, take λ=2+2k with k≥0 and log(2+k)=o(√L). The joint law of the counts, rational rank and full two-primary Sha differs by o(1) in total variation from Q_k times the group image of P_k in (5). The universal rank and group law (10) holds exactly when k→∞ within this range. Without an upper range, first-occurrence cutoffs disprove unrestricted universality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the low-corank converse at two to identify rank one and finite Sha on paths reaching one. No independent review of the extension or the imported preprint is recorded.
 
 ### ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL
 
