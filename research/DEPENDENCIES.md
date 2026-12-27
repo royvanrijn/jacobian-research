@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21655 claim/source nodes, 17553 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 739; proved: 20673.
+The graph contains 21663 claim/source nodes, 17561 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 739; proved: 20681.
 
 The complete endpoint inventory contains 926 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -6170,6 +6170,14 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-SFC-MIXED-COEFFICIENT-DECAY](factorial/image-rigidity/SFC_MIXED_COEFFICIENT_DECAY.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-ONE-PRIVATE-GEOMETRIC-WEIGHTS](factorial/image-rigidity/SFC_MIXED_COEFFICIENT_DECAY.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-FIVE-TERM-WEIGHT-CANCELLATION](factorial/image-rigidity/SFC_FIVE_TERM_WEIGHT_CANCELLATION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-REPEATED-CORE-WINDOWS](factorial/image-rigidity/SFC_REPEATED_CORES.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-THREE-PRIVATE-TERMS](factorial/image-rigidity/SFC_REPEATED_CORES.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-FOUR-PRIVATE-TERMS](factorial/image-rigidity/SFC_FOUR_PRIVATE_TERMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-ENTROPY-MARGIN](factorial/image-rigidity/SFC_ENTROPY_MARGIN.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-UNEQUAL-DEGREE-THREE-TERM-MARGIN](factorial/image-rigidity/SFC_ENTROPY_MARGIN.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-BALANCED-COLUMN-SEPARATION](factorial/image-rigidity/SFC_BALANCED_COLUMN_SEPARATION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-SEPARATION-SMALL-ENTRIES](factorial/image-rigidity/SFC_SEPARATION_WITH_SMALL_ENTRIES.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-BIVARIATE-SEPARATION-ALL-ORDERS](factorial/image-rigidity/SFC_SEPARATION_WITH_SMALL_ENTRIES.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-JOINING-SUPPORTS](factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SUPPORT-DELETION-FINITE-FREE-MOMENTS](factorial/image-rigidity/FACTORIAL_SUPPORT_DELETION_FINITE_FREE_MOMENTS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-NONDEGENERATE-JOINT-ODD-ANCHOR-RESIDUES](factorial/image-rigidity/MULTIVARIATE_NONDEGENERATE_JOINT_ODD_ANCHOR_RESIDUES.md) | proved | partial | none in declared routes |
@@ -7154,7 +7162,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4134 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4142 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

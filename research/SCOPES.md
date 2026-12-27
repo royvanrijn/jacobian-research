@@ -54369,6 +54369,114 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal run with CPython 3.12.3 and python-flint 0.9.0. Checked cancellation and strict bounds on the difference of the first logarithmic coefficients over Q(sqrt(-3)).
 
+### FACTORIAL-SFC-REPEATED-CORE-WINDOWS
+
+[Eventual factorial windows with repeated monomial factors in separate variables](factorial/image-rigidity/SFC_REPEATED_CORES.md)
+
+**Exact scope:** With a separate private linear variable per term, group identical remaining cores with multiplicity r_g and positive-entry count t_g. If the intervals [t_g/2,t_g/2+r_g-1] are pairwise disjoint within each core degree, every sufficiently late window of the actual support size has a nonzero ordinary factorial moment in characteristic zero. The threshold is uniform with bounded label count, bounds (2) of the mixed comparison and pairwise S_gf bounded below by a positive constant for distinct cores. Covers unrestricted multiplicities at distinct group degrees. Test (4) applies even without disjointness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal supplementary run with CPython 3.12.3, 48 grouped moment identities and 480 Newton identities including repeated nodes.
+
+### FACTORIAL-SFC-HOMOGENEOUS-THREE-PRIVATE-TERMS
+
+[Eventual homogeneous three-term factorial windows with private linear variables](factorial/image-rigidity/SFC_REPEATED_CORES.md)
+
+**Exact scope:** For at most three terms of a common total degree each with a separate private linear variable, every sufficiently late actual support-size window has a nonzero ordinary factorial moment in characteristic zero. Any pattern of core repetitions is allowed. Uniformity as in Theorem 1 without the interval condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal supplementary run with CPython 3.12.3, 48 grouped moment identities and 480 Newton identities including repeated nodes.
+
+### FACTORIAL-SFC-FOUR-PRIVATE-TERMS
+
+[Reduction of late homogeneous four-term windows with private linear variables to two configurations](factorial/image-rigidity/SFC_FOUR_PRIVATE_TERMS.md)
+
+**Exact scope:** For four terms of a common degree each with a separate private linear variable, the eventual ordinary support-size window holds over characteristic zero except possibly at core multiplicities (3,1) and t_B=t_A+4 or (2,1,1) and t_B=t_C=t_A+2. Includes all equal positive-entry counts. Uniform under the bounds of the repeated-core proof. The two remaining fourth-order tests are necessary conditions only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3, 1152 shifted factorial comparisons, 16 eliminations and 256 rational interpolation checks.
+
+### FACTORIAL-SFC-ENTROPY-MARGIN
+
+[Eventual factorial windows under a linear entropy margin](factorial/image-rigidity/SFC_ENTROPY_MARGIN.md)
+
+**Exact scope:** For a fixed matrix with J-H >= c(1-max p) for some c>0 and the degree and angle conditions at repeated types in Theorem 1, every sufficiently late actual support-size window has a nonzero ordinary factorial moment in characteristic zero, uniformly in the coefficients. Includes all homogeneous lists of at most four terms with the margin and an arbitrary-size family without private rows. The margin has an equivalent test by (2), (4) and incomparable supports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3, 1024 shifted layers, 24 geometric sums, 108 derivative comparisons and two rational inequalities.
+
+### FACTORIAL-SFC-UNEQUAL-DEGREE-THREE-TERM-MARGIN
+
+[Unequal-degree trinomial windows under a linear entropy margin](factorial/image-rigidity/SFC_ENTROPY_MARGIN.md)
+
+**Exact scope:** For three terms with the linear entropy margin (1) the eventual ordinary support-size window holds over characteristic zero except possibly at d_1=d_2 different from d_3 and t_1=t_2=t_3+4 up to relabeling. Even then (12) is necessary for unbounded failures, and the degree gap must be at least 171 if the two other labels do not deposit their units on the same row at either pivot.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3, 1024 shifted layers, 24 geometric sums, 108 derivative comparisons and two rational inequalities.
+
+### FACTORIAL-SFC-BALANCED-COLUMN-SEPARATION
+
+[All Strong Factorial windows by separation of balanced exponent columns](factorial/image-rigidity/SFC_BALANCED_COLUMN_SEPARATION.md)
+
+**Exact scope:** For s>=2 exponent columns with identical multisets of positive entries, pairwise distinct sets of positive coordinates and S_ij>=8192 s^2 log(64s) for every pair, Strong Factorial holds in characteristic zero at every positive start for all coefficients with the actual term count. Covers arbitrary sizes with no private rows and only a single unit outside each other support.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3, 4032 row bounds, 255 mixed ratios, 11 two-block examples and 45 layer sums.
+
+### FACTORIAL-SFC-SEPARATION-SMALL-ENTRIES
+
+[Homogeneous factorial windows with separated columns and small entries](factorial/image-rigidity/SFC_SEPARATION_WITH_SMALL_ENTRIES.md)
+
+**Exact scope:** For fixed dimension, support size and eta>0, the homogeneous ordinary factorial window holds in characteristic zero at n>=T under the prefactor inequality (1) and pairwise Euclidean square-root distances at least T. At all positive starts the same holds with the triple test on comparable prefactors. Includes identical positive lists with arbitrary positive sets. The threshold is unevaluated.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-BIVARIATE-SEPARATION-ALL-ORDERS
+
+[All-order homogeneous bivariate factorial windows from square-root separation alone](factorial/image-rigidity/SFC_SEPARATION_WITH_SMALL_ENTRIES.md)
+
+**Exact scope:** For each fixed s, all homogeneous bivariate s-term supports with sufficiently large pairwise Euclidean square-root distances have Strong Factorial at every positive start over characteristic zero. Axis columns are allowed and the threshold does not depend on the coefficients, degree or start.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
 ### FACTORIAL-SFC-JOINING-SUPPORTS
 
 [Joining supports on adjacent windows under a factorial growth gap](factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md)
