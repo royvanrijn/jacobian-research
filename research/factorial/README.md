@@ -659,6 +659,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | An extra reciprocal factor for a private unit and decreasing shared rows | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_PRIVATE_DECREASING_SHIFT.md) |
 | Repeated Newton division for a private unit and increasing shared rows | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_PRIVATE_NEWTON_DESCENT.md) |
 | Square root moments and an obstruction to comparison for balanced shared rows | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_SQUARE_ROOT_MOMENTS.md) |
+| Monotonicity of the shifted square root test and strict cubic positivity for balanced shared rows | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_SHIFTED_SQUARE_ROOT.md) |
 | All-order linked beta coprimality and the two-unit bound for SFC(2) | Internal result | proved | [Source](image-rigidity/LINKED_BETA_ALL_ORDERS.md) |
 | Fully shared supports through curvature 1/2000 by motion from Hermite roots | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_SHARED_HERMITE_MOTION.md) |
 | One private unit through shared curvature one half at every order | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md) |

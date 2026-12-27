@@ -51286,6 +51286,20 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
+### FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT
+
+[Monotonicity of the shifted square root test and strict cubic positivity for balanced shared rows](factorial/image-rigidity/MULTIVARIATE_SHIFTED_SQUARE_ROOT.md)
+
+**Exact scope:** For ordinary binomial moments, strict positivity of both Hankel forms through n in (1) at a shift s no larger than the scaled odd real root modulus gives coprimality. Each prefix admitting a truncated Stieltjes representation passes strictly at every larger shift. With sole private row (1,0), balanced signed shared gaps, n>=14 and 0<S<4, the shift 7/5 works through index three. For shared rows (1,2),(1,2),(50,48) a shift works through 15 at n=15, but all admissible shifts fail even for unnormalized comparisons at n=24. Both pairs are coprime.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3 and python-flint 0.9.0. The checker verifies the two finite examples, including exact interpolation and coefficient signs for three determinant polynomials, independently of the uniform estimates.
+
 ### FACTORIAL-LINKED-BETA-ALL-ORDERS
 
 [All-order linked beta coprimality and the two-unit bound for SFC(2)](factorial/image-rigidity/LINKED_BETA_ALL_ORDERS.md)

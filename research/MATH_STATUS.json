@@ -74964,6 +74964,24 @@
           "external_review": false
         },
         {
+          "id": "FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT",
+          "title": "Monotonicity of the shifted square root test and strict cubic positivity for balanced shared rows",
+          "state": "proved",
+          "scope": "For ordinary binomial moments, strict positivity of both Hankel forms through n in (1) at a shift s no larger than the scaled odd real root modulus gives coprimality. Each prefix admitting a truncated Stieltjes representation passes strictly at every larger shift. With sole private row (1,0), balanced signed shared gaps, n>=14 and 0<S<4, the shift 7/5 works through index three. For shared rows (1,2),(1,2),(50,48) a shift works through 15 at n=15, but all admissible shifts fail even for unnormalized comparisons at n=24. Both pairs are coprime.",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_SHIFTED_SQUARE_ROOT.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_shifted_square_root.py",
+          "artifact_hash": "sha256:3ee16fb6eabfc20bcc3c7b8972dad12db496d5a9492ba38d633801598c78f13f",
+          "evidence": [],
+          "proof_type": "written matrix and factorial estimates with exact rational examples",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Only the test through n suffices for coprimality. The uniform cubic theorem leaves higher minors open. The negative example excludes this comparison in both orderings.",
+          "verification_note": "Internal run with CPython 3.12.3 and python-flint 0.9.0. The checker verifies the two finite examples, including exact interpolation and coefficient signs for three determinant polynomials, independently of the uniform estimates.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
           "id": "FACTORIAL-LINKED-BETA-ALL-ORDERS",
           "title": "All-order linked beta coprimality and the two-unit bound for SFC(2)",
           "state": "proved",
@@ -772623,6 +772641,20 @@
           "locator": "One additional moment (2) and (3), shift in row j, lower comparison (4) and the upper list in (5)."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_SHIFTED_SQUARE_ROOT.md",
+          "sha256": "5fd65efeb3d8396ae60ee8732ab9394acc2c77d666402f6321330ac1a38005c2",
+          "locator": "Theorem, translation and quadrature (3), root bound (4) and (5), log coefficients (6) and (7), necessary Hankel test and two orders on one support."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -979378,6 +979410,27 @@
           "explanation": "For finite capped lists of arbitrary length with bounded total mass and fixed signed second moment, a monotone scalar equation determines sharp simultaneous orientation envelopes. The same packed lists attain the bounds for every nondecreasing convex kernel of the squared factors."
         },
         {
+          "path": "factorial/image-rigidity/MULTIVARIATE_SHIFTED_SQUARE_ROOT.md",
+          "sha256": "5fd65efeb3d8396ae60ee8732ab9394acc2c77d666402f6321330ac1a38005c2",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-SQUARE-ROOT-MOMENTS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** A strict test through \\(n\\) at any \\(s\\le r\\)",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT"
+              ]
+            }
+          ],
+          "explanation": "For ordinary binomial moments, strict positivity of both Hankel forms through n in (1) at a shift s no larger than the scaled odd real root modulus gives coprimality. Each prefix admitting a truncated Stieltjes representation passes strictly at every larger shift. With sole private row (1,0), balanced signed shared gaps, n>=14 and 0<S<4, the shift 7/5 works through index three. For shared rows (1,2),(1,2),(50,48) a shift works through 15 at n=15, but all admissible shifts fail even for unnormalized comparisons at n=24. Both pairs are coprime."
+        },
+        {
           "path": "factorial/image-rigidity/MULTIVARIATE_SIGNED_CORE_REPLACEMENT_CONTACTS.md",
           "sha256": "6faf02b2813394ee70d1165ab19109fdbc933a887cdeeef10b7f3a69ac926bf7",
           "role": "proof",
@@ -988966,6 +989019,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact Hermite pivots and sample Newton identities with interval bounds for simultaneous contraction of two rows, recentered velocity weights, mesh differences and angular transport across five order ranges."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_shifted_square_root.py",
+          "sha256": "3ee16fb6eabfc20bcc3c7b8972dad12db496d5a9492ba38d633801598c78f13f",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-SHIFTED-SQUARE-ROOT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rational Hankel determinants, exact interval signs and gcds for the two orders on one balanced support."
         },
         {
           "path": "factorial/image-rigidity/verify_multivariate_two_gamma_transfer.cpp",
