@@ -15,8 +15,10 @@ The [symmetry-sector analysis](SIMPLEX_INTERFACE_SYMMETRY.md) now gives
 the signed $S_k$ facet decomposition. For three cells it proves an
 explicit full-interface gap modulo rotations for every positive
 correlation, independent of ambient dimension, by reflected OU kernel
-comparisons and an elementary bound at correlation $1/2$. The higher-cell
-blocks remain open. These local results do not exclude a distant tied
+comparisons and an elementary bound at correlation $1/2$. For four and five cells see the
+[tetrahedral comparison](TETRAHEDRAL_STANDARD_GAP.md) and
+[five-cell bridge](FIVE_CELL_A3_BRIDGE.md). The arbitrary-count
+interface question remains open. These local results do not exclude a distant tied
 global maximizer; for three cells such a tie is now necessary at any
 first global continuation endpoint below one.
 
@@ -665,7 +667,12 @@ the product-measure limit (B14). The local theorem is an implication
 under (B10), not a proof of that hypothesis for arbitrary cell count
 throughout $(0,1)$. The separate three-cell theorem now supplies (B10)
 at every positive correlation and excludes its extra-zero-mode
-alternative. For $k\ge4$ both endpoint alternatives remain open.
+alternative. The same local exclusion applies in four and five cells.
+For sufficiently large label counts Lu's first-transition theorem
+realizes the global tie alternative. The [many-label comparison](MANY_LABEL_TRANSITIONS.md)
+records the imported classification and two direct finite counterexamples.
+The universal global comparison is false. The continuation test
+still applies separately at each fixed label count.
 
 ## Strict continuation past the three-cell bound \(221/500\)
 

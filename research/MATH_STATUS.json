@@ -51077,6 +51077,28 @@
           ],
           "checker": null,
           "artifact_hash": null
+        },
+        {
+          "id": "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+          "title": "Two explicit positive-correlation counterexamples with one reserved label",
+          "state": "proved",
+          "scope": "At m=138*10^28 and rho=.519 the one-reserved-label Gaussian rule beats the regular simplex by more than 3.89e-46. At m=18*10^29 and rho=.5 the advantage exceeds 6.44e-46. These are balanced partitions in dimension m-1 and give an upper bound on the least failing count, without a monotonicity claim.",
+          "canonical_source": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+          "checker": "plurality-stability/check_positive_many_label_counterexample.py",
+          "artifact_hash": "sha256:fd312df2a466abdade46688b7a39760fc7c67189724d00ec3c67f5e5bc7dfc67",
+          "evidence": [
+            "plurality-stability/check_positive_many_label_counterexample.py"
+          ],
+          "proof_type": "Signed integral comparison with directed one-dimensional Arb quadrature and analytic tail bounds",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The local checker bounds (2) at 220 bits with 16 series terms. A separate local run at 320 bits with 24 terms gave the same inequalities. No independent audit of Arb or the written reduction.",
+          "replay_commands": [
+            ".venv/bin/python -B research/plurality-stability/check_positive_many_label_counterexample.py"
+          ]
         }
       ],
       "open_questions": [
@@ -51141,10 +51163,34 @@
           "source": "plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md"
         },
         {
-          "node": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION",
+          "node": "GAP-PIS-LEAST-FAILING-LABEL-COUNT",
           "kind": "mathematical",
-          "question": "For every k>=2, d>=k-1 and every 0<rho<1 prove that the balanced regular-simplex Gaussian partition globally maximizes noise stability, with equality rigidity. The fixed-k small-correlation interval is now proved internally under the accepted first-moment input. The full correlation range remains open here. At a finite first continuation endpoint, rule out a nonsimplex tied global maximizer and improving maximizers approaching the simplex orbit. Local stability does not exclude the first mechanism, and the pointwise perimeter limit does not by itself control moving maximizers. The continuation obstruction is now sharpened: at a finite first endpoint there is a nonsimplex tied global maximizer or an additional nonrotational interface zero mode. Under B10, the uniform nearby comparison B11 already handles all measurable changes.",
-          "source": "plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md"
+          "question": "Determine the smallest m>=3 admitting strict improvement over the Gaussian simplex at some 0<rho<1. ML1 gives m<=138*10^28.",
+          "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
+        },
+        {
+          "node": "GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY",
+          "kind": "mathematical",
+          "question": "For each fixed label count does simplex optimality with equality rigidity hold sufficiently near one? Lu Question 40.2 asks the value question for large fixed counts.",
+          "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
+        },
+        {
+          "node": "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
+          "kind": "mathematical",
+          "question": "For sufficiently large fixed m, is the set of positive correlations where the optimal balanced Gaussian stability strictly exceeds the simplex value connected?",
+          "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
+        },
+        {
+          "node": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
+          "kind": "mathematical",
+          "question": "For fixed j>=2 and sufficiently large m, classify maximizers and decide uniqueness between the successive transitions with j exceptional cells.",
+          "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
+        },
+        {
+          "node": "GAP-PIS-LABEL-TRANSITIVITY",
+          "kind": "mathematical",
+          "question": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound?",
+          "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
         },
         {
           "node": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL",
@@ -51190,6 +51236,7 @@
         }
       ],
       "scope_notes": [
+        "The universal positive-correlation Gaussian Standard Simplex and Plurality is Stablest conjectures are false. ML1 gives explicit strict improvements at 138*10^28 labels for rho=.519 and 18*10^29 labels for rho=.5. Lu’s large-count first transition realizes coexistence. Three and four labels, fixed-count return near one and local interface stability remain separate questions.",
         "The universal GVC/GMC dimension classifications and Gaussian dimension-degree boundary are claimed closed in their exact domains. Higher-dimensional GMC is refuted by witnesses; general Gaussian extensions is not an unrestricted open GMC claim.",
         "Safety-to-purity is the converse implication to GMC. Its equivalence with original-vacuum primitivity has both directional proofs in a declared equivalence component; a proof seed or explicit hypothetical premise is required.",
         "The two-base marker gate, ordinary safety and circular H(2,1) assertions are equivalent. HF and HP exclude all failures through degree twelve and all homogeneous failures. TP covers the first three rows of HD and leaves only nonnegative charges on any constant-coordinate face in the chosen orientation by HX. AZ covers the stationary lowest charge zero of order two and AP covers lowest charge one in the stated weight-five family without ZY^2.",
@@ -51267,11 +51314,11 @@
         "The new internal analytic deduction gives d_k(A)<=K_k sqrt(F_k-W_1(A)) for every fixed k>=2, all d>=k-1 and arbitrary measurable balanced partitions. Explicit constants follow from uniformly positive facet weights along the first half of the covariance path, squared edge-length variance, singular-value alignment and direct regret against regular scores. A global Gaussian margin bound includes remote tails. Independent review and priority certification remain pending.",
         "Balanced cyclic swaps among three tetrahedral cells satisfy exact cross-interaction identities CY1-CY3. Full S3-equivariant seeds strictly lose noise stability at every0<rho<1 by CY4 and the original reflected-pair theorem, with equality only for null or complete cycles. Non-equivariant seeds, including C3 orbit seeds without the stabilizer reflection, remain open. No arbitrary-competitor reduction or relative Hermite-tail bound follows.",
         "The four-cell small-positive-correlation interval now has an internal analytic proof. Saturated tetrahedral score margins imply uniform exterior control relative to OU regret. A normalized hypothetical improving or tied sequence has tight weighted transfer measures and L2 facet-flux limits; its regret has lower bound ell*||f||^2/2 and its interaction converges to ||D f||^2. The first-moment kernel is rotational and the exact nearest-moment gauge removes it. Published maximizer dimension reduction supplies one interval independent of d>=3. The imported first-moment preprint, new normal-flux proof and dimension-reduction application await independent review; no explicit rho_0, formal verification, publication, or all-positive-correlation theorem is claimed. Full-noise interface coercivity and the inverse-correlation-scale chart remain additional internal results.",
-        "For EVERY fixed k>=2 the normal-flux proof now gives a qualitative small-positive-correlation interval rho_k independent of d>=k-1, with regular-simplex equality rigidity. The new all-cell interface kernel has only n(n-1)/2 rotational modes, n=k-1; reflection margins and weighted tails are proved with constants depending on k. The accepted external first-moment input and the extension await independent review. A positive-correlation compactness theorem gives closedness of the optimality set and a first-transition dichotomy: a nonsimplex global tie or improving maximizers approaching the simplex. Neither is excluded, so no all-correlation conclusion follows from local stability or the perimeter limit alone. No interval uniform in k, explicit threshold, formal verification, external review or publication is asserted.",
-        "For each fixed k, regret-relative exterior control now holds uniformly for 0<rho<=b at every fixed b<1, using b/(2(1+b))<alpha<1/4. At a fixed positive r, IF the full interface form is nonnegative with only rotational kernel, weighted normal flux gives a uniform measurable local comparison and Gaussian L1 quadratic growth near r. The full interaction is compact and the local coefficient positive on all facets. A finite first global endpoint therefore has a nonsimplex tied maximizer or an extra nonrotational interface zero mode. Neither is excluded; arbitrary-rho local positivity and global variational rigidity remain distinct open obligations. No uniform rho->1 tail bound, external review or formal verification is asserted.",
+        "For EVERY fixed k>=2 the normal-flux proof now gives a qualitative small-positive-correlation interval rho_k independent of d>=k-1, with regular-simplex equality rigidity. The new all-cell interface kernel has only n(n-1)/2 rotational modes, n=k-1; reflection margins and weighted tails are proved with constants depending on k. The accepted external first-moment input and the extension await independent review. A positive-correlation compactness theorem gives closedness of the optimality set and a first-transition dichotomy: a nonsimplex global tie or improving maximizers approaching the simplex. The global tie occurs for sufficiently large counts by Lu Theorem 1.3. No interval uniform in k, explicit threshold, formal verification, external review or publication is asserted.",
+        "For each fixed k, regret-relative exterior control now holds uniformly for 0<rho<=b at every fixed b<1, using b/(2(1+b))<alpha<1/4. At a fixed positive r, IF the full interface form is nonnegative with only rotational kernel, weighted normal flux gives a uniform measurable local comparison and Gaussian L1 quadratic growth near r. The full interaction is compact and the local coefficient positive on all facets. A finite first global endpoint therefore has a nonsimplex tied maximizer or an extra nonrotational interface zero mode. Lu Theorem 1.3 realizes the tie alternative for large counts. Local positivity remains separate. No uniform rho->1 tail bound, external review or formal verification is asserted.",
         "The direct three-cell comparison is now recorded separately: exact polar deficit DG3 retains a nonnegative angular Cauchy remainder C_rho and a radial mean gain R_rho. Fixed-measure circular rearrangement settles all positive correlations when the three circular masses are each 1/3, including arbitrary C3-equivariant three-cell partitions. An exactly balanced family of disjoint consecutive arcs proves that discarding C_rho gives an upper bound strictly above the simplex near rho=1; the positive asymptotic coefficient is (4-2*pi/sqrt(3))/9. This is an obstruction to that proof shortcut, not a counterexample to simplex optimality. The unrestricted coupled inequality DG4 remains open; no assurance flags are upgraded.",
         "The unrestricted ordinary balanced Gaussian three-cell comparison includes uniqueness for 0<rho<=1867/2000 and 1-8.82*10^(-16)<=rho<1 in every d>=2. The remaining interval is open at both ends. Smaller global and fixed-rate voting conclusions follow by restriction even where an archived proof used nonfinite interval squares. The repair supplies no unproved profile reserve.",
-        "At rho=1/2 the bounded mean-zero test f=exp(-t)+2exp(-16t)-21/34 rigorously has positive radial quotient>2.07, so the scalar all-correlation sufficient bound is falsified, not the Gaussian simplex conjecture. An explicit symmetric Gram expression Gamma now lower bounds the angular moment-closure deficit for all interior circular profiles and gives the global coupled upper bound DG29. Its balanced expansion has coefficient 1/16. The resulting correction makes the same obstructing profile coefficient strictly negative, proving a restricted all-angular-shapes comparison at rho=1/2 for sufficiently small multiples of that profile. The unrestricted cutoff remains 21/50 and the all-rho goal stays open. Directed enclosures and rational controls are internal only. A further directed test at rho=3/5 gives a positive corrected coefficient >0.0038, so the elementary Gamma functional cannot by itself prove all correlations. DG32 records a stronger matrix-dual bound under explicit sign conditions; its uniform use remains to be established.",
+        "At rho=1/2 the bounded mean-zero test f=exp(-t)+2exp(-16t)-21/34 rigorously has positive radial quotient>2.07, so this scalar obstruction concerns only a three-cell sufficient bound. An explicit symmetric Gram expression Gamma now lower bounds the angular moment-closure deficit for all interior circular profiles and gives the global coupled upper bound DG29. Its balanced expansion has coefficient 1/16. The resulting correction makes the same obstructing profile coefficient strictly negative, proving a restricted all-angular-shapes comparison at rho=1/2 for sufficiently small multiples of that profile. The unrestricted cutoff remains 21/50 and the all-rho goal stays open. Directed enclosures and rational controls are internal only. A further directed test at rho=3/5 gives a positive corrected coefficient >0.0038, so the elementary Gamma functional cannot by itself prove all correlations. DG32 records a stronger matrix-dual bound under explicit sign conditions; its uniform use remains to be established.",
         "For balanced three-cell partitions, the near-one proof joins a moving-core Taylor comparison with the conical exterior comparison. Rolling-ball confinement is exact for actual maximizers. The annular cutoff cost is relative to both energies and the two merged binary profiles control the signed volume error. The threshold is qualitative, dimension-independent, and internal. The discrete corollary holds on the same interval. The intermediate global problem remains open.",
         "At fixed positive correlation, planar balanced nonsimplex maximizers cannot be conical about any point or share one simplex cell. The unconstrained active variation has negative index two and the extra-coordinate blocks have a gap modulo geometric rotations. A reciprocal-gradient estimate constrains the local interface network, including distinct junction gradients and possible rank-one cusps. These restrictions leave the intermediate global comparison open.",
         "The exact two-slice envelope near equal masses recovers the balanced standard-sector simplex Hessian. Its tail bounds and the all-profile centered angular bound give a positive lower radial deficit when the squared mass discrepancy is small on a fixed annulus, without a pointwise bound or any restriction on angular shapes. Near a binary mass vector the global two-slice consecutive-arc property is false.",
@@ -51399,7 +51446,13 @@
         "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON",
         "VERIFY-GAUSSIAN-INVARIANT-CORE-CONTOURS",
         "VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY",
-        "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES"
+        "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES",
+        "GAP-PIS-SMALL-COUNT-TIED-MAXIMIZER",
+        "GAP-PIS-SMALL-COUNT-STATIONARY-STABLE",
+        "GAP-PIS-LABEL-TRANSITIVITY",
+        "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
+        "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
+        "GAP-PIS-LEAST-FAILING-LABEL-COUNT"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -401108,7 +401161,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "B2-B14 and the refined first-transition alternative"
           }
         ],
@@ -401508,14 +401561,24 @@
         "id": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION",
         "kind": "gap",
         "title": "Equal-mass Gaussian Standard Simplex Conjecture for all cell counts and positive correlations",
-        "scope": "For every k>=2, d>=k-1 and every 0<rho<1 prove that the balanced regular-simplex Gaussian partition globally maximizes noise stability, with equality rigidity. The fixed-k small-correlation interval is now proved internally under the accepted first-moment input. The full correlation range remains open here. At a finite first continuation endpoint, rule out a nonsimplex tied global maximizer and improving maximizers approaching the simplex orbit. Local stability does not exclude the first mechanism, and the pointwise perimeter limit does not by itself control moving maximizers. The continuation obstruction is now sharpened: at a finite first endpoint there is a nonsimplex tied global maximizer or an additional nonrotational interface zero mode. Under B10, the uniform nearby comparison B11 already handles all measurable changes. A fixed distant competitor now has uniformly bounded analytic contact order on compact bands and finitely many positive contacts as a fixed shape. Large exact simplex cylinders and spherically convex compact discrepancies are excluded by propagation. The sharp posterior perimeter profile comparison and weighted centroid identity leave the squared-posterior global inequality open. A smooth mass-only matched generator against all conditional centroid matrices cannot use the squared terminal value. The exact balanced voting implication holds whenever the Gaussian value theorem is supplied. Full centroid rank now gives a nonzero balanced degree-one shape witness for each fixed nonsimplex maximizer. The result does not supply general full rank or control moving maximizers. The many-sample generalization is false even for balanced partitions and equicorrelated copies, so a full convex-order comparison of posterior probabilities cannot yield the pair theorem. Small-noise maximizers have vanishing rescaled balanced prices, full winning ties, and free Euclidean Gaussian cut limits retaining all labels. A separated bounded component group near one, an orthogonal product group at any positive correlation, and balanced planar cones with four or more labels at any positive correlation are excluded. The half-size pair-only binary merge relaxation is strictly inexact for every even k at least four; a specified triple overlap restores partition consistency. The Euclidean cut limits retain every label at a common point of their large-scale perimeter limits. For four labels a full microscopic tie has at least three effective coordinates, and for at least five labels it has at least four. Every large-scale perimeter limit of a four-phase Euclidean cut minimizer in three coordinates is tetrahedral.",
-        "status": "open",
+        "scope": "The assertion that for every k>=2, d>=k-1 and 0<rho<1 the balanced regular simplex globally maximizes noise stability with equality rigidity is false. ML1 gives explicit strict failures. Small-positive intervals depending on k and the fixed three- and four-cell questions are separate.",
+        "status": "falsified",
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
-        "endpoint_role": "active_goal",
+        "endpoint_role": "stronger_theorem",
         "dependency_coverage": "partial",
         "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML1 finite counterexamples (1)–(2)"
+          },
+          {
+            "path": "plurality-stability/check_positive_many_label_counterexample.py",
+            "sha256": "fd312df2a466abdade46688b7a39760fc7c67189724d00ec3c67f5e5bc7dfc67",
+            "locator": "Both finite comparisons in main"
+          },
           {
             "path": "plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md",
             "sha256": "3178dc2bf512c642aa3484c1c40921d6c7ce44cd458dd5e9e1df35363b284836",
@@ -401523,7 +401586,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "B11 and the refined first-transition alternative"
           },
           {
@@ -401751,8 +401814,7 @@
             "sha256": "a8f554c3215d03b65f88775fff58353c6be4bfc1c57f54d112afa44a3738b0a3",
             "locator": "The translation kernel restricted to a bipartite subgraph, AR1–AR2; Geometric exclusions, AR2–AR3"
           }
-        ],
-        "next_action": "Exclude nonsimplex tied maximizers in three through five cells now that the all-correlation interface kernels are rotational only. Prove the remaining higher-cell gaps, and seek ordinary stationary-stable classification. Develop deformation-relative perimeter estimates accounting for junction terms near rho=1. Both raw and perimeter-angle universal deficit monotonicity are falsified; boundary-interaction monotonicity S29 is available. The bipartite-deletion bound restricts sparse adjacency geometry at any positive correlation. Full global comparison remains open for arbitrary curved or disconnected candidates."
+        ]
       },
       {
         "id": "SRC-PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
@@ -401819,7 +401881,7 @@
         "sources": [
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "The full interface form at a fixed positive correlation, B6-B9"
           }
         ]
@@ -401838,7 +401900,7 @@
         "sources": [
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "Effective local radius, B15-B16; finite band certificate, B17; strict continuation past 221/500"
           }
         ],
@@ -401912,7 +401974,7 @@
         "sources": [
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "B6-B10; The first continuation endpoint has a tie or an additional zero mode"
           },
           {
@@ -403445,14 +403507,19 @@
         "id": "GAP-PIS-STATIONARY-STABLE-CLASSIFICATION",
         "kind": "gap",
         "title": "Classify balanced stationary stable partitions at positive Gaussian correlation",
-        "scope": "For fixed k>=3 and 0<rho<1, determine whether every balanced stationary partition with nonpositive second variation under all mass-preserving smooth deformations must be simplicial. Specify and justify the admissible regularity and junction hypotheses; prove the regular/equal-mass structure rather than assuming it. Ordinary stationarity and second-variation stability are the target, without importing hyperstability as an unstated extra condition. Full-rank affine fans are classified in every cell count, and centered conical winners in the active plane are classified under the stated extra-coordinate stability hypothesis. A local score-winner classification holds near a simplex wherever its interface gap is known. For three cells, ordinary stable score winners are classified at sufficiently small positive correlation under the stated regularity hypotheses. The dormant-score point tests concern actual global maximizers and rule out a central dormant interior tie. The semialgebraic rigidity result assumes actual global maximality and connected strict winners.",
-        "status": "open",
+        "scope": "The unrestricted claim that every balanced stationary partition stable under all smooth mass-preserving deformations is a regular simplex is false. A global maximizer at either ML1 example refutes it. Classification in small cell counts or under stronger junction assumptions is separate.",
+        "status": "falsified",
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
-        "endpoint_role": "alternative_method",
+        "endpoint_role": "stronger_theorem",
         "dependency_coverage": "partial",
         "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML2 attainment and second variation"
+          },
           {
             "path": "plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md",
             "sha256": "8b947fa77343cfdcddc6c0437a23131b29c638d8100c8df4f340c7f1f737d640",
@@ -403898,8 +403965,7 @@
             "sha256": "c86ce26f1d34bd4e51c57623d94c04c21194f408b41c8e4cf68b52e884975eca",
             "locator": "Limiting supports and the pure phases, LB1; Connected limits of actual cells and walls, LB2; A regular limiting set on the log-polar torus; Exact access curves and the three-ray bound, LB3; Excluding collapsed layers under C1 sheet convergence; Excluding collapsed layers under C1 sheet convergence, the final obtuse-conical consequence"
           }
-        ],
-        "next_action": "Seek a stable-stationary analogue of the translation-cut and single-cell rigidity results, and derive geometric rigidity from it. The current cylindrical-cell exclusion and pair-splitting comparison require actual global maximizers. At actual maximizers the sign-restricted translation kernel yields ordered fibers, parallel-tag rigidity, and a straight-network classification when at most one junction exists. Extend or bypass these geometry hypotheses to classify general stable stationary partitions. The affine-separation connectivity conclusion now holds for all positive correlations. Smooth bounded Jordan cells are excluded by pair-switch analyticity, with uniform finite switch order in the central disk. Other disconnected or nonsmooth stationary geometries remain open."
+        ]
       },
       {
         "id": "GAP-PIS-THREE-CELL-ENCLOSED-COMPONENT-INDEX",
@@ -404185,14 +404251,19 @@
         "id": "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER",
         "kind": "gap",
         "title": "Exclude a nonsimplex global maximizer tied with the simplex",
-        "scope": "For every fixed k>=3 and 0<rho<1 at which the balanced regular simplex is globally optimal, exclude an ordinary balanced nonsimplex partition with the same Gaussian noise stability. In particular rule out this alternative at the endpoint of the initial global optimality interval. A strictly positive simplex interface Hessian only supplies a local exclusion and does not prove this global rigidity. The full-rank affine fan alternative is excluded at every positive correlation by stationary score rigidity. General non-affine and rank-deficient candidates remain in scope. Reflected three-cell tangential ties approached by simplex-optimal correlations must have strictly positive fixed-partition deficit curvature. The moving tangential competitors and the balanced pair patches satisfy FC1–FC3. Translated Gaussian energy and degree now force all three labels to be unbounded, so a connected actual maximizer has only a single trivalent junction and three proper pair rays. In particular, the compact theta cannot occur as the entire network of an actual maximizer. The discrete affine, isolated-end and compact exterior-potential tests exclude additional classes of actual maximizing contacts. They leave unclassified networks and nonlinear oscillatory ends open. Connected strict winners with a semialgebraic jump network have been classified. Connectivity and semialgebraicity are not known for arbitrary maximizing contacts. Central score transversality narrows possible degenerations of the network to collinear triple equalities or a two-label arc identically tied with its absent label. Every bounded isolated graph end is straight by shifted-contour Gaussian rate improvement. An affine-separated pair already forces connected strict winners above 2/3. A centered affine-separated finite-height graph is symmetric when one half-profile is monotone or the proper junction level has odd endpoint orders. An asymmetric graph must cross its reflection at least three times. Exclusive-fiber graphs with a convex height have been classified. Exclusive-fiber graphs with finite switch sets already have one separating line. A reflected maximizer with an eventually convex tail is simplicial. The smooth reflected tail phase controls the correlation derivative but need not yet be linear. Pointwise-distinct triples of maximizing assignments including a simplex cannot contain a nonsimplex competitor. A candidate in the transition range cannot have two convex cells, or have both an affine-separated pair and a convex cell. In the exclusive-fiber finite-height class, one algebraic outer arc or another exclusive label pair forces the simplex. A reflected nonsimplex eventually concave end requires slope above (1+sqrt(1+rho²))/rho. The local simplex value has an exact measurable quadratic expansion in the masses. A nonsimplex tie with unequal prices, or with zero prices and excessive mass curvature, forces coexistence at nearby unequal quotas if the simplex is unique immediately to the left. Joint covariance and quota perturbations can detect a tie with unequal pressures or covariance derivatives. A strict contracted fourth-moment discrepancy is necessary at a nonsimplex first contact. The local simplex branch has an exact second-order covariance–quota envelope with nonzero mixed coefficient. These supply measurable joint perturbation tests for first-order-matched candidates. Compact buffered regular subarcs cannot supply the full measurable response of a positive-curvature tangential tie. A nonsimplex affine-separated graph without reflection requires infinitely many crossings. Three straight isolated ends give an exterior simplex and enforce strict tilted degree-one loss for any compact discrepancy. Under connected strict winners, the jump graph has only the three classified finite topologies, with no assumption about the geometry at infinity. Connectedness and an asymptotic classification of curved ends remain open. Three bounded isolated ends reduce the candidate to a compact simplex discrepancy, which requires bounded receiving components of every label. Two strictly obtuse bounded isolated ends already force zero prices and exclude higher-order contact. The existence of these ends and compact-core exclusion remain open in general. Two strictly obtuse bounded isolated ends with a connected common winner force the simplex when the third backward interface is a single continuous graph. In exact three-end bounded wedge networks, positively spanning directions force a centered simplex exterior or reflection, excluding higher-order ties there. A compact discrepancy has no spectator bisector, and a uniquely exposed outermost discrepancy must be an interior four-arm cusp. General non-graph ends and compact discrepancies remain unresolved. The two obtuse full-half-plane ends suffice with a connected common winner. A common wedge at infinity or an exactly conical exterior yields simplex exterior without a third graph. Higher-order contact is excluded throughout exact-three bounded wedge geometry. General curved or disconnected tails, compact discrepancies and ordinary first contacts remain unresolved. Three sufficiently long central pair arms force a strict derivative advantage at a nonsimplex maximizer and cannot occur at a right-accumulating tie or a maximum of the strict advantage. Compact projection constraints alone permit ordinary balanced asymmetric annular discrepancies. Nonsimplex compact maximizing shapes have only finitely many stationary scaling-correlation pairs in their affine orbit. The simplex-weighted perimeter gives a strict right-contact test, whose required lower bound is false for arbitrary balanced partitions. General last-endpoint maximizers remain unclassified. Balanced off-center Y shapes can satisfy arbitrarily high finite-order stationary score jets at the vertex. A nonsimplex right contact has at most two sufficiently long central pair arms, with or without a common junction. An annulus of sufficient width crossed by all three winners then needs a genuine junction. Accumulating failure components force an ordinary nonsimplex tangential tie, but the scalar Hermite and covariance constraints alone allow such accumulation in a compact abstract family. For the exterior interface, the index bound gives almost stability, and compactness is equivalent to vanishing critical reciprocal-gradient mass in unit balls. Any failure thereof produces a critical maximal tie in a dilation-linked local limit. Nondegenerate extrema do not carry limiting critical mass. The limit equations alone allow infinitely many walls. Finite ends and the unrestricted theta instability remain open. Realizing every fixed exterior chart in one balanced partition still leaves the moving central chart independent under the limiting winner equations alone. A tangential nonsimplex tie has strictly smaller positive pair-interface Mehler energy than the simplex. Zero-price candidates with the three exact reference score lines require all three mismatch types on every reference mirror. The full outward orbit has an almost-everywhere finite equilibrium limit. Fractional phases would force superquadratic planar interface growth. In the compact-discrepancy branch a nonsimplex right contact needs a uniformly positive cumulative spectator violation in a bounded window. Even a strict single-ray spectral gap and the three exact line identities permit source oscillations without the defect's own winner equation. A compact discrepancy cannot have consecutive circular slices almost everywhere. A nonsimplex right contact with exact lines must keep a positive angular L1 distance from the consecutive-arc class on a positive measure of radii in a fixed annulus. A finite simplex cylinder implies full stationary rigidity. Spherically convex compact discrepancies are excluded in every active dimension. Planar nonsimplex actual maximizers with exact adjusted reference lines require uniformly nonconsecutive slices without a derivative or exterior hypothesis. Every nonsimplex exact-line planar maximizer has all three cells disconnected, with uniform component mass and both transfer orientations. With small pressures, any unbounded exact-line defect has thick recurrence on one ray. A clean thick annulus forces exact exterior agreement. Compact stationary defects with consecutive circular slices are excluded even without stability. An arbitrary nonsimplex actual maximizer has a nonzero holomorphic balanced shape witness. The same fixed shape has uniformly finitely many stationary correlations on compact bands and any nearby stationary shape must move by at least a power of the correlation displacement. A sufficiently accurate regular simplex core already forces global equality for an ordinary balanced stationary winner. Uniformly accurate obtuse exterior tripod scores already force an exact regular simplex exterior, with no exact initial lines. Two accurate binary tails suffice for global rigidity if the common cell is connected. Noncompact defects from an obtuse tripod need positive-volume unit balls arbitrarily far away. An isolated full-half-plane end with measurable one-crossing and essentially sublinear height straightens without an oscillation or slope hypothesis. Exact exterior discrete scale invariance forces finitely many rays, and a three-label exterior then has three or six centered sectors. An actual balanced maximizer with three exterior labels and one connected cell is simplicial in this branch. The six-sector exterior requires at least four strict-winner components per label and sixteen genuine junctions. It needs extra circular arcs and positive intermediate compensation for a strictly negative central-to-exterior rotation interaction. A tangential tie in that branch has positive fixed-shape curvature. In the three-cell case, co-maximizers cannot have a nontrivial zero-cost complementary cut in distinct active planes. At right contacts, a generic same-plane orientation of the simplex likewise makes every nontrivial balanced complementary cut strictly lose. Two finite straight segments starting at zero on a convex cell also force the simplex. In the plane, a nonsimplex maximizer's difference from a centered simplex cannot satisfy any finite directional product equation. Two-sided deviations or a steep slope are required in the reflected affine-tail regimes of the exact folded score comparison. If the three labels never occur on one centered circle, any noncollinear triple forces an exact circular wall and a disconnected radial satellite. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. The adjusted-score degree transfers on loops avoiding the common outward support. A common-support continuum forces a one-dimensional stationary exterior profile. Negative junction indices remain open at nonvanishing scales.",
-        "status": "open",
+        "scope": "Universal exclusion of a distinct nonsimplex global maximizer tied with the optimal simplex at positive correlation fails by Lu’s Theorem 1.3 for all sufficiently large label counts. The three- through five-cell endpoint questions are separate.",
+        "status": "falsified",
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
-        "endpoint_role": "alternative_method",
+        "endpoint_role": "stronger_theorem",
         "dependency_coverage": "partial",
         "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML3 imported coexistence theorem"
+          },
           {
             "path": "plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md",
             "sha256": "8b947fa77343cfdcddc6c0437a23131b29c638d8100c8df4f340c7f1f737d640",
@@ -406293,8 +406364,7 @@
             "sha256": "4765eab37ff021ad0494258a76b3386da49c4d784254cbd2481343d1b7136d06",
             "locator": "Logarithmic kernel comparison; The displaced term is controlled by the centered stress, QA1–QA2"
           }
-        ],
-        "next_action": "Exclude a nonsimplex tie in the unresolved intermediate range. The tied shape must have a uniformly positive dilation residual and annular mass error. At tangential endpoint contact, balanced dilation provides a curvature or radial-moment obstruction. Exact simultaneous circular saturation now forces the simplex. The remaining candidate has positive integrated angular envelope slack, uniformly on compact correlation intervals. Prove that this or another structural deficit exceeds any positive relaxed gain for a nonsimplex tied competitor. For a compact discrepancy, try to establish the cumulative tilted spectator order by a mass-preserving transfer coupled across actual winning regions. Source identities and individual score-ray tests do not imply the needed ordering. In the compact branch either force circular connectivity of actual winners or use the uniform disconnected-slice witness in a comparison that changes shapes and retains the mass constraints. Determine whether actual maximality rules out the thick radial recurrence in the exact-line branch, or produces a clean annulus and then excludes the remaining disconnected compact competitors. Control a moving nonsimplex branch or derive finite approximate tripod geometry from unrestricted global maximality. The fixed-shape witness does not bound the number of moving contacts. A right tie at r<=73/100 has quantitative simultaneous three-label angular mass. The constant-direction surface criterion fails on ordinary balanced partitions, while the adaptive surface functional is lower semicontinuous, attains its infimum and retains tagged interfaces at a simplex energy limit. Its global minimizer classification is open. The simplex adaptive surface energy has a coercive smooth three-arm Hessian, including moving junctions; rough and topologically distinct adaptive minimizers are still uncontrolled. Normal saturation is equivalent to componentwise score stationarity and nonnegative first extra-coordinate form, and forces complete adjacency. A fixed finite family of dual tests cannot certify the sharp adaptive minimum near one. Regular compact ties admit finite analytic charts and one-sided power-law improvement under strict accumulation. If all nonsimplex ties at a correlation are regular compact the global gap has exact convergent Puiseux germs on both sides. A pure-exterior right tie has a strict minimum enclosing radius where the truncated first-moment threshold is positive. General adaptive minimizers obey a two-pressure stationarity law for a mixture of attaining tests, with strictly positive tensions at regular junctions and analytic regularity of already two-phase open regions. Controlling third-phase incursions and classifying the global adaptive minimizers remain open. Adaptive minimizers have positive support density, line or tripod tangents, exact tagged convergence at tripods, and isolated tripod points. At line tangents any tag excess is a collapsed third phase and requires collinearity for every sharp frozen test. A reflection of a single actual maximizing cell now rules out all disk cells and forces noncollinear mirror corners in the bounded convex case. For actual balanced maximizers, bounded winner components have zero signed posterior degree and paired transverse triple orientations. Any two triple points force all labels across their contracted bisector. Equal-radius triples select a specific three-type reflection witness. The rank-unrestricted adaptive surface problem still agrees with the maximizer correlation derivative and has a unique scalar diagonal certificate, with quantitative comparison at points of full tagged density. A stationary pressure mixture can be selected from sharp tests at common-scale tangents and gives higher-order constraints on smooth collapsed layers. Degenerate weighted Euclidean examples show why local geometry alone cannot exclude a layer. For actual maximizers, bounded reflected cells force same-label complement defects at both parallel infinities, even a bisected cell cannot have a one-sided binary exterior when bounded, and the odd Schur comparison gives an explicit mismatch spread condition for equal posteriors. Duplicated posteriors also require all pairs to share positive-measure families of slices. The adaptive problem has a sharp near-one perimeter limit in every rank and the sharp initial slope in rank at least two. A balanced alternating film shows sharp endpoint energy and Gaussian label convergence do not imply strict perimeter convergence. At actual noise maximizers the adaptive optimizer is an isometric normal frame, and mixed shape-correlation stationarity is equivalent to adaptive stationarity; equal radial second moments then force the simplex. Bounded spectators with a straight pair wall force two exterior straight arms and a disconnected exterior label, while uniform local asymptotic binary separation straightens exactly. Equal posteriors and critical posterior directions require at least five directed slice types, and compact simplex discrepancies have a degree-one proper posterior map. At a centroid mirror, actual candidates must have positive mismatch of the other two labels. A regular moving compact-exterior stationary branch must also solve the fixed-variance X-ray and Jacobi equations. Isolated ties remain open. The directional cut forces at least two uniformly nonflat tags on a nonsimplex compact-band candidate. A parallel pair and a straight different arc already force the simplex. Compact defects require large angular spread and have restricted support faces and spectator caps. Tilted centroid mirrors force directional crossover on their actual interfaces. These exclusions leave general curved or disconnected ties open. Compact defect hulls now have a forced exposed gap along a reference center ray, so every strictly convex hull and every convex defect support are excluded. Forward face contact orders and the weighted half-strip compensation constrain the remaining thick defects. Exact score lines force uniform full normal rank on all tags. The noncompact case and compact cases with bridged faces remain open. For continuation from below, test joint contact and slope feasibility on [69/100,7/10] for three cells using (6)–(7), or prove the upper comparison using the pressure-corrected radial identity. QA1 replaces the linear displaced-apex allowance for identifiable three-arm geometry with a quadratic condition on centered stress."
+        ]
       },
       {
         "id": "VERIFY-PIS-ALL-CELL-NEAR-ONE-SEPARATED-EXTERIOR",
@@ -406437,6 +406507,11 @@
             "path": "plurality-stability/GAUSSIAN_SMALL_NOISE_HERMITE_SPECTRUM.md",
             "sha256": "a3fdf2974f16e713f0fc010a785842cd655dd7e76299bafae46d24ac86d4406f",
             "locator": "Midpoint measures with the label pair kept and Changing the covariance at the same scale, HD4–HD6; Interface normals determine the rescaled degree law and Consequences for maximizing sequences, HD1–HD7"
+          },
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML3 quantifiers and Lu Question 40.2"
           }
         ],
         "next_action": "Control the opposing outgoing transfer interaction by the unused excluded-row surplus and negative arrow interactions, or supply an unrestricted junction estimate. The existing CT19 radius is physical; a direct small-noise-scale bridge also needs stronger localization or a relative estimate valid on a larger support. The all-cell adaptive energy and moving Hermite laws now have sharp leading limits. Use the single-tag conditional half-space and residual estimates to control the errors relative to the actual defect."
@@ -447712,7 +447787,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "Compactness at positive interior rates"
           },
           {
@@ -447799,7 +447874,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "Compactness at positive interior rates"
           },
           {
@@ -447886,7 +447961,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "Compactness at positive interior rates"
           },
           {
@@ -447973,7 +448048,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "Compactness at positive interior rates"
           },
           {
@@ -489100,7 +489175,7 @@
           },
           {
             "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
             "locator": "Strong planar maximizer compactness"
           }
         ]
@@ -505602,6 +505677,237 @@
             "locator": "Section 2, expansion at the stationary point."
           }
         ]
+      },
+      {
+        "id": "PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES",
+        "title": "Deterministic low-influence voting beats plurality at both finite examples",
+        "kind": "claim",
+        "scope": "For each of the two label counts and positive correlations in ML1, exactly balanced deterministic rules with arbitrarily small coordinate influences beat the limiting plurality value by more than the displayed amount.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML2 block central limit and atom correction"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-LABEL-STABLE-NONSIMPLEX",
+        "title": "Nonsimplex global maximizers stable under smooth mass constraints",
+        "kind": "claim",
+        "scope": "At each ML1 example a balanced maximizer in dimension m-1 is nonsimplex. Along any smooth exactly mass-preserving deformation with first and second derivatives it is stationary with nonpositive second variation. No additional interface regularity claimed.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML2 stationary question"
+          }
+        ]
+      },
+      {
+        "id": "EXT-PIS-LU-FIRST-TRANSITION",
+        "title": "Lu’s first transition and coexistence at large label counts",
+        "kind": "source",
+        "scope": "For all sufficiently large m the first transition is asymptotic to log(2)/log log(m). At the transition the regular simplex and a one-exceptional-cell curved rule of effective dimension m-2 are exactly the two maximizing classes. For each fixed eta>0 and sufficiently large m depending on eta, strict failure persists from just above that transition through 1-eta. Imported preprint theorem.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML3 Lu Theorems 1.3 and 31.3"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-ZHANG-YANG-MANY-LABEL-VOTING",
+        "title": "Zhang and Yang’s many-candidate voting counterexamples",
+        "kind": "source",
+        "scope": "For each fixed positive correlation below one and all sufficiently large alphabet sizes, balanced deterministic rules with arbitrarily small coordinate influences strictly beat limiting plurality. Imported Theorem 1.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML3 Zhang and Yang Theorem 1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-LU-PAIR-TRANSITIVE",
+        "title": "Lu’s unordered-pair transitive comparison",
+        "kind": "source",
+        "scope": "At each fixed positive correlation below one, for sufficiently many labels, equivariance under an orthogonal input representation and a 2-homogeneous label action implies the simplex bound with quadratic deficit. Imported Theorem 22.1.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "Research targets, Question 40.4 and Theorem 22.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "PIS-LARGE-LABEL-FIRST-CONTACT-TIE",
+        "title": "Global coexistence realizes the first continuation alternative",
+        "kind": "claim",
+        "scope": "For sufficiently many labels the initial endpoint is attained by a distinct global maximizer as well as the simplex. This supplies no implication of a local null mode.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML3 coexistence and continuation"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-SMALL-COUNT-TIED-MAXIMIZER",
+        "title": "Coexistence for three through five labels",
+        "kind": "gap",
+        "scope": "For k=3,4,5 decide whether there can be a nonsimplex global maximizer tied with an optimal simplex at a positive correlation.",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML3 continuation consequences"
+          }
+        ],
+        "endpoint_role": "alternative_method",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Apply the all-correlation interface gaps to restrict first contact to distant ties."
+      },
+      {
+        "id": "GAP-PIS-SMALL-COUNT-STATIONARY-STABLE",
+        "title": "Stable stationary classification in small cell counts",
+        "kind": "gap",
+        "scope": "For k=3,4,5 classify balanced stationary partitions with nonpositive second variation along all smooth mass-preserving deformations.",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "ML2 stationary question"
+          }
+        ],
+        "endpoint_role": "alternative_method",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Separate any required junction and regularity hypotheses from ordinary stability."
+      },
+      {
+        "id": "GAP-PIS-LABEL-TRANSITIVITY",
+        "title": "Transitivity on single labels",
+        "kind": "gap",
+        "scope": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound?",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "Research targets after the counterexample"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Examine label actions with several unordered pair orbits outside the scope of Lu Theorem 22.1."
+      },
+      {
+        "id": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
+        "title": "Maximizers with several exceptional labels",
+        "kind": "gap",
+        "scope": "For fixed j>=2 and sufficiently large m, classify maximizers and decide uniqueness between the successive transitions with j exceptional cells.",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "Research targets after the counterexample"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Resolve the simultaneous ties in the approximation in Lu Theorem 32.6."
+      },
+      {
+        "id": "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
+        "title": "Connectedness of the strict simplex failure set",
+        "kind": "gap",
+        "scope": "For sufficiently large fixed m, is the set of positive correlations where the optimal balanced Gaussian stability strictly exceeds the simplex value connected?",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "Research targets after the counterexample"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Test the two ends of any intervening return interval using the full maximizing envelope."
+      },
+      {
+        "id": "GAP-PIS-LEAST-FAILING-LABEL-COUNT",
+        "title": "Least label count admitting a positive-correlation counterexample",
+        "kind": "gap",
+        "scope": "Determine the smallest m>=3 admitting strict improvement over the Gaussian simplex at some 0<rho<1. ML1 gives m<=138*10^28.",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "locator": "Research targets after the counterexample"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Compare curved exceptional-cell competitors and certify lower exclusions for small fixed counts. A negative trial with a constant score gives no lower bound."
       }
     ],
     "implications": [
@@ -694238,7 +694544,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "Relative exterior control below every fixed correlation bound, B2-B5"
         },
         "dependency_coverage": "partial"
@@ -694252,7 +694558,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "The full interface form at a fixed positive correlation, B6-B9"
         },
         "dependency_coverage": "partial"
@@ -694267,7 +694573,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "An interface gap implies a uniform measurable local comparison, B10-B14; B10 remains a quantified hypothesis"
         },
         "dependency_coverage": "partial"
@@ -694282,7 +694588,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "The first continuation endpoint has a tie or an additional zero mode, small-correlation Hilbert-Schmidt argument"
         },
         "dependency_coverage": "partial"
@@ -694297,7 +694603,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "B15-B16: weighted tail, projected densities, moment corrections, and linear-regret cutoff"
         },
         "dependency_coverage": "partial"
@@ -694312,7 +694618,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "B17: exact score, centered Hermite truncation, finite support body and completeness under strict uniqueness"
         },
         "dependency_coverage": "partial"
@@ -694331,7 +694637,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "Strict continuation past 221/500: FA17 equality, DG3 Fourier positivity and angular arcs"
         },
         "dependency_coverage": "partial"
@@ -694347,7 +694653,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "locator": "The first continuation endpoint has a tie or an additional zero mode, endpoint argument"
         },
         "dependency_coverage": "partial"
@@ -787273,6 +787579,50 @@
           "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
           "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
           "locator": "Lemma 4 and Section 6, adjusted coefficient in (8) and the extra constrained row."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES",
+        "premises": [
+          "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES"
+        ],
+        "conclusion": "PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "locator": "ML2 deterministic voting"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-LABEL-STABLE-NONSIMPLEX",
+        "premises": [
+          "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+          "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS"
+        ],
+        "conclusion": "PIS-MANY-LABEL-STABLE-NONSIMPLEX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "locator": "ML2 fixed-dimensional attainment"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-LARGE-LABEL-FIRST-CONTACT-TIE",
+        "premises": [
+          "EXT-PIS-LU-FIRST-TRANSITION",
+          "PIS-FIRST-TRANSITION-TIE-OR-INTERFACE-ZERO-MODE"
+        ],
+        "conclusion": "PIS-LARGE-LABEL-FIRST-CONTACT-TIE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "locator": "ML3 first-contact alternative"
         },
         "dependency_coverage": "partial"
       }
@@ -911173,7 +911523,7 @@
           "id": "REF-PIS-LU-POSITIVE-SYMMETRY-BREAKING",
           "title": "Symmetry Breaking and Phase Transitions in Gaussian Noise Stability",
           "title_status": "source_title",
-          "citation": "ZeHua Lu, introduction p. 3.",
+          "citation": "ZeHua Lu, arXiv:2612.31389, Theorems 1.1, 1.3, 22.1, 31.3 and Section 40.",
           "identifiers": {
             "arxiv": "2612.31389"
           },
@@ -911191,10 +911541,33 @@
                 "PIS-MAX-K-CUT-ENDPOINT",
                 "PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP"
               ]
+            },
+            {
+              "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+              "locator": "ML3 Theorems 1.3, 22.1 and 31.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-LU-FIRST-TRANSITION",
+                "EXT-PIS-LU-PAIR-TRANSITIVE",
+                "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER"
+              ]
+            },
+            {
+              "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+              "locator": "ML1 construction and Section 40 questions",
+              "role": "context",
+              "nodes": [
+                "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+                "GAP-PIS-LEAST-FAILING-LABEL-COUNT",
+                "GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY",
+                "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
+                "GAP-PIS-LABEL-TRANSITIVITY",
+                "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "The stated symmetry breaking addresses positive correlations. The negative MAX-k-CUT endpoint is separated explicitly."
+          "verification_basis": "Read the counterexample, first-transition and 2-homogeneous theorem statements, the distinction from negative MAX-k-CUT and the questions in Section 40. No independent replay of the classification proof."
         },
         {
           "id": "REF-PIS-GKR-GAUSSIAN-DIMENSION",
@@ -913644,6 +914017,41 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Theorem 4.2 and the external product in §4.1 inspected for the local sum with one isolated singularity. The rational tensor and product tests are proved separately."
+        },
+        {
+          "id": "REF-PIS-ZHANG-YANG-MANY-CANDIDATES",
+          "title": "A counterexample to Plurality is Stablest for many candidates",
+          "title_status": "source_title",
+          "citation": "Yutong Zhang and Yaoran Yang, Hexagon 2612.05022v2, Theorem 1 and equation (1).",
+          "identifiers": {
+            "hexagon": "2612.05022v2"
+          },
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.05022v2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+              "locator": "ML3 Theorem 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-ZHANG-YANG-MANY-LABEL-VOTING"
+              ]
+            },
+            {
+              "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+              "locator": "ML1–ML2 Gaussian rule and voting transfer",
+              "role": "context",
+              "nodes": [
+                "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+                "PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1 and the Gaussian construction (1). The finite comparisons use their own signed integral bounds and give the discrete passage directly."
         }
       ],
       "internal_citations": [
@@ -922118,7 +922526,7 @@
           "proof_sources": [
             {
               "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-              "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+              "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
               "locator": "B2-B14 and the refined first-transition alternative"
             }
           ],
@@ -1146749,7 +1147157,7 @@
         },
         {
           "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
-          "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+          "sha256": "c8567e0cbb7d7777189a616bfaa01404d699a279bf66ce58a53d7a4e749c8f73",
           "role": "proof",
           "claims": [
             "PIS-ALL-CORRELATION-REGRET-EXTERIOR-CONTROL",
@@ -1146770,7 +1147178,10 @@
             "SRC-PIS-THREE-CELL-DIRECT-POLAR-DEFICIT",
             "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP",
             "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
-            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION"
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+            "PIS-LARGE-LABEL-FIRST-CONTACT-TIE",
+            "PIS-FOUR-CELL-ALL-CORRELATION-INTERFACE-GAP",
+            "PIS-FIVE-CELL-ALL-CORRELATION-INTERFACE-GAP"
           ],
           "gaps": [
             "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL",
@@ -1263964,6 +1264375,52 @@
             }
           ],
           "explanation": "Weighted finite differences constrain the real carries. Sparse nonintegral changes force high rank and allow phase escape tests on every indicated run while missing a binary target."
+        },
+        {
+          "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
+          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "role": "proof",
+          "claims": [
+            "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
+            "PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES",
+            "PIS-MANY-LABEL-STABLE-NONSIMPLEX",
+            "EXT-PIS-LU-FIRST-TRANSITION",
+            "EXT-PIS-ZHANG-YANG-MANY-LABEL-VOTING",
+            "EXT-PIS-LU-PAIR-TRANSITIVE",
+            "PIS-LARGE-LABEL-FIRST-CONTACT-TIE"
+          ],
+          "dependencies": [
+            "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
+            "PIS-FIRST-TRANSITION-TIE-OR-INTERFACE-ZERO-MODE"
+          ],
+          "gaps": [
+            "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION",
+            "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER",
+            "GAP-PIS-STATIONARY-STABLE-CLASSIFICATION",
+            "GAP-PIS-SMALL-COUNT-TIED-MAXIMIZER",
+            "GAP-PIS-SMALL-COUNT-STATIONARY-STABLE",
+            "GAP-PIS-LABEL-TRANSITIVITY",
+            "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
+            "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
+            "GAP-PIS-LEAST-FAILING-LABEL-COUNT",
+            "GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY"
+          ],
+          "statements": [],
+          "explanation": "ML1–ML2 give direct finite Gaussian and voting counterexamples. ML3 separates imported transition results from the remaining fixed-count questions."
+        },
+        {
+          "path": "plurality-stability/check_positive_many_label_counterexample.py",
+          "sha256": "fd312df2a466abdade46688b7a39760fc7c67189724d00ec3c67f5e5bc7dfc67",
+          "role": "evidence",
+          "claims": [
+            "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION"
+          ],
+          "statements": [],
+          "explanation": "Arb evaluation of ML1 (2), including the CDF product comparison, series tail and outside-square probability."
         }
       ]
     },

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2695 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2696 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7784 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7785 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -330,6 +330,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A construction for irregular discriminants](https://www.i-repository.net/contents/osakacu/sugaku/111F0000002-01402-7.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-PRIME-PROGRESSION-COHERENT-NORMS-AND-INDEPENDENT-CLASSES, ARITH-SQUAREFREE-SEXTIC-TWO-INDEPENDENT-CUBIC-NORMS |
 | [A continuous link between the disk and half-plane cases of Grace's theorem](https://doi.org/10.1016/j.crma.2014.10.017) | paper | source_read | [factorial/image-rigidity/sources/lamprecht-grace-2015.pdf](factorial/image-rigidity/sources/lamprecht-grace-2015.pdf) :: Actual published Theorem1.3, printed13; general open or closed circular disc | 2 uses; FACT-ITERATED-GRACE-MOVING-CENTER-REAL-RECURRENCE, FACTORIAL-MULTIVARIATE-MIRRORED-UNIT-CORE-ANGULAR-TRANSPORT, FACTORIAL-POLYNOMIAL-GRACE-GLOBAL-ROOT-STRIP |
 | [A convex approach to minimal partitions](https://cvg.cit.tum.de/_media/spezial/bib/chambolle_et_al_siims12.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE |
+| [A counterexample to Plurality is Stablest for many candidates](https://hexagonmath.org/pdf/2612.05022v2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-PIS-ZHANG-YANG-MANY-LABEL-VOTING, PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES, PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES |
 | [A counterexample to the Jacobian conjecture](https://www.ulam.ai/research/jacobian.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 11 uses;  |
 | [A counterexample to the Pellian equation conjecture of Mordell](https://arxiv.org/pdf/2402.09827) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ERDOS-364-PELL-MINIMAL-REPAIR |
 | [A Course in Arithmetic](https://doi.org/10.1007/978-1-4684-9884-4) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL, CM-RM-SPLIT-DISCRIMINANT-COFACTOR-VARYING-QUADRATIC-NORM |
@@ -2533,7 +2534,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Symmetric Ideals and Invariant Hilbert Schemes](https://arxiv.org/pdf/2404.15240v2) | paper | source_read | [plurality-stability/sources/debus-kretschmer-specht-240415240v2.pdf](plurality-stability/sources/debus-kretschmer-specht-240415240v2.pdf) :: Section2.1, Theorem2.1 and paragraph after Lemma3.7, printed/PDF p9 | 1 uses; EXT-PIS-SPECHT-MINIMUM-POLYNOMIAL-DEGREE, PIS-ALL-CELL-REPRESENTATION-HERMITE-FLOOR |
 | [Symmetric power functoriality for Hilbert modular forms](https://arxiv.org/pdf/2212.03595) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES, EXT-CM-NEWTON-THORNE-HILBERT-SYMMETRIC-POWERS |
 | [Symmetric quotients of knot groups and a filtration of the Gordian graph](https://arxiv.org/abs/1711.08144) | paper | application_pending | not retained; citation/application boundary recorded | 4 uses;  |
-| [Symmetry Breaking and Phase Transitions in Gaussian Noise Stability](https://arxiv.org/pdf/2612.31389) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP, PIS-MAX-K-CUT-ENDPOINT |
+| [Symmetry Breaking and Phase Transitions in Gaussian Noise Stability](https://arxiv.org/pdf/2612.31389) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; EXT-PIS-LU-FIRST-TRANSITION, EXT-PIS-LU-PAIR-TRANSITIVE, GAP-PIS-FAILURE-SET-CONNECTEDNESS, GAP-PIS-LABEL-TRANSITIVITY, GAP-PIS-LEAST-FAILING-LABEL-COUNT, GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY, GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER, GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS, PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP, PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES, PIS-MAX-K-CUT-ENDPOINT |
 | [Symplectic structure on colorings, Lagrangian tangles and Tits buildings](https://www.impan.pl/shop/en/publication/transaction/download/product/114131) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOX-BRANCHED-COVER-PRESENTATION |
 | [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124/v1) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-COLLATZ-ADJACENT-RETURNS, ARITH-COLLATZ-ALIGNED-FAILURE, ARITH-COLLATZ-BLOCK-TAIL, ARITH-COLLATZ-BOUNDARY-PRICE, ARITH-COLLATZ-PRESCRIBED-CLOCKS, ARITH-COLLATZ-UNIFORM-COMPLETIONS, ARITH-COLLATZ-UNIFORM-WINDOWS, EXT-ARITH-COLLATZ-SCALAR-PAIR |
 | [Sárközy–Szemerédi, Theorem II](https://real-j.mtak.hu/9363/1/MTA_MatematikaiLapok_1965.pdf#page=78) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
