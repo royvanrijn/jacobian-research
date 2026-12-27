@@ -164923,6 +164923,152 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_theta_cuts.py",
+          "artifact_hash": "sha256:dd1180d1826b44a9910e2361c13aa48eea5f6960453d7b363e145cb177de1a06",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_CUTS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_cuts.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-CUTS",
+          "title": "Uniform graph cuts from four-prime coefficients modulo eight",
+          "scope": "With 17 and a fixed countable array of primes chosen before any graph, the test c(17 p_{u,j} p_{v,j} q)=4 modulo 8 gives independent uniform cuts across finitely many layers j on any finite simple graph, varying only q=3 modulo 4 with (q/431)=−1. Edge sign correlations detect even subgraphs. The laws persist in compatible fixed progressions.",
+          "proof_type": "written",
+          "verification_note": "The four-prime matching congruence on a star gives the sum of two independent vertex bits. The internal Sage 10.9 check verifies the star in the cubic field and all twelve coefficients for the triangle.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_CUTS.md",
+              "sha256": "85c605aeae991b796fcdfc76e366150efce856cfabe86051cff74a55ccf84035",
+              "locator": "Theorem (Uniform cuts modulo eight)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_cuts.py",
+          "artifact_hash": "sha256:dd1180d1826b44a9910e2361c13aa48eea5f6960453d7b363e145cb177de1a06",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_CUTS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_cuts.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-POTTS",
+          "title": "Potts partition functions and chromatic polynomials from prime densities",
+          "scope": "At Q=2^k the mean of the product of (1+z_e D_e), where D_e indicates agreement in all k layers, is the multivariate Tutte polynomial divided by Q^n. The proper-colouring density is P_G(Q)/Q^n. One layer gives every component count. A reference vertex gives a conditional test for every integer colour count at least two.",
+          "proof_type": "written",
+          "verification_note": "Expand the edge factors and count one free colour per component. All eight subsets of the triangle checked against direct four-colour counts. No uniform error term or efficiency claim.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_CUTS.md",
+              "sha256": "85c605aeae991b796fcdfc76e366150efce856cfabe86051cff74a55ccf84035",
+              "locator": "Corollary (Tutte and chromatic polynomials from prime densities)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_cycle_covers.py",
           "artifact_hash": "sha256:1aa257c8bb6514f55f142bd55366bf7d437c8dfe595dc186aba8969296e63d86",
           "independent_replay": false,
@@ -166208,7 +166354,8 @@
         "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
         "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.",
         "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.",
-        "On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed."
+        "On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.",
+        "A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff."
       ]
     },
     {
@@ -775760,6 +775907,35 @@
         }
       },
       {
+        "id": "RULE-COMB-THETA-CUTS",
+        "premises": [
+          "COMB-THETA-RADO",
+          "ARITH-HECKE-RADO-SELMER"
+        ],
+        "conclusion": "COMB-THETA-CUTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_CUTS.md",
+          "sha256": "85c605aeae991b796fcdfc76e366150efce856cfabe86051cff74a55ccf84035",
+          "locator": "Theorem (Uniform cuts modulo eight)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-POTTS",
+        "premises": [
+          "COMB-THETA-CUTS"
+        ],
+        "conclusion": "COMB-THETA-POTTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_CUTS.md",
+          "sha256": "85c605aeae991b796fcdfc76e366150efce856cfabe86051cff74a55ccf84035",
+          "locator": "Corollary (Tutte and chromatic polynomials from prime densities)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -916488,6 +916664,14 @@
               "nodes": [
                 "COMB-HADWIGER-MINOR",
                 "COMB-HADWIGER-EXCHANGE"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_CUTS.md",
+              "locator": "Theorem 2.3 and (2.10), Fortuin–Kasteleyn expansion for integer spin counts",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-POTTS"
               ]
             }
           ],
@@ -1257655,6 +1257839,57 @@
           ],
           "gaps": [],
           "explanation": "Direct theta counts against cubic-field determinants, including a complete four-word example.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_CUTS.md",
+          "sha256": "85c605aeae991b796fcdfc76e366150efce856cfabe86051cff74a55ccf84035",
+          "role": "proof",
+          "claims": [
+            "COMB-THETA-CUTS",
+            "COMB-THETA-POTTS"
+          ],
+          "dependencies": [
+            "COMB-THETA-RADO",
+            "ARITH-HECKE-RADO-SELMER",
+            "COMB-THETA-CUTS"
+          ],
+          "gaps": [],
+          "explanation": "Four-prime matching parity on stars, the uniform cut law and weighted edge averages for arbitrary graphs.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform cuts modulo eight).",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (Uniform cuts modulo eight).",
+              "nodes": [
+                "COMB-THETA-CUTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Tutte and chromatic polynomials from prime densities).",
+              "kind": "corollary",
+              "line": 62,
+              "title": "Corollary (Tutte and chromatic polynomials from prime densities).",
+              "nodes": [
+                "COMB-THETA-POTTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_theta_cuts.py",
+          "sha256": "dd1180d1826b44a9910e2361c13aa48eea5f6960453d7b363e145cb177de1a06",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-CUTS",
+            "COMB-THETA-POTTS"
+          ],
+          "gaps": [],
+          "explanation": "Triangle star, twelve lattice counts and all eight terms of the two-layer expansion.",
           "statements": []
         },
         {

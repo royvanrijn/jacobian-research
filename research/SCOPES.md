@@ -115612,6 +115612,8 @@ For the weight-3/2 form at level 1724, a common square gives unconditional syndr
 
 On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.
 
+A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md)
@@ -116049,6 +116051,34 @@ On squarefree supports the first possible bit counts perfect matchings in the 43
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Use the progression of underlying transposition primes and the constructed sequence density from the coloured graph. There is no higher valuation law here on bare prime pairs.
+
+### COMB-THETA-CUTS
+
+[Uniform graph cuts from four-prime coefficients modulo eight](combinatorics/THETA_CUTS.md)
+
+**Exact scope:** With 17 and a fixed countable array of primes chosen before any graph, the test c(17 p_{u,j} p_{v,j} q)=4 modulo 8 gives independent uniform cuts across finitely many layers j on any finite simple graph, varying only q=3 modulo 4 with (q/431)=−1. Edge sign correlations detect even subgraphs. The laws persist in compatible fixed progressions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The four-prime matching congruence on a star gives the sum of two independent vertex bits. The internal Sage 10.9 check verifies the star in the cubic field and all twelve coefficients for the triangle.
+
+### COMB-THETA-POTTS
+
+[Potts partition functions and chromatic polynomials from prime densities](combinatorics/THETA_CUTS.md)
+
+**Exact scope:** At Q=2^k the mean of the product of (1+z_e D_e), where D_e indicates agreement in all k layers, is the multivariate Tutte polynomial divided by Q^n. The proper-colouring density is P_G(Q)/Q^n. One layer gives every component count. A reference vertex gives a conditional test for every integer colour count at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Expand the edge factors and count one free colour per component. All eight subsets of the triangle checked against direct four-colour counts. No uniform error term or efficiency claim.
 
 ### COMB-CDC-431
 

@@ -39,6 +39,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Every binary linear code as a uniform distribution of squarefree coefficient bits | Internal result | proved | [Source](THETA_GRAPH.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
+| Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
+| Potts partition functions and chromatic polynomials from prime densities | Internal result | proved | [Source](THETA_CUTS.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
 | One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
@@ -99,6 +101,7 @@ Scope limits:
 - The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.
 - For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 - On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.
+- A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
 
 Tracked obligations (computed states):
 
