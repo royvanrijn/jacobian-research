@@ -163520,7 +163520,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
               "locator": "Theorem (Single-height size test)."
             }
           ]
@@ -163544,7 +163544,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
               "locator": "Proposition (The unique character and the Cartan test)."
             }
           ]
@@ -163568,7 +163568,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
               "locator": "Theorem (Rational quadratic twists)."
             }
           ]
@@ -163592,7 +163592,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
               "locator": "Proposition (Witnesses at all four finite depths)."
             }
           ]
@@ -163616,7 +163616,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
               "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values)."
             }
           ],
@@ -163648,7 +163648,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
               "locator": "Proposition (Cyclic cubic and reducible residual images)."
             }
           ]
@@ -163978,7 +163978,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "Proposition (Residues of the twisted cup product)."
             }
           ]
@@ -164002,7 +164002,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "Theorem (Exact Kummer image)."
             }
           ]
@@ -164026,7 +164026,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "Corollary (The three depths)."
             }
           ]
@@ -164050,7 +164050,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "Corollary (Symmetry of the split residues)."
             }
           ]
@@ -164076,7 +164076,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "Proposition (The two full transcendental groups)."
             }
           ]
@@ -164102,8 +164102,215 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "Theorem (Two places detect weak approximation)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GRAPH-DISCRIMINANT",
+          "title": "The intersection exponent divides the index of the graph quotient endomorphism ring",
+          "state": "proved",
+          "scope": "For K-nonisogenous elliptic curves over a number field and any equivariant map E[N]→A[N] of additive order n, the quotient by its graph has ground-field endomorphism ring of regular discriminant divisible by n². Over Q the ring is R_n={(u,v) in Z² : u=v mod n} and the discriminant is exactly n². Injectivity of the map is unnecessary.",
+          "canonical_source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "Proposition (Graph discriminant)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+          "title": "A degree-only Frey–Mazur bound for all moduli",
+          "state": "proved",
+          "scope": "For every number field K of degree at most d, K-nonisogenous elliptic curves and any equivariant map E[N]→A[N] of order n, n²≤(ad)^a with a=ack(6,11). Hence isomorphic N-torsion forces K-isogeny above floor(sqrt((ad)^a)). This uses the imported uniform endomorphism theorem only in dimension two. No residual image, polarization or reduction hypothesis.",
+          "canonical_source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Uses the external uniformEndRings theorem without local replay. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "Theorem (Uniform torsion bound)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "order of an equivariant torsion map between K-nonisogenous elliptic curves",
+              "domain": "[K:Q]≤d, K-nonisogenous elliptic curves, all moduli",
+              "parameters": {
+                "a": "ack(6,11)",
+                "d": "positive degree bound"
+              },
+              "sense": "upper",
+              "expression": "floor(sqrt((ad)^a))",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+          "title": "Uniform two-primary transcendental exponents for product Kummer surfaces",
+          "state": "proved",
+          "scope": "For geometrically nonisogenous elliptic curves over a number field of degree at most d, a=ack(6,11), b=floor(log_4((ad)^a)), the exponents at two of Br/Br₁ on the product and its Kummer surface divide 2^b and 2^(b−1), respectively. No residual assumption. Exact descent supplies the last factor two.",
+          "canonical_source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Uses the external uniformEndRings theorem without local replay. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "Corollary (Uniform Brauer exponents)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "two-primary transcendental Brauer exponent of the product Kummer surface",
+              "domain": "[K:Q]≤d, geometrically nonisogenous elliptic factors with origins",
+              "parameters": {
+                "a": "ack(6,11)",
+                "d": "positive degree bound"
+              },
+              "sense": "upper",
+              "expression": "2^(floor(log_4((ad)^a))−1)",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-ISOGENY-CLASS",
+          "title": "The maximal two-part of the endomorphism discriminant recovers the congruence depth",
+          "state": "proved",
+          "scope": "For geometrically nonisogenous E,A over Q with full S3 on E[2], the maximum v2 of the regular discriminant of End_Q(C) for C rationally isogenous to E×A is twice the greatest congruence depth t. For k≥1 an order-2^k class in Br/Br₁ on the Kummer surface is equivalent to realizing R_(2^(k+1)) in this isogeny class.",
+          "canonical_source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Uses the external uniformEndRings theorem without local replay. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "Proposition (Recovering the depth)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-SINGLE-RESIDUE",
+          "title": "One exceptional residue detects a lift and determines the possible trace densities",
+          "state": "proved",
+          "scope": "Given a level n=2^k marking, k≥1, of geometrically nonisogenous elliptic curves over a number field with full residual S3, a single off-diagonal exceptional residue over the common two-division field detects liftability to 2n and order n on the Kummer surface. If it fails, good odd primes with unequal traces modulo 2n have density 1/6, 1/4 or 5/12 for residue compositum degrees 2, 4 or 8 over that field. No finite cutoff on primes.",
+          "canonical_source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "Proposition (One residue and the density of trace discrepancies)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TATE-MARKED-LIFT",
+          "title": "Two local tests for lifting a Tate marking from 32 to 64",
+          "state": "proved",
+          "scope": "For two potentially multiplicative curves over Q_p at odd p with a given level-32 isomorphism, if the first width is not divisible by 16 the splitting characters and two-adic valuations of widths agree. For equal characters, the annihilation condition and binary span test (5) characterize local liftability to level 64. Widths alone fail for split Tate periods 193 and 193·5^32 at 193.",
+          "canonical_source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "Proposition (A marked lift at a Tate prime)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-UNIFORM-SELMER-HEIGHT",
+          "title": "A uniform Selmer height over number fields of bounded degree",
+          "state": "proved",
+          "scope": "For [K:Q]≤d, E[2] of full S3 image and h≥floor(log_4((ad)^a)) with a=ack(6,11), bounded 2^h-Selmer log-size difference on all common twists, near-companionship and K-isogeny are equivalent. The threshold is sufficient. The least rational height is at least five.",
+          "canonical_source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Uses the external uniformEndRings theorem without local replay. Uses the internal single-height test. Independent and specialist review remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "locator": "Corollary (Uniform Selmer height)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "least sufficient uniform two-power Selmer height",
+              "domain": "[K:Q]≤d, one full S3 image on two-torsion, all common quadratic twists",
+              "parameters": {
+                "a": "ack(6,11)",
+                "d": "positive degree bound"
+              },
+              "sense": "upper",
+              "expression": "floor(log_4((ad)^a))",
+              "units": "height"
             }
           ]
         }
@@ -165124,12 +165331,6 @@
           "source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md"
         },
         {
-          "node": "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
-          "kind": "mathematical",
-          "question": "Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?",
-          "source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md"
-        },
-        {
           "node": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
           "kind": "mathematical",
           "question": "For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?",
@@ -165164,6 +165365,18 @@
           "kind": "verification",
           "question": "Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.",
           "source": "../unpublished/greenberg-complex-cubics/README.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-KUMMER-ORDER-32",
+          "kind": "mathematical",
+          "question": "Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?",
+          "source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+          "kind": "verification",
+          "question": "Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.",
+          "source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md"
         }
       ],
       "scope_notes": [
@@ -165375,9 +165588,10 @@
         "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. The prime 10687 works for s=2. For every fixed finite abelian two-group B there is a positive-density family of rank-one twists of 431a with full two-primary Sha B ⊕ B visible under one inclusion at the primitive level. Both signs at 10687 and 1663 give the mixed orders four and eight. The rational lines use the December finiteness preprint. No individual twist, general elliptic case or external review is claimed.",
         "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.",
-        "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.",
+        "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
-        "At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height."
+        "At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.",
+        "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -165726,7 +165940,9 @@
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
         "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
-        "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+        "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+        "GAP-ARITH-HECKE-KUMMER-ORDER-32",
+        "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -512823,7 +513039,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
             "locator": "Theorem (Single-height size test)."
           }
         ]
@@ -512841,7 +513057,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
             "locator": "Theorem (Rational quadratic twists)."
           }
         ]
@@ -512859,7 +513075,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
             "locator": "Theorem (Rational quadratic twists)."
           }
         ]
@@ -512877,7 +513093,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
             "locator": "Proposition (Witnesses at all four finite depths)."
           },
           {
@@ -512890,21 +513106,20 @@
       {
         "id": "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
         "title": "Uniform rational two-power Frey–Mazur height",
-        "scope": "Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?",
+        "scope": "There is a fixed h≥5 at which bounded Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational elliptic curves with one full S3 image. The uniform Selmer height at degree one suffices.",
         "topic": "arithmetic",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
-            "locator": "Open question (Uniform rational height)."
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "locator": "Corollary (Uniform Selmer height)."
           }
-        ],
-        "next_action": "Exclude arbitrarily deep congruences with neither j exceptional. There is at most one possible relative twisting class at each such height."
+        ]
       },
       {
         "id": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
@@ -512919,7 +513134,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
             "locator": "Open question (Rational two-torsion)."
           }
         ],
@@ -512938,7 +513153,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
             "locator": "Review boundary"
           }
         ],
@@ -513101,7 +513316,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
             "locator": "The product and the free quotient, and the proof of (3)"
           }
         ],
@@ -513119,7 +513334,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
             "locator": "The product and the free quotient and Which classes extend"
           }
         ],
@@ -513137,7 +513352,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
             "locator": "Selmer depth, proof of (6)"
           }
         ],
@@ -513155,7 +513370,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
             "locator": "The conductors 431 and 228442499, reduction at 61"
           }
         ],
@@ -513178,7 +513393,7 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
             "locator": "Evidence and scope"
           }
         ],
@@ -513198,7 +513413,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
             "locator": "Evidence and scope"
           }
         ],
@@ -513321,6 +513536,110 @@
           }
         ],
         "next_action": "Obtain an independent proof review of the descent, logarithmic unit relations and weighted field count. Record a separate PDF-only reading."
+      },
+      {
+        "id": "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
+        "title": "Uniform regular discriminant of ground-field endomorphisms of abelian surfaces",
+        "scope": "Alpöge, Anonymous and Claude, project 01, TorsionPoints.uniformEndRings. In Sutherland’s edition d4095ece, the ground-field conclusion of AbelianVarietyEndomorphismRings.Statement gives absolute regular trace discriminant at most (ad)^a for every abelian surface over a number field of degree at most d, a=ack(6,11). The statement, bridge, proof entry and external checks were inspected without a local Lean replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+            "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+            "locator": "bound, traceDiscr, Order, HasEndRing and UniformEndRings, ground-field conclusion at g=2"
+          },
+          {
+            "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+            "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+            "locator": "The arithmetic input, (1)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT",
+        "title": "A finite Galois-stable kernel gives an abelian quotient",
+        "scope": "Milne, Abelian Varieties v2.0, Remark 8.12 on p. 39 and Lemma 2.1 on p. 135. Over a number field a finite Galois-stable subgroup of geometric points gives an isogeny over that field. In characteristic zero the quotient has the universal factorization property.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "Remark 8.12, PDF p. 45 and Lemma 2.1, PDF p. 141"
+          },
+          {
+            "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+            "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+            "locator": "Intersection of the elliptic factors"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+        "title": "Twisted Tate uniformization at potentially multiplicative places",
+        "scope": "Over Q_p a potentially multiplicative elliptic curve is uniformized by the multiplicative group modulo the period lattice with Galois action twisted by its quadratic splitting character. Use positive valuation as in Mazur–Rubin, proof of Lemma 2.5, and Fukuda–Yoshikawa §2.4. At odd p the 64-torsion has the indicated root-of-unity and period-root basis.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+            "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+            "locator": "Degeneration at an odd prime, proof of (5)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KUMMER-ORDER-32",
+        "title": "The sharp rational cutoff at level 64",
+        "scope": "Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+            "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+            "locator": "Open question (Order 32)."
+          }
+        ],
+        "next_action": "Realize or exclude R_64 in the indicated rational isogeny classes. At a level-32 marking test the off-diagonal residue over the two-division field. The global discriminant bound is too large to decide this."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+        "title": "Review the uniform exponent and the residue test",
+        "scope": "Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+            "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+            "locator": "The arithmetic input and The remaining cutoff"
+          }
+        ],
+        "next_action": "Compare the original regular trace with the product lattice calculation and check the local and global tests independently of the external Lean checks."
       }
     ],
     "implications": [
@@ -797947,7 +798266,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "locator": "Theorem (Single-height size test)."
         }
       },
@@ -797961,7 +798280,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "locator": "Proposition (The unique character and the Cartan test)."
         }
       },
@@ -797978,7 +798297,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "locator": "Theorem (Rational quadratic twists)."
         }
       },
@@ -797994,7 +798313,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "locator": "Proposition (Witnesses at all four finite depths)."
         }
       },
@@ -798011,7 +798330,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values)."
         }
       },
@@ -798028,7 +798347,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "locator": "Proposition (Cyclic cubic and reducible residual images)."
         }
       },
@@ -798274,7 +798593,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "locator": "Proposition (Residues of the twisted cup product)."
         }
       },
@@ -798290,7 +798609,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "locator": "Theorem (Exact Kummer image)."
         }
       },
@@ -798306,7 +798625,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "locator": "Corollary (The three depths)."
         }
       },
@@ -798320,7 +798639,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "locator": "Corollary (Symmetry of the split residues)."
         }
       },
@@ -798336,7 +798655,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "locator": "Proposition (The two full transcendental groups)."
         }
       },
@@ -798351,7 +798670,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "locator": "Theorem (Two places detect weak approximation)."
         }
       },
@@ -798444,6 +798763,128 @@
           "path": "../unpublished/greenberg-complex-cubics/README.md",
           "sha256": "b3540f7f357967c38f070b2fd0a7772db2ff1a02ffef21f88fbb6de2c682af69",
           "locator": "Application to division fields"
+        }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-DISCRIMINANT",
+        "premises": [
+          "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-DISCRIMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "locator": "Proposition (Graph discriminant)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-UNIFORM-FREY-MAZUR",
+        "premises": [
+          "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
+          "ARITH-HECKE-GRAPH-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "locator": "Theorem (Uniform torsion bound)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-UNIFORM-KUMMER-EXPONENT",
+        "premises": [
+          "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+          "EXT-HECKE-KUMMER-BR-PAIR",
+          "ARITH-HECKE-KUMMER-EXACT-IMAGE"
+        ],
+        "conclusion": "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "locator": "Corollary (Uniform Brauer exponents)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-ISOGENY-CLASS",
+        "premises": [
+          "ARITH-HECKE-GRAPH-DISCRIMINANT",
+          "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+          "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+          "EXT-HECKE-KUMMER-BR-PAIR"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-ISOGENY-CLASS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "locator": "Proposition (Recovering the depth)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SINGLE-RESIDUE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-CUP-RESIDUES",
+          "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+          "EXT-HECKE-KUMMER-BR-PAIR",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SINGLE-RESIDUE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "locator": "Proposition (One residue and the density of trace discrepancies)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TATE-MARKED-LIFT",
+        "premises": [
+          "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION"
+        ],
+        "conclusion": "ARITH-HECKE-TATE-MARKED-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "locator": "Proposition (A marked lift at a Tate prime)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-UNIFORM-SELMER-HEIGHT",
+        "premises": [
+          "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+          "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
+        ],
+        "conclusion": "ARITH-HECKE-UNIFORM-SELMER-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "locator": "Corollary (Uniform Selmer height)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RESOLVE-UNIFORM-TWO-POWER-FREY-MAZUR",
+        "premises": [
+          "ARITH-HECKE-UNIFORM-SELMER-HEIGHT"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "locator": "Corollary (Uniform Selmer height)."
         }
       }
     ],
@@ -834976,6 +835417,15 @@
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-TYPES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "One residue and the density of trace discrepancies, finite image over K",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-KUMMER-SINGLE-RESIDUE"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -859739,11 +860189,20 @@
                 "CM-SS-RATIONAL-CM-FROBENIUS-TEST",
                 "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Graph discriminant, finite subgroup and quotient property",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT",
+                "ARITH-HECKE-GRAPH-DISCRIMINANT"
+              ]
             }
           ],
           "resource_type": "book",
           "verification": "source_read",
-          "verification_basis": "Actual stated v2.0 theorem/category definition and entire supplied rigidity proof inspected internally; no whole-book, Chow-proof, external-human or formal verification. Actual indicated primary statements were also inspected during the HG16/HG17 internal review; no external review or complete proof replay is inferred.",
+          "verification_basis": "Actual stated v2.0 theorem/category definition and entire supplied rigidity proof inspected internally; no whole-book, Chow-proof, external-human or formal verification. Actual indicated primary statements were also inspected during the HG16/HG17 internal review; no external review or complete proof replay is inferred. Read Remark 8.12 and Lemma 2.1 on p. 135 for the graph quotient over a number field.",
           "title_status": "source_title"
         },
         {
@@ -919590,13 +920049,14 @@
             "https://arxiv.org/pdf/1203.0620#page=16",
             "https://doi.org/10.1090/S0002-9947-2014-06114-X",
             "https://arxiv.org/pdf/1203.0620#page=17",
-            "https://arxiv.org/pdf/1203.0620#page=6"
+            "https://arxiv.org/pdf/1203.0620#page=6",
+            "https://arxiv.org/pdf/1203.0620#page=3"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1. Question 4.2 concerns all moduli and a degree-only cutoff. The size argument uses Theorem 7.12 at every fixed two-power height.",
+          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1. Question 4.2 concerns all moduli and a degree-only cutoff. The size argument uses Theorem 7.12 at every fixed two-power height. Checked Proposition 2.2 and the proof of Lemma 2.5. Use the positive valuation convention of the proof for q.",
           "uses": [
             {
               "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
@@ -919700,6 +920160,23 @@
               "role": "context",
               "nodes": [
                 "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Question 4.2, all moduli and degree only",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-UNIFORM-FREY-MAZUR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Degeneration at an odd prime, interpolation of Tate bases from Proposition 2.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+                "ARITH-HECKE-TATE-MARKED-LIFT"
               ]
             }
           ]
@@ -924397,6 +924874,17 @@
                 "ARITH-HECKE-KUMMER-EXACT-IMAGE",
                 "ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Uniform Brauer exponents, Theorem 2.4, Lemma 3.1 and Proposition 3.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-BR-PAIR",
+                "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+                "ARITH-HECKE-KUMMER-ISOGENY-CLASS",
+                "ARITH-HECKE-KUMMER-SINGLE-RESIDUE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -927358,6 +927846,145 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+          "title": "Uniform endomorphism rings of abelian varieties",
+          "citation": "Alpöge, Anonymous and Claude, project 01, TorsionPoints.uniformEndRings, additional theorem in Andrew V. Sutherland’s edition d4095ece07abc1a29b3b774a14932f72dc158b13.",
+          "urls": [
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/01-torsion-lang-silverman-shafarevich/src/P/EffectiveAbelianVarieties/UniformTorsionBounds/TorsionConjecture.lean#L114",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/further/statements/AbelianVarietyEndomorphismRings.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/further/bridges/AbelianVarietyEndomorphismRingsProved.lean",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html#AbelianVarietyEndomorphismRings"
+          ],
+          "resource_type": "formal_statement",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "The arithmetic input (1) at g=2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
+                "ARITH-HECKE-UNIFORM-FREY-MAZUR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the exact Mathlib statement, definition identifications in the bridge, line 114 of TorsionConjecture and Sutherland’s 16 December 2026 verification report. The regular trace discriminant bound in Order applies to End_K on the second branch. No local replay of the external proof.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "bound, traceDiscr, Order, HasEndRing and UniformEndRings, ground-field conclusion at g=2"
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
+          "title": "On uniformity conjectures for abelian varieties and K3 surfaces",
+          "citation": "Martin Orr, Alexei N. Skorobogatov and Yuri G. Zarhin, arXiv:1809.01440v3, Proposition 3.2 and Theorem 4.10.",
+          "urls": [
+            "https://arxiv.org/pdf/1809.01440"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "The arithmetic input, general Coleman implications",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Comparison only."
+        },
+        {
+          "id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
+          "title": "Torsion maps, congruence levels and the Frey–Mazur problem for abelian varieties",
+          "citation": "Santiago Pineda Montoya, Hexagon 2612.02301v1, Theorems A, K and 4.3, Corollary 18.8.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.02301v1"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "The arithmetic input and Graph discriminant",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-DISCRIMINANT",
+                "ARITH-HECKE-UNIFORM-FREY-MAZUR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the graph quotient (4.2), the homological trace convention and determinant argument in §4, the point count hypothesis and the nonisogenous case over Q. No general uniform lifting theorem is imported."
+        },
+        {
+          "id": "REF-HECKE-GOEL-GEOMETRIC-FREY-MAZUR",
+          "title": "Serre’s Open Image and Frey–Mazur Go Uniform for Abelian Families with Enough Rank-One Degenerations",
+          "citation": "Dave Goel, Hexagon 2612.03335v2, 23 December 2026, Theorem B and §5.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.03335v2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Degeneration at an odd prime, comparison of the two graph arguments",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TATE-MARKED-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read condition (1), Theorem B, Lemmas 5.1 and 5.2 including (16)–(19). The theorem assumes a complex function field and quantitative degeneration hypotheses."
+        },
+        {
+          "id": "REF-HECKE-DIEULEFAIT-GUERBEROFF-PACETTI",
+          "title": "Proving modularity for a given elliptic curve over an imaginary quadratic field",
+          "citation": "Luis Dieulefait, Lucio Guerberoff and Ariel Pacetti, §4.1, equation (1) and Lemma 4.1.",
+          "urls": [
+            "https://sweet.ua.pt/apacetti/papers/Mod.pdf"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Testing one exceptional line, Faltings–Serre comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SINGLE-RESIDUE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the Faltings–Serre comparison, trace-zero cocycle and permutation action. The individual coset counts and the line criterion are proved here."
+        },
+        {
+          "id": "REF-HECKE-FUKUDA-YOSHIKAWA-TATE",
+          "title": "The 12th roots of the discriminant of an elliptic curve and the torsion points",
+          "citation": "Fukuda and Yoshikawa, arXiv:1503.06449, §2.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1503.06449#page=5"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "locator": "Degeneration at an odd prime, Tate periods and basis",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+                "ARITH-HECKE-TATE-MARKED-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the positive-valuation Tate curve construction and the Galois-equivariant uniformization and torsion sequence. We take N=64 and odd residue characteristic."
         }
       ],
       "internal_citations": [
@@ -937420,7 +938047,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
               "locator": "The product and the free quotient through (5), and symmetry of the split residues"
             }
           ]
@@ -937469,6 +938096,49 @@
               "path": "arithmetic/HECKE_ST_PETERSBURG.md",
               "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
               "locator": "Theorem (Independence of the payoff counts and Selmer dimensions)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-UNIFORM-KUMMER-EXPONENT",
+          "title": "Torsion graphs and the regular trace on abelian surfaces",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-GRAPH-DISCRIMINANT",
+            "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+            "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+          ],
+          "application": "Apply a ground-field discriminant bound to the gluing of two nonisogenous elliptic curves. The index of the compatible endomorphisms is a multiple of the exponent of the intersection.",
+          "inspection_scope": "Checked the order predicate and bridge, quotient universal property, homological trace comparison and the auxiliary-power hypotheses of the general Brauer argument.",
+          "novelty_limit": "Uniformity from Coleman and the graph discriminant divisibility have antecedents. The proof here specializes to surfaces and the regular trace. No priority claim.",
+          "remaining_obligation": "Specialist review of the deduction. An upper bound for all levels does not decide the order-32 case.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "Order and UniformEndRings, g=2",
+              "statement": "The ground-field ring has bounded absolute discriminant for the regular representation."
+            },
+            {
+              "paper_id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
+              "locator": "§4, (4.2)–(4.7) and Theorem K",
+              "statement": "The squared lifting obstruction order divides a ratio of homological discriminants. A Siegel point count gives uniform bounds."
+            },
+            {
+              "paper_id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
+              "locator": "Proposition 3.2 and Theorem 4.10",
+              "statement": "A uniform discriminant hypothesis on auxiliary varieties gives bounded fixed-prime geometric Brauer invariants."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "bound, traceDiscr, Order, HasEndRing and UniformEndRings, ground-field conclusion at g=2"
+            },
+            {
+              "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+              "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+              "locator": "The arithmetic input through The uniform bound"
             }
           ]
         }
@@ -1280846,7 +1281516,7 @@
         },
         {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "d6b5008f8d3b82e56faf74f0da3ec86f3ae0f92b9f512ac4d20603032ed60c57",
+          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
@@ -1280857,7 +1281527,8 @@
             "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS",
             "EXT-HECKE-YU-RESIDUAL-GROWTH",
             "EXT-HECKE-FRENGLEY-TWIST-CLASSIFICATION",
-            "EXT-HECKE-RZB-CARTAN-MAPS"
+            "EXT-HECKE-RZB-CARTAN-MAPS",
+            "ARITH-HECKE-UNIFORM-SELMER-HEIGHT"
           ],
           "dependencies": [
             "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
@@ -1280871,19 +1281542,21 @@
             "EXT-HECKE-LOCALISATION-LAGRANGIAN",
             "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
             "EXT-HECKE-SPLIT-KUMMER",
-            "SRC-HECKE-TWO-POWER-SEPARATION"
+            "SRC-HECKE-TWO-POWER-SEPARATION",
+            "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+            "ARITH-HECKE-KUMMER-ISOGENY-CLASS"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
             "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
             "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS"
           ],
-          "explanation": "Single-height size proof, quadratic twist tests, the geometric isogeny criterion and the remaining uniform and reducible cases.",
+          "explanation": "Single-height size proof, quadratic twist tests, the geometric isogeny criterion and uniform Selmer height, with the reducible twist problem still open.",
           "statements": [
             {
               "locator": "Theorem (Single-height size test).",
               "kind": "theorem",
-              "line": 26,
+              "line": 28,
               "title": "Theorem (Single-height size test).",
               "nodes": [
                 "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
@@ -1280893,7 +1281566,7 @@
             {
               "locator": "Proposition (The unique character and the Cartan test).",
               "kind": "proposition",
-              "line": 122,
+              "line": 124,
               "title": "Proposition (The unique character and the Cartan test).",
               "nodes": [
                 "ARITH-HECKE-SELMER-CARTAN-TEST"
@@ -1280903,7 +1281576,7 @@
             {
               "locator": "Theorem (Rational quadratic twists).",
               "kind": "theorem",
-              "line": 188,
+              "line": 190,
               "title": "Theorem (Rational quadratic twists).",
               "nodes": [
                 "ARITH-HECKE-RATIONAL-TWIST-SELMER-CLASSIFICATION"
@@ -1280913,7 +1281586,7 @@
             {
               "locator": "Proposition (Witnesses at all four finite depths).",
               "kind": "proposition",
-              "line": 251,
+              "line": 253,
               "title": "Proposition (Witnesses at all four finite depths).",
               "nodes": [
                 "ARITH-HECKE-FREY-MAZUR-TWIST-EXAMPLES"
@@ -1280923,7 +1281596,7 @@
             {
               "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values).",
               "kind": "theorem",
-              "line": 306,
+              "line": 308,
               "title": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values).",
               "nodes": [
                 "ARITH-HECKE-GEOMETRIC-FREY-MAZUR"
@@ -1280931,11 +1281604,12 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Open question (Uniform rational height).",
-              "kind": "open question",
-              "line": 421,
-              "title": "Open question (Uniform rational height).",
+              "locator": "Corollary (Uniform Selmer height).",
+              "kind": "corollary",
+              "line": 418,
+              "title": "Corollary (Uniform Selmer height).",
               "nodes": [
+                "ARITH-HECKE-UNIFORM-SELMER-HEIGHT",
                 "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR"
               ],
               "mapping_kind": "exact-statement"
@@ -1280943,7 +1281617,7 @@
             {
               "locator": "Proposition (Cyclic cubic and reducible residual images).",
               "kind": "proposition",
-              "line": 433,
+              "line": 447,
               "title": "Proposition (Cyclic cubic and reducible residual images).",
               "nodes": [
                 "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
@@ -1280953,7 +1281627,7 @@
             {
               "locator": "Open question (Rational two-torsion).",
               "kind": "open question",
-              "line": 573,
+              "line": 587,
               "title": "Open question (Rational two-torsion).",
               "nodes": [
                 "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS"
@@ -1281237,7 +1281911,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
+          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-CUP-RESIDUES",
@@ -1281295,7 +1281969,7 @@
             {
               "locator": "Corollary (Symmetry of the split residues).",
               "kind": "corollary",
-              "line": 281,
+              "line": 287,
               "title": "Corollary (Symmetry of the split residues).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY"
@@ -1281305,7 +1281979,7 @@
             {
               "locator": "Proposition (The two full transcendental groups).",
               "kind": "proposition",
-              "line": 312,
+              "line": 318,
               "title": "Proposition (The two full transcendental groups).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-PRODUCT"
@@ -1281315,7 +1281989,7 @@
             {
               "locator": "Theorem (Two places detect weak approximation).",
               "kind": "theorem",
-              "line": 391,
+              "line": 397,
               "title": "Theorem (Two places detect weak approximation).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION"
@@ -1281480,6 +1282154,121 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Bhargava on counting cubic and quartic fields with acceptable specifications.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md",
+          "sha256": "94dd0018330fdf0610a27cc18591c1c8ceb6926c2e6fbeb9a21dd6491e9a1408",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-GRAPH-DISCRIMINANT",
+            "ARITH-HECKE-UNIFORM-FREY-MAZUR",
+            "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+            "ARITH-HECKE-KUMMER-ISOGENY-CLASS",
+            "ARITH-HECKE-KUMMER-SINGLE-RESIDUE",
+            "ARITH-HECKE-TATE-MARKED-LIFT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
+            "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT",
+            "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+            "EXT-HECKE-KUMMER-BR-PAIR",
+            "ARITH-HECKE-KUMMER-CUP-RESIDUES",
+            "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-GEOMETRIC-FREY-MAZUR"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-ORDER-32",
+            "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+          ],
+          "explanation": "Graph intersection and discriminant proof, uniform bounds, isogeny-class interpretation and residue, trace and degeneration tests for the remaining level.",
+          "statements": [
+            {
+              "locator": "Proposition (Graph discriminant).",
+              "kind": "proposition",
+              "line": 82,
+              "title": "Proposition (Graph discriminant).",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-DISCRIMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform torsion bound).",
+              "kind": "theorem",
+              "line": 142,
+              "title": "Theorem (Uniform torsion bound).",
+              "nodes": [
+                "ARITH-HECKE-UNIFORM-FREY-MAZUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Uniform Brauer exponents).",
+              "kind": "corollary",
+              "line": 152,
+              "title": "Corollary (Uniform Brauer exponents).",
+              "nodes": [
+                "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Recovering the depth).",
+              "kind": "proposition",
+              "line": 174,
+              "title": "Proposition (Recovering the depth).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-ISOGENY-CLASS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One residue and the density of trace discrepancies).",
+              "kind": "proposition",
+              "line": 217,
+              "title": "Proposition (One residue and the density of trace discrepancies).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SINGLE-RESIDUE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A marked lift at a Tate prime).",
+              "kind": "proposition",
+              "line": 320,
+              "title": "Proposition (A marked lift at a Tate prime).",
+              "nodes": [
+                "ARITH-HECKE-TATE-MARKED-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Order 32).",
+              "kind": "open question",
+              "line": 392,
+              "title": "Open question (Order 32).",
+              "nodes": [
+                "GAP-ARITH-HECKE-KUMMER-ORDER-32"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+          "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-UNIFORM-END-RINGS-SURFACES"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+          ],
+          "explanation": "Exact Mathlib statement of the project 01 additional theorem in Sutherland’s edition d4095ece, Git blob 2332a2849656341037a40c25636f7e8e7de6ad02. The proof and bridge are external.",
           "statements": []
         }
       ]

@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 249 open; 95 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 250 open; 96 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68643,11 +68643,13 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.
 
-**Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.
+**Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
 
 **Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
 
 **Authored scope assessment:** At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.
+
+**Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -113149,6 +113151,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact Python 3.12.3 run verifies only the finite inputs. Written argument. Independent verification and external review remain outstanding.
 
+### ARITH-HECKE-GRAPH-DISCRIMINANT
+
+[The intersection exponent divides the index of the graph quotient endomorphism ring](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+
+**Exact scope:** For K-nonisogenous elliptic curves over a number field and any equivariant map E[N]→A[N] of additive order n, the quotient by its graph has ground-field endomorphism ring of regular discriminant divisible by n². Over Q the ring is R_n={(u,v) in Z² : u=v mod n} and the discriminant is exactly n². Injectivity of the map is unnecessary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Independent and specialist review remain open.
+
+### ARITH-HECKE-UNIFORM-FREY-MAZUR
+
+[A degree-only Frey–Mazur bound for all moduli](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+
+**Exact scope:** For every number field K of degree at most d, K-nonisogenous elliptic curves and any equivariant map E[N]→A[N] of order n, n²≤(ad)^a with a=ack(6,11). Hence isomorphic N-torsion forces K-isogeny above floor(sqrt((ad)^a)). This uses the imported uniform endomorphism theorem only in dimension two. No residual image, polarization or reduction hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Uses the external uniformEndRings theorem without local replay. Independent and specialist review remain open.
+
+### ARITH-HECKE-UNIFORM-KUMMER-EXPONENT
+
+[Uniform two-primary transcendental exponents for product Kummer surfaces](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+
+**Exact scope:** For geometrically nonisogenous elliptic curves over a number field of degree at most d, a=ack(6,11), b=floor(log_4((ad)^a)), the exponents at two of Br/Br₁ on the product and its Kummer surface divide 2^b and 2^(b−1), respectively. No residual assumption. Exact descent supplies the last factor two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Uses the external uniformEndRings theorem without local replay. Independent and specialist review remain open.
+
+### ARITH-HECKE-KUMMER-ISOGENY-CLASS
+
+[The maximal two-part of the endomorphism discriminant recovers the congruence depth](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+
+**Exact scope:** For geometrically nonisogenous E,A over Q with full S3 on E[2], the maximum v2 of the regular discriminant of End_Q(C) for C rationally isogenous to E×A is twice the greatest congruence depth t. For k≥1 an order-2^k class in Br/Br₁ on the Kummer surface is equivalent to realizing R_(2^(k+1)) in this isogeny class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Uses the external uniformEndRings theorem without local replay. Independent and specialist review remain open.
+
+### ARITH-HECKE-KUMMER-SINGLE-RESIDUE
+
+[One exceptional residue detects a lift and determines the possible trace densities](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+
+**Exact scope:** Given a level n=2^k marking, k≥1, of geometrically nonisogenous elliptic curves over a number field with full residual S3, a single off-diagonal exceptional residue over the common two-division field detects liftability to 2n and order n on the Kummer surface. If it fails, good odd primes with unequal traces modulo 2n have density 1/6, 1/4 or 5/12 for residue compositum degrees 2, 4 or 8 over that field. No finite cutoff on primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Independent and specialist review remain open.
+
+### ARITH-HECKE-TATE-MARKED-LIFT
+
+[Two local tests for lifting a Tate marking from 32 to 64](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+
+**Exact scope:** For two potentially multiplicative curves over Q_p at odd p with a given level-32 isomorphism, if the first width is not divisible by 16 the splitting characters and two-adic valuations of widths agree. For equal characters, the annihilation condition and binary span test (5) characterize local liftability to level 64. Widths alone fail for split Tate periods 193 and 193·5^32 at 193.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Independent and specialist review remain open.
+
+### ARITH-HECKE-UNIFORM-SELMER-HEIGHT
+
+[A uniform Selmer height over number fields of bounded degree](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
+
+**Exact scope:** For [K:Q]≤d, E[2] of full S3 image and h≥floor(log_4((ad)^a)) with a=ack(6,11), bounded 2^h-Selmer log-size difference on all common twists, near-companionship and K-isogeny are equivalent. The threshold is sufficient. The least rational height is at least five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Uses the external uniformEndRings theorem without local replay. Uses the internal single-height test. Independent and specialist review remain open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -116394,13 +116494,15 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.
-- **GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR** (mathematical; open): Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?
+- **GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR** (mathematical; proved / discharged): There is a fixed h≥5 at which bounded Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational elliptic curves with one full S3 image. The uniform Selmer height at degree one suffices.
 - **GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS** (mathematical; open): For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS** (verification; open): Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; open): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation? Here p is in R and any subset of the other primes of Q and R may already be required new. The sign bound and all 27 outstanding survey cases are independent of this question.
 - **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH** (verification; open): Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY** (verification; open): Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.
+- **GAP-ARITH-HECKE-KUMMER-ORDER-32** (mathematical; open): Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?
+- **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT** (verification; open): Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.
 
 Tracked obligations from the catalogue:
 
@@ -116573,13 +116675,14 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
-- **GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR — mathematical; open.** [Is there a fixed h>=5 for which bounded 2^h-Selmer log-size differences on all common twists force rational isogeny for geometrically nonisogenous non-CM rational curves with one full S3 image?](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS — mathematical; open.** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS — verification; open.** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR — mathematical; open.** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
 - **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH — verification; open.** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY — verification; open.** [Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.](../unpublished/greenberg-complex-cubics/README.md)
+- **GAP-ARITH-HECKE-KUMMER-ORDER-32 — mathematical; open.** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+- **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT — verification; open.** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 
 ## Combinatorics
 

@@ -252,6 +252,12 @@ is the block \(e(Z_f(\sigma)P,Q)\) in
 when \(t\ge2\). The formula there uses inertia values of Selmer classes
 for \(P,Q\). Here the same vectors index an exceptional line.
 
+The [uniform bound via graph quotients](HECKE_UNIFORM_KUMMER_EXPONENT.md#the-uniform-bound)
+bounds the exponent over fields of bounded degree even without a
+residual image assumption. With full \(S_3\), [one exceptional
+line](HECKE_UNIFORM_KUMMER_EXPONENT.md#testing-one-exceptional-line)
+detects whether a given marking lifts one more level.
+
 ## Binary coordinates and the split residue matrix
 
 We record the coordinates used below. On \(d y^2=\prod_i(x-a_i)\)

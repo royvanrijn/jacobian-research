@@ -14,7 +14,9 @@ cutoff for quadratic twists. The only possible nonidentity partner is
 the discriminant twist. The tests below use the \(j\)-line, and the two
 last examples survive through **16-Selmer**. Already **32-Selmer** forces
 rational isogeny for geometrically isogenous pairs with this image.
-The general uniform question remains open here.
+A [uniform height](#the-uniform-question) now follows over fields of
+bounded degree. Whether 32-Selmer suffices for all rational pairs with
+this residual image remains open here.
 
 The full-image deductions use the internal
 [two-power theorem and its separation proof](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md).
@@ -409,25 +411,37 @@ from \(N_5\). \(\square\)
 ## The uniform question
 
 [Mazur–Rubin, Question 4.2](https://arxiv.org/pdf/1203.0620#page=6)
-asks for a degree-only cutoff for **all** moduli. Restrict its modulus
-to powers of two and impose full residual \(S_3\) on one curve. For
-each degree bound \(D\) the resulting assertion is equivalent to the
-existence of one \(h(D)\ge1\) such that bounded \(m_{h(D)}\)-difference
-over common quadratic twists forces \(K\)-isogeny for every such pair
-over every \(K\) of degree at most \(D\). Indeed take
-\(2^{h(D)+1}\) above the torsion cutoff in one direction, and restrict
-deeper congruences to this level in the other. The size bound itself
-may depend on the pair. Already \(h(1)\ge5\).
+asks for a degree-only cutoff for **all** moduli. The
+[graph discriminant argument](HECKE_UNIFORM_KUMMER_EXPONENT.md#the-uniform-bound)
+gives such a cutoff from a uniform endomorphism-ring theorem for
+abelian surfaces. Its input is independent of the Selmer results.
 
-**Open question (Uniform rational height).**
+**Corollary (Uniform Selmer height).**
 
-Is there such an \(h(1)\) for geometrically nonisogenous, non-CM
-rational curves with one full residual image? At heights \(h\ge5\)
-it suffices to treat the case with neither \(j\) exceptional. Even
-at \(h=4\), any remaining pair has at most one relative twist class
-giving near-companionship, by the coset observation. The argument
-does not bound the height of such a single congruence. Nor does
-the extra-digit equivalence by itself cover arbitrary residual images.
+Put \(a=\operatorname{ack}(6,11)\) in Mathlib's convention and
+\(h(d)=\lfloor\log_4((ad)^a)\rfloor\). For every number field \(K\)
+of degree at most \(d\), any \(E,A/K\) with full \(S_3\) on \(E[2]\),
+and every \(h\ge h(d)\), the following are equivalent.
+
+* The absolute difference of \(m_h\) on all common twists is bounded.
+* \(N_h(E,A)\) holds.
+* \(E\) and \(A\) are \(K\)-isogenous.
+
+*Proof.* By the single-height test either Selmer condition gives
+agreement at \(2^{h+1}\). Its square is strictly larger than \((ad)^a\),
+forcing \(K\)-isogeny. A least-degree \(K\)-isogeny has odd degree
+by residual simplicity, as in the rational classification. It therefore
+identifies the division modules at all two-power levels, giving both
+converses. Only the cutoff is uniform in the curves. \(\square\)
+
+Over \(\mathbb Q\) the least sufficient height is at least five by
+the exceptional twists. By the geometric-pair theorem above and
+[the order-32 test](HECKE_UNIFORM_KUMMER_EXPONENT.md#the-remaining-cutoff),
+it is five exactly if no geometrically nonisogenous rational pair
+with this residual image gives a transcendental class of order 32
+on its product Kummer surface. Any such pair must be non-CM with
+neither \(j\) exceptional. The extra-digit equivalence used here
+still requires the stated image hypothesis.
 
 ## Smaller images for quadratic twists
 
