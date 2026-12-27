@@ -279,7 +279,14 @@ also excludes
 \]
 and the profiles passing its alternative test (2). For example
 two rows \((1,2)\) suffice with any one \((H,H+1)\).
-All these sums use only unequal shared rows.
+The [three-factor comparison](MULTIVARIATE_THREE_MOMENT_FACTORS.md)
+extends the direct bounds. With \(D=\sum_i|b_i-a_i|\), exclude
+all-increasing lists with \(\sum a_i\le3D\), all-decreasing lists
+with \(\sum b_i\le2D+3\), and the opposite pair
+\((1,d+1),(e+1,1)\) with \(1\le d\le e\). At terminal \(N=25\)
+also exclude \((1,2),(1,2),(H,H-2)\) for every integer \(H\ge3\)
+by the divided coefficient test in the same theorem.
+All these sums and lists use only unequal shared rows.
 The cyclic comparison gives strictly decreasing upper root angles
 under Gaussian deformation at each order, with the
 [pairwise bound](MULTIVARIATE_PRIVATE_CYCLIC_COMPARISON.md#pairwise-bound)
