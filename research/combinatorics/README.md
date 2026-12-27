@@ -2,7 +2,7 @@
 
 <!-- Generated from research/MATH_STATUS.json; run make render-navigation. -->
 
-Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.
 
 **Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
 
@@ -20,6 +20,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The Penrose terms as Selmer groups at 431 | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | A common prime making every term elementary and rank zero | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Recovering the binary code from indexed Selmer dimensions | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| Recovering labelled binary codes from normalised central values at 431 | Internal result | conditional | [Source](CODE_L_VALUES.md) |
+| Column bases from 2-adic units with no auxiliary prime | Internal result | conditional | [Source](CODE_L_VALUES.md) |
+| A linear number of primes for all adaptive queries | Internal result | proved | [Source](CODE_L_VALUES.md) |
+| Polynomially many primes for a whole cube of elementary groups | Internal result | proved | [Source](CODE_L_VALUES.md) |
+| Eight rank-zero twists for the triangle with common prime 417649 | Internal result | proved | [Source](CODE_L_VALUES.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
 | One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
@@ -70,16 +75,19 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 1 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 3 unresolved; 0 resolved within their exact scope.
 
 
 Scope limits:
 
 - The order-52 result does not establish that these are the smallest counterexamples.
 - The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
+- Central readings use an explicitly assumed BSD input. The linear prime count covers the adaptive path. The whole-cube polynomial construction has a separate local pairing review obligation. Neither bounds conductors.
 
 Tracked obligations (computed states):
 
 - **mathematical / open:** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](KEMPE_RINGS.md) — GAP-COMB-KEMPE-TRIPLE
+- **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
+- **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

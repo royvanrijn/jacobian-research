@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21928 claim/source nodes, 17746 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 746; proved: 20933; unmapped: 1.
+The graph contains 21935 claim/source nodes, 17752 implication rules and 152 documented equivalence components. conditional: 201; falsified: 49; open: 748; proved: 20936; unmapped: 1.
 
-The complete endpoint inventory contains 935 records. Curated topic obligation lists omit 141 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 937 records. Curated topic obligation lists omit 141 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,9 +38,9 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 429 | 131 | 1 | 297 | 55 | 132 |
-| Combinatorics | 1 | 0 | 0 | 1 | 0 | 1 |
+| Combinatorics | 3 | 0 | 0 | 3 | 0 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 935 | 290 | 28 | 617 | 141 | 290 |
+| **Distinct endpoints** | 937 | 290 | 28 | 619 | 141 | 292 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -13194,13 +13194,15 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 ## Combinatorics
 
-Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.
 
-**Computed obligation progress:** 1 open.
+**Computed obligation progress:** 3 open.
 
 The order-52 result does not establish that these are the smallest counterexamples.
 
 The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
+
+Central readings use an explicitly assumed BSD input. The linear prime count covers the adaptive path. The whole-cube polynomial construction has a separate local pairing review obligation. Neither bounds conductors.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13216,6 +13218,11 @@ The split tests concern a chosen six-matching cover. They do not decide existenc
 | [COMB-CDC-SELMER](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-CDC-PRIMARY](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-CDC-INVERSE](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CODE-L-VALUES](combinatorics/CODE_L_VALUES.md) | conditional | partial | OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
+| [COMB-CODE-UNIT-BASES](combinatorics/CODE_L_VALUES.md) | conditional | partial | OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
+| [COMB-CODE-LINEAR-PRIMES](combinatorics/CODE_L_VALUES.md) | proved | partial | none in declared routes |
+| [COMB-CODE-POLYNOMIAL-CUBE](combinatorics/CODE_L_VALUES.md) | proved | partial | none in declared routes |
+| [COMB-CODE-TRIANGLE](combinatorics/CODE_L_VALUES.md) | proved | partial | none in declared routes |
 | [COMB-CDC-431](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-BF-COUNTS](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
 | [COMB-BF-SPLIT](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
@@ -13268,501 +13275,571 @@ The split tests concern a chosen six-matching cover. They do not decide existenc
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
+| GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-COMB-KEMPE-TRIPLE (open) |
+| VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
 
 ```mermaid
 flowchart LR
-  n0["GAP-COMB-KEMPE-TRIPLE<br/>open"]
-  class n0 open
-  n1["COMB-CDC-AFFINE<br/>proved"]
-  class n1 proved
-  n2["COMB-CDC-PENROSE<br/>proved"]
-  class n2 proved
-  n3["COMB-FLOWER-TWO<br/>proved"]
-  class n3 proved
-  n4["COMB-KEMPE-LOWER<br/>proved"]
-  class n4 proved
-  n5["COMB-KEMPE-INTERVALS<br/>proved"]
+  n0["EXT-ARITH-OPENAI-STRONG-<br/>ELLIPTIC-BSD<br/>conditional"]
+  class n0 conditional
+  n1["GAP-COMB-CODE-LINEAR-CUBE<br/>open"]
+  class n1 open
+  n2["GAP-COMB-KEMPE-TRIPLE<br/>open"]
+  class n2 open
+  n3["VERIFY-COMB-CODE-LOCAL-<br/>PAIRINGS<br/>open"]
+  class n3 open
+  n4["HYP-ARITH-MORDELL-LOW-CORANK-<br/>EXACT-BSD<br/>conditional"]
+  class n4 conditional
+  n5["COMB-CDC-AFFINE<br/>proved"]
   class n5 proved
-  n6["COMB-PAIR-TRANSFER-<br/>INCOMPATIBLE<br/>proved"]
+  n6["COMB-CDC-PENROSE<br/>proved"]
   class n6 proved
-  n7["COMB-PETERSEN-52<br/>proved"]
+  n7["COMB-FLOWER-TWO<br/>proved"]
   class n7 proved
-  n8["ARITH-HECKE-MS-JOINT-PAIRINGS<br/>proved"]
+  n8["COMB-KEMPE-LOWER<br/>proved"]
   class n8 proved
-  n9["COMB-CDC-LIFT<br/>proved"]
+  n9["COMB-KEMPE-INTERVALS<br/>proved"]
   class n9 proved
-  n10["COMB-KEMPE-SIX<br/>proved"]
+  n10["COMB-PAIR-TRANSFER-<br/>INCOMPATIBLE<br/>proved"]
   class n10 proved
-  n11["COMB-KEMPE-WINDING<br/>proved"]
+  n11["COMB-PETERSEN-52<br/>proved"]
   class n11 proved
-  n12["COMB-KEMPE-RINGS<br/>proved"]
+  n12["ARITH-HECKE-MS-JOINT-PAIRINGS<br/>proved"]
   class n12 proved
-  n13["COMB-PAIR-TRANSFER-LINES<br/>proved"]
+  n13["COMB-CDC-LIFT<br/>proved"]
   class n13 proved
-  n14["ARITH-HECKE-JOINT-PAIRINGS<br/>proved"]
+  n14["COMB-KEMPE-SIX<br/>proved"]
   class n14 proved
-  n15["COMB-KEMPE-FAMILY<br/>proved"]
+  n15["COMB-KEMPE-WINDING<br/>proved"]
   class n15 proved
-  n16["COMB-KEMPE-CHOICE<br/>proved"]
+  n16["COMB-KEMPE-RINGS<br/>proved"]
   class n16 proved
-  n17["ARITH-HECKE-MS-SELMER-BORDER<br/>proved"]
+  n17["COMB-PAIR-TRANSFER-LINES<br/>proved"]
   class n17 proved
-  n18["ARITH-HECKE-MS-SELMER-GRAPHS<br/>proved"]
+  n18["ARITH-HECKE-JOINT-PAIRINGS<br/>proved"]
   class n18 proved
-  n19["ARITH-HECKE-SELMER-BORDER<br/>proved"]
+  n19["COMB-KEMPE-FAMILY<br/>proved"]
   class n19 proved
-  n20["ARITH-HECKE-MS-GRAPH-SHA<br/>proved"]
+  n20["COMB-KEMPE-CHOICE<br/>proved"]
   class n20 proved
-  n21["ARITH-HECKE-SELMER-GRAPHS<br/>proved"]
+  n21["ARITH-HECKE-MS-SELMER-BORDER<br/>proved"]
   class n21 proved
-  n22["ARITH-HECKE-GRAPH-SHA<br/>proved"]
+  n22["ARITH-HECKE-MS-SELMER-GRAPHS<br/>proved"]
   class n22 proved
-  n23["COMB-CUTS-CODES<br/>proved"]
+  n23["ARITH-HECKE-SELMER-BORDER<br/>proved"]
   class n23 proved
-  n24["COMB-CDC-SELMER<br/>proved"]
+  n24["ARITH-HECKE-MS-GRAPH-SHA<br/>proved"]
   class n24 proved
-  n25["COMB-CUTS-CHROMATIC<br/>proved"]
+  n25["ARITH-HECKE-SELMER-GRAPHS<br/>proved"]
   class n25 proved
-  n26["COMB-PAIR-TRANSFER-431<br/>proved"]
+  n26["ARITH-HECKE-GRAPH-SHA<br/>proved"]
   class n26 proved
-  n27["COMB-CDC-PRIMARY<br/>proved"]
+  n27["COMB-CUTS-CODES<br/>proved"]
   class n27 proved
-  n28["COMB-CUTS-FIVE<br/>proved"]
+  n28["COMB-CDC-SELMER<br/>proved"]
   class n28 proved
-  n29["COMB-CUTS-UNIVERSAL<br/>proved"]
+  n29["COMB-CUTS-CHROMATIC<br/>proved"]
   class n29 proved
-  n30["COMB-HADWIGER-MINOR<br/>proved"]
+  n30["COMB-PAIR-TRANSFER-431<br/>proved"]
   class n30 proved
-  n31["COMB-CDC-INVERSE<br/>proved"]
+  n31["COMB-CDC-PRIMARY<br/>proved"]
   class n31 proved
-  n32["COMB-CUTS-FOUR-COLOUR<br/>proved"]
+  n32["COMB-CUTS-FIVE<br/>proved"]
   class n32 proved
-  n33["COMB-KEMPE-431<br/>proved"]
+  n33["COMB-CUTS-UNIVERSAL<br/>proved"]
   class n33 proved
-  n34["COMB-HADWIGER-431<br/>proved"]
+  n34["COMB-HADWIGER-MINOR<br/>proved"]
   class n34 proved
-  n35["COMB-HADWIGER-POSITIVE<br/>proved"]
+  n35["COMB-CDC-INVERSE<br/>proved"]
   class n35 proved
-  n36["COMB-BF-COUNTS<br/>proved"]
+  n36["COMB-CUTS-FOUR-COLOUR<br/>proved"]
   class n36 proved
-  n37["COMB-CDC-431<br/>proved"]
+  n37["COMB-KEMPE-431<br/>proved"]
   class n37 proved
-  n38["COMB-HADWIGER-EXCHANGE<br/>proved"]
+  n38["COMB-HADWIGER-431<br/>proved"]
   class n38 proved
-  n39["COMB-BF-SPLIT<br/>proved"]
+  n39["COMB-HADWIGER-POSITIVE<br/>proved"]
   class n39 proved
-  n40["COMB-BF-PETERSEN<br/>proved"]
+  n40["COMB-BF-COUNTS<br/>proved"]
   class n40 proved
-  n41["COMB-FLOWER-THRESHOLD<br/>proved"]
+  n41["COMB-CDC-431<br/>proved"]
   class n41 proved
-  n42["COMB-PETERSEN-SPLITS<br/>proved"]
+  n42["COMB-CODE-LINEAR-PRIMES<br/>proved"]
   class n42 proved
-  n43["COMB-SNARK-TRANSFER<br/>proved"]
+  n43["COMB-CODE-POLYNOMIAL-CUBE<br/>proved"]
   class n43 proved
-  n44["COMB-SPLIT-RANK<br/>proved"]
-  class n44 proved
-  n45["COMB-SPLIT-SNARKS<br/>proved"]
+  n44["COMB-CODE-UNIT-BASES<br/>conditional"]
+  class n44 conditional
+  n45["COMB-HADWIGER-EXCHANGE<br/>proved"]
   class n45 proved
-  n46["COMB-SPLIT-SPECTRUM-GLUING<br/>proved"]
+  n46["COMB-BF-SPLIT<br/>proved"]
   class n46 proved
-  n47["COMB-BF-TRANSFER<br/>proved"]
-  class n47 proved
-  n48["COMB-BF-TWENTY-TWO<br/>proved"]
+  n47["COMB-CODE-L-VALUES<br/>conditional<br/>OR routes"]
+  class n47 conditional
+  n48["COMB-CODE-TRIANGLE<br/>proved"]
   class n48 proved
-  n49["COMB-FLOWER-OVERLAP<br/>proved"]
+  n49["COMB-BF-PETERSEN<br/>proved"]
   class n49 proved
-  n50["COMB-PETERSEN-SIX<br/>proved"]
+  n50["COMB-FLOWER-THRESHOLD<br/>proved"]
   class n50 proved
-  n51["COMB-PAIR-SNARKS<br/>proved"]
+  n51["COMB-PETERSEN-SPLITS<br/>proved"]
   class n51 proved
-  n52["COMB-SNARK-DISTANCE<br/>proved"]
+  n52["COMB-SNARK-TRANSFER<br/>proved"]
   class n52 proved
-  n53["COMB-SPLIT-THREE<br/>proved"]
+  n53["COMB-SPLIT-RANK<br/>proved"]
   class n53 proved
-  n54["COMB-FLOWER-431<br/>proved"]
+  n54["COMB-SPLIT-SNARKS<br/>proved"]
   class n54 proved
-  n55["COMB-PAIR-SNARKS-431<br/>proved"]
+  n55["COMB-SPLIT-SPECTRUM-GLUING<br/>proved"]
   class n55 proved
-  n56["COMB-SNARK-THRESHOLD<br/>proved"]
+  n56["COMB-BF-TRANSFER<br/>proved"]
   class n56 proved
-  n57["COMB-SPLIT-SNARKS-431<br/>proved"]
+  n57["COMB-BF-TWENTY-TWO<br/>proved"]
   class n57 proved
-  n58["COMB-SPLIT-SPECTRUM<br/>proved"]
+  n58["COMB-FLOWER-OVERLAP<br/>proved"]
   class n58 proved
-  n59["COMB-SNARK-431<br/>proved"]
+  n59["COMB-PETERSEN-SIX<br/>proved"]
   class n59 proved
-  n60["COMB-SPLIT-SPECTRUM-431<br/>proved"]
+  n60["COMB-PAIR-SNARKS<br/>proved"]
   class n60 proved
-  n61["COMB-SPLIT-SPECTRUM-COUNTS<br/>proved"]
+  n61["COMB-SNARK-DISTANCE<br/>proved"]
   class n61 proved
-  n62["COMB-SPLIT-UNIVERSAL<br/>proved"]
+  n62["COMB-SPLIT-THREE<br/>proved"]
   class n62 proved
-  n63["COMB-SPLIT-SPECTRUM-LOCAL<br/>proved"]
+  n63["COMB-FLOWER-431<br/>proved"]
   class n63 proved
-  n64["COMB-SPLIT-READINGS<br/>proved"]
+  n64["COMB-PAIR-SNARKS-431<br/>proved"]
   class n64 proved
-  n65["COMB-SPLIT-UNIVERSAL-<br/>RESTRICTED<br/>proved"]
+  n65["COMB-SNARK-THRESHOLD<br/>proved"]
   class n65 proved
-  n66["COMB-SPLIT-READINGS-CENSUS<br/>proved"]
+  n66["COMB-SPLIT-SNARKS-431<br/>proved"]
   class n66 proved
-  n67["COMB-SPLIT-READINGS-FOUR<br/>proved"]
+  n67["COMB-SPLIT-SPECTRUM<br/>proved"]
   class n67 proved
-  n68["COMB-SPLIT-UNIVERSAL-431<br/>proved"]
+  n68["COMB-SNARK-431<br/>proved"]
   class n68 proved
-  n69["COMB-SPLIT-READINGS-ADAPTIVE<br/>proved"]
+  n69["COMB-SPLIT-SPECTRUM-431<br/>proved"]
   class n69 proved
+  n70["COMB-SPLIT-SPECTRUM-COUNTS<br/>proved"]
+  class n70 proved
+  n71["COMB-SPLIT-UNIVERSAL<br/>proved"]
+  class n71 proved
+  n72["COMB-SPLIT-SPECTRUM-LOCAL<br/>proved"]
+  class n72 proved
+  n73["COMB-SPLIT-READINGS<br/>proved"]
+  class n73 proved
+  n74["COMB-SPLIT-UNIVERSAL-<br/>RESTRICTED<br/>proved"]
+  class n74 proved
+  n75["COMB-SPLIT-READINGS-CENSUS<br/>proved"]
+  class n75 proved
+  n76["COMB-SPLIT-READINGS-FOUR<br/>proved"]
+  class n76 proved
+  n77["COMB-SPLIT-UNIVERSAL-431<br/>proved"]
+  class n77 proved
+  n78["COMB-SPLIT-READINGS-ADAPTIVE<br/>proved"]
+  class n78 proved
   r0{"AND<br/>RULE-COMB-BF-COUNTS<br/>proved"}
   class r0 proved
-  n23 --> r0
-  n24 --> r0
-  n31 --> r0
-  r0 --> n36
+  n27 --> r0
+  n28 --> r0
+  n35 --> r0
+  r0 --> n40
   r1{"AND<br/>RULE-COMB-BF-PETERSEN<br/>+2 pinned sources<br/>proved"}
   class r1 proved
-  n39 --> r1
-  n9 --> r1
-  n37 --> r1
-  r1 --> n40
+  n46 --> r1
+  n13 --> r1
+  n41 --> r1
+  r1 --> n49
   r2{"AND<br/>RULE-COMB-BF-SPLIT<br/>proved"}
   class r2 proved
-  n36 --> r2
-  n1 --> r2
-  r2 --> n39
+  n40 --> r2
+  n5 --> r2
+  r2 --> n46
   r3{"AND<br/>RULE-COMB-BF-TRANSFER<br/>+1 pinned source<br/>proved"}
   class r3 proved
-  n40 --> r3
-  n39 --> r3
-  n23 --> r3
-  n22 --> r3
-  n14 --> r3
-  r3 --> n47
+  n49 --> r3
+  n46 --> r3
+  n27 --> r3
+  n26 --> r3
+  n18 --> r3
+  r3 --> n56
   r4{"AND<br/>RULE-COMB-BF-TWENTY-TWO<br/>+1 pinned source<br/>proved"}
   class r4 proved
-  n40 --> r4
-  n39 --> r4
-  r4 --> n48
+  n49 --> r4
+  n46 --> r4
+  r4 --> n57
   r5{"AND<br/>RULE-COMB-CDC-431<br/>+4 pinned sources<br/>proved"}
   class r5 proved
-  n24 --> r5
-  n27 --> r5
-  n9 --> r5
+  n28 --> r5
   n31 --> r5
-  r5 --> n37
+  n13 --> r5
+  n35 --> r5
+  r5 --> n41
   r6{"AND<br/>RULE-COMB-CDC-AFFINE<br/>+1 pinned source<br/>proved"}
   class r6 proved
-  r6 --> n1
+  r6 --> n5
   r7{"AND<br/>RULE-COMB-CDC-INVERSE<br/>proved"}
   class r7 proved
-  n27 --> r7
-  n24 --> r7
-  n1 --> r7
-  r7 --> n31
+  n31 --> r7
+  n28 --> r7
+  n5 --> r7
+  r7 --> n35
   r8{"AND<br/>RULE-COMB-CDC-LIFT<br/>+1 pinned source<br/>proved"}
   class r8 proved
-  n1 --> r8
-  r8 --> n9
+  n5 --> r8
+  r8 --> n13
   r9{"AND<br/>RULE-COMB-CDC-PENROSE<br/>+1 pinned source<br/>proved"}
   class r9 proved
-  r9 --> n2
+  r9 --> n6
   r10{"AND<br/>RULE-COMB-CDC-PRIMARY<br/>proved"}
   class r10 proved
-  n24 --> r10
-  n21 --> r10
-  n22 --> r10
-  n14 --> r10
-  r10 --> n27
+  n28 --> r10
+  n25 --> r10
+  n26 --> r10
+  n18 --> r10
+  r10 --> n31
   r11{"AND<br/>RULE-COMB-CDC-SELMER<br/>proved"}
   class r11 proved
-  n2 --> r11
-  n1 --> r11
-  n23 --> r11
-  n21 --> r11
-  n22 --> r11
-  r11 --> n24
-  r12{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
-  class r12 proved
-  n23 --> r12
-  r12 --> n25
-  r13{"AND<br/>RULE-COMB-CUTS-CODES<br/>proved"}
-  class r13 proved
-  n21 --> r13
-  n19 --> r13
-  n22 --> r13
-  r13 --> n23
-  r14{"AND<br/>RULE-COMB-CUTS-FIVE<br/>+3 pinned sources<br/>proved"}
+  n6 --> r11
+  n5 --> r11
+  n27 --> r11
+  n25 --> r11
+  n26 --> r11
+  r11 --> n28
+  r12{"AND<br/>RULE-COMB-CODE-L-VALUES<br/>conditional"}
+  class r12 conditional
+  n31 --> r12
+  n35 --> r12
+  n6 --> r12
+  n40 --> r12
+  n29 --> r12
+  n0 --> r12
+  r12 --> n47
+  r13{"AND<br/>RULE-COMB-CODE-L-VALUES-LOW-<br/>CORANK<br/>conditional"}
+  class r13 conditional
+  n31 --> r13
+  n35 --> r13
+  n6 --> r13
+  n40 --> r13
+  n29 --> r13
+  n4 --> r13
+  r13 --> n47
+  r14{"AND<br/>RULE-COMB-CODE-LINEAR-PRIMES<br/>proved"}
   class r14 proved
-  n23 --> r14
+  n28 --> r14
+  n35 --> r14
   n25 --> r14
-  r14 --> n28
-  r15{"AND<br/>RULE-COMB-CUTS-FOUR-COLOUR<br/>+1 pinned source<br/>proved"}
+  n26 --> r14
+  n18 --> r14
+  r14 --> n42
+  r15{"AND<br/>RULE-COMB-CODE-POLYNOMIAL-CUBE<br/>+4 pinned sources<br/>proved"}
   class r15 proved
-  n23 --> r15
+  n28 --> r15
+  n35 --> r15
   n25 --> r15
-  n29 --> r15
-  r15 --> n32
-  r16{"AND<br/>RULE-COMB-CUTS-UNIVERSAL<br/>proved"}
+  n26 --> r15
+  n18 --> r15
+  r15 --> n43
+  r16{"AND<br/>RULE-COMB-CODE-TRIANGLE<br/>+1 pinned source<br/>proved"}
   class r16 proved
-  n23 --> r16
-  n25 --> r16
-  n22 --> r16
-  n14 --> r16
-  r16 --> n29
-  r17{"AND<br/>RULE-COMB-FLOWER-431<br/>proved"}
-  class r17 proved
-  n3 --> r17
-  n41 --> r17
-  n49 --> r17
-  n23 --> r17
-  n22 --> r17
-  n14 --> r17
-  r17 --> n54
-  r18{"AND<br/>RULE-COMB-FLOWER-OVERLAP<br/>+1 pinned source<br/>proved"}
+  n41 --> r16
+  r16 --> n48
+  r17{"AND<br/>RULE-COMB-CODE-UNIT-BASES<br/>conditional"}
+  class r17 conditional
+  n28 --> r17
+  n35 --> r17
+  n25 --> r17
+  n26 --> r17
+  n0 --> r17
+  r17 --> n44
+  r18{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
   class r18 proved
-  n3 --> r18
-  n41 --> r18
-  n39 --> r18
-  r18 --> n49
-  r19{"AND<br/>RULE-COMB-FLOWER-THRESHOLD<br/>+1 pinned source<br/>proved"}
+  n27 --> r18
+  r18 --> n29
+  r19{"AND<br/>RULE-COMB-CUTS-CODES<br/>proved"}
   class r19 proved
-  n3 --> r19
-  n39 --> r19
-  r19 --> n41
-  r20{"AND<br/>RULE-COMB-FLOWER-TWO<br/>+1 pinned source<br/>proved"}
+  n25 --> r19
+  n23 --> r19
+  n26 --> r19
+  r19 --> n27
+  r20{"AND<br/>RULE-COMB-CUTS-FIVE<br/>+3 pinned sources<br/>proved"}
   class r20 proved
-  r20 --> n3
-  r21{"AND<br/>RULE-COMB-HADWIGER-431<br/>+1 pinned source<br/>proved"}
+  n27 --> r20
+  n29 --> r20
+  r20 --> n32
+  r21{"AND<br/>RULE-COMB-CUTS-FOUR-COLOUR<br/>+1 pinned source<br/>proved"}
   class r21 proved
-  n30 --> r21
-  n22 --> r21
-  n21 --> r21
-  r21 --> n34
-  r22{"AND<br/>RULE-COMB-HADWIGER-EXCHANGE<br/>+1 pinned source<br/>proved"}
+  n27 --> r21
+  n29 --> r21
+  n33 --> r21
+  r21 --> n36
+  r22{"AND<br/>RULE-COMB-CUTS-UNIVERSAL<br/>proved"}
   class r22 proved
-  n30 --> r22
-  n35 --> r22
+  n27 --> r22
   n29 --> r22
-  r22 --> n38
-  r23{"AND<br/>RULE-COMB-HADWIGER-MINOR<br/>proved"}
+  n26 --> r22
+  n18 --> r22
+  r22 --> n33
+  r23{"AND<br/>RULE-COMB-FLOWER-431<br/>proved"}
   class r23 proved
-  n25 --> r23
-  r23 --> n30
-  r24{"AND<br/>RULE-COMB-HADWIGER-POSITIVE<br/>proved"}
+  n7 --> r23
+  n50 --> r23
+  n58 --> r23
+  n27 --> r23
+  n26 --> r23
+  n18 --> r23
+  r23 --> n63
+  r24{"AND<br/>RULE-COMB-FLOWER-OVERLAP<br/>+1 pinned source<br/>proved"}
   class r24 proved
-  n30 --> r24
-  n29 --> r24
-  r24 --> n35
-  r25{"AND<br/>RULE-COMB-KEMPE-431<br/>proved"}
+  n7 --> r24
+  n50 --> r24
+  n46 --> r24
+  r24 --> n58
+  r25{"AND<br/>RULE-COMB-FLOWER-THRESHOLD<br/>+1 pinned source<br/>proved"}
   class r25 proved
-  n15 --> r25
-  n23 --> r25
-  n29 --> r25
-  r25 --> n33
-  r26{"AND<br/>RULE-COMB-KEMPE-CHOICE<br/>+1 pinned source<br/>proved"}
+  n7 --> r25
+  n46 --> r25
+  r25 --> n50
+  r26{"AND<br/>RULE-COMB-FLOWER-TWO<br/>+1 pinned source<br/>proved"}
   class r26 proved
-  n12 --> r26
-  r26 --> n16
-  r27{"AND<br/>RULE-COMB-KEMPE-FAMILY<br/>+1 pinned source<br/>proved"}
+  r26 --> n7
+  r27{"AND<br/>RULE-COMB-HADWIGER-431<br/>+1 pinned source<br/>proved"}
   class r27 proved
-  n10 --> r27
-  r27 --> n15
-  r28{"AND<br/>RULE-COMB-KEMPE-INTERVALS<br/>+1 pinned source<br/>proved"}
+  n34 --> r27
+  n26 --> r27
+  n25 --> r27
+  r27 --> n38
+  r28{"AND<br/>RULE-COMB-HADWIGER-EXCHANGE<br/>+1 pinned source<br/>proved"}
   class r28 proved
-  r28 --> n5
-  r29{"AND<br/>RULE-COMB-KEMPE-LOWER<br/>+1 pinned source<br/>proved"}
+  n34 --> r28
+  n39 --> r28
+  n33 --> r28
+  r28 --> n45
+  r29{"AND<br/>RULE-COMB-HADWIGER-MINOR<br/>proved"}
   class r29 proved
-  r29 --> n4
-  r30{"AND<br/>RULE-COMB-KEMPE-RINGS<br/>+1 pinned source<br/>proved"}
+  n29 --> r29
+  r29 --> n34
+  r30{"AND<br/>RULE-COMB-HADWIGER-POSITIVE<br/>proved"}
   class r30 proved
-  n5 --> r30
-  r30 --> n12
-  r31{"AND<br/>RULE-COMB-KEMPE-SIX<br/>+1 pinned source<br/>proved"}
+  n34 --> r30
+  n33 --> r30
+  r30 --> n39
+  r31{"AND<br/>RULE-COMB-KEMPE-431<br/>proved"}
   class r31 proved
-  n4 --> r31
-  r31 --> n10
-  r32{"AND<br/>RULE-COMB-KEMPE-WINDING<br/>+1 pinned source<br/>proved"}
+  n19 --> r31
+  n27 --> r31
+  n33 --> r31
+  r31 --> n37
+  r32{"AND<br/>RULE-COMB-KEMPE-CHOICE<br/>+1 pinned source<br/>proved"}
   class r32 proved
-  n4 --> r32
-  r32 --> n11
-  r33{"AND<br/>RULE-COMB-PAIR-SNARKS<br/>+3 pinned sources<br/>proved"}
+  n16 --> r32
+  r32 --> n20
+  r33{"AND<br/>RULE-COMB-KEMPE-FAMILY<br/>+1 pinned source<br/>proved"}
   class r33 proved
-  n6 --> r33
-  n13 --> r33
-  n43 --> r33
-  r33 --> n51
-  r34{"AND<br/>RULE-COMB-PAIR-SNARKS-431<br/>proved"}
+  n14 --> r33
+  r33 --> n19
+  r34{"AND<br/>RULE-COMB-KEMPE-INTERVALS<br/>+1 pinned source<br/>proved"}
   class r34 proved
-  n51 --> r34
-  n26 --> r34
-  n23 --> r34
-  n22 --> r34
-  n14 --> r34
-  r34 --> n55
-  r35{"AND<br/>RULE-COMB-PAIR-TRANSFER-431<br/>proved"}
+  r34 --> n9
+  r35{"AND<br/>RULE-COMB-KEMPE-LOWER<br/>+1 pinned source<br/>proved"}
   class r35 proved
-  n13 --> r35
-  n23 --> r35
-  n22 --> r35
-  n14 --> r35
-  r35 --> n26
-  r36{"AND<br/>RULE-COMB-PAIR-TRANSFER-<br/>INCOMPATIBLE<br/>+1 pinned source<br/>proved"}
+  r35 --> n8
+  r36{"AND<br/>RULE-COMB-KEMPE-RINGS<br/>+1 pinned source<br/>proved"}
   class r36 proved
-  r36 --> n6
-  r37{"AND<br/>RULE-COMB-PAIR-TRANSFER-LINES<br/>+1 pinned source<br/>proved"}
+  n9 --> r36
+  r36 --> n16
+  r37{"AND<br/>RULE-COMB-KEMPE-SIX<br/>+1 pinned source<br/>proved"}
   class r37 proved
-  n6 --> r37
-  r37 --> n13
-  r38{"AND<br/>RULE-COMB-PETERSEN-52<br/>+4 pinned sources<br/>proved"}
+  n8 --> r37
+  r37 --> n14
+  r38{"AND<br/>RULE-COMB-KEMPE-WINDING<br/>+1 pinned source<br/>proved"}
   class r38 proved
-  r38 --> n7
-  r39{"AND<br/>RULE-COMB-PETERSEN-SIX<br/>+2 pinned sources<br/>proved"}
+  n8 --> r38
+  r38 --> n15
+  r39{"AND<br/>RULE-COMB-PAIR-SNARKS<br/>+3 pinned sources<br/>proved"}
   class r39 proved
-  n42 --> r39
-  r39 --> n50
-  r40{"AND<br/>RULE-COMB-PETERSEN-SPLITS<br/>proved"}
+  n10 --> r39
+  n17 --> r39
+  n52 --> r39
+  r39 --> n60
+  r40{"AND<br/>RULE-COMB-PAIR-SNARKS-431<br/>proved"}
   class r40 proved
-  n39 --> r40
-  r40 --> n42
-  r41{"AND<br/>RULE-COMB-SNARK-431<br/>proved"}
+  n60 --> r40
+  n30 --> r40
+  n27 --> r40
+  n26 --> r40
+  n18 --> r40
+  r40 --> n64
+  r41{"AND<br/>RULE-COMB-PAIR-TRANSFER-431<br/>proved"}
   class r41 proved
-  n43 --> r41
-  n52 --> r41
-  n56 --> r41
-  n23 --> r41
-  n22 --> r41
-  n14 --> r41
-  r41 --> n59
-  r42{"AND<br/>RULE-COMB-SNARK-DISTANCE<br/>+1 pinned source<br/>proved"}
+  n17 --> r41
+  n27 --> r41
+  n26 --> r41
+  n18 --> r41
+  r41 --> n30
+  r42{"AND<br/>RULE-COMB-PAIR-TRANSFER-<br/>INCOMPATIBLE<br/>+1 pinned source<br/>proved"}
   class r42 proved
-  n43 --> r42
-  n9 --> r42
-  r42 --> n52
-  r43{"AND<br/>RULE-COMB-SNARK-THRESHOLD<br/>+1 pinned source<br/>proved"}
+  r42 --> n10
+  r43{"AND<br/>RULE-COMB-PAIR-TRANSFER-LINES<br/>+1 pinned source<br/>proved"}
   class r43 proved
-  n43 --> r43
-  n52 --> r43
-  r43 --> n56
-  r44{"AND<br/>RULE-COMB-SNARK-TRANSFER<br/>+1 pinned source<br/>proved"}
+  n10 --> r43
+  r43 --> n17
+  r44{"AND<br/>RULE-COMB-PETERSEN-52<br/>+4 pinned sources<br/>proved"}
   class r44 proved
-  n39 --> r44
-  n9 --> r44
-  r44 --> n43
-  r45{"AND<br/>RULE-COMB-SPLIT-RANK<br/>+1 pinned source<br/>proved"}
+  r44 --> n11
+  r45{"AND<br/>RULE-COMB-PETERSEN-SIX<br/>+2 pinned sources<br/>proved"}
   class r45 proved
-  n39 --> r45
-  r45 --> n44
-  r46{"AND<br/>RULE-COMB-SPLIT-READINGS<br/>proved"}
+  n51 --> r45
+  r45 --> n59
+  r46{"AND<br/>RULE-COMB-PETERSEN-SPLITS<br/>proved"}
   class r46 proved
-  n39 --> r46
-  n62 --> r46
-  r46 --> n64
-  r47{"AND<br/>RULE-COMB-SPLIT-READINGS-<br/>ADAPTIVE<br/>+1 pinned source<br/>proved"}
+  n46 --> r46
+  r46 --> n51
+  r47{"AND<br/>RULE-COMB-SNARK-431<br/>proved"}
   class r47 proved
-  n67 --> r47
+  n52 --> r47
+  n61 --> r47
   n65 --> r47
-  r47 --> n69
-  r48{"AND<br/>RULE-COMB-SPLIT-READINGS-<br/>CENSUS<br/>+1 pinned source<br/>proved"}
+  n27 --> r47
+  n26 --> r47
+  n18 --> r47
+  r47 --> n68
+  r48{"AND<br/>RULE-COMB-SNARK-DISTANCE<br/>+1 pinned source<br/>proved"}
   class r48 proved
-  n64 --> r48
-  r48 --> n66
-  r49{"AND<br/>RULE-COMB-SPLIT-READINGS-FOUR<br/>proved"}
+  n52 --> r48
+  n13 --> r48
+  r48 --> n61
+  r49{"AND<br/>RULE-COMB-SNARK-THRESHOLD<br/>+1 pinned source<br/>proved"}
   class r49 proved
-  n64 --> r49
-  r49 --> n67
-  r50{"AND<br/>RULE-COMB-SPLIT-SNARKS<br/>+2 pinned sources<br/>proved"}
+  n52 --> r49
+  n61 --> r49
+  r49 --> n65
+  r50{"AND<br/>RULE-COMB-SNARK-TRANSFER<br/>+1 pinned source<br/>proved"}
   class r50 proved
-  n39 --> r50
-  r50 --> n45
-  r51{"AND<br/>RULE-COMB-SPLIT-SNARKS-431<br/>proved"}
+  n46 --> r50
+  n13 --> r50
+  r50 --> n52
+  r51{"AND<br/>RULE-COMB-SPLIT-RANK<br/>+1 pinned source<br/>proved"}
   class r51 proved
-  n45 --> r51
-  n53 --> r51
-  n23 --> r51
-  n22 --> r51
-  n14 --> r51
-  r51 --> n57
-  r52{"AND<br/>RULE-COMB-SPLIT-SPECTRUM<br/>+1 pinned source<br/>proved"}
+  n46 --> r51
+  r51 --> n53
+  r52{"AND<br/>RULE-COMB-SPLIT-READINGS<br/>proved"}
   class r52 proved
   n46 --> r52
-  n53 --> r52
-  r52 --> n58
-  r53{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-431<br/>proved"}
+  n71 --> r52
+  r52 --> n73
+  r53{"AND<br/>RULE-COMB-SPLIT-READINGS-<br/>ADAPTIVE<br/>+1 pinned source<br/>proved"}
   class r53 proved
-  n58 --> r53
-  n23 --> r53
-  n22 --> r53
-  n14 --> r53
-  r53 --> n60
-  r54{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-<br/>COUNTS<br/>+1 pinned source<br/>proved"}
+  n76 --> r53
+  n74 --> r53
+  r53 --> n78
+  r54{"AND<br/>RULE-COMB-SPLIT-READINGS-<br/>CENSUS<br/>+1 pinned source<br/>proved"}
   class r54 proved
-  n58 --> r54
-  n46 --> r54
-  r54 --> n61
-  r55{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-<br/>GLUING<br/>proved"}
+  n73 --> r54
+  r54 --> n75
+  r55{"AND<br/>RULE-COMB-SPLIT-READINGS-FOUR<br/>proved"}
   class r55 proved
-  n39 --> r55
-  r55 --> n46
-  r56{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-LOCAL<br/>+1 pinned source<br/>proved"}
+  n73 --> r55
+  r55 --> n76
+  r56{"AND<br/>RULE-COMB-SPLIT-SNARKS<br/>+2 pinned sources<br/>proved"}
   class r56 proved
-  n58 --> r56
-  n61 --> r56
-  r56 --> n63
-  r57{"AND<br/>RULE-COMB-SPLIT-THREE<br/>+2 pinned sources<br/>proved"}
+  n46 --> r56
+  r56 --> n54
+  r57{"AND<br/>RULE-COMB-SPLIT-SNARKS-431<br/>proved"}
   class r57 proved
-  n45 --> r57
-  n42 --> r57
-  r57 --> n53
-  r58{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL<br/>+1 pinned source<br/>proved"}
+  n54 --> r57
+  n62 --> r57
+  n27 --> r57
+  n26 --> r57
+  n18 --> r57
+  r57 --> n66
+  r58{"AND<br/>RULE-COMB-SPLIT-SPECTRUM<br/>+1 pinned source<br/>proved"}
   class r58 proved
-  n39 --> r58
-  n9 --> r58
-  n43 --> r58
-  n58 --> r58
-  r58 --> n62
-  r59{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL-431<br/>proved"}
+  n55 --> r58
+  n62 --> r58
+  r58 --> n67
+  r59{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-431<br/>proved"}
   class r59 proved
-  n62 --> r59
-  n65 --> r59
-  n23 --> r59
-  n22 --> r59
-  n14 --> r59
-  r59 --> n68
-  r60{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL-<br/>RESTRICTED<br/>+1 pinned source<br/>proved"}
+  n67 --> r59
+  n27 --> r59
+  n26 --> r59
+  n18 --> r59
+  r59 --> n69
+  r60{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-<br/>COUNTS<br/>+1 pinned source<br/>proved"}
   class r60 proved
-  n62 --> r60
-  r60 --> n65
-  r61{"AND<br/>RULE-HECKE-GRAPH-SHA<br/>proved"}
+  n67 --> r60
+  n55 --> r60
+  r60 --> n70
+  r61{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-<br/>GLUING<br/>proved"}
   class r61 proved
-  n20 --> r61
-  r61 --> n22
-  r62{"AND<br/>RULE-HECKE-JOINT-PAIRINGS<br/>proved"}
+  n46 --> r61
+  r61 --> n55
+  r62{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-LOCAL<br/>+1 pinned source<br/>proved"}
   class r62 proved
-  n8 --> r62
-  r62 --> n14
-  r63{"AND<br/>RULE-HECKE-SELMER-BORDER<br/>proved"}
+  n67 --> r62
+  n70 --> r62
+  r62 --> n72
+  r63{"AND<br/>RULE-COMB-SPLIT-THREE<br/>+2 pinned sources<br/>proved"}
   class r63 proved
-  n17 --> r63
-  r63 --> n19
-  r64{"AND<br/>RULE-HECKE-SELMER-GRAPHS<br/>proved"}
+  n54 --> r63
+  n51 --> r63
+  r63 --> n62
+  r64{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL<br/>+1 pinned source<br/>proved"}
   class r64 proved
-  n18 --> r64
-  r64 --> n21
-  r65{"AND<br/>RULE-HECKE-MS-GRAPH-SHA<br/>+5 omitted proof premises<br/>proved"}
+  n46 --> r64
+  n13 --> r64
+  n52 --> r64
+  n67 --> r64
+  r64 --> n71
+  r65{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL-431<br/>proved"}
   class r65 proved
-  n8 --> r65
+  n71 --> r65
+  n74 --> r65
+  n27 --> r65
+  n26 --> r65
   n18 --> r65
-  n17 --> r65
-  r65 --> n20
-  r66{"AND<br/>RULE-HECKE-MS-JOINT-PAIRINGS<br/>+6 omitted proof premises<br/>proved"}
+  r65 --> n77
+  r66{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL-<br/>RESTRICTED<br/>+1 pinned source<br/>proved"}
   class r66 proved
-  r66 --> n8
-  r67{"AND<br/>RULE-HECKE-MS-SELMER-BORDER<br/>+5 omitted proof premises<br/>proved"}
+  n71 --> r66
+  r66 --> n74
+  r67{"AND<br/>RULE-HECKE-GRAPH-SHA<br/>proved"}
   class r67 proved
-  r67 --> n17
-  r68{"AND<br/>RULE-HECKE-MS-SELMER-GRAPHS<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
+  n24 --> r67
+  r67 --> n26
+  r68{"AND<br/>RULE-HECKE-JOINT-PAIRINGS<br/>proved"}
   class r68 proved
-  n17 --> r68
+  n12 --> r68
   r68 --> n18
+  r69{"AND<br/>RULE-HECKE-SELMER-BORDER<br/>proved"}
+  class r69 proved
+  n21 --> r69
+  r69 --> n23
+  r70{"AND<br/>RULE-HECKE-SELMER-GRAPHS<br/>proved"}
+  class r70 proved
+  n22 --> r70
+  r70 --> n25
+  r71{"AND<br/>DECEMBER-FULL-BSD-TO-LOW-<br/>CORANK-STATEMENT<br/>conditional"}
+  class r71 conditional
+  n0 --> r71
+  r71 --> n4
+  r72{"AND<br/>RULE-HECKE-MS-GRAPH-SHA<br/>+5 omitted proof premises<br/>proved"}
+  class r72 proved
+  n12 --> r72
+  n22 --> r72
+  n21 --> r72
+  r72 --> n24
+  r73{"AND<br/>RULE-HECKE-MS-JOINT-PAIRINGS<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  class r73 proved
+  r73 --> n12
+  r74{"AND<br/>RULE-HECKE-MS-SELMER-BORDER<br/>+5 omitted proof premises<br/>proved"}
+  class r74 proved
+  r74 --> n21
+  r75{"AND<br/>RULE-HECKE-MS-SELMER-GRAPHS<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
+  class r75 proved
+  n21 --> r75
+  r75 --> n22
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -13771,7 +13848,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 70 statements and 69 routes (89 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 79 statements and 76 routes (96 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

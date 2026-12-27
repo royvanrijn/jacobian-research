@@ -7864,13 +7864,13 @@ Tracked obligations (computed states):
 
 ## Combinatorics
 
-Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.
 
 **Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 1 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 3 unresolved; 0 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7886,6 +7886,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [The Penrose terms as Selmer groups at 431](combinatorics/CYCLE_COVERS.md) | proved | proved | One twist realises the cycle code. On a separate cube of twists with 2b base primes and two per edge the entire marked two-Selmer spaces are two copies of the corresponding Penrose spaces. |
 | [A common prime making every term elementary and rank zero](combinatorics/CYCLE_COVERS.md) | proved | proved | For each finite graph an enlargement by paired vertices preserves all base kernels and separates their exterior squares. At a positive relative density of common admissible prime twists every curve in the enlarged cube has rank zero and elementary two-primary Sha with the prescribed dimension. |
 | [Recovering the binary code from indexed Selmer dimensions](combinatorics/CYCLE_COVERS.md) | proved | proved | At most 1 + m + b(m-b) adaptive queries recover a b-dimensional binary code of length m from the rank family. The cut code of K6 gives exact cancellation despite independent column matrices and even after simultaneous rank-zero specialisation. |
+| [Recovering labelled binary codes from normalised central values at 431](combinatorics/CODE_L_VALUES.md) | proved | conditional | Assuming the stated elliptic BSD input, every binary code of dimension b and length m has an indexed cube of rank-zero twists of [1,-1,1,-9,-8]. The valuation of the central value times squared torsion divided by the full minimal real period and all finite Tamagawa factors is twice the nullity of the selected column Gram sum. At most 1+m+b(m-b) adaptive readings recover the code, hence Penrose, cover and cut-colouring data. The separate prime improvements are unnecessary for this existence claim. |
+| [Column bases from 2-adic units with no auxiliary prime](combinatorics/CODE_L_VALUES.md) | proved | conditional | Under December strong elliptic BSD, on the 2b+2m original graph primes the smallest subsets with unit normalised value are exactly the column bases. Zero counts as a nonunit. With b additional identity labels, bm nonadaptive unit queries recover the matrix on 4b+2m primes. |
+| [A linear number of primes for all adaptive queries](combinatorics/CODE_L_VALUES.md) | proved | proved | For each labelled binary code use the original 2b+2m graph primes, one three-cycle prime per coordinate and one common prime. With disjoint signed blocks all greedy and exchange queries simultaneously have rank zero and elementary two-primary Sha of twice the required nullity. The path is fixed using the code before decoding. No off-path conclusion. |
+| [Polynomially many primes for a whole cube of elementary groups](combinatorics/CODE_L_VALUES.md) | proved | proved | For every binary code, pairwise coprime positive blocks with polynomially many primes in the length suffice for all subsets simultaneously at 431. Each twist has rank zero and elementary two-primary Sha of dimension twice the selected Gram nullity. Independent arbitrary first pairings in the common or affine shift model require exponentially many graph vertices in the worst case. |
+| [Eight rank-zero twists for the triangle with common prime 417649](combinatorics/CODE_L_VALUES.md) | proved | proved | On the original triangle pairs times 417649 all eight signed twists have rank zero and elementary two-primary Sha with dimensions 2,0,0,2,0,2,2,0 in mask order. The analytic interpretation requires the separate BSD translation. |
 | [A Petersen twist and two complete arithmetic cover counts](combinatorics/CYCLE_COVERS.md) | proved | proved | Eight triangle twists, 64 tetrahedron twists and one marked Petersen twist realise the indicated counts 10, 180 and 6000. The independent pairing construction is checked on the first two graphs at the matrix level only. |
 | [Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions](combinatorics/BERGE_FULKERSON.md) | proved | proved | Six classes of weight four at every edge prime encode the ordered six perfect matchings of a finite loopless cubic graph. The exact counts for weights four and two are disjoint-pair sums in the two different cosets of the cycle space, using the existing indexed Selmer dimensions. |
 | [One extra class tests a marked split into triples](combinatorics/BERGE_FULKERSON.md) | proved | proved | A split retains the three original rows in the displayed five-cover construction exactly when one cycle fits the two prescribed edge sets, equivalently when each crossing component has evenly many leaves. |
@@ -7939,6 +7944,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 Tracked obligations (computed states):
 
 - **mathematical / open:** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](combinatorics/KEMPE_RINGS.md) — GAP-COMB-KEMPE-TRIPLE
+- **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
+- **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 
 ## Formal verification
 

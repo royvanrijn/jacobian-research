@@ -115017,13 +115017,15 @@ Tracked obligations from the catalogue:
 
 ## Combinatorics
 
-**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.
 
-**Computed obligation progress:** 1 open.
+**Computed obligation progress:** 3 open.
 
 The order-52 result does not establish that these are the smallest counterexamples.
 
 The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
+
+Central readings use an explicitly assumed BSD input. The linear prime count covers the adaptive path. The whole-cube polynomial construction has a separate local pairing review obligation. Neither bounds conductors.
 
 ### COMB-PETERSEN-52
 
@@ -115192,6 +115194,80 @@ The split tests concern a chosen six-matching cover. They do not decide existenc
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Column independence and basis exchange give reconstruction. A pairwise-intersection bound excludes five cuts. This is outside the graph cycle-space hypothesis. No independent review or formal verification.
+
+### COMB-CODE-L-VALUES
+
+[Recovering labelled binary codes from normalised central values at 431](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** Assuming the stated elliptic BSD input, every binary code of dimension b and length m has an indexed cube of rank-zero twists of [1,-1,1,-9,-8]. The valuation of the central value times squared torsion divided by the full minimal real period and all finite Tamagawa factors is twice the nullity of the selected column Gram sum. At most 1+m+b(m-b) adaptive readings recover the code, hence Penrose, cover and cut-colouring data. The separate prime improvements are unnecessary for this existence claim.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** The original enlarged cube suffices. Theorem 1.1 of 25 December is an explicit assumption. Finite two-primary Sha at rank zero also permits the 7 October low-corank route. No external proof-chain replay, independent review or formal verification.
+
+### COMB-CODE-UNIT-BASES
+
+[Column bases from 2-adic units with no auxiliary prime](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** Under December strong elliptic BSD, on the 2b+2m original graph primes the smallest subsets with unit normalised value are exactly the column bases. Zero counts as a nonunit. With b additional identity labels, bm nonadaptive unit queries recover the matrix on 4b+2m primes.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** No simultaneous rank-zero guarantee in this variant. The binary control models unit tests by zero kernel. The unrestricted external theorem is an explicit assumption.
+
+### COMB-CODE-LINEAR-PRIMES
+
+[A linear number of primes for all adaptive queries](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** For each labelled binary code use the original 2b+2m graph primes, one three-cycle prime per coordinate and one common prime. With disjoint signed blocks all greedy and exchange queries simultaneously have rank zero and elementary two-primary Sha of twice the required nullity. The path is fixed using the code before decoding. No off-path conclusion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof for arbitrary initial pairings. CPython 3.12.3 internal binary controls through length six and all plane diagonal patterns for two through eight planes. These do not test prime selection, BSD or arithmetic pairings.
+
+### COMB-CODE-POLYNOMIAL-CUBE
+
+[Polynomially many primes for a whole cube of elementary groups](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** For every binary code, pairwise coprime positive blocks with polynomially many primes in the length suffice for all subsets simultaneously at 431. Each twist has rank zero and elementary two-primary Sha of dimension twice the selected Gram nullity. Independent arbitrary first pairings in the common or affine shift model require exponentially many graph vertices in the worst case.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit the reference curve, local variation, parity correction, and projection before prime selection. Nonuniform existence only. No conductor, timing, independent review or formal verification claim.
+
+### COMB-CODE-TRIANGLE
+
+[Eight rank-zero twists for the triangle with common prime 417649](combinatorics/CODE_L_VALUES.md)
+
+**Exact scope:** On the original triangle pairs times 417649 all eight signed twists have rank zero and elementary two-primary Sha with dimensions 2,0,0,2,0,2,2,0 in mask order. The analytic interpretation requires the separate BSD translation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 ellrank computation, stack 768M and seed 1. Negative control at 29761 on mask 3. No independent replay or direct central value evaluation.
 
 ### COMB-CDC-431
 
@@ -115882,10 +115958,14 @@ The split tests concern a chosen six-matching cover. They do not decide existenc
 ### Topic obligations
 
 - **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.
+- **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
+- **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 
 Tracked obligations from the catalogue:
 
 - **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](combinatorics/KEMPE_RINGS.md)
+- **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
+- **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 
 ## Formal verification
 

@@ -162985,7 +162985,7 @@
       "id": "combinatorics",
       "title": "Combinatorics",
       "readme": "combinatorics/README.md",
-      "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.",
+      "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.",
       "status": "The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.",
       "results": [
         {
@@ -163283,6 +163283,154 @@
               "path": "combinatorics/CYCLE_COVERS.md",
               "sha256": "94cba5d2acf1a4dc357fa10176e85b6847a206b20fcb20e9ce01081f227689ef",
               "locator": "Proposition (Recovering the code and a sharp failure outside cycle spaces)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_L_VALUES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-L-VALUES",
+          "title": "Recovering labelled binary codes from normalised central values at 431",
+          "scope": "Assuming the stated elliptic BSD input, every binary code of dimension b and length m has an indexed cube of rank-zero twists of [1,-1,1,-9,-8]. The valuation of the central value times squared torsion divided by the full minimal real period and all finite Tamagawa factors is twice the nullity of the selected column Gram sum. At most 1+m+b(m-b) adaptive readings recover the code, hence Penrose, cover and cut-colouring data. The separate prime improvements are unnecessary for this existence claim.",
+          "proof_type": "written",
+          "verification_note": "The original enlarged cube suffices. Theorem 1.1 of 25 December is an explicit assumption. Finite two-primary Sha at rank zero also permits the 7 October low-corank route. No external proof-chain replay, independent review or formal verification.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+              "locator": "Theorem (Central values with labelled coordinates)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_L_VALUES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-UNIT-BASES",
+          "title": "Column bases from 2-adic units with no auxiliary prime",
+          "scope": "Under December strong elliptic BSD, on the 2b+2m original graph primes the smallest subsets with unit normalised value are exactly the column bases. Zero counts as a nonunit. With b additional identity labels, bm nonadaptive unit queries recover the matrix on 4b+2m primes.",
+          "proof_type": "written",
+          "verification_note": "No simultaneous rank-zero guarantee in this variant. The binary control models unit tests by zero kernel. The unrestricted external theorem is an explicit assumption.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+              "locator": "Proposition (Detecting bases by units)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_code_l_values.py",
+          "artifact_hash": "sha256:6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_L_VALUES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "COMB-CODE-LINEAR-PRIMES",
+          "title": "A linear number of primes for all adaptive queries",
+          "scope": "For each labelled binary code use the original 2b+2m graph primes, one three-cycle prime per coordinate and one common prime. With disjoint signed blocks all greedy and exchange queries simultaneously have rank zero and elementary two-primary Sha of twice the required nullity. The path is fixed using the code before decoding. No off-path conclusion.",
+          "proof_type": "written",
+          "verification_note": "Written proof for arbitrary initial pairings. CPython 3.12.3 internal binary controls through length six and all plane diagonal patterns for two through eight planes. These do not test prime selection, BSD or arithmetic pairings.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+              "locator": "Theorem (One extra prime per coordinate and one common prime)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_L_VALUES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-POLYNOMIAL-CUBE",
+          "title": "Polynomially many primes for a whole cube of elementary groups",
+          "scope": "For every binary code, pairwise coprime positive blocks with polynomially many primes in the length suffice for all subsets simultaneously at 431. Each twist has rank zero and elementary two-primary Sha of dimension twice the selected Gram nullity. Independent arbitrary first pairings in the common or affine shift model require exponentially many graph vertices in the worst case.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Audit the reference curve, local variation, parity correction, and projection before prime selection. Nonuniform existence only. No conductor, timing, independent review or formal verification claim.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+              "locator": "Theorem (Perfect pairings on the full cube)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_code_l_values.py",
+          "artifact_hash": "sha256:6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_L_VALUES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "COMB-CODE-TRIANGLE",
+          "title": "Eight rank-zero twists for the triangle with common prime 417649",
+          "scope": "On the original triangle pairs times 417649 all eight signed twists have rank zero and elementary two-primary Sha with dimensions 2,0,0,2,0,2,2,0 in mask order. The analytic interpretation requires the separate BSD translation.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal PARI/GP 2.15.4 ellrank computation, stack 768M and seed 1. Negative control at 29761 on mask 3. No independent replay or direct central value evaluation.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+              "locator": "Proposition (A common prime for the triangle)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
             }
           ]
         },
@@ -164548,14 +164696,29 @@
           "kind": "mathematical",
           "question": "Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.",
           "source": "combinatorics/KEMPE_RINGS.md"
+        },
+        {
+          "node": "GAP-COMB-CODE-LINEAR-CUBE",
+          "kind": "mathematical",
+          "question": "Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?",
+          "source": "combinatorics/CODE_L_VALUES.md"
+        },
+        {
+          "node": "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
+          "kind": "verification",
+          "question": "Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).",
+          "source": "combinatorics/CODE_L_VALUES.md"
         }
       ],
       "gap_ids": [
-        "GAP-COMB-KEMPE-TRIPLE"
+        "GAP-COMB-KEMPE-TRIPLE",
+        "GAP-COMB-CODE-LINEAR-CUBE",
+        "VERIFY-COMB-CODE-LOCAL-PAIRINGS"
       ],
       "scope_notes": [
         "The order-52 result does not establish that these are the smallest counterexamples.",
-        "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph."
+        "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
+        "Central readings use an explicitly assumed BSD input. The linear prime count covers the adaptive path. The whole-cube polynomial construction has a separate local pairing review obligation. Neither bounds conductors."
       ]
     },
     {
@@ -487085,6 +487248,46 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "GAP-COMB-CODE-LINEAR-CUBE",
+        "title": "Linear cost for simultaneous perfection on the entire cube",
+        "scope": "Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/CODE_L_VALUES.md",
+            "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+            "locator": "Comparison and review boundary"
+          }
+        ],
+        "next_action": "Find perfect mixed forms with a linear number of added vertex pairs, or an obstruction that applies to perfection alone."
+      },
+      {
+        "id": "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
+        "title": "Review the full-cube pairing comparison",
+        "scope": "Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "combinatorics/CODE_L_VALUES.md",
+            "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+            "locator": "Comparison and review boundary"
+          }
+        ],
+        "next_action": "Reconstruct the cochain calculation for varying ramified transvection primes and check that all terms on the right half extend as affine alternating forms."
+      },
+      {
         "id": "GAP-COMB-KEMPE-TRIPLE",
         "title": "A direct three-cut argument at a degree-five vertex",
         "scope": "Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.",
@@ -772852,6 +773055,117 @@
         }
       },
       {
+        "id": "RULE-COMB-CODE-L-VALUES",
+        "premises": [
+          "COMB-CDC-PRIMARY",
+          "COMB-CDC-INVERSE",
+          "COMB-CDC-PENROSE",
+          "COMB-BF-COUNTS",
+          "COMB-CUTS-CHROMATIC",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+        ],
+        "conclusion": "COMB-CODE-L-VALUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "locator": "Theorem (Central values with labelled coordinates)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-L-VALUES-LOW-CORANK",
+        "premises": [
+          "COMB-CDC-PRIMARY",
+          "COMB-CDC-INVERSE",
+          "COMB-CDC-PENROSE",
+          "COMB-BF-COUNTS",
+          "COMB-CUTS-CHROMATIC",
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ],
+        "conclusion": "COMB-CODE-L-VALUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "locator": "Theorem (Central values with labelled coordinates)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-UNIT-BASES",
+        "premises": [
+          "COMB-CDC-SELMER",
+          "COMB-CDC-INVERSE",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+        ],
+        "conclusion": "COMB-CODE-UNIT-BASES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "locator": "Proposition (Detecting bases by units)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-LINEAR-PRIMES",
+        "premises": [
+          "COMB-CDC-SELMER",
+          "COMB-CDC-INVERSE",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "COMB-CODE-LINEAR-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "locator": "Theorem (One extra prime per coordinate and one common prime)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-POLYNOMIAL-CUBE",
+        "premises": [
+          "COMB-CDC-SELMER",
+          "COMB-CDC-INVERSE",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-EVEN-CHARACTER-DUALITY",
+          "EXT-HECKE-PRIME-TANGENT-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-CODE-POLYNOMIAL-CUBE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "locator": "Theorem (Perfect pairings on the full cube)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-TRIANGLE",
+        "premises": [
+          "COMB-CDC-431",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "COMB-CODE-TRIANGLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "locator": "Proposition (A common prime for the triangle)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -822765,6 +823079,15 @@
                 "EXT-HECKE-DUALITY-AND-CLOSURE",
                 "ARITH-HECKE-MS-FLAT-DEPTH"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "What the initial forms can contribute, I.4.10(c) for degree three over Q with all places and coefficients mu_2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-EVEN-CHARACTER-DUALITY",
+                "COMB-CODE-POLYNOMIAL-CUBE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -829421,6 +829744,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-S-UNIT-RANK"
+              ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "Keeping the local twists separate, Theorem 8.31 on the two-division and cyclotomic compositum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PRIME-TANGENT-CHEBOTAREV",
+                "COMB-CODE-POLYNOMIAL-CUBE"
               ]
             }
           ],
@@ -882389,6 +882721,15 @@
                 "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
                 "ARITH-HECKE-PRIME-THETA-FILTRATION"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "The reading and the code, Theorem 1.1 with full two-power Selmer corank zero and the weaker inputs stated as Theorems 2.1 and 2.2",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+                "COMB-CODE-L-VALUES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -884820,6 +885161,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+              ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "Eight explicit twists, ellrank rank bounds and rank of Sha[2]/2Sha[4]",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+                "COMB-CODE-TRIANGLE"
               ]
             }
           ]
@@ -906618,6 +906968,15 @@
               "nodes": [
                 "EXT-HECKE-MORGAN-SMITH-REFINEMENT"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "What the initial forms can contribute, Definition 3.2 and Proposition 3.3 on the multiplication sequence of Example 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SQUAREFREE-COCHAINS",
+                "COMB-CODE-POLYNOMIAL-CUBE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -907430,6 +907789,14 @@
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "Comparison and review boundary, Theorem 5.8 and the scope of Proposition 3.3",
+              "role": "context",
+              "nodes": [
+                "COMB-CODE-POLYNOMIAL-CUBE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -907493,6 +907860,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-JOINT-PAIRINGS"
+              ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "Comparison and review boundary, Theorem 1.1 on relations for curves with rational two-torsion",
+              "role": "context",
+              "nodes": [
+                "COMB-CODE-POLYNOMIAL-CUBE"
               ]
             }
           ],
@@ -909998,6 +910373,31 @@
           ]
         },
         {
+          "id": "REF-COMB-CHINBURG-ZHANG-HILBERT-CODES",
+          "title": "Every Binary Self-Dual Code Arises From Hilbert Symbols",
+          "citation": "Ted Chinburg and Ying Zhang, arXiv:1204.3115, Theorem 1.3, p. 2.",
+          "identifiers": {
+            "arxiv": "1204.3115"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1204.3115",
+            "https://arxiv.org/pdf/1204.3115#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Corollary 1, Theorem 1.3 and the reduction to a matrix in Section 3. Self-dual codes of length at least four up to equivalence over Q. Comparison only.",
+          "uses": [
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "Comparison and review boundary, Theorem 1.3 on self-dual codes up to equivalence",
+              "role": "context",
+              "nodes": [
+                "COMB-CODE-L-VALUES"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
           "title": "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q",
           "citation": "OpenAI, 25 December 2026, Theorems 1.1 and 1.8, pp. 1, 6–7.",
@@ -910049,6 +910449,16 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
                 "ARITH-HECKE-FIXED-MARK-SCREEN"
+              ]
+            },
+            {
+              "path": "combinatorics/CODE_L_VALUES.md",
+              "locator": "The reading and the code and Detecting bases by units, Theorem 1.1 and (1.1) at rank zero and at a nonzero central value",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+                "COMB-CODE-L-VALUES",
+                "COMB-CODE-UNIT-BASES"
               ]
             }
           ]
@@ -1252454,6 +1252864,110 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "00f8e4c5879b5ff89cda80c6e4bc5c6046d543865c539ea645fd57018bbcabfa",
+          "role": "proof",
+          "claims": [
+            "COMB-CODE-L-VALUES",
+            "COMB-CODE-UNIT-BASES",
+            "COMB-CODE-LINEAR-PRIMES",
+            "COMB-CODE-POLYNOMIAL-CUBE",
+            "COMB-CODE-TRIANGLE"
+          ],
+          "dependencies": [
+            "COMB-CDC-PRIMARY",
+            "COMB-CDC-INVERSE",
+            "COMB-CDC-PENROSE",
+            "COMB-BF-COUNTS",
+            "COMB-CUTS-CHROMATIC",
+            "COMB-CDC-SELMER",
+            "ARITH-HECKE-SELMER-GRAPHS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SQUAREFREE-COCHAINS",
+            "EXT-HECKE-EVEN-CHARACTER-DUALITY",
+            "EXT-HECKE-PRIME-TANGENT-CHEBOTAREV",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "COMB-CDC-431"
+          ],
+          "gaps": [
+            "GAP-COMB-CODE-LINEAR-CUBE",
+            "VERIFY-COMB-CODE-LOCAL-PAIRINGS"
+          ],
+          "explanation": "Rank-zero BSD translation, unit tests, alternating completions for the decoder and a polynomial full-cube construction using local cochains and projected coordinates.",
+          "statements": [
+            {
+              "locator": "Theorem (Central values with labelled coordinates).",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem (Central values with labelled coordinates).",
+              "nodes": [
+                "COMB-CODE-L-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Detecting bases by units).",
+              "kind": "proposition",
+              "line": 116,
+              "title": "Proposition (Detecting bases by units).",
+              "nodes": [
+                "COMB-CODE-UNIT-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One extra prime per coordinate and one common prime).",
+              "kind": "theorem",
+              "line": 176,
+              "title": "Theorem (One extra prime per coordinate and one common prime).",
+              "nodes": [
+                "COMB-CODE-LINEAR-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Perfect pairings on the full cube).",
+              "kind": "theorem",
+              "line": 238,
+              "title": "Theorem (Perfect pairings on the full cube).",
+              "nodes": [
+                "COMB-CODE-POLYNOMIAL-CUBE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A common prime for the triangle).",
+              "kind": "proposition",
+              "line": 546,
+              "title": "Proposition (A common prime for the triangle).",
+              "nodes": [
+                "COMB-CODE-TRIANGLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_code_l_values.py",
+          "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-CODE-L-VALUES",
+            "COMB-CODE-UNIT-BASES",
+            "COMB-CODE-LINEAR-PRIMES",
+            "COMB-CODE-POLYNOMIAL-CUBE",
+            "COMB-CODE-TRIANGLE"
+          ],
+          "gaps": [],
+          "explanation": "Exact binary checks of the decoder, units model, projection and induced half-kernels for all 3,290 codes of lengths zero through six and the 508 plane diagonal patterns. PARI ellrank at the eight triangle twists and one negative control.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_berge_fulkerson.py",
