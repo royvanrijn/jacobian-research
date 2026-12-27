@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2658 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2659 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1676,6 +1676,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [NIST DLMF, Modified Bessel Functions, Equation 10.25.2](https://dlmf.nist.gov/10.25.E2) | reference | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-CIRCULAR-SCORE-FINITE-LAYERS-AND-AFFINE-ENDS |
 | [NIST DLMF: Chebyshev explicit representations and recurrences](https://dlmf.nist.gov/18.5) | web_reference | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-MIXED-RECIPROCAL-UNIFORM-COUPLED-ODE, ARITH-MIXED-RECIPROCAL-UNIFORM-SYSTEMS, ARITH-ODD-AFFINE-TRACE-CRITICAL-SQUARE, ARITH-UNIFORM-ODD-AFFINE-TRACE-CURVE-REDUCTION |
 | [NIST DLMF: Euler beta integral](https://dlmf.nist.gov/5.12.E1) | web_reference | source_read | not retained; citation/application boundary recorded | 3 uses; FACT-AIRY-COMPACT-JOINT-NORM-AND-COMPATIBLE-CONTOUR, FACT-AIRY-EXPLICIT-SECTOR-JOINT-NORM-BOUNDS, IMAGE2-ODD-COMPOSITE-ORIGINAL-CONTRACTIONS, IMAGE2-ODD-COMPOSITE-PRIMITIVE |
+| [NIST DLMF: Fourier Series, Poisson summation formula](https://dlmf.nist.gov/1.8.E14) | web_reference | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-SPARSE-GAUSSIAN-TEST |
 | [NIST DLMF: Psi Function, Euler’s Constant, and Derivatives](https://dlmf.nist.gov/5.9.E12) | documentation | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN |
 | [No transcendental Brauer-Manin obstructions on abelian varieties](https://arxiv.org/abs/1711.01541) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-HECKE-BRAUER-TORSION, ARITH-HECKE-KUMMER-PARAMETERS, ARITH-HECKE-KUMMER-SIGNED-BRAUER, EXT-HECKE-CREUTZ-DESCENT, EXT-HECKE-KUMMER-DIVISIBLE, EXT-HECKE-KUMMER-EVALUATION |
 | [No-Gap Second-Order Conditions via a Directional Curvature Functional](https://arxiv.org/html/1707.07579v2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-FOUR-CELL-SMALL-CORRELATION-OPTIMALITY, PIS-GAUSSIAN-REGRET-RELATIVE-EXTERIOR-CONTROL, PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH, PIS-THREE-DIMENSIONAL-SMALL-CORRELATION-RIGIDITY |
