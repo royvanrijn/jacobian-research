@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Check the differential identity and the finite GGV exclusions in GGV_DIFFERENTIAL.md.
+
+Python 3.12.3, SymPy 1.14.0, Singular 4.3.2. The argument for all multiples
+of three is written, independent of this checker.
+"""
+
+from math import isqrt
+from pathlib import Path
+import sys
+
+from sympy import Poly, Rational, diff, expand, isprime, symbols
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from singular_runner import run_singular  # noqa: E402
+
+x, a, n, r = symbols("x a n r")
+
+
+def require(ok, label):
+    if not ok:
+        raise ArithmeticError(label)
+
+
+def residual(A, u):
+    """The constant coefficient equation after eliminating K and the low jets."""
+    K3 = 3*A - 2*x*diff(A, x) - n*x - 6*u**2 + 6*a*u
+    F3 = 3*u**4 - 6*a*u**3 + 3*n*x*u**2 + 2*a*r*x**2*u + n*r*x**3
+    return expand(-F3 - A*K3)
+
+
+def controls():
+    w, D, A, E, K, u, l, k, dD, dA, dE = symbols("w D A E K u l k dD dA dE")
+    H = w**3 + D*w**2 + A*w + E
+    # Multiply the fibre equation by 2*x^3*w and move the prescribed terms left.
+    equation = (2*w*(dD*w**2 + dA*w + dE - 2*H) + (w**2 + K)*diff(H, w)
+                + (w-u)**4 + 2*a*(w-u)**3 + n*x*(w-u)**2 + l*x**2*(w-u) + k*x**3)
+    F = u**4 - 2*a*u**3 + n*x*u**2 - l*x**2*u + k*x**3
+    expected = [
+        A*K + F, 2*D*K + 2*dE - 4*E - 4*u**3 + 6*a*u**2 - 2*n*x*u + l*x**2,
+        3*K + 2*dA - 3*A + 6*u**2 - 6*a*u + n*x, 2*dD - 2*D - 4*u + 2*a,
+    ]
+    require(Poly(equation, w).all_coeffs() == list(reversed(expected)), "involution")
+    b2, b3, v3 = symbols("b2 b3 v3")
+    low = a + b2*x**2 + b3*x**3
+    jet = -a**2 + n*x + r*x**2 + v3*x**3
+    Kjet = jet - (2*x*diff(jet, x) + n*x)/3 - 2*low**2 + 2*a*low
+    odd = expand(jet*Kjet + F.subs(u, low))
+    even = expand(expected[1].subs({K: Kjet, D: -a + 2*b2*x**2, u: low, dE: 2*E}))
+    require(expand(even.coeff(x, 2) - l - 2*a*r/3) == 0, "resonance")
+    require(expand(odd.coeff(x, 3) - k + n*r/3) == 0, "constant term")
+    require(expand(residual(jet, low) + 3*odd.subs({l: -2*a*r/3, k: n*r/3})) == 0,
+            "elimination")
+    # Section 3.5 of arXiv:1310.8249v3 after exchange of variables.
+    example = residual(-(a + x**3/2)**2, a + x**3/2).subs({n: 0, r: 0})
+    require(example == 0, "zero-constant family")
+    require(residual(-a**2+n*x+r*x**2, a).coeff(x, 4) == r**2, "failed jet")
+
+
+def test(j, prime, alpha, length):
+    """For an irreducible leading equation one prime of its quadratic field suffices."""
+    d = j + 1
+    if prime:
+        require(isprime(prime) and prime > 4*d and (4*d-3) % prime, "prime")
+        require(isqrt(12*d)**2 != 12*d, "both rational branches must be tested separately")
+        require(((4*d-3)*alpha**2+6*alpha-3) % prime == 0, "leading root")
+    else:
+        require(d == 3 and alpha in (-1, Rational(1, 3)), "rational control")
+
+    def layer(name, degree):
+        return [(degree-i, symbols(f"{name}{i}")) for i in range(3 if name == "v" else 2, degree)]
+
+    vterms, bterms = layer("v", 2*d), layer("b", d)
+    A = -a**2 + n*x + r*x**2 + sum(v*x**(2*d-w) for w, v in vterms) + alpha*x**(2*d)
+    u = a + sum(b*x**(d-w) for w, b in bterms) + x**d
+    ring = vterms + bterms + [(d, a), (2*d-1, n), (2*d-2, r)]
+    ring.sort(key=lambda pair: (pair[0], str(pair[1])), reverse=True)
+    weights, variables = zip(*ring)
+    rows = []
+    for (i,), coeff in Poly(residual(A, u), x).terms():
+        poly = Poly(coeff, *variables, **({"modulus": prime} if prime else {}))
+        if poly.is_zero:
+            continue
+        require(all(sum(w*e for w, e in zip(weights, mon)) == 4*d-i
+                    for mon in poly.monoms()), "weight")
+        rows.append(str(poly.clear_denoms()[1].as_expr()).replace("**", "^"))
+    require(len(rows) == 4*d-4, "coefficient count")
+    names = ",".join(map(str, variables))
+    grading = ",".join(map(str, weights))
+    lines = [f"ring S={prime},({names}),wp({grading});",
+             "ideal I=" + ",\n".join(rows) + ";", "option(redTail);", "ideal G=std(I);"]
+    if prime:
+        lines.append(f'if (dim(G)==0 && vdim(G)=={length}) {{ print("FINITE"); }}')
+    else:
+        lines.append(f'if (dim(G)=={length} && reduce(n*r,G)==0) {{ print("FINITE"); }}')
+    run_singular("\n".join(lines), timeout=900, required_markers=("FINITE",))
+    print(j, prime, alpha, length if prime else "n*r in ideal", flush=True)
+
+
+if __name__ == "__main__":
+    controls()
+    for case in [(1, 31991, 14430, 2), (2, 0, -1, 1), (2, 0, Rational(1, 3), 0), (3, 32003, 9769, 66),
+                 (4, 31991, 11150, 338), (5, 31991, 11872, 1709), (6, 32003, 14569, 8621),
+                 (7, 31991, 20396, 43133)]:
+        test(*case)

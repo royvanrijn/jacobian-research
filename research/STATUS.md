@@ -2244,7 +2244,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 [Topic guide](jacobian/README.md)
 
-**Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
+**Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -2824,6 +2824,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [Uniform degree detects algebraization of a formal time primitive](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | proved | For complex P monic of y-degree n equal to total degree ≥2 and with smooth irreducible zero level, generic rational time exactness is equivalent to existence of a formal primitive at zero with uniformly bounded reduced coefficient degrees. The coefficients are unique after removing scalars. |
 | [Sharp linear growth of formal primitive degrees despite vanishing derivative periods](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | proved | For the displayed graph with monic F of degree 2k, simple root 1, B=b(w−β)^k, F(β)≠0, B(1)=−F′(1), k≥2, formal time primitives exist and the maximum reduced degree through index i lies between 2i+3(k+1) and 2i+6k−3. Both bounds are sharp. Condition (1) gives the upper equality and failure at index two with cap n+1, including the odd delayed neck submersions whose differentiated time forms are exact on level zero. |
 | [Direct tests of both degree growth extremes and a terminating coordinate](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | proved | Over Q, direct monic division for the delayed neck formula at k=2,3,5 with cap n+1 gives two successful coefficients then failure. With caps as stated the two extremal examples match through index four at k=2,3. The displayed coordinate terminates with degree two. |
+| [Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) | proved | proved | In characteristic zero the polynomial normal form of Guccione, Guccione and Valqui, Theorem 8.12 with nonzero constant Jacobian coefficient is impossible for every positive j divisible by three and for 1 <= j <= 7. Both boundary equalities are required. No Orevkov assumptions. The minimum degree gcd 16 remains open. |
 
 Tracked obligations (computed states):
 
@@ -2843,6 +2844,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find an actual common partial-degree-at-most-eleven polynomial source frame for a surviving plane Keller family.](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md) — GAP-JC2-MAX11-COMMON-SOURCE-FRAME
 - **mathematical / open:** [For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md) — GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23
 - **mathematical / open:** [Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md) — GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE
+- **mathematical / open:** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) — GAP-JAC-PLANE-GGV-REMAINING-INDICES
 
 ## Hessian and Schur reductions
 

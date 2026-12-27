@@ -584,8 +584,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Uniform degree detects algebraization of a formal time primitive | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 | Sharp linear growth of formal primitive degrees despite vanishing derivative periods | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 | Direct tests of both degree growth extremes and a terminating coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
+| Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 
-**Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
+**Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
 
 
 Scope limits:
@@ -626,6 +627,7 @@ Scope limits:
 - The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.
 - In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.
 - The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
+- In the degree-gcd 16 normal form, rational exactness on the generic quadratic fibre recovers polynomiality with the prescribed data. The 3-adic obstruction treats all j divisible by three. The finite computation covers j through seven. The relaxed ruled charts need separate arguments.
 
 Tracked obligations (computed states):
 
@@ -645,5 +647,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find an actual common partial-degree-at-most-eleven polynomial source frame for a surviving plane Keller family.](planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md) — GAP-JC2-MAX11-COMMON-SOURCE-FRAME
 - **mathematical / open:** [For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.](planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md) — GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23
 - **mathematical / open:** [Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.](monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md) — GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE
+- **mathematical / open:** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](monodromy-theory/GGV_DIFFERENTIAL.md) — GAP-JAC-PLANE-GGV-REMAINING-INDICES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -62722,6 +62722,25 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The order and family theorems use separate written arguments."
+        },
+        {
+          "id": "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
+          "title": "Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three",
+          "scope": "In characteristic zero the polynomial normal form of Guccione, Guccione and Valqui, Theorem 8.12 with nonzero constant Jacobian coefficient is impossible for every positive j divisible by three and for 1 <= j <= 7. Both boundary equalities are required. No Orevkov assumptions. The minimum degree gcd 16 remains open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "checker": "jacobian/monodromy-theory/verify_ggv_differential.py",
+          "artifact_hash": "sha256:278b99926d1b19d74a2258df9bcd5b896f14f3dab94f9788bd6a2d97c00e2af8",
+          "evidence": [
+            "jacobian/monodromy-theory/verify_ggv_differential.py"
+          ],
+          "proof_type": "Written 3-adic argument and separate weighted ideal computations",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The infinite progression uses no checker. Python 3.12.3, SymPy 1.14.0 and Singular 4.3.2 check the splitting identities and the finite exclusion."
         }
       ],
       "open_questions": [
@@ -62820,6 +62839,12 @@
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
           "node": "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
+        },
+        {
+          "question": "Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "node": "GAP-JAC-PLANE-GGV-REMAINING-INDICES"
         }
       ],
       "scope_notes": [
@@ -62858,7 +62883,8 @@
         "For a noninvertible three-variable sextic Keller map, every nonzero target-linear combination has ordinary degree at least four.",
         "The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.",
         "In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.",
-        "The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity."
+        "The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.",
+        "In the degree-gcd 16 normal form, rational exactness on the generic quadratic fibre recovers polynomiality with the prescribed data. The 3-adic obstruction treats all j divisible by three. The finite computation covers j through seven. The relaxed ruled charts need separate arguments."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -62907,7 +62933,8 @@
         "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23",
         "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM",
         "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE",
-        "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
+        "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE",
+        "GAP-JAC-PLANE-GGV-REMAINING-INDICES"
       ]
     },
     {
@@ -517935,6 +517962,118 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check (4)–(6) without invariant lifts, the simultaneous degree-one Frobenius construction in (8) and the two different lattices in (9). Replay the finite checker separately."
+      },
+      {
+        "id": "SRC-GGV-FIBRE-EXACTNESS",
+        "title": "The involution and the residue in the GGV normal form",
+        "scope": "In characteristic zero (1) gives (4) and (5) with degrees 2d,d. With deg h=2d and the stated data on Q, rational exactness is equivalent to polynomial reconstruction. The derivation retains both equalities at zero and does not invoke the printed Abel initial condition.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "locator": "Splitting the fibre differential and Exactness and variation of the parameter"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GGV-THREE-ADIC-OBSTRUCTION",
+        "title": "Reduction of the Abel identity at three",
+        "scope": "In characteristic zero (5) with degrees 2d,d, d >= 2 congruent to 1 modulo 3, forces nr=0. The radius tracks an entire residue class of exponents.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "locator": "A uniform obstruction at 3, equations (8) through (10)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GGV-WEIGHTED-IDEALS",
+        "title": "Weighted homogeneous coefficient ideals for d from two to eight",
+        "scope": "For d=2 through 8 the characteristic-zero identity (5) with degrees 2d,d implies nr=0. Exact rational ideal membership at d=3 and finite special fibres with a positive-weight transfer at the other six degrees.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "locator": "Finite calculation, including transfer argument and table"
+          },
+          {
+            "path": "jacobian/monodromy-theory/verify_ggv_differential.py",
+            "sha256": "278b99926d1b19d74a2258df9bcd5b896f14f3dab94f9788bd6a2d97c00e2af8",
+            "locator": "residual, controls, test and parameter list"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "JAC-PLANE-GGV-INDICES-DIVISIBLE-BY-THREE",
+        "title": "GGV exclusion for every positive multiple of three",
+        "scope": "In characteristic zero (1) forces k=0 for positive j divisible by three with the stated degrees and endpoints.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "locator": "Restricted exclusion, equations (4) and (5) and the uniform lemma"
+          }
+        ]
+      },
+      {
+        "id": "JAC-PLANE-GGV-THROUGH-SEVEN",
+        "title": "GGV exclusion through index seven",
+        "scope": "In characteristic zero (1) forces k=0 for 1 <= j <= 7 with the stated degrees and endpoints.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "locator": "Restricted exclusion, equations (4) and (5) and the finite lemma"
+          }
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-GGV-REMAINING-INDICES",
+        "title": "Remaining degree-gcd 16 normal forms",
+        "scope": "Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+            "locator": "Open question (remaining indices)"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Control the possible loss of the derivative at d divisible by three and the missing projected highest term in (10) at d congruent to two."
       }
     ],
     "implications": [
@@ -804867,6 +805006,51 @@
           "sha256": "b65b5ef24959171d769beda1dacec784e0954f190289a8e3734b3740c3e453f2",
           "locator": "Proposition (A cyclic six-isogeny example)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-INDICES-DIVISIBLE-BY-THREE",
+        "premises": [
+          "SRC-GGV-FIBRE-EXACTNESS",
+          "SRC-GGV-THREE-ADIC-OBSTRUCTION"
+        ],
+        "conclusion": "JAC-PLANE-GGV-INDICES-DIVISIBLE-BY-THREE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "locator": "(4), (5) and the lemma for indices divisible by three"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-THROUGH-SEVEN",
+        "premises": [
+          "SRC-GGV-FIBRE-EXACTNESS",
+          "SRC-GGV-WEIGHTED-IDEALS"
+        ],
+        "conclusion": "JAC-PLANE-GGV-THROUGH-SEVEN",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "locator": "(4), (5) and the lemma for indices one through seven"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
+        "premises": [
+          "JAC-PLANE-GGV-INDICES-DIVISIBLE-BY-THREE",
+          "JAC-PLANE-GGV-THROUGH-SEVEN"
+        ],
+        "conclusion": "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "locator": "Theorem (restricted exclusion) and conclusion after the finite lemma"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -887219,6 +887403,14 @@
               "nodes": [
                 "JAC-PLANE-ELEVENFOLD-ADMISSION"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+              "locator": "Corollaries 7.12 and 7.13 and Theorem 8.12, identification of (1)",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -917820,6 +918012,14 @@
               "role": "context",
               "nodes": [
                 "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+              "locator": "Comparison with the Abel equation, (3.8), (3.9) and Section 3.1",
+              "role": "context",
+              "nodes": [
+                "SRC-GGV-FIBRE-EXACTNESS"
               ]
             }
           ]
@@ -1293157,6 +1293357,90 @@
           ],
           "explanation": "Point counts, finite stabilizer actions on two lattices and four gluing tests.",
           "statements": []
+        },
+        {
+          "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "sha256": "293f41c0746f15b1e19dd166b77b3cb6482e8fecd2537dfae320c9a0d8c03bed",
+          "role": "proof",
+          "claims": [
+            "SRC-GGV-FIBRE-EXACTNESS",
+            "SRC-GGV-THREE-ADIC-OBSTRUCTION",
+            "SRC-GGV-WEIGHTED-IDEALS",
+            "JAC-PLANE-GGV-INDICES-DIVISIBLE-BY-THREE",
+            "JAC-PLANE-GGV-THROUGH-SEVEN",
+            "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JAC-PLANE-GGV-REMAINING-INDICES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (restricted exclusion).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (restricted exclusion).",
+              "nodes": [
+                "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (no loss in testing rational exactness).",
+              "kind": "proposition",
+              "line": 124,
+              "title": "Proposition (no loss in testing rational exactness).",
+              "nodes": [
+                "SRC-GGV-FIBRE-EXACTNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (indices divisible by three).",
+              "kind": "lemma",
+              "line": 210,
+              "title": "Lemma (indices divisible by three).",
+              "nodes": [
+                "SRC-GGV-THREE-ADIC-OBSTRUCTION",
+                "JAC-PLANE-GGV-INDICES-DIVISIBLE-BY-THREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (indices one through seven).",
+              "kind": "lemma",
+              "line": 299,
+              "title": "Lemma (indices one through seven).",
+              "nodes": [
+                "SRC-GGV-WEIGHTED-IDEALS",
+                "JAC-PLANE-GGV-THROUGH-SEVEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (remaining indices).",
+              "kind": "open question",
+              "line": 371,
+              "title": "Open question (remaining indices).",
+              "nodes": [
+                "GAP-JAC-PLANE-GGV-REMAINING-INDICES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Fibre exactness, reconstruction, reduction at three and finite exclusions for the GGV polynomial normal form."
+        },
+        {
+          "path": "jacobian/monodromy-theory/verify_ggv_differential.py",
+          "sha256": "278b99926d1b19d74a2258df9bcd5b896f14f3dab94f9788bd6a2d97c00e2af8",
+          "role": "evidence",
+          "claims": [
+            "SRC-GGV-WEIGHTED-IDEALS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Checks the split identity and computes the exact weighted ideal certificates at indices one through seven."
         }
       ]
     },
