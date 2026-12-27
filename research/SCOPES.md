@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 256 open; 96 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 257 open; 96 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68657,7 +68657,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. A presentation from the binary graph and marked characters alone is known through degree four.
 
-**Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.
+**Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.
 
 **Authored scope assessment:** For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 
@@ -113723,6 +113723,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.
 
+### ARITH-HECKE-KUMMER-431-RELAXED-LAW
+
+[The full relaxed localization law and the two Selmer dimensions at 431](arithmetic/HECKE_KUMMER_LOCALIZATION.md)
+
+**Exact scope:** For conductors 431 and 228442499 on common twists ordered by absolute fundamental discriminant, fix local twists at a finite T containing 61 and 8689 and at 2, 431 and infinity. With 2m the dimension of the local cohomology on T, the relaxed image L and strict dimension s have joint limiting mass 2^(−m(m−1)/2−ms) p_b(s) at each singular Lagrangian, with b given by (3). This determines both two-Selmer dimensions and the image modulo the intersection of Kummer conditions. The dimension parities differ exactly for one nonsquare unit class at the exceptional pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Relaxed parameter count and inversion use the Smith grid estimates. The rank-one application uses the internal restricted simultaneous test and the accepted low-corank converse.
+
+### ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE
+
+[Independent first pairings and prescribed rational Kummer classes on rank-one common twists](arithmetic/HECKE_KUMMER_LOCALIZATION.md)
+
+**Exact scope:** In the localized law, conditional on a positive-mass L and strict dimension, both first Cassels–Tate forms in compatible random labels are independent uniform alternating forms in the limit. In every odd-odd family each pair of binary targets with zero total pairing is attained by the two rational Kummer generators on a positive-density subset with both first radicals lines and both ranks one. Uses the accepted low-corank converse. No density formula for all twists with given rational marks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Relaxed parameter count and inversion use the Smith grid estimates. The rank-one application uses the internal restricted simultaneous test and the accepted low-corank converse.
+
+### ARITH-HECKE-KUMMER-431-CUBIC-SWITCH
+
+[Switching one exceptional squareclass on the cubic pencil](arithmetic/HECKE_KUMMER_LOCALIZATION.md)
+
+**Exact scope:** In either order p,q of 61,8689, each zero pattern on the nonsquare unit twist at p and each square or ramified pattern at q admit simultaneous approximation on the specified full disks at p and a nonempty open near the two-torsion representatives at q. Can include finitely many ramified primes above 9000 with at least one nonzero binary target per prime on nonempty opens.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Python 3.12.3 checks only the finite cubic inputs and derivatives, with no density or infinitude inference.
+
+### ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION
+
+[All 3600 zero-diagonal binary patterns at 61 and 8689 on infinitely many twists](arithmetic/HECKE_KUMMER_LOCALIZATION.md)
+
+**Exact scope:** For the 431 and 228442499 surface every compatible pair of local squareclasses and binary Kummer classes at 61 and 8689 occurs with arbitrary real approximation on infinitely many distinct common twists of positive rank on both sides. Each pair admits a product of nonempty finite opens with arbitrary precision there. This includes all 3600 zero pairs. The 1152 with opposite parities have density zero for simultaneous positive rank. Full adelic density remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Python 3.12.3 checks only the finite cubic inputs and derivatives, with no density or infinitude inference.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -116983,9 +117039,10 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT** (verification; open): Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER** (verification; open): Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.
 - **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; open): Do the ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three, without the additional finite Galois and Kummer data of the prefix presentation?
-- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.
+- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL** (verification; open): Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.
 - **VERIFY-ARITH-K3-UNIFORM-DEGREE** (verification; open): Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.
+- **VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION** (verification; open): Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.
 
 Tracked obligations from the catalogue:
 
@@ -117169,9 +117226,10 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT — verification; open.** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER — verification; open.** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](arithmetic/UNIFORM_K3_BRAUER.md)
 - **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS — mathematical; open.** [Do the ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three, without the additional finite Galois and Kummer data of the prefix presentation?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
-- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
+- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.](arithmetic/HECKE_KUMMER_LOCALIZATION.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL — verification; open.** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-K3-UNIFORM-DEGREE — verification; open.** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](arithmetic/K3_UNIFORM_POLARIZATIONS.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION — verification; open.** [Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.](arithmetic/HECKE_KUMMER_LOCALIZATION.md)
 
 ## Combinatorics
 

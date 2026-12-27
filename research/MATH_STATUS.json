@@ -165341,6 +165341,106 @@
               "units": "geometric isomorphism classes"
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+          "title": "The full relaxed localization law and the two Selmer dimensions at 431",
+          "state": "proved",
+          "scope": "For conductors 431 and 228442499 on common twists ordered by absolute fundamental discriminant, fix local twists at a finite T containing 61 and 8689 and at 2, 431 and infinity. With 2m the dimension of the local cohomology on T, the relaxed image L and strict dimension s have joint limiting mass 2^(−m(m−1)/2−ms) p_b(s) at each singular Lagrangian, with b given by (3). This determines both two-Selmer dimensions and the image modulo the intersection of Kummer conditions. The dimension parities differ exactly for one nonsquare unit class at the exceptional pair.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Relaxed parameter count and inversion use the Smith grid estimates. The rank-one application uses the internal restricted simultaneous test and the accepted low-corank converse.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Theorem (Relaxed image and strict dimension)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "title": "Independent first pairings and prescribed rational Kummer classes on rank-one common twists",
+          "state": "proved",
+          "scope": "In the localized law, conditional on a positive-mass L and strict dimension, both first Cassels–Tate forms in compatible random labels are independent uniform alternating forms in the limit. In every odd-odd family each pair of binary targets with zero total pairing is attained by the two rational Kummer generators on a positive-density subset with both first radicals lines and both ranks one. Uses the accepted low-corank converse. No density formula for all twists with given rational marks.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Relaxed parameter count and inversion use the Smith grid estimates. The rank-one application uses the internal restricted simultaneous test and the accepted low-corank converse.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Theorem (Marked first pairings and rank one)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+          "title": "Switching one exceptional squareclass on the cubic pencil",
+          "state": "proved",
+          "scope": "In either order p,q of 61,8689, each zero pattern on the nonsquare unit twist at p and each square or ramified pattern at q admit simultaneous approximation on the specified full disks at p and a nonempty open near the two-torsion representatives at q. Can include finitely many ramified primes above 9000 with at least one nonzero binary target per prime on nonempty opens.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_switch_431.py",
+          "artifact_hash": "sha256:cb0aaa27c9019b97e4c2ded93600154a5b430294c7c85c12da80ca6c79919b4d",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_switch_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Python 3.12.3 checks only the finite cubic inputs and derivatives, with no density or infinitude inference.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Proposition (Cubic switch)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION",
+          "title": "All 3600 zero-diagonal binary patterns at 61 and 8689 on infinitely many twists",
+          "state": "proved",
+          "scope": "For the 431 and 228442499 surface every compatible pair of local squareclasses and binary Kummer classes at 61 and 8689 occurs with arbitrary real approximation on infinitely many distinct common twists of positive rank on both sides. Each pair admits a product of nonempty finite opens with arbitrary precision there. This includes all 3600 zero pairs. The 1152 with opposite parities have density zero for simultaneous positive rank. Full adelic density remains open.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_switch_431.py",
+          "artifact_hash": "sha256:cb0aaa27c9019b97e4c2ded93600154a5b430294c7c85c12da80ca6c79919b4d",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_switch_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Python 3.12.3 checks only the finite cubic inputs and derivatives, with no density or infinitude inference.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Theorem (Binary approximation at both exceptional primes)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -166427,8 +166527,8 @@
         {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
-          "question": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.",
-          "source": "arithmetic/HECKE_KUMMER_DIAGONAL.md"
+          "question": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.",
+          "source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -166441,6 +166541,12 @@
           "kind": "verification",
           "question": "Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.",
           "source": "arithmetic/K3_UNIFORM_POLARIZATIONS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION",
+          "kind": "verification",
+          "question": "Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.",
+          "source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md"
         }
       ],
       "scope_notes": [
@@ -166659,7 +166765,7 @@
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. A presentation from the binary graph and marked characters alone is known through degree four.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.",
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points."
       ],
@@ -167018,7 +167124,8 @@
         "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
-        "VERIFY-ARITH-K3-UNIFORM-DEGREE"
+        "VERIFY-ARITH-K3-UNIFORM-DEGREE",
+        "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -515066,7 +515173,7 @@
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "title": "Adelic density for the 431 and 228442499 Kummer surface",
-        "scope": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.",
+        "scope": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -515079,9 +515186,14 @@
             "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
             "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
             "locator": "Comparison and remaining question"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+            "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+            "locator": "Scope of the approximation result"
           }
         ],
-        "next_action": "First treat the zero-evaluation pairs outside the multiplication images, including ramified local twists. For additional finite places preserve the simultaneous choices at both exceptional primes."
+        "next_action": "Determine simultaneous orbits of the known residue disks under common rational operations. Preserve local opens at additional primes as well as both invariants."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -515324,6 +515436,67 @@
           }
         ],
         "next_action": "Check the integral period representative and determinant powers in (1)–(4), then verify the two applications against the exact preprint versions."
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-SWITCH",
+        "title": "Specializations of the 431 cubic at the switching and fixed primes",
+        "scope": "Ten rows at each of 61 and 8689, smooth cubic counts, index and derivative tests, two fixed-prime group orders and all twelve zero labels per nonsquare unit twist.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+            "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+            "locator": "Finite certificate"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_switch_431.py",
+            "sha256": "cb0aaa27c9019b97e4c2ded93600154a5b430294c7c85c12da80ca6c79919b4d",
+            "locator": "LOCAL, ROWS, count, image, check"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+        "title": "Restricted simultaneous grid test at step one",
+        "scope": "On bounded ready classes with a common zero prefix, a pair of late projections of rank at most one in the first position gives the simultaneous translation test (6)–(7) for the two alternating modules at step one. Only the diagonal blocks are tested.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+            "sha256": "1980487399340e17addeffebff14d0acd5bdb5421fd7ee611ab7e6bc336552c4",
+            "locator": "A restricted simultaneous grid test, (6)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION",
+        "title": "Review the 431 localization law and the switch",
+        "scope": "Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+            "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+            "locator": "Scope of the approximation result"
+          }
+        ],
+        "next_action": "Check the restricted test and signs on the intersection and independently reconstruct the cubic formal steps and simultaneous congruences."
       }
     ],
     "implications": [
@@ -801141,6 +801314,75 @@
           "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
           "locator": "Corollary (Goel 8.3, with separate inputs)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-RELAXED-LAW",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+          "locator": "Theorem (Relaxed image and strict dimension)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-MARKED-RANK-ONE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+          "locator": "Theorem (Marked first pairings and rank one)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-CUBIC-SWITCH",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "SRC-HECKE-KUMMER-431-SWITCH",
+          "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+          "locator": "Proposition (Cubic switch)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-BINARY-APPROXIMATION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+          "locator": "Theorem (Binary approximation at both exceptional primes)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -829751,6 +829993,14 @@
               "nodes": [
                 "EXT-FALTINGS-SATZ7",
                 "ARITH-HECKE-KUMMER-431-TWISTS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "Satz 7, p. 365",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
               ]
             }
           ],
@@ -895106,6 +895356,14 @@
               "nodes": [
                 "ARITH-HECKE-LAMBDA-TRANSITION-SHA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "Theorem 1.1 at p=2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -918762,6 +919020,14 @@
                 "ARITH-HECKE-SHA-INTEGRAL-TOWER",
                 "ARITH-HECKE-SHA-BIQUADRATIC-RANGE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "Proposition 2.4, proof of Theorem 3.9, Lemmas 5.2 and 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-RELAXED-LAW"
+              ]
             }
           ],
           "verification": "source_read",
@@ -919024,6 +919290,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "v2, §§3–4, 6–8",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-RELAXED-LAW"
               ]
             }
           ],
@@ -919702,6 +919976,14 @@
               "nodes": [
                 "EXT-HECKE-SHA-HALF-PAIRING",
                 "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
               ]
             }
           ],
@@ -921599,6 +921881,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "v2, §§5–7, especially Propositions 6.6, 6.8, 7.4 and 7.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-RELAXED-LAW"
               ]
             }
           ]
@@ -930705,6 +930995,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "locator": "Theorems 1.1–1.3 and Proposition 2.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
               ]
             }
           ]
@@ -941588,6 +941886,80 @@
               "path": "arithmetic/UNIFORM_K3_BRAUER.md",
               "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
               "locator": "Integral spin factors over a bounded extension through What can be tested adelically"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-KUMMER-LOCALIZATION",
+          "title": "Relaxed localization, marked lines and the split Kummer comparison",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+            "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+            "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+            "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
+          ],
+          "application": "Retain the old quadratic contribution in the moving Fourier expansion, invert with a prescribed basis, and use the pencil to change parity type at one place.",
+          "inspection_scope": "Checked the local quadratic and parity inputs, the parameter slice and moving Fourier tests in Smith, the pairing kernels and local cochains, the low-corank theorem statement and the self-product hypotheses. Faltings is used as in the nonzero diagonal proof.",
+          "novelty_limit": "No priority claim. The simultaneous test is an internal extension of the Smith method.",
+          "remaining_obligation": "Review the joint first pairings and the passage from cubic disks to simultaneous opens. Full density is open.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-KMR",
+              "locator": "Proposition 2.4, proof of Theorem 3.9, Lemmas 5.2 and 5.4",
+              "statement": "Quadratic refinements for twists, Lagrangian global localization and parity of three intersections."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, §§3–4, 6–8",
+              "statement": "Ramification sections, fixed grid classes and the higher test on ready classes."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, §§5–7, especially Propositions 6.6, 6.8, 7.4 and 7.7",
+              "statement": "The moving Fourier expansion and classification of unignorable pairs. Proposition 7.7 itself imposes old Selmer conditions."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-MS",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
+              "statement": "Kernel of the first form and the cochain description allowing subtraction with common four-torsion."
+            },
+            {
+              "paper_id": "REF-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE-2026-10-07",
+              "locator": "Theorem 1.1 at p=2",
+              "statement": "Full two-primary Selmer corank one implies rational rank one."
+            },
+            {
+              "paper_id": "EXT-PAPER-FALTINGS-1983-SATZ7",
+              "locator": "Satz 7, p. 365",
+              "statement": "Finiteness on each fixed genus-seven double cover."
+            },
+            {
+              "paper_id": "REF-HECKE-KUMMER-KNS",
+              "locator": "Theorems 1.1–1.3 and Proposition 2.1",
+              "statement": "Self-product approximation and the twist-dependent sufficient criterion."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Theorem (Relaxed image and strict dimension)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Theorem (Marked first pairings and rank one)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Proposition (Cubic switch)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+              "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+              "locator": "Theorem (Binary approximation at both exceptional primes)."
             }
           ]
         }
@@ -1286455,6 +1286827,93 @@
             "VERIFY-ARITH-K3-UNIFORM-BRAUER"
           ],
           "explanation": "Primary source for the uniform K3 argument. §1, Theorem 1 and §4, steps 1–6.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+          "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+            "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+            "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+            "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+            "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-FALTINGS-SATZ7",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SMITH-GRID-TESTS",
+            "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+            "SRC-HECKE-KUMMER-431-SWITCH"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION"
+          ],
+          "explanation": "Relaxed image and strict kernel, simultaneous first pairings, positive density in odd parity, and a cubic switch for the other binary patterns.",
+          "statements": [
+            {
+              "locator": "Theorem (Binary approximation at both exceptional primes).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Binary approximation at both exceptional primes).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Relaxed image and strict dimension).",
+              "kind": "theorem",
+              "line": 128,
+              "title": "Theorem (Relaxed image and strict dimension).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-RELAXED-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Marked first pairings and rank one).",
+              "kind": "theorem",
+              "line": 350,
+              "title": "Theorem (Marked first pairings and rank one).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Cubic switch).",
+              "kind": "proposition",
+              "line": 498,
+              "title": "Proposition (Cubic switch).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_switch_431.py",
+          "sha256": "cb0aaa27c9019b97e4c2ded93600154a5b430294c7c85c12da80ca6c79919b4d",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-SWITCH",
+            "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+            "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION"
+          ],
+          "explanation": "Exact cubic specializations, counts, derivatives and coverage of the switching labels.",
           "statements": []
         }
       ]
