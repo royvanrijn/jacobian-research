@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22459 claim/source nodes, 18086 implication rules and 152 documented equivalence components. conditional: 206; falsified: 50; open: 782; proved: 21421.
+The graph contains 22464 claim/source nodes, 18091 implication rules and 152 documented equivalence components. conditional: 206; falsified: 50; open: 782; proved: 21426.
 
 The complete endpoint inventory contains 986 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9274,6 +9274,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even. The pointwise Gaussian law with centre 5L/6 and scale √(7L/6) holds after summing over all groups, also on each central λ fibre and the stated translates. At each central V the conditional two-primary group law tends to the even chain law. The proof controls O(log L) lifting layers. Rational rank zero uses the low-corank converse.
 
+**Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
+
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
 
 **Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
@@ -12522,6 +12524,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS](arithmetic/HECKE_CENTRAL_VALUATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SELMER-GROWING-DEPTH](arithmetic/HECKE_CENTRAL_VALUATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-CENTRAL-VALUATION-LOCAL](arithmetic/HECKE_CENTRAL_VALUATIONS.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-LOGARITHMIC-RANGE](arithmetic/HECKE_GROWING_SHA.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SELMER-LOG-SAVING](arithmetic/HECKE_GROWING_SHA.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GROWING-SHA](arithmetic/HECKE_GROWING_SHA.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GROWING-SHA-MAXIMUM](arithmetic/HECKE_GROWING_SHA.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GROWING-SHA-ODD](arithmetic/HECKE_GROWING_SHA.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-CUP-RESIDUES](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-EXACT-IMAGE](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-BRAUER-DEPTH](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
@@ -13512,7 +13519,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7702 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7707 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

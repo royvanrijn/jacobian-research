@@ -68667,6 +68667,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even. The pointwise Gaussian law with centre 5L/6 and scale √(7L/6) holds after summing over all groups, also on each central λ fibre and the stated translates. At each central V the conditional two-primary group law tends to the even chain law. The proof controls O(log L) lifting layers. Rational rank zero uses the low-corank converse.
 
+**Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
+
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
 
 **Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
@@ -113590,6 +113592,76 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof of (15)–(17) using (23) once over an entire fibre past a logarithmic cutoff. The summable envelope holds through every fixed power of L. The additive error is retained for unrestricted H. No independent review.
+
+### ARITH-HECKE-SHA-LOGARITHMIC-RANGE
+
+[Growing two-primary groups through every fixed multiple of log log log X](arithmetic/HECKE_GROWING_SHA.md)
+
+**Exact scope:** For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. For j≤C log L with arbitrary fixed C>0, (1), (3) and (4) hold on the exact degree fibres (2) or with no degree prescribed. For j→∞ the probability of (Z/2^j)² is asymptotic to (2c/3)2^(−j) among all twists and (4c/3)2^(−j) on nonvanishing twists. The maximum exponent on each nonvanishing family exceeds every fixed power of L eventually.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Parity interpolation (11), the prefix estimate and absorption give (12). The finite group event on the odd branch is bounded through the quotient, without a converse. Independent of (10).
+
+### ARITH-HECKE-SELMER-LOG-SAVING
+
+[A power of log X saved in the full Selmer path distribution](arithmetic/HECKE_GROWING_SHA.md)
+
+**Exact scope:** For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. The summed absolute path discrepancy at fixed Tamagawa sum and dyadic count vector, summed also over both labels with the actual parity, plus the total parity bias at fixed count vector is O_E(exp(−γ_E L)) for some γ_E>0 as in (10).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument with linear cutoffs in the prime boxes, inversion on a single parity, two spanning sets of late inertia maps and the binary comparison through floor(ε₂ L) levels. Review the uniform grid estimates, the last two primes and losses before and after differencing.
+
+### ARITH-HECKE-GROWING-SHA
+
+[Relative frequencies of growing two-primary groups, orders and largest elementary divisors](arithmetic/HECKE_GROWING_SHA.md)
+
+**Exact scope:** For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. Uniformly for 1≤j≤δ_E L for some δ_E>0, (3) gives relative group, order and exponent masses among nonvanishing twists, also on count events of probability ≥exp(−δ_E L). Among all twists the equivalent is half as large for j→∞. At finite V=v the normalized local law in (3) has argument x_(v−2j) with the degree unrestricted or fixed in (2). For bounded x_v and j=O(√L) the relative correction is (4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The checker enumerates alternating forms through size six and verifies the rational identities (6)–(8) for both parities through half-length twelve. It supplies no arithmetic or asymptotic verification.
+
+### ARITH-HECKE-GROWING-SHA-MAXIMUM
+
+[Large two-primary groups by twist discriminant](arithmetic/HECKE_GROWING_SHA.md)
+
+**Exact scope:** For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. For some κ_E>0 the maximum two-primary exponent on nonvanishing twists of height at most X is ≫(log X)^κ_E and the maximum order is ≫(log X)^(2κ_E), also on every exact degree fibre (2). At a further prescribed central valuation the maximum exponent exceeds exp(K√L) eventually for every fixed K>0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use (14) for the count by discriminant and the shifted local equivalent for a prescribed central valuation. No upper extreme law or optimized exponent.
+
+### ARITH-HECKE-GROWING-SHA-ODD
+
+[The rank-one contribution to the growing two-primary group law](arithmetic/HECKE_GROWING_SHA.md)
+
+**Exact scope:** For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. For the count events in (14) the rank-one term gives (16) with uniform absolute error O_E(exp(−γ_E L)/P(F)). The largest elementary divisor law is the half-sum of the two parity laws to this accuracy in total variation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Only the rank-one identification uses the low-corank Selmer converse preprint at two. The moving all-twist equivalent in (1) is independent of it.
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 

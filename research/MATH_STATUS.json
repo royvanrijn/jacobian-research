@@ -164943,6 +164943,158 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+          "title": "Growing two-primary groups through every fixed multiple of log log log X",
+          "state": "proved",
+          "scope": "For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. For j≤C log L with arbitrary fixed C>0, (1), (3) and (4) hold on the exact degree fibres (2) or with no degree prescribed. For j→∞ the probability of (Z/2^j)² is asymptotic to (2c/3)2^(−j) among all twists and (4c/3)2^(−j) on nonvanishing twists. The maximum exponent on each nonvanishing family exceeds every fixed power of L eventually.",
+          "canonical_source": "arithmetic/HECKE_GROWING_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Parity interpolation (11), the prefix estimate and absorption give (12). The finite group event on the odd branch is bounded through the quotient, without a converse. Independent of (10).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Proposition (Growing groups on the original boxes)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-SELMER-LOG-SAVING",
+          "title": "A power of log X saved in the full Selmer path distribution",
+          "state": "proved",
+          "scope": "For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. The summed absolute path discrepancy at fixed Tamagawa sum and dyadic count vector, summed also over both labels with the actual parity, plus the total parity bias at fixed count vector is O_E(exp(−γ_E L)) for some γ_E>0 as in (10).",
+          "canonical_source": "arithmetic/HECKE_GROWING_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument with linear cutoffs in the prime boxes, inversion on a single parity, two spanning sets of late inertia maps and the binary comparison through floor(ε₂ L) levels. Review the uniform grid estimates, the last two primes and losses before and after differencing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Theorem (Path comparison with a logarithmic saving)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Summed Selmer path discrepancy and count-vector parity bias",
+              "domain": "Family of (10), both sums over all labels, L=log log X.",
+              "sense": "upper",
+              "expression": "O_E(exp(−γ_E L)) for some γ_E>0"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GROWING-SHA",
+          "title": "Relative frequencies of growing two-primary groups, orders and largest elementary divisors",
+          "state": "proved",
+          "scope": "For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. Uniformly for 1≤j≤δ_E L for some δ_E>0, (3) gives relative group, order and exponent masses among nonvanishing twists, also on count events of probability ≥exp(−δ_E L). Among all twists the equivalent is half as large for j→∞. At finite V=v the normalized local law in (3) has argument x_(v−2j) with the degree unrestricted or fixed in (2). For bounded x_v and j=O(√L) the relative correction is (4).",
+          "canonical_source": "arithmetic/HECKE_GROWING_SHA.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_growing_sha.py",
+          "artifact_hash": "sha256:260f32da6495f03ecbac0ead8720c8fdb96c49ba95d0d89599726b06d3aeec3b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. The checker enumerates alternating forms through size six and verifies the rational identities (6)–(8) for both parities through half-length twelve. It supplies no arithmetic or asymptotic verification.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Theorem (Relative group, order and exponent laws)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Probability of the doubled cyclic group of exponent 2^j",
+              "domain": "All twists of (3), j→∞, j≤δ_E L, also on the indicated count events.",
+              "sense": "exact",
+              "expression": "lim 2^j P(A≅(Z/2^j)² | F) = 2c/3"
+            },
+            {
+              "quantity": "Largest elementary divisor of two-primary Sha at nonvanishing",
+              "domain": "Nonvanishing twists of (3), j→∞, j≤δ_E L, also on the indicated count events.",
+              "sense": "exact",
+              "expression": "lim 2^j P(J=j | N,F) = 7/12 and lim 2^j P(J≥j | N,F) = 7/6"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GROWING-SHA-MAXIMUM",
+          "title": "Large two-primary groups by twist discriminant",
+          "state": "proved",
+          "scope": "For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. For some κ_E>0 the maximum two-primary exponent on nonvanishing twists of height at most X is ≫(log X)^κ_E and the maximum order is ≫(log X)^(2κ_E), also on every exact degree fibre (2). At a further prescribed central valuation the maximum exponent exceeds exp(K√L) eventually for every fixed K>0.",
+          "canonical_source": "arithmetic/HECKE_GROWING_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use (14) for the count by discriminant and the shifted local equivalent for a prescribed central valuation. No upper extreme law or optimized exponent.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Corollary (Large groups by discriminant)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum exponent of two-primary Sha",
+              "domain": "Nonvanishing twists of (5), 0<|D|≤X, optionally on each exact degree fibre (2).",
+              "sense": "lower",
+              "expression": "≫_E (log X)^κ_E for some κ_E>0"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GROWING-SHA-ODD",
+          "title": "The rank-one contribution to the growing two-primary group law",
+          "state": "proved",
+          "scope": "For the finite ordinary criterion family of the central valuation theorem, either discriminant sign or their union, L=log log X. For the count events in (14) the rank-one term gives (16) with uniform absolute error O_E(exp(−γ_E L)/P(F)). The largest elementary divisor law is the half-sum of the two parity laws to this accuracy in total variation.",
+          "canonical_source": "arithmetic/HECKE_GROWING_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Only the rank-one identification uses the low-corank Selmer converse preprint at two. The moving all-twist equivalent in (1) is independent of it.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Corollary (Including the rank-one term)."
+            }
+          ],
+          "bounds": []
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-CUP-RESIDUES",
           "title": "Exceptional residues of the twisted Kummer cup product",
           "state": "proved",
@@ -168663,6 +168815,7 @@
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.",
         "At 431, for λ=2+2k and log(2+k)=o(√L), the rank and two-primary group law is universal exactly when k→∞. The prime counts change separately. At k/√t→c with t=2L/3, the count of contributions of four tends to Poisson(c²).",
         "At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even. The pointwise Gaussian law with centre 5L/6 and scale √(7L/6) holds after summing over all groups, also on each central λ fibre and the stated translates. At each central V the conditional two-primary group law tends to the even chain law. The proof controls O(log L) lifting layers. Rational rank zero uses the low-corank converse.",
+        "For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
@@ -805917,6 +806070,92 @@
         }
       },
       {
+        "id": "RULE-HECKE-SHA-LOGARITHMIC-RANGE",
+        "premises": [
+          "ARITH-HECKE-SELMER-GROWING-DEPTH",
+          "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER",
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+          "ARITH-HECKE-CENTRAL-VALUATION-LOCAL"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_SHA.md",
+          "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+          "locator": "Proposition (Growing groups on the original boxes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-LOG-SAVING",
+        "premises": [
+          "ARITH-HECKE-SELMER-GROWING-DEPTH",
+          "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER",
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+          "EXT-HECKE-SMITH-BILINEAR-SYMBOLS"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-LOG-SAVING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_SHA.md",
+          "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+          "locator": "Theorem (Path comparison with a logarithmic saving)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GROWING-SHA",
+        "premises": [
+          "ARITH-HECKE-SELMER-LOG-SAVING",
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+          "ARITH-HECKE-CENTRAL-VALUATION-LOCAL"
+        ],
+        "conclusion": "ARITH-HECKE-GROWING-SHA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_SHA.md",
+          "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+          "locator": "Theorem (Relative group, order and exponent laws)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GROWING-SHA-MAXIMUM",
+        "premises": [
+          "ARITH-HECKE-GROWING-SHA",
+          "ARITH-HECKE-CENTRAL-VALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-GROWING-SHA-MAXIMUM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_SHA.md",
+          "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+          "locator": "Corollary (Large groups by discriminant)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GROWING-SHA-ODD",
+        "premises": [
+          "ARITH-HECKE-GROWING-SHA",
+          "ARITH-HECKE-SELMER-LOG-SAVING",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-GROWING-SHA-ODD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_SHA.md",
+          "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+          "locator": "Corollary (Including the rank-one term)."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-CUP-RESIDUES",
         "premises": [
           "EXT-HECKE-KUMMER-SZ-RESIDUES"
@@ -902360,6 +902599,15 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "locator": "Theorem 1.1 at p=2, p. 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-GROWING-SHA-ODD"
+              ]
             }
           ],
           "verification": "source_read",
@@ -926381,6 +926629,15 @@
                 "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
                 "ARITH-HECKE-SELMER-GROWING-DEPTH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "locator": "v2, Proposition 3.12, Theorem 5.2, (5.6) and comparison with Theorem 6.2, (6.2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+                "ARITH-HECKE-SELMER-LOG-SAVING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -928825,7 +929082,8 @@
             "https://arxiv.org/pdf/2207.05143v2#page=39",
             "https://arxiv.org/pdf/2207.05143v2",
             "https://arxiv.org/pdf/2207.05143v2#page=26",
-            "https://arxiv.org/pdf/2207.05143v2#page=45"
+            "https://arxiv.org/pdf/2207.05143v2#page=45",
+            "https://arxiv.org/pdf/2207.05143v2#page=10"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -929025,6 +929283,26 @@
               "nodes": [
                 "EXT-HECKE-SMITH-GRID-TESTS",
                 "ARITH-HECKE-SELMER-GROWING-DEPTH"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "locator": "v2, Case 2.13, Theorem 2.14 and §3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+                "ARITH-HECKE-SELMER-LOG-SAVING"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "locator": "v2, Assumption 7.6, Proposition 7.7, Theorem 8.6 and Proposition 8.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SMITH-GRID-TESTS",
+                "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+                "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+                "ARITH-HECKE-SELMER-LOG-SAVING"
               ]
             }
           ]
@@ -938730,6 +939008,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "locator": "Theorems 3.9 and 3.11 at p=2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+                "ARITH-HECKE-GROWING-SHA"
               ]
             }
           ]
@@ -951410,6 +951697,76 @@
               "path": "arithmetic/HECKE_CENTRAL_VALUATIONS.md",
               "sha256": "301709169b8638e429d445904ba2c42422ea78c4d402c106efa9b94925be2ce9",
               "locator": "Theorem (Local valuation after forgetting the group)."
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-GROWING-SHA",
+          "title": "Alternating cokernels and uniform errors for growing groups",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+            "ARITH-HECKE-SELMER-LOG-SAVING",
+            "ARITH-HECKE-GROWING-SHA",
+            "ARITH-HECKE-GROWING-SHA-MAXIMUM",
+            "ARITH-HECKE-GROWING-SHA-ODD"
+          ],
+          "application": "Recover the starting distribution from parity moments and compare the entire path. Two spanning sets of inertia maps suffice for the binary test. Removing one largest pair gives the exponent law. A finite valuation translates the Tamagawa sum by the full group length.",
+          "inspection_scope": "Checked the two alternating matrix laws and their weighting, the fixed local family bound, the grid moment and subset estimates, the interval hypotheses and the field dependence of the bilinear estimate. Checked the low-corank theorem statement only for the separate odd term.",
+          "novelty_limit": "The chain law and the fixed-corank torsion weights are prior results. The relative estimates require additional error bounds. No priority claim.",
+          "remaining_obligation": "Independent review of the binary comparison and the uniform parameter choices is outstanding. No sharp extreme scale is asserted.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Case 2.13, Theorem 2.14 and §3.1",
+              "statement": "The global favoured-family path bound exp(−c√log log log H) can exceed the growing target probability."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Assumption 7.6, Proposition 7.7, Theorem 8.6 and Proposition 8.7",
+              "statement": "The grid moment error has explicit copy dependence. The normal-field zero exclusion and Chebotarev threshold apply at the two new interval scales."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Proposition 3.12, Theorem 5.2, (5.6) and comparison with Theorem 6.2, (6.2)",
+              "statement": "The bilinear bound tracks degree, discriminant and support of an unpacked tuple. The ready-grid test alone restricts the height even on a path of twos."
+            },
+            {
+              "paper_id": "REF-HECKE-BKLPR-ALTERNATING",
+              "locator": "Theorems 3.9 and 3.11 at p=2",
+              "statement": "The limiting torsion law on alternating cokernels at fixed corank b weights the even law by |G|^(−b) before normalization."
+            },
+            {
+              "paper_id": "REF-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE-2026-10-07",
+              "locator": "Theorem 1.1 at p=2, p. 3",
+              "statement": "Full Selmer corank one over Q gives rank one and finiteness of Sha."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Proposition (Growing groups on the original boxes)."
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Theorem (Path comparison with a logarithmic saving)."
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Theorem (Relative group, order and exponent laws)."
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Corollary (Large groups by discriminant)."
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_SHA.md",
+              "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+              "locator": "Corollary (Including the rank-one term)."
             }
           ]
         },
@@ -1296338,6 +1296695,95 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_GROWING_SHA.md",
+          "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
+            "ARITH-HECKE-SELMER-LOG-SAVING",
+            "ARITH-HECKE-GROWING-SHA",
+            "ARITH-HECKE-GROWING-SHA-MAXIMUM",
+            "ARITH-HECKE-GROWING-SHA-ODD"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SELMER-GROWING-DEPTH",
+            "ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER",
+            "ARITH-HECKE-CENTRAL-VALUATIONS",
+            "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+            "ARITH-HECKE-CENTRAL-VALUATION-LOCAL",
+            "EXT-HECKE-SMITH-GRID-TESTS",
+            "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+            "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [],
+          "explanation": "Two path estimates and their consequences for growing groups, order, exponent, degree and valuation conditioning, with the rank-one input separate.",
+          "statements": [
+            {
+              "locator": "Theorem (Relative group, order and exponent laws).",
+              "kind": "theorem",
+              "line": 64,
+              "title": "Theorem (Relative group, order and exponent laws).",
+              "nodes": [
+                "ARITH-HECKE-GROWING-SHA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Large groups by discriminant).",
+              "kind": "corollary",
+              "line": 106,
+              "title": "Corollary (Large groups by discriminant).",
+              "nodes": [
+                "ARITH-HECKE-GROWING-SHA-MAXIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Path comparison with a logarithmic saving).",
+              "kind": "theorem",
+              "line": 208,
+              "title": "Theorem (Path comparison with a logarithmic saving).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-LOG-SAVING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Growing groups on the original boxes).",
+              "kind": "proposition",
+              "line": 268,
+              "title": "Proposition (Growing groups on the original boxes).",
+              "nodes": [
+                "ARITH-HECKE-SHA-LOGARITHMIC-RANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Including the rank-one term).",
+              "kind": "corollary",
+              "line": 664,
+              "title": "Corollary (Including the rank-one term).",
+              "nodes": [
+                "ARITH-HECKE-GROWING-SHA-ODD"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_growing_sha.py",
+          "sha256": "260f32da6495f03ecbac0ead8720c8fdb96c49ba95d0d89599726b06d3aeec3b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-GROWING-SHA"
+          ],
+          "gaps": [],
+          "explanation": "Finite checks of the model by binary elimination, bordering and exact partition weights. No twist sampling.",
+          "statements": []
         },
         {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
