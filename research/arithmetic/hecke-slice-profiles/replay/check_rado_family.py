@@ -1,7 +1,9 @@
 """Finite ordinary tests for HECKE_RADO_FAMILY.md, Python 3.12.3, PARI/GP 2.15.4.
 
+Use --algebraic-only for the classical Selmer invariants without modular symbols.
 No curve database, analytic approximation or value of a period is used.
 """
+import argparse
 import subprocess
 
 
@@ -9,12 +11,8 @@ SCRIPT = r"""
 require(b,s)=if(!b,error(s));
 P=x^4-4*x^2+2;
 
-ordinarytest(v,N,prime,Y0,bits,cyc,s,h)={
-  my(E=ellinit(v),M,Z,B,paths,vals,w,C,L,pi4,u,pr,f,other,U,W,J,H,d,F);
-  require(E.disc==-N && N%2 && issquarefree(N) && ellglobalred(E)[1]==N,
-          "negative squarefree minimal discriminant and conductor");
-  require(ellap(E,2)%2 && polisirreducible(elldivpol(E,2)),"ordinary and S3");
-
+symboltest(E,N,prime,Y0,bits,d)={
+  my(M,Z,B,paths,vals,w);
   M=msinit(N,2);
   Z=matker(mshecke(M,2)-ellap(E,2));
   if(prime,
@@ -31,7 +29,15 @@ ordinarytest(v,N,prime,Y0,bits,cyc,s,h)={
   w=vector(4,j,my(a=lift(Mod(5,16)^(j-1)));
       (mseval(M,B,[oo,a/16])-mseval(M,B,[oo,a/8]))%2);
   require(w==bits,"measure mod (2,t^4)");
-  d=valuation(sum(j=1,4,Mod(w[j],2)*(1+x)^(j-1)),x);
+  require(valuation(sum(j=1,4,Mod(w[j],2)*(1+x)^(j-1)),x)==d,
+          "finite degree comparison")
+};
+
+ordinarytest(v,N,prime,Y0,bits,cyc,s,h)={
+  my(E=ellinit(v),C,L,pi4,u,pr,f,other,U,W,J,H,d,F);
+  require(E.disc==-N && N%2 && issquarefree(N) && ellglobalred(E)[1]==N,
+          "negative squarefree minimal discriminant and conductor");
+  require(ellap(E,2)%2 && polisirreducible(elldivpol(E,2)),"ordinary and S3");
 
   \\ Scale the division abscissa by four to use a monic polynomial.
   F=16*subst(elldivpol(E,2),x,x/4);
@@ -58,8 +64,12 @@ ordinarytest(v,N,prime,Y0,bits,cyc,s,h)={
   J=matrix(6,6,i,j,nfhilbert(L,W[i],W[j],f[1])<0);
   H=matrix(6,#U,i,j,prod(k=1,#other,nfhilbert(L,W[i],U[j],other[k]))<0);
   require(matrank(Mod(J,2))==6 && matrank(Mod(H,2))==h,"Hilbert ranks");
-  require(d<4 && d==1+(#U-5)-h,"finite degree comparison");
-  print(N," | ",Y0," | ",w," | ",cyc," | ",s," | ",h," | ",d)
+  d=1+(#U-5)-h;
+  require(1<=d && d<4,"quartic algebraic bound");
+  if(algebraicOnly,
+    print(N," | ",cyc," | ",s," | ",h," | ",d),
+    symboltest(E,N,prime,Y0,bits,d);
+    print(N," | ",Y0," | ",bits," | ",cyc," | ",s," | ",h," | ",d))
 };
 
 ordinarytest([1,1,0,0,-1],307,0,2,[1,1,1,1],[],2,3);
@@ -68,17 +78,24 @@ ordinarytest([1,0,0,0,1],433,0,0,[0,1,0,1],[2],2,4);
 ordinarytest([1,-1,0,2,-1],503,3,2,[1,0,1,0],[4],3,5);
 ordinarytest([1,0,1,1,-1],537,5,2,[1,0,1,0],[4],2,4);
 ordinarytest([1,1,0,-2,-3],741,5,2,[1,1,1,1],[4],2,3);
-print("six finite comparisons passed")
+if(algebraicOnly,print("six algebraic tests passed"),print("six finite comparisons passed"))
 """
 
 
-def replay(script):
-    run = subprocess.run(["gp", "-fq", "-s", "256M"], input=script, text=True,
+def replay(script, *, algebraic_only=False):
+    mode = f"algebraicOnly={int(algebraic_only)};\n"
+    run = subprocess.run(["gp", "-fq", "-s", "256M"], input=mode + script, text=True,
                          check=True, capture_output=True)
-    if run.stderr or not run.stdout.endswith("six finite comparisons passed\n"):
+    expected = "six algebraic tests passed" if algebraic_only else "six finite comparisons passed"
+    lines = run.stdout.splitlines()
+    if run.stderr or len(lines) != 7 or lines[-1] != expected:
         raise ArithmeticError(run.stderr or "incomplete GP output")
     return run.stdout
 
 
 if __name__ == "__main__":
-    print(replay(SCRIPT), end="")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--algebraic-only", action="store_true",
+                        help="skip modular symbols and report N, class group, s, h, d")
+    args = parser.parse_args()
+    print(replay(SCRIPT, algebraic_only=args.algebraic_only), end="")

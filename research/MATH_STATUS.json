@@ -162280,7 +162280,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_431_ORDINARY.md",
-              "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+              "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
               "locator": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),"
             }
           ],
@@ -162597,7 +162597,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Theorem (A finite criterion, including additive reduction)."
             },
             {
@@ -162626,7 +162626,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Corollary (Odd semistable conductor)."
             }
           ]
@@ -162650,8 +162650,87 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Theorem (A family of base curves)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-TWO",
+          "title": "One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group",
+          "state": "proved",
+          "scope": "For E/Q of odd squarefree conductor N, ordinary at two with S3 image and negative minimal discriminant of odd valuation at every bad prime, d_n=1+dim B_n<2^n iff the base classical cyclotomic dual is Λ-torsion with μ=0 and λ<2^n. Then for each odd fundamental D coprime to N including 1, the dual X_D is free over Z_2 of rank λ=d_n+2 sum g_q over q dividing D of even trace, μ=0 and char(X_D)=char(M_D) integrally.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using exact specialization and finite comparison errors, including at (2). The bound on classical two-Selmer dimensions rules out finite torsion. Neither a modular symbol nor Kato divisibility enters the argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "locator": "Theorem (One layer for the classical Iwasawa invariants)."
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
+              "locator": "Fibre (9), control (10)–(11) and transition maps, finite limits and height-one lengths in (12)–(14)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+          "title": "A residual criterion for μ-vanishing for each sign of odd quadratic twist",
+          "state": "proved",
+          "scope": "For any E/Q ordinary with good reduction at two and irreducible E[2], fix a sign and add the real two-Kummer conditions for that sign to B_n. Existence of n≥1 with 1+dim B_n^sign<2^n is equivalent to classical cyclotomic Λ-cotorsion with μ=0 on some, equivalently every, odd fundamental twist of that sign, allowing 1 and common bad primes. For negative discriminant one test covers both signs.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Inflation–restriction and a bound on the difference of finite local conditions suffice. No integral comparison, analytic hypothesis or λ formula for the wider range is used.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "locator": "Theorem (Residual criterion for each sign)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-TWO-SIX",
+          "title": "Six irreducible twist families with classical μ equal to zero",
+          "state": "proved",
+          "scope": "The displayed models at 307,431,433,503,537,741 have base λ equal to 3,2,2,2,2,3 respectively. All their odd fundamental twists have μ=0, including 1 and either sign. The λ increment formula applies to twists coprime to the level. The 433 model has a nontorsion rational point.",
+          "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
+          "artifact_hash": "sha256:252a4a696f99591b740e049675aecbbf2d7d116c85f697e5644be5a955c4a95e",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_rado_family.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 and Python 3.12.3 algebraic-only replay. A forced d=4 and wrong Hilbert rank were rejected, and disabling the symbol routine left every algebraic row unchanged. The six cases give no frequency estimate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "locator": "Corollary (Six classical Selmer families)."
             }
           ]
         },
@@ -162674,12 +162753,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Theorem (Finite ordinary criterion)."
             },
             {
               "path": "arithmetic/HECKE_431_ORDINARY.md",
-              "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+              "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
               "locator": "Measure identities (7)–(8), fibre (9), control and specialization (10)–(15), rational divisibility conventions"
             }
           ]
@@ -162691,7 +162770,7 @@
           "scope": "The six indicated models at 307,431,433,503,537,741 satisfy the ordinary comparison on all odd twists away from the level. All except 433 give the full Rado graph with pair threshold v2(L/Ω)=2 and the matching rule. The 433 model has central value zero and fails the graph test.",
           "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
-          "artifact_hash": "sha256:4530cb75ba1e6e8f95c3f662a822905825728e4aa85471df2a0766a086225994",
+          "artifact_hash": "sha256:252a4a696f99591b740e049675aecbbf2d7d116c85f697e5644be5a955c4a95e",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_rado_family.py"
           ],
@@ -162700,12 +162779,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal exact replay with PARI/GP 2.15.4 and Python 3.12.3 including rejected wrong first bit and wrong Hilbert rank at 307. The extension to all twists is by the written criterion.",
+          "verification_note": "Full and algebraic-only internal replay with PARI/GP 2.15.4 and Python 3.12.3. Rejected a wrong first bit and a wrong Hilbert rank at 307. The extension to all coprime odd twists uses the written criterion.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Proposition (Quartic layer certificates)."
             }
           ]
@@ -162729,7 +162808,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Corollary (A central-value family)."
             },
             {
@@ -162758,7 +162837,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Corollary (Prescribed weights)."
             }
           ]
@@ -162782,7 +162861,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
               "locator": "Corollary (Conditional transfer by height)."
             }
           ]
@@ -163928,6 +164007,12 @@
           "kind": "verification",
           "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.",
           "source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
+          "kind": "mathematical",
+          "question": "Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?",
+          "source": "arithmetic/HECKE_RADO_FAMILY.md"
         }
       ],
       "scope_notes": [
@@ -164133,7 +164218,7 @@
         "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.",
         "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.",
         "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.",
-        "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. A one-layer test proves the central comparison for six models and the graph for five. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional."
+        "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -164475,7 +164560,8 @@
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
-        "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
+        "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+        "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -510831,7 +510917,7 @@
           },
           {
             "path": "arithmetic/HECKE_431_ORDINARY.md",
-            "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+            "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
             "locator": "Kato’s divisibility and equality"
           }
         ],
@@ -510903,7 +510989,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_431_ORDINARY.md",
-            "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+            "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
             "locator": "Kato’s divisibility and equality, lattice, character and period conventions"
           }
         ],
@@ -510912,7 +510998,7 @@
       {
         "id": "EXT-HECKE-431-TOWER-DUALITY",
         "title": "Continuous cohomology and duality with the real terms at two",
-        "scope": "Nekovář §§4.2.2–3, 5.7.1.6–7 and Milne I.2–5. Finiteness and passage to compact coefficients, local and global duality, real places in high degrees and Euler characteristics for finite two-primary modules unramified outside the indicated finite set including two and infinity.",
+        "scope": "Nekovář §§4.2.2–3, 5.7.1.6–7, 8.1.5 and 9.2.2 and Milne I.2–5. Finiteness and passage to compact coefficients, local and global duality, real places in high degrees and Euler characteristics for finite two-primary modules unramified outside the indicated finite set including two and infinity. Trace corresponds to corestriction under Shapiro, and local Brauer invariants commute with corestriction.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -510921,13 +511007,13 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_431_ORDINARY.md",
-            "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+            "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
             "locator": "A group with exact specialization and Comparison with the ordinary Selmer group"
           },
           {
             "path": "arithmetic/sources/milne-arithmetic-duality-2006.pdf",
             "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
-            "locator": "I.2.8, 2.13, 3.2, 4.10 and 5.1"
+            "locator": "I.2.3, 2.8, 2.13, 3.2–4, 4.10, 4.15 and 5.1"
           }
         ],
         "evidence_type": "external_theorem"
@@ -511123,7 +511209,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
             "locator": "Positive lower density by height, K = Q(√−3,√5)"
           }
         ],
@@ -511141,7 +511227,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
             "locator": "Positive lower density by height, C_F and the squarefree tail"
           }
         ],
@@ -511166,6 +511252,52 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-HECKE-ORDINARY-REDUCTION",
+        "title": "Ordinary reduction and the unramified rank-one quotient",
+        "scope": "At two for good ordinary E, reduction of two-primary torsion has divisible kernel and unramified quotient each of corank one. At multiplicative odd primes, the Tate model after unramified splitting represents division points by roots of unity and roots of its period.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_431_ORDINARY.md",
+            "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
+            "locator": "A group with exact specialization, ordinary filtration via Greenberg §2"
+          },
+          {
+            "path": "arithmetic/sources/tate-nonarchimedean-uniformization.pdf",
+            "sha256": "29e37b003c56ccc5ea7615a68d55950ea7114eb9d59e1178e2d53730de24ffa2",
+            "locator": "Theorem 1 and the Tate period at a multiplicative prime"
+          },
+          {
+            "path": "arithmetic/HECKE_RADO_FAMILY.md",
+            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "locator": "The finite test and the tower, division points over the maximal unramified extension"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CERT-HECKE-GREENBERG-TWO-QUARTIC",
+        "title": "Quartic norm kernels and dyadic projections at six conductors",
+        "scope": "In conductor order 307,431,433,503,537,741, the models have discriminant −N, negative squarefree, irreducible two-division cubic and odd trace at two. Certified class groups generated at two and local Hilbert ranks give d_2=3,2,2,2,2,3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
+            "sha256": "252a4a696f99591b740e049675aecbbf2d7d116c85f697e5644be5a955c4a95e",
+            "locator": "--algebraic-only, six ordinarytest calls, certified two-units and local Hilbert ranks"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "CERT-HECKE-RADO-FAMILY-LAYERS",
         "title": "Primitive symbols and projected two-units at six conductors",
         "scope": "At N=307,431,433,503,537,741 in this order the primitive values have absolute sizes 2,2,0,2,2,2. Modulo two the four differences have orders 3,2,2,2,2,3. Certified dyadic class generation and Hilbert ranks give the six inputs in the quartic table.",
@@ -511177,11 +511309,32 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
-            "sha256": "4530cb75ba1e6e8f95c3f662a822905825728e4aa85471df2a0766a086225994",
-            "locator": "SCRIPT, six calls of ordinarytest with exact models and expected data"
+            "sha256": "252a4a696f99591b740e049675aecbbf2d7d116c85f697e5644be5a955c4a95e",
+            "locator": "SCRIPT, ordinarytest and symboltest on six models in the full replay"
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
+        "title": "Frequency by height of a fixed layer passing the algebraic test",
+        "scope": "Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_FAMILY.md",
+            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "locator": "Open question (Frequency of the algebraic test)."
+          }
+        ],
+        "next_action": "Control the joint distribution of the norm kernel and dyadic projection at the quartic cyclotomic layer. The base strict Selmer average alone does not bound this group."
       },
       {
         "id": "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
@@ -511198,7 +511351,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
             "locator": "Open question (Unconditional central values by height)."
           }
         ],
@@ -794951,14 +795104,15 @@
           "ARITH-HECKE-RADO-EXAMPLES",
           "EXT-HECKE-RADO-TATE-CUBIC",
           "EXT-HECKE-SEMISTABLE-MODULAR",
-          "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+          "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+          "EXT-HECKE-ORDINARY-REDUCTION"
         ],
         "conclusion": "ARITH-HECKE-431-ORDINARY-TWO-PART",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_431_ORDINARY.md",
-          "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+          "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
           "locator": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),"
         }
       },
@@ -795244,7 +795398,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Theorem (A finite criterion, including additive reduction)."
         }
       },
@@ -795260,7 +795414,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Corollary (Odd semistable conductor)."
         }
       },
@@ -795278,8 +795432,54 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Theorem (A family of base curves)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-TWO",
+        "premises": [
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-ORDINARY-REDUCTION"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "locator": "Theorem (One layer for the classical Iwasawa invariants)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-TWO-DESCENT",
+        "premises": [
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-ORDINARY-REDUCTION"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "locator": "Theorem (Residual criterion for each sign)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-TWO-SIX",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO",
+          "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+          "CERT-HECKE-GREENBERG-TWO-QUARTIC"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-TWO-SIX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_FAMILY.md",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "locator": "Corollary (Six classical Selmer families)."
         }
       },
       {
@@ -795290,14 +795490,15 @@
           "EXT-HECKE-431-KATO-ORDINARY",
           "EXT-HECKE-431-TOWER-DUALITY",
           "EXT-HECKE-RADO-TATE-CUBIC",
-          "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
+          "ARITH-HECKE-RADO-FAMILY-SEMISTABLE",
+          "ARITH-HECKE-GREENBERG-TWO"
         ],
         "conclusion": "ARITH-HECKE-RADO-FAMILY-ORDINARY",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Theorem (Finite ordinary criterion)."
         }
       },
@@ -795313,7 +795514,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Proposition (Quartic layer certificates)."
         }
       },
@@ -795330,7 +795531,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Corollary (A central-value family)."
         }
       },
@@ -795346,7 +795547,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Corollary (Prescribed weights)."
         }
       },
@@ -795365,7 +795566,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "locator": "Corollary (Conditional transfer by height)."
         }
       },
@@ -829394,16 +829595,24 @@
             },
             {
               "path": "arithmetic/HECKE_431_ORDINARY.md",
-              "locator": "I.2.8, 2.13, 3.2, 4.10 and 5.1, Euler characteristics and local and global duality",
+              "locator": "I.2.3, 2.8, 2.13, 3.2–4, 4.10, 4.15 and 5.1, finite duality, real places and Euler characteristics",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-431-TOWER-DUALITY",
                 "ARITH-HECKE-431-ORDINARY-TWO-PART"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Residual descent, I.2.3, 2.8 and 3.3 on local dimensions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO-DESCENT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Primary spectral sequence, local duality, cofinite structure and Cassels-Tate pairing statements read directly with separate internal application audits; exact locators and rendered pages retained in metadata. For the Hecke argument also checked I Theorem 4.10(a,b), printed 56–57 and III Appendix B Lemma B.1, printed 313. For the prime-level tangent calculation the retained text was checked at I, Theorem 4.10(b), pp. 56–57 and the local duality pairing. For P3.3 read I.2.8 and I.5.1 on Euler characteristics, I.4.10(a–c) including the higher real terms, and II.2.9 on affine opens at invertible primes. P10.2 uses I.2.8, I.4.10 and I.5.1 give the one-frame Euler count and duality. In P13 checked I, Theorem 4.10(b) on the annihilator of the image, including a real place and several tame primes. Checked I Theorem 4.10(b) for the finite module with two inverted, including the real component.",
+          "verification_basis": "Primary spectral sequence, local duality, cofinite structure and Cassels-Tate pairing statements read directly with separate internal application audits; exact locators and rendered pages retained in metadata. For the Hecke argument also checked I Theorem 4.10(a,b), printed 56–57 and III Appendix B Lemma B.1, printed 313. For the prime-level tangent calculation the retained text was checked at I, Theorem 4.10(b), pp. 56–57 and the local duality pairing. For P3.3 read I.2.8 and I.5.1 on Euler characteristics, I.4.10(a–c) including the higher real terms, and II.2.9 on affine opens at invertible primes. P10.2 uses I.2.8, I.4.10 and I.5.1 give the one-frame Euler count and duality. In P13 checked I, Theorem 4.10(b) on the annihilator of the image, including a real place and several tame primes. Checked I Theorem 4.10(b) for the finite module with two inverted, including the real component. For the integral tower comparison checked I.2.3, 2.8, 2.13, 3.2–4, 4.10, 4.15 and 5.1, finite duality, real places and Euler characteristics.",
           "retained_review_scope": "Only the stated cohomology, duality, cofinite-Sha and reduced Cassels-Tate interfaces. Imported deeper proofs are not independently replayed or externally reviewed."
         },
         {
@@ -882407,6 +882616,14 @@
               "locator": "bibitem II-TateManin",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "The finite test and the tower, Galois action on roots of the Tate period",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ORDINARY-REDUCTION"
+              ]
             }
           ]
         },
@@ -913056,7 +913273,7 @@
             },
             {
               "path": "arithmetic/HECKE_431_ORDINARY.md",
-              "locator": "§§4.2.2–4.2.3 and 5.7.1.6–7, compact coefficients and finite Poitou–Tate duality including the real place",
+              "locator": "§§4.2.2–3, 5.7.1.6–7, Lemma 8.1.5 and §9.2.2, compact coefficients, duality at two and corestriction",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-431-TOWER-DUALITY",
@@ -913065,7 +913282,7 @@
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked 12.1.4(ii), 12.2.1–3, the odd-degree base option (1) with F=Q, p=2, trivial character and extensions, and the local duality statement 12.5.6.2. The parity theorem uses the rational finite Selmer space. For P11.1 also checked the general twisting character of 12.2.2. At base degree one Theorem 12.2.3(1) requires ordinarity of the initial form, so the quadratic character may ramify at two.",
+          "verification_basis": "Checked 12.1.4(ii), 12.2.1–3, the odd-degree base option (1) with F=Q, p=2, trivial character and extensions, and the local duality statement 12.5.6.2. The parity theorem uses the rational finite Selmer space. For P11.1 also checked the general twisting character of 12.2.2. At base degree one Theorem 12.2.3(1) requires ordinarity of the initial form, so the quadratic character may ramify at two. For the integral tower comparison checked §§4.2.2–3, 5.7.1.6–7, Lemma 8.1.5 and §9.2.2, compact coefficients, duality at two and corestriction.",
           "local_sources": []
         },
         {
@@ -923433,6 +923650,88 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-HECKE-GREENBERG-IWASAWA",
+          "title": "Iwasawa theory for elliptic curves",
+          "citation": "Ralph Greenberg, arXiv:math/9809206v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/9809206#page=8",
+            "https://arxiv.org/pdf/math/9809206#page=14"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Conjecture 1.11, irreducible prediction",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO",
+                "ARITH-HECKE-GREENBERG-TWO-DESCENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "locator": "§2 between Propositions 2.1 and 2.2, reduction on ordinary torsion",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ORDINARY-REDUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Conjecture 1.11, Proposition 2.1, the reduction sequence before Proposition 2.2 and its use on local Kummer cocycles."
+        },
+        {
+          "id": "REF-HECKE-LIN-YIN-TWO",
+          "title": "On Conjectures of μ-Invariant for Selmer Groups at p=2",
+          "citation": "Zichao Lin and Mulun Yin, arXiv:2609.31527, September 28, 2026.",
+          "urls": [
+            "https://arxiv.org/pdf/2609.31527"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "§1.4 and Theorem 5.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO",
+                "ARITH-HECKE-GREENBERG-TWO-DESCENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the reducible hypothesis, isogeny conclusion and discussion of irreducible residual image. Context only."
+        },
+        {
+          "id": "REF-HECKE-MATSUNO-TWO",
+          "title": "On the 2-adic Iwasawa invariants of ordinary elliptic curves",
+          "citation": "Kazuo Matsuno, Int. J. Number Theory 4 (2008), 403–422.",
+          "urls": [
+            "https://doi.org/10.1142/S1793042108001468",
+            "https://www.researchgate.net/publication/267120762_ON_THE_2-ADIC_IWASAWA_INVARIANTS_OF_ORDINARY_ELLIPTIC_CURVES"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "locator": "Semistable statement of Theorem 5.1 on p. 403",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO",
+                "ARITH-HECKE-GREENBERG-TWO-DESCENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the opening-page statement for positive squarefree twists conditional on base μ=0. No claim about the full theorem beyond that statement or priority for negative twists."
         }
       ],
       "internal_citations": [
@@ -933240,7 +933539,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_431_ORDINARY.md",
-              "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+              "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
               "locator": "The algebraic degree and Kato’s divisibility and equality"
             }
           ]
@@ -933350,6 +933649,49 @@
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
               "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "Directed relation, linear sums, bilinear sums and prime isolation"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-GREENBERG-TWO",
+          "title": "Initial vanishing and propagation for the classical Selmer group at two",
+          "nodes": [
+            "ARITH-HECKE-GREENBERG-TWO",
+            "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+            "ARITH-HECKE-GREENBERG-TWO-SIX"
+          ],
+          "relation": "comparison_only",
+          "application": "The finite layer supplies initial vanishing, and the proof treats both signs directly for negative discriminant.",
+          "inspection_scope": "Checked the conjecture, the reducible theorem and the positive semistable twist statement on the opening page of Matsuno.",
+          "novelty_limit": "Positive twist propagation from base vanishing and the corresponding λ increments are already present on the common range. No priority claim.",
+          "remaining_obligation": "Wider antecedents for finite detection and the signed scope remain to be compared. Frequency by height and external review are separate.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-GREENBERG-IWASAWA",
+              "locator": "Conjecture 1.11",
+              "statement": "In the irreducible case the predicted μ is zero for the curve itself."
+            },
+            {
+              "paper_id": "REF-HECKE-LIN-YIN-TWO",
+              "locator": "§1.4 and Theorem 5.2",
+              "statement": "The isogeny theorem assumes reducible two-torsion."
+            },
+            {
+              "paper_id": "REF-HECKE-MATSUNO-TWO",
+              "locator": "Theorem 5.1 as stated for semistable curves on p. 403",
+              "statement": "Initial vanishing gives vanishing on positive squarefree twists and an explicit λ formula."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "locator": "One layer for the classical Iwasawa invariants and residual descent"
+            },
+            {
+              "path": "arithmetic/HECKE_431_ORDINARY.md",
+              "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
+              "locator": "Comparison with the ordinary Selmer group, (12)–(14)"
             }
           ]
         }
@@ -1140176,7 +1140518,9 @@
           "path": "arithmetic/sources/tate-nonarchimedean-uniformization.pdf",
           "sha256": "29e37b003c56ccc5ea7615a68d55950ea7114eb9d59e1178e2d53730de24ffa2",
           "claims": [],
-          "dependencies": [],
+          "dependencies": [
+            "EXT-HECKE-ORDINARY-REDUCTION"
+          ],
           "gaps": [],
           "statements": [],
           "role": "reference",
@@ -1275871,10 +1276215,11 @@
         },
         {
           "path": "arithmetic/HECKE_431_ORDINARY.md",
-          "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
+          "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
           "role": "evidence",
           "claims": [
-            "ARITH-HECKE-431-ORDINARY-TWO-PART"
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "ARITH-HECKE-GREENBERG-TWO"
           ],
           "dependencies": [
             "EXT-HECKE-431-KATO-ORDINARY",
@@ -1275883,10 +1276228,11 @@
             "ARITH-HECKE-RADO-EXAMPLES",
             "EXT-HECKE-RADO-TATE-CUBIC",
             "EXT-HECKE-SEMISTABLE-MODULAR",
-            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+            "EXT-HECKE-ORDINARY-REDUCTION"
           ],
           "gaps": [],
-          "explanation": "Ordinary degree comparison, integral specialization and the normalized valuation for every odd twist prime to 431.",
+          "explanation": "Ordinary comparison at 431, integral characteristic ideals by finite comparison errors, and separate specialization at t=0.",
           "statements": [
             {
               "locator": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),",
@@ -1276111,7 +1276457,7 @@
         },
         {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "998865b12960d805fd0257241ef18bc4ad0b940dc9be15a7dc40c50c5e13b421",
+          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-RADO-FAMILY-TYPES",
@@ -1276121,7 +1276467,10 @@
             "ARITH-HECKE-RADO-FAMILY-LAYERS",
             "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY",
             "ARITH-HECKE-RADO-FAMILY-WEIGHTS",
-            "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD",
+            "ARITH-HECKE-GREENBERG-TWO",
+            "ARITH-HECKE-GREENBERG-TWO-DESCENT",
+            "ARITH-HECKE-GREENBERG-TWO-SIX"
           ],
           "dependencies": [
             "EXT-HECKE-RADO-UNCHANGED-PLACES",
@@ -1276141,17 +1276490,20 @@
             "ARITH-HECKE-JOINT-PAIRINGS",
             "ARITH-HECKE-SECOND-PAIRINGS",
             "EXT-HECKE-SHA-KATO",
-            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+            "EXT-HECKE-ORDINARY-REDUCTION",
+            "CERT-HECKE-GREENBERG-TWO-QUARTIC"
           ],
           "gaps": [
-            "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
+            "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
+            "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
           ],
-          "explanation": "Finite Selmer obstruction, auxiliary switches by height, ordinary comparison, six base calculations and density in fixed twist families.",
+          "explanation": "Selmer graph, height and twist counts, classical two-adic Iwasawa criteria, six quartic certificates and a separate analytic comparison.",
           "statements": [
             {
               "locator": "Theorem (A finite criterion, including additive reduction).",
               "kind": "theorem",
-              "line": 54,
+              "line": 58,
               "title": "Theorem (A finite criterion, including additive reduction).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-TYPES"
@@ -1276161,7 +1276513,7 @@
             {
               "locator": "Corollary (Odd semistable conductor).",
               "kind": "corollary",
-              "line": 132,
+              "line": 136,
               "title": "Corollary (Odd semistable conductor).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
@@ -1276171,7 +1276523,7 @@
             {
               "locator": "Theorem (A family of base curves).",
               "kind": "theorem",
-              "line": 176,
+              "line": 180,
               "title": "Theorem (A family of base curves).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT"
@@ -1276179,9 +1276531,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (One layer for the classical Iwasawa invariants).",
+              "kind": "theorem",
+              "line": 322,
+              "title": "Theorem (One layer for the classical Iwasawa invariants).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Residual criterion for each sign).",
+              "kind": "theorem",
+              "line": 472,
+              "title": "Theorem (Residual criterion for each sign).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Finite ordinary criterion).",
               "kind": "theorem",
-              "line": 292,
+              "line": 556,
               "title": "Theorem (Finite ordinary criterion).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-ORDINARY"
@@ -1276191,7 +1276563,7 @@
             {
               "locator": "Proposition (Quartic layer certificates).",
               "kind": "proposition",
-              "line": 473,
+              "line": 689,
               "title": "Proposition (Quartic layer certificates).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-LAYERS"
@@ -1276199,9 +1276571,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Corollary (Six classical Selmer families).",
+              "kind": "corollary",
+              "line": 704,
+              "title": "Corollary (Six classical Selmer families).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-TWO-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Frequency of the algebraic test).",
+              "kind": "open question",
+              "line": 784,
+              "title": "Open question (Frequency of the algebraic test).",
+              "nodes": [
+                "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Corollary (A central-value family).",
               "kind": "corollary",
-              "line": 549,
+              "line": 795,
               "title": "Corollary (A central-value family).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY"
@@ -1276211,7 +1276603,7 @@
             {
               "locator": "Corollary (Prescribed weights).",
               "kind": "corollary",
-              "line": 606,
+              "line": 852,
               "title": "Corollary (Prescribed weights).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-WEIGHTS"
@@ -1276221,7 +1276613,7 @@
             {
               "locator": "Corollary (Conditional transfer by height).",
               "kind": "corollary",
-              "line": 660,
+              "line": 906,
               "title": "Corollary (Conditional transfer by height).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
@@ -1276231,7 +1276623,7 @@
             {
               "locator": "Open question (Unconditional central values by height).",
               "kind": "open question",
-              "line": 675,
+              "line": 921,
               "title": "Open question (Unconditional central values by height).",
               "nodes": [
                 "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
@@ -1276242,14 +1276634,15 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_rado_family.py",
-          "sha256": "4530cb75ba1e6e8f95c3f662a822905825728e4aa85471df2a0766a086225994",
+          "sha256": "252a4a696f99591b740e049675aecbbf2d7d116c85f697e5644be5a955c4a95e",
           "role": "evidence",
           "claims": [],
           "dependencies": [
-            "CERT-HECKE-RADO-FAMILY-LAYERS"
+            "CERT-HECKE-RADO-FAMILY-LAYERS",
+            "CERT-HECKE-GREENBERG-TWO-QUARTIC"
           ],
           "gaps": [],
-          "explanation": "Primitive plus symbols and quartic norm projections at six conductors.",
+          "explanation": "Quartic norm projections at six conductors, independently selectable from the primitive plus symbol calculations.",
           "statements": []
         },
         {

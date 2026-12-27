@@ -3126,6 +3126,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An exact finite test for the Rado graph on all transposition primes | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | The necessary and sufficient conditions at odd semistable conductor | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Positive lower density by height for the full Selmer graph | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| A residual criterion for μ-vanishing for each sign of odd quadratic twist | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Six irreducible twist families with classical μ equal to zero | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Ordinary comparisons at six levels and five central-value graphs | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Density of central-value graphs in each certified twist family | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
@@ -3137,7 +3140,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Unbounded difference in the number of cyclic factors of maximal order | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Two-power Selmer near-companionship detects one extra division level over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 
-**Computed obligations:** 245 unresolved; 95 resolved within their exact scope.
+**Computed obligations:** 246 unresolved; 95 resolved within their exact scope.
 
 
 Scope limits:
@@ -3344,7 +3347,7 @@ Scope limits:
 - The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.
 - Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
 - At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
-- At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. A one-layer test proves the central comparison for six models and the graph for five. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
+- At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
 Tracked obligations (computed states):
 
@@ -3518,5 +3521,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
 - **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
+- **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

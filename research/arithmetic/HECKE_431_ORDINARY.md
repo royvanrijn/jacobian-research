@@ -120,7 +120,8 @@ with \(z\in\mathbb Z_2^\times\). Hence
 
 ## A group with exact specialization
 
-Put \(T=T_2E\), \(A=E[2^\infty]\). At two use the ordinary sequence
+Put \(T=T_2E\), \(A=E[2^\infty]\). At two use the [ordinary sequence](https://arxiv.org/pdf/math/9809206#page=14)
+from the discussion between Greenberg's Propositions 2.1 and 2.2,
 \(0\to T^+\to T\to T^-\to0\) given by reduction. The étale
 quotient is unramified of rank one with Frobenius \(\alpha\).
 Write \(A^\pm=T^\pm\otimes\mathbb Q_2/\mathbb Z_2\),
@@ -186,7 +187,7 @@ control facts used below, with the real place included.
 
 For these cohomological facts see
 [Nekovář, §§4.2.2–4.2.3 and 5.7.1.6–7](https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=140)
-and [Milne, I.2.8, I.2.13, I.4.10, I.5.1](sources/milne-arithmetic-duality-2006.pdf#page=75).
+and [Milne, I.2.3, I.2.8, I.2.13, I.4.10, I.4.15, I.5.1](sources/milne-arithmetic-duality-2006.pdf#page=75).
 All the finite modules have order a unit outside \(S\).
 
 ## The algebraic degree
@@ -293,12 +294,25 @@ there is no finite submodule to distort specialization.
 
 ## Comparison with the ordinary Selmer group
 
-Here we compare \(M\) with the dual of the classical Selmer group
-over the tower **away from two**, then compute \(M/tM\) **integrally**.
-The distinction matters because the local invariants at two are nonzero.
+The comparison preserves **every height-one length**, including at
+\((2)\). The finite errors disappear there but can affect specialization
+at \(t=0\). We keep them for the separate calculation of \(M/tM\).
 
 Write \(X_n=\operatorname{Sel}_{2^\infty}(E/F_n)^\vee\) and
 \(X=\varprojlim X_n\), with transition dual to restriction.
+Thus \(X\) is the dual of the classical group over \(F_\infty\).
+Indeed discrete cohomology commutes with the direct limit over these
+fields. Outside \(S\) the finite-layer unramified classes for \(A\)
+vanish locally, since Frobenius minus one is surjective on \(A\)
+at good odd primes (its kernel is finite). A descended global
+class has only finitely many possible ramified places. At odd
+places outside \(S\) unramifiedness descends because inertia is
+unchanged. At \(S_f\) there are
+eventually finitely many fixed branches, and local Kummer images
+commute with direct limit by descent of points. Real terms vanish.
+Thus a class satisfying the local conditions upstairs satisfies them
+at some common finite stage.
+
 Let \(G=G_{F_n,S}\), \(k=F_{n,2}\), and put
 \[
   J_n=H^1(k,T)/E(k)^{\wedge}_2,\qquad
@@ -364,21 +378,70 @@ Since \(k/\mathbb Q_2\) is totally ramified,
   These terms are uniformly bounded, with at most \(g_q\) places
   over each \(q\).
 
-All errors in comparing (12) with (13) are therefore bounded in
-\(n\), for fixed \(D\). More explicitly, compare their left terms
-through the cokernel for \(J'_n/\mathrm{tors}\). The map from
-the first is injective with bounded cokernel, and from the second
-surjective with bounded kernel. These maps and \(Z_n\to Z'_n\)
-commute with corestriction. Inverse limits are exact here by
-compactness (finite simultaneous lifting followed by compactness),
-and limits of the bounded errors are killed by a fixed power of two.
-Additivity of lengths after localization therefore gives
+**The transition maps.** Denote the left terms of (12) and (13)
+by \(L_n,L'_n\). Put \(U_n=(J'_n)_{\rm tors}\) and
 \[
-               \operatorname{char}(M)[1/2]
-                         =\operatorname{char}(X)[1/2].              \tag{14}
+  C_n^0=\operatorname{coker}\big(H^1(G,T)\to J'_n/U_n\big).
 \]
-Torsion for \(X\) also follows from Kato below. No integral
-identification of these two modules is needed.
+The injection \(J_n\hookrightarrow J'_n/U_n\) carries the global
+image **onto** the global image, since both maps start with the
+same localization. Thus
+\[
+ L_n\hookrightarrow C_n^0,\qquad L'_n\twoheadrightarrow C_n^0,\qquad
+ Z_n\hookrightarrow Z'_n .
+\]
+In order, the cokernel, kernel and cokernel have lengths
+\(u-(e-m)\), at most \(u\), and at most \(u+2\sum_{q\in P}g_q\).
+The middle error is a quotient of \(U_n\). The bounds are independent
+of \(n\) for each fixed twist.
+
+All arrows are equivariant with the compact action and the
+contragredient action on duals. For \(F_r/F_n\), use corestriction
+on global cohomology and the sum of local corestrictions over each
+place below. Localization commutes with these maps by the double
+coset formula. Kummer classes go to Kummer classes by the point
+norm, projection to \(T^-\) is natural, and torsion maps to torsion.
+This gives the maps on the three left terms and on both kernels
+in degree two. For (13) use the coefficient projection in Shapiro
+for (9), including inertia invariants at the unramified tower
+primes over 431. For (12), at finite coefficients one can apply
+Poitou–Tate over \(F_n\) to the induced module from \(F_r\) and
+its trace to the original module. The dual coefficient map is the
+diagonal. Under Shapiro these are corestriction and restriction.
+The local pairing is the sum over the places above, by the cup
+product projection formula and \(\operatorname{inv}_v\circ
+\operatorname{cor}_{w/v}=\operatorname{inv}_w\). Hence on the
+Selmer dual the transition is precisely dual restriction, also
+after passing over the powers of two. See Nekovář, Lemma 8.1.5
+and the Brauer group diagram in §9.2.2, and Milne I.4.10.
+
+**Passage to the limit.** Inverse limits of these short exact
+sequences are exact. To lift a compatible element, the product of
+its nonempty compact fibres has the finite intersection property
+for the closed transition equations, by lifting at the largest
+specified index. Moreover, a tower of groups of order at most
+\(C\) has limit of order at most \(C\). Any \(C+1\) distinct
+compatible sequences would already differ pairwise at one common level.
+This order bound is essential. Bounded exponent alone would allow
+\(\Lambda/(2)\).
+
+Write \(L,L',C^0,Z,Z'\) for the limits. Thus \(L,L'\) compare
+through \(C^0\) up to finite groups, as do \(Z,Z'\). Since \(M\)
+is finitely generated over \(\Lambda\), so are \(L',Z'\), hence
+\(C^0,L,Z\) and \(X\). The same argument in both directions
+shows that \(M\) is finitely generated over \(\mathbb Z_2\) if
+and only if \(X\) is. These assertions need no degree bound.
+Finite modules have support only at \((2,t)\), so (12) and (13)
+give equal ranks over \(\Lambda\) and, in the torsion case, equal
+lengths at every height-one prime by additivity. In particular by (11)
+\[
+ \operatorname{char}_\Lambda(X)=\operatorname{char}_\Lambda(M),
+ \qquad \mu_2(E/F_\infty)=0,\qquad \lambda_2(E/F_\infty)=d(P).       \tag{14}
+\]
+Indeed \(M\) is free of rank \(d(P)\) over \(\mathbb Z_2\).
+This uses only the algebraic degree and duality. There is no need
+for a map between the two middle terms or an identification of their
+finite-layer specializations.
 
 At \(n=0\) the middle groups in (12) and (13) are finite together.
 In that case \(H^1(G,T)\) is free of rank one. Its torsion vanishes
@@ -456,5 +519,6 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_rado_values.py
 The new finite inputs are all 432 path checks, the four differences,
 the certified class group with dyadic generators and the two Hilbert
 ranks \(6,5\). The passage to all twists is the argument above.
-The result concerns the two-part at the central value. It makes no
-positive-rank leading-term claim. The proof and replay are internal.
+The [family criterion](HECKE_RADO_FAMILY.md#an-algebraic-test-for-greenbergs-conjecture)
+also gives freeness of \(X\). There is no positive-rank leading-term
+claim. The proof and replay are internal.

@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 243 open; 94 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 244 open; 94 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68631,7 +68631,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 
-**Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. A one-layer test proves the central comparison for six models and the graph for five. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
+**Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -112361,6 +112361,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The mean strict size minus one is 1/2. Switching an injective set of auxiliary coordinates gives an injection of successful inputs into outputs of height at most 15^6 times the input height. No central valuation is inferred.
 
+### ARITH-HECKE-GREENBERG-TWO
+
+[One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N, ordinary at two with S3 image and negative minimal discriminant of odd valuation at every bad prime, d_n=1+dim B_n<2^n iff the base classical cyclotomic dual is Λ-torsion with μ=0 and λ<2^n. Then for each odd fundamental D coprime to N including 1, the dual X_D is free over Z_2 of rank λ=d_n+2 sum g_q over q dividing D of even trace, μ=0 and char(X_D)=char(M_D) integrally.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using exact specialization and finite comparison errors, including at (2). The bound on classical two-Selmer dimensions rules out finite torsion. Neither a modular symbol nor Kato divisibility enters the argument.
+
+### ARITH-HECKE-GREENBERG-TWO-DESCENT
+
+[A residual criterion for μ-vanishing for each sign of odd quadratic twist](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** For any E/Q ordinary with good reduction at two and irreducible E[2], fix a sign and add the real two-Kummer conditions for that sign to B_n. Existence of n≥1 with 1+dim B_n^sign<2^n is equivalent to classical cyclotomic Λ-cotorsion with μ=0 on some, equivalently every, odd fundamental twist of that sign, allowing 1 and common bad primes. For negative discriminant one test covers both signs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Inflation–restriction and a bound on the difference of finite local conditions suffice. No integral comparison, analytic hypothesis or λ formula for the wider range is used.
+
+### ARITH-HECKE-GREENBERG-TWO-SIX
+
+[Six irreducible twist families with classical μ equal to zero](arithmetic/HECKE_RADO_FAMILY.md)
+
+**Exact scope:** The displayed models at 307,431,433,503,537,741 have base λ equal to 3,2,2,2,2,3 respectively. All their odd fundamental twists have μ=0, including 1 and either sign. The λ increment formula applies to twists coprime to the level. The 433 model has a nontorsion rational point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 and Python 3.12.3 algebraic-only replay. A forced d=4 and wrong Hilbert rank were rejected, and disabling the symbol routine left every algebraic row unchanged. The six cases give no frequency estimate.
+
 ### ARITH-HECKE-RADO-FAMILY-ORDINARY
 
 [A one-layer sufficient test for the ordinary two-part on all odd twists](arithmetic/HECKE_RADO_FAMILY.md)
@@ -112387,7 +112429,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal exact replay with PARI/GP 2.15.4 and Python 3.12.3 including rejected wrong first bit and wrong Hilbert rank at 307. The extension to all twists is by the written criterion.
+**Verification limits:** Full and algebraic-only internal replay with PARI/GP 2.15.4 and Python 3.12.3. Rejected a wrong first bit and a wrong Hilbert rank at 307. The extension to all coprime odd twists uses the written criterion.
 
 ### ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY
 
@@ -115741,6 +115783,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.
+- **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
 
 Tracked obligations from the catalogue:
 
@@ -115914,6 +115957,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+- **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
 
 ## Combinatorics
 
