@@ -405810,7 +405810,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b809ba3d7e9c2bad6b35b2afb1f6350d85b5223d7a368ebb32dfadf4ae997138",
+            "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -406922,11 +406922,16 @@
             "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
             "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
             "locator": "DPC1–DPC4 use a common threshold on binary sections, two projections per label and simultaneous packing to prove unrestricted three-cell optimality on the interval of width 5 times 10^(-17) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+            "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+            "locator": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), extend the MR2 winner-depth tests, adapt the threshold argument to the first three-label recut in DPC2 (6) and replace the area cost in (7) by a signed comparison. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), replace the area cost in DPC2 (7) by a signed comparison on the three flat sides using BCW1 and extend the MR2 winner-depth tests. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -412375,7 +412380,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b809ba3d7e9c2bad6b35b2afb1f6350d85b5223d7a368ebb32dfadf4ae997138",
+            "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -413487,9 +413492,14 @@
             "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
             "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
             "locator": "DPC1–DPC4 use a common threshold on binary sections, two projections per label and simultaneous packing to prove unrestricted three-cell optimality on the interval of width 5 times 10^(-17) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+            "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+            "locator": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), extend the MR2 winner-depth tests, adapt the threshold argument to the first three-label recut in DPC2 (6) and replace the area cost in (7) by a signed comparison. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), replace the area cost in DPC2 (7) by a signed comparison on the three flat sides using BCW1 and extend the MR2 winner-depth tests. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -452372,7 +452382,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b809ba3d7e9c2bad6b35b2afb1f6350d85b5223d7a368ebb32dfadf4ae997138",
+            "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -452534,10 +452544,15 @@
             "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
             "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
             "locator": "DPC1–DPC4 use a common threshold on binary sections, two projections per label and simultaneous packing to prove unrestricted three-cell optimality on the interval of width 5 times 10^(-17) adjacent to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+            "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+            "locator": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), extend the MR2 winner-depth tests, adapt the threshold argument to the first three-label recut in DPC2 (6) and replace the area cost in (7) by a signed comparison. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 10^(-8), replace the area cost in DPC2 (7) by a signed comparison on the three flat sides using BCW1 and extend the MR2 winner-depth tests. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -492687,6 +492702,80 @@
             "units": "correlation",
             "sense": "lower",
             "expression": "5*10^(-17)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-BINARY-WINDOWS",
+        "title": "Binary disagreement inside arbitrary three-label sections",
+        "kind": "claim",
+        "scope": "For a compact modification of the Euclidean tripod, in an outgoing ray frame where the two descending indicators agree on [-3w,3w] and match the reference step for w<|x|<=3w on the chosen sections, the two-section excess of their binary extensions on those sections integrates to at most the ordered relative cut. No tail error.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+            "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+            "locator": "BCW1 (1)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_binary_windows.py",
+            "sha256": "8e97cdc5a99d1db3b9cc9a92c248db0fa65394014ca87071e5885e53b3465be5",
+            "locator": "Directed scalar checks for BCW1 (1)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
+            "locator": "RSO3 (7a), calibrated residues"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+        "title": "Using a common binary threshold on the first recut",
+        "kind": "claim",
+        "scope": "In DPC2 row 1 the three cuts can be chosen with the same slope and motion bounds, averaged mismatch at most 11.8 E and 4.04 times the positive mixed integral at most 422 E^2. The 132 original radius intervals suffice. No new correlation range.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+            "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+            "locator": "BCW2 (2)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_binary_windows.py",
+            "sha256": "8e97cdc5a99d1db3b9cc9a92c248db0fa65394014ca87071e5885e53b3465be5",
+            "locator": "Directed scalar checks for BCW2 (2)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
+            "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
+            "locator": "DPC2 (2)–(7) and geometry"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TWO_SIDED_ANCHORS.md",
+            "sha256": "d6ce0b71d1d3783276ef17011dea31ae92824a388c8ca81e462db0eba69f1cb4",
+            "locator": "TSA3 inversion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
+            "locator": "RSO3 (7a)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRANSVERSE_REFITTING.md",
+            "sha256": "01c390573a4e15decafce9156a4024bcc02b6af0da9a69439686b0c8356e819a",
+            "locator": "TRF contraction"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_double_projection.py",
+            "sha256": "aefbc80e51c0cee5c033875d3848f9d62d100ad3991b8a7c91033c901bf234bc",
+            "locator": "First root and geometry ranges"
           }
         ]
       }
@@ -734258,7 +734347,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b809ba3d7e9c2bad6b35b2afb1f6350d85b5223d7a368ebb32dfadf4ae997138",
+          "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -734273,7 +734362,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b809ba3d7e9c2bad6b35b2afb1f6350d85b5223d7a368ebb32dfadf4ae997138",
+          "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -766978,6 +767067,40 @@
           "path": "plurality-stability/THREE_CELL_DOUBLE_PROJECTION.md",
           "sha256": "5faa2599afabde38490a327c58a9377511192f9640975e6776a60c9ae1470fa8",
           "locator": "DPC4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BINARY-WINDOWS",
+        "premises": [
+          "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING"
+        ],
+        "conclusion": "PIS-THREE-CELL-BINARY-WINDOWS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+          "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+          "locator": "BCW1 (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+        "premises": [
+          "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
+          "PIS-THREE-CELL-BINARY-SECTION-THRESHOLD",
+          "PIS-THREE-CELL-BINARY-WINDOWS",
+          "PIS-THREE-CELL-DOUBLE-PROJECTION-FIT",
+          "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-24",
+          "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+          "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-TSA"
+        ],
+        "conclusion": "PIS-THREE-CELL-BINARY-WINDOW-RECUT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+          "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+          "locator": "BCW2 (2)"
         },
         "dependency_coverage": "partial"
       }
@@ -1180301,7 +1180424,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b809ba3d7e9c2bad6b35b2afb1f6350d85b5223d7a368ebb32dfadf4ae997138",
+          "sha256": "3af22e302511368f7856c14ee49e6e814342ff1f869f4ac22d4591b6c27463ab",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1180744,7 +1180867,9 @@
             "PIS-THREE-CELL-DOUBLE-PROJECTION",
             "PIS-THREE-CELL-DOUBLE-PROJECTION-TILT",
             "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-17-DPC",
-            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-17-DPC"
+            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-17-DPC",
+            "PIS-THREE-CELL-BINARY-WINDOWS",
+            "PIS-THREE-CELL-BINARY-WINDOW-RECUT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1234851,6 +1234976,49 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for disk comparison, binary recuts, projections, packing and both clippings in DPC1–DPC4."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_BINARY_WINDOWS.md",
+          "sha256": "f81900221629b6902b009dc87aae9fee6927320489242b3105556f68cd014ef4",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BINARY-WINDOWS",
+            "PIS-THREE-CELL-BINARY-WINDOW-RECUT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
+            "PIS-THREE-CELL-BINARY-SECTION-THRESHOLD",
+            "PIS-THREE-CELL-DOUBLE-PROJECTION-FIT",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-24",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-TSA"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "BCW1–BCW2 localize the binary section estimate to a finite window, eliminating the three-label selection cost on the first recut in DPC2."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_binary_windows.py",
+          "sha256": "8e97cdc5a99d1db3b9cc9a92c248db0fa65394014ca87071e5885e53b3465be5",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BINARY-WINDOW-RECUT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
+            "PIS-THREE-CELL-BINARY-SECTION-THRESHOLD",
+            "PIS-THREE-CELL-DOUBLE-PROJECTION-FIT",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-24",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-DPC",
+            "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-TSA"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of window geometry, both center estimates, selection and the 132 first-cut bounds in BCW2."
         }
       ]
     },

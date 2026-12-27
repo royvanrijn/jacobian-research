@@ -952,6 +952,10 @@ partition. The integrated correction remains open.
    [DPC1–DPC4](THREE_CELL_DOUBLE_PROJECTION.md) reach
    \(e=10^{-8}\) using a binary threshold and two transverse
    projections per label. The collective charge drops to 1070.
+   [BCW1–BCW2](THREE_CELL_BINARY_WINDOWS.md) localize the binary
+   threshold to a window with arbitrary three-label tails.
+   The first recut coefficient in DPC2 (6) can be replaced
+   by 11.8 across all 132 intervals.
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops
