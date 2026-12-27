@@ -64000,7 +64000,7 @@
       "id": "factorial",
       "title": "Factorial moments and rigidity",
       "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. For any fixed support size, mixed coefficient decay gives eventual sharp windows, including every fixed matrix with at least two private units per term and arbitrary shared rows. With one private variable per term it suffices to have distinct homogeneous cores at support size at most four. The general starting threshold is unevaluated. With one separate private linear variable per term, repetitions of the remaining cores are allowed under disjoint intervals within each degree, and for all homogeneous lists through three terms. At four homogeneous terms only two multiplicity and positive-entry count patterns remain in this approach. A linear entropy margin also allows supports without private variables, including all homogeneous lists through four terms satisfying the margin. With that margin, three unequal-degree terms require an exceptional count difference of four for unbounded failures. For balanced columns with distinct positive sets and pairwise distance (1) at least 8192 s^2 log(64s), every positive start works, including examples without private rows. In fixed dimension, large square-root separation suffices at every order for identical positive lists, including fully shared columns. For homogeneous bivariate supports of any fixed size, separation alone suffices at all starts. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. For Y<1 a queue exploration excludes n(1-Y)^3>=2400Y at lower order n. For Y<=1 a first-mark estimate also excludes n>=10^51. Unequal degrees are excluded through Y<=1+1/(5 n^(1/3)) by a root radius comparison. At n>=10^51 cancellation at each queue length also excludes equal degrees throughout that band. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. For homogeneous binary phases of arbitrary support size, every prescribed positive start has a computable window independent of degree. The length may depend on the start and support size. Both the initial and second homogeneous bivariate trinomial windows have absolute finite degree reductions. For orders 2, 3, 4 this uses a certified Gaussian resultant including coincident nodes. The second degree bound is unevaluated and both finite residuals remain open. For any fixed support size, mixed coefficient decay gives eventual sharp windows, including every fixed matrix with at least two private units per term and arbitrary shared rows. With one private variable per term it suffices to have distinct homogeneous cores at support size at most four. The general starting threshold is unevaluated. With one separate private linear variable per term, repetitions of the remaining cores are allowed under disjoint intervals within each degree, and for all homogeneous lists through three terms. At four homogeneous terms only two multiplicity and positive-entry count patterns remain in this approach. A linear entropy margin also allows supports without private variables, including all homogeneous lists through four terms satisfying the margin. With that margin, three unequal-degree terms require an exceptional count difference of four for unbounded failures. For balanced columns with distinct positive sets and pairwise distance (1) at least 8192 s^2 log(64s), every positive start works, including examples without private rows. In fixed dimension, large square-root separation suffices at every order for identical positive lists, including fully shared columns. For homogeneous bivariate supports of any fixed size, separation alone suffices at all starts. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. For Y<1 a queue exploration excludes n(1-Y)^3>=2400Y at lower order n. For Y<=1 a first-mark estimate also excludes n>=10^51. Unequal degrees are excluded through Y<=1+1/(5 n^(1/3)) by a root radius comparison. At n>=10^51 cancellation at each queue length also excludes equal degrees throughout that band. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -84166,6 +84166,78 @@
           "independent_replay": false,
           "dependency_coverage": "partial",
           "graph_scope_note": "The fractional axis pole gives a nonzero decoupled resultant for orders 2,3,q at every q at least four. For q divisible by four this combines with the Gaussian corner to leave finitely many failing height pairs for every fixed homogeneous trinomial support."
+        },
+        {
+          "id": "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234",
+          "title": "Confluent Gaussian triple at orders two through four",
+          "state": "proved",
+          "scope": "For any three real nodes with repetitions in the Newton basis of exp(x z - x^2/2), the moment forms at m=2,3,4 with z of law N(0,1/m) have no common nonzero complex coefficient vector. The proof uses a certified bivariate interpolation with analytic error bound and a uniform exterior multiplication matrix test.",
+          "canonical_source": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+          "checker": "factorial/image-rigidity/verify_sfc_gaussian_triple_234.py",
+          "artifact_hash": "sha256:b45f5d705329118a19620da60f5914140dd1916e118496ab478ddbedd3f12d29",
+          "evidence": [],
+          "proof_type": "written proof with interval and integer certificate",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Classical resultant laws, elementary analytic estimates and a finite interval proof. The new checker is essential. The theorem concerns the limiting Gaussian system.",
+          "verification_note": "Internal run with CPython 3.12.3 and python-flint 0.9.0. Checked 512 by 512 tensor interpolation with rigorous truncation and rounding bounds, 266256 positive integers and 1024 residual norm bounds.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234",
+          "title": "Absolute finite degree reduction for the second homogeneous bivariate trinomial window",
+          "state": "proved",
+          "scope": "For all homogeneous bivariate trinomials over characteristic zero, failure of the factorial window at orders 2,3,4 forces total degree at most a computable absolute bound. No restrictions on gaps or translations. The numerical bound and final finite test are unevaluated.",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof using certified Gaussian lemma",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the Gaussian triple certificate, the angular cluster method, the scale-invariant cubic and quartic comparison, the Stirling remainder and the fixed-profile fractional degree sieve.",
+          "verification_note": "The Gaussian premise was checked internally. The ordinary finite degree residual remains open.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS",
+          "title": "Positive sums of interval, exponential and Gaussian moment tails",
+          "state": "proved",
+          "scope": "A nonempty finite positive sum of power integrals of nonzero complex interval polynomials, polynomials with exponential decay on a half-line and real-exponent exponential polynomials with Gaussian decay on the line cannot vanish on a tail of multiples of any fixed positive integer.",
+          "canonical_source": "factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Direct proof by continuation and residue estimates, adapting the interval moment argument.",
+          "verification_note": "Internal written proof.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW",
+          "title": "A degree-independent window for homogeneous binary supports of arbitrary size",
+          "state": "proved",
+          "scope": "For any s,n,h at least one, a computable B(s,n,h) gives nonvanishing at some m=h(n+j), 0<=j<B, for a positive mixture of simplex-normalized homogeneous binary factorial moments of at most s total terms. Degrees, exponent profiles and complex coefficients are unrestricted. For one phase and h=1 this gives a degree-independent ordinary window at any prescribed start in characteristic zero. The length may depend on the start and is not proved sharp.",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_BINARY_SUPPORT_WINDOW.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the positive sum theorem and estimates proved in this source for all cluster sizes. No sharp Gaussian computation is required.",
+          "verification_note": "The finite search is proved to terminate. A numerical length has not been computed.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
         },
         {
           "id": "FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND",
@@ -502201,6 +502273,43 @@
         "topics": [
           "jacobian"
         ]
+      },
+      {
+        "id": "SRC-FACTORIAL-SFC-GAUSSIAN-TRIPLE-234",
+        "kind": "source",
+        "topic": "factorial",
+        "title": "Gaussian conic resultant proof and interval certificate",
+        "scope": "Analytic interpolation estimates and outward-rounded interval and integer positivity certificate on the bounded and exterior gap regions.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+            "sha256": "2feb3588a384ac2a32d27a802c510f75d2d2b3654a2450de4ca1aba766cf789e",
+            "locator": "Theorem, kernels (1), normalized resultant (2)–(4), analytic bound and interpolation (5)–(6), exterior forms (7) and degree-seven rank test."
+          },
+          {
+            "path": "factorial/image-rigidity/verify_sfc_gaussian_triple_234.py",
+            "sha256": "b45f5d705329118a19620da60f5914140dd1916e118496ab478ddbedd3f12d29",
+            "locator": "square and exterior, complete certificate with all inputs defined in this file"
+          }
+        ]
+      },
+      {
+        "id": "SRC-FACTORIAL-SFC-POSITIVE-MOMENT-TAILS",
+        "kind": "source",
+        "topic": "factorial",
+        "title": "Inverse branches and contour estimates for positive sums of moments",
+        "scope": "Continuation of the weighted moment germ and estimates on inverse branches at every crossed pole. Includes the escape argument for real-exponent exponential polynomials.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md",
+            "sha256": "a772d9fa645afb6454422232d04de45afe3121d6e68699089a69339d3602659d",
+            "locator": "Theorem and Sections 1–2, continuation on a ray, escape estimate (2), and three integral asymptotics."
+          }
+        ]
       }
     ],
     "implications": [
@@ -782011,6 +782120,66 @@
           "locator": "Proposition PlaneSubstitutionResonance."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-GAUSSIAN-TRIPLE-234",
+        "premises": [
+          "SRC-FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+        ],
+        "conclusion": "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+          "sha256": "2feb3588a384ac2a32d27a802c510f75d2d2b3654a2450de4ca1aba766cf789e",
+          "locator": "Theorem, kernels (1), normalized resultant (2)–(4), analytic bound and interpolation (5)–(6), exterior forms (7) and degree-seven rank test."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234",
+        "premises": [
+          "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234",
+          "FACTORIAL-SFC-UNIFORM-HOMOGENEOUS-TRINOMIAL-INITIAL-CORNER",
+          "FACTORIAL-MULTIVARIATE-TWO-MONOMIAL-NONDIVISIBILITY",
+          "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS",
+          "FACTORIAL-SFC-HOMOGENEOUS-AXIS-WINDOWS-2-3-Q"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md",
+          "sha256": "364a171bd3f360f430314ea0f284f6ea7c9b9edcb246c6d26a52f57ba58d7334",
+          "locator": "Theorem, pair and singleton (1), effective kernel estimates (2)–(4), width comparison (5), absolute bounds and boundary limit (6), shifted axis sieve at q=4."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-POSITIVE-MOMENT-TAILS",
+        "premises": [
+          "SRC-FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
+        ],
+        "conclusion": "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md",
+          "sha256": "a772d9fa645afb6454422232d04de45afe3121d6e68699089a69339d3602659d",
+          "locator": "Theorem and Sections 1–2, continuation on a ray, escape estimate (2), and three integral asymptotics."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW",
+        "premises": [
+          "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_BINARY_SUPPORT_WINDOW.md",
+          "sha256": "95a6710fccb2f9338447c102ffc7e7c9078f1979e95dc0687e89fd6fd42e80d0",
+          "locator": "Theorem (1), localization (2), computable cluster limits (3)–(5), margin (6), and bounded number of mergers in Section 4."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -822498,6 +822667,14 @@
                 "FACTORIAL-MONOMIAL-LINEAR-INITIAL-RESULTANT-EXACT",
                 "FACTORIAL-TERNARY-UNIFORM-SHIFTED-WINDOW-CERTIFICATES"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+              "locator": "Theorem 1.1 and Proposition 1.5, projective zero test, irreducibility, multidegrees, multiplication and change of basis in (2)–(4).",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+              ]
             }
           ],
           "verification": "source_read",
@@ -830331,6 +830508,14 @@
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-SHARED-GAMMA-SPLIT"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+              "locator": "Lemma 2.1, individual unit-circle location for two distinct Gaussian translates.",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+              ]
             }
           ],
           "verification": "source_read",
@@ -830511,6 +830696,14 @@
               "nodes": [
                 "EXT-MUGER-TUSET-NONEVENTUAL-INTERVAL-MOMENTS",
                 "GMC3-NEUTRAL-PROJECTION-AND-DEGREE-TIE"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md",
+              "locator": "Theorem 2.1, continuation in the reciprocal variable for a single polynomial on an interval, adapted here to sums and unbounded domains.",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
               ]
             }
           ],
@@ -854387,6 +854580,14 @@
               "nodes": [
                 "FACTORIAL-SFC-SEPARATION-SMALL-ENTRIES",
                 "FACTORIAL-SFC-BIVARIATE-SEPARATION-ALL-ORDERS"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md",
+              "locator": "DLMF 5.11.1, limit in the Stirling remainder used in (4).",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234"
               ]
             }
           ],
@@ -883447,6 +883648,14 @@
               "nodes": [
                 "FACTORIAL-SFC-BALANCED-COLUMN-SEPARATION"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md",
+              "locator": "DLMF 5.8.2, bounds on mixed log derivatives in (3).",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234"
+              ]
             }
           ]
         },
@@ -883637,6 +883846,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+              "locator": "Section 5, inclusion in real and complex ball arithmetic for the interpolation and exterior certificates.",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
               ]
             }
           ]
@@ -998383,6 +998600,27 @@
           "explanation": "For four terms of a common degree each with a separate private linear variable, the eventual ordinary support-size window holds over characteristic zero except possibly at core multiplicities (3,1) and t_B=t_A+4 or (2,1,1) and t_B=t_C=t_A+2. Includes all equal positive-entry counts. Uniform under the bounds of the repeated-core proof. The two remaining fourth-order tests are necessary conditions only."
         },
         {
+          "path": "factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md",
+          "sha256": "2feb3588a384ac2a32d27a802c510f75d2d2b3654a2450de4ca1aba766cf789e",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** The three equations",
+              "nodes": [
+                "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+              ]
+            }
+          ],
+          "explanation": "For any three real nodes with repetitions in the Newton basis of exp(x z - x^2/2), the moment forms at m=2,3,4 with z of law N(0,1/m) have no common nonzero complex coefficient vector. The proof uses a certified bivariate interpolation with analytic error bound and a uniform exterior multiplication matrix test."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_GENERAL_CLOSURE_RESEARCH_PROGRAMME.md",
           "sha256": "81e0de619047abb216239ccf5a6b01298dc469033530041e391d30a915f9050e",
           "role": "scope",
@@ -998424,6 +998662,27 @@
           "explanation": "Sections 1–2 give the critical and deeper reference windows. Sections 3–4 transfer to high-degree factors. Section 5 reduces the window to two at two prime-power anchors."
         },
         {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_BINARY_SUPPORT_WINDOW.md",
+          "sha256": "95a6710fccb2f9338447c102ffc7e7c9078f1979e95dc0687e89fd6fd42e80d0",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** For positive integers \\(s,n,h\\) there is a computable",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW"
+              ]
+            }
+          ],
+          "explanation": "For any s,n,h at least one, a computable B(s,n,h) gives nonvanishing at some m=h(n+j), 0<=j<B, for a positive mixture of simplex-normalized homogeneous binary factorial moments of at most s total terms. Degrees, exponent profiles and complex coefficients are unrestricted. For one phase and h=1 this gives a degree-independent ordinary window at any prescribed start in characteristic zero. The length may depend on the start and is not proved sharp."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
           "sha256": "f64777432cfb3857326aedeb7c695e9452e843f7ace9470df020b6e1ce0c447d",
           "role": "proof",
@@ -998444,6 +998703,31 @@
             }
           ],
           "explanation": "For s>=2 exponent columns of a common total degree, with equal numbers of positive entries and pairwise distinct sets of positive coordinates, every sufficiently large common integral dilation satisfies Strong Factorial at every positive start. On the original support a least positive exponent of s+1 or larger suffices for all sufficiently late starts. Both thresholds are effective, uniformly in coefficients, with actual term-count windows over every characteristic-zero field. For 2<=r<=s complex bases of maximum modulus one and constant positive weights C_j times factors 1+e_j(m) obeying the scaled forward difference bounds (1), the largest absolute weighted power sum in n through n+r-1 is at least 2^(-s) A min(C_j) n^(1-r) with the explicit constant A in (2)."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md",
+          "sha256": "364a171bd3f360f430314ea0f284f6ea7c9b9edcb246c6d26a52f57ba58d7334",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234",
+            "FACTORIAL-SFC-UNIFORM-HOMOGENEOUS-TRINOMIAL-INITIAL-CORNER",
+            "FACTORIAL-MULTIVARIATE-TWO-MONOMIAL-NONDIVISIBILITY",
+            "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS",
+            "FACTORIAL-SFC-HOMOGENEOUS-AXIS-WINDOWS-2-3-Q"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** There is a computable absolute integer \\(D_0\\)",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234"
+              ]
+            }
+          ],
+          "explanation": "For all homogeneous bivariate trinomials over characteristic zero, failure of the factorial window at orders 2,3,4 forces total degree at most a computable absolute bound. No restrictions on gaps or translations. The numerical bound and final finite test are unevaluated."
         },
         {
           "path": "factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md",
@@ -998499,6 +998783,27 @@
             }
           ],
           "explanation": "At all sufficiently large starts the ordinary factorial moments have a nonzero entry in every actual support-size window over characteristic zero under the normalized factorial ratio bound (1). The threshold is uniform with s, B, positive epsilon and bounds (2) fixed. Includes private degree at least two per term with arbitrary other rows, fractional separating weight above one and fixed supports satisfying (3). For identical positive exponent lists with (1) at B=epsilon=1, n>=(64s)^(8s^2) suffices. With one separate private linear variable in each term, distinct remaining core columns with pairwise S_ij>=s_0>0 and condition (12) at repeated degree and positive-entry count pairs have the eventual ordinary support-size window in characteristic zero, uniformly given s, s_0 and bounds (2) on the cores. Includes every fixed homogeneous list of at most four distinct cores. No numerical threshold here."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md",
+          "sha256": "a772d9fa645afb6454422232d04de45afe3121d6e68699089a69339d3602659d",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** For any real \\(c_i>0\\) the sequence",
+              "nodes": [
+                "FACTORIAL-SFC-POSITIVE-MOMENT-TAILS"
+              ]
+            }
+          ],
+          "explanation": "A nonempty finite positive sum of power integrals of nonzero complex interval polynomials, polynomials with exponential decay on a half-line and real-exponent exponential polynomials with Gaussian decay on the line cannot vanish on a tail of multiples of any fixed positive integer."
         },
         {
           "path": "factorial/image-rigidity/SFC_REPEATED_CORES.md",
@@ -1000131,6 +1000436,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Rational checks for shifted factorials, derivative elimination and interpolation with repeated nodes."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_gaussian_triple_234.py",
+          "sha256": "b45f5d705329118a19620da60f5914140dd1916e118496ab478ddbedd3f12d29",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-SFC-GAUSSIAN-TRIPLE-234"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite certificate for all triples of real nodes, including confluent limits. Ball enclosures for conic resultants on a Chebyshev grid and for exterior multiplication matrices, and exact integer positivity after a change of variables."
         },
         {
           "path": "factorial/image-rigidity/verify_sfc_mixed_coefficient_decay.py",

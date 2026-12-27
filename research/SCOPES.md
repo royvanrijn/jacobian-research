@@ -57866,6 +57866,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact Macaulay replay checked four one-side profiles at all integer degrees for q=4, and the tied mixed fractional mark for q=4,5,6,7,9,15. The general theorem is proved in the text.
 
+### FACTORIAL-SFC-GAUSSIAN-TRIPLE-234
+
+[Confluent Gaussian triple at orders two through four](factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md)
+
+**Exact scope:** For any three real nodes with repetitions in the Newton basis of exp(x z - x^2/2), the moment forms at m=2,3,4 with z of law N(0,1/m) have no common nonzero complex coefficient vector. The proof uses a certified bivariate interpolation with analytic error bound and a uniform exterior multiplication matrix test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3 and python-flint 0.9.0. Checked 512 by 512 tensor interpolation with rigorous truncation and rounding bounds, 266256 positive integers and 1024 residual norm bounds.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234
+
+[Absolute finite degree reduction for the second homogeneous bivariate trinomial window](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md)
+
+**Exact scope:** For all homogeneous bivariate trinomials over characteristic zero, failure of the factorial window at orders 2,3,4 forces total degree at most a computable absolute bound. No restrictions on gaps or translations. The numerical bound and final finite test are unevaluated.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Gaussian premise was checked internally. The ordinary finite degree residual remains open.
+
+### FACTORIAL-SFC-POSITIVE-MOMENT-TAILS
+
+[Positive sums of interval, exponential and Gaussian moment tails](factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md)
+
+**Exact scope:** A nonempty finite positive sum of power integrals of nonzero complex interval polynomials, polynomials with exponential decay on a half-line and real-exponent exponential polynomials with Gaussian decay on the line cannot vanish on a tail of multiples of any fixed positive integer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof.
+
+### FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW
+
+[A degree-independent window for homogeneous binary supports of arbitrary size](factorial/image-rigidity/SFC_HOMOGENEOUS_BINARY_SUPPORT_WINDOW.md)
+
+**Exact scope:** For any s,n,h at least one, a computable B(s,n,h) gives nonvanishing at some m=h(n+j), 0<=j<B, for a positive mixture of simplex-normalized homogeneous binary factorial moments of at most s total terms. Degrees, exponent profiles and complex coefficients are unrestricted. For one phase and h=1 this gives a degree-independent ordinary window at any prescribed start in characteristic zero. The length may depend on the start and is not proved sharp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite search is proved to terminate. A numerical length has not been computed.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21717 claim/source nodes, 17597 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 740; proved: 20734.
+The graph contains 21723 claim/source nodes, 17601 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 740; proved: 20740.
 
 The complete endpoint inventory contains 927 records. Curated topic obligation lists omit 139 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -6452,6 +6452,10 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SHORT-SPANS](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-SPARSE-ORDERS-FRACTIONAL-AXIS](factorial/image-rigidity/SFC_SPARSE_ORDERS_FRACTIONAL_AXIS_INDUCTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-HOMOGENEOUS-AXIS-WINDOWS-2-3-Q](factorial/image-rigidity/SFC_HOMOGENEOUS_AXIS_WINDOWS_2_3_Q.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-GAUSSIAN-TRIPLE-234](factorial/image-rigidity/SFC_GAUSSIAN_TRIPLE_234.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_234.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-POSITIVE-MOMENT-TAILS](factorial/image-rigidity/SFC_POSITIVE_MOMENT_TAILS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-BINARY-SUPPORT-WINDOW](factorial/image-rigidity/SFC_HOMOGENEOUS_BINARY_SUPPORT_WINDOW.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-POWERED-TRIANGLE-FIRST-WINDOW](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-POWERED-TRIANGLE-SECOND-WINDOW](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md) | proved | partial | none in declared routes |
@@ -7177,7 +7181,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4149 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4155 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
