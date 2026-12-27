@@ -1700,7 +1700,21 @@ class RetainedDependencyTests(unittest.TestCase):
         narrow = self.graph.evaluate({fixed_seed: "proved"}, distinct_blockers=True)
         self.assertEqual(narrow["GOAL-JC2"]["state"], "open")
         self.assertEqual(narrow["JAC-WITT-EVENTUAL-DEGREE-105"]["state"], "proved")
-        self.assertEqual(narrow["JAC-WITT-EVENTUAL-DEGREE-125"]["state"], "conditional")
+        self.assertEqual(narrow["JAC-WITT-EVENTUAL-DEGREE-125"]["state"], "proved")
+
+    def test_degree_124_has_a_route_independent_of_the_later_shape_checks(self):
+        earlier = "JC2-DEGREE-124"
+        bound = "JAC-PLANE-TOTAL-DEGREE-134"
+        later = ["JAC-PLANE-F24-TRACE-EXCLUSION", "JAC-PLANE-DEGREE-132-SYSTEM-EXCLUSION"]
+        state = self.graph.evaluate(distinct_blockers=True)
+        for node in (earlier, bound):
+            self.assertEqual(state[node]["state"], "proved")
+            self.assertFalse(state[node]["assumptions"])
+        self.assertEqual(state["GOAL-JC2"]["state"], "open")
+        for missing in later:
+            changed = self.graph.evaluate({missing: "open"}, distinct_blockers=True)
+            self.assertEqual(changed[earlier]["state"], "proved")
+            self.assertEqual(changed[bound]["state"], "open")
 
     def test_included_arithmetic_proof_changes_reach_the_stated_consequence(self):
         path = "../unpublished/common-arithmetic-fibers/sections/01-keller-fibers.tex"

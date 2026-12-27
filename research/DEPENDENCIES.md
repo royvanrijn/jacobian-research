@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21262 claim/source nodes, 17277 implication rules and 152 documented equivalence components. conditional: 200; falsified: 46; open: 741; proved: 20275.
+The graph contains 21280 claim/source nodes, 17287 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 741; proved: 20305.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3725,6 +3725,15 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
 | [JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-ALL-ROOT-RECURSION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-135-FIRST-FACES](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-135-SCALAR-REDUCTION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-TOTAL-DEGREE-127](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-FOURTH-SLOPE-OPPOSITE-CHART](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-F24-TRACE-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-132-SYSTEM-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-TOTAL-DEGREE-134](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-135-RESIDUAL](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4261,7 +4270,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1296 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1314 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -7507,53 +7516,53 @@ flowchart LR
   class n54 proved
   n55["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-FIBRE-PROFILE<br/>proved"]
   class n55 proved
-  n56["DIX-POLYNOMIAL-GCD-THREE-<br/>DEGREE-PAIR-BOUNDS<br/>proved"]
+  n56["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-EXACT-DEGREE-AND-GENUS<br/>proved"]
   class n56 proved
-  n57["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-EXACT-DEGREE-AND-GENUS<br/>proved"]
+  n57["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-TRIANGULAR-FIBRE-POLES<br/>proved"]
   class n57 proved
-  n58["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-TRIANGULAR-FIBRE-POLES<br/>proved"]
+  n58["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-UNSPLIT-OUTER-PROFILE<br/>proved"]
   class n58 proved
-  n59["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-UNSPLIT-OUTER-PROFILE<br/>proved"]
+  n59["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-BRANCH-SEMIGROUP<br/>proved"]
   class n59 proved
-  n60["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-BRANCH-SEMIGROUP<br/>proved"]
+  n60["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-POLAR-NORM<br/>proved"]
   class n60 proved
-  n61["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-POLAR-NORM<br/>proved"]
+  n61["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-RESIDUE-COVER<br/>proved"]
   class n61 proved
-  n62["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-RESIDUE-COVER<br/>proved"]
+  n62["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-LOCAL-DEGREES<br/>proved"]
   class n62 proved
-  n63["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-LOCAL-DEGREES<br/>proved"]
+  n63["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-TRIANGULAR-POLAR-NORM<br/>proved"]
   class n63 proved
-  n64["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-TRIANGULAR-POLAR-NORM<br/>proved"]
+  n64["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DOUBLE-POINT-RESULTANTS<br/>proved"]
   class n64 proved
-  n65["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DOUBLE-POINT-RESULTANTS<br/>proved"]
+  n65["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-RESIDUE-PERMUTATION-<br/>LIFTING<br/>proved"]
   class n65 proved
-  n66["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-RESIDUE-PERMUTATION-<br/>LIFTING<br/>proved"]
+  n66["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-MULTIPLICITY-TWO-OUTER-<br/>PROFILES<br/>proved"]
   class n66 proved
-  n67["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-MULTIPLICITY-TWO-OUTER-<br/>PROFILES<br/>proved"]
+  n67["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-RANK-ZERO-<br/>OBSTRUCTION<br/>proved"]
   class n67 proved
-  n68["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-RANK-ZERO-<br/>OBSTRUCTION<br/>proved"]
+  n68["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DOUBLE-RESULTANT-<br/>CONTENT<br/>proved"]
   class n68 proved
-  n69["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DOUBLE-RESULTANT-<br/>CONTENT<br/>proved"]
+  n69["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-HIGH-DOUBLE-BRANCHES<br/>proved"]
   class n69 proved
-  n70["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-HIGH-DOUBLE-BRANCHES<br/>proved"]
+  n70["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-NONHIGH-DOUBLE-ENDS<br/>proved"]
   class n70 proved
-  n71["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-NONHIGH-DOUBLE-ENDS<br/>proved"]
+  n71["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-DOUBLE-ALGEBRA<br/>proved"]
   class n71 proved
-  n72["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-OUTER-DOUBLE-ALGEBRA<br/>proved"]
+  n72["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-POSITION-LIFT-<br/>UNSATURATED<br/>proved"]
   class n72 proved
-  n73["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-POSITION-LIFT-<br/>UNSATURATED<br/>proved"]
+  n73["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-FULL-GEOMETRIC-<br/>MONODROMY<br/>proved"]
   class n73 proved
-  n74["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-FULL-GEOMETRIC-<br/>MONODROMY<br/>proved"]
+  n74["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-TRIANGULAR-FIBRE-<br/>TOPOLOGY<br/>proved"]
   class n74 proved
-  n75["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-TRIANGULAR-FIBRE-<br/>TOPOLOGY<br/>proved"]
+  n75["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DEGREE-SIXTEEN-OUTER-<br/>PROFILES<br/>proved"]
   class n75 proved
-  n76["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DEGREE-SIXTEEN-OUTER-<br/>PROFILES<br/>proved"]
+  n76["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DISTINCT-SIMPLE-DOUBLE-<br/>ENDS<br/>proved"]
   class n76 proved
-  n77["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DISTINCT-SIMPLE-DOUBLE-<br/>ENDS<br/>proved"]
+  n77["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DEGREE-SIXTEEN-CUSP-<br/>DOUBLE-BRANCHES<br/>proved"]
   class n77 proved
-  n78["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-DEGREE-SIXTEEN-CUSP-<br/>DOUBLE-BRANCHES<br/>proved"]
+  n78["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-GLOBAL-EXCHANGE-FIXED-<br/>POINTS<br/>proved"]
   class n78 proved
-  n79["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-GLOBAL-EXCHANGE-FIXED-<br/>POINTS<br/>proved"]
+  n79["DIX-POLYNOMIAL-GCD-THREE-<br/>DEGREE-PAIR-BOUNDS<br/>proved"]
   class n79 proved
   r0{"AND<br/>DIX-AFFINE-MOMENTUM-<br/>JC2-EQUIVALENCE-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r0 proved
@@ -7645,49 +7654,49 @@ flowchart LR
   r22 --> n5
   r23{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DEGREE-SIXTEEN-<br/>CUSP-DOUBLE-BRANCHES<br/>+2 omitted proof premises<br/>proved"}
   class r23 proved
-  n76 --> r23
-  n72 --> r23
-  r23 --> n78
+  n75 --> r23
+  n71 --> r23
+  r23 --> n77
   r24{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DEGREE-SIXTEEN-<br/>OUTER-PROFILES<br/>+2 omitted proof premises<br/>proved"}
   class r24 proved
-  n63 --> r24
-  n57 --> r24
-  r24 --> n76
+  n62 --> r24
+  n56 --> r24
+  r24 --> n75
   r25{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DIFFERENTIAL-ORDER-<br/>ALGEBRA<br/>+2 omitted proof premises<br/>proved"}
   class r25 proved
   n48 --> r25
   r25 --> n49
   r26{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DISTINCT-SIMPLE-<br/>DOUBLE-ENDS<br/>proved"}
   class r26 proved
-  n70 --> r26
+  n69 --> r26
   n50 --> r26
   n53 --> r26
-  r26 --> n77
+  r26 --> n76
   r27{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DOUBLE-POINT-<br/>RESULTANTS<br/>proved"}
   class r27 proved
   n49 --> r27
+  n60 --> r27
   n61 --> r27
-  n62 --> r27
-  r27 --> n65
+  r27 --> n64
   r28{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DOUBLE-RESULTANT-<br/>CONTENT<br/>proved"}
   class r28 proved
-  n65 --> r28
+  n64 --> r28
   n50 --> r28
   n52 --> r28
   n53 --> r28
-  r28 --> n69
+  r28 --> n68
   r29{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-EXACT-DEGREE-AND-<br/>GENUS<br/>proved"}
   class r29 proved
   n55 --> r29
   n52 --> r29
   n53 --> r29
-  r29 --> n57
+  r29 --> n56
   r30{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-FULL-GEOMETRIC-<br/>MONODROMY<br/>+1 omitted proof premise<br/>proved"}
   class r30 proved
-  n66 --> r30
-  n57 --> r30
+  n65 --> r30
+  n56 --> r30
   n53 --> r30
-  r30 --> n74
+  r30 --> n73
   r31{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-GENERIC-POSITION-<br/>MONODROMY<br/>+1 omitted proof premise<br/>proved"}
   class r31 proved
   n52 --> r31
@@ -7696,17 +7705,17 @@ flowchart LR
   r31 --> n53
   r32{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-GLOBAL-EXCHANGE-<br/>FIXED-POINTS<br/>proved"}
   class r32 proved
+  n69 --> r32
   n70 --> r32
-  n71 --> r32
-  n78 --> r32
-  r32 --> n79
+  n77 --> r32
+  r32 --> n78
   r33{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-DOUBLE-<br/>BRANCHES<br/>proved"}
   class r33 proved
   n54 --> r33
-  n65 --> r33
+  n64 --> r33
   n50 --> r33
   n52 --> r33
-  r33 --> n70
+  r33 --> n69
   r34{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-DOUBLE-<br/>LEADING-PAIRS<br/>proved"}
   class r34 proved
   n47 --> r34
@@ -7723,26 +7732,26 @@ flowchart LR
   r36 --> n47
   r37{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-MULTIPLICITY-TWO-<br/>OUTER-PROFILES<br/>+1 omitted proof premise<br/>proved"}
   class r37 proved
-  n63 --> r37
-  n60 --> r37
-  r37 --> n67
+  n62 --> r37
+  n59 --> r37
+  r37 --> n66
   r38{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-NONHIGH-DOUBLE-ENDS<br/>proved"}
   class r38 proved
-  n65 --> r38
-  n62 --> r38
-  r38 --> n71
+  n64 --> r38
+  n61 --> r38
+  r38 --> n70
   r39{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-BRANCH-<br/>SEMIGROUP<br/>proved"}
   class r39 proved
-  n59 --> r39
+  n58 --> r39
   n50 --> r39
   n49 --> r39
-  r39 --> n60
+  r39 --> n59
   r40{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-DOUBLE-<br/>ALGEBRA<br/>proved"}
   class r40 proved
-  n65 --> r40
-  n60 --> r40
-  n63 --> r40
-  r40 --> n72
+  n64 --> r40
+  n59 --> r40
+  n62 --> r40
+  r40 --> n71
   r41{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-FIBRE-PROFILE<br/>+2 omitted proof premises<br/>proved"}
   class r41 proved
   n51 --> r41
@@ -7750,40 +7759,40 @@ flowchart LR
   r41 --> n55
   r42{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-LOCAL-DEGREES<br/>proved"}
   class r42 proved
-  n61 --> r42
   n60 --> r42
-  r42 --> n63
+  n59 --> r42
+  r42 --> n62
   r43{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-RANK-ZERO-<br/>OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
-  n63 --> r43
-  r43 --> n68
+  n62 --> r43
+  r43 --> n67
   r44{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-POLAR-NORM<br/>proved"}
   class r44 proved
-  n59 --> r44
+  n58 --> r44
   n53 --> r44
   n50 --> r44
-  r44 --> n61
+  r44 --> n60
   r45{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-POSITION-LIFT-<br/>UNSATURATED<br/>proved"}
   class r45 proved
-  n65 --> r45
+  n64 --> r45
   n49 --> r45
   n53 --> r45
-  r45 --> n73
+  r45 --> n72
   r46{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-QUADRATIC-CHARTS<br/>proved"}
   class r46 proved
   n48 --> r46
   r46 --> n50
   r47{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-RESIDUE-COVER<br/>+1 omitted proof premise<br/>proved"}
   class r47 proved
-  n59 --> r47
+  n58 --> r47
   n49 --> r47
-  r47 --> n62
+  r47 --> n61
   r48{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-RESIDUE-<br/>PERMUTATION-LIFTING<br/>+1 omitted proof premise<br/>proved"}
   class r48 proved
-  n62 --> r48
-  n60 --> r48
+  n61 --> r48
+  n59 --> r48
   n50 --> r48
-  r48 --> n66
+  r48 --> n65
   r49{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-SHARED-RESULTANT<br/>+1 omitted proof premise<br/>proved"}
   class r49 proved
   n47 --> r49
@@ -7795,25 +7804,25 @@ flowchart LR
   r51{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-FIBRE-<br/>POLES<br/>+1 omitted proof premise<br/>proved"}
   class r51 proved
   n52 --> r51
-  n57 --> r51
-  r51 --> n58
+  n56 --> r51
+  r51 --> n57
   r52{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-FIBRE-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
   class r52 proved
-  n58 --> r52
-  n66 --> r52
+  n57 --> r52
+  n65 --> r52
   n50 --> r52
-  r52 --> n75
+  r52 --> n74
   r53{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-POLAR-<br/>NORM<br/>proved"}
   class r53 proved
-  n61 --> r53
-  n59 --> r53
-  r53 --> n64
+  n60 --> r53
+  n58 --> r53
+  r53 --> n63
   r54{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-UNSPLIT-OUTER-<br/>PROFILE<br/>proved"}
   class r54 proved
   n55 --> r54
-  n57 --> r54
+  n56 --> r54
   n49 --> r54
-  r54 --> n59
+  r54 --> n58
   r55{"AND<br/>DERIVE-DIX-ORDER-TWELVE-<br/>LEADING-FACTOR-TREE-<br/>CLASSIFICATION<br/>+2 omitted proof premises<br/>proved"}
   class r55 proved
   n29 --> r55
@@ -7889,7 +7898,7 @@ flowchart LR
   r72{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-DEGREE-PAIR-BOUNDS<br/>+3 omitted proof premises<br/>proved"}
   class r72 proved
   n35 --> r72
-  r72 --> n56
+  r72 --> n79
   r73{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-INFINITY-DEGREE-BOUND<br/>+1 pinned source<br/>proved"}
   class r73 proved
   n28 --> r73
@@ -14367,6 +14376,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (1024 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (1025 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

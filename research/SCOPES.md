@@ -39972,6 +39972,132 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-ALL-ROOT-RECURSION
+
+[A necessary recursion at all roots exceeding the face threshold](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** For Laurent polynomial Keller pairs on an x^(1/ell) lattice with proportional highest monomials as in the lemma, a nonterminal split satisfies the stated partition test. Each root with cr>1 must give a new feasible state of strictly smaller height. The test is necessary only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-135-FIRST-FACES
+
+[Five possible first faces for plane counterexamples through total degree 135](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** A characteristic-zero plane counterexample with maximum total degree at most 135 would admit a normalization in the five-row table. This tests all 1812 initial states after the common partial-degree bound without assuming completeness of any chain census.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-135-SCALAR-REDUCTION
+
+[Scalar slopes remove two first faces and two partitions](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** The only rows remaining from the first-face table are the (96,128) row, the (88,132) row and the (90,135) row with partition 8+1+1+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-TOTAL-DEGREE-127
+
+[Planar inversion through degree 127 using the first-face table](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** In characteristic zero planar Keller maps with maximum component total degree at most 127 are invertible. The first-face table and the scalar cut suffice for this bound, independently of the degree-128 trace or the degree-132 calculation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FOURTH-SLOPE-OPPOSITE-CHART
+
+[Full opposite chart at the fourth slope for the degree-128 and degree-132 rows](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** The two specified normalized rows of degrees (96,128) and (88,132) give regular outputs in the chart x=v^3 z+g(v), y=1/v with the full z-degree and the prescribed ordinary top, including for the square primitive base at (8,24).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-F24-TRACE-EXCLUSION
+
+[The fibre trace excludes the degree-128 F24 row](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** The normalized F24 row of degrees (96,128) in the table is impossible. The nine-root second moment cannot vanish. Counting all 24 sheets gives a single simple pole, whereas the opposite chart requires total pole order at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-132-SYSTEM-EXCLUSION
+
+[Admission and finite obstruction for the degree-132 row at (11,33)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** The normalized (88,132) row in the table enters the polynomial system (S1)–(S3) of Niedbala Giraudin 2611.00724v2, Section 6. The two conjugate leading solutions have incompatible extension conditions through deficit twelve. No census or successor hypothesis is imported.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-TOTAL-DEGREE-134
+
+[Planar inversion through total degree 134](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** Over any characteristic-zero field, every polynomial map of the plane with nonzero constant Jacobian and maximum component total degree at most 134 has a polynomial inverse. The argument uses the partial-degree-29 theorem and a separate all-root recursion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-135-RESIDUAL
+
+[The single remaining degree-135 first face and its root partition](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md)
+
+**Exact scope:** Any plane counterexample of maximum total degree at most 135 admits a normalized representative with total degrees (90,135), common partial degrees (24,36), and (3,-1) base x H(xy^3) with nonzero roots of multiplicities 8,1,1,1. No existence assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -40460,10 +40586,15 @@ Tracked obligations from the catalogue:
 | JAC-PF188 | claim | proved / partial | There is NO actual noninvertible complex plane Keller pair with a target coordinate of ruling degree6 in the retained complete marked quadratic source-image model. All leading degrees, all actual A slopes, any number of supports and arbitrary source/companion coefficient degrees are covered. After PF187 every first quartic is a square; for its generic first deformation m<2L, two same-constant moment identities have a nonzero aligned vector with strictly increasing pole order r*(2L-m)+ell/2 above the retained finite-cluster bound. At m=2L, the full first parameter response at BOTH square centers is quadratic and exhausts all four escaping roots, forbidding every actual polynomial-mate pole. Complete original-end coverage requires an A pole, giving the contradiction. There is no surviving D33, larger-D or central-residue subcase inside this ruling-six model. Applying the model to broader global cases still requires its structural coverage/import inputs; higher rulings, other deck classes, target derivative/trace integrality, HC4 and JC2 remain open. | [jacobian/affine-complements/RULING_SIX_SQUARE_DEFORMATION_AND_MARKED_QUADRATIC_EXCLUSION.md](jacobian/affine-complements/RULING_SIX_SQUARE_DEFORMATION_AND_MARKED_QUADRATIC_EXCLUSION.md): Sections1-7, generic deformation split, full-unit nonzero two-moment vector, every cap response and complete original-end contradiction |
 | JAC-PF185 | claim | proved / partial | In the entire D30 class retained by PF184, the actual globally reduced companion has deg_w Q=27, equivalently top odd companion index k=9. A third moment relation has only the controlled c_-1*M/h term, of pole order<=14. Cubic-balance moment coefficients exclude both other odd congruence classes and every k=3 mod6 with k>=15 without an assumed degree cutoff. The remaining k=3 case would give at most four total poles on all four quartic sheets, contradicting b_field=8. This gate fixes the companion degree without a coefficient-degree cutoff; PF186 subsequently excludes its compatibility by an adapted zero moment and closes the entire D30 class. The full source-image/import and trace-integrality obligations remain open. | [jacobian/affine-complements/RULING_SIX_CUBIC_BALANCE_COMPANION_DEGREE_TWENTY_SEVEN.md](jacobian/affine-complements/RULING_SIX_CUBIC_BALANCE_COMPANION_DEGREE_TWENTY_SEVEN.md): Sections1-6, constant prefix, three moments for arbitrary odd indices, and complete k=3 exclusion |
 | JAC-PF186 | claim | proved / partial | The ENTIRE leading D=30 class is excluded for actual complex whole-plane Keller targets of ruling6 in the complete marked quadratic source-image model, with unrestricted source coefficient degrees and unrestricted reduced companion degree. For a=-K/(2h), the adapted cubic weight w*(w-a)^2/a annihilates the inverse-half-power residue exactly and gives a zero constant-coefficient companion relation. Its finite root-cluster contribution has pole order<=7, while the required k=9 character has exact pole14 and every smaller positive odd character has pole<=13. The adapted and quartic centers differ by a bounded term; all two finite and four escaping roots are retained. The alternative arbitrary-index proof excludes every k=3 mod6 without a cutoff. Together with prior D24/D27 exclusions and 3 dividing D, this forces D>=33, intermediate generic degree>=7 and original generic degree>=14. These are intermediate necessary bounds on a hypothetical ruling-six model, not a surviving frontier: PF187/188 subsequently exclude the entire retained marked quadratic ruling-six class. Broader global model/import coverage, higher rulings and automatic target/trace integrality remain open. | [jacobian/affine-complements/RULING_SIX_ADAPTED_CUBIC_MOMENT_AND_DEGREE30_EXCLUSION.md](jacobian/affine-complements/RULING_SIX_ADAPTED_CUBIC_MOMENT_AND_DEGREE30_EXCLUSION.md): Sections1-8, exact negative-character cancellation, bounded center mismatch, finite-cluster bound, unique weighted top pole and degree33 corollary |
-| JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124 | claim | conditional / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=124. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
-| JC2-DEGREE-124 | claim | conditional / partial | Every complex polynomial plane Keller map of maximum component degree at most 124 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
-| EXT-JC2-DEGREE-107 | claim | conditional / partial | Every complex polynomial plane Keller map whose maximum component degree is at most 107 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
-| JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107 | claim | conditional / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=107. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
+| JAC-DIX-MOMENTUM-FRAME-MINIMUM-42 | claim | proved / partial | In the shared-resultant planar (12,42) setting, every element of X-degree below 42 is in k[P,Q²] for the normalized pair. The minimum over all polynomial target automorphisms of the maximum of the two X-degrees is exactly 42, also after any polynomial source automorphism preserving k[x]. No claim for other pencils. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Sharp momentum obstruction and other source frames |
+| JAC-MAX11-MOMENTUM-FRAME-ORDER-OBSTRUCTION | claim | proved / partial | For planar pairs covered by the shared-resultant (12,42) graded-algebra theorem, every nonconstant element of k[P,Q] has X-degree at least 12. No polynomial target change can give two momentum degrees at most 11 in a polynomial source frame preserving the position pencil k[x]. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, shared-resultant planar (12,42) |
+| JAC-DIX-COMMON-FRAME-TESTS-EXCLUDED-IN-TWO-DIRECTIONS | claim | proved / partial | In the normalized immersed fold longitude and the shared-resultant planar (12,42) position pencil, the lower bounds 60 and 42 exceed both common degree caps 23 and 24. This excludes applications in those directions only. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Sharp momentum obstruction and other source frames |
+| EXT-JC2-GIRAUDIN-2611-00733V2 | claim | proved / partial | Standard (3,2) or (2,3), starting triple ((9,36),(1,0),(9,-2)), prescribed successor and h=(t-c)^4; no such pair. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
+| EXT-JC2-GIRAUDIN-2611-00944V1 | claim | proved / partial | Minimal standard (2,3) complete chain (9,36),(9,24),(11/3,8); the k=4 branch relies on GGHV census completeness. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
+| JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124 | claim | proved / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=124. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
+| JC2-DEGREE-124 | claim | proved / partial | Every complex polynomial plane Keller map of maximum component degree at most 124 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
+| EXT-JC2-DEGREE-107 | claim | proved / partial | Every complex polynomial plane Keller map whose maximum component degree is at most 107 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
+| JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107 | claim | proved / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=107. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
 | JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334 | claim | conditional / partial | Through 120 sheets at most 334 labeled profiles can occur with both degree tests, with the pencil minimum and without the three local exclusions. The set differences are computed from the full 346-label list. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The new counts |
 | JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342 | claim | conditional / partial | Through 120 sheets at most 342 labeled profiles can occur with both degree tests, without the pencil minimum and without the three local exclusions. The set differences are computed from the full 383-label list. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The new counts |
 | JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-335 | claim | conditional / partial | Through 120 sheets at most 335 labeled profiles can occur with the pencil minimum and without the three local exclusions after applying the total degree cutoff. This removes E and uses no partial degrees. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The new counts |
@@ -40479,21 +40610,16 @@ Tracked obligations from the catalogue:
 | JAC-OREVKOV-PROFILE-COUNT-120-354 | claim | conditional / partial | At most 354 labeled profiles through 120 can occur, with the minimum test, local patterns and plane degree cutoff. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The next two profiles |
 | JAC-OREVKOV-TWENTY-ONE-FRONTIER | claim | conditional / partial | With the stated inputs an Orevkov map at twenty-one sheets has the marked profile G or H. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): At twenty-one sheets |
 | JAC-OREVKOV-TWENTY-ONE-ONLY-J | claim | conditional / partial | Under the boundary and degree inputs, any map at N=21 must have row J. The total degree test removes the fourth row, and the two rulings remove G and H. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): At twenty-one sheets, conditional corollary |
-| JAC-WITT-EVENTUAL-DEGREE-125 | claim | conditional / partial | All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(124). The maximum total component degree is at least 125. Includes (1) for every odd prime. | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap, consequences for (1) |
-| JAC-DIX-MOMENTUM-FRAME-MINIMUM-42 | claim | proved / partial | In the shared-resultant planar (12,42) setting, every element of X-degree below 42 is in k[P,Q²] for the normalized pair. The minimum over all polynomial target automorphisms of the maximum of the two X-degrees is exactly 42, also after any polynomial source automorphism preserving k[x]. No claim for other pencils. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Sharp momentum obstruction and other source frames |
-| JAC-MAX11-MOMENTUM-FRAME-ORDER-OBSTRUCTION | claim | proved / partial | For planar pairs covered by the shared-resultant (12,42) graded-algebra theorem, every nonconstant element of k[P,Q] has X-degree at least 12. No polynomial target change can give two momentum degrees at most 11 in a polynomial source frame preserving the position pencil k[x]. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, shared-resultant planar (12,42) |
+| JAC-WITT-EVENTUAL-DEGREE-125 | claim | proved / partial | All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(124). The maximum total component degree is at least 125. Includes (1) for every odd prime. | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap, consequences for (1) |
 | EXT-JC2-DEGREE-104 | claim | proved / partial | Every complex polynomial plane Keller map (P,Q) with max(deg P, deg Q) <= 104 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104 | claim | proved / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=104. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
-| JAC-WITT-EVENTUAL-DEGREE-108 | claim | conditional / partial | All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(107). The maximum total component degree is at least 108. Includes (1) for every odd prime. | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap, consequences for (1) |
-| JAC-DIX-COMMON-FRAME-TESTS-EXCLUDED-IN-TWO-DIRECTIONS | claim | proved / partial | In the normalized immersed fold longitude and the shared-resultant planar (12,42) position pencil, the lower bounds 60 and 42 exceed both common degree caps 23 and 24. This excludes applications in those directions only. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Sharp momentum obstruction and other source frames |
+| JAC-WITT-EVENTUAL-DEGREE-108 | claim | proved / partial | All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(107). The maximum total component degree is at least 108. Includes (1) for every odd prime. | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap, consequences for (1) |
 | JAC-OREVKOV-TEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map in the sense of Adachi I Definition 1.1 has topological degree at least ten. | [jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md](jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md): Transfer to Orevkov maps |
 | JAC-WITT-EVENTUAL-DEGREE-105 | claim | proved / partial | All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(104). The maximum total component degree is at least 105. Includes (1) for every odd prime. | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap, consequences for (1) |
 | JAC-OREVKOV-TWELVE-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least twelve. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): Implications for maps |
 | JAC-OREVKOV-FOURTEEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 14. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): Implications for maps |
 | JAC-OREVKOV-FIFTEEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 15. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): Implications for maps |
 | JAC-OREVKOV-EIGHTEEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 18. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The next two profiles |
-| EXT-JC2-GIRAUDIN-2611-00733V2 | claim | proved / partial | Standard (3,2) or (2,3), starting triple ((9,36),(1,0),(9,-2)), prescribed successor and h=(t-c)^4; no such pair. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
-| EXT-JC2-GIRAUDIN-2611-00944V1 | claim | proved / partial | Minimal standard (2,3) complete chain (9,36),(9,24),(11/3,8); the k=4 branch relies on GGHV census completeness. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | JAC-OREVKOV-TWENTY-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least twenty. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The eighteen-sheet question |
 | JAC-OREVKOV-TWENTY-ONE-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 21. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The partial-degree filter |
 | JAC-OREVKOV-TWENTY-TWO-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 22. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): At twenty-one sheets |
@@ -41910,8 +42036,8 @@ Tracked obligations from the catalogue:
 | HESSIAN-CYCLIC-INTERMEDIATE-SHARP-MONOMIAL-REPLICA-DEGREE | claim | proved / partial | For any proper embedded intermediate E of an actual complex plane Keller extension with L/E cyclic Galois and m=[L:E], the minimum degree of a monomial weight over all polynomial source frames in which it preserves E is m−1. The cyclic deck construction attains it. | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 5, equations (11)–(12), the converse, and the lower bound from (7) |
 | HESSIAN-INTERMEDIATE-ADMITS-MONOMIAL-SOURCE-REPLICA | claim | open / partial | For a fixed embedded intermediate F⊆E⊊L in an actual complex polynomial plane Keller extension, some polynomial source frame admits a nonzero monomial replica c(y−a)^k∂_x preserving E. | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 5, equations (11)–(12) and converse from the cyclic source-image theorem |
 | HESSIAN-INTERMEDIATE-CYCLIC-GALOIS | claim | open / partial | For a fixed embedded intermediate F⊆E⊊L in an actual complex polynomial plane Keller extension, L/E is cyclic Galois. | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 5, cyclic fixed field and converse |
-| HESS-HC4-DEGREE-125 | claim | conditional / partial | Every complex four-variable polynomial potential of total degree at most 125 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
-| HESS-HC4-DEGREE-108 | claim | conditional / partial | Every complex four-variable polynomial potential of total degree at most 108 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
+| HESS-HC4-DEGREE-125 | claim | proved / partial | Every complex four-variable polynomial potential of total degree at most 125 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
+| HESS-HC4-DEGREE-108 | claim | proved / partial | Every complex four-variable polynomial potential of total degree at most 108 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | HESS-HC4-DEGREE-105 | claim | proved / partial | Every complex four-variable polynomial potential of total degree at most 105 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 
 ### Topic obligations
@@ -62510,13 +62636,13 @@ Tracked obligations from the catalogue:
 | DIX-POLYNOMIAL-FOUR-SIX-EXACT-DOUBLE-ROOT-EXCLUSION | claim | proved / partial | A characteristic-zero actual polynomial Weyl pair of orders four and six with leading coefficients proportional to h² and h³ cannot have nonzero constant commutator if h has any root of multiplicity exactly two over an algebraic closure. There is no bound on deg h. | [dixmier/dixmier-formal-lifting/LOW_DEGREE_LEADING_FACTOR_POLYNOMIAL_FOUR_SIX_EXCLUSION.md](dixmier/dixmier-formal-lifting/LOW_DEGREE_LEADING_FACTOR_POLYNOMIAL_FOUR_SIX_EXCLUSION.md): PolynomialFourSixExactDoubleRootExclusion |
 | GOAL-DIX-RANK2-POSITIONAL | goal | open / partial | Every endomorphism of the second Weyl algebra over C sending both positions into the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
 | DIX-POLYNOMIAL-WEYL-PROPER-ORDER-TWELVE-BOUND | claim | proved / complete | In a proper characteristic-zero polynomial Weyl pair with nonzero scalar commutator, each differential order is composite and at least twelve. The order-eight theorem excludes orders below ten, and the primitive-factor corollary excludes ten and eleven. | [dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_PRIMITIVE_LEADING_FACTOR_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_PRIMITIVE_LEADING_FACTOR_OBSTRUCTION.md): PolynomialWeylProperOrderTwelveBound |
-| DIX-RANK2-POSITIONAL-DEGREE-124 | claim | conditional / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 124 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
-| DIX-RANK2-POSITIONAL-DEGREE-107 | claim | conditional / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 107 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
 | JAC-DIX-MOMENTUM-FRAME-MINIMUM-42 | claim | proved / partial | In the shared-resultant planar (12,42) setting, every element of X-degree below 42 is in k[P,Q²] for the normalized pair. The minimum over all polynomial target automorphisms of the maximum of the two X-degrees is exactly 42, also after any polynomial source automorphism preserving k[x]. No claim for other pencils. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Sharp momentum obstruction and other source frames |
 | JAC-MAX11-MOMENTUM-FRAME-ORDER-OBSTRUCTION | claim | proved / partial | For planar pairs covered by the shared-resultant (12,42) graded-algebra theorem, every nonconstant element of k[P,Q] has X-degree at least 12. No polynomial target change can give two momentum degrees at most 11 in a polynomial source frame preserving the position pencil k[x]. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, shared-resultant planar (12,42) |
-| DIX-POLYNOMIAL-WEYL-ORDER-TEN-DEGREE-THIRTY-EXCLUSION-UNDER-PLANAR-107 | claim | conditional / complete | Assuming complex planar Keller inversion through maximum component degree 107, a proper characteristic-zero polynomial Weyl pair with an order-ten member has common leading-factor degree d>=35 after fixed-member reduction to orders 10,15. | see incoming proof routes |
+| DIX-RANK2-POSITIONAL-DEGREE-124 | claim | proved / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 124 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
+| DIX-RANK2-POSITIONAL-DEGREE-107 | claim | proved / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 107 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
+| DIX-POLYNOMIAL-WEYL-ORDER-TEN-DEGREE-THIRTY-EXCLUSION-UNDER-PLANAR-107 | claim | proved / complete | Assuming complex planar Keller inversion through maximum component degree 107, a proper characteristic-zero polynomial Weyl pair with an order-ten member has common leading-factor degree d>=35 after fixed-member reduction to orders 10,15. | see incoming proof routes |
 | DIX-RANK2-POSITIONAL-DEGREE-104 | claim | proved / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 104 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
-| DIX-POLYNOMIAL-GCD-THREE-DEGREE-PAIR-BOUND-UNDER-PLANAR-107 | claim | conditional / complete | Assuming inversion of complex plane Keller maps of maximum component degree at most 107, an actual characteristic-zero polynomial Weyl pair of nondividing differential orders of gcd three would have larger normalized Bernstein degree b(d+3)>=108, where d is the degree of the common leading factor. | see incoming proof routes |
+| DIX-POLYNOMIAL-GCD-THREE-DEGREE-PAIR-BOUND-UNDER-PLANAR-107 | claim | proved / complete | Assuming inversion of complex plane Keller maps of maximum component degree at most 107, an actual characteristic-zero polynomial Weyl pair of nondividing differential orders of gcd three would have larger normalized Bernstein degree b(d+3)>=108, where d is the degree of the common leading factor. | see incoming proof routes |
 
 ### Topic obligations
 

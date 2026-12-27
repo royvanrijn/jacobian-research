@@ -426,6 +426,15 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Partial-degree gcd four forces degrees at least 36 and 52 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | Planar inversion through common partial degree twenty-nine | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | Sextic inversion from a quintic generic fibre chart with a common leading zero | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| A necessary recursion at all roots exceeding the face threshold | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| Five possible first faces for plane counterexamples through total degree 135 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| Scalar slopes remove two first faces and two partitions | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| Planar inversion through degree 127 using the first-face table | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| Full opposite chart at the fourth slope for the degree-128 and degree-132 rows | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| The fibre trace excludes the degree-128 F24 row | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| Admission and finite obstruction for the degree-132 row at (11,33) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| Planar inversion through total degree 134 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
+| The single remaining degree-135 first face and its root partition | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
