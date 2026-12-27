@@ -407968,7 +407968,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
+            "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -409145,11 +409145,16 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
             "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
             "locator": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Handle central displacement and skew width laws beyond BPC2 (2) by retaining the residual angular cost on long runs. BPC4 rules out automatic entry from balance. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control the central displacement and near-missing labels beyond SCP (1)–(2). SCP3 (7) already pays for the signed projection defect through an independent Gaussian path. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414598,7 +414603,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
+            "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415775,9 +415780,14 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
             "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
             "locator": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
           }
         ],
-        "next_action": "Handle central displacement and skew width laws beyond BPC2 (2) by retaining the residual angular cost on long runs. BPC4 rules out automatic entry from balance. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control the central displacement and near-missing labels beyond SCP (1)–(2). SCP3 (7) already pays for the signed projection defect through an independent Gaussian path. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454660,7 +454670,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
+            "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -454887,10 +454897,15 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
             "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
             "locator": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Handle central displacement and skew width laws beyond BPC2 (2) by retaining the residual angular cost on long runs. BPC4 rules out automatic entry from balance. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control the central displacement and near-missing labels beyond SCP (1)–(2). SCP3 (7) already pays for the signed projection defect through an independent Gaussian path. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -500665,6 +500680,203 @@
             "path": "plurality-stability/check_three_cell_balanced_projection.py",
             "sha256": "e0b96f4be3e444832089eaf4d1765bd682202e786d184dfd50f538b27c26babd",
             "locator": "Directed scalar checks for BPC4"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SKEW-PROJECTION-SUPPORT",
+        "title": "Only a rare set carries the opposing excess",
+        "kind": "claim",
+        "scope": "Under SCP1, the common projection on a label disk centered by the constrained convex minimization has the signed defect estimate (3). The opposing excess is supported on at most .001 of Gaussian radial mass, with a separate debit for central exceptions.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP1 (3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC1 translated disk"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+        "title": "Simultaneous angular costs for the opposing excess and exterior drift",
+        "kind": "claim",
+        "scope": "Under SCP1 the actual negative angular comparison on pairs avoiding B pays for the projected field and costs (4) and (5) simultaneously. The opposing cost applies to all step lengths.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP2 (4)–(6)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_skew_path.py",
+            "sha256": "d80a56e10c76370843398e13f3131acdb7ca919242a943076430de3924f1801c",
+            "locator": "Directed scalar checks for SCP2 (4)–(6)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF3 (6)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF1 saturated angular cost"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1 Bessel inequalities"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SKEW-PATH-COST",
+        "title": "Independent Gaussian endpoints charge the entire residual mean",
+        "kind": "claim",
+        "scope": "Under SCP1–SCP2 the integral of (4) is at least 4.1 h t^2, where t is the positive part of the projected mean norm less the central exception allowance.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP3 (7)–(8)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_skew_path.py",
+            "sha256": "d80a56e10c76370843398e13f3131acdb7ca919242a943076430de3924f1801c",
+            "locator": "Directed scalar checks for SCP3 (7)–(8)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_INDEPENDENT_ENDPOINT_PATH.md",
+            "sha256": "6d9b304bb14c834a935299036901df52157b171ba79553f130a03c2544b83951",
+            "locator": "Independent endpoint construction"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SKEW-REFLECTED-ROW",
+        "title": "A width floor decaying with radius and a localized error estimate",
+        "kind": "claim",
+        "scope": "For either SCP outer hypothesis under (1), the reflected and exceptional rows obey (9), with no separate price for long runs. In (2) the required fraction tends to zero at each fixed positive radius as correlation tends to one.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP4 (9)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_skew_path.py",
+            "sha256": "d80a56e10c76370843398e13f3131acdb7ca919242a943076430de3924f1801c",
+            "locator": "Directed scalar checks for SCP4 (9)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC3 fixed disk drift"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF4–CWF5 local trace and mixed products"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1 reflected row"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SKEW-PATH",
+        "title": "Three-cell comparison without directional balance or radial run tests",
+        "kind": "claim",
+        "scope": "For ordinary balanced planar three-cell partitions at .93 <= r < 1 let h=sqrt(1-r^2), L=sqrt(log(10^14/h^4)/.43). Under SCP1 (1) on x <= Lh, each outer fraction at least .115 Lh/x + .037h or deviation at most .04 from Lh to 5 with free exterior suffices for strict comparison up to simplex symmetries.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP5 absorption and comparison"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_skew_path.py",
+            "sha256": "d80a56e10c76370843398e13f3131acdb7ca919242a943076430de3924f1801c",
+            "locator": "Directed scalar checks for SCP5 absorption and comparison"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF3 (8)–(9)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SKEW-PATH-EXAMPLE",
+        "title": "Strict exclusion of every angular realization of the skew law",
+        "kind": "claim",
+        "scope": "Every angular realization of the BPC4 balanced law at h=10^(-5) is strictly worse than the regular tripod with its original shorter central disk.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+            "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+            "locator": "SCP5 final example"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_skew_path.py",
+            "sha256": "d80a56e10c76370843398e13f3131acdb7ca919242a943076430de3924f1801c",
+            "locator": "Directed scalar checks for SCP5 final example"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC4 skew example"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
           }
         ]
       }
@@ -742253,7 +742465,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
+          "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -742268,7 +742480,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
+          "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -779750,6 +779962,89 @@
           "path": "factorial/image-rigidity/SFC_FIVE_TERM_WEIGHT_CANCELLATION.md",
           "sha256": "f785df93d54d170b991b6d0213916d0f6ec61e9fb56da09ab3fbaf9b2dea444c",
           "locator": "Theorem (1), layer expansion (2)–(4), difference equations (5), five-term cancellation and first correction."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+        "premises": [
+          "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+          "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+          "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+          "PIS-THREE-CELL-SKEW-PROJECTION-SUPPORT"
+        ],
+        "conclusion": "PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+          "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+          "locator": "SCP2 (4)–(6)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SKEW-PATH-COST",
+        "premises": [
+          "PIS-THREE-CELL-INDEPENDENT-ENDPOINT-PATH",
+          "PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+          "PIS-THREE-CELL-SKEW-PROJECTION-SUPPORT"
+        ],
+        "conclusion": "PIS-THREE-CELL-SKEW-PATH-COST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+          "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+          "locator": "SCP3 (7)–(8)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SKEW-REFLECTED-ROW",
+        "premises": [
+          "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+          "PIS-THREE-CELL-CLIPPED-SPARSE-WIDTH-FLOW",
+          "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+          "PIS-THREE-CELL-SKEW-PAIR-RESERVE"
+        ],
+        "conclusion": "PIS-THREE-CELL-SKEW-REFLECTED-ROW",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+          "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+          "locator": "SCP4 (9)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SKEW-PATH",
+        "premises": [
+          "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+          "PIS-THREE-CELL-SKEW-PATH-COST",
+          "PIS-THREE-CELL-SKEW-REFLECTED-ROW"
+        ],
+        "conclusion": "PIS-THREE-CELL-SKEW-PATH",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+          "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+          "locator": "SCP5 absorption and comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SKEW-PATH-EXAMPLE",
+        "premises": [
+          "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW",
+          "PIS-THREE-CELL-SKEW-PATH"
+        ],
+        "conclusion": "PIS-THREE-CELL-SKEW-PATH-EXAMPLE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+          "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+          "locator": "SCP5 final example"
         },
         "dependency_coverage": "partial"
       }
@@ -1194859,7 +1195154,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
+          "sha256": "83204547212f0d1612845de35b779048183c40c654eeb79d06b44fd67def0252",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1195370,7 +1195665,13 @@
             "PIS-THREE-CELL-LABEL-DISK-CENTER",
             "PIS-THREE-CELL-BALANCED-PROJECTION",
             "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
-            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW"
+            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW",
+            "PIS-THREE-CELL-SKEW-PROJECTION-SUPPORT",
+            "PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+            "PIS-THREE-CELL-SKEW-PATH-COST",
+            "PIS-THREE-CELL-SKEW-REFLECTED-ROW",
+            "PIS-THREE-CELL-SKEW-PATH",
+            "PIS-THREE-CELL-SKEW-PATH-EXAMPLE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1253319,6 +1253620,65 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks of angular and trace costs, exterior drift and the skew example in BPC2–BPC4."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SKEW_PATH.md",
+          "sha256": "02f8ee36ceb48f66a6b0ea7a73634888093efc816df4158510dc7ac89e6ac4d8",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SKEW-PROJECTION-SUPPORT",
+            "PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+            "PIS-THREE-CELL-SKEW-PATH-COST",
+            "PIS-THREE-CELL-SKEW-REFLECTED-ROW",
+            "PIS-THREE-CELL-SKEW-PATH",
+            "PIS-THREE-CELL-SKEW-PATH-EXAMPLE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW",
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-CLIPPED-SPARSE-WIDTH-FLOW",
+            "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-INDEPENDENT-ENDPOINT-PATH",
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "SCP1–SCP5 remove the projected mean test with explicit central tolerances and either a decaying outer width floor or the fixed disk bound. The BPC4 skew example is strictly excluded. General central and missing-label control remain open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_skew_path.py",
+          "sha256": "d80a56e10c76370843398e13f3131acdb7ca919242a943076430de3924f1801c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SKEW-PAIR-RESERVE",
+            "PIS-THREE-CELL-SKEW-PATH-COST",
+            "PIS-THREE-CELL-SKEW-REFLECTED-ROW",
+            "PIS-THREE-CELL-SKEW-PATH",
+            "PIS-THREE-CELL-SKEW-PATH-EXAMPLE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW",
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-CLIPPED-SPARSE-WIDTH-FLOW",
+            "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-INDEPENDENT-ENDPOINT-PATH",
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of angular reserves, independent endpoints, decaying floors, central exception costs, absorption and the BPC4 example."
         }
       ]
     },

@@ -746,6 +746,19 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Independent Gaussian paths for skew widths SCP1–SCP5](THREE_CELL_SKEW_PATH.md)
+remove the projected mean test and all run conditions with a
+smaller central tolerance. For \(.93\le r<1\), put
+\(h=\sqrt{1-r^2}\), \(L=\sqrt{\log(10^{14}/h^4)/.43}\),
+\(x=|X_{\rm plane}|/\sqrt2\). Require width deviation at most
+\(.014h/3000\) through \(Lh\) except on a set of length at most
+\(.00005h^2\) in \([0,Lh/5]\). Outside, each fraction at least
+\(.115Lh/x+.037h\) suffices. Alternatively, deviation at most
+.04 from \(Lh\) to 5 suffices with arbitrary widths beyond 5.
+The BPC4 skew profile is excluded at its original parameters.
+The required central control and the general case of missing
+labels remain open.
+
 [Balanced projections BPC1–BPC4](THREE_CELL_BALANCED_PROJECTION.md)
 handle broad annuli without any repeated width strips for
 \(.93\le r<1\). With \(h=\sqrt{1-r^2}\), project circular
