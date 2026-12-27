@@ -16,7 +16,9 @@ The [joint radical argument](#joint-radicals-at-the-pell-solution)
 gives a logarithmic asymptotic on every fixed polynomial unit range.
 The error saves a power of \(\log X\) for \(\epsilon_D\le D^\alpha\)
 with \(\alpha<3/2\), or for \(Q_D\le R_D^{1-\varepsilon}\) with
-fixed \(\varepsilon>0\). The determinant bounds below give separate
+fixed \(\varepsilon>0\). At distance two, [Problem G](#distance-two-and-sayims-problem-g)
+of Sayim's list has an affirmative answer for every positive exponent.
+The determinant bounds below give separate
 proofs on narrower ranges without the joint radical theorem.
 
 [Reuss, Theorem 4](sources/reuss-consecutive-1212.3150v2.pdf) gives
@@ -406,8 +408,117 @@ With Python 3.12.3 and \(\theta=1/64\), the internal run checked
 shared a prime. There were 1,160 large traces, 98,758 small-\(H\)
 cases and 81 selected divisors of \(H\). The split of \(R\) gave
 27,178 short ranges and 72,821 products with only large primes.
-These tests concern the arithmetic identities and cutoffs. The uniform
+A direct check of both neighbors found two centers at distance two.
+Generating the towers of (365.D3) by exact unit multiplication gave
+the same two centers, both with \(R_D>1\). These tests concern the
+arithmetic identities and cutoffs. The uniform
 bounds and asymptotics use the proofs above.
+
+## Distance two and Sayim's Problem G
+
+Let \(P_2(N)\) count the integers \(2\le n\le N\) with \(n-1,n+1\)
+powerful. Write \(\mathcal T\) for the odd squarefree \(D>1\) with
+\(T_D\) even. In [Sayim, Part II, §6.3 and Question II.8.1](https://raw.githubusercontent.com/berkay-yueksel-sayim/erdos-364-365-powerful-numbers-pell/142612d9d464761ddf0af18bc53076e1aa124343/papers/part-II_pairs-of-consecutive-and-near-consecutive-powerful-numbers.pdf#page=22),
+\(E_3(N)\) counts the \(D\in\mathcal T\) with \(R_D=1\) and
+\(T_D\le N\). [Problem G](https://github.com/berkay-yueksel-sayim/erdos-364-365-powerful-numbers-pell/blob/142612d9d464761ddf0af18bc53076e1aa124343/deposit/OPEN_PROBLEMS.md)
+asks for an exponent below \(61/180\).
+
+**Corollary (Distance two and first traces).**
+For every \(\eta>0\),
+\[
+ E_3(N)\le P_2(N)\ll_\eta N^\eta.                              \tag{365.D1}
+\]
+Moreover, for every fixed \(A\ge1\) there are only finitely many
+such centers \(n\) with \(n\le D^A\), where \(D\) is the squarefree
+part of \(n^2-1\).
+
+*Proof.* The center is even, since for odd \(n\) one neighbor is
+\(2\bmod 4\). Thus the neighbors are odd and coprime. Write
+\(n^2-1=DU^2\), with \(D>1\) since \(n^2-1\) lies strictly between
+consecutive squares. The neighbors are powerful exactly when
+\(D\mid U\). In particular a kernel in \(E_3(N)\) supplies the center
+\(T_D\), and distinct kernels give distinct centers.
+
+At the **actual** trace \(T=n\) one has \(R=1\), even if \(R_D>1\).
+Use (365.R2) with \(b=1,\ \theta=1/4\) for the finiteness assertion.
+All other centers up to \(N\) have \(D<N^{1/A}\), with
+\(O(\log(2N))\) powers per kernel since \(\epsilon_D\ge2+\sqrt3\).
+Take \(A>\max(1,1/\eta)\). For \(E_3\) alone there is at most one
+trace per kernel. This says nothing about finiteness when the trace
+can grow faster than every power of the kernel. \(\square\)
+
+There is also a direct proof of the count in (365.D1). The
+[#943 difference bound](ERDOS_943_TRUNCATED_VOJTA.md)
+applies to \((n+1)-(n-1)=2\) at height \(N+1\).
+The localization in terms of \(D\) gives the separate
+[empty-box conclusion for #364](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md#the-outside-kernel-in-the-joint-cells).
+
+**Proposition (Quantitative distance-two bound).**
+With \(\lambda(x)=\log\log\log x\), as \(n\) tends to infinity
+through the centers above,
+\[
+ \log D+2\log(U/\operatorname{rad}U)
+ \le (24\log 2+o(1))\frac{\log n}{\lambda(n)}.
+\]
+Consequently
+\[
+ \log P_2(N)\le(24\log 2+o(1))\frac{\log N}{\lambda(N)}.       \tag{365.D2}
+\]
+
+*Proof.* Apply the [rational radical loss (2a)](ERDOS_936_977_SIMPLE_DIVISORS.md#a-uniform-radical-estimate)
+to the primitive sum \((n-1)+2=n+1\). Its radical is
+\(2\operatorname{rad}U\) since \(U\) is odd and \(D\mid U\).
+Subtract twice the logarithm of this radical from
+\(\log(4(n^2-1))\) to obtain the left side exactly. The extra constant
+\(\log 4\) is absorbed by the error. This bounds \(\log D\)
+uniformly up to \(N\) by eventual monotonicity of \(\log n/\lambda(n)\).
+Counting kernels and then their powers as above proves (365.D2).
+This gives a second proof of both conclusions of the corollary.
+\(\square\)
+
+### What the tower rate measures
+
+**Proposition (Extended limit for distance two).**
+For any fixed subset \(\mathcal E\subseteq\mathcal T\), restrict
+\(P_2\) to centers with kernel in \(\mathcal E\). Then
+\[
+ \lim_{N\to\infty}\frac{P_{2,\mathcal E}(N)}{\log_{10}N}
+ =\sum_{D\in\mathcal E} w(D),\qquad
+ w(D)=\frac{1}{2R_D\log_{10}\epsilon_D}
+     =\frac{\log 10}{\tau_D},                                  \tag{365.D3}
+\]
+allowing \(+\infty\). For \(\mathcal E=\mathcal T\), boundedness
+of Sayim's partial sums in Question II.6.7 (Problem F) is therefore
+equivalent to \(P_2(N)=O(\log N)\) and implies an asymptotic with
+positive finite rate. Convergence in Question II.5.3 (Problem E)
+would suffice by the subseries comparison with (2).
+
+*Proof.* The parity argument in (2) shows that the even traces are
+precisely the odd powers for \(D\in\mathcal T\), and then \(U_D\)
+is odd. The condition \(D\mid U_{D,j}\) selects odd multiples of
+\(R_D\). For integral \(N\), \(T_{D,j}\le N\) is equivalent to
+\(\epsilon_D^j\le2N\) since \(2T_{D,j}=\epsilon_D^j+\epsilon_D^{-j}\)
+is an integer and \(0<\epsilon_D^{-j}<1\). Thus Sayim's tower sum
+(Proposition II.6.2) with \(t=\log_{10}(2N)\) reads
+\[
+ P_{2,\mathcal E}(N)=\sum_{D\in\mathcal E}
+                     \left\lfloor t w(D)+\tfrac12\right\rfloor.
+\]
+The term divided by \(t\) tends to \(w(D)\) and is at most \(2w(D)\),
+since it vanishes for \(tw(D)<1/2\). Use dominated convergence for
+a finite rate and finite subsums for an infinite rate. In particular
+one needs no separate estimate on the number of active towers for
+this limit. The kernel \(3\) gives a positive term.
+
+If \(T_D\le D^A\) throughout \(\mathcal E\), (365.R6) gives
+\[
+ P_{2,\mathcal E}(N)=t\sum_{D\in\mathcal E}w(D)
+                    +O_A(t/\log(2t))\qquad (N\ge2).
+\]
+Indeed rounding costs \(O(\sqrt t)\) for \(D\le\sqrt t\), and at
+most \(tw(D)\) per remaining kernel. This includes the sectors
+\(K_D\le\tau_D^B\) for fixed \(B>0\) with a \(B\)-dependent constant.
+Neither full rate is shown finite here. \(\square\)
 
 ## Logarithmic asymptotic for kernels with small common divisor
 

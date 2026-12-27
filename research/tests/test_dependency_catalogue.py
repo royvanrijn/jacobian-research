@@ -466,7 +466,6 @@ class RetainedDependencyTests(unittest.TestCase):
             self.assertEqual(state[key]["state"], "proved", key)
         # The averaged estimate still depends on the separate lattice-tail input.
         self.assertEqual(state[averaged]["state"], "open")
-        self.assertEqual(state["GAP-ERDOS-364-COUPLED-COLLISIONS"]["state"], "open")
         for source, blocked, surviving in (
             ("ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION", all_new, (strict,)),
             ("EXT-ARITH-TRAN-PLANE-CUBIC-DESCENT", (cubic, two, lift),
@@ -479,6 +478,23 @@ class RetainedDependencyTests(unittest.TestCase):
                 self.assertEqual(state[key]["state"], "open", key)
             for key in surviving:
                 self.assertEqual(state[key]["state"], "proved", key)
+
+    def test_outside_kernel_closes_joint_boxes_by_two_routes(self):
+        pell = "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT"
+        loss = "ARITH-ABC-RADICAL-LOG-LOSS"
+        targets = ("ARITH-ERDOS365-DISTANCE-TWO-SAYIM-G",
+                   "GAP-ERDOS-364-COUPLED-COLLISIONS",
+                   "GAP-ERDOS-364-JOINT-SURFACE-POINT-COUNT")
+        for missing in ((), (pell,), (loss,), (pell, loss)):
+            state = self.graph.evaluate({key: "open" for key in missing})
+            for key in targets:
+                self.assertEqual(state[key]["state"],
+                                 "open" if len(missing) == 2 else "proved", key)
+            for key in ("GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER",
+                        "GAP-ARITH-ERDOS365-DISTANCE-TWO-RATE",
+                        "GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE",
+                        "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"):
+                self.assertEqual(state[key]["state"], "open", key)
 
     def test_large_simple_primes_do_not_follow_from_ordinary_blocks(self):
         triple = "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES"

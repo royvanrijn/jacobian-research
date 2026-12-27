@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite tests for the Pell divisor choices in (365.R1)--(365.R5).
+"""Exact finite tests for the Pell divisor choices and distance-two towers.
 
 Run from the repository root with Python 3 and the standard library:
     python3 research/arithmetic/verify_erdos365_radical.py
@@ -28,6 +28,8 @@ def check():
             n //= least[n]
 
     tally = Counter()
+    first = {}
+    actual = set()
     for t in range(2, LIMIT + 1):
         exponents = Counter(factors(t - 1)) + Counter(factors(t + 1))
         d = prod(p for p, e in exponents.items() if e % 2)
@@ -35,6 +37,12 @@ def check():
         h = gcd(d, u)
         r, q = d // h, u // h
         k = prod(p for p, e in exponents.items() if e % 2 == 0)
+        first.setdefault(d, (t, u, r))
+        neighbors = all(e >= 2 for m in (t - 1, t + 1)
+                        for e in Counter(factors(m)).values())
+        require(neighbors == (t % 2 == 0 and r == 1), ("distance two", t))
+        if neighbors:
+            actual.add((t, d))
         radical = prod(set(exponents).union(factors(t)))
         require(d > 1 and 1 + d * u**2 == t**2, ("Pell", t))
         require(radical == d * k * prod(set(factors(t))), ("support", t))
@@ -77,6 +85,21 @@ def check():
         else:
             require(all(p**8 > r for p in primes_r if b % p == 0), ("rough divisor", t))
             tally["rough"] += 1
+    # The first trace seen at each d is fundamental. Generate odd multiples
+    # of its period ratio by exact Pell multiplication, without logarithms.
+    towers = set()
+    for d, (t, u, r) in first.items():
+        if t % 2:
+            continue
+        x, y, j = t, u, 1
+        while x <= LIMIT:
+            if j % (2 * r) == r:
+                towers.add((x, d))
+                if r > 1:
+                    tally["repaired_distance_two"] += 1
+            x, y, j = t * x + d * u * y, u * x + t * y, j + 1
+    require(actual == towers, ("tower discrepancy", actual ^ towers))
+    tally["distance_two"] = len(actual)
     return dict(sorted(tally.items()))
 
 

@@ -1,6 +1,6 @@
 # Pell descent and a joint surface cover for Erdős #364
 
-Let \(C(X)\) count integers \(2\le n\le X\) for which \(n-1,n,n+1\) are all powerful. An integer is powerful if every positive prime valuation is at least two. The [index exclusion](ERDOS_366_NAM_BOUND.md#pell-indices) gives \(C(X)=F(X)\) at every height. All candidates must be fundamental Pell traces below \(2^{228}\). The estimates for nonfundamental indices below also describe what follows from the older repair argument alone. The [averaged pair argument](ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md) gives exponent \(6/25-10^{-7}\) for \(C(X)\) using the stated fixed-shift estimates, improving the \(293/1220\) contact bound recorded below. The joint determinant gives a separate surface cover in every dyadic kernel box.
+Let \(C(X)\) count integers \(2\le n\le X\) for which \(n-1,n,n+1\) are all powerful. An integer is powerful if every positive prime valuation is at least two. The [index exclusion](ERDOS_366_NAM_BOUND.md#pell-indices) gives \(C(X)=F(X)\) at every height. All candidates must be fundamental Pell traces below \(2^{228}\). The estimates for nonfundamental indices below also describe what follows from the older repair argument alone. The [averaged pair argument](ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md) gives exponent \(6/25-10^{-7}\) for \(C(X)\) using the stated fixed-shift estimates, improving the \(293/1220\) contact bound recorded below. The joint determinant gives a separate surface cover in every dyadic kernel box. The [outside kernel](#the-outside-kernel-in-the-joint-cells) alone forces the boxes at the critical pair exponents to be empty at large height.
 
 ## Pell descent and minimal repair
 
@@ -504,13 +504,13 @@ In a cell of width \(X^{-\mu}\), use the two normalized ratios of the projected 
 
 For each power \(t^j\), the restrictions of polynomials of total degree at most \(k\) in the two centered plane ratios span at most \(ek+O_e(1)\) dimensions, by reduction modulo the image equation. This bound uses no coefficient size for that equation. Thus the cumulative rank of Taylor monomial evaluations through weight \(w\) is at most \(e w^2/(2\mu)+O_{e,\mu}(w+1)\), by summing over \(j\). A nonzero term of the evaluation determinant must select independent evaluations. For a basis of \(H\) restricted sections its required weight sum is at least \((2/3)\sqrt{2\mu/e}\,H^{3/2}-O_{e,\mu}(H)\). The infimum for the leading mean weight, divided by \(L\), is consequently bounded below by \(4\sqrt\mu,\sqrt{24\mu}\), or \(\sqrt{40\mu}\), according to the block.
 
-Select the basis of restricted sections from the original monomials. In the near-binding region the row cost per evaluation is at most \(O(X^{17L/15})\): the exponent divided by \(L\) is \(3\max\beta_i+2\max\alpha_i=1+3(\max\beta_i-\min\beta_i)\le17/15\). At \(\mu=11/105\) all three Taylor bounds strictly exceed this cost. Taylor truncation at a sufficiently high fixed order and integer determinant vanishing produce a bounded-degree form that restricts nontrivially to the surface. Its zeros cut that surface into boundedly many curves in the same cell by Bézout. Thus the shared surfaces still requiring a surface count are those dominating all three blocks. This cut leaves the arithmetic count on the resulting curves as a separate step.
+Select the basis of restricted sections from the original monomials. In the near-binding region the row cost per evaluation is at most \(O(X^{17L/15})\): the exponent divided by \(L\) is \(3\max\beta_i+2\max\alpha_i=1+3(\max\beta_i-\min\beta_i)\le17/15\). At \(\mu=11/105\) all three Taylor bounds strictly exceed this cost. Taylor truncation at a sufficiently high fixed order and integer determinant vanishing produce a bounded-degree form that restricts nontrivially to the surface. Its zeros cut that surface into boundedly many curves in the same cell by Bézout. This geometric cut leaves the surfaces dominating all three blocks and the resulting curves. The arithmetic restriction below applies to both.
 
-After removing constant-block curves by pair-ratio separation, a positive-genus joint curve whose \(\mathcal O(3,2)\)-degree is below 12 must have pullback degrees \((2,2)\). Each image is a line, because a degree-one map to a conic would give genus zero. In the product of those lines the \((2,2)\) curve must be a factor of the restricted \((3,2)\) progression identity. The restriction is nonzero, since at a torus \(b\)-point a smooth diagonal conic cannot contain the whole \(a\)-line. The remaining \((1,0)\) factor gives a fixed \(b\)-point where the diagonal conic contains that line. Rank one forces a coordinate line; rank two forces a constant ratio between two participating \(a_i\), and rank three admits no line. The rank-two ratio must be rational to contain any positive rational point and is covered by pair-ratio separation. Hence among the curves left by these joint cuts, only positive-genus lift degrees 12–21 can still require a new curve estimate.
+After removing constant-block curves by pair-ratio separation, a positive-genus joint curve whose \(\mathcal O(3,2)\)-degree is below 12 must have pullback degrees \((2,2)\). Each image is a line, because a degree-one map to a conic would give genus zero. In the product of those lines the \((2,2)\) curve must be a factor of the restricted \((3,2)\) progression identity. The restriction is nonzero, since at a torus \(b\)-point a smooth diagonal conic cannot contain the whole \(a\)-line. The remaining \((1,0)\) factor gives a fixed \(b\)-point where the diagonal conic contains that line. Rank one forces a coordinate line; rank two forces a constant ratio between two participating \(a_i\), and rank three admits no line. The rank-two ratio must be rational to contain any positive rational point and is covered by pair-ratio separation. Hence among the curves left by these joint cuts, only positive-genus lift degrees 12–21 remain for a purely geometric estimate.
 
 ## Point count required on the surfaces
 
-Linearly independent auxiliary forms modulo \(G_0\) may have a common divisor on \(V\). The rank bound leaves open whether the base locus is a union of curves, and a curve cover would still require a uniform arithmetic point count including exceptional components. The coefficient bound in the determinant proof is polynomial in \(X\) with a degree-dependent exponent, so a polynomial dependence on the coefficients in a point-counting theorem cannot be absorbed into \(X^\varepsilon\).
+Linearly independent auxiliary forms modulo \(G_0\) may have a common divisor on \(V\). The rank bound leaves open whether the base locus is a union of curves, and a proof by geometry alone would still require a uniform arithmetic point count including exceptional components. The coefficient bound in the determinant proof is polynomial in \(X\) with a degree-dependent exponent, so a polynomial dependence on the coefficients in a point-counting theorem cannot be absorbed into \(X^\varepsilon\).
 
 Let \(\Psi=\min_{i<j}\Phi(\beta_i,\beta_j)\), using the clipped kernel exponents \(\beta_i\) in \([0,1/3]\) for the old pairwise estimates. Clipping and changes of window affect the actual exponents by \(O(1/\log X)\). With \(\eta=1/1600\), the stability proof gives the following exact region:
 
@@ -536,9 +536,43 @@ u_i^3v_i^2-u_i'^3v_i'^2=i(n'-n),\qquad
 |u_i-u'_i|\ll B_iB_0X^{-\mu_i},\qquad |v_i-v'_i|\ll A_iA_0X^{-\mu_i}.
 \]
 
-The difference bounds follow from the cell intervals on \(r_i\) and their induced intervals on \(s_i\), since \(t=O(X^{-1})\). Either sign's two products determine the ordered centers: their difference gives \(n'-n\), and their product formula \(u_i^3v_i^2=(n+i)n'\) is strictly increasing in \(n\) for fixed \(n'-n\) on the positive domain. Neither difference in the size bounds vanishes for distinct candidates, by the pair-ratio separation below. The open collision count concerns the actual packed products with their common middle factors and the original squarefreeness and primitivity conditions.
+The difference bounds follow from the cell intervals on \(r_i\) and their induced intervals on \(s_i\), since \(t=O(X^{-1})\). Either sign's two products determine the ordered centers: their difference gives \(n'-n\), and their product formula \(u_i^3v_i^2=(n+i)n'\) is strictly increasing in \(n\) for fixed \(n'-n\) on the positive domain. Neither difference in the size bounds vanishes for distinct candidates, by the pair-ratio separation below. The collision count concerns the actual packed products with their common middle factors and the original squarefreeness and primitivity conditions.
 
-A shared geometrically irreducible surface whose two images under \((r_-,s_-)\) and \((r_+,s_+)\) both have dimension at most one has constant \(t\), so it contributes at most one center. If \(t\) were nonconstant, the two fields generated by the images, each containing \(t\), would both be algebraic over the one-variable field generated by \(t\) over the algebraic closure of the constants. Their compositum is the field of the surface in this chart, of transcendence degree two, a contradiction. Thus the surfaces that require a new count dominate at least one of these pair projections.
+A shared geometrically irreducible surface whose two images under \((r_-,s_-)\) and \((r_+,s_+)\) both have dimension at most one has constant \(t\), so it contributes at most one center. If \(t\) were nonconstant, the two fields generated by the images, each containing \(t\), would both be algebraic over the one-variable field generated by \(t\) over the algebraic closure of the constants. Their compositum is the field of the surface in this chart, of transcendence degree two, a contradiction. Thus the surfaces left by this argument dominate at least one of these pair projections.
+
+### The outside kernel in the joint cells
+
+**Corollary (Empty joint cells at large height).**
+Uniformly over the boxes with all three pair sums in
+\([14/45,16/45]\), one has
+\[
+ \sum_R N_R=O(1),\qquad P(X)=O(1).
+\]
+Both counts vanish for all sufficiently large \(X\). The conclusion
+holds before the component removals and for every partition into cells.
+
+*Proof.* Only the outside pair is needed for the height restriction.
+An even center with powerful neighbors has
+\[
+ n^2-1=q Z^2,\qquad q=b_-b_+,\qquad Z=q a_-a_+.
+\]
+The neighbors are coprime, so \(q\) is squarefree. In the indicated
+boxes \(q\gg X^{14/45}\), with an absolute constant accounting for
+the windows and clipping. Thus \(n\le 2X\le q^4\) for all large \(X\)
+since \(56/45>1\). The [distance-two corollary](ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md#distance-two-and-sayims-problem-g)
+with \(A=4\) leaves only finitely many centers over **all** heights.
+This argument needs neither a powerful middle nor a fundamental trace.
+
+For actual candidates each \(n+i\) uniquely determines \(b_i\) by
+the parity of its prime valuations, then determines \(a_i>0\).
+Thus each center lies in just one cell of the box and
+\(P(X)\le(\sum_R N_R)^2\). This proves both estimates, including
+the bounded initial range. \(\square\)
+
+In particular this proves the \(6/25\) box and \(142/525\) collision
+bounds without any assertion about general rational points on the
+auxiliary surfaces. The proof gives no explicit last occupied height.
+The question of adapting a particular fixed-quadratic method is separate.
 
 ### Candidate application of fixed-quadratic square-product counts
 
@@ -638,4 +672,4 @@ If there are at most \(D^2\) smooth candidates, the count is already bounded in 
 
 Every complex solution gives a morphism with image degree at most \(D\) containing the \(D^2+1\) distinct selected points. By the projective Bézout degree bound the image is the original curve. Its pullback of the embedding line bundle has degree \(D\), so the map has degree one onto that curve. The three specified preimages on its smooth locus fix the parameter change on the normalization. The coefficient scales, other preimages, and resultant reciprocals are then unique. Thus the affine system has a single point, which is rational because the original normalized map and preimages are rational. [Krick–Pardo–Sombra, Corollary 2.11](sources/krick-pardo-sombra-nullstellensatz-math9911094.pdf) bounds the log height of this point by \(O_D(\log X)\) from the height of the equations. Clearing denominators gives coefficient heights \(X^{O_D(1)}\). The preceding rational-curve count applies to all smooth rational points via this normalization, giving a uniform \(O_{D,\varepsilon}(X^\varepsilon)\) count on the full genus-zero curve including its bounded singular locus.
 
-The residual arithmetic count concerns shared surfaces outside the proved component classes and any remaining curves of degree at most 21. A bounded-degree geometrically integral curve in this residual can only require a new curve count in positive genus. The sufficient collision bound retains both shifts, squarefreeness and primitivity on the surviving points.
+The component estimates alone leave shared surfaces outside these classes and positive-genus curves of degree at most 21. The [outside kernel argument](#the-outside-kernel-in-the-joint-cells) bounds the actual candidates on their union, retaining both shifts, squarefreeness and primitivity.
