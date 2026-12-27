@@ -165252,7 +165252,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Proposition (Rational points on the nonzero diagonal)."
             }
           ]
@@ -165278,7 +165278,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Lemma (Infinitely many twists near every nonzero rational point)."
             }
           ]
@@ -165304,7 +165304,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Theorem (Simultaneous approximation on the nonzero diagonal)."
             }
           ]
@@ -165330,8 +165330,74 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Corollary (Images on the zero diagonal)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+          "title": "Transitivity at every depth above 400 reductions of the 431 Kummer surface at 19",
+          "state": "proved",
+          "scope": "For each a ≥ 1, any two lifts modulo 19^a above the 382 affine pairs and 18 non-axis exceptional directions are connected by rational factor and cubic operations bijective on the successive disks, while returning a prescribed chart pair of invariant 1/2 at 61 and 8689 to arbitrary precision. No transitivity by permutations of all 440 reductions is claimed.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_19.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_19_431.py",
+          "artifact_hash": "sha256:a503f14730f34239af5aba03639de3ee4a62ebac194bf732b88fb479abbc2db4",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_19_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and exact finite inputs checked internally with Python 3.12.3. The checker covers the group tables, cubics, congruences and first digits. It does not prove the passage to all depths or the density conclusion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_19.md",
+              "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+              "locator": "Proposition (Transitivity above the 400 reductions)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py",
+              "sha256": "0be1106561087e611b5a71d739ffec268e4dcb1fbbcbc7011cdbc455ed2955b0"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-19-DENSITY",
+          "title": "The full 19-adic factor on the nonzero Brauer diagonal at 61, 8689 and infinity",
+          "state": "proved",
+          "scope": "For the product Kummer surface of conductors 431 and 228442499, every nonempty open in the product of the two invariant-1/2 loci, the entire surface over Q_19 and the real surface contains rational chart points on infinitely many distinct common twists of positive rank on both sides. Includes both ramified classes at 19. Full zero-diagonal and adelic density remain open.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_19.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_19_431.py",
+          "artifact_hash": "sha256:a503f14730f34239af5aba03639de3ee4a62ebac194bf732b88fb479abbc2db4",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_19_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and exact finite inputs checked internally with Python 3.12.3. The checker covers the group tables, cubics, congruences and first digits. It does not prove the passage to all depths or the density conclusion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_19.md",
+              "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+              "locator": "Theorem (Simultaneous approximation with the full factor at 19)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py",
+              "sha256": "0be1106561087e611b5a71d739ffec268e4dcb1fbbcbc7011cdbc455ed2955b0"
             }
           ]
         },
@@ -167061,14 +167127,20 @@
         {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
-          "question": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.",
-          "source": "arithmetic/HECKE_KUMMER_LOCALIZATION.md"
+          "question": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All 3616 binary patterns occur. The nonzero diagonal admits full precision at 61, 8689, 19 and infinity. Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.",
+          "source": "arithmetic/HECKE_KUMMER_19.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
           "kind": "verification",
           "question": "Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.",
           "source": "arithmetic/HECKE_KUMMER_DIAGONAL.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-19",
+          "kind": "verification",
+          "question": "Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.",
+          "source": "arithmetic/HECKE_KUMMER_19.md"
         },
         {
           "node": "GAP-ARITH-K3-QUADRATIC-ABSOLUTE",
@@ -167336,7 +167408,7 @@
         "Generalized Greenberg at two for a complex cubic propagates to all finite layers in its maximal multiple Z₂-extension for either real-place convention. There are 2^(n+1)−1 nonisomorphic fields per base in degree 3·2^n. The separate rank-two decomposition argument uses 2-adic four exponentials only at degree-one places.",
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, 19 and infinity. At 19 the rational maps act transitively above 400 reductions at every depth and reach the other 40 via local lifts. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
@@ -167701,6 +167773,7 @@
         "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
+        "VERIFY-ARITH-HECKE-KUMMER-431-19",
         "GAP-ARITH-K3-QUADRATIC-ABSOLUTE",
         "VERIFY-ARITH-K3-QUADRATIC-POINTS",
         "VERIFY-ARITH-K3-UNIFORM-DEGREE",
@@ -515998,7 +516071,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-            "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+            "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
             "locator": "Two global witnesses, Filling the first disks and Finite certificate"
           },
           {
@@ -516010,9 +516083,42 @@
         "evidence_type": "finite_exact_computation"
       },
       {
+        "id": "SRC-HECKE-KUMMER-431-19",
+        "title": "Reduction and lifting inputs at 19 for the 431 pair",
+        "scope": "Cubic counts at t=1,5, the four cyclic reduction groups, exceptional and affine tangent images, the two nonzero determinants and derivative modulo 19, and coprimality for the old return moduli. Uses the local doubling calculation for the second factor at 61 and 8689.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_19.md",
+            "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+            "locator": "Operations and separation of places through Two directions modulo 361, and Finite certificate"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_19_431.py",
+            "sha256": "a503f14730f34239af5aba03639de3ee4a62ebac194bf732b88fb479abbc2db4",
+            "locator": "pencil, tangent, multiples and verify"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py",
+            "sha256": "0be1106561087e611b5a71d739ffec268e4dcb1fbbcbc7011cdbc455ed2955b0",
+            "locator": "F, H, add, cubic and mod"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+            "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+            "locator": "The disks reached at the switching prime, doubling at valuation one and the multiplier 4(p−1)"
+          }
+        ],
+        "evidence_type": "written+exact_certificate"
+      },
+      {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "title": "Adelic density for the 431 and 228442499 Kummer surface",
-        "scope": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.",
+        "scope": "For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All 3616 binary patterns occur. The nonzero diagonal admits full precision at 61, 8689, 19 and infinity. Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -516023,16 +516129,21 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-            "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+            "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
             "locator": "Comparison and remaining question"
           },
           {
             "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
             "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
             "locator": "Scope of the approximation result"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_19.md",
+            "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+            "locator": "Global conclusion and scope"
           }
         ],
-        "next_action": "Determine simultaneous orbits of the known residue disks under common rational operations. Preserve local opens at additional primes as well as both invariants."
+        "next_action": "Seek a return to a filled exceptional disk at further primes. Handle rational two-torsion, noncyclic reduction groups and shared divisors of return moduli. At 61 and 8689 cover the zero-diagonal disks outside the known images."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -516048,11 +516159,31 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-            "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+            "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
             "locator": "Finite certificate"
           }
         ],
         "next_action": "Recalculate the two-primary coordinates, verify disk surjectivity for the two operations with common multipliers, and check the genus and real components of the cubic construction."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-19",
+        "title": "Review the 19-adic extension of the nonzero diagonal",
+        "scope": "Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_19.md",
+            "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+            "locator": "Starting at every lift through Finite certificate"
+          }
+        ],
+        "next_action": "Check the finite data separately, the two charts at infinity, the full formal subgroups of both ramified twists and the return argument with common integer choices."
       },
       {
         "id": "EXT-K3-MORETTI-C",
@@ -803285,7 +803416,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-          "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+          "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
           "locator": "Proposition (Rational points on the nonzero diagonal)."
         }
       },
@@ -803301,7 +803432,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-          "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+          "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
           "locator": "Lemma (Infinitely many twists near every nonzero rational point)."
         }
       },
@@ -803317,7 +803448,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-          "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+          "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
           "locator": "Theorem (Simultaneous approximation on the nonzero diagonal)."
         }
       },
@@ -803332,8 +803463,41 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-          "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+          "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
           "locator": "Corollary (Images on the zero diagonal)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-19-TRANSITIVITY",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-19",
+          "SRC-HECKE-KUMMER-431-DIAGONAL",
+          "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_19.md",
+          "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+          "locator": "Proposition (Transitivity above the 400 reductions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-19-DENSITY",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+          "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+          "ARITH-HECKE-KUMMER-431-TWISTS",
+          "SRC-HECKE-KUMMER-431-19"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-19-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_19.md",
+          "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+          "locator": "Theorem (Simultaneous approximation with the full factor at 19)."
         }
       },
       {
@@ -933956,6 +934120,15 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_19.md",
+              "locator": "Global conclusion and scope, main theorem and §§7.1, 8.1–8.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+                "ARITH-HECKE-KUMMER-431-19-DENSITY"
+              ]
             }
           ]
         },
@@ -945348,23 +945521,55 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Proposition (Rational points on the nonzero diagonal)."
             },
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Lemma (Infinitely many twists near every nonzero rational point)."
             },
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Theorem (Simultaneous approximation on the nonzero diagonal)."
             },
             {
               "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-              "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+              "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
               "locator": "Corollary (Images on the zero diagonal)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-KUMMER-19",
+          "title": "Reduction transitivity and lifting on a Kummer self-product",
+          "relation": "comparison_only",
+          "nodes": [
+            "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+            "ARITH-HECKE-KUMMER-431-19-DENSITY"
+          ],
+          "application": "Separate the residue action from the two tangent directions and from simultaneous return at other primes. Use factor multipliers and the cubic pencil for the nonisogenous pair.",
+          "inspection_scope": "Read the main theorem, the reduction argument in §7.1 and the kernel, exceptional parameters and two digit shifts in §§8.1–8.3 of v2. The self-product, its shears and the transitive group of automorphisms are essential to that formulation.",
+          "novelty_limit": "No priority claim. The earlier theorem is a model for the proof strategy and supplies no required premise at 19.",
+          "remaining_obligation": "Review the separate proof for this pair and address the other primes and the zero diagonal.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-KUMMER-GOEL",
+              "locator": "Main theorem and §§7.1, 8.1–8.3",
+              "statement": "For the square of y²=x³−x, the stated group of rational automorphisms acts transitively on reductions at all levels supported on a density-one set of primes."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_19.md",
+              "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+              "locator": "Proposition (Transitivity above the 400 reductions)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_19.md",
+              "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+              "locator": "Theorem (Simultaneous approximation with the full factor at 19)."
             }
           ]
         },
@@ -1290626,7 +1290831,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_DIAGONAL.md",
-          "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
+          "sha256": "c74d6c9343b38f4fb8d10b0823b76e33d4b2e3c98b626d22f5a37586fae3946e",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-WITNESSES",
@@ -1290688,6 +1290893,49 @@
           ]
         },
         {
+          "path": "arithmetic/HECKE_KUMMER_19.md",
+          "sha256": "98f5abc22798dc0a65c09036e14cb90d11794394f0be346fff85c2fee12c1b4e",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+            "ARITH-HECKE-KUMMER-431-19-DENSITY"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-19",
+            "SRC-HECKE-KUMMER-431-DIAGONAL",
+            "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+            "ARITH-HECKE-KUMMER-431-TWISTS",
+            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-19"
+          ],
+          "explanation": "Local transitivity, tangent directions and boundary disks at 19 with preservation of the nonzero diagonal and the real approximation argument.",
+          "statements": [
+            {
+              "locator": "Theorem (Simultaneous approximation with the full factor at 19).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Simultaneous approximation with the full factor at 19).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-19-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Transitivity above the 400 reductions).",
+              "kind": "proposition",
+              "line": 229,
+              "title": "Proposition (Transitivity above the 400 reductions).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py",
           "sha256": "0be1106561087e611b5a71d739ffec268e4dcb1fbbcbc7011cdbc455ed2955b0",
           "role": "evidence",
@@ -1290696,13 +1290944,32 @@
             "ARITH-HECKE-KUMMER-431-WITNESSES",
             "ARITH-HECKE-KUMMER-431-TWISTS",
             "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
-            "ARITH-HECKE-KUMMER-431-ZERO-IMAGES"
+            "ARITH-HECKE-KUMMER-431-ZERO-IMAGES",
+            "SRC-HECKE-KUMMER-431-19"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL"
           ],
           "explanation": "Exact inputs for the reduction groups, both global witnesses, the simultaneous span, formal steps and unit ratios.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_19_431.py",
+          "sha256": "a503f14730f34239af5aba03639de3ee4a62ebac194bf732b88fb479abbc2db4",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-19",
+            "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
+            "ARITH-HECKE-KUMMER-431-19-DENSITY"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-DIAGONAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-19"
+          ],
+          "explanation": "Exact tangent and point counts, first digits, generators and coprimality for 19. Imports the diagonal checker.",
           "statements": []
         },
         {
@@ -1291080,7 +1291347,8 @@
             "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
             "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
             "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
-            "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
+            "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION",
+            "SRC-HECKE-KUMMER-431-19"
           ],
           "dependencies": [
             "ARITH-HECKE-KUMMER-431-PRODUCT",

@@ -429,3 +429,8 @@ Already at the exceptional pair we need to cover the rest of the
 zero diagonal. For additional finite places one must also realize
 their twist classes and approximation conditions while preserving the
 two required invariants. The argument for (1) imposes no such control.
+
+The [extension at 19](HECKE_KUMMER_19.md) adds the full 19-adic
+surface to (1). It uses the two tangent constructions at infinity
+and returns to the exceptional disk to reach both ramified classes.
+It also adds 19 to the zero-diagonal images for doubling either factor.
