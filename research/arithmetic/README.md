@@ -3225,6 +3225,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A Frey–Mazur principle for K3 surfaces at every Picard rank | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | Two limits on the pairing in K3 congruences | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | A polynomial count of K3 Hodge partners and congruent K-forms | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
+| The local–global conjecture of Lombardo and Verzobio for abelian surfaces | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
+| A simultaneous nonsplit element over every bounded extension | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
+| An exact test for simple quartic CM counterexamples | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
+| One simple Jacobian gives strong counterexamples in every even degree | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
+| Degree uniformity for strong local–global failures holds exactly in odd degree | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
 | A uniform Selmer height over number fields of bounded degree | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Two rational points with invariant one half at both 61 and 8689 | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Infinitely many common twists near each rational point on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
@@ -3269,7 +3274,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Counting bounded-degree Picard jumps on curves in K3 moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 | Counting bounded-degree special points on curves in cubic fourfold moduli | Internal result | proved | [Source](UNIFORM_NOETHER_LEFSCHETZ.md) |
 
-**Computed obligations:** 269 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 270 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3503,6 +3508,7 @@ Scope limits:
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 - At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
+- Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.
 
 Tracked obligations (computed states):
 
@@ -3700,5 +3706,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
 - **verification / open:** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](UNIFORM_NOETHER_LEFSCHETZ.md) — VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ
+- **verification / open:** [Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.](ABELIAN_SURFACE_LOCAL_GLOBAL.md) — VERIFY-ARITH-LOMBARDO-VERZOBIO
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

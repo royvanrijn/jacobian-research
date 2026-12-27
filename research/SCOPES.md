@@ -68245,7 +68245,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 267 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 268 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68704,6 +68704,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 
 **Authored scope assessment:** At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
+
+**Authored scope assessment:** Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -113821,6 +113823,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. No local replay of the imported Lean theorem or the example point counts. No independent or external review.
 
+### ARITH-LOMBARDO-VERZOBIO
+
+[The local–global conjecture of Lombardo and Verzobio for abelian surfaces](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For [K:Q]≤d and ℓ>B(d), a strong counterexample to the local–global principle for degree-ℓ isogenies of abelian surfaces is geometrically a CM elliptic square whenever at least one place of K above ℓ has odd absolute ramification index. Thus Conjecture 2.2 holds for each fixed K, without conditions on auxiliary fields. No claim for weak counterexamples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
+### ARITH-LV-NONCM-EIGENVALUE
+
+[A simultaneous nonsplit element over every bounded extension](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For an abelian surface without geometric CM factors over [K:Q]≤d, every subgroup of the residual image of index ≤m contains an element without an F_ℓ-eigenvalue at every prime ℓ>B(md), even at ramified primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
+### ARITH-LV-QUARTIC-CRITERION
+
+[An exact test for simple quartic CM counterexamples](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For geometrically simple abelian surfaces with quartic endomorphism field E over [K:Q]≤d and ℓ>B(d), strong failure is equivalent to E cyclic quartic, K∩E=Q, ℓ split completely in E, and either ℓ=1 mod 8 with √ℓ in K or ℓ=5 mod 8 with K(√ℓ)=KE⁺.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
+### ARITH-LV-EVEN-DEGREE-EXAMPLES
+
+[One simple Jacobian gives strong counterexamples in every even degree](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For every prime ℓ=1 mod 40 over Q(√ℓ) and every prime ℓ=21 mod 40 over Q(√(5ℓ)), Jac(y²=x⁵−1) is geometrically simple and gives a strong counterexample. The first family persists over fields of every prescribed even degree. No large-prime threshold is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof independent of the uniformity input. Direct finite field counts and polynomial identities in the text. No external review or formalization.
+
+### ARITH-LV-EXACT-DEGREE
+
+[Degree uniformity for strong local–global failures holds exactly in odd degree](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For abelian surfaces over all number fields of one exact degree d, a common cutoff after which strong counterexamples must be geometric CM elliptic squares exists if and only if d is odd.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
 ### ARITH-HECKE-UNIFORM-SELMER-HEIGHT
 
 [A uniform Selmer height over number fields of bounded degree](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
@@ -115302,6 +115374,7 @@ Tracked obligations from the catalogue:
 | ARITH-GREENBERG-ASCENT | claim | proved / partial | For a rank d≥2 tower B/k with pseudo-null X(B), pseudo-nullity ascends to a multiple Zp-extension C/k containing B if decomposition ranks in B/k are at least two at primes ramifying further. Under (Dec) the kernel of X(B) → X′(B) is pseudo-null. Both real-place conventions. | [arithmetic/GREENBERG_DECOMPOSITION.md](arithmetic/GREENBERG_DECOMPOSITION.md): Lemma 3 and (5) |
 | ARITH-ABC-FROZEN-COFACTOR-AFFINE-CURVE-BOUND | claim | proved / partial | For released powers x^p,y^q, fixed third letter and fixed complementary factors, fixing the residue of y modulo the complementary factor of x^p shortens its interval from gamma to (gamma-w_A)_+. An affine plane-curve bound gives D<=L-m_A-m_B+(gamma-w_A)_+/p. At the cubic-quartic unit-budget witness this gives 1644/3137. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Affine curves after locking a frozen cofactor |
 | ARITH-ABC-MIXED-POWER-FIXED-DIFFERENCE | claim | proved / partial | For fixed p,q>=2 and nonzero difference, Ux^p-Vy^q=D has O_{p,q,epsilon}(X^(min(h_x/q,h_y/p)+epsilon)) positive integral points when x<=X^h_x and y<=X^h_y. A common divisor of the two exponents permits the uniform binary-form bound at complete height X. | [arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md](arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md): Higher complete-value codegrees with mixed powers |
+| ARITH-LV-RESIDUAL-ENDOMORPHISMS | claim | proved / partial | For [F:Q]≤2Jd and every abelian surface over F at ℓ>B(d), F-endomorphisms modulo ℓ give the full residual commutant. The module is semisimple even on extending coefficients to the algebraic closure. | [arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md): Lemma (Residual endomorphisms and splitting), (2)–(3) |
 | ARITH-HECKE-PAIR-CONSTANT | claim | proved / partial | For two fixed normalized full-level holomorphic forms f,g, let R_f=L(1,Sym^2f)/zeta(2), m_f,p=(1+1/p)/(1-(lambda_f(p)^2-2)/p+1/p^2). Then C_f,g(1)=R_f R_g product_p (m_f,p+m_g,p-1)/(m_f,p*m_g,p) is finite and strictly positive, with an absolutely convergent normalized product. For f=g=Delta the local factor at two is855/1024. This proves arithmetic normalization and fixed-finite-prime model limits, not the full pair asymptotic. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Proposition HeckePairConstant and Section3; exact local means, convergence, positivity and finite-prime model |
 | ARITH-HECKE-PRIME-INVARIANCE-OBSTRUCTION | claim | proved / partial | For every prime p, a_Delta(p) differs from a_Delta(1)=1, since equality would force the integer square tau(p)^2 to equal the nonsquare p^11. Thus the whole-weight common-prime invariance hypothesis fails for every prime; a(p^2)=(a(p)-1)^2 also forbids replacing the Hecke recurrence by complete multiplicativity. Exact bank/rough factorization remains possible and individual zero prime weights require no division. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Proposition HeckePrimeInvarianceObstruction; Section6 exact n=1 argument and Hecke recurrence; [arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md](arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md): Section2: whole-weight obstruction and exact invariant rough-factor decomposition |
 | ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER | claim | proved / partial | For every fixed B>0 the full Delta shift-one squared pair sum is at least a positive B-dependent constant times X (log X)^(-2) exp(B sqrt(log log X)). The application uses a fixed joint Gaussian box and the explicit Delta prime-power nonvanishing implication. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Proposition DeltaPairGaussianLowerBound and (G1) |
@@ -117739,6 +117812,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY** (mathematical; open): For the separate Shimura comparison at odd squarefree conductor with S3 image and odd cubic discriminant, verify Jacquet–Langlands for the marked order new at the discriminant, including the other old translates, local signs and the rational involution group.
 - **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE** (verification; open): Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently.
 - **VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ** (verification; open): Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.
+- **VERIFY-ARITH-LOMBARDO-VERZOBIO** (verification; open): Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.
 
 Tracked obligations from the catalogue:
 
@@ -117936,6 +118010,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY — mathematical; open.** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 - **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE — verification; open.** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 - **VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ — verification; open.** [Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md)
+- **VERIFY-ARITH-LOMBARDO-VERZOBIO — verification; open.** [Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
 
 ## Combinatorics
 

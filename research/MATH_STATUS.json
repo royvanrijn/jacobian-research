@@ -165466,6 +165466,161 @@
           ]
         },
         {
+          "id": "ARITH-LOMBARDO-VERZOBIO",
+          "title": "The local–global conjecture of Lombardo and Verzobio for abelian surfaces",
+          "state": "proved",
+          "scope": "For [K:Q]≤d and ℓ>B(d), a strong counterexample to the local–global principle for degree-ℓ isogenies of abelian surfaces is geometrically a CM elliptic square whenever at least one place of K above ℓ has odd absolute ramification index. Thus Conjecture 2.2 holds for each fixed K, without conditions on auxiliary fields. No claim for weak counterexamples.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+              "locator": "Theorem (Fixed field and ramification), Products and quartic fields and Conclusion for fixed K"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient cutoff for strong counterexamples outside CM elliptic squares",
+              "domain": "abelian surfaces over [K:Q]≤d with some odd absolute ramification index above ℓ",
+              "parameters": {
+                "d": "positive integer bounding the absolute degree of the base field"
+              },
+              "sense": "upper",
+              "expression": "B(d) = (2Jad)^a for J=2^9·3²·5² and a=ack(6,13)",
+              "units": "prime cutoff"
+            },
+            {
+              "quantity": "sufficient cutoff for strong counterexamples outside CM elliptic squares",
+              "domain": "abelian surfaces over one fixed number field K, unrestricted primes",
+              "parameters": {
+                "K": "fixed number field"
+              },
+              "sense": "upper",
+              "expression": "max(B([K:Q]), largest prime divisor of |disc K| or 1), with B as in (1)",
+              "units": "prime cutoff"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LV-NONCM-EIGENVALUE",
+          "title": "A simultaneous nonsplit element over every bounded extension",
+          "state": "proved",
+          "scope": "For an abelian surface without geometric CM factors over [K:Q]≤d, every subgroup of the residual image of index ≤m contains an element without an F_ℓ-eigenvalue at every prime ℓ>B(md), even at ramified primes.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+              "locator": "Theorem (Surfaces without CM factors), both cases over the square-class field"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient cutoff for an element without a rational eigenvalue",
+              "domain": "abelian surfaces over [K:Q]≤d without geometric CM factors, every residual subgroup of index ≤m",
+              "parameters": {
+                "d": "positive integer bounding the absolute degree of the base field",
+                "m": "positive integer bounding the subgroup index"
+              },
+              "sense": "upper",
+              "expression": "B(md) from (1)",
+              "units": "prime cutoff"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LV-QUARTIC-CRITERION",
+          "title": "An exact test for simple quartic CM counterexamples",
+          "state": "proved",
+          "scope": "For geometrically simple abelian surfaces with quartic endomorphism field E over [K:Q]≤d and ℓ>B(d), strong failure is equivalent to E cyclic quartic, K∩E=Q, ℓ split completely in E, and either ℓ=1 mod 8 with √ℓ in K or ℓ=5 mod 8 with K(√ℓ)=KE⁺.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+              "locator": "Theorem (Quartic criterion), splitting, tangent action and the three coset types"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LV-EVEN-DEGREE-EXAMPLES",
+          "title": "One simple Jacobian gives strong counterexamples in every even degree",
+          "state": "proved",
+          "scope": "For every prime ℓ=1 mod 40 over Q(√ℓ) and every prime ℓ=21 mod 40 over Q(√(5ℓ)), Jac(y²=x⁵−1) is geometrically simple and gives a strong counterexample. The first family persists over fields of every prescribed even degree. No large-prime threshold is needed.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof independent of the uniformity input. Direct finite field counts and polynomial identities in the text. No external review or formalization.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+              "locator": "Proposition (Failure in degree two), point counts at 11 and 121 and the even-degree construction in Exact degrees"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LV-EXACT-DEGREE",
+          "title": "Degree uniformity for strong local–global failures holds exactly in odd degree",
+          "state": "proved",
+          "scope": "For abelian surfaces over all number fields of one exact degree d, a common cutoff after which strong counterexamples must be geometric CM elliptic squares exists if and only if d is odd.",
+          "canonical_source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+              "locator": "Corollary (Parity of the field degree)"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-UNIFORM-SELMER-HEIGHT",
           "title": "A uniform Selmer height over number fields of bounded degree",
           "state": "proved",
@@ -167999,6 +168154,12 @@
           "kind": "verification",
           "question": "Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.",
           "source": "arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md"
+        },
+        {
+          "node": "VERIFY-ARITH-LOMBARDO-VERZOBIO",
+          "kind": "verification",
+          "question": "Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.",
+          "source": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md"
         }
       ],
       "scope_notes": [
@@ -168230,7 +168391,8 @@
         "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
-        "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one."
+        "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.",
+        "Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -168603,7 +168765,8 @@
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
         "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
         "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE",
-        "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ"
+        "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ",
+        "VERIFY-ARITH-LOMBARDO-VERZOBIO"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -517160,6 +517323,159 @@
         "next_action": "Check the adjoint identity (7), the conjugates of the spin implementer, and the Galois action on maps before auditing the final packing estimate."
       },
       {
+        "id": "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
+        "title": "Uniform regular discriminant in dimension four",
+        "scope": "Alpöge, Anonymous and Claude, project 01, TorsionPoints.uniformEndRings in Sutherland’s edition d4095ece. For every abelian fourfold over [F:Q]≤D the ground-field regular discriminant is nonzero of absolute value at most (aD)^a with a=ack(6,13).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+            "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+            "locator": "UniformEndRings, Order, traceDiscr and HasEndRing at g=4, ground-field conclusion"
+          },
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "A single dimension-four bound, (2)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LV-SYMPLECTIC-HASSE",
+        "title": "Hasse subgroups of the symplectic group in dimension four",
+        "scope": "Lombardo–Verzobio v2, Theorem 3.2. For prime ℓ>5 each irreducible subgroup of Sp₄(F_ℓ) whose elements all have an F_ℓ-eigenvalue lies in one of the four families listed there, giving an abelian subgroup of index at most 2⁹·3²·5².",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/lombardo-verzobio-2206.15240v2.pdf",
+            "sha256": "6f12aa12089622c094c0ae1ef7d9df3572a14740fe20d7cd16ee7667b87610c0",
+            "locator": "Lemma 1.2, §2.1, Conjecture 2.2, Theorem 3.2 and Remark 3.3, §§3.4–3.7 and §6, including Lemma 6.8"
+          },
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "Irreducible over k"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LV-LINE-CRITERION",
+        "title": "The line criterion for strong local–global failure",
+        "scope": "Lombardo–Verzobio v2, Lemma 1.2. For prime-degree isogenies of surfaces over number fields, strong failure is equivalent to residual irreducibility over F_ℓ with an F_ℓ-eigenvalue for each group element.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/lombardo-verzobio-2206.15240v2.pdf",
+            "sha256": "6f12aa12089622c094c0ae1ef7d9df3572a14740fe20d7cd16ee7667b87610c0",
+            "locator": "Lemma 1.2 and proof on p. 2"
+          },
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "Opening definition and Chebotarev argument"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LV-WEIL-PAIRING",
+        "title": "Cyclotomic pairing and adjoints on the Tate module",
+        "scope": "A polarization over a number field gives an alternating Tate pairing, nondegenerate over Q_ℓ, with cyclotomic multiplier and Rosati adjunction. Milne v2.0 I §§13–14.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "I §§13–14, pp. 57–61, Proposition 13.2, (13.6) and Rosati adjunction"
+          },
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "Irreducible over k and The cosets"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LV-JACOBIAN-FROBENIUS",
+        "title": "Jacobian point counts and the good-prime Frobenius polynomial",
+        "scope": "Milne v2.0, III Theorem 11.1 and IV §3 after Corollary 3.6. For a curve with good reduction the trace of the r-th power of arithmetic Frobenius at q on the Jacobian Tate module away from q is 1+q^r minus the point count over F_(q^r).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "III §11 Theorem 11.1 and Proposition 11.2, IV §3 pp. 141–142"
+          },
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "A fixed surface over varying quadratic fields"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-LV-RESIDUAL-ENDOMORPHISMS",
+        "title": "Uniform residual endomorphisms and semisimplicity of surfaces",
+        "scope": "For [F:Q]≤2Jd and every abelian surface over F at ℓ>B(d), F-endomorphisms modulo ℓ give the full residual commutant. The module is semisimple even on extending coefficients to the algebraic closure.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "Lemma (Residual endomorphisms and splitting), (2)–(3)"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-LOMBARDO-VERZOBIO",
+        "title": "Review the local–global theorem and the even-degree obstruction",
+        "scope": "Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+            "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+            "locator": "Evidence and scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the trace ratio, corner inverse and projective order argument, then reconstruct the CM cosets and the two counts at characteristic 11."
+      },
+      {
         "id": "SRC-HECKE-KUMMER-431-DIAGONAL",
         "title": "Exact initial twists and local groups for the nonzero Kummer diagonal",
         "scope": "Two global witnesses, both reduction groups with the sign criterion, all 16 labels on six rational twists with formal steps at both primes, and 18 ordinate-ratio tests. No assumption on global rank computations.",
@@ -805331,6 +805647,109 @@
         }
       },
       {
+        "id": "RULE-ARITH-LV-RESIDUAL-ENDOMORPHISMS",
+        "premises": [
+          "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT"
+        ],
+        "conclusion": "ARITH-LV-RESIDUAL-ENDOMORPHISMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "locator": "Lemma (Residual endomorphisms and splitting), (2)–(3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LV-NONCM-EIGENVALUE",
+        "premises": [
+          "ARITH-LV-RESIDUAL-ENDOMORPHISMS",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-ARITH-LV-SYMPLECTIC-HASSE",
+          "EXT-ARITH-LV-WEIL-PAIRING"
+        ],
+        "conclusion": "ARITH-LV-NONCM-EIGENVALUE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "locator": "Theorem (Surfaces without CM factors), both cases over the square-class field"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LV-QUARTIC-CRITERION",
+        "premises": [
+          "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
+          "ARITH-LV-RESIDUAL-ENDOMORPHISMS",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-ARITH-LV-WEIL-PAIRING",
+          "EXT-ARITH-LV-LINE-CRITERION"
+        ],
+        "conclusion": "ARITH-LV-QUARTIC-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "locator": "Theorem (Quartic criterion), splitting, tangent action and the three coset types"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LOMBARDO-VERZOBIO",
+        "premises": [
+          "ARITH-LV-NONCM-EIGENVALUE",
+          "ARITH-LV-QUARTIC-CRITERION",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-ARITH-LV-LINE-CRITERION"
+        ],
+        "conclusion": "ARITH-LOMBARDO-VERZOBIO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "locator": "Theorem (Fixed field and ramification), Products and quartic fields and Conclusion for fixed K"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LV-EVEN-DEGREE-EXAMPLES",
+        "premises": [
+          "EXT-ARITH-LV-LINE-CRITERION",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+          "EXT-K3-ABELIAN-REALIZATION",
+          "EXT-ARITH-LV-WEIL-PAIRING",
+          "EXT-ARITH-LV-JACOBIAN-FROBENIUS"
+        ],
+        "conclusion": "ARITH-LV-EVEN-DEGREE-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "locator": "Proposition (Failure in degree two), point counts at 11 and 121 and the even-degree construction in Exact degrees and the elementary coset calculation only"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LV-EXACT-DEGREE",
+        "premises": [
+          "ARITH-LOMBARDO-VERZOBIO",
+          "ARITH-LV-EVEN-DEGREE-EXAMPLES"
+        ],
+        "conclusion": "ARITH-LV-EXACT-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "locator": "Corollary (Parity of the field degree)"
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-ISOGENY-CLASS",
         "premises": [
           "ARITH-HECKE-GRAPH-DISCRIMINANT",
@@ -868007,6 +868426,20 @@
                 "EXT-K3-ABELIAN-REALIZATION",
                 "ARITH-K3-SIMILAR-PERIODS",
                 "ARITH-PPAV-ISOGENY-TARGETS"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "locator": "I §§1–2, 8, 10, 13–14, III Theorem 11.1, IV Lemma 2.1 and §3 after Corollary 3.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LV-WEIL-PAIRING",
+                "EXT-ARITH-LV-JACOBIAN-FROBENIUS",
+                "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT",
+                "EXT-K3-ABELIAN-REALIZATION",
+                "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+                "ARITH-LV-QUARTIC-CRITERION",
+                "ARITH-LV-EVEN-DEGREE-EXAMPLES"
               ]
             }
           ],
@@ -936730,6 +937163,15 @@
                 "ARITH-K3-FREY-MAZUR",
                 "ARITH-K3-SHORT-HODGE-MAP"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "locator": "Equation (2) and Evidence and scope, ground-field ring of a fourfold",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
+                "ARITH-LV-RESIDUAL-ENDOMORPHISMS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -936842,6 +937284,15 @@
                 "EXT-ARITH-K3-GRAPH-DETERMINANT",
                 "ARITH-K3-FREY-MAZUR",
                 "ARITH-K3-SHORT-HODGE-MAP"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "locator": "Residual endomorphisms and splitting, graph quotient with two copies of the surface",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT",
+                "ARITH-LV-RESIDUAL-ENDOMORPHISMS"
               ]
             }
           ],
@@ -938830,6 +939281,71 @@
           "verification": "source_read",
           "verification_basis": "Checked the very general quantifier, admissibility and ineffective threshold in build/sections/introduction.tex at revision 0364b3e06d1c3b91010358658966a9ae79491f15. No audit of the irrationality argument.",
           "local_sources": []
+        },
+        {
+          "id": "REF-LV-LOMBARDO-VERZOBIO",
+          "title": "On the local-global principle for isogenies of abelian surfaces",
+          "citation": "D. Lombardo and M. Verzobio, Selecta Mathematica (N.S.) 30 (2024), 18. Numbering from arXiv:2206.15240v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2206.15240v2",
+            "https://doi.org/10.1007/s00029-023-00908-0"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "locator": "Line criterion and geometric list, Lemma 1.2 and §2.1. Symplectic Hasse classification, Theorem 3.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LV-LINE-CRITERION",
+                "EXT-ARITH-LV-SYMPLECTIC-HASSE",
+                "ARITH-LV-NONCM-EIGENVALUE",
+                "ARITH-LOMBARDO-VERZOBIO",
+                "ARITH-LV-EVEN-DEGREE-EXAMPLES"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "locator": "Comparison with Conjecture 2.2, Theorem 6.1 and Proposition 6.28. Fixed-field shortcut via Lemma 6.8 and Theorem 6.23.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LOMBARDO-VERZOBIO",
+                "ARITH-LV-QUARTIC-CRITERION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Lemma 1.2, the geometric list, Conjecture 2.2, Theorem 3.2 and its subgroup cases, Remark 3.3, Theorem 6.1, Lemma 6.8, §6.7 and Proposition 6.28. Only the coarse symplectic classification is used, without the numerical group lists.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/lombardo-verzobio-2206.15240v2.pdf",
+              "sha256": "6f12aa12089622c094c0ae1ef7d9df3572a14740fe20d7cd16ee7667b87610c0",
+              "locator": "Lemma 1.2, §2.1, Conjecture 2.2, Theorem 3.2 and Remark 3.3, §§3.4–3.7 and §6, including Lemma 6.8"
+            }
+          ]
+        },
+        {
+          "id": "REF-LV-GOEL-SERRE-SURFACES",
+          "title": "Serre's (1972) Uniformity Question Solved for Abelian Surfaces",
+          "citation": "D. Goel, Hexagon 2612.04096v3, Theorems A and C and Lemma 7.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.04096v3#page=2",
+            "https://hexagonmath.org/pdf/2612.04096v3#page=17"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "locator": "Strategy and inputs, generic image and fixed-field shortcut via Lemma 7.1. Independent route via (2) in the graph.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LOMBARDO-VERZOBIO",
+                "ARITH-LV-NONCM-EIGENVALUE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the statements and §§2.1 and 7. The projective statement at inert primes leaves a scalar to control. Comparison only."
         }
       ],
       "internal_citations": [
@@ -949619,6 +950135,61 @@
           "application": "Apply the zero row of S and positivity after passing to neat level. Intersect the resulting reduced union with the curve at the cutoff from the geometric discriminant.",
           "novelty_limit": "The period identifications, modularity and projective degree method have precedents. No priority claim for the combined estimate.",
           "remaining_obligation": "Independent review of the normalizations and the arithmetic inputs."
+        },
+        {
+          "id": "REVIEW-ARITH-LV",
+          "title": "Symplectic Hasse subgroups and strong failures over fixed and varying fields",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-LOMBARDO-VERZOBIO",
+            "ARITH-LV-NONCM-EIGENVALUE",
+            "ARITH-LV-QUARTIC-CRITERION",
+            "ARITH-LV-EVEN-DEGREE-EXAMPLES",
+            "ARITH-LV-EXACT-DEGREE"
+          ],
+          "application": "Apply LV over the square-class field in the irreducible case and compare the two projective orders in the reducible case. A regular discriminant bound handles both. Test the residual permutation cosets directly in the quartic case.",
+          "inspection_scope": "Checked the exact Hasse hypotheses and index consequences, auxiliary ramification in Theorem 6.1, residual projections in Goel, both trace definitions and the extension index proof.",
+          "novelty_limit": "LV already exclude quartic CM at fixed field and give the group classification. Goel gives the generic exclusion and a no-line lemma. No priority claim.",
+          "remaining_obligation": "Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.",
+          "references": [
+            {
+              "paper_id": "REF-LV-LOMBARDO-VERZOBIO",
+              "locator": "Lemma 1.2, Conjecture 2.2, Theorems 3.2 and 6.1",
+              "statement": "An irreducible symplectic group with the eigenvalue property belongs to the four stated families. The arithmetic result has auxiliary unramifiedness conditions."
+            },
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "UniformEndRings, second existence clause, g=4",
+              "statement": "All fourfolds in bounded field degree have bounded ground-field regular discriminant."
+            },
+            {
+              "paper_id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
+              "locator": "Lemma 4.1 and Theorem 4.3",
+              "statement": "The square of the lifting obstruction order divides the discriminant ratio in homological trace."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/lombardo-verzobio-2206.15240v2.pdf",
+              "sha256": "6f12aa12089622c094c0ae1ef7d9df3572a14740fe20d7cd16ee7667b87610c0",
+              "locator": "Lemma 1.2, §2.1, Conjecture 2.2, Theorem 3.2 and Remark 3.3, §§3.4–3.7 and §6, including Lemma 6.8"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "UniformEndRings, Order, traceDiscr and HasEndRing at g=4, ground-field conclusion"
+            },
+            {
+              "path": "arithmetic/sources/pineda-montoya-hexagon2612.02301v1.pdf",
+              "sha256": "a0750f03dc054cb651487b50c7bf8f9893218580fa1a1b215e7cfef911b20bfb",
+              "locator": "Lemma 4.1, Proposition 4.2 and Theorem 4.3"
+            },
+            {
+              "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+              "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+              "locator": "Equations (1)–(3), both image cases and quartic cosets"
+            }
+          ]
         }
       ]
     },
@@ -1294547,6 +1295118,111 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md",
+          "sha256": "040d5dbaea8adabf5cb6ffa9400cc24c6d373e715d6eb8f6fbf3827865123d6d",
+          "role": "proof",
+          "claims": [
+            "ARITH-LOMBARDO-VERZOBIO",
+            "ARITH-LV-RESIDUAL-ENDOMORPHISMS",
+            "ARITH-LV-NONCM-EIGENVALUE",
+            "ARITH-LV-QUARTIC-CRITERION",
+            "ARITH-LV-EVEN-DEGREE-EXAMPLES",
+            "ARITH-LV-EXACT-DEGREE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT",
+            "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+            "EXT-K3-ABELIAN-REALIZATION",
+            "EXT-ARITH-LV-SYMPLECTIC-HASSE",
+            "EXT-ARITH-LV-LINE-CRITERION",
+            "EXT-ARITH-LV-WEIL-PAIRING",
+            "EXT-ARITH-LV-JACOBIAN-FROBENIUS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-LOMBARDO-VERZOBIO"
+          ],
+          "explanation": "Fourfold trace argument, simultaneous nonsplit elements, quartic CM test, explicit examples and exact degrees.",
+          "statements": [
+            {
+              "locator": "Theorem (Fixed field and ramification).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (Fixed field and ramification).",
+              "nodes": [
+                "ARITH-LOMBARDO-VERZOBIO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Residual endomorphisms and splitting).",
+              "kind": "lemma",
+              "line": 101,
+              "title": "Lemma (Residual endomorphisms and splitting).",
+              "nodes": [
+                "ARITH-LV-RESIDUAL-ENDOMORPHISMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Surfaces without CM factors).",
+              "kind": "theorem",
+              "line": 156,
+              "title": "Theorem (Surfaces without CM factors).",
+              "nodes": [
+                "ARITH-LV-NONCM-EIGENVALUE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Quartic criterion).",
+              "kind": "theorem",
+              "line": 290,
+              "title": "Theorem (Quartic criterion).",
+              "nodes": [
+                "ARITH-LV-QUARTIC-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Failure in degree two).",
+              "kind": "proposition",
+              "line": 413,
+              "title": "Proposition (Failure in degree two).",
+              "nodes": [
+                "ARITH-LV-EVEN-DEGREE-EXAMPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Parity of the field degree).",
+              "kind": "corollary",
+              "line": 491,
+              "title": "Corollary (Parity of the field degree).",
+              "nodes": [
+                "ARITH-LV-EXACT-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/lombardo-verzobio-2206.15240v2.pdf",
+          "sha256": "6f12aa12089622c094c0ae1ef7d9df3572a14740fe20d7cd16ee7667b87610c0",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-LV-SYMPLECTIC-HASSE",
+            "EXT-ARITH-LV-LINE-CRITERION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-LOMBARDO-VERZOBIO"
+          ],
+          "explanation": "Lombardo–Verzobio arXiv:2206.15240v2, Lemma 1.2, Conjecture 2.2 and Theorems 3.2 and 6.1.",
+          "statements": []
         },
         {
           "path": "arithmetic/K3_FREY_MAZUR.md",
