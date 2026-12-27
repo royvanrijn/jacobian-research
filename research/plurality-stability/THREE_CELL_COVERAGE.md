@@ -746,6 +746,15 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Radial defect concentration RDC1–RDC4](THREE_CELL_RADIAL_DEFECT.md)
+cover the whole middle interval under one concentration test.
+For \(.9335\le r<1\), \(h=\sqrt{1-r^2}\), all balanced planar
+changes to a centered tripod confined to radius
+\(\max(.75h,.07\sqrt h,.00004)\) strictly lose unless null.
+Condition (1) allows weighted exterior changes. The independent
+test (3) uses actual angular mismatch and can also cover sparse
+disconnected radial sets. Neither test is known for general maximizers.
+
 [Quantitative junction area QJA1–QJA4](THREE_CELL_JUNCTION_AREA.md)
 give a Euclidean cut penalty quadratic in the full changed area
 for arbitrary bounded measurable changes. Integrating all disk

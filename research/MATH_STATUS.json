@@ -408130,7 +408130,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b1e54dd7ff6428ca5a45787e46a92a5a711a2e6d86cabbcd8a33f469e365d45f",
+            "sha256": "6edb9314716dec20ef42cc72f76bfddc680e69c5fb296bd1b34e3b029068b3c9",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -409327,11 +409327,16 @@
             "path": "plurality-stability/THREE_CELL_JUNCTION_AREA.md",
             "sha256": "b0c6c37d266273060e5b376b82d7852a5401449aa2b70f0b78cf0ef8a78f1729",
             "locator": "QJA1–QJA4 give a quadratic Euclidean penalty for the total changed area, nested disk bounds at every positive correlation and a larger free core in the DAC regime. Control of general annular and exterior changes remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC1–RDC4 exclude radially concentrated defects over the entire middle interval using balanced kernel centering and signed truncations. Arbitrary distributed changes along the arms remain open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the retained penalties of all truncations in QJA3 and bound the signed truncation error for coherent changes on the arms. General annular and exterior control is missing. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414780,7 +414785,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b1e54dd7ff6428ca5a45787e46a92a5a711a2e6d86cabbcd8a33f469e365d45f",
+            "sha256": "6edb9314716dec20ef42cc72f76bfddc680e69c5fb296bd1b34e3b029068b3c9",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415977,9 +415982,14 @@
             "path": "plurality-stability/THREE_CELL_JUNCTION_AREA.md",
             "sha256": "b0c6c37d266273060e5b376b82d7852a5401449aa2b70f0b78cf0ef8a78f1729",
             "locator": "QJA1–QJA4 give a quadratic Euclidean penalty for the total changed area, nested disk bounds at every positive correlation and a larger free core in the DAC regime. Control of general annular and exterior changes remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC1–RDC4 exclude radially concentrated defects over the entire middle interval using balanced kernel centering and signed truncations. Arbitrary distributed changes along the arms remain open."
           }
         ],
-        "next_action": "Use the retained penalties of all truncations in QJA3 and bound the signed truncation error for coherent changes on the arms. General annular and exterior control is missing. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454862,7 +454872,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b1e54dd7ff6428ca5a45787e46a92a5a711a2e6d86cabbcd8a33f469e365d45f",
+            "sha256": "6edb9314716dec20ef42cc72f76bfddc680e69c5fb296bd1b34e3b029068b3c9",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -455109,10 +455119,15 @@
             "path": "plurality-stability/THREE_CELL_JUNCTION_AREA.md",
             "sha256": "b0c6c37d266273060e5b376b82d7852a5401449aa2b70f0b78cf0ef8a78f1729",
             "locator": "QJA1–QJA4 give a quadratic Euclidean penalty for the total changed area, nested disk bounds at every positive correlation and a larger free core in the DAC regime. Control of general annular and exterior changes remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC1–RDC4 exclude radially concentrated defects over the entire middle interval using balanced kernel centering and signed truncations. Arbitrary distributed changes along the arms remain open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Use the retained penalties of all truncations in QJA3 and bound the signed truncation error for coherent changes on the arms. General annular and exterior control is missing. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -501466,6 +501481,109 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE",
+        "title": "Angular distance prices the full linear score loss",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1 and every ordinary planar partition, twice the integrated tripod score regret dominates .30 times the weighted square of the circular mismatch in (2).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC1 (2)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_defect.py",
+            "sha256": "1378c1e73a0d7b47769f7a0a36c7a194c290ca2598613af11a6c5b971e1392f8",
+            "locator": "Directed scalar checks for RDC1 (2)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+        "title": "Balanced kernel centering and sparse radial changes",
+        "kind": "claim",
+        "scope": "On the same interval for balanced planar partitions, (3) controls stability deficit by two functionals of actual mismatch. A shared radial support test (4) and the .75h branch of (1) follow.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC2 (3)–(4)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_defect.py",
+            "sha256": "1378c1e73a0d7b47769f7a0a36c7a194c290ca2598613af11a6c5b971e1392f8",
+            "locator": "Directed scalar checks for RDC2 (3)–(4)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIGNED-TRUNCATIONS",
+        "title": "A signed nested comparison with only quadratic area error",
+        "kind": "claim",
+        "scope": "When L=.07 sqrt(h) >= .75 h and .9335 <= r < 1, any ordinary planar change of area M inside radius L from a centered tripod satisfies deficit (5), without balance.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC3 (5)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_defect.py",
+            "sha256": "1378c1e73a0d7b47769f7a0a36c7a194c290ca2598613af11a6c5b971e1392f8",
+            "locator": "Directed scalar checks for RDC3 (5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_AREA.md",
+            "sha256": "b0c6c37d266273060e5b376b82d7852a5401449aa2b70f0b78cf0ef8a78f1729",
+            "locator": "QJA2 area penalty and QJA3 nested disk comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RADIAL-DEFECT",
+        "title": "A concentration exclusion across the full three-cell middle interval",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1, ordinary balanced planar changes satisfying (1) relative to a centered tripod strictly lose unless null. Includes arbitrary changes confined to the disk of radius max(.75h,.07 sqrt(h),.00004). No implication for unrestricted maximizers.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC4 and (1)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_defect.py",
+            "sha256": "1378c1e73a0d7b47769f7a0a36c7a194c290ca2598613af11a6c5b971e1392f8",
+            "locator": "Directed scalar checks for RDC4 and (1)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md",
+            "sha256": "a6bf8d9d2a4e931ba192bd285b419f8b5d4ebb744c14afbcfd18de4389453a80",
+            "locator": "Unit kernel comparison (1) for the fixed-radius branch"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_AREA.md",
+            "sha256": "b0c6c37d266273060e5b376b82d7852a5401449aa2b70f0b78cf0ef8a78f1729",
+            "locator": "QJA2 full area penalty"
+          }
+        ]
       }
     ],
     "implications": [
@@ -743052,7 +743170,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b1e54dd7ff6428ca5a45787e46a92a5a711a2e6d86cabbcd8a33f469e365d45f",
+          "sha256": "6edb9314716dec20ef42cc72f76bfddc680e69c5fb296bd1b34e3b029068b3c9",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -743067,7 +743185,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b1e54dd7ff6428ca5a45787e46a92a5a711a2e6d86cabbcd8a33f469e365d45f",
+          "sha256": "6edb9314716dec20ef42cc72f76bfddc680e69c5fb296bd1b34e3b029068b3c9",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -780977,6 +781095,53 @@
           "sha256": "785ceb2def230ddad9cbbcb731c4eae68dc25bbe0f3fbf616a858651de7853c8",
           "locator": "Corollary (A pair restriction on the legal spectrum at failure)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE"
+        ],
+        "conclusion": "PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+          "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+          "locator": "RDC2 (3)–(4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIGNED-TRUNCATIONS",
+        "premises": [
+          "PIS-THREE-CELL-EUCLIDEAN-AREA-PENALTY",
+          "PIS-THREE-CELL-NESTED-TRUNCATIONS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-TRUNCATIONS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+          "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+          "locator": "RDC3 (5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RADIAL-DEFECT",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE",
+          "PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+          "PIS-THREE-CELL-EUCLIDEAN-AREA-PENALTY",
+          "PIS-THREE-CELL-MATCHED-TANGENTIAL-WEIGHTS",
+          "PIS-THREE-CELL-SIGNED-TRUNCATIONS"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-DEFECT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+          "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+          "locator": "RDC4 and (1)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1196354,7 +1196519,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b1e54dd7ff6428ca5a45787e46a92a5a711a2e6d86cabbcd8a33f469e365d45f",
+          "sha256": "6edb9314716dec20ef42cc72f76bfddc680e69c5fb296bd1b34e3b029068b3c9",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1196884,7 +1197049,11 @@
             "PIS-THREE-CELL-EUCLIDEAN-FIBER-SLACK",
             "PIS-THREE-CELL-EUCLIDEAN-AREA-PENALTY",
             "PIS-THREE-CELL-NESTED-TRUNCATIONS",
-            "PIS-THREE-CELL-NESTED-DISK"
+            "PIS-THREE-CELL-NESTED-DISK",
+            "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE",
+            "PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+            "PIS-THREE-CELL-SIGNED-TRUNCATIONS",
+            "PIS-THREE-CELL-RADIAL-DEFECT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1255074,6 +1255243,48 @@
             }
           ],
           "explanation": "Two determinants and the exact factorial recurrence give a joint pass count even when the frequency digit bands overlap in almost all digits."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+          "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE",
+            "PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+            "PIS-THREE-CELL-SIGNED-TRUNCATIONS",
+            "PIS-THREE-CELL-RADIAL-DEFECT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EUCLIDEAN-AREA-PENALTY",
+            "PIS-THREE-CELL-NESTED-TRUNCATIONS",
+            "PIS-THREE-CELL-MATCHED-TANGENTIAL-WEIGHTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "RDC1–RDC4 exclude radially concentrated defects over the entire middle interval using balanced kernel centering and signed truncations. Arbitrary distributed changes along the arms remain open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_radial_defect.py",
+          "sha256": "1378c1e73a0d7b47769f7a0a36c7a194c290ca2598613af11a6c5b971e1392f8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE",
+            "PIS-THREE-CELL-CENTERED-DEFECT-TEST",
+            "PIS-THREE-CELL-SIGNED-TRUNCATIONS",
+            "PIS-THREE-CELL-RADIAL-DEFECT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EUCLIDEAN-AREA-PENALTY",
+            "PIS-THREE-CELL-NESTED-TRUNCATIONS",
+            "PIS-THREE-CELL-MATCHED-TANGENTIAL-WEIGHTS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of angular regret, radial concentration, signed truncation error and the exterior transfer in RDC1–RDC4."
         }
       ]
     },
