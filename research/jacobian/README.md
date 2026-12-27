@@ -407,6 +407,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | The two exterior roots fix twelve moment valuations on the larger group | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md) |
 | The prescribed exterior moments exclude twenty-six axial roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_LARGE_GROUP.md) |
 | Common partial degree 24 with leading-coefficient degree below 2520 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_LARGE_GROUP.md) |
+| A fibre trace bounds the total order of finite poles | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| The fibre trace closes (16,24) and common partial degree twenty-four | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| Scalar denominators for arbitrary coprime powers at (5,20) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| A double root excludes the (5,20) edge for every coprime pair of powers | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| Planar inversion through common partial degree twenty-six | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| A quartic generic-fibre chart suffices for sextic inversion with unrestricted coefficients | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

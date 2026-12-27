@@ -58834,7 +58834,7 @@
         {
           "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
           "title": "Residue interpolation links the scalar covers at different roots",
-          "scope": "For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values and leaves realization open.",
+          "scope": "For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values. The full trace gives a separate obstruction.",
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
           "checker": "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py",
@@ -59429,6 +59429,114 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+          "title": "A fibre trace bounds the total order of finite poles",
+          "scope": "For a characteristic-zero planar Keller pair with positive x-degree of P, suppose x=v^D z+g(v), y=1/v makes both outputs regular at v=0 with full z-degree of P there, D>=2 integral and g Laurent polynomial. Over the algebraic closure of the generic P-level field the trace over y of any polynomial in Q is constant or has total finite pole order at least D-1. All sheets count, including conjugates at a ramified place.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+          "title": "The fibre trace closes (16,24) and common partial degree twenty-four",
+          "scope": "Every characteristic-zero planar Keller pair with both partial degrees at most 24 in one common source variable is invertible. In the remaining (16,24) profile with r roots the trace of Q squared has finite pole degree 3r and contact at least 7r/2-1 with its value at infinity. This excludes every r>2 at once. The existing two-root theorem handles equality. No coefficient-degree or root-count cutoff is required.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+          "artifact_hash": "sha256:cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_six.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 and SymPy 1.14.0."
+        },
+        {
+          "id": "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+          "title": "Scalar denominators for arbitrary coprime powers at (5,20)",
+          "scope": "For a characteristic-zero Keller pair with (5,-1) forms proportional to powers a,b of xH(xy^5), 2<=a<b coprime, deg H=4 and H(0) nonzero, H has a multiple root. At each root of multiplicity l>=2 the reduced denominator of (5(a+b)-4)/(l(a+b)-1) divides a or b. A double root forces b=2a-1.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+          "title": "A double root excludes the (5,20) edge for every coprime pair of powers",
+          "scope": "Under the scalar test hypotheses at (5,20), if the total degrees are 25a,25b then H cannot have a root of multiplicity exactly two. This includes the full F2 standing data with no need for the extra successor condition. It does not cover other shapes solely by total degrees.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+          "artifact_hash": "sha256:cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_six.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 and SymPy 1.14.0."
+        },
+        {
+          "id": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+          "title": "Planar inversion through common partial degree twenty-six",
+          "scope": "Over any characteristic-zero field, a planar pair with nonzero constant Jacobian and both degrees in one common source variable at most 26 generates the polynomial ring, with no bound in the other variable. The only possible reduced obstruction through 27 is (18,27).",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+          "artifact_hash": "sha256:cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_six.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 and SymPy 1.14.0."
+        },
+        {
+          "id": "JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+          "title": "A quartic generic-fibre chart suffices for sextic inversion with unrestricted coefficients",
+          "scope": "A characteristic-zero Keller triple (P,Q,R) is invertible given an everywhere geometrically rank-two polynomial map Z from the plane over K(t) to R=t for which P(Z), Q(Z) have degree at most 26 in a common parameter. For total degrees at most six it suffices that every chart coordinate have degree at most four in that parameter. No bound on the other parameter is imposed. Chart existence is a hypothesis.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -61241,6 +61349,23 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written reduction and internal audit, with exact source certificates for the two admitted finite systems."
+        },
+        {
+          "id": "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+          "title": "Three directional derivative bounds through twenty-six give four-variable Hessian inversion",
+          "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^27 H is constant in three independent constant directions w.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -87141,6 +87266,23 @@
               "domain": "Bounded scalar canonical Long lifts admitting a nonidentity ambient division involution fixing the image pointwise"
             }
           ]
+        },
+        {
+          "id": "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+          "title": "Common differential orders through twenty-six force first Weyl generation",
+          "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 26. The degrees of their polynomial coefficients are unrestricted.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -359141,7 +359283,7 @@
         "origin": "external",
         "citation": "David Niedbala Giraudin, A residue obstruction for the whole family F_2 in the plane Jacobian problem, Hexagon 2611.00685v1",
         "evidence_type": "external_theorem",
-        "audit_boundary": "Statement and generic-fibre argument inspected; GGHV normalization, residue hypotheses and all arithmetic obligations require a separate application audit."
+        "audit_boundary": "The external proof is not an assumed leaf. There is a separate internal implication from the (5,20) double-root theorem. Application to further census rows requires checking their shapes."
       },
       {
         "id": "EXT-JC2-GIRAUDIN-DZ147-EXCLUSION",
@@ -485442,7 +485584,7 @@
         "title": "Evidence for residue interpolation links the scalar covers at different roots",
         "kind": "source",
         "status": "proved",
-        "scope": "For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values and leaves realization open.",
+        "scope": "For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values. The full trace gives a separate obstruction.",
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
@@ -489015,6 +489157,176 @@
             "sense": "lower",
             "expression": "3.125*10^(-18)"
           }
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+        "title": "Evidence for a fibre trace bounds the total order of finite poles",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a characteristic-zero planar Keller pair with positive x-degree of P, suppose x=v^D z+g(v), y=1/v makes both outputs regular at v=0 with full z-degree of P there, D>=2 integral and g Laurent polynomial. Over the algebraic closure of the generic P-level field the trace over y of any polynomial in Q is constant or has total finite pole order at least D-1. All sheets count, including conjugates at a ramified place.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Lemma PlanarFibreTraceBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+        "title": "Evidence for the fibre trace closes (16,24) and common partial degree twenty-four",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Every characteristic-zero planar Keller pair with both partial degrees at most 24 in one common source variable is invertible. In the remaining (16,24) profile with r roots the trace of Q squared has finite pole degree 3r and contact at least 7r/2-1 with its value at infinity. This excludes every r>2 at once. The existing two-root theorem handles equality. No coefficient-degree or root-count cutoff is required.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Theorem PlanarCommonPartialDegreeTwentyFour."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+            "sha256": "cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+            "locator": "pole_bounds"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+        "title": "Evidence for scalar denominators for arbitrary coprime powers at (5,20)",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a characteristic-zero Keller pair with (5,-1) forms proportional to powers a,b of xH(xy^5), 2<=a<b coprime, deg H=4 and H(0) nonzero, H has a multiple root. At each root of multiplicity l>=2 the reduced denominator of (5(a+b)-4)/(l(a+b)-1) divides a or b. A double root forces b=2a-1.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Proposition PlanarFifthCornerScalarTest."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+        "title": "Evidence for a double root excludes the (5,20) edge for every coprime pair of powers",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Under the scalar test hypotheses at (5,20), if the total degrees are 25a,25b then H cannot have a root of multiplicity exactly two. This includes the full F2 standing data with no need for the extra successor condition. It does not cover other shapes solely by total degrees.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Theorem PlanarFifthCornerDoubleRootExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+            "sha256": "cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+            "locator": "scalar"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+        "title": "Evidence for planar inversion through common partial degree twenty-six",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over any characteristic-zero field, a planar pair with nonzero constant Jacobian and both degrees in one common source variable at most 26 generates the polynomial ring, with no bound in the other variable. The only possible reduced obstruction through 27 is (18,27).",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Theorem PlanarCommonPartialDegreeTwentySix."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+            "sha256": "cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+            "locator": "profiles"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+        "title": "Evidence for common differential orders through twenty-six force first weyl generation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 26. The degrees of their polynomial coefficients are unrestricted.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Corollary WeylCommonDifferentialOrderTwentySix."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "dixmier",
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+        "title": "Evidence for a quartic generic-fibre chart suffices for sextic inversion with unrestricted coefficients",
+        "kind": "source",
+        "status": "proved",
+        "scope": "A characteristic-zero Keller triple (P,Q,R) is invertible given an everywhere geometrically rank-two polynomial map Z from the plane over K(t) to R=t for which P(Z), Q(Z) have degree at most 26 in a common parameter. For total degrees at most six it suffices that every chart coordinate have degree at most four in that parameter. No bound on the other parameter is imposed. Chart existence is a hypothesis.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Corollary SexticUnrestrictedQuarticGenericFibreChart."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+        "title": "Evidence for three directional derivative bounds through twenty-six give four-variable hessian inversion",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^27 H is constant in three independent constant directions w.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+            "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+            "locator": "Corollary HessianDirectionalDegreeTwentySix."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "hessian",
+          "jacobian"
         ]
       }
     ],
@@ -761508,6 +761820,155 @@
           "locator": "TSA4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND"
+        ],
+        "conclusion": "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Lemma PlanarFibreTraceBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+          "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Theorem PlanarCommonPartialDegreeTwentyFour."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-FIVE-TWENTY-SCALAR-TEST"
+        ],
+        "conclusion": "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Proposition PlanarFifthCornerScalarTest."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+          "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+          "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION"
+        ],
+        "conclusion": "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Theorem PlanarFifthCornerDoubleRootExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+          "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+          "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+          "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+          "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE"
+        ],
+        "conclusion": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Theorem PlanarCommonPartialDegreeTwentySix."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+        "premises": [
+          "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+          "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-THREE"
+        ],
+        "conclusion": "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Corollary WeylCommonDifferentialOrderTwentySix."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+        "premises": [
+          "EVIDENCE-JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+          "JAC-THREE-VARIABLE-MAX11-POLYNOMIAL-GENERIC-FIBRE-CHART"
+        ],
+        "conclusion": "JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Corollary SexticUnrestrictedQuarticGenericFibreChart."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+        "premises": [
+          "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+          "OWN-TANG-STRUCTURAL-AUDIT",
+          "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY"
+        ],
+        "conclusion": "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Corollary HessianDirectionalDegreeTwentySix."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-F2-FROM-FIFTH-CORNER-DOUBLE-ROOT",
+        "premises": [
+          "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE"
+        ],
+        "conclusion": "EXT-JC2-GIRAUDIN-F2-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "locator": "Application to Standing Data 1.1."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -836497,11 +836958,21 @@
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+              "locator": "Double roots and the family F2, comparison with Sections 3–6 and proof of the Standing Data 1.1 implication",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+                "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+                "EXT-JC2-GIRAUDIN-F2-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Statement and generic-fibre argument inspected; GGHV normalization, residue hypotheses and all arithmetic obligations require a separate application audit."
+          "verification_basis": "Standing Data 1.1, Theorem 1.2 and Sections 3–6 inspected. The double-root proof supplies an internal route to the theorem using the trace and a polynomial identity. Applicability to other census rows remains separate."
         },
         {
           "id": "EXT-PAPER-JC2-GIRAUDIN-DZ147-EXCLUSION",
@@ -842564,6 +843035,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+              "locator": "Opposite chart and primitive direction at (5,20), Corollary 7.4 and Proposition 6.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+                "EXT-JC2-GIRAUDIN-F2-EXCLUSION",
+                "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX"
               ]
             }
           ],
@@ -1227484,6 +1227965,126 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for capped lag moments, area, disk comparison, refitting and nearest-neighbor charges in TSA1–TSA4."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "sha256": "7a753b1381b208659d71c8d4af91dcc02c8cf7faac672661a9b6e5d9202f45ef",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+            "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+            "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+            "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+            "JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+            "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+            "EXT-JC2-GIRAUDIN-F2-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+            "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+            "EVIDENCE-JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+            "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+            "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+            "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+            "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+            "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+            "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-THREE",
+            "EVIDENCE-JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+            "JAC-THREE-VARIABLE-MAX11-POLYNOMIAL-GENERIC-FIBRE-CHART",
+            "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX",
+            "OWN-TANG-STRUCTURAL-AUDIT",
+            "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlanarFibreTraceBound.",
+              "nodes": [
+                "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarCommonPartialDegreeTwentyFour.",
+              "nodes": [
+                "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarFifthCornerScalarTest.",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarFifthCornerDoubleRootExclusion.",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarCommonPartialDegreeTwentySix.",
+              "nodes": [
+                "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX"
+              ]
+            },
+            {
+              "locator": "Corollary WeylCommonDifferentialOrderTwentySix.",
+              "nodes": [
+                "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX"
+              ]
+            },
+            {
+              "locator": "Corollary SexticUnrestrictedQuarticGenericFibreChart.",
+              "nodes": [
+                "JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS"
+              ]
+            },
+            {
+              "locator": "Corollary HessianDirectionalDegreeTwentySix.",
+              "nodes": [
+                "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX"
+              ]
+            },
+            {
+              "locator": "Application to Standing Data 1.1.",
+              "nodes": [
+                "EXT-JC2-GIRAUDIN-F2-EXCLUSION"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Generic-fibre trace bound, (16,24) closure, scalar test for the (5,20) edge and full double-root exclusion including the F2 implication, then the common partial-degree bound and transfers."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_partial_twenty_six.py",
+          "sha256": "cc8535352deea595965bbed27f5e3b37ed2c23ac352fe734384cdadedda92a97",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+            "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR",
+            "EVIDENCE-JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Degree factorizations, mate directions, scalar denominators, symbolic bracket coefficients, companion equation and trace order arithmetic."
         }
       ]
     },

@@ -39248,7 +39248,7 @@ Tracked obligations from the catalogue:
 
 [Residue interpolation links the scalar covers at different roots](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md)
 
-**Exact scope:** For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values and leaves realization open.
+**Exact scope:** For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values. The full trace gives a separate obstruction.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -39706,6 +39706,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer.
 
+### JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND
+
+[A fibre trace bounds the total order of finite poles](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** For a characteristic-zero planar Keller pair with positive x-degree of P, suppose x=v^D z+g(v), y=1/v makes both outputs regular at v=0 with full z-degree of P there, D>=2 integral and g Laurent polynomial. Over the algebraic closure of the generic P-level field the trace over y of any polynomial in Q is constant or has total finite pole order at least D-1. All sheets count, including conjugates at a ramified place.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR
+
+[The fibre trace closes (16,24) and common partial degree twenty-four](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** Every characteristic-zero planar Keller pair with both partial degrees at most 24 in one common source variable is invertible. In the remaining (16,24) profile with r roots the trace of Q squared has finite pole degree 3r and contact at least 7r/2-1 with its value at infinity. This excludes every r>2 at once. The existing two-root theorem handles equality. No coefficient-degree or root-count cutoff is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 and SymPy 1.14.0.
+
+### JAC-PLANE-FIVE-TWENTY-SCALAR-TEST
+
+[Scalar denominators for arbitrary coprime powers at (5,20)](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** For a characteristic-zero Keller pair with (5,-1) forms proportional to powers a,b of xH(xy^5), 2<=a<b coprime, deg H=4 and H(0) nonzero, H has a multiple root. At each root of multiplicity l>=2 the reduced denominator of (5(a+b)-4)/(l(a+b)-1) divides a or b. A double root forces b=2a-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION
+
+[A double root excludes the (5,20) edge for every coprime pair of powers](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** Under the scalar test hypotheses at (5,20), if the total degrees are 25a,25b then H cannot have a root of multiplicity exactly two. This includes the full F2 standing data with no need for the extra successor condition. It does not cover other shapes solely by total degrees.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 and SymPy 1.14.0.
+
+### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX
+
+[Planar inversion through common partial degree twenty-six](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** Over any characteristic-zero field, a planar pair with nonzero constant Jacobian and both degrees in one common source variable at most 26 generates the polynomial ring, with no bound in the other variable. The only possible reduced obstruction through 27 is (18,27).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 and SymPy 1.14.0.
+
+### JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS
+
+[A quartic generic-fibre chart suffices for sextic inversion with unrestricted coefficients](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** A characteristic-zero Keller triple (P,Q,R) is invertible given an everywhere geometrically rank-two polynomial map Z from the plane over K(t) to R=t for which P(Z), Q(Z) have degree at most 26 in a common parameter. For total degrees at most six it suffices that every chart coordinate have degree at most four in that parameter. No bound on the other parameter is imposed. Chart existence is a hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -39747,7 +39831,6 @@ Tracked obligations from the catalogue:
 | EXT-JC2-GIRAUDIN-2611-00896V1 | claim | open / partial | Standard (2,7),(7,2),(3,7),(7,3), starting triple ((6,15),(1,0),(3,-1)); F7 has root partition 4+1 and F8 a root of multiplicity five. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | EXT-JC2-GIRAUDIN-2611-00944V1 | claim | open / partial | Minimal standard (2,3) complete chain (9,36),(9,24),(11/3,8); the k=4 branch relies on GGHV census completeness. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | EXT-JC2-GIRAUDIN-DZ147-EXCLUSION | claim | open / partial | The preprint excludes the normalized (147,98) and (98,147) shapes with starting triple ((7,42),(1,0),(7,−1)) and final corner (13/7,6). Its leading Davenport–Zannier polynomials have degrees 18 and 12 with degree-seven difference u_3^2−w_2^3. The remaining compatibility equations are treated by an exact unit-ideal calculation. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-dz147-2611.00897v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-dz147-2611.00897v1.pdf): Standing Data 1.1, Theorem 1.2, Lemmas 1.3 and 5.1, Proposition 5.2 and Section 6; [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Theorem 1.2 of the degree-147 preprint |
-| EXT-JC2-GIRAUDIN-F2-EXCLUSION | claim | open / partial | The preprint excludes normalized standard (m,2m−1) pairs with nonzero constant bracket for m>=2 under Standing Data 1.1: starting triple ((5,20),(1,0),(5,−1)), the prescribed successor direction and first-edge root of multiplicity two giving corner (7/5,2). The degrees are (25m,25(2m−1)). | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-f2-2611.00685v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-f2-2611.00685v1.pdf): Standing Data 1.1, Theorem 1.2 and Sections 5–7; [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Niedbala Giraudin's normalized Newton exclusions |
 | EXT-JC2-SANTIBANEZ-72-108-CERTIFICATES | claim | open / partial | The preprint reports separate emptiness certificates for the two Laurent bracket x^2 coefficient systems. Excluding (72,108)/(108,72) and concluding maximal degree >=125 additionally requires the exhaustive GGHV Proposition 4.3 list, correctness of its band encoding, and the scope of GGHV Theorem 2.1. | [jacobian/planar-degree-frontier/sources/santibanez-leal-planar-keller-v0.38.pdf](jacobian/planar-degree-frontier/sources/santibanez-leal-planar-keller-v0.38.pdf): Sections 4.4, 6.1–6.2, 6.6, 9; Theorems 6.2–6.3; EXP-137, EXP-146 and EXP-147; [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Santibáñez-Leal's coefficient-system exclusions |
 | EXT-KISTNER-SHASKA-ALTERNATING-SHEAR | claim | proved / partial | The same primary Section5.1, equations21-24 and Propositions5.2-5.3/Theorems5.4-5.5 supply the literal A12 member. All twelve coefficients, polynomial lift, master and actual expanded Jacobian are verified here; no Q-coefficient polynomial lift is inferred from its unpointed quotient arithmetic discussion. | [jacobian/monodromy-theory/sources/kistner-shaska-graded-keller-2608.02863v1.pdf](jacobian/monodromy-theory/sources/kistner-shaska-graded-keller-2608.02863v1.pdf): Section5.1 PDFpp15-17; [jacobian/monodromy-theory/uniform_alternating_shear_keller_source_ledger.json](jacobian/monodromy-theory/uniform_alternating_shear_keller_source_ledger.json): Primary model and exact coefficient field boundary |
 | EXT-KISTNER-SHASKA-CYCLIC-CONE | claim | proved / partial | Kistner-Shaska arXiv2608.02863v1 Section3, Propositions3.2,3.5,3.6,3.9 and Theorem3.11: canonical chain, polynomial lift criteria, degree kd and existence for all k>=2,d>=3. Theorem6.1 gives full alternating monodromy at even k. Only the inspected k2 mechanism is needed here, and is also proved directly. | [jacobian/monodromy-theory/sources/kistner-shaska-graded-keller-2608.02863v1.pdf](jacobian/monodromy-theory/sources/kistner-shaska-graded-keller-2608.02863v1.pdf): Section3 and Theorem6.1; [jacobian/monodromy-theory/uniform_even_alternating_cone_keller_source_ledger.json](jacobian/monodromy-theory/uniform_even_alternating_cone_keller_source_ledger.json): Exact inspected source/use boundary |
@@ -39990,6 +40073,7 @@ Tracked obligations from the catalogue:
 | JAC-INTERMEDIATE-S1 | claim | proved / partial | In the exact setting/notation of JAC-INTERMEDIATE, the named sub-result states:  The published inputs are HC4MYGL0, Gwozdziewicz's [Injectivity on one line](https://arxiv.org/html/alg-geom/9305008v1), Theorem1.1, and Abhyankar--Moh rectification of a polynomially embedded affine line, explicitly invoked in that source. They were already imported in the HC(4) research. We reproduce their elementary consequence, not a proof of these classical theorems.  **Plane cancellation lemma.** Let E:A2->A2 be Keller. If a polynomial curve gamma:A1->A2 makes E composed gamma a CLOSED EMBEDDING, then E is an automorphism. | [jacobian/universal-keller-intermediate-surfaces/PROOF.md](jacobian/universal-keller-intermediate-surfaces/PROOF.md): Section 1. UARELPLANE1: an embedded curve cancels a plane Keller postfactor |
 | JAC-INTERMEDIATE-S3 | claim | proved / partial | In the exact setting/notation of JAC-INTERMEDIATE, the named sub-result states:  Allow ANY number of identity variables u and ANY polynomial self-map factorization T=E composed G of a native T. The factors need NOT retain u or sigma, and may mix all coordinates. Let n=length(u)+3 and set  p=(u,sigma), q=(E_u,E_sigma), K0=k(u,a),     U_eta=Spec R, R=K0[S,Y,r^(-1)], r=1-SY.             (3.1)  UAM1 and UARPLANE1 identify this generic source leaf; the coordinate change is S=x/t,Y=y,r=1/t. Set  V_eta=Spec B=q^(-1)(generic retained values),     A=K0[b,c], L=Frac B.  There is an actual diagram of etale dominant maps  U_eta --G_eta--> V_eta --E_eta--> A2_K0,             (3.2) | [jacobian/universal-keller-intermediate-surfaces/PROOF.md](jacobian/universal-keller-intermediate-surfaces/PROOF.md): Section 3. UAINTERSURF1: every stabilized factor passes through a constrained non-plane surface |
 | JC2-GENERIC-DEGREE-THROUGH-FOUR | claim | proved / partial | Every polynomial plane Keller map over a characteristic-zero field whose generic field degree is at most four is invertible. | [jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md](jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md): Low generic degrees and the A4 exclusion |
+| EXT-JC2-GIRAUDIN-F2-EXCLUSION | claim | proved / partial | The preprint excludes normalized standard (m,2m−1) pairs with nonzero constant bracket for m>=2 under Standing Data 1.1: starting triple ((5,20),(1,0),(5,−1)), the prescribed successor direction and first-edge root of multiplicity two giving corner (7/5,2). The degrees are (25m,25(2m−1)). | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-f2-2611.00685v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-f2-2611.00685v1.pdf): Standing Data 1.1, Theorem 1.2 and Sections 5–7; [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Niedbala Giraudin's normalized Newton exclusions |
 | JAC-NINE-SHEET-GENUS | claim | conditional / partial | For a normalized complex plane Keller map of generic degree nine, the general f-fiber has genus at most seven and k-l<=48. For poles (6,3) use 46. For ratio 3/4 the bounds are four and 36. | [jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md): Separation for three pole vertices at nine sheets |
 | EXT-JC2-DEGREE-100 | claim | proved / partial | Every complex polynomial plane Keller map (P,Q) with max(deg P, deg Q) <= 100 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse |
 | JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100 | claim | proved / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=100. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
@@ -41428,6 +41512,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written reduction and internal audit, with exact source certificates for the two admitted finite systems.
+
+### HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX
+
+[Three directional derivative bounds through twenty-six give four-variable Hessian inversion](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^27 H is constant in three independent constant directions w.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
 
 ### Supporting statements and targets
 
@@ -61767,6 +61865,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX
+
+[Common differential orders through twenty-six force first Weyl generation](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
+
+**Exact scope:** Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 26. The degrees of their polynomial coefficients are unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
 
 ### Supporting statements and targets
 
