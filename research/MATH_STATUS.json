@@ -874341,7 +874341,8 @@
           "title": "A differential equation for polynomials related to the Jacobian conjecture",
           "citation": "Christian Valqui, Jorge A. Guccione and Juan J. Guccione, arXiv:1310.8249v3, Sections 3.2–3.5.",
           "urls": [
-            "https://arxiv.org/abs/1310.8249"
+            "https://arxiv.org/abs/1310.8249",
+            "https://arxiv.org/pdf/1310.8249v3"
           ],
           "verification": "source_read",
           "resource_type": "paper",
