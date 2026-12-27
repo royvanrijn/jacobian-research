@@ -409107,7 +409107,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6c2d12ce4e4df5fd5fdb524d505ec223c4b74db91a0fb1bb4bb46a8f6490ef4e",
+            "sha256": "cedc5ebd25c6adad1d5b72cc9deed4140d256e434308088715567ee8dec3af58",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -410324,11 +410324,16 @@
             "path": "plurality-stability/THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md",
             "sha256": "5bcdafda823d7702c50a2fd615e5cb63b31cf4c10ca41a1b7f512bbd0bda62f9",
             "locator": "PN1–PN6 give a global angular estimate, a signed cost for returning to balance and a polynomial local neighborhood for arbitrary measurable balanced planar partitions. Entry of general maximizers is open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+            "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+            "locator": "OR1–OR6 give two fixed angular tolerances up to correlation one, allowing fragmentation and an arbitrary central disk. It remains to control changes outside the angular charts."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use the signed angular comparison OR1–OR5 with a charge for the actual interactions crossing different angular charts, or establish uniform cone entry. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -415777,7 +415782,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6c2d12ce4e4df5fd5fdb524d505ec223c4b74db91a0fb1bb4bb46a8f6490ef4e",
+            "sha256": "cedc5ebd25c6adad1d5b72cc9deed4140d256e434308088715567ee8dec3af58",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -416994,9 +416999,14 @@
             "path": "plurality-stability/THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md",
             "sha256": "5bcdafda823d7702c50a2fd615e5cb63b31cf4c10ca41a1b7f512bbd0bda62f9",
             "locator": "PN1–PN6 give a global angular estimate, a signed cost for returning to balance and a polynomial local neighborhood for arbitrary measurable balanced planar partitions. Entry of general maximizers is open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+            "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+            "locator": "OR1–OR6 give two fixed angular tolerances up to correlation one, allowing fragmentation and an arbitrary central disk. It remains to control changes outside the angular charts."
           }
         ],
-        "next_action": "Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use the signed angular comparison OR1–OR5 with a charge for the actual interactions crossing different angular charts, or establish uniform cone entry. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -455879,7 +455889,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6c2d12ce4e4df5fd5fdb524d505ec223c4b74db91a0fb1bb4bb46a8f6490ef4e",
+            "sha256": "cedc5ebd25c6adad1d5b72cc9deed4140d256e434308088715567ee8dec3af58",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -456146,10 +456156,15 @@
             "path": "plurality-stability/THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md",
             "sha256": "5bcdafda823d7702c50a2fd615e5cb63b31cf4c10ca41a1b7f512bbd0bda62f9",
             "locator": "PN1–PN6 give a global angular estimate, a signed cost for returning to balance and a polynomial local neighborhood for arbitrary measurable balanced planar partitions. Entry of general maximizers is open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+            "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+            "locator": "OR1–OR6 give two fixed angular tolerances up to correlation one, allowing fragmentation and an arbitrary central disk. It remains to control changes outside the angular charts."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use the signed angular comparison OR1–OR5 with a charge for the actual interactions crossing different angular charts, or establish uniform cone entry. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -503852,6 +503867,97 @@
             "path": "factorial/image-rigidity/verify_sfc_two_pair_angles.py",
             "sha256": "be464920109b4467daaf0e8d0e0881e0bc832de3bbdd3cb7f7730aebfa6660bf",
             "locator": "check_fields, check_brackets and check_angles with their in-source inputs"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+        "title": "Ordered angular reversals control radial motion and fragmentation",
+        "kind": "claim",
+        "scope": "At .9335 <= r < 1 an ordinary planar partition in the OR1 angular frame satisfies (2)–(4) including the centered reversal reserve, weighted variance and within-slice fragmentation estimates. Balance is not required.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+            "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+            "locator": "OR1–OR3 (2)–(4)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_angular_reversals.py",
+            "sha256": "1e37818bcbc4ab3b4a3de75117515925433b5bc2eebafbc50b2e343410c85f8f",
+            "locator": "Directed scalar checks for OR1–OR3 (2)–(4)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC1 centered estimate (2)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md",
+            "sha256": "5bcdafda823d7702c50a2fd615e5cb63b31cf4c10ca41a1b7f512bbd0bda62f9",
+            "locator": "PN1 and PN3 radial kernel and rectangle bounds"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+        "title": "Signed angular comparison with translated Gaussian density",
+        "kind": "claim",
+        "scope": "In the OR1 frame with displacement at most 2 times 10^(-8) h the moving sign obeys (5) with the stated mass error, and the density change satisfies (7) for changes supported in the three angular charts.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+            "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+            "locator": "OR4–OR5 (5)–(7)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_angular_reversals.py",
+            "sha256": "1e37818bcbc4ab3b4a3de75117515925433b5bc2eebafbc50b2e343410c85f8f",
+            "locator": "Directed scalar checks for OR4–OR5 (5)–(7)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md",
+            "sha256": "5bcdafda823d7702c50a2fd615e5cb63b31cf4c10ca41a1b7f512bbd0bda62f9",
+            "locator": "PN5 ray derivative and localized translation correction"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-REVERSALS",
+        "title": "Fixed angular test for measurable balanced partitions across the upper gap",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1, any ordinary balanced planar partition obeying (1) is strictly worse unless a regular tripod. The disk of radius 10^(-5) h is arbitrary, the exterior angular tolerance is 5 times 10^(-5) radians with score condition or 5 times 10^(-9) without. No topology or winner hypothesis.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+            "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+            "locator": "Opening theorem (1), OR6 (8)–(9) and conclusion"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_angular_reversals.py",
+            "sha256": "1e37818bcbc4ab3b4a3de75117515925433b5bc2eebafbc50b2e343410c85f8f",
+            "locator": "Directed scalar checks for Opening theorem (1), OR6 (8)–(9) and conclusion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md",
+            "sha256": "5bcdafda823d7702c50a2fd615e5cb63b31cf4c10ca41a1b7f512bbd0bda62f9",
+            "locator": "PN5 translation identity (12)–(14)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_DEFECT.md",
+            "sha256": "36a3ff554874a0914aebd699a40cd838ac07e7a91b91f1e7249870c481373367",
+            "locator": "RDC1 reflected contrast lower bound"
           }
         ]
       }
@@ -745440,7 +745546,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6c2d12ce4e4df5fd5fdb524d505ec223c4b74db91a0fb1bb4bb46a8f6490ef4e",
+          "sha256": "cedc5ebd25c6adad1d5b72cc9deed4140d256e434308088715567ee8dec3af58",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -745455,7 +745561,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6c2d12ce4e4df5fd5fdb524d505ec223c4b74db91a0fb1bb4bb46a8f6490ef4e",
+          "sha256": "cedc5ebd25c6adad1d5b72cc9deed4140d256e434308088715567ee8dec3af58",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -784525,6 +784631,53 @@
           "path": "factorial/image-rigidity/SFC_TWO_PAIR_RATIONAL_ANGLES.md",
           "sha256": "e1d4d7b87fd61ba90e453ba814db992d261f3bd645c872a0d01b56f1db452c84",
           "locator": "Proposition in Section 5, explicit interpolation and integer offset realization."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+        "premises": [
+          "PIS-THREE-CELL-ORIGIN-WIDTH",
+          "PIS-THREE-CELL-POLYNOMIAL-ANGULAR-COERCIVITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+          "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+          "locator": "OR1–OR3 (2)–(4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+          "PIS-THREE-CELL-POLYNOMIAL-SIGNED-RECENTERING"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+          "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+          "locator": "OR4–OR5 (5)–(7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-REVERSALS",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE",
+          "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+          "PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+          "PIS-THREE-CELL-POLYNOMIAL-SIGNED-RECENTERING"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-REVERSALS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+          "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+          "locator": "Opening theorem (1), OR6 (8)–(9) and conclusion"
         },
         "dependency_coverage": "partial"
       }
@@ -1200783,7 +1200936,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6c2d12ce4e4df5fd5fdb524d505ec223c4b74db91a0fb1bb4bb46a8f6490ef4e",
+          "sha256": "cedc5ebd25c6adad1d5b72cc9deed4140d256e434308088715567ee8dec3af58",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1201328,7 +1201481,10 @@
             "PIS-THREE-CELL-POLYNOMIAL-ANGULAR-COERCIVITY",
             "PIS-THREE-CELL-POLYNOMIAL-WIDTH-RESERVE",
             "PIS-THREE-CELL-POLYNOMIAL-SIGNED-RECENTERING",
-            "PIS-THREE-CELL-POLYNOMIAL-NEIGHBORHOOD"
+            "PIS-THREE-CELL-POLYNOMIAL-NEIGHBORHOOD",
+            "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+            "PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+            "PIS-THREE-CELL-ANGULAR-REVERSALS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1260208,6 +1260364,48 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar inequalities for PN1–PN6 including the weighted deficit exponents."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_REVERSALS.md",
+          "sha256": "6cc3e1a510169f509fc30c23f9cc38bd9e8a07ded4840e4906646178f6217f81",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+            "PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+            "PIS-THREE-CELL-ANGULAR-REVERSALS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ORIGIN-WIDTH",
+            "PIS-THREE-CELL-POLYNOMIAL-ANGULAR-COERCIVITY",
+            "PIS-THREE-CELL-POLYNOMIAL-SIGNED-RECENTERING",
+            "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "OR1–OR6 give two fixed angular tolerances up to correlation one, allowing fragmentation and an arbitrary central disk. It remains to control changes outside the angular charts."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_angular_reversals.py",
+          "sha256": "1e37818bcbc4ab3b4a3de75117515925433b5bc2eebafbc50b2e343410c85f8f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-REVERSAL-RESERVE",
+            "PIS-THREE-CELL-ANGULAR-REVERSAL-TRANSLATION",
+            "PIS-THREE-CELL-ANGULAR-REVERSALS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ORIGIN-WIDTH",
+            "PIS-THREE-CELL-POLYNOMIAL-ANGULAR-COERCIVITY",
+            "PIS-THREE-CELL-POLYNOMIAL-SIGNED-RECENTERING",
+            "PIS-THREE-CELL-ANGULAR-DEFECT-PRICE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed constants for OR1–OR6 and the final absorption of the disk error."
         }
       ]
     },

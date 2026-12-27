@@ -746,6 +746,17 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Angular reversals OR1–OR6](THREE_CELL_ANGULAR_REVERSALS.md)
+give a fixed angular neighborhood for every \(.9335\le r<1\).
+Outside the arbitrary disk of radius \(10^{-5}h\),
+\(h=\sqrt{1-r^2}\), require each change to be within
+\(5\cdot10^{-5}\) radians of the ray separating the two labels
+of that change, with origin score deviation at most
+\(6\cdot10^{-9}\). Alternatively \(5\cdot10^{-9}\) radians
+suffices without the score hypothesis. Neither angle shrinks
+as \(r\) increases. Arbitrary angular fragmentation within
+the cones is allowed. General entry remains open.
+
 [Polynomial neighborhood PN1–PN6](THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md)
 give an explicit local deficit throughout \(.9335\le r<1\).
 For \(h=\sqrt{1-r^2}\), minimum tripod score regret
