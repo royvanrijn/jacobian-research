@@ -4621,7 +4621,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 253 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 255 unresolved; 97 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7812,6 +7812,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [One exceptional residue detects a lift and determines the possible trace densities](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) | proved | proved | Given a level n=2^k marking, k≥1, of geometrically nonisogenous elliptic curves over a number field with full residual S3, a single off-diagonal exceptional residue over the common two-division field detects liftability to 2n and order n on the Kummer surface. If it fails, good odd primes with unequal traces modulo 2n have density 1/6, 1/4 or 5/12 for residue compositum degrees 2, 4 or 8 over that field. No finite cutoff on primes. |
 | [Two local tests for lifting a Tate marking from 32 to 64](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) | proved | proved | For two potentially multiplicative curves over Q_p at odd p with a given level-32 isomorphism, if the first width is not divisible by 16 the splitting characters and two-adic valuations of widths agree. For equal characters, the annihilation condition and binary span test (5) characterize local liftability to level 64. Widths alone fail for split Tate periods 193 and 193·5^32 at 193. |
 | [A uniform Selmer height over number fields of bounded degree](arithmetic/HECKE_FREY_MAZUR_TWISTS.md) | proved | proved | For [K:Q]≤d, E[2] of full S3 image and h≥floor(log_4((ad)^a)) with a=ack(6,11), bounded 2^h-Selmer log-size difference on all common twists, near-companionship and K-isogeny are equivalent. The threshold is sufficient. The least rational height is at least five. |
+| [Two rational points with invariant one half at both 61 and 8689](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For the Kummer surface of the curves of conductors 431 and 228442499 over Q, the displayed rational chart points on the common twists −30094 and −101 have normalized invariant 1/2 at 61 and 8689. |
+| [Infinitely many common twists near each rational point on the nonzero diagonal](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For this pair over Q, every finite collection of local neighborhoods of a rational chart point with both invariants 1/2 contains rational points on infinitely many distinct common squareclasses. Both twisted factors have positive rank. This uses a smooth plane cubic with a nontorsion rational divisor class and Faltings on each fixed genus-seven cover. |
+| [Simultaneous density on the full nonzero diagonal at 61 and 8689 and the real place](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For the pair of conductors 431 and 228442499, every nonempty open subset of the product of the two invariant-1/2 loci at 61 and 8689 and the full real Kummer surface contains rational chart points on infinitely many distinct common twists of positive rank on both sides. Additional finite places are unrestricted in the sense that no approximation there is imposed. |
+| [Simultaneous approximation on open multiplication images in the zero diagonal](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For each fixed pair of nonzero integers b,e with even product, take the chart images of the invariant-1/2 loci under multiplication by b,e on the respective factors at 61 and 8689. Every nonempty open of the product of those images and the real surface is approximated on infinitely many common twists. These are open subsets of the zero diagonal, with only the nonsquare unit class at both primes. |
 
 Tracked obligations (computed states):
 
@@ -7993,6 +7997,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) — GAP-ARITH-HECKE-KUMMER-ORDER-32
 - **verification / open:** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) — VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT
 - **mathematical / open:** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md) — GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS
+- **mathematical / open:** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](arithmetic/HECKE_KUMMER_DIAGONAL.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
+- **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
 
 ## Combinatorics
 

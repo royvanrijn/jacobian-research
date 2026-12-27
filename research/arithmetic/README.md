@@ -3195,8 +3195,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One exceptional residue detects a lift and determines the possible trace densities | Internal result | proved | [Source](HECKE_UNIFORM_KUMMER_EXPONENT.md) |
 | Two local tests for lifting a Tate marking from 32 to 64 | Internal result | proved | [Source](HECKE_UNIFORM_KUMMER_EXPONENT.md) |
 | A uniform Selmer height over number fields of bounded degree | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Two rational points with invariant one half at both 61 and 8689 | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
+| Infinitely many common twists near each rational point on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
+| Simultaneous density on the full nonzero diagonal at 61 and 8689 and the real place | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
+| Simultaneous approximation on open multiplication images in the zero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 
-**Computed obligations:** 253 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 255 unresolved; 97 resolved within their exact scope.
 
 
 Scope limits:
@@ -3414,6 +3418,7 @@ Scope limits:
 - At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.
 - A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
 - The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
+- For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.
 
 Tracked obligations (computed states):
 
@@ -3595,5 +3600,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](HECKE_UNIFORM_KUMMER_EXPONENT.md) — GAP-ARITH-HECKE-KUMMER-ORDER-32
 - **verification / open:** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](HECKE_UNIFORM_KUMMER_EXPONENT.md) — VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT
 - **mathematical / open:** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](HECKE_INTEGRAL_SELMER_TOWER.md) — GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS
+- **mathematical / open:** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](HECKE_KUMMER_DIAGONAL.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
+- **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
