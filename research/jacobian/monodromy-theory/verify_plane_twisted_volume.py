@@ -30,7 +30,7 @@ def time_system(P, weights, s):
         for k in range(len(row) - 1, r - 1, -1):
             t = row[k] / (s * (r + 1))
             for i in range(1, r + 2):
-                row[k - r + i - 1] -= i * t * p[i]
+                row[k - r + i - 1] -= (s * i) * t * p[i]
             if k > r:
                 row[k - r - 1] += (k - r) * t
             assert not row[k]
@@ -151,6 +151,12 @@ def verify():
     result = certificate(P, [1, X])
     assert result == ([2, 3, 4, 3, 2, 1, 0, 0, 0], [24, 25, 26])
     print("Briancon", result)
+
+    # Exercise the s factor in T_y. The last weight is J(P,-x), hence exact.
+    for twist in (-2, fmpq(3, 5)):
+        repeat = certificate(P, [1, X, P.diff(y)], twist)
+        assert repeat == (result[0], [24, 25, 26, 26])
+        print("Briancon with exact control, s =", twist, repeat)
 
 
 if __name__ == "__main__":

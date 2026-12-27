@@ -42184,7 +42184,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification.
+**Verification limits:** Internal replay at twists 1, −2 and 3/5 using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification.
 
 ### Supporting statements and targets
 

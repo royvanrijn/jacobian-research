@@ -62503,7 +62503,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
           "checker": "jacobian/monodromy-theory/verify_plane_twisted_volume.py",
-          "artifact_hash": "sha256:c5e22230342aae2ebb91ee3d708d82df1429dbe30c354888c602f7e822c554c2",
+          "artifact_hash": "sha256:95430b915f29b963ba313e1c53815f9532c8ba1792c75fa068403b90969f21b8",
           "evidence": [
             "jacobian/monodromy-theory/verify_plane_twisted_volume.py"
           ],
@@ -62513,7 +62513,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification."
+          "verification_note": "Internal replay at twists 1, −2 and 3/5 using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification."
         }
       ],
       "open_questions": [
@@ -505027,7 +505027,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/verify_plane_twisted_volume.py",
-            "sha256": "c5e22230342aae2ebb91ee3d708d82df1429dbe30c354888c602f7e822c554c2",
+            "sha256": "95430b915f29b963ba313e1c53815f9532c8ba1792c75fa068403b90969f21b8",
             "locator": "time_system, relation, degree_bound, certificate and verify"
           }
         ],
@@ -1262718,7 +1262718,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/verify_plane_twisted_volume.py",
-          "sha256": "c5e22230342aae2ebb91ee3d708d82df1429dbe30c354888c602f7e822c554c2",
+          "sha256": "95430b915f29b963ba313e1c53815f9532c8ba1792c75fa068403b90969f21b8",
           "role": "evidence",
           "claims": [
             "JAC-PLANE-TWIST-RANK-CONTROL"
