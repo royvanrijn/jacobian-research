@@ -562,6 +562,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | All leading level polynomials at the critical order are monomials | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
 | Boundedness of one component on a shifted hyperbola forces inversion | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
 | A simple pole in a source coordinate forces ramification over the target | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
+| Exact separated rational weights on a cyclic pencil with a pole of the base density | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md) |
+| Zero action residues on every level can coexist with nonexactness for all polynomial weights in x | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

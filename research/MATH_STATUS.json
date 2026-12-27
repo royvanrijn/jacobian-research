@@ -62291,6 +62291,40 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+          "title": "Exact separated rational weights on a cyclic pencil with a pole of the base density",
+          "scope": "For t=Z+U^k over a complex curve field K and area coefficient b L(U) against dU∧dZ, assume b has a pole over finite c with c−Z not a p-th power in K for any prime p dividing k. The relative form for rational L is generically exact precisely for L=U^(k−1)p(U^k) with p polynomial and base moments Z^j b dZ exact through deg p.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL",
+          "title": "Zero action residues on every level can coexist with nonexactness for all polynomial weights in x",
+          "scope": "For q≥3, m≥2, X=x^m, w=1+X^(q−1)+X^q y, P=(1−w^q)/(qX^q)+w/X is a submersion with every fibre irreducible. All residues of y dx vanish on every level, including after polynomial source changes. Yet g(x)ω is generically nonexact for every nonzero polynomial g. Except for (q,m)=(3,2), the time form is nonzero holomorphic on every completed level.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -503221,6 +503255,44 @@
         "topics": [
           "jacobian"
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+        "title": "Evidence for exact separated rational weights on a cyclic pencil with a pole of the base density",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For t=Z+U^k over a complex curve field K and area coefficient b L(U) against dU∧dZ, assume b has a pole over finite c with c−Z not a p-th power in K for any prime p dividing k. The relative form for rational L is generically exact precisely for L=U^(k−1)p(U^k) with p polynomial and base moments Z^j b dZ exact through deg p.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+            "sha256": "ccd6feba7ff05576de89ccfbe25b0308aac7140d0bc4a1f35f7c423540091b45",
+            "locator": "Theorem PlaneSeparatedRationalWeights."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL",
+        "title": "Evidence for zero action residues on every level can coexist with nonexactness for all polynomial weights in x",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For q≥3, m≥2, X=x^m, w=1+X^(q−1)+X^q y, P=(1−w^q)/(qX^q)+w/X is a submersion with every fibre irreducible. All residues of y dx vanish on every level, including after polynomial source changes. Yet g(x)ω is generically nonexact for every nonzero polynomial g. Except for (q,m)=(3,2), the time form is nonzero holomorphic on every completed level.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+            "sha256": "ccd6feba7ff05576de89ccfbe25b0308aac7140d0bc4a1f35f7c423540091b45",
+            "locator": "Theorem PlaneAllLevelResidueControl."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -783536,6 +783608,37 @@
           "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
           "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
           "locator": "Corollary PlaneSimplePolarPrime."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+          "JAC-PLANE-MIXED-CYCLIC-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+          "sha256": "ccd6feba7ff05576de89ccfbe25b0308aac7140d0bc4a1f35f7c423540091b45",
+          "locator": "Theorem PlaneSeparatedRationalWeights."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL",
+          "JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+          "JAC-PLANE-CRITICAL-RESIDUE"
+        ],
+        "conclusion": "JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+          "sha256": "ccd6feba7ff05576de89ccfbe25b0308aac7140d0bc4a1f35f7c423540091b45",
+          "locator": "Theorem PlaneAllLevelResidueControl."
         },
         "dependency_coverage": "complete"
       }
@@ -1258759,6 +1258862,38 @@
           ],
           "gaps": [],
           "explanation": "A residue restriction on initial polynomials for weighted companions, translated to selected period failure, inversion on a shifted arc and a polar prime restriction."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md",
+          "sha256": "ccd6feba7ff05576de89ccfbe25b0308aac7140d0bc4a1f35f7c423540091b45",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+            "JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+            "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+            "EVIDENCE-JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL",
+            "JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS",
+            "JAC-PLANE-CRITICAL-RESIDUE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneSeparatedRationalWeights.",
+              "nodes": [
+                "JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneAllLevelResidueControl.",
+              "nodes": [
+                "JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Character exactness for arbitrary separated rational weights and a smooth family in which all level residues miss the period obstruction."
         }
       ]
     },

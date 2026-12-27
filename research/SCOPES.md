@@ -41986,6 +41986,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-SEPARATED-RATIONAL-WEIGHTS
+
+[Exact separated rational weights on a cyclic pencil with a pole of the base density](jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md)
+
+**Exact scope:** For t=Z+U^k over a complex curve field K and area coefficient b L(U) against dU∧dZ, assume b has a pole over finite c with c−Z not a p-th power in K for any prime p dividing k. The relative form for rational L is generically exact precisely for L=U^(k−1)p(U^k) with p polynomial and base moments Z^j b dZ exact through deg p.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-ALL-LEVEL-RESIDUE-CONTROL
+
+[Zero action residues on every level can coexist with nonexactness for all polynomial weights in x](jacobian/monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md)
+
+**Exact scope:** For q≥3, m≥2, X=x^m, w=1+X^(q−1)+X^q y, P=(1−w^q)/(qX^q)+w/X is a submersion with every fibre irreducible. All residues of y dx vanish on every level, including after polynomial source changes. Yet g(x)ω is generically nonexact for every nonzero polynomial g. Except for (q,m)=(3,2), the time form is nonzero holomorphic on every completed level.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
