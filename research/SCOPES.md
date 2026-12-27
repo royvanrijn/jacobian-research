@@ -54321,6 +54321,48 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
+### FACTORIAL-SFC-MIXED-COEFFICIENT-DECAY
+
+[Eventual support-size factorial windows from decay of mixed coefficients](factorial/image-rigidity/SFC_MIXED_COEFFICIENT_DECAY.md)
+
+**Exact scope:** At all sufficiently large starts the ordinary factorial moments have a nonzero entry in every actual support-size window over characteristic zero under the normalized factorial ratio bound (1). The threshold is uniform with s, B, positive epsilon and bounds (2) fixed. Includes private degree at least two per term with arbitrary other rows, fractional separating weight above one and fixed supports satisfying (3). For identical positive exponent lists with (1) at B=epsilon=1, n>=(64s)^(8s^2) suffices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal supplementary run with CPython 3.12.3, 1000 compositions, 1000 core bounds, 810 kernel comparisons and 21 Newton identities. The samples are independent of the uniform proofs.
+
+### FACTORIAL-SFC-ONE-PRIVATE-GEOMETRIC-WEIGHTS
+
+[Eventual support-size factorial windows with one private variable per term](factorial/image-rigidity/SFC_MIXED_COEFFICIENT_DECAY.md)
+
+**Exact scope:** With one separate private linear variable in each term, distinct remaining core columns with pairwise S_ij>=s_0>0 and condition (12) at repeated degree and positive-entry count pairs have the eventual ordinary support-size window in characteristic zero, uniformly given s, s_0 and bounds (2) on the cores. Includes every fixed homogeneous list of at most four distinct cores. No numerical threshold here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal supplementary run with CPython 3.12.3, 1000 compositions, 1000 core bounds, 810 kernel comparisons and 21 Newton identities. The samples are independent of the uniform proofs.
+
+### FACTORIAL-SFC-FIVE-TERM-WEIGHT-CANCELLATION
+
+[Higher order conditions at a cancellation of two dominant factorial weights](factorial/image-rigidity/SFC_FIVE_TERM_WEIGHT_CANCELLATION.md)
+
+**Exact scope:** Fix r>=3 distinct homogeneous cores and a separate private linear variable per term. For zero windows of length r with starts tending to infinity and exactly two normalized limiting bases of unit modulus, those two bases and active counts must coincide, the leading weights must cancel and the first r-2 logarithmic coefficients must match. The explicit five-term leading cancellation fails the first higher equality and admits an eventual zero-free neighborhood for the window system.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3 and python-flint 0.9.0. Checked cancellation and strict bounds on the difference of the first logarithmic coefficients over Q(sqrt(-3)).
+
 ### FACTORIAL-SFC-JOINING-SUPPORTS
 
 [Joining supports on adjacent windows under a factorial growth gap](factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md)
