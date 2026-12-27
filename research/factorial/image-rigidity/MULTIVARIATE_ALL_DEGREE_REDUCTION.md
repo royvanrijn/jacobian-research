@@ -267,8 +267,17 @@ rows decreasing with \(\sum b_i\le2\). The
 [intermediate polynomial comparison](MULTIVARIATE_PRIVATE_INTERMEDIATE_POLYNOMIAL.md)
 also excludes increasing shared rows with
 \(\sum_i(2a_i-b_i)_+\le\sum_i(b_i-a_i)\) and decreasing shared
-rows with \(\sum_i b_i\le1+\sum_i(a_i-b_i)\). All sums here use only
-unequal shared rows.
+rows with \(\sum_i b_i\le1+\sum_i(a_i-b_i)\). For increasing
+rows put \(d_i=b_i-a_i\). The
+[Newton division theorem](MULTIVARIATE_PRIVATE_NEWTON_DESCENT.md)
+also excludes
+\[
+       \sum_{a_i\le d_i} d_i >
+                     \sum_i\min\{d_i,(a_i-2d_i)_+\}
+\]
+and the profiles passing its alternative test (2). For example
+two rows \((1,2)\) suffice with any one \((H,H+1)\).
+All these sums use only unequal shared rows.
 The cyclic comparison gives strictly decreasing upper root angles
 under Gaussian deformation at each order, with the
 [pairwise bound](MULTIVARIATE_PRIVATE_CYCLIC_COMPARISON.md#pairwise-bound)
