@@ -369,6 +369,24 @@ The entries below are **before** division by \(B\).
 | 2 | 322,572 | 2,448 |
 | 3 | 94,193 | 1,949 |
 
+The table alone already certifies consecutive occurrences. For any
+odd \(l\) the polynomial \(\sum_{j=0}^l(-1)^j\binom mj\) is at most
+\(\mathbf1_{m=0}\), since for \(m>0\) it equals
+\(-\binom{m-1}l\). Apply it to each tuple of a prescribed list.
+Writing \(A_j=B S_j(0)\) and \(E_j=B\max_{u\ne0}|S_j(u)|\),
+character orthogonality bounds the number of consecutive occurrences
+of **each** list from below by
+\[
+  \frac1{k^t}\left(\sum_{j=0}^l(-1)^j A_j
+                 -(k^t-1)\sum_{j=0}^l E_j\right).
+\]
+Here \(l=1\) gives \((187347-15\cdot4897)/16\), hence at least
+7,119 occurrences per list from pairs and triples alone. With
+\(l=3\) the bound is \((415726-15\cdot9294)/16\), hence at least
+17,270. This shorter test uses the observed unsigned counts. The
+general theorem works from the prime number theorem and an upper
+sieve without prescribing those higher counts.
+
 At most seven additional primes occurred. Exact inversion using
 all eight orders gives 431,980 consecutive pairs in the span, with
 counts from 26,599 to 27,206 among the sixteen ordered lists.

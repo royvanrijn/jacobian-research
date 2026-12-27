@@ -166169,7 +166169,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SHORT_TUPLES.md",
-              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
               "locator": "Proposition (Consequence for ordinary prime gaps)."
             }
           ]
@@ -166205,7 +166205,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SHORT_TUPLES.md",
-              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
               "locator": "Theorem (Finite signed tests at one span)."
             }
           ],
@@ -166271,7 +166271,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SHORT_TUPLES.md",
-              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
               "locator": "Lemma (Ordered factorial moments)."
             }
           ]
@@ -166307,7 +166307,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SHORT_TUPLES.md",
-              "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+              "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
               "locator": "Theorem (A fixed-order obstruction)."
             }
           ],
@@ -490581,7 +490581,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_SHORT_TUPLES.md",
-            "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+            "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
             "locator": "What the sharper estimate would cost"
           }
         ],
@@ -490601,7 +490601,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_SHORT_TUPLES.md",
-            "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+            "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
             "locator": "Theorem (Finite signed tests at one span)."
           }
         ],
@@ -777903,7 +777903,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "locator": "Proposition (Consequence for ordinary prime gaps)."
         }
       },
@@ -777919,7 +777919,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "locator": "Theorem (Finite signed tests at one span)."
         }
       },
@@ -777933,7 +777933,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "locator": "Lemma (Ordered factorial moments)."
         }
       },
@@ -777947,7 +777947,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "locator": "Theorem (A fixed-order obstruction)."
         }
       },
@@ -777962,7 +777962,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "locator": "What the sharper estimate would cost"
         }
       },
@@ -777977,7 +777977,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "locator": "Theorem (Finite signed tests at one span)."
         }
       },
@@ -1261201,7 +1261201,7 @@
         },
         {
           "path": "combinatorics/THETA_SHORT_TUPLES.md",
-          "sha256": "f98daa25e0dfcbcebc544c982699f7839de4e3c3cc88c1f00c106854a81fd48b",
+          "sha256": "cc2046130c53c9d0fc44531eae9695621b7394cecdfbaf96dece434cb985833b",
           "role": "proof",
           "claims": [
             "COMB-THETA-ORDINARY-GAP-COST",
