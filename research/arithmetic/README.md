@@ -3222,6 +3222,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Infinitely many common twists near each rational point on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Simultaneous density on the full nonzero diagonal at 61 and 8689 and the real place | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Simultaneous approximation on open multiplication images in the zero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
+| Quadratic points on rank-one K3 surfaces by primitive degree | Internal result | proved | [Source](K3_QUADRATIC_POINTS.md) |
+| A computable field-degree bound for Moretti’s quadratic points problem | Internal result | proved | [Source](K3_QUADRATIC_POINTS.md) |
 | An explicit geometric Picard discriminant bound for K3 surfaces | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 | Primitive K3 quasi-polarizations and polarizations of degree bounded only by the field degree | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 | Effective unpolarized K3 Shafarevich count over K (Goel 7.1) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
@@ -3237,7 +3239,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Effective unpolarized Shafarevich counts for four hyperkähler types | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 | Geometric hyperkähler counts across bounded-degree extensions | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 
-**Computed obligations:** 262 unresolved; 98 resolved within their exact scope.
+**Computed obligations:** 264 unresolved; 98 resolved within their exact scope.
 
 
 Scope limits:
@@ -3459,6 +3461,7 @@ Scope limits:
 - A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
 - The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.
 - For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.
+- The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.
 - For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 - All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 - For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.
@@ -3649,6 +3652,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](UNIFORM_K3_BRAUER.md) — VERIFY-ARITH-K3-UNIFORM-BRAUER
 - **mathematical / open:** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. All binary patterns at 61 and 8689 are attained. Cover the remaining disks on the zero diagonal and arbitrary additional finite opens on either diagonal.](HECKE_KUMMER_LOCALIZATION.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
+- **mathematical / open:** [Bound the extension degree for dense exact quadratic points independently of both primitive degree and field degree on every geometric rank-one K3 over a number field. Only the divisorial case remains in this approach.](K3_QUADRATIC_POINTS.md) — GAP-ARITH-K3-QUADRATIC-ABSOLUTE
+- **verification / open:** [Independently review the wall and its descent, the rational singular fibres, exact quadratic specialization and the compactness and elimination proof.](K3_QUADRATIC_POINTS.md) — VERIFY-ARITH-K3-QUADRATIC-POINTS
 - **verification / open:** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](K3_UNIFORM_POLARIZATIONS.md) — VERIFY-ARITH-K3-UNIFORM-DEGREE
 - **verification / open:** [Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.](HECKE_KUMMER_LOCALIZATION.md) — VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION
 - **mathematical / open:** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](HYPERKAHLER_SHAFAREVICH.md) — GAP-ARITH-HK-ALL-TYPES
