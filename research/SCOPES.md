@@ -34139,7 +34139,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and normalized vertex (10,50) or (12,33). The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and normalized vertex (12,33) in the elevenfold row I. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -41214,6 +41214,62 @@ Tracked obligations from the catalogue:
 [Two candidate rows for a minimal plane counterexample through degree 185](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md)
 
 **Exact scope:** A noninvertible characteristic-zero plane Keller pair of maximum total degree at most 185 would yield a minimal representative at degree 180 with normalized vertex (10,50) or (12,33), rows A and I respectively. The three second-face partitions of A remain. Unconditional inversion holds through 179.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-PAIRED-FIFTH-CHART
+
+[Two degree-five bases from a single subtracted polynomial](jacobian/planar-degree-frontier/PLANAR_PAIRED_FIFTH.md)
+
+**Exact scope:** For degree-180 row A at (10,50), the two outputs and a subtracted square minus cube give bidegrees (10,10), (15,15), (9,9) with Jacobian proportional to the cube of an affine linear polynomial.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-PAIRED-FIFTH-ROOT
+
+[A common square root in both expansions at a rectangular corner](jacobian/planar-degree-frontier/PLANAR_PAIRED_FIFTH.md)
+
+**Exact scope:** Under the paired fifth chart identities, both one-variable polynomial parts coincide. The first negative coefficient vanishes unless the corresponding degree-five base has a triple root, where only a simple pole is possible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-PAIRED-FIFTH-EXCLUSION
+
+[Exclusion of all three paired fifth-face partitions at (10,50)](jacobian/planar-degree-frontier/PLANAR_PAIRED_FIFTH.md)
+
+**Exact scope:** The common square root forces a triple root in each direction and a common ratio for the residual quadratics. This excludes mixed multiplicities. A simultaneous polynomial translation would make a squarefree quadratic a square.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-DEGREE-185-ONE-ROW
+
+[One remaining plane shape through degree 185](jacobian/planar-degree-frontier/PLANAR_PAIRED_FIFTH.md)
+
+**Exact scope:** A noninvertible characteristic-zero plane Keller pair of maximum total degree at most 185 would yield a minimal representative of degrees (135,180) at normalized vertex (12,33), with the specific elevenfold root of row I. Inversion through 179 is unchanged.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
