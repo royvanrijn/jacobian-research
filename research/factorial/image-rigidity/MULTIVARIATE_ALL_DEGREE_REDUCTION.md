@@ -241,6 +241,10 @@ heights up to equal rows and reversal. The
 [explicit height bound](MULTIVARIATE_TWO_GAMMA_HEIGHT_BOUND.md)
 and [three-coordinate transfer](MULTIVARIATE_TWO_GAMMA_TRANSFER.md)
 give this stronger conclusion for ordinary moments.
+The [linked beta theorem](LINKED_BETA_ALL_ORDERS.md)
+also excludes two opposed unit gaps at all heights. Thus
+every remaining profile has sum of absolute differences
+at least three.
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 After dropping equal rows, exclude the following profiles by the

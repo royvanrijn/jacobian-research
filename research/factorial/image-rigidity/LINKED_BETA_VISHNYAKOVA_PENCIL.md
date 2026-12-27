@@ -127,9 +127,8 @@ vectors must therefore satisfy
 \]
 using one square root at both orders. The radii intervals are
 nested as the order grows, so the radius bounds allow an
-overlap. The remaining comparison must constrain actual
-consecutive null vectors beyond their separate numerical
-ranges. Real common roots are already excluded by strict
+overlap. The [moving rectangle proof](LINKED_BETA_ALL_ORDERS.md)
+rules out common roots by comparing both moments at a lower zero. Real common roots are already excluded by strict
 positivity of the even-order \(J_m\) on the real axis.
 
 ## 3. Order-uniform angle and compactness
@@ -190,7 +189,7 @@ The second estimate follows from
 \(|1-s|^2=(1-|s|)^2+4|s|\sin^2(\arg s/2)\).
 This bounds the root search in a fixed region away from
 the auxiliary real cut. The moving-arc and Airy endpoint
-comparisons for adjacent powers remain separate obligations.
+comparisons are unnecessary for consecutive coprimality.
 
 ## Verification
 

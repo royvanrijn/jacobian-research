@@ -143,8 +143,8 @@ positive coefficients and multidegrees \((165,110)\).
 The [all-order axis theorem](GAMMA_QUOTIENT_TRANSFER_AUDIT.md)
 supplies the other chart at these orders. This proves
 shifted coprimality at starts \(6,7,8,9,10\) for
-every nonnegative integer profile. The all-order linked
-coprimality and later Euclidean steps remain open.
+every nonnegative integer profile. The [all-order proof](LINKED_BETA_ALL_ORDERS.md)
+settles coprimality. Later Euclidean steps remain open.
 
 For start \(9\), the first eight Euclidean remainders have
 positive leading coefficients by the same expansion. Their
@@ -316,7 +316,8 @@ so it suffices to take \(r<u\). Both rows in the displayed columns
 are then shared with positive smaller exponent and gap one. The
 same root transfer works at every terminal \(n+1\ge J_{\rm ang}\).
 The preceding corollary covers \(n+1\le14\). The cutoff is computable
-but unevaluated, and the remaining exponent profiles are unbounded.
+but unevaluated. The [moving rectangle argument](LINKED_BETA_ALL_ORDERS.md)
+covers the entire displayed region without using that cutoff.
 
 ### Two other sufficient window hypotheses
 

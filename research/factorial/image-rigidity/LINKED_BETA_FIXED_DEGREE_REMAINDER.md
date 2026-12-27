@@ -115,5 +115,7 @@ vanish at an order-\(n\) root in this chart. The case \(n=1\)
 is immediate from the real first root and even positivity.
 Interchanging \(X,Y\) gives the same all-order result for
 \((a,b)=(2,1)\). Equal exponent rows and characteristic-zero
-scalar extension are again allowed. General \(a,b>0\) still
-require excluding the roots of (2) on the actual linked orbit.
+scalar extension are again allowed. For general positive \(a,b\) the
+[moving rectangle argument](LINKED_BETA_ALL_ORDERS.md)
+excludes all common roots, hence excludes the roots of (2)
+on the lower orbit.

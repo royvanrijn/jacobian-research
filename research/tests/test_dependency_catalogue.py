@@ -156,11 +156,19 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(self.graph.nodes[regular]["bounds"][0]["expression"], "9")
         state = self.graph.evaluate(distinct_blockers=True)
         self.assertEqual(state[current]["state"], "proved")
+        proof = "FACTORIAL-LINKED-BETA-ALL-ORDERS"
+        for key in (proof, goal, residual):
+            self.assertEqual(state[key]["state"], "proved", key)
+            self.assertEqual(state[key]["assumptions"], [])
+        self.assertEqual(state["GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN"]["state"], "open")
+        self.assertEqual(state["GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC"]["state"], "open")
+        # Removing the new comparison restores the earlier sufficient routes.
+        state = self.graph.evaluate({proof: "open"}, distinct_blockers=True)
         for key in (goal, residual):
             self.assertEqual(state[key]["state"], "open")
         for premise in (residual, "GOAL-FACTORIAL-SFC-TWO-VARIABLES",
                         "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS"):
-            state = self.graph.evaluate({premise: "proved"}, distinct_blockers=True)
+            state = self.graph.evaluate({proof: "open", premise: "proved"}, distinct_blockers=True)
             self.assertEqual(state[goal]["assumptions"], [premise])
             self.assertEqual(state["GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN"]["state"], "open")
         state = self.graph.evaluate({
@@ -168,7 +176,7 @@ class RetainedDependencyTests(unittest.TestCase):
             "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE": "open",
         }, distinct_blockers=True)
         self.assertEqual(state[previous]["state"], "proved")
-        for key in (current, goal):
+        for key in (current, proof, goal):
             self.assertEqual(state[key]["state"], "open", key)
 
     def test_one_total_length_only_transfers_a_supplied_limit(self):
