@@ -68641,6 +68641,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
 
+**Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.
+
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.
 
 **Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
@@ -112962,6 +112964,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof. Check the moving prime labels, off-block evaluations and conditional uniformity at each fixed height separately. No uniformity as k or height grows, and no assertion for even discriminants or multiples of 431.
+
+### ARITH-HECKE-ST-PETERSBURG
+
+[St Petersburg fluctuations of the cyclotomic λ-invariant](arithmetic/HECKE_ST_PETERSBURG.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. With L=log log X and t=2L/3 the normal order is t log₂ L. The distribution of (λ(E_D)−λ(E))/t−log₂ t is uniformly approximated in distribution function by (2) at phase θ=t/2^floor(log₂ t). All phase limits occur, distinct on [1,2) with 2 identified with 1. This includes the six quartic-layer examples, in particular 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using a fixed base field for the varying dyadic conductors, factorial moments and two tail bounds. The six algebraic layer inputs were replayed internally. No Selmer statistics or finiteness input is needed for this limit.
+
+### ARITH-HECKE-ST-PETERSBURG-SELMER
+
+[The full vector of nonzero λ contributions is independent of Selmer dimensions in the limit](arithmetic/HECKE_ST_PETERSBURG.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. The joint law of the counts by nonzero contribution size and the entire sequence of residual Selmer dimensions has total variation distance o(1) from the product of the actual count law and the fair-parity alternating chain. This includes the exact unscaled λ and the corank with the finite quotient of Sha[2^∞].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the internal theorem on fixed pairs of depth-one twists, applied before growing the prime set. A separate weighted prime average deals with parity. No uniformity on rare individual fibres and no low-corank converse are used here.
+
+### ARITH-HECKE-ST-PETERSBURG-SHA
+
+[Asymptotic independence of cyclotomic λ from rank and the full two-primary group](arithmetic/HECKE_ST_PETERSBURG.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. The count vector and (rank E_D(Q), Sha(E_D/Q)[2^∞]) have joint law within o(1) in total variation of the product of the count law and (10). The St Petersburg limits persist given any fixed rank zero or one and doubled finite two-group. This is an averaged statement over exact λ fibres.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** For corank one this uses the imported low-corank Selmer converse at two. Corank zero gives the actual group by Kummer alone. The proof and imported preprint have not been independently reviewed here.
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 

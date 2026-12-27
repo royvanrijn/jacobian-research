@@ -163743,6 +163743,95 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-ST-PETERSBURG",
+          "title": "St Petersburg fluctuations of the cyclotomic λ-invariant",
+          "state": "proved",
+          "scope": "For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. With L=log log X and t=2L/3 the normal order is t log₂ L. The distribution of (λ(E_D)−λ(E))/t−log₂ t is uniformly approximated in distribution function by (2) at phase θ=t/2^floor(log₂ t). All phase limits occur, distinct on [1,2) with 2 identified with 1. This includes the six quartic-layer examples, in particular 431.",
+          "canonical_source": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using a fixed base field for the varying dyadic conductors, factorial moments and two tail bounds. The six algebraic layer inputs were replayed internally. No Selmer statistics or finiteness input is needed for this limit.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+              "locator": "Theorem (St Petersburg law)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Limiting probability that the largest λ increment is at most 2^(m+a)",
+              "domain": "For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. Fixed integer a, m=floor(log₂ t), t=(2/3)log log X, t/2^m→θ in [1,2].",
+              "sense": "exact",
+              "expression": "exp(−θ 2^(−a))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-ST-PETERSBURG-SELMER",
+          "title": "The full vector of nonzero λ contributions is independent of Selmer dimensions in the limit",
+          "state": "proved",
+          "scope": "For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. The joint law of the counts by nonzero contribution size and the entire sequence of residual Selmer dimensions has total variation distance o(1) from the product of the actual count law and the fair-parity alternating chain. This includes the exact unscaled λ and the corank with the finite quotient of Sha[2^∞].",
+          "canonical_source": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the internal theorem on fixed pairs of depth-one twists, applied before growing the prime set. A separate weighted prime average deals with parity. No uniformity on rare individual fibres and no low-corank converse are used here.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+              "locator": "Theorem (Independence of the payoff counts and Selmer dimensions)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-ST-PETERSBURG-SHA",
+          "title": "Asymptotic independence of cyclotomic λ from rank and the full two-primary group",
+          "state": "proved",
+          "scope": "For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. The count vector and (rank E_D(Q), Sha(E_D/Q)[2^∞]) have joint law within o(1) in total variation of the product of the count law and (10). The St Petersburg limits persist given any fixed rank zero or one and doubled finite two-group. This is an averaged statement over exact λ fibres.",
+          "canonical_source": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "For corank one this uses the imported low-corank Selmer converse at two. Corank zero gives the actual group by Kummer alone. The proof and imported preprint have not been independently reviewed here.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+              "locator": "Corollary (Joint law with the two-primary group)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Limiting probability of trivial Sha[2^∞]",
+              "domain": "For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. Both root signs included.",
+              "sense": "exact",
+              "expression": "(3/2) ∏_{i≥1}(1−2^(1−2i))"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-CUP-RESIDUES",
           "title": "Exceptional residues of the twisted Kummer cup product",
           "state": "proved",
@@ -165151,6 +165240,7 @@
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
         "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.",
         "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
+        "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689."
       ],
@@ -797795,6 +797885,58 @@
         }
       },
       {
+        "id": "RULE-HECKE-ST-PETERSBURG",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO",
+          "ARITH-HECKE-GREENBERG-TWO-SIX",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-ST-PETERSBURG",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+          "locator": "Theorem (St Petersburg law)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ST-PETERSBURG-SELMER",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO",
+          "ARITH-HECKE-GREENBERG-TWO-SIX",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "ARITH-HECKE-INVERSE-MOD-FOUR",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-ST-PETERSBURG-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+          "locator": "Theorem (Independence of the payoff counts and Selmer dimensions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ST-PETERSBURG-SHA",
+        "premises": [
+          "ARITH-HECKE-ST-PETERSBURG-SELMER",
+          "ARITH-HECKE-ST-PETERSBURG",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-ST-PETERSBURG-SHA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+          "locator": "Corollary (Joint law with the two-primary group)."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-CUP-RESIDUES",
         "premises": [
           "EXT-HECKE-KUMMER-SZ-RESIDUES"
@@ -869859,6 +870001,15 @@
                 "ARITH-HECKE-FIXED-LAMBDA-SHA",
                 "ARITH-HECKE-FIXED-LAMBDA-FORMS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Theorem 1.4 and (1-11) in (4), fixed fields and real characters for all powers of two",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+                "ARITH-HECKE-ST-PETERSBURG"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -891702,6 +891853,15 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-RADO-SUBPRODUCT-RANKS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Theorem 1.1 at p=2, corank one in the proof of (10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-ST-PETERSBURG-SHA"
               ]
             }
           ],
@@ -918104,6 +918264,15 @@
                 "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS",
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Case 2.13 and Theorem 2.14, marginal alternating chain on fixed local families",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SMITH-ALTERNATING-LAW",
+                "ARITH-HECKE-ST-PETERSBURG-SELMER"
+              ]
             }
           ]
         },
@@ -926574,6 +926743,14 @@
                 "ARITH-HECKE-FIXED-LAMBDA-PLANES",
                 "ARITH-HECKE-FIXED-LAMBDA-SHA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Theorem 4.1, comparison with prescribed values",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG"
+              ]
             }
           ],
           "verification": "source_read",
@@ -926606,6 +926783,66 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the statement on p. 2, Corollary 2.7 and the completion of the proof with Lemma 3.5 on pp. 12–13. The base is a number field and the product is its own torsor."
+        },
+        {
+          "id": "REF-HECKE-MARTIN-LOF-PETERSBURG",
+          "title": "A limit theorem which clarifies the Petersburg Paradox",
+          "citation": "A. Martin-Löf, Journal of Applied Probability 22 (1985), 634–643.",
+          "urls": [
+            "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/limit-theorem-which-clarifies-the-petersburg-paradox/38C6FA462D5E0F9CBBACC25F8C0A8ED4"
+          ],
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Abstract, independent dyadic sample sizes. The limit here is derived directly.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-BERKES-GYORFI-KEVEI-PETERSBURG",
+          "title": "Tail probabilities of St. Petersburg sums, trimmed sums, and their limit",
+          "citation": "I. Berkes, L. Györfi and P. Kevei, arXiv:1507.02846v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1507.02846"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Equations (3)–(4), classical merging law with ceiling convention",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-BOURGAIN-SARNAK-ZIEGLER-BILINEAR",
+          "title": "Disjointness of Möbius from horocycle flows",
+          "citation": "J. Bourgain, P. Sarnak and T. Ziegler, arXiv:1110.0992v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1110.0992"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "locator": "Theorem 2, bilinear criterion compared with (9) for arbitrary functions of the count vector",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG-SELMER"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -936670,6 +936907,53 @@
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
               "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
               "locator": "The product and the free quotient through (5), and symmetry of the split residues"
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-ST-PETERSBURG",
+          "title": "St Petersburg merging and prime dilations in the twist family",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-ST-PETERSBURG",
+            "ARITH-HECKE-ST-PETERSBURG-SELMER"
+          ],
+          "application": "The critical prime counts give the classical independent-game phase laws. A second-moment argument with prime dilations allows arbitrary bounded tests of the exact count vector.",
+          "inspection_scope": "Checked the merging display, the bilinear criterion, the abelian-subgroup Chebotarev statement and its proof in §5, and the prescribed-value theorem. The independent game comparison and the dilation step are proved directly.",
+          "novelty_limit": "The independent-game limits and prime averaging method are classical. No claim of priority for the arithmetic transfer.",
+          "remaining_obligation": "Independent review of the moving modulus, the fixed-pair Selmer input and its application to (9).",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-BERKES-GYORFI-KEVEI-PETERSBURG",
+              "locator": "(3)–(4)",
+              "statement": "The centered independent-game sums merge with a phase-dependent infinitely divisible law."
+            },
+            {
+              "paper_id": "REF-HECKE-BOURGAIN-SARNAK-ZIEGLER-BILINEAR",
+              "locator": "Theorem 2",
+              "statement": "Small correlations under distinct prime dilations bound sums against bounded multiplicative functions."
+            },
+            {
+              "paper_id": "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+              "locator": "(1-11), Theorem 1.4, §§5A–B",
+              "statement": "For an abelian subgroup meeting the class, the uniform class estimate uses the fixed field and the maximum Hecke conductor norm, with a possible real-character correction."
+            },
+            {
+              "paper_id": "REF-HECKE-HATLEY-RAY-PRESCRIBED-LAMBDA",
+              "locator": "Theorem 4.1",
+              "statement": "For fixed admissible λ the S₃ case gives a lower bound of order X/(log X)^(2/3) on positive squarefree twists under the stated ordinary and vanishing μ hypotheses."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+              "locator": "Theorem (St Petersburg law)."
+            },
+            {
+              "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+              "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+              "locator": "Theorem (Independence of the payoff counts and Selmer dimensions)."
             }
           ]
         }
@@ -1280358,6 +1280642,61 @@
               "title": "Lemma (Uniform higher forms on regular supports).",
               "nodes": [
                 "ARITH-HECKE-FIXED-LAMBDA-FORMS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_ST_PETERSBURG.md",
+          "sha256": "1ba6e4ce7dc97643d4ef8a448970f204d2ed060be3fba40c26a83f81a9ff66ac",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-ST-PETERSBURG",
+            "ARITH-HECKE-ST-PETERSBURG-SELMER",
+            "ARITH-HECKE-ST-PETERSBURG-SHA"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-GREENBERG-TWO",
+            "ARITH-HECKE-GREENBERG-TWO-SIX",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "EXT-HECKE-SMITH-ALTERNATING-LAW",
+            "ARITH-HECKE-INVERSE-MOD-FOUR",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [],
+          "explanation": "Uniform dyadic prime sums, St Petersburg phase limits, fixed-pair averaging and the law with rank and two-primary Sha.",
+          "statements": [
+            {
+              "locator": "Theorem (St Petersburg law).",
+              "kind": "theorem",
+              "line": 67,
+              "title": "Theorem (St Petersburg law).",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Independence of the payoff counts and Selmer dimensions).",
+              "kind": "theorem",
+              "line": 264,
+              "title": "Theorem (Independence of the payoff counts and Selmer dimensions).",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Joint law with the two-primary group).",
+              "kind": "corollary",
+              "line": 386,
+              "title": "Corollary (Joint law with the two-primary group).",
+              "nodes": [
+                "ARITH-HECKE-ST-PETERSBURG-SHA"
               ],
               "mapping_kind": "exact-statement"
             }
