@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2673 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2674 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -516,6 +516,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Amos-type bounds for modified Bessel function ratios](https://doi.org/10.1016/j.jmaa.2013.05.070) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-THREE-CELL-HALF-BINARY-ROTATION-CHAIN-ALL-HIGH-RATES |
 | [Amplification arguments for large sieve inequalities](https://arxiv.org/html/0911.2020v2#S1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-FBS-SMALL-WINDOW-DENSITY-UPPER, EXT-FBS-KOWALSKI-ARITHMETIC-LARGE-SIEVE |
 | [An algorithm for de Rham cohomology groups of the complement of an affine variety via D-module computation](https://arxiv.org/abs/math/9801114) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; QCD-ALL-MULTIPLIER-DECISION |
+| [An Algorithm-Driven Approach to Error Analysis for Multidimensional Integration](https://www.math.ualberta.ca/ijnam/Volume-5-2008/No-2-08/2008-02-01.pdf#page=10) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-LINKED-INCOMING-COUNTS |
 | [An algorithmic approach to the Polydegree Conjecture for plane polynomial automorphisms](https://arxiv.org/abs/1809.09681) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [An application of Newton-Puiseux charts to the Jacobian problem](https://www.sciencedirect.com/science/article/pii/S0040938308000207) | paper | application_pending | not retained; citation/application boundary recorded | 1 uses; JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE |
 | [An approach to plane algebroid branches](https://arxiv.org/abs/1208.0913v1) | paper | source_read | [jacobian/monodromy-theory/sources/garcia-barroso-ploski-1208.0913v1.pdf](jacobian/monodromy-theory/sources/garcia-barroso-ploski-1208.0913v1.pdf) :: Theorem 6.9, printed page 24 | 3 uses; EXT-ABHYANKAR-MOH-EMBEDDED-LINE-DEGREE-DIVISIBILITY, JAC-SEXTIC-TANGENT-CONIC-HIGH-MATE-RESTRICTION, JAC-SEXTIC-TANGENT-CONIC-TWELVE-FOUR-EXCLUSION, JAC-SEXTIC-TANGENT-CONIC-TWELVE-SIX-EXCLUSION |
