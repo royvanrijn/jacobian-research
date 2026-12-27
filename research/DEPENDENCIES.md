@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22300 claim/source nodes, 18003 implication rules and 152 documented equivalence components. conditional: 206; falsified: 49; open: 770; proved: 21275.
+The graph contains 22303 claim/source nodes, 18006 implication rules and 152 documented equivalence components. conditional: 206; falsified: 49; open: 770; proved: 21278.
 
 The complete endpoint inventory contains 969 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9288,7 +9288,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 
-**Authored scope assessment:** Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.
+**Authored scope assessment:** For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.
 
 **Authored scope assessment:** For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 
@@ -13424,7 +13424,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7550 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7553 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

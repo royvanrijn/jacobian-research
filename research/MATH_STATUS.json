@@ -162264,7 +162264,7 @@
         {
           "canonical_source": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
-          "artifact_hash": "sha256:c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+          "artifact_hash": "sha256:51df5a4a508f9d8fe083a83f0bdae9bbd427e049cb030a0f2a98d4d4bbf679a9",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
             "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
@@ -162277,19 +162277,19 @@
           "dependency_coverage": "complete",
           "state": "proved",
           "id": "ARITH-HECKE-RANK-ZERO-VISIBILITY",
-          "title": "Modular visibility for every doubled two-group on rank-zero twists of 431a",
-          "scope": "For each finite abelian two-group B, including zero, a positive natural density subfamily among signed fundamental discriminants ordered by |d| consists of odd d prime to 431 with rank E^(d)(Q)=0 and full two-primary Sha B ⊕ B killed by one inclusion into a quotient of J₀(431d²∏q), E=[1,−1,1,−9,−8]. Fix 2 dim B[2] distinct raising primes q outside d before counting. For B=(Z/2^j)^m, visibility has relative density one within this rank and type among odd d prime to 431 when the primes may vary.",
-          "verification_note": "Internal written proof using strict local conditions, independent localization rows, one first difference on all tails and the December finiteness preprint for partner rational lines. The first test with primes 13 and 31 has sufficient relative density C/4. The mixed 4 and 8 example gives C/2^21. The finite checks cover the prime examples and 63 ordered plane partitions, not the limiting law or the external proofs. No primitive-level visibility or independent review is asserted.",
+          "title": "Simultaneous modular visibility on rank-zero twists of 431a for every finite two-primary type",
+          "scope": "For E=[1,−1,1,−9,−8] and every odd fundamental d prime to 431 with rank E^(d)(Q)=0 and two-primary Sha X≅B ⊕ B for a finite abelian two-group B, one inclusion into a quotient of J₀(431d²∏q) kills X. The 2 dim B[2] distinct primes may depend on d, giving relative density one for every type, including mixed exponents. For each B a fixed list also works on a positive natural density subfamily among signed fundamental discriminants ordered by |d|.",
+          "verification_note": "Internal proof. The trivial base two-Selmer group allows simultaneous localization of lifts at their own precisions. The next strict lifts force the cross term to vanish on the next radical, preserving a basis on the graded pieces. The separate fixed-prime proof uses a common difference form. The December finiteness preprint supplies the partners’ rational lines. At L=0 for B=Z/2 ⊕ Z/4 the conditional four-row test has mass 9/1024. The binary checks cover 2,340 higher histories and a missing-lift control. No explicit mixed twist, primitive-level inclusion or independent review is asserted.",
           "sources": [
             {
               "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-              "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+              "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
               "locator": "Theorem (Rank-zero visibility for every doubled two-group)."
             },
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
-              "sha256": "c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
-              "locator": "RAISES, check_prime and check_forms"
+              "sha256": "51df5a4a508f9d8fe083a83f0bdae9bbd427e049cb030a0f2a98d4d4bbf679a9",
+              "locator": "RAISES, check_prime, check_forms and check_later_steps"
             },
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
@@ -162301,7 +162301,7 @@
         {
           "canonical_source": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
-          "artifact_hash": "sha256:c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+          "artifact_hash": "sha256:51df5a4a508f9d8fe083a83f0bdae9bbd427e049cb030a0f2a98d4d4bbf679a9",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
             "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
@@ -162320,12 +162320,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-              "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+              "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
               "locator": "Proposition (Two independent classes at 205)."
             },
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
-              "sha256": "c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+              "sha256": "51df5a4a508f9d8fe083a83f0bdae9bbd427e049cb030a0f2a98d4d4bbf679a9",
               "locator": "check_twist, d=205 and f₁(1)=f₂(0)=−255"
             },
             {
@@ -167160,7 +167160,7 @@
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
-        "Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.",
+        "For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.",
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity."
       ],
@@ -495584,8 +495584,62 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
             "locator": "Lemma (One unramified raising prime)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+        "title": "Prescribing localizations at individual two-power precisions",
+        "scope": "Fix an odd fundamental d prime to 431 and H≥1. For classes in the 2^h-Selmer groups of 431a^(d) with h≤H and independent residual reductions, one selected reduction is nonzero and all other classes vanish locally at their own precisions at a positive natural density of raising primes q of plus depth ≥H+2 with χ_d(q)=1.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
+            "locator": "Lemma (Localization at the individual precisions)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-HIGHER-BLOCK-SURVIVAL",
+        "title": "A short generator survives every later pairing",
+        "scope": "On an odd rank-zero twist of 431a prime to 431 with finite two-primary group of exponent 2^H, take x in F_j outside F_(j+1) and a plus raising prime of depth ≥H+2 with χ_d(q)=1 and row b_j(x,−) on F_j. If every F_k for j<k≤H has strict lifts at q at precision k, then F_(q,k) for j<k≤H+1 is F_k plus one line projecting to x modulo F_(j+1). The last line persists.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
+            "locator": "Lemma (Survival through the higher blocks)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-POINTWISE-RANK-ZERO-VISIBILITY",
+        "title": "One modular quotient for a fixed rank-zero twist of 431a",
+        "scope": "For each odd fundamental d prime to 431 with rank E^(d)(Q)=0 and finite two-primary Sha X of exponent 2^H, E=[1,−1,1,−9,−8], choose dim X[2] distinct raising primes away from d and any finite forbidden list, all of plus depth ≥H+2. One inclusion into a quotient of J₀(431d²∏q) kills X. For the zero group take no primes.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
+            "locator": "Proof for a fixed twist and One inclusion for the whole group"
           }
         ]
       },
@@ -495602,7 +495656,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
             "locator": "The first difference on a hyperplane, (2)"
           }
         ]
@@ -495620,7 +495674,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
             "locator": "Lemma (Fixed localizations and the elliptic history)."
           }
         ]
@@ -495638,7 +495692,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
             "locator": "The first test and The twist by 205, branch points"
           }
         ]
@@ -495656,7 +495710,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
             "locator": "The twist by 205, ell2cover and ellrank"
           }
         ]
@@ -495674,7 +495728,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-            "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+            "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
             "locator": "The first test, elementary groups"
           }
         ]
@@ -786341,8 +786395,72 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "locator": "Lemma (One unramified raising prime)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+        "premises": [
+          "ARITH-HECKE-MS-SELMER-LINE",
+          "SRC-HECKE-SELMER-LINE-CURVES",
+          "ARITH-HECKE-MS-431-RAISES",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
+          "locator": "Lemma (Localization at the individual precisions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-HIGHER-BLOCK-SURVIVAL",
+        "premises": [
+          "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT"
+        ],
+        "conclusion": "ARITH-HECKE-HIGHER-BLOCK-SURVIVAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
+          "locator": "Lemma (Survival through the higher blocks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-POINTWISE-RANK-ZERO-VISIBILITY",
+        "premises": [
+          "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+          "ARITH-HECKE-HIGHER-BLOCK-SURVIVAL",
+          "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-POINTWISE-RANK-ZERO-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
+          "locator": "Proof for a fixed twist and One inclusion for the whole group"
         }
       },
       {
@@ -786362,7 +786480,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "locator": "The first difference on a hyperplane, (2)"
         }
       },
@@ -786385,7 +786503,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "locator": "Lemma (Fixed localizations and the elliptic history)."
         }
       },
@@ -786401,7 +786519,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "locator": "The first test, elementary groups"
         }
       },
@@ -786421,13 +786539,14 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "locator": "Proposition (Two independent classes at 205)."
         }
       },
       {
         "id": "RULE-HECKE-RANK-ZERO-VISIBILITY",
         "premises": [
+          "ARITH-HECKE-POINTWISE-RANK-ZERO-VISIBILITY",
           "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
           "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
           "ARITH-HECKE-FIXED-LOCALIZATIONS",
@@ -786448,7 +786567,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "locator": "Theorem (Rank-zero visibility for every doubled two-group)."
         }
       },
@@ -839423,6 +839542,15 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-KUMMER-SINGLE-RESIDUE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Theorem 3.1, the joint finite cocycle and raising field in (P)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION"
               ]
             }
           ],
@@ -894184,6 +894312,14 @@
                 "EXT-HECKE-TRANSPOSE-EVALUATIONS",
                 "ARITH-HECKE-SHA-INTEGRAL-TOWER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Lemma 3.5, residual prescription with abelian constraints compared with (P)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -894952,6 +895088,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-COMMON-LEVEL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
+              "locator": "Proposition 2.5(d), unramified twisting at two in (R)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+                "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION"
               ]
             }
           ],
@@ -921551,7 +921696,8 @@
               "nodes": [
                 "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
                 "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
-                "ARITH-HECKE-FIXED-LOCALIZATIONS"
+                "ARITH-HECKE-FIXED-LOCALIZATIONS",
+                "ARITH-HECKE-HIGHER-BLOCK-SURVIVAL"
               ]
             }
           ],
@@ -925646,7 +925792,8 @@
               "locator": "Theorem 1.1, finiteness of marked groups for the raised factors",
               "role": "mathematical_input",
               "nodes": [
-                "ARITH-HECKE-RANK-ZERO-VISIBILITY"
+                "ARITH-HECKE-RANK-ZERO-VISIBILITY",
+                "ARITH-HECKE-POINTWISE-RANK-ZERO-VISIBILITY"
               ]
             }
           ]
@@ -1275998,12 +1276145,15 @@
         },
         {
           "path": "arithmetic/HECKE_RANK_ZERO_VISIBILITY.md",
-          "sha256": "fef528e92a0a23a17e5c87a0c18792e7cdf8ae6d9fd55fa10a3a175d00c4ac18",
+          "sha256": "2922783b244143e40d04fd87b1d6a00680a32c17e40571192912dc5bd385d22d",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-RANK-ZERO-VISIBILITY",
             "ARITH-HECKE-RANK-ZERO-205",
             "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
+            "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+            "ARITH-HECKE-HIGHER-BLOCK-SURVIVAL",
+            "ARITH-HECKE-POINTWISE-RANK-ZERO-VISIBILITY",
             "ARITH-HECKE-FIXED-LOCALIZATIONS",
             "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
             "ARITH-HECKE-ELEMENTARY-VISIBILITY",
@@ -1276032,10 +1276182,14 @@
             "EXT-HECKE-SHAPIRO-PAIRING",
             "EXT-HECKE-VISIBILITY-CONDUCTOR",
             "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
-            "EXT-ARITH-OPENAI-SHA-FINITENESS"
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "ARITH-HECKE-MS-SELMER-LINE",
+            "SRC-HECKE-SELMER-LINE-CURVES",
+            "ARITH-HECKE-MS-431-RAISES",
+            "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL"
           ],
           "gaps": [],
-          "explanation": "Strict comparison away from twist support, first difference on hyperplanes, fixed localization count, modular graph quotient and two simultaneous classes at 205.",
+          "explanation": "Selection of primes for a fixed twist, survival through later pairings, the separate fixed-prime count, the common graph quotient and two simultaneous classes at 205.",
           "statements": [
             {
               "locator": "Theorem (Rank-zero visibility for every doubled two-group).",
@@ -1276050,7 +1276204,7 @@
             {
               "locator": "Proposition (Two independent classes at 205).",
               "kind": "proposition",
-              "line": 90,
+              "line": 97,
               "title": "Proposition (Two independent classes at 205).",
               "nodes": [
                 "ARITH-HECKE-RANK-ZERO-205"
@@ -1276060,7 +1276214,7 @@
             {
               "locator": "Lemma (One unramified raising prime).",
               "kind": "lemma",
-              "line": 205,
+              "line": 214,
               "title": "Lemma (One unramified raising prime).",
               "nodes": [
                 "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT"
@@ -1276068,9 +1276222,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Localization at the individual precisions).",
+              "kind": "lemma",
+              "line": 321,
+              "title": "Lemma (Localization at the individual precisions).",
+              "nodes": [
+                "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Survival through the higher blocks).",
+              "kind": "lemma",
+              "line": 419,
+              "title": "Lemma (Survival through the higher blocks).",
+              "nodes": [
+                "ARITH-HECKE-HIGHER-BLOCK-SURVIVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (Fixed localizations and the elliptic history).",
               "kind": "lemma",
-              "line": 318,
+              "line": 544,
               "title": "Lemma (Fixed localizations and the elliptic history).",
               "nodes": [
                 "ARITH-HECKE-FIXED-LOCALIZATIONS"
@@ -1276081,7 +1276255,7 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_rank_zero_visibility.py",
-          "sha256": "c5e89b82636ccee6241cdbd869bf2ee6a34c15d9902b971307308476ba95426c",
+          "sha256": "51df5a4a508f9d8fe083a83f0bdae9bbd427e049cb030a0f2a98d4d4bbf679a9",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-RANK-ZERO-VISIBILITY",
@@ -1276089,7 +1276263,7 @@
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Five raising primes, the descent and common quadratic value at 205, and radicals on 63 ordered partitions into blocks of planes.",
+          "explanation": "Five raising primes, the descent and common value at 205, 63 ordered plane partitions, the L=0 short-line and four-row tests and 2,340 later histories with a negative control.",
           "statements": []
         },
         {

@@ -121,6 +121,67 @@ def check_forms():
     print("63 ordered partitions, all required radicals, singular control, 6/16 plane bases")
 
 
+def radical(rows):
+    return [v for v in range(1 << len(rows))
+            if all((v & row).bit_count() % 2 == 0 for row in rows)]
+
+
+def check_later_steps():
+    # L=0. Restrict b_1 to x,u,v, omitting the mate y of x.
+    first = matrix(4, [(0, 1)])
+    restricted = [(first[i] & 1) | ((first[i] >> 2) << 1) for i in (0, 2, 3)]
+    assert radical(restricted) == list(range(8))
+    # In compatible unramified coordinates y adds 2 in Z/4.
+    for u, v in product((0, 2), repeat=2):
+        assert sum((u + 2*i) % 4 == (v + 2*j) % 4 == 0
+                   for i, j in product(range(2), repeat=2)) == 1
+    assert all((2 + 4*i) % 8 for i in range(2))  # Larger gap.
+    for a, b in product(range(2), repeat=2):
+        second = matrix(3, [(1, 2)] + [(0, 1)]*a + [(0, 2)]*b)
+        assert radical(second) == [0, 1 + 2*b + 4*a]
+
+    # Four localization rows on x,y,u,v. The last two are tested only on u,v.
+    successes = sum(0 < a < 4 and 0 < b < 4 and a != b
+                    and c >> 2 and d >> 2 and c >> 2 != d >> 2
+                    for a, b, c, d in product(range(16), repeat=4))
+    assert successes == 576 and successes * 1024 == 9 * 16**4
+
+    # Each step has coordinates (surviving vector, active planes, later planes).
+    # Propagate the original coordinates of every possible surviving lift.
+    histories = 0
+
+    def advance(planes, survivor, offset):
+        nonlocal histories
+        if not planes:
+            assert survivor & 1 and radical([0]) == [0, 1]
+            histories += 1
+            return
+        n = 1 + 2*sum(planes)
+        active = 2*planes[0]
+        pairs = [(i, i+1) for i in range(1, active+1, 2)]
+        for cross in range(1 << active):
+            links = [(0, i+1) for i in range(active) if cross >> i & 1]
+            kernel = radical(matrix(n, pairs + links))
+            future = list(range(0, 1 << n, 2 << active))
+            assert [v for v in kernel if not v & 1] == future
+            lift, = [v for v in kernel if v & 1 and v < 2 << active]
+            assert [v for v in kernel if v & 1] == [v | lift for v in future]
+            advance(planes[1:], survivor ^ ((lift >> 1) << offset), offset + active)
+
+    # All ordered partitions of 1..4 later planes. Include a missing exponent.
+    for m in range(1, 5):
+        for cuts in product((False, True), repeat=m-1):
+            stops = [2*i for i, cut in enumerate(cuts, 1) if cut] + [2*m]
+            planes = [(b-a)//2 for a, b in zip([0]+stops[:-1], stops, strict=True)]
+            advance([0] + planes, 1, 1)
+    assert histories == 2340
+    # Without the next strict lifts, a cross term on a future plane can
+    # destroy the projection even though the restriction to the tail agrees.
+    assert radical(matrix(5, [(1, 2), (0, 3)])) == [0, 16]
+    print("L=0: four short-line radicals, 576/65536 rows, "
+          "2340 later histories, missing-lift control")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O")
@@ -128,4 +189,5 @@ if __name__ == "__main__":
         check_prime(*data)
     print("Plus depths", [(q, depth) for q, _, _, _, depth in RAISES])
     check_forms()
+    check_later_steps()
     check_twist()
