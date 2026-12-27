@@ -233,12 +233,13 @@ shared row of gap one or two, or two shared rows
 \((H,H+1),(K,K+1)\) with \(H+K\le40\), in both cases allowing
 additional shared rows of combined curvature below \(\tau_*\)
 from the [two-Gamma comparison](MULTIVARIATE_TWO_GAMMA_VELOCITY.md).
-It proves all integer twists for the cores. For the exact pair
-\((1,2),(K,K+1)\) with no further unequal rows its successive
-shape shifts give ordinary coprimality at arbitrary positive
-integer \(K\), also up to reversal. For two increasing
+It proves all integer twists for the cores. For two increasing
 unit gaps at arbitrary heights it gives squarefreeness and a
 strict initial sign for Gaussian angular velocity at each order.
+For the exact pair \((H,H+1),(K,K+1)\), \(1\le H\le K\),
+up to equal rows and reversal, the
+[explicit height bound](MULTIVARIATE_TWO_GAMMA_HEIGHT_BOUND.md)
+leaves only \(3\le H\le17,\ K<100000,\ H+K>40,\ 1/H+1/K>1/9\).
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 After dropping equal rows, exclude the following profiles by the
