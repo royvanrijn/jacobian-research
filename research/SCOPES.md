@@ -41721,7 +41721,63 @@ Tracked obligations from the catalogue:
 
 [Multiple-root degenerations and a divisibility obstruction in higher powers](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
 
-**Exact scope:** In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. No sufficiency for existence of a companion in the remaining configurations.
+**Exact scope:** In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. These two degenerations alone leave those configurations. The finite nonzero degeneration treats them separately.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SEPARATED-PERIOD
+
+[Vanishing of a separated quadratic period forces descent of the density](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** On the punctured chart τ=U²+z^N with N≥2 and density A₀(U)dU times β(z), where A₀ is a holomorphic unit and β has at most a simple pole, vanishing of all nearby periods requires β to be a holomorphic form pulled back by z^N. A nonzero residue or the first index outside the multiples of N gives a nonzero period.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-LOCAL-RATIONAL-DESCENT
+
+[Local descent at all nonzero finite ramification points is global](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** For a nonconstant complex rational function Z on the line with a simple zero, if at each ramification point over a nonzero finite value a rational function K is locally meromorphic in Z alone, then K belongs to C(Z).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SUBSTITUTION-PERIOD
+
+[Nonzero time periods for the substituted plane family in every power](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** For q≥2, X=φ(x) nonconstant, s=Xy+1, w=1+X^(q−1)s, a complex polynomial submersion P=yA(w)+X^(q−2)sC(w) with all fibres irreducible is a nonzero multiple of y or has nonzero time periods on every sufficiently close punctured level about some nonzero finite value. In particular every Keller pair in this family is invertible. No multiplicity or degree bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SUBSTITUTION-RESONANCE
+
+[A multiple-root example whose first separated period has order three quarters](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** In the displayed q=6 example with deg B=m=1 and root multiplicities 3,1,1,1 in F, all fibres are smooth and irreducible. The separated period has first nonzero term at exponent 3/4 after its index 4 term cancels.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2682 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2683 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7701 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7705 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2899,6 +2899,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Vakil and Wickelgren, §3.12](https://services.math.duke.edu/~kgw/papers/VW.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [van den Essen--Schoone,JPAA229(2025),107847](https://doi.org/10.1016/j.jpaa.2024.107847) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Van der Corput’s Method of Exponential Sums](https://assets.cambridge.org/97805213/39278/excerpt/9780521339278_excerpt.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-FIXED-CHEBOTAREV-SQRT-WEYL, EXT-CM-GRAHAM-KOLESNIK-SECOND-DERIVATIVE |
+| [Vanishing Abelian integrals on zero-dimensional cycles](https://arxiv.org/abs/1101.1777) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-LOCAL-RATIONAL-DESCENT |
 | [Vanishing sums in function fields](https://doi.org/10.1017/S0305004100066184) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-NONDEGENERATE-PATTERNED-POWER-RELATION-COUNT, EXT-ABC-BROWNAWELL-MASSER-FUNCTION-FIELD-UNIT-HEIGHT |
 | [Vanishing theorems for torsion automorphic sheaves on general PEL-type Shimura varieties](https://www.kwlan.org/articles/van-tor-aut-gen.pdf#page=22) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-GOREN-OORT-DEGREE |
 | [Variance of square-full integers in short intervals and in arithmetic progressions](https://arxiv.org/abs/2504.14511v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS942-ROOT-PROCESS |

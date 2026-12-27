@@ -544,6 +544,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | One critical value and balanced degrees in a substituted plane chart | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
 | Nonzero time periods for every substitution degree in the quadratic chart | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
 | Multiple-root degenerations and a divisibility obstruction in higher powers | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| Vanishing of a separated quadratic period forces descent of the density | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| Local descent at all nonzero finite ramification points is global | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| Nonzero time periods for the substituted plane family in every power | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| A multiple-root example whose first separated period has order three quarters | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

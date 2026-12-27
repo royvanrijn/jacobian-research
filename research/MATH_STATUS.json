@@ -61972,7 +61972,75 @@
         {
           "id": "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
           "title": "Multiple-root degenerations and a divisibility obstruction in higher powers",
-          "scope": "In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. No sufficiency for existence of a companion in the remaining configurations.",
+          "scope": "In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. These two degenerations alone leave those configurations. The finite nonzero degeneration treats them separately.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SEPARATED-PERIOD",
+          "title": "Vanishing of a separated quadratic period forces descent of the density",
+          "scope": "On the punctured chart τ=U²+z^N with N≥2 and density A₀(U)dU times β(z), where A₀ is a holomorphic unit and β has at most a simple pole, vanishing of all nearby periods requires β to be a holomorphic form pulled back by z^N. A nonzero residue or the first index outside the multiples of N gives a nonzero period.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+          "title": "Local descent at all nonzero finite ramification points is global",
+          "scope": "For a nonconstant complex rational function Z on the line with a simple zero, if at each ramification point over a nonzero finite value a rational function K is locally meromorphic in Z alone, then K belongs to C(Z).",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SUBSTITUTION-PERIOD",
+          "title": "Nonzero time periods for the substituted plane family in every power",
+          "scope": "For q≥2, X=φ(x) nonconstant, s=Xy+1, w=1+X^(q−1)s, a complex polynomial submersion P=yA(w)+X^(q−2)sC(w) with all fibres irreducible is a nonzero multiple of y or has nonzero time periods on every sufficiently close punctured level about some nonzero finite value. In particular every Keller pair in this family is invertible. No multiplicity or degree bounds.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SUBSTITUTION-RESONANCE",
+          "title": "A multiple-root example whose first separated period has order three quarters",
+          "scope": "In the displayed q=6 example with deg B=m=1 and root multiplicities 3,1,1,1 in F, all fibres are smooth and irreducible. The separated period has first nonzero term at exponent 3/4 after its index 4 term cancels.",
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
           "checker": null,
@@ -501947,7 +502015,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-            "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
             "locator": "Lemma PlaneSubstitutionBalance."
           }
         ],
@@ -501966,7 +502034,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-            "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
             "locator": "Theorem PlaneSubstitutedQuadraticPeriod."
           }
         ],
@@ -501981,11 +502049,11 @@
         "title": "Evidence for multiple-root degenerations and a divisibility obstruction in higher powers",
         "kind": "source",
         "status": "proved",
-        "scope": "In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. No sufficiency for existence of a companion in the remaining configurations.",
+        "scope": "In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. These two degenerations alone leave those configurations. The finite nonzero degeneration treats them separately.",
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-            "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
             "locator": "Theorem PlaneSubstitutionRootPeriods."
           }
         ],
@@ -502057,6 +502125,82 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SEPARATED-PERIOD",
+        "title": "Evidence for vanishing of a separated quadratic period forces descent of the density",
+        "kind": "source",
+        "status": "proved",
+        "scope": "On the punctured chart τ=U²+z^N with N≥2 and density A₀(U)dU times β(z), where A₀ is a holomorphic unit and β has at most a simple pole, vanishing of all nearby periods requires β to be a holomorphic form pulled back by z^N. A nonzero residue or the first index outside the multiples of N gives a nonzero period.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+            "locator": "Lemma PlaneSeparatedPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+        "title": "Evidence for local descent at all nonzero finite ramification points is global",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a nonconstant complex rational function Z on the line with a simple zero, if at each ramification point over a nonzero finite value a rational function K is locally meromorphic in Z alone, then K belongs to C(Z).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+            "locator": "Lemma PlaneLocalRationalDescent."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SUBSTITUTION-PERIOD",
+        "title": "Evidence for nonzero time periods for the substituted plane family in every power",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For q≥2, X=φ(x) nonconstant, s=Xy+1, w=1+X^(q−1)s, a complex polynomial submersion P=yA(w)+X^(q−2)sC(w) with all fibres irreducible is a nonzero multiple of y or has nonzero time periods on every sufficiently close punctured level about some nonzero finite value. In particular every Keller pair in this family is invertible. No multiplicity or degree bounds.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+            "locator": "Theorem PlaneSubstitutionPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SUBSTITUTION-RESONANCE",
+        "title": "Evidence for a multiple-root example whose first separated period has order three quarters",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the displayed q=6 example with deg B=m=1 and root multiplicities 3,1,1,1 in F, all fibres are smooth and irreducible. The separated period has first nonzero term at exponent 3/4 after its index 4 term cancels.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+            "locator": "Proposition PlaneSubstitutionResonance."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -781739,7 +781883,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
           "locator": "Lemma PlaneSubstitutionBalance."
         },
         "dependency_coverage": "complete"
@@ -781755,7 +781899,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
           "locator": "Theorem PlaneSubstitutedQuadraticPeriod."
         },
         "dependency_coverage": "complete"
@@ -781771,7 +781915,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
           "locator": "Theorem PlaneSubstitutionRootPeriods."
         },
         "dependency_coverage": "complete"
@@ -781806,6 +781950,67 @@
           "sha256": "1d90636d4476c3dcdd6fd8d6a3ec5e313c4697873d93582b85e02f25510fc5d8",
           "locator": "Proposition (Large atoms for an entire modified window)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SEPARATED-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SEPARATED-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-SEPARATED-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+          "locator": "Lemma PlaneSeparatedPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-LOCAL-RATIONAL-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+          "locator": "Lemma PlaneLocalRationalDescent."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SUBSTITUTION-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SUBSTITUTION-PERIOD",
+          "JAC-PLANE-SUBSTITUTION-BALANCE",
+          "JAC-PLANE-SEPARATED-PERIOD",
+          "JAC-PLANE-LOCAL-RATIONAL-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-SUBSTITUTION-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+          "locator": "Theorem PlaneSubstitutionPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SUBSTITUTION-RESONANCE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SUBSTITUTION-RESONANCE",
+          "JAC-PLANE-SEPARATED-PERIOD",
+          "JAC-PLANE-SUBSTITUTION-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-SUBSTITUTION-RESONANCE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
+          "locator": "Proposition PlaneSubstitutionResonance."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -907632,6 +907837,31 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Theorem 4.7 inspected for the exchange symmetry hypothesis of a component of a Keller pair. Used only for context."
+        },
+        {
+          "id": "EXT-JC2-ALVAREZ-BRAVO-MARDESIC-CYCLES",
+          "title": "Vanishing Abelian integrals on zero-dimensional cycles",
+          "citation": "Amelia Álvarez Sánchez, José Luis Bravo Trinidad and Pavao Mardešić, arXiv:1101.1777v2.",
+          "identifiers": {
+            "arxiv": "1101.1777"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1101.1777"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+              "locator": "Local rational descent, comparison with Theorem 2.1",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-LOCAL-RATIONAL-DESCENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 2.1 inspected for rational composition under vanishing on all simple cycles. The argument here starts with local equality at ramification and supplies the global step."
         }
       ],
       "internal_citations": [
@@ -1256177,12 +1256407,16 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
-          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "sha256": "96d8406711ac2152d2292fe1636eb0bb3768189427aa9e274ba4ad0ace0a9ede",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SUBSTITUTION-BALANCE",
             "JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
-            "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS"
+            "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+            "JAC-PLANE-SEPARATED-PERIOD",
+            "JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+            "JAC-PLANE-SUBSTITUTION-PERIOD",
+            "JAC-PLANE-SUBSTITUTION-RESONANCE"
           ],
           "dependencies": [
             "EVIDENCE-JAC-PLANE-SUBSTITUTION-BALANCE",
@@ -1256190,7 +1256424,14 @@
             "JAC-PLANE-SUBSTITUTION-BALANCE",
             "JAC-PLANE-QUADRATIC-CHART-PERIOD",
             "EVIDENCE-JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
-            "JAC-PLANE-VERTICAL-INTEGER-BUDGET"
+            "JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+            "EVIDENCE-JAC-PLANE-SEPARATED-PERIOD",
+            "EVIDENCE-JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+            "EVIDENCE-JAC-PLANE-SUBSTITUTION-PERIOD",
+            "JAC-PLANE-SEPARATED-PERIOD",
+            "JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+            "EVIDENCE-JAC-PLANE-SUBSTITUTION-RESONANCE",
+            "JAC-PLANE-SUBSTITUTION-PERIOD"
           ],
           "statements": [
             {
@@ -1256210,10 +1256451,34 @@
               "nodes": [
                 "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS"
               ]
+            },
+            {
+              "locator": "Lemma PlaneSeparatedPeriod.",
+              "nodes": [
+                "JAC-PLANE-SEPARATED-PERIOD"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneLocalRationalDescent.",
+              "nodes": [
+                "JAC-PLANE-LOCAL-RATIONAL-DESCENT"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneSubstitutionPeriod.",
+              "nodes": [
+                "JAC-PLANE-SUBSTITUTION-PERIOD"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneSubstitutionResonance.",
+              "nodes": [
+                "JAC-PLANE-SUBSTITUTION-RESONANCE"
+              ]
             }
           ],
           "gaps": [],
-          "explanation": "Balanced degrees after substitution, an all-degree quadratic exclusion via a logarithmic residue, and two root degenerations in higher powers."
+          "explanation": "Balanced substitution charts, local tests at zero and infinity, and the complete family exclusion at a nonzero degeneration by separated periods and rational descent."
         },
         {
           "path": "factorial/ERDOS_404_PAYMENT_CONCENTRATION.md",
