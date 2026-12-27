@@ -42221,6 +42221,132 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal replay at twists 1, −2 and 3/5 using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification.
 
+### JAC-PLANE-BOUNDED-BOUNDARY-DUAL
+
+[A bounded residue pairing detects all second kind classes on a smooth affine plane curve](jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md)
+
+**Exact scope:** For a smooth irreducible complex affine plane curve of degree n≥2 and positive genus g with q punctures, a regular second kind differential is exact iff its local primitives pair to zero against all zero-residue Hω of degree in H at most n−2+floor((2g−2+q)/n)≤2n−4. The residue map already has rank q−1 in degree n−2, also in genus zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FERMAT-DUAL
+
+[The degree cutoff for the boundary pairing is sharp for smooth affine curves](jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md)
+
+**Exact scope:** For yⁿ+xⁿ=1, n≥3, the time form gives zero in all tests of degree below 2n−4 and pairs to −1/(n(n−2)) with x^(n−2)y^(n−2) times the time form. This pencil has a critical point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FIBRE-DUAL-LIFT
+
+[A basis of ordinary fibre tests detects the twisted volume quotient by derivative series](jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md)
+
+**Exact scope:** For complex polynomial plane submersions with every fibre irreducible, the ordinary generating Laurent series of successive time derivatives in a full basis of tests on any ordinary level induce an injection of W_P into copies of C((s⁻¹))/C(s). A nonzero boundary test gives a normalized twisted dual over C(s).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-COMPANION-PENCIL
+
+[A reduced primitive bound and a linear pencil for the plane companion problem](jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md)
+
+**Exact scope:** For a complex polynomial submersion P with all fibres irreducible and monic of y-degree n equal to total degree ≥2, a generic time primitive reduces to total source degree ≤n+1. The companion test is membership of 1 in the image of the displayed A+tB, or a lift through rank B at any fixed finite level. A companion of degree ≤n rank B+n+1 exists on success. Failure has a polynomial left null row detecting 1 of degree ≤rank B.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-MULTIPLE-POLE-PERIODS
+
+[Polynomial tests with equal nonzero contributions from several poles of the second kind](jacobian/monodromy-theory/PLANE_MULTIPLE_POLE_PERIODS.md)
+
+**Exact scope:** For the displayed complex family with even r≥2, b=r+1, 2a>b, b∤2a, arbitrary polynomial f(x), the 2a−1 time classes xʲω for 0≤j≤2a−2 are independent on the complete generic fibre and have zero residues. With h=gcd(b,2a) the time form has h poles each of order 1+(2a−b)/h. For constant f every fibre is smooth irreducible and y dx also has zero residues generically.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SINGLE-SERIES-LOSS
+
+[A nonzero single period can disappear in the quotient by rational series](jacobian/monodromy-theory/PLANE_MULTIPLE_POLE_PERIODS.md)
+
+**Exact scope:** For f=0 in PlaneMultiplePolePeriods, a polynomial weight gives a nonzero constant period on a puncture circle. The corresponding coordinate of the derivative series is rational, while the twisted class is nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FORMAL-TIME-CRITERION
+
+[Uniform degree detects algebraization of a formal time primitive](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md)
+
+**Exact scope:** For complex P monic of y-degree n equal to total degree ≥2 and with smooth irreducible zero level, generic rational time exactness is equivalent to existence of a formal primitive at zero with uniformly bounded reduced coefficient degrees. The coefficients are unique after removing scalars.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FORMAL-TIME-GROWTH
+
+[Sharp linear growth of formal primitive degrees despite vanishing derivative periods](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md)
+
+**Exact scope:** For the displayed graph with monic F of degree 2k, simple root 1, B=b(w−β)^k, F(β)≠0, B(1)=−F′(1), k≥2, formal time primitives exist and the maximum reduced degree through index i lies between 2i+3(k+1) and 2i+6k−3. Both bounds are sharp. Condition (1) gives the upper equality and failure at index two with cap n+1, including the odd delayed neck submersions whose differentiated time forms are exact on level zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FORMAL-TIME-CONTROLS
+
+[Direct tests of both degree growth extremes and a terminating coordinate](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md)
+
+**Exact scope:** Over Q, direct monic division for the delayed neck formula at k=2,3,5 with cap n+1 gives two successful coefficients then failure. With caps as stated the two extremal examples match through index four at k=2,3. The displayed coordinate terminates with degree two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The order and family theorems use separate written arguments.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -42646,6 +42772,7 @@ Tracked obligations from the catalogue:
 | JAC-PF158-S3 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  For every NONINVERTIBLE plane Keller map and every polynomial source frame (x,t), every target polynomial coordinate restricts to degree at least TWO on every whole source-coordinate line t=c. This is the retained [PF52 reached-line criterion](jacobian/affine-complements/SOURCE_SYMMETRY_DESCENT_AND_TRACE_GATE.md), Section3: degree one makes the map injective on the line; degree zero makes the complementary target coordinate affine-linear there by the actual constant Jacobian. The retained one-line theorem then forces inversion.  Consequently, for any such target coordinate P with 2<=deg_x P<=4,  deg_t(leading_x P) <= deg_x P-1.                            (7)  Indeed degree at least two satisfies the half-degree requirement in (3) for D=2,3,4. The conclusion uses NONINVERTIBILITY and the WHOLE source lines. It is not a statement about an arbitrary polynomial P, a general quasi-finite map, or punctured source lines. | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 3. Actual low-degree plane Keller consequence |
 | JAC-PF158-S4 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  By [PF157](jacobian/affine-complements/CANONICAL_DECK_JET_FIELDS_AND_RATIONAL_POLE_ATLAS_COVERAGE.md), EVERY actual quadratic factor L/E, with no minimality assumption, has marked source image  V_R0: w^2=u*Sigma(u)^2+u*A(u)*z,     u=t^2, w=t*(Sigma+A*x), z=2*Sigma*x+A*x^2,                   (8)  where A is monic, A(0)=0, gcd(A,Sigma)=1, and deg A>=1. The form comes from the reduced fraction Sigma/A=R0+2uR0' for proper rational R0 with a pole at zero. This includes every order-two subgroup of a larger deck group. Original target functions P,Q are regular on THIS actual image.  Suppose an actual target coordinate has generic ruling degree FOUR. Its unique regular expression is  P=c(u)*z^2+b1(u)*z+b0(u)+w*(a1(u)*z+a0(u)), c!=0.           (9)  All lower coefficient polynomials and c are arbitrary. There is no coprimality, root-multiplicity, Newton-support or companion-degree bound. Pull back (9) by the original whole-plane map (8). Its x-degree is four, and its leading x coefficient is EXACTLY | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 4. Close the entire covered quadratic ruling-four family |
 | JAC-PF158-S5 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  The half-degree threshold cannot be weakened merely because two is a necessary whole-line degree. Consider local polynomials  P=w^d*(1-t^a*w)^e, D=d+e.  Put j=gcd(e,a*d), alpha=e/j, h=a*alpha, k0=a*d/j and  t=s^alpha, Z=1/w=s^h*(1+s^k0*Y),     Y^e=p*(1+s^k0*Y)^D.                                      (13)  For any lambda^e=p, the last equation has a unique Hensel solution Y=lambda+O(s^k0), since e*lambda^(e-1)!=0. The parameter is normalized: gcd(alpha,k0)=1. The first parameter coefficient of Z is at index r=h+k0=D*h/e, so (1) is SHARP on these branches.  For D=4,d=2, any a>=1, alpha=1 and partial_p w has order zero; omega is holomorphic, even for arbitrarily high leading multiplicity. For D=4,d=1,a=3, alpha=1 and omega has order -2. This illustrates why the actual PF52 degree-two condition matters. For D=5,d=2,a=4, alpha=3,h=12,r=20 and omega again has order -2. Thus the present argument DOES NOT close ruling degree five from line degree two. These are local polynomial controls, not Keller pairs or counterexamples. | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 5. Sharp local boundaries and a genuine new surface test family |
+| JAC-PLANE-COMPANION-PENCIL-AUGMENTATION | goal | open / partial | For every noncoordinate complex polynomial submersion with every fibre irreducible, in a monic frame of y-degree n equal to total degree, a polynomial row of degree ≤rank B annihilates the displayed A+tB without annihilating the constant column 1. | [jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md](jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md): The remaining uniform assertion |
 | JAC-PLANE-GENERIC-TIME-NONEXACTNESS | goal | open / partial | Every complex polynomial submersion P of the affine plane with every fibre irreducible that is not a coordinate has no rational primitive of dy/P_x on its generic fibre. | [jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md](jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md): Corollary PlanePeriodReduction and the remaining global question |
 | JAC-PLANE-SELECTED-PERIOD-NONVANISHING | goal | open / partial | For every noncoordinate complex plane polynomial submersion with all fibres irreducible, the finite test for G=1 detects a nonexact selected fractional coefficient or a nonzero selected integral residue at an extra attachment. Equivalently this holds for every allowed model, tree and operator. | [jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md): Corollary PlaneSelectedPeriodReduction and its open assertion |
 | JAC-PLANE-TWISTED-VOLUME-NONVANISHING | goal | open / partial | For every complex polynomial submersion P of the plane with all fibres irreducible that is not a coordinate, 1 lies outside the sum of the images of ∂x−sP_x and ∂y−sP_y on C(s)[x,y]. Equivalently a normalized dual functional exists in the one-variable matrix test. | [jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md): Corollary PlaneTwistedReduction and its open assertion |

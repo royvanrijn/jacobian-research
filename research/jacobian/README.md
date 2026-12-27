@@ -575,6 +575,15 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Independent second kind time classes with one pole on every completed level | Internal result | proved | [Source](monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md) |
 | A rational twist witnesses every failure of generic time exactness | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
 | Two successive rank increases detect holomorphic and second kind classes on Briançon’s levels | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
+| A bounded residue pairing detects all second kind classes on a smooth affine plane curve | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_DUAL.md) |
+| The degree cutoff for the boundary pairing is sharp for smooth affine curves | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_DUAL.md) |
+| A basis of ordinary fibre tests detects the twisted volume quotient by derivative series | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_DUAL.md) |
+| A reduced primitive bound and a linear pencil for the plane companion problem | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_DUAL.md) |
+| Polynomial tests with equal nonzero contributions from several poles of the second kind | Internal result | proved | [Source](monodromy-theory/PLANE_MULTIPLE_POLE_PERIODS.md) |
+| A nonzero single period can disappear in the quotient by rational series | Internal result | proved | [Source](monodromy-theory/PLANE_MULTIPLE_POLE_PERIODS.md) |
+| Uniform degree detects algebraization of a formal time primitive | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
+| Sharp linear growth of formal primitive degrees despite vanishing derivative periods | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
+| Direct tests of both degree growth extremes and a terminating coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
