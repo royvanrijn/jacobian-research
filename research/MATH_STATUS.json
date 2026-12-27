@@ -51407,7 +51407,7 @@
       "id": "jacobian",
       "title": "Jacobian and Keller maps",
       "summary": "Polynomial Keller maps, their fibres, monodromy and boundary geometry.",
-      "status": "Explicit ordinary characteristic-zero Keller collisions give an internal failure of the unrestricted Jacobian conjecture under the retained proofs. Plane inversion holds internally through maximum total degree 174. JC2, universal classifications and minimum bounds remain open; external review remains separate. For the Orevkov class, the boundary theorem and numerical relations of Adachi I imply at least fifteen sheets. The degree formula and plane inversion through 124 raise this to twenty-one using the ruled surface and partial-degree arguments. The rulings exclude G and H, the simple pole excludes J and the differential equality case excludes the last row at 22. There is no row at 23. This gives at least twenty-four sheets under the same hypotheses as twenty-one. One label remains at 24. With both degree tests the profile bound through 120 is 342 without the Adachi IV pencil minimum or 334 with it. Neither route uses the three local tests of III. Cubic homogeneous cube-zero Jacobians now have sharp dimension-independent inverse degree29; the cubic length-three shuffle threshold is exactly15. Higher nilpotency-index cases remain open. A standalone48-variable rational cubic now attains inverse degree29 with exact Jacobian nilpotency index3; its complete direct symbolic check takes under one second. At cubic Jacobian nilpotency index4 an explicit58-variable map has inverse degree207, so every dimension-uniform bound is>=207; a uniform bound or an unbounded family remains open. Small7/9 maps obstruct affine/quadratic fibre reduction over cube-zero bases in every linear frame. The explicit index-four block now has exact localized scalar-extension criteria: after its degree207 coordinate, independence ofS plus the pre-S joint-kernel condition is necessary and sufficient; independence alone fails. Infinite parallel repeatability remains open. The homogeneous exact-index17 collision now yields explicit triangular jet families of unbounded inverse degree, so all-path cubic uniformity is false; fixed4 remains open. A separate repeatable index4 block has exact inverse reset and bounded degree207, and two full cubic-helper restart fibres admit no old polynomial correction.",
+      "status": "Explicit ordinary characteristic-zero Keller collisions give an internal failure of the unrestricted Jacobian conjecture under the retained proofs. Plane inversion holds internally through maximum total degree 179. JC2, universal classifications and minimum bounds remain open; external review remains separate. For the Orevkov class, the boundary theorem and numerical relations of Adachi I imply at least fifteen sheets. The degree formula and plane inversion through 124 raise this to twenty-one using the ruled surface and partial-degree arguments. The rulings exclude G and H, the simple pole excludes J and the differential equality case excludes the last row at 22. There is no row at 23. This gives at least twenty-four sheets under the same hypotheses as twenty-one. One label remains at 24. With both degree tests the profile bound through 120 is 342 without the Adachi IV pencil minimum or 334 with it. Neither route uses the three local tests of III. Cubic homogeneous cube-zero Jacobians now have sharp dimension-independent inverse degree29; the cubic length-three shuffle threshold is exactly15. Higher nilpotency-index cases remain open. A standalone48-variable rational cubic now attains inverse degree29 with exact Jacobian nilpotency index3; its complete direct symbolic check takes under one second. At cubic Jacobian nilpotency index4 an explicit58-variable map has inverse degree207, so every dimension-uniform bound is>=207; a uniform bound or an unbounded family remains open. Small7/9 maps obstruct affine/quadratic fibre reduction over cube-zero bases in every linear frame. The explicit index-four block now has exact localized scalar-extension criteria: after its degree207 coordinate, independence ofS plus the pre-S joint-kernel condition is necessary and sufficient; independence alone fails. Infinite parallel repeatability remains open. The homogeneous exact-index17 collision now yields explicit triangular jet families of unbounded inverse degree, so all-path cubic uniformity is false; fixed4 remains open. A separate repeatable index4 block has exact inverse reset and bounded degree207, and two full cubic-helper restart fibres admit no old polynomial correction.",
       "readme": "jacobian/README.md",
       "results": [
         {
@@ -61105,6 +61105,105 @@
               "value": 175
             }
           ]
+        },
+        {
+          "id": "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+          "title": "Triple-root exclusion for the corner (5,20) at all quotient degrees",
+          "scope": "For coprime 2 ≤ m < n and total degrees 25m and 25n, exclude the prescribed fifth-slope top with a triple nonzero root and two simple roots including zero. Comparison on both branches of a quadratic approximate-root level covers the F3 and F4 ratios under these shape hypotheses.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-175-ROWS",
+          "title": "Two possible normalized faces remain after the six-row census through 179",
+          "scope": "Beyond degree 174 the 382 new states give five initial rows at 175 and one at 176. The scalar, opposite and fifth-corner tests leave only (10,25) with an eightfold root and (16,28) with partition (12,2).",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+          "artifact_hash": "sha256:0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_179.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-175-LAYERS",
+          "title": "Twelve coefficient layers exclude the (70,175) eightfold-root shape",
+          "scope": "For the (10,25) row of ratio two to five, two-sided polynomiality gives a cubic field of leading parameters and a homogeneous obstruction. Reduction modulo 151 spans all 273 monomials of weight 20 after elimination.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+          "artifact_hash": "sha256:0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_179.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0."
+        },
+        {
+          "id": "JAC-PLANE-DEGREE-176-NINE-SHEETS",
+          "title": "A cube root excludes the nine-sheet shape at degree 176",
+          "scope": "For the (16,28) row of ratio three to four with partition (12,2), the second function on a general first level would have pole orders four, four and one. The opposite side forces genus at least seven while an approximate cube root gives genus at most four.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+          "artifact_hash": "sha256:0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_179.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0."
+        },
+        {
+          "id": "JAC-PLANE-TOTAL-DEGREE-179",
+          "title": "Planar inversion through total degree 179",
+          "scope": "Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 179 has a polynomial inverse. This is an internal proof using the normalized census.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit.",
+          "bounds": [
+            {
+              "quantity": "total-degree",
+              "domain": "Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree",
+              "sense": "lower",
+              "value": 180
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -61221,7 +61320,7 @@
         "Alternating Laurent extensions have surjective etale Jacobian-one charts over the whole affine target, but no polynomial affine-space realization over the displayed affine base, by normalization units. This does not exclude their abstract A_n actions through different extensions.",
         "One fixed rational determinant-one A3 map carries infinitely many whole A10 field fibres of the original paired pencil. Arala known concentrated-inertia pencils extend this root-field transfer overQ to every admissible n=m²+1, oddm>=3, with genericS_n and coordinate degree<=20n-54. Arbitrary rational finite-etale families have a fixed A4 compiler; each minimum-rank concentrated Arala Hasse product family of rank 2^(n-2) occurs in one fixed A3 map with generic S_(2^(n-2)).",
         "Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).",
-        "Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 174 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.",
+        "Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.",
         "A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.",
         "The classical index-four cyclic model has nonzero words in every internal grade, yet inverse degree seven. Whole-piece extinction is therefore unavailable at every Engel index p>=4; the remaining fixed-p4 problem concerns the weighted inverse sums.",
         "The complete new replay through grade55 supplies the remaining cube-zero tail and proves total dimension235, sharp cyclic odd-leaf threshold39, and the exact p<=3 versus p>=4 boundary for universal one-generator nilpotence. The positive cube-zero theorem and negative index-four example have separate proof routes.",
@@ -496555,6 +496654,131 @@
             "expression": "4.5*10^(-16)"
           }
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+        "title": "Evidence for triple-root exclusion for the corner (5,20) at all quotient degrees",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For coprime 2 ≤ m < n and total degrees 25m and 25n, exclude the prescribed fifth-slope top with a triple nonzero root and two simple roots including zero. Comparison on both branches of a quadratic approximate-root level covers the F3 and F4 ratios under these shape hypotheses.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+            "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+            "locator": "Theorem PlanarFifthCornerTripleRootExclusion."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-175-ROWS",
+        "title": "Evidence for two possible normalized faces remain after the six-row census through 179",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Beyond degree 174 the 382 new states give five initial rows at 175 and one at 176. The scalar, opposite and fifth-corner tests leave only (10,25) with an eightfold root and (16,28) with partition (12,2).",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+            "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+            "locator": "Proposition PlanarDegree175Rows."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+            "sha256": "0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+            "locator": "census"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_134.py",
+            "sha256": "5c2236d602c8f3fcc269458d0f20253506449826dfb68c79ab952d367dd927b2",
+            "locator": "options and partitions"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-175-LAYERS",
+        "title": "Evidence for twelve coefficient layers exclude the (70,175) eightfold-root shape",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the (10,25) row of ratio two to five, two-sided polynomiality gives a cubic field of leading parameters and a homogeneous obstruction. Reduction modulo 151 spans all 273 monomials of weight 20 after elimination.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+            "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+            "locator": "Proposition PlanarDegree175Layers."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+            "sha256": "0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+            "locator": "layers"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DEGREE-176-NINE-SHEETS",
+        "title": "Evidence for a cube root excludes the nine-sheet shape at degree 176",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the (16,28) row of ratio three to four with partition (12,2), the second function on a general first level would have pole orders four, four and one. The opposite side forces genus at least seven while an approximate cube root gives genus at most four.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+            "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+            "locator": "Proposition PlanarDegree176NineSheets."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+            "sha256": "0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+            "locator": "nine_sheets"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
+            "locator": "splits"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_134.py",
+            "sha256": "5c2236d602c8f3fcc269458d0f20253506449826dfb68c79ab952d367dd927b2",
+            "locator": "options and partitions"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TOTAL-DEGREE-179",
+        "title": "Evidence for planar inversion through total degree 179",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 179 has a polynomial inverse. This is an internal proof using the normalized census.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+            "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+            "locator": "Theorem PlanarTotalDegree179."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -773232,6 +773456,109 @@
           "locator": "WTP4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+          "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+          "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-TOTAL-DEGREE-174"
+        ],
+        "conclusion": "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+          "locator": "Theorem PlanarFifthCornerTripleRootExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-175-ROWS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-175-ROWS",
+          "JAC-PLANE-TOTAL-DEGREE-174",
+          "JAC-PLANE-DEGREE-135-FIRST-FACES",
+          "JAC-PLANE-ALL-ROOT-RECURSION",
+          "JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "JAC-PLANE-DEGREE-144-CUBE-FACES",
+          "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+          "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-DEGREE-168-SHORT-EXCLUSIONS"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-175-ROWS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+          "locator": "Proposition PlanarDegree175Rows."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-175-LAYERS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-175-LAYERS",
+          "JAC-PLANE-DEGREE-175-ROWS",
+          "JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "JAC-PLANE-DEGREE-147-F7-F8",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-HOMOGENEOUS-SPECIALIZATION"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-175-LAYERS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+          "locator": "Proposition PlanarDegree175Layers."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DEGREE-176-NINE-SHEETS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DEGREE-176-NINE-SHEETS",
+          "JAC-PLANE-DEGREE-175-ROWS",
+          "JAC-PLANE-ALL-ROOT-RECURSION",
+          "JAC-PLANE-REGULAR-INFINITY-GROUPS",
+          "JAC-PLANE-SQUARE-NINE-SHEETS",
+          "JAC-PLANE-SQUARE-POLE-VALUES",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "EXT-STACKS-0C1B-RIEMANN-HURWITZ",
+          "EXT-RIEMANN-ROCH-SMOOTH-CURVE-LARGE-DEGREE"
+        ],
+        "conclusion": "JAC-PLANE-DEGREE-176-NINE-SHEETS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+          "locator": "Proposition PlanarDegree176NineSheets."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TOTAL-DEGREE-179",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TOTAL-DEGREE-179",
+          "JAC-PLANE-TOTAL-DEGREE-174",
+          "JAC-PLANE-DEGREE-175-ROWS",
+          "JAC-PLANE-DEGREE-175-LAYERS",
+          "JAC-PLANE-DEGREE-176-NINE-SHEETS"
+        ],
+        "conclusion": "JAC-PLANE-TOTAL-DEGREE-179",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+          "locator": "Theorem PlanarTotalDegree179."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -805380,6 +805707,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-SQUARE-NINE-SHEETS"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "A nine-sheet obstruction at (16,28), genus lower bound",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-DEGREE-176-NINE-SHEETS"
               ]
             }
           ],
@@ -848365,6 +848700,14 @@
                 "JAC-PLANE-FIFTH-SLOPE-MOMENTS",
                 "JAC-PLANE-DEGREE-165-MOMENT-EXCLUSION"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "The triple root at the fifth slope, comparison with the double-root case",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -853570,6 +853913,14 @@
               "nodes": [
                 "JAC-PLANE-DEGREE-165-LAYER-EXCLUSION"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "The eightfold root at (10,25), two-sided admission method of Section 5",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-DEGREE-175-LAYERS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -854608,6 +854959,17 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-EIGHTFOLD-OPPOSITE"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "Opposite data and polynomial charts, Corollary 7.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+                "JAC-PLANE-DEGREE-175-ROWS",
+                "JAC-PLANE-DEGREE-175-LAYERS",
+                "JAC-PLANE-DEGREE-176-NINE-SHEETS"
               ]
             }
           ],
@@ -880116,6 +880478,15 @@
               "nodes": [
                 "JAC-PLANE-DEGREE-168-SQUARE-PATHS"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "Contour argument for the approximate root and approximate cube root, comparison with Proposition 6.2",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+                "JAC-PLANE-DEGREE-176-NINE-SHEETS"
+              ]
             }
           ],
           "local_sources": [
@@ -880179,6 +880550,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-SQUARE-CUBIC-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "A nine-sheet obstruction at (16,28), genus upper bound",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-DEGREE-176-NINE-SHEETS"
               ]
             }
           ],
@@ -897961,6 +898340,14 @@
               "nodes": [
                 "JAC-PLANE-DEGREE-150-FIRST-FACES",
                 "JAC-PLANE-DEGREE-150-SQUARE-RESIDUAL"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+              "locator": "The triple root at the fifth slope, F3 and F4 in the table on page 25",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION"
               ]
             }
           ],
@@ -1243548,6 +1243935,98 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for the width potential, four-jump moments, signed areas, nested search, 147 radius intervals, depth and both clippings in WTP1–WTP4."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md",
+          "sha256": "4227089aa7d454fe6545079a1c748bf6b252f5610e7bdc1fa147483330849538",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+            "JAC-PLANE-DEGREE-175-ROWS",
+            "JAC-PLANE-DEGREE-175-LAYERS",
+            "JAC-PLANE-DEGREE-176-NINE-SHEETS",
+            "JAC-PLANE-TOTAL-DEGREE-179"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+            "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+            "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+            "JAC-PLANE-TOTAL-DEGREE-174",
+            "EVIDENCE-JAC-PLANE-DEGREE-175-ROWS",
+            "JAC-PLANE-DEGREE-135-FIRST-FACES",
+            "JAC-PLANE-ALL-ROOT-RECURSION",
+            "JAC-PLANE-COPRIME-SCALAR-EDGE",
+            "JAC-PLANE-DEGREE-144-CUBE-FACES",
+            "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-DEGREE-168-SHORT-EXCLUSIONS",
+            "EVIDENCE-JAC-PLANE-DEGREE-175-LAYERS",
+            "JAC-PLANE-DEGREE-175-ROWS",
+            "JAC-PLANE-DEGREE-147-F7-F8",
+            "JAC-PLANE-HOMOGENEOUS-SPECIALIZATION",
+            "EVIDENCE-JAC-PLANE-DEGREE-176-NINE-SHEETS",
+            "JAC-PLANE-REGULAR-INFINITY-GROUPS",
+            "JAC-PLANE-SQUARE-NINE-SHEETS",
+            "JAC-PLANE-SQUARE-POLE-VALUES",
+            "EXT-STACKS-0C1B-RIEMANN-HURWITZ",
+            "EXT-RIEMANN-ROCH-SMOOTH-CURVE-LARGE-DEGREE",
+            "EVIDENCE-JAC-PLANE-TOTAL-DEGREE-179",
+            "JAC-PLANE-DEGREE-175-LAYERS",
+            "JAC-PLANE-DEGREE-176-NINE-SHEETS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarFifthCornerTripleRootExclusion.",
+              "nodes": [
+                "JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarDegree175Rows.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-175-ROWS"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarDegree175Layers.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-175-LAYERS"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarDegree176NineSheets.",
+              "nodes": [
+                "JAC-PLANE-DEGREE-176-NINE-SHEETS"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarTotalDegree179.",
+              "nodes": [
+                "JAC-PLANE-TOTAL-DEGREE-179"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Two branches at a triple root, two-sided coefficient obstruction, genus contradiction and census through 179."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_total_degree_179.py",
+          "sha256": "0cea050669b87342a2ff38bd2b9e6282a1bd4ed53faeeb28e347705bc0e3a4ff",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-DEGREE-175-ROWS",
+            "JAC-PLANE-DEGREE-175-LAYERS",
+            "JAC-PLANE-DEGREE-176-NINE-SHEETS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-DEGREE-175-ROWS",
+            "EVIDENCE-JAC-PLANE-DEGREE-175-LAYERS",
+            "EVIDENCE-JAC-PLANE-DEGREE-176-NINE-SHEETS"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "382 states, opposite and scalar splits, cubic elimination and weight-20 span modulo 151."
         }
       ]
     },

@@ -34126,7 +34126,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 174 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40977,6 +40977,76 @@ Tracked obligations from the catalogue:
 [Planar inversion through total degree 174](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_174.md)
 
 **Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 174 has a polynomial inverse. This is an internal proof using the normalized census.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FIVE-TWENTY-TRIPLE-ROOT-EXCLUSION
+
+[Triple-root exclusion for the corner (5,20) at all quotient degrees](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md)
+
+**Exact scope:** For coprime 2 ≤ m < n and total degrees 25m and 25n, exclude the prescribed fifth-slope top with a triple nonzero root and two simple roots including zero. Comparison on both branches of a quadratic approximate-root level covers the F3 and F4 ratios under these shape hypotheses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-175-ROWS
+
+[Two possible normalized faces remain after the six-row census through 179](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md)
+
+**Exact scope:** Beyond degree 174 the 382 new states give five initial rows at 175 and one at 176. The scalar, opposite and fifth-corner tests leave only (10,25) with an eightfold root and (16,28) with partition (12,2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-DEGREE-175-LAYERS
+
+[Twelve coefficient layers exclude the (70,175) eightfold-root shape](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md)
+
+**Exact scope:** For the (10,25) row of ratio two to five, two-sided polynomiality gives a cubic field of leading parameters and a homogeneous obstruction. Reduction modulo 151 spans all 273 monomials of weight 20 after elimination.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-DEGREE-176-NINE-SHEETS
+
+[A cube root excludes the nine-sheet shape at degree 176](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md)
+
+**Exact scope:** For the (16,28) row of ratio three to four with partition (12,2), the second function on a general first level would have pole orders four, four and one. The opposite side forces genus at least seven while an approximate cube root gives genus at most four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-TOTAL-DEGREE-179
+
+[Planar inversion through total degree 179](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md)
+
+**Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 179 has a polynomial inverse. This is an internal proof using the normalized census.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
