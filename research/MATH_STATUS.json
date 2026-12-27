@@ -59300,6 +59300,61 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+          "title": "Five coefficients at infinity force valuation 4913/5220 for the seventeen-root group",
+          "scope": "Over a finite extension of Q_17, let monic A,U of degrees 22,55 satisfy 2AU'-5A'U=t nonzero constant. If all roots are integral and their residue classes have counts (17,0),(1,11)^5, then v(t)=4913/5220 with v(17)=1. This is a necessary condition using only the axial equation.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_twenty_two.py",
+          "artifact_hash": "sha256:0b261328c3fd6c9452588c73de45eb6c3aa2eb0523785a3fee6e84088c9a1651",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_twenty_two.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+          "title": "A denominator divisible by 29 separates the moments and excludes twenty-two axial roots",
+          "scope": "In the noninvertible characteristic-zero planar (16,24) profile with h=A^28 the squarefree A cannot have 22 roots. The proof bounds a retained exterior term on proper discs and treats five top partitions. In the last partition the valuation denominator prevents cancellation for the first seventeen terms. The earlier exclusions including 24 now force even r=deg A at least 26 and geometric degree 21r at least 546.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_twenty_two.py",
+          "artifact_hash": "sha256:0b261328c3fd6c9452588c73de45eb6c3aa2eb0523785a3fee6e84088c9a1651",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_twenty_two.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184",
+          "title": "Common partial degree 24 with leading-coefficient degree below 2184",
+          "scope": "Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 2184 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer."
         }
       ],
       "open_questions": [
@@ -487237,6 +487292,81 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+        "title": "Evidence for five coefficients at infinity force valuation 4913/5220 for the seventeen-root group",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a finite extension of Q_17, let monic A,U of degrees 22,55 satisfy 2AU'-5A'U=t nonzero constant. If all roots are integral and their residue classes have counts (17,0),(1,11)^5, then v(t)=4913/5220 with v(17)=1. This is a necessary condition using only the axial equation.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+            "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+            "locator": "Proposition PlanarAxialTwentyTwoValuation."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_twenty_two.py",
+            "sha256": "0b261328c3fd6c9452588c73de45eb6c3aa2eb0523785a3fee6e84088c9a1651",
+            "locator": "infinity"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+        "title": "Evidence for a denominator divisible by 29 separates the moments and excludes twenty-two axial roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the noninvertible characteristic-zero planar (16,24) profile with h=A^28 the squarefree A cannot have 22 roots. The proof bounds a retained exterior term on proper discs and treats five top partitions. In the last partition the valuation denominator prevents cancellation for the first seventeen terms. The earlier exclusions including 24 now force even r=deg A at least 26 and geometric degree 21r at least 546.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+            "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+            "locator": "Theorem PlanarAxialTwentyTwoExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_twenty_two.py",
+            "sha256": "0b261328c3fd6c9452588c73de45eb6c3aa2eb0523785a3fee6e84088c9a1651",
+            "locator": "contact, series, fourteen and seventeen"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "locator": "partitions"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 2184",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 2184 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+            "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+            "locator": "Corollary PlanarPartialTwentyFourCutoffTwentyOneEightyFour."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
       }
     ],
     "implications": [
@@ -758747,6 +758877,62 @@
           "sha256": "aa100cef253c455561fb1b49fc0013e446a4cbefbdaf97cc328db6b11f8f47f3",
           "locator": "Corollary (A filter on one label and a bound on the actual tail)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+          "locator": "Proposition PlanarAxialTwentyTwoValuation."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+          "locator": "Theorem PlanarAxialTwentyTwoExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+          "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+          "locator": "Corollary PlanarPartialTwentyFourCutoffTwentyOneEightyFour."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1223676,6 +1223862,73 @@
             }
           ],
           "explanation": "Interpolation and phase packing on every prescribed low fibre using actual factorial phases, sumset growth and a common remaining payment."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md",
+          "sha256": "4e8f8ce094bca7d8c56fdfeda2c05c968e33a435a6a208123c59cd5deef7fd3f",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1848",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition PlanarAxialTwentyTwoValuation.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarAxialTwentyTwoExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourCutoffTwentyOneEightyFour.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "A retained exterior term in the residue tests, five partitions, five coefficients of the reversed axial expansion and separation of the seventeen local moments."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_axial_twenty_two.py",
+          "sha256": "0b261328c3fd6c9452588c73de45eb6c3aa2eb0523785a3fee6e84088c9a1651",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Enumeration using the preceding partition checker, exact coefficients at infinity, rational valuation arithmetic and direct series reversion in residue characteristic seventeen."
         }
       ]
     },

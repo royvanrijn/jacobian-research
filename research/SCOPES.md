@@ -39590,6 +39590,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION
+
+[Five coefficients at infinity force valuation 4913/5220 for the seventeen-root group](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md)
+
+**Exact scope:** Over a finite extension of Q_17, let monic A,U of degrees 22,55 satisfy 2AU'-5A'U=t nonzero constant. If all roots are integral and their residue classes have counts (17,0),(1,11)^5, then v(t)=4913/5220 with v(17)=1. This is a necessary condition using only the axial equation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION
+
+[A denominator divisible by 29 separates the moments and excludes twenty-two axial roots](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md)
+
+**Exact scope:** In the noninvertible characteristic-zero planar (16,24) profile with h=A^28 the squarefree A cannot have 22 roots. The proof bounds a retained exterior term on proper discs and treats five top partitions. In the last partition the valuation denominator prevents cancellation for the first seventeen terms. The earlier exclusions including 24 now force even r=deg A at least 26 and geometric degree 21r at least 546.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-2184
+
+[Common partial degree 24 with leading-coefficient degree below 2184](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md)
+
+**Exact scope:** Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 2184 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
