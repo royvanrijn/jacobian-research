@@ -786173,6 +786173,34 @@
           "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
         },
         {
+          "id": "EXT-PAPER-ARXIV-2208-03539",
+          "title": "Multiple orthogonal polynomials associated with branched continued fractions for ratios of hypergeometric series",
+          "citation": "Hélder Lima, Multiple orthogonal polynomials associated with branched continued fractions for ratios of hypergeometric series, arXiv:2208.03539v2.",
+          "identifiers": {
+            "arxiv": "2208.03539"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2208.03539",
+            "https://arxiv.org/pdf/2208.03539#page=43"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_NEWTON_DESCENT.md",
+              "locator": "Opening comparison with (8.1) and Theorem 8.4",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-NEWTON-DESCENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "citation_aliases": [],
+          "title_status": "source_title",
+          "verification_basis": "Inspected the parameter inequalities (8.1) and Theorem 8.4 in the primary preprint. The positive interlacing theorem concerns the multiple orthogonal sequence in (8.9). This comparison supplies no proof step for factorial moment coprimality."
+        },
+        {
           "title": "Coxeter quotients of knot groups through 16 crossings",
           "citation": "Blair Kjuchukova Morrison. Coxeter quotients of knot groups through 16 crossings. ExperimentalMathematics34(2025),no1,27-37",
           "identifiers": {
@@ -810492,6 +810520,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-TWO-GAMMA-TRANSFER"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_NEWTON_DESCENT.md",
+              "locator": "Opening comparison with Proposition 3.5",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-NEWTON-DESCENT"
               ]
             }
           ],
