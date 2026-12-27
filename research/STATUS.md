@@ -4621,7 +4621,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 255 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 256 unresolved; 97 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7820,6 +7820,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Infinitely many common twists near each rational point on the nonzero diagonal](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For this pair over Q, every finite collection of local neighborhoods of a rational chart point with both invariants 1/2 contains rational points on infinitely many distinct common squareclasses. Both twisted factors have positive rank. This uses a smooth plane cubic with a nontorsion rational divisor class and Faltings on each fixed genus-seven cover. |
 | [Simultaneous density on the full nonzero diagonal at 61 and 8689 and the real place](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For the pair of conductors 431 and 228442499, every nonempty open subset of the product of the two invariant-1/2 loci at 61 and 8689 and the full real Kummer surface contains rational chart points on infinitely many distinct common twists of positive rank on both sides. Additional finite places are unrestricted in the sense that no approximation there is imposed. |
 | [Simultaneous approximation on open multiplication images in the zero diagonal](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | proved | For each fixed pair of nonzero integers b,e with even product, take the chart images of the invariant-1/2 loci under multiplication by b,e on the respective factors at 61 and 8689. Every nonempty open of the product of those images and the real surface is approximated on infinitely many common twists. These are open subsets of the zero diagonal, with only the nonsquare unit class at both primes. |
+| [An explicit geometric Picard discriminant bound for K3 surfaces](arithmetic/K3_UNIFORM_POLARIZATIONS.md) | proved | proved | For [K:Q]≤D, the geometric Picard lattice has absolute discriminant at most B(D)=g^56 n^(n²)(acD)^a in (1). Uses the geometric regular trace input at g=2^27 and the full Clifford representation. |
+| [Primitive K3 quasi-polarizations and polarizations of degree bounded only by the field degree](arithmetic/K3_UNIFORM_POLARIZATIONS.md) | proved | proved | Every K3 over [K:Q]≤D has primitive invariant big and nef and ample geometric Picard classes of square at most H(D) and 3^40 H(D), respectively. H(D) is the explicit polynomial in (1). No reduction hypothesis or descent of a primitive invertible sheaf is required. |
+| [Effective unpolarized K3 Shafarevich count over K (Goel 7.1)](arithmetic/K3_UNIFORM_POLARIZATIONS.md) | proved | proved | Using Goel 2612.01120v1 Theorem 1.1(2), the K-isomorphism count with good reduction outside S is at most exp(Φ(D) N_K,S). Take Φ(D)=log J_D + max_{1≤d≤J_D} Φ_K3(d,D) for J_D=H(D)/2. |
+| [Norm-free count of geometric K3 classes across bounded extensions (Goel 8.3)](arithmetic/K3_UNIFORM_POLARIZATIONS.md) | proved | proved | Using Goel 2612.01120v1 Lemma 4.1 and geometric fibers, and 2612.01683v1 Theorem 1.2(1) with its truncated Vojta input, the number of geometric classes over all extensions of a fixed K of degree ≤ b unramified outside S with good reduction away from S is ≤ C(K,b,ε) exp(ε\|S\|) for every ε>0. No effective C asserted. |
 
 Tracked obligations (computed states):
 
@@ -8003,6 +8007,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md) — GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS
 - **mathematical / open:** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](arithmetic/HECKE_KUMMER_DIAGONAL.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
+- **verification / open:** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](arithmetic/K3_UNIFORM_POLARIZATIONS.md) — VERIFY-ARITH-K3-UNIFORM-DEGREE
 
 ## Combinatorics
 

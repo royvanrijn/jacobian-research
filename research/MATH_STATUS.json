@@ -164739,6 +164739,177 @@
               "locator": "Corollary (Images on the zero diagonal)."
             }
           ]
+        },
+        {
+          "id": "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "title": "An explicit geometric Picard discriminant bound for K3 surfaces",
+          "state": "proved",
+          "scope": "For [K:Q]≤D, the geometric Picard lattice has absolute discriminant at most B(D)=g^56 n^(n²)(acD)^a in (1). Uses the geometric regular trace input at g=2^27 and the full Clifford representation.",
+          "canonical_source": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+              "locator": "Proposition (Geometric discriminant)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "absolute discriminant of the geometric K3 Picard lattice",
+              "domain": "K3 surfaces over number fields of degree ≤ D",
+              "parameters": {
+                "D": "positive integer",
+                "n": "2^28",
+                "g": "n/2",
+                "c": "2·3^784",
+                "a": "ack(6,g+9)"
+              },
+              "sense": "upper",
+              "expression": "g^56·n^(n²)·(acD)^a",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-UNIFORM-DEGREE",
+          "title": "Primitive K3 quasi-polarizations and polarizations of degree bounded only by the field degree",
+          "state": "proved",
+          "scope": "Every K3 over [K:Q]≤D has primitive invariant big and nef and ample geometric Picard classes of square at most H(D) and 3^40 H(D), respectively. H(D) is the explicit polynomial in (1). No reduction hypothesis or descent of a primitive invertible sheaf is required.",
+          "canonical_source": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+              "locator": "Theorem (Uniform degree)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "minimum square of a primitive invariant K3 quasi-polarization",
+              "domain": "K3 surfaces over number fields of degree ≤ D",
+              "parameters": {
+                "D": "positive integer",
+                "n": "2^28",
+                "g": "n/2",
+                "c": "2·3^784",
+                "a": "ack(6,g+9)"
+              },
+              "sense": "upper",
+              "expression": "4·25^19·3^16000·g^56·n^(n²)·(acD)^a",
+              "units": "intersection number"
+            },
+            {
+              "quantity": "minimum square of a primitive invariant K3 polarization",
+              "domain": "K3 surfaces over number fields of degree ≤ D",
+              "parameters": {
+                "D": "positive integer",
+                "n": "2^28",
+                "g": "n/2",
+                "c": "2·3^784",
+                "a": "ack(6,g+9)"
+              },
+              "sense": "upper",
+              "expression": "3^40·4·25^19·3^16000·g^56·n^(n²)·(acD)^a",
+              "units": "intersection number"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-GOEL-7-1",
+          "title": "Effective unpolarized K3 Shafarevich count over K (Goel 7.1)",
+          "state": "proved",
+          "scope": "Using Goel 2612.01120v1 Theorem 1.1(2), the K-isomorphism count with good reduction outside S is at most exp(Φ(D) N_K,S). Take Φ(D)=log J_D + max_{1≤d≤J_D} Φ_K3(d,D) for J_D=H(D)/2.",
+          "canonical_source": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+              "locator": "Corollary (Goel 7.1)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of unpolarized K3 classes over K",
+              "domain": "[K:Q]=D and good reduction outside a finite set S of finite places",
+              "parameters": {
+                "J_D": "H(D)/2 in (1)",
+                "D": "degree of K",
+                "N": "Goel (1)"
+              },
+              "sense": "upper",
+              "expression": "exp((log J_D + max_{1≤d≤J_D} Φ_K3(d,D)) N_K,S)",
+              "units": "K-isomorphism classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-GOEL-8-3",
+          "title": "Norm-free count of geometric K3 classes across bounded extensions (Goel 8.3)",
+          "state": "proved",
+          "scope": "Using Goel 2612.01120v1 Lemma 4.1 and geometric fibers, and 2612.01683v1 Theorem 1.2(1) with its truncated Vojta input, the number of geometric classes over all extensions of a fixed K of degree ≤ b unramified outside S with good reduction away from S is ≤ C(K,b,ε) exp(ε|S|) for every ε>0. No effective C asserted.",
+          "canonical_source": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+              "locator": "Corollary (Goel 8.3, with separate inputs)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of unpolarized geometric K3 classes",
+              "domain": "All extensions of K of degree ≤ b unramified outside S with good reduction outside S",
+              "parameters": {
+                "K": "fixed number field",
+                "b": "positive integer",
+                "ε": "positive real",
+                "S": "finite set of finite places"
+              },
+              "sense": "upper",
+              "expression": "C(K,b,ε) exp(ε|S|)",
+              "units": "geometric isomorphism classes"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -165821,6 +165992,12 @@
           "kind": "verification",
           "question": "Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.",
           "source": "arithmetic/HECKE_KUMMER_DIAGONAL.md"
+        },
+        {
+          "node": "VERIFY-ARITH-K3-UNIFORM-DEGREE",
+          "kind": "verification",
+          "question": "Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.",
+          "source": "arithmetic/K3_UNIFORM_POLARIZATIONS.md"
         }
       ],
       "scope_notes": [
@@ -166037,7 +166214,8 @@
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved."
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.",
+        "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -166391,7 +166569,8 @@
         "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
         "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
-        "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL"
+        "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
+        "VERIFY-ARITH-K3-UNIFORM-DEGREE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -514263,6 +514442,228 @@
           }
         ],
         "next_action": "Recalculate the two-primary coordinates, verify disk surjectivity for the two operations with common multipliers, and check the genus and real components of the cubic construction."
+      },
+      {
+        "id": "EXT-K3-REGULAR-GEOMETRIC-END",
+        "title": "Geometric regular trace discriminant in every dimension",
+        "scope": "Alpöge–Anonymous–Claude, uniformEndRings, first branch in Sutherland d4095ece. For dimension g over fields of degree at most e the geometric order has nonzero absolute regular discriminant at most (ae)^a with a=ack(6,g+9). Imported without local replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+            "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+            "locator": "Order, traceDiscr, HasEndRing and the geometric conclusion of UniformEndRings"
+          },
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "The endomorphism input, (2)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-ORIENTED-PERIOD",
+        "title": "The oriented K3 period map in characteristic zero",
+        "scope": "Madapusi Pera 1301.6326v3 §§2.1–2.3, 3.1–3.3, 4.1, Proposition 4.2 and Corollary 4.4. The determinant double cover for primitive degree 2d gives a rational period map over Q at the discriminant kernel with integral primitive Betti realization. Sublevels give finite étale covers of the orthogonal stack.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "One lift at fixed level, orientation and marking"
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-SPIN-SIEGEL",
+        "title": "Orthogonal inclusions, spin representation and integral Siegel level",
+        "scope": "OSZ 1809.01440v3 §5, Madapusi Pera 1212.1243v6 §§1, 3, Takamatsu 1810.12279v3 §3.2. Orthogonal embeddings, GSpin projection and the full Clifford symplectic representation induce morphisms of canonical models over Q at compatible levels. At finite component 1 the level-three Siegel realization has the specified integral lattice.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "One lift at fixed level, The central fiber and the integral representation"
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-GOEL-POLARIZED",
+        "title": "Effective polarized K3 count over the field of definition",
+        "scope": "Goel 2612.01120v1 Theorem 1.1(2), importing its §2 results. The K-isomorphism count of primitively quasi-polarized pairs of square 2d with underlying good reduction outside S is at most exp(Φ_K3(d,D) N_K,S) for a computable Φ_K3. The class need only be geometrically primitive and Galois invariant.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "Counting over the original field"
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-GOEL-EVEN-TRANSFER",
+        "title": "Good reduction transfer and geometric fibers in fixed degree",
+        "scope": "Goel 2612.01120v1 Lemma 4.1, Theorem 3.1(2), §4.2 Step 2(i)–(iii). For degree 2d, good reduction of the surface outside S gives polarized even Kuga–Satake data in dimension 2^19 after degree ≤ M_KS(d), unramified with good reduction outside S enlarged at 2ℓ₀d. Each geometric polarized fiber accounts for at most 2d N_KS(L_d,α) pairs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "A geometric count over varying fields, transfer and fibers"
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-GOEL-NORM-FREE-PPAV",
+        "title": "Norm-free geometric count for principally polarized abelian varieties",
+        "scope": "Goel 2612.01683v1 Theorem 1.2(1), with its Theorem 1.6 input. Fixed number field, dimension, relative degree bound and ε>0. Count all geometric principally polarized classes across extensions unramified outside S with good reduction away from S by C exp(ε|S|).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "A geometric count over varying fields, application to principal quotients"
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-ABELIAN-REALIZATION",
+        "title": "Abelian homomorphisms, Riemann forms and finite quotients",
+        "scope": "Milne, Abelian Varieties v2.0, I §§1, 2 and Remark 8.12. Complex abelian varieties and their homomorphisms are recovered from polarizable complex tori. Finite subgroup quotients have the universal factorization property in characteristic zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "I, Theorems 1.1 and 2.9, Riemann forms and Remark 8.12"
+          },
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "Two discriminant comparisons and A geometric count over varying fields"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-FIXED-LEVEL-LIFT",
+        "title": "A fixed-level Kuga–Satake lift for arbitrary polarization degree",
+        "scope": "Every K3 over K with a chosen primitive ample Picard class admits a full Clifford realization on U² ⊕ E₈³ of dimension 2^27 over an extension of degree ≤ 2·3^784. Only the chosen complex period lift is needed.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "Proposition (Field and Betti lattice)."
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "degree of an auxiliary full Clifford field",
+            "domain": "K3 surfaces over number fields of degree ≤ D",
+            "parameters": {
+              "D": "positive integer"
+            },
+            "sense": "upper",
+            "expression": "2·3^784",
+            "units": "relative field degree"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-INVARIANT-NEF",
+        "title": "A primitive invariant nef class from the geometric discriminant",
+        "scope": "Every number-field K3 with geometric Picard lattice P and fixed lattice M admits a primitive invariant big and nef class of square ≤ 4·25^19 Δ(M) ≤ 4·25^19·3^16000 Δ(P). The integral reflection descent has a unique endpoint even on walls.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "Proposition (From a lattice to a quasi-polarization)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-AMPLE-UPGRADE",
+        "title": "An explicit ample class from a big and nef class",
+        "scope": "For a Galois-invariant big and nef class h on a number-field K3, subtract the sum of effective perpendicular roots from 3^20 h and take the primitive root. The result is invariant and ample of square ≤ 3^40 h².",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "Proposition (Ample upgrade)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-K3-UNIFORM-DEGREE",
+        "title": "Review the degree bound and both K3 counts",
+        "scope": "Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+            "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+            "locator": "Review scope"
+          }
+        ],
+        "next_action": "Check the integral period representative and determinant powers in (1)–(4), then verify the two applications against the exact preprint versions."
       }
     ],
     "implications": [
@@ -799771,6 +800172,87 @@
           "sha256": "76c87d2ba2cc7c0a1c053d5c4d84dff76f9d84651b0f1590f22a26de800acbb3",
           "locator": "Corollary (Images on the zero diagonal)."
         }
+      },
+      {
+        "id": "RULE-ARITH-K3-FIXED-LEVEL-LIFT",
+        "premises": [
+          "EXT-K3-ORIENTED-PERIOD",
+          "EXT-K3-SPIN-SIEGEL"
+        ],
+        "conclusion": "ARITH-K3-FIXED-LEVEL-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+          "locator": "Proposition (Field and Betti lattice)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+        "premises": [
+          "ARITH-K3-FIXED-LEVEL-LIFT",
+          "EXT-K3-REGULAR-GEOMETRIC-END",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+          "locator": "Proposition (Geometric discriminant)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-UNIFORM-DEGREE",
+        "premises": [
+          "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "ARITH-K3-INVARIANT-NEF",
+          "ARITH-K3-AMPLE-UPGRADE"
+        ],
+        "conclusion": "ARITH-K3-UNIFORM-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+          "locator": "Theorem (Uniform degree)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-GOEL-7-1",
+        "premises": [
+          "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "ARITH-K3-INVARIANT-NEF",
+          "EXT-K3-GOEL-POLARIZED"
+        ],
+        "conclusion": "ARITH-K3-GOEL-7-1",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+          "locator": "Corollary (Goel 7.1)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-GOEL-8-3",
+        "premises": [
+          "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "ARITH-K3-INVARIANT-NEF",
+          "EXT-K3-GOEL-EVEN-TRANSFER",
+          "EXT-K3-GOEL-NORM-FREE-PPAV",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-K3-GOEL-8-3",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+          "locator": "Corollary (Goel 8.3, with separate inputs)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -861003,6 +861485,11 @@
               "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
               "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
               "locator": "ITheorem2.9 statement printed14/PDF20; ITheorem1.1 entire supplied rigidity proof printed8--9/PDF14--15"
+            },
+            {
+              "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+              "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+              "locator": "I, Theorems 1.1 and 2.9, Riemann forms and Remark 8.12"
             }
           ],
           "uses": [
@@ -861094,6 +861581,16 @@
               "nodes": [
                 "EXT-HECKE-ABELIAN-SURFACE-QUOTIENT",
                 "ARITH-HECKE-GRAPH-DISCRIMINANT"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Two discriminant comparisons and A geometric count over varying fields, I §§1, 2 and Remark 8.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABELIAN-REALIZATION",
+                "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+                "ARITH-K3-GOEL-8-3"
               ]
             }
           ],
@@ -928983,24 +929480,39 @@
                 "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
                 "ARITH-HECKE-UNIFORM-FREY-MAZUR"
               ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "The endomorphism input, (2), geometric conclusion at g=2^27",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-REGULAR-GEOMETRIC-END",
+                "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the exact Mathlib statement, definition identifications in the bridge, line 114 of TorsionConjecture and Sutherland’s 16 December 2026 verification report. The regular trace discriminant bound in Order applies to End_K on the second branch. No local replay of the external proof.",
+          "verification_basis": "Read the exact Mathlib statement, definition identifications in the bridge, line 114 of TorsionConjecture and Sutherland’s 16 December 2026 verification report. The regular trace discriminant bound in Order applies to End_K on the second branch. No local replay of the external proof. For the K3 application, checked the geometric pullback, first branch and regular trace against the pinned file and bridge.",
           "local_sources": [
             {
               "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
               "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
               "locator": "bound, traceDiscr, Order, HasEndRing and UniformEndRings, ground-field conclusion at g=2"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "Order, traceDiscr, HasEndRing and the geometric conclusion of UniformEndRings"
             }
           ]
         },
         {
           "id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
           "title": "On uniformity conjectures for abelian varieties and K3 surfaces",
-          "citation": "Martin Orr, Alexei N. Skorobogatov and Yuri G. Zarhin, arXiv:1809.01440v3, Proposition 3.2 and Theorem 4.10.",
+          "citation": "Martin Orr, Alexei N. Skorobogatov and Yuri G. Zarhin, arXiv:1809.01440v3, Proposition 3.2 and Theorem 4.10, §5, Proposition 5.1 and Theorem 5.2.",
           "urls": [
-            "https://arxiv.org/pdf/1809.01440"
+            "https://arxiv.org/pdf/1809.01440",
+            "https://arxiv.org/pdf/1809.01440#page=24"
           ],
           "resource_type": "paper",
           "uses": [
@@ -929011,10 +929523,20 @@
               "nodes": [
                 "ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
               ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Where the constants enter, One lift at fixed level and Two discriminant comparisons, §5 pp. 24–28",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-SPIN-SIEGEL",
+                "ARITH-K3-FIXED-LEVEL-LIFT",
+                "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Comparison only."
+          "verification_basis": "Checked the discriminant formulation and fixed-prime proof using auxiliary powers. Checked the orthogonal and spin morphisms and integral splitting in Proposition 5.1 and Theorem 5.2. The K3 note supplies explicit degrees and trace factors."
         },
         {
           "id": "REF-HECKE-PINEDA-MONTOYA-TORSION-MAPS",
@@ -929182,6 +929704,192 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-K3-ORIENTED-PERIOD",
+          "title": "The Tate conjecture for K3 surfaces in odd characteristic",
+          "citation": "K. Madapusi Pera, arXiv:1301.6326v3, §§2–4.",
+          "urls": [
+            "https://arxiv.org/pdf/1301.6326#page=16"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "One lift at fixed level, orientation and marking",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ORIENTED-PERIOD",
+                "ARITH-K3-FIXED-LEVEL-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4."
+        },
+        {
+          "id": "REF-ARITH-K3-SPIN",
+          "title": "Integral canonical models for Spin Shimura varieties",
+          "citation": "K. Madapusi Pera, arXiv:1212.1243v6, §§1, 3.",
+          "urls": [
+            "https://arxiv.org/pdf/1212.1243#page=16"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "The central fiber and the integral representation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-SPIN-SIEGEL",
+                "ARITH-K3-FIXED-LEVEL-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the Clifford normalization and rational spin representation in §§1.1–1.7 and the Hodge and Siegel realizations in §§3.1–3.10. The integral lifting proof at two is supplied separately. Inspected PDF SHA-256 7e3f014cb8c9e8317b827bef8423debd91229d1eac94537f9dcf6af54f05a294."
+        },
+        {
+          "id": "REF-ARITH-K3-TAKAMATSU",
+          "title": "On a cohomological generalization of the Shafarevich conjecture for K3 surfaces",
+          "citation": "T. Takamatsu, arXiv:1810.12279v3, §§3.2–3.3, Lemma 4.3.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1810.12279#page=9",
+            "https://arxiv.org/pdf/1810.12279#page=11",
+            "https://arxiv.org/pdf/1810.12279#page=18"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "The central fiber and the integral representation, Definition 3.2.5 and Remark 3.2.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-SPIN-SIEGEL",
+                "ARITH-K3-FIXED-LEVEL-LIFT"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Where the constants enter, Lemma 4.3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-UNIFORM-DEGREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the even lattice and Siegel levels in §§3.2–3.3. The global section and qualitative degree argument are unnecessary here. Inspected PDF SHA-256 92e45bfe07c5aac7081e0fae169d04c25b50a6bcd5536d8927d40309bfa64f0b."
+        },
+        {
+          "id": "REF-ARITH-K3-SHE",
+          "title": "The unpolarized Shafarevich conjecture for K3 surfaces",
+          "citation": "Y. She, arXiv:1705.09038v1, Proposition 4.1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1705.09038#page=8"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Where the constants enter, degrees via isometry classes",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-INVARIANT-NEF"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the Picard-lattice argument for comparison. The proof here uses all geometric curve walls. Inspected PDF SHA-256 22631dc7d8d02c7f584b950ef0397dc71a479844da8d80139acea62a119ff105."
+        },
+        {
+          "id": "REF-ARITH-K3-HUYBRECHTS",
+          "title": "Lectures on K3 surfaces",
+          "citation": "D. Huybrechts, Chapter 8, §2, Proposition 2.6 and Corollaries 2.9 and 2.11.",
+          "urls": [
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=150"
+          ],
+          "resource_type": "book",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Descent on the geometric positive cone",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-INVARIANT-NEF",
+                "ARITH-K3-AMPLE-UPGRADE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287."
+        },
+        {
+          "id": "REF-ARITH-K3-GOEL-POLARIZED",
+          "title": "Effective and Quantitative Shafarevich Bounds for K3, Enriques, Hyperkähler, and Two-Quadric Varieties",
+          "citation": "D. Goel, Hexagon 2612.01120v1, 10 December 2026, Theorems 1.1(2), 3.1, Lemma 4.1, Proposition 4.2, Conjecture 7.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01120v1#page=4",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=14",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=15",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=18",
+            "https://hexagonmath.org/pdf/2612.01120v1#page=30"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Counting over the original field, Theorem 1.1(2) and Conjecture 7.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GOEL-POLARIZED",
+                "ARITH-K3-GOEL-7-1"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "A geometric count over varying fields, Theorem 3.1, Lemma 4.1 and §4.2 Step 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GOEL-EVEN-TRANSFER",
+                "ARITH-K3-GOEL-8-3"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "Where the constants enter and The central fiber and the integral representation, Proposition 4.2 and Lemma 4.1 Step 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-FIXED-LEVEL-LIFT",
+                "ARITH-K3-INVARIANT-NEF"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the Picard functor and model conventions, §§3–4 transfer, geometric fibers, descent and Enriques argument. The polarized count imports the prior and companion results in §2. Inspected PDF SHA-256 14de99eeb9c3edc2c1ec8484547d0ee228ca9764ecfdf9b950812e8099fcb2cc."
+        },
+        {
+          "id": "REF-ARITH-K3-GOEL-NORM-FREE",
+          "title": "Shafarevich Bounds for Curves, Abelian Varieties, and Shimura Varieties Are Subexponential and Norm-Free",
+          "citation": "D. Goel, Hexagon 2612.01683v1, 13 December 2026, Theorem 1.2(1), Conjecture 8.3.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01683v1#page=5",
+            "https://hexagonmath.org/pdf/2612.01683v1#page=28"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "locator": "A geometric count over varying fields, principal quotients across all extensions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GOEL-NORM-FREE-PPAV",
+                "ARITH-K3-GOEL-8-3"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked Theorem 1.2(1), §7.1 and Conjecture 8.3. This count uses the bounded-degree truncated Vojta input, with no assertion of effective constants. Inspected PDF SHA-256 651c89025e1269e7165f7fa5c604a24fe39af38e027f77ef1c7f861161a6f39f."
         }
       ],
       "internal_citations": [
@@ -939437,6 +940145,63 @@
               "path": "arithmetic/HECKE_ST_PETERSBURG_LOCAL.md",
               "sha256": "c32c29b5412628cf13454bb4ff68061480e7529c15df8cbeb67a7d8bcf8e2400",
               "locator": "Theorem (Conditioning on rare payoff events)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-K3-UNIFORM-DEGREE",
+          "title": "From geometric endomorphism orders to K3 polarizations",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-UNIFORM-DEGREE",
+            "ARITH-K3-FIXED-LEVEL-LIFT",
+            "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+            "ARITH-K3-INVARIANT-NEF",
+            "ARITH-K3-AMPLE-UPGRADE",
+            "ARITH-K3-GOEL-7-1",
+            "ARITH-K3-GOEL-8-3"
+          ],
+          "application": "Use a level-three lift for a single period in rank 28. Compare trace discriminants, take invariants and run integral geometric reflections. Sum over half-degrees in the two counting problems.",
+          "inspection_scope": "Checked the geometric Lean statement, the characteristic-zero period map, the Clifford lattice and trace conventions, and the quantifiers and reduction assumptions in both Goel preprints.",
+          "novelty_limit": "The Coleman implication, common lattice, and fixed-lattice chamber method have antecedents. No priority claim.",
+          "remaining_obligation": "Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "UniformEndRings, Order",
+              "statement": "The first conclusion bounds the geometric regular trace discriminant."
+            },
+            {
+              "paper_id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
+              "locator": "Proposition 5.1 and Theorem 5.2",
+              "statement": "Coleman implies bounded K3 geometric discriminant through an orthogonal Hodge splitting."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-TAKAMATSU",
+              "locator": "Proposition 3.2.1, Remark 3.2.6",
+              "statement": "An even unimodular rank-28 lattice and full Clifford level work for all d."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-GOEL-POLARIZED",
+              "locator": "Proposition 4.2 and Theorem 1.1(2)",
+              "statement": "The Enriques proof uses invariant nef descent. The K3 count allows quasi-polarizations of fixed degree."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-GOEL-NORM-FREE",
+              "locator": "Theorem 1.2(1)",
+              "statement": "The principal abelian bound counts geometric classes across all allowed fields together."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "Order, traceDiscr, HasEndRing and the geometric conclusion of UniformEndRings"
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+              "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+              "locator": "One lift at fixed level through A geometric count over varying fields"
             }
           ]
         }
@@ -1283763,7 +1284528,8 @@
           "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
           "role": "reference",
           "claims": [
-            "EXT-ARITH-UNIFORM-END-RINGS-SURFACES"
+            "EXT-ARITH-UNIFORM-END-RINGS-SURFACES",
+            "EXT-K3-REGULAR-GEOMETRIC-END"
           ],
           "dependencies": [],
           "gaps": [
@@ -1283852,6 +1284618,105 @@
           ],
           "explanation": "Exact inputs for the reduction groups, both global witnesses, the simultaneous span, formal steps and unit ratios.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",
+          "sha256": "409598be6532dbe3ee2a9dc854c8f915b94651053d021d8ef16af9125c438bfd",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-UNIFORM-DEGREE",
+            "ARITH-K3-FIXED-LEVEL-LIFT",
+            "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+            "ARITH-K3-INVARIANT-NEF",
+            "ARITH-K3-AMPLE-UPGRADE",
+            "ARITH-K3-GOEL-7-1",
+            "ARITH-K3-GOEL-8-3"
+          ],
+          "dependencies": [
+            "EXT-K3-REGULAR-GEOMETRIC-END",
+            "EXT-K3-ORIENTED-PERIOD",
+            "EXT-K3-SPIN-SIEGEL",
+            "EXT-K3-GOEL-POLARIZED",
+            "EXT-K3-GOEL-EVEN-TRANSFER",
+            "EXT-K3-GOEL-NORM-FREE-PPAV",
+            "EXT-K3-ABELIAN-REALIZATION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-UNIFORM-DEGREE"
+          ],
+          "explanation": "Fixed-level period lift, determinant comparisons, invariant nef descent, ample perturbation and two unpolarized counts.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform degree).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (Uniform degree).",
+              "nodes": [
+                "ARITH-K3-UNIFORM-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Field and Betti lattice).",
+              "kind": "proposition",
+              "line": 82,
+              "title": "Proposition (Field and Betti lattice).",
+              "nodes": [
+                "ARITH-K3-FIXED-LEVEL-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Geometric discriminant).",
+              "kind": "proposition",
+              "line": 227,
+              "title": "Proposition (Geometric discriminant).",
+              "nodes": [
+                "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (From a lattice to a quasi-polarization).",
+              "kind": "proposition",
+              "line": 299,
+              "title": "Proposition (From a lattice to a quasi-polarization).",
+              "nodes": [
+                "ARITH-K3-INVARIANT-NEF"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Ample upgrade).",
+              "kind": "proposition",
+              "line": 376,
+              "title": "Proposition (Ample upgrade).",
+              "nodes": [
+                "ARITH-K3-AMPLE-UPGRADE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Goel 7.1).",
+              "kind": "corollary",
+              "line": 422,
+              "title": "Corollary (Goel 7.1).",
+              "nodes": [
+                "ARITH-K3-GOEL-7-1"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Goel 8.3, with separate inputs).",
+              "kind": "corollary",
+              "line": 457,
+              "title": "Corollary (Goel 8.3, with separate inputs).",
+              "nodes": [
+                "ARITH-K3-GOEL-8-3"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

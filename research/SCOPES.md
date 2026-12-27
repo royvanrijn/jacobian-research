@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 253 open; 96 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 254 open; 96 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68654,6 +68654,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
 
 **Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.
+
+**Authored scope assessment:** For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -113463,6 +113465,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof with exact finite inputs checked internally using Python 3.12.3. The checker verifies no density or infinitude implication. Independent replay and specialist review are outstanding.
 
+### ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT
+
+[An explicit geometric Picard discriminant bound for K3 surfaces](arithmetic/K3_UNIFORM_POLARIZATIONS.md)
+
+**Exact scope:** For [K:Q]≤D, the geometric Picard lattice has absolute discriminant at most B(D)=g^56 n^(n²)(acD)^a in (1). Uses the geometric regular trace input at g=2^27 and the full Clifford representation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.
+
+### ARITH-K3-UNIFORM-DEGREE
+
+[Primitive K3 quasi-polarizations and polarizations of degree bounded only by the field degree](arithmetic/K3_UNIFORM_POLARIZATIONS.md)
+
+**Exact scope:** Every K3 over [K:Q]≤D has primitive invariant big and nef and ample geometric Picard classes of square at most H(D) and 3^40 H(D), respectively. H(D) is the explicit polynomial in (1). No reduction hypothesis or descent of a primitive invertible sheaf is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.
+
+### ARITH-K3-GOEL-7-1
+
+[Effective unpolarized K3 Shafarevich count over K (Goel 7.1)](arithmetic/K3_UNIFORM_POLARIZATIONS.md)
+
+**Exact scope:** Using Goel 2612.01120v1 Theorem 1.1(2), the K-isomorphism count with good reduction outside S is at most exp(Φ(D) N_K,S). Take Φ(D)=log J_D + max_{1≤d≤J_D} Φ_K3(d,D) for J_D=H(D)/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.
+
+### ARITH-K3-GOEL-8-3
+
+[Norm-free count of geometric K3 classes across bounded extensions (Goel 8.3)](arithmetic/K3_UNIFORM_POLARIZATIONS.md)
+
+**Exact scope:** Using Goel 2612.01120v1 Lemma 4.1 and geometric fibers, and 2612.01683v1 Theorem 1.2(1) with its truncated Vojta input, the number of geometric classes over all extensions of a fixed K of degree ≤ b unramified outside S with good reduction away from S is ≤ C(K,b,ε) exp(ε|S|) for every ε>0. No effective C asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the indicated external results. No independent review, formalization or local replay of project 01.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -113682,6 +113740,8 @@ Tracked obligations from the catalogue:
 | ARITH-HL-CLOSURE-ZERO-DENSITY | claim | proved / partial | Fivepositive-densitymultiplicativeEuler sets with2-adic valuationclasses1,2,0mod3 andtwoodd-onlysets, onforms x,y,x+y,x+2y-1,2x+y-1, haveactualsetwitnessesineveryfinitequotient butno globalpositivepoint. Normals pairwiseindependent, matrixsurjective, realbulkpositive. Only2-adicclosureparameterisx=y0; beta2=0. Individualdensities11/14,9/14,4/7,1/2,1/2 andallrho1. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem EulerClosureCounterexample H.13 and explicitwitnesses |
 | ARITH-HL-DENSE-EULER-CORRELATION | claim | proved / partial | Boundedmultiplicative0/1indicators with f_i(p)=1 outsidefiniteB and arbitraryhigherexponentrules satisfy uniformabsolute count volK X^d prod beta_p+o(X^d), for all nonzero affine normals and movingO(X)intercepts inpositivefixedbulk, d>=1. Pairwiseindependence isunnecessary. TruncateALLsmallprimevaluations, thenCRT; largep exclusions implyp² divides aform. Relativeexistence stillrequiresuniformpositiveleadingproduct. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem DenseEulerHardyLittlewood H.11 andelementarydoublelimitproof |
 | ARITH-HP1-TRANSVERSE-FERMAT-INTERSECTION-AND-ONE-SIDED-DIVISORS | claim | proved / partial | For HP1, the progression conic meets the Fermat curve transversely by the endpoint and gradient modulus tests. The two norm functions have ell-multiple divisors and distinct one-sided endpoint zeros. An ell-th root of a bounded-exponent product would have pole orders less than ell at both infinities and hence be a polynomial in the base parameter. | [arithmetic/ABC_COHERENT_HIGHER_PRIME_PROGRESSION_FIELDS.md](arithmetic/ABC_COHERENT_HIGHER_PRIME_PROGRESSION_FIELDS.md): Proposition HP1, conic transversality and endpoint divisor proof |
+| ARITH-K3-AMPLE-UPGRADE | claim | proved / partial | For a Galois-invariant big and nef class h on a number-field K3, subtract the sum of effective perpendicular roots from 3^20 h and take the primitive root. The result is invariant and ample of square ≤ 3^40 h². | [arithmetic/K3_UNIFORM_POLARIZATIONS.md](arithmetic/K3_UNIFORM_POLARIZATIONS.md): Proposition (Ample upgrade). |
+| ARITH-K3-INVARIANT-NEF | claim | proved / partial | Every number-field K3 with geometric Picard lattice P and fixed lattice M admits a primitive invariant big and nef class of square ≤ 4·25^19 Δ(M) ≤ 4·25^19·3^16000 Δ(P). The integral reflection descent has a unique endpoint even on walls. | [arithmetic/K3_UNIFORM_POLARIZATIONS.md](arithmetic/K3_UNIFORM_POLARIZATIONS.md): Proposition (From a lattice to a quasi-polarization). |
 | ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS | claim | proved / partial | For precisely f4,y4,1,...,y4,5 of Levin–Yan–Wiljanen Theorem 9 (v1), f is squarefree, degree ten and positive on R; the five degree-five y polynomials share leading coefficient a with lc(f)=a² and y_i²-f=x_i³ for the displayed integer cubics. Exact Sturm variations are five at both infinities. The four good-prime character rows have determinant one modulo three. | [arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md](arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md): Proposition LY1, equations (1)–(4), exact integer inputs; [arithmetic/verify_lyw_degree_ten_mirror_slice.py](arithmetic/verify_lyw_degree_ten_mirror_slice.py): F_COEFFS, Y_COEFFS, X_FACTORS and verify() |
 | ARITH-LYW-GOOD-REDUCTION-AND-POLYNOMIAL-CF-OBSTRUCTION | claim | proved / partial | For the exact LYW F_COEFFS, reductions59 and71 are smooth of genus4 with Jacobian orders12317184 and21740967, gcd2187. The mod59 polynomial continued fractions have no constant next denominator at numerator degree at most2187; the next degree is2188. Positive controls detect primitive degrees2 and3. These are exact finite arithmetic inputs, not an integer-Pell prefix search. | [arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md](arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md): Proposition LY8; equations (20)--(21); pushforward proof; [arithmetic/verify_lyw_polynomial_pell.py](arithmetic/verify_lyw_polynomial_pell.py): verify(); exact Frobenius, finite-field CF and unit controls; [arithmetic/verify_lyw_degree_ten_mirror_slice.py](arithmetic/verify_lyw_degree_ten_mirror_slice.py): F_COEFFS and poly(): the shared exact LYW input |
 | ARITH-M12-BOUNDED-VALUE-STRONG-APPROXIMATION | claim | proved / partial | Let X be an affine Q-variety with an integral affine model and an integral regular function A. If A(X(R)) intersect Z is finite, X(Z_l) is nonempty at every finite prime l, and A(X(Z_p)) contains a nonempty open p-adic ball for some prime p, then X(Q) is not dense in X(A_f). A nonempty finite-adelic open set excludes every rational point because integrality at all finite primes forces an integral point with A-value in a fixed finite set. The simultaneous Gaussian/Eisenstein variety V_N satisfies these hypotheses for every positive N congruent to 2 modulo 12: its real A-range lies in [0,N], local integral points are constructed at all primes, and an explicit 13-adic section has arbitrary A-value. The quartic norm-sum model W_N has the same obstruction for infinitely many N = 2 * 13^m. This is failure of strong approximation off infinity only. It proves no failure of integral existence, the rational Hasse principle, rational weak approximation, or approximation away from a finite prime where denominators are permitted. | [arithmetic/SIMULTANEOUS_NORM_DIVISOR_OBSTRUCTIONS.md](arithmetic/SIMULTANEOUS_NORM_DIVISOR_OBSTRUCTIONS.md): SimNormBoundedValue, equations14-17; all-target V_N local points and explicit13-adic section; infinite W_N targets |
@@ -114356,6 +114416,7 @@ Tracked obligations from the catalogue:
 | ARITH-THREE10-EVEN-LOCAL-CRITERION | claim | proved / partial | The image of C10,3 modulo 10 is the full unit group. There are three unit-pair roots for an even target not divisible by five and four when five divides it, giving finite factors 15/8 and 5/2. All good forbidden primes have positive unit-pair factors, and CRT/Dirichlet words in the generator 3 realize the full finite images. Thus evenness is exactly all-finite-quotient admissibility and odd targets have zero count. The 4/3 factor at five is a counting correction, not a further obstruction or a global proof by itself. | [arithmetic/PRIME_THREE_MOD_TEN_SUMS.md](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md): Exact arithmetic factor and finite-quotient criterion; prime five and unit roots modulo ten |
 | ARITH-THREE10-MARGINAL-EULER | claim | proved / partial | For the literal quartic character chi modulo 10 with chi(3)=i, F_j(s)=product_(p=3 mod 10)(1-i^j p^(-s))^(-1) has zeta branch alpha_j=i^j/4. The leading density is c X/log^(3/4)X, while the nonreal secondary terms have absolute order X/log X and logarithmic oscillations. F_0 F_2=F_0(2s), F_1 F_3=F_2(2s), and all Gamma normalizations and optional absolute Euler calibration are explicit. These fixed marginal statements do not alone prove the binary count. | [arithmetic/PRIME_THREE_MOD_TEN_SUMS.md](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md): Marginal Euler identities, four parameters and exact constant calibration |
 | ARITH-POLYNOMIAL-EXCEPTIONAL-PASSPORT-COMPONENT-TABLES | claim | proved / partial | Imported complete absolute component tables for the three exceptional passports: degree7 sizes21,21 (A7) and7,7 (PSL3(2)); degree13 size35620 (A13) and four13 (PSL3(3)); degree15 all placements size377835 (A15),135 ((S3 wr S5) intersect A15), and15,15 (PSL4(2)). Tuple cyclic stabilizers are trivial. The degree13/15 computational classifications are imported, not independently replayed here. | [arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md](arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md): Theorem H10. Imported exceptional-passport component classification |
+| ARITH-K3-FIXED-LEVEL-LIFT | claim | proved / partial | Every K3 over K with a chosen primitive ample Picard class admits a full Clifford realization on U² ⊕ E₈³ of dimension 2^27 over an extension of degree ≤ 2·3^784. Only the chosen complex period lift is needed. | [arithmetic/K3_UNIFORM_POLARIZATIONS.md](arithmetic/K3_UNIFORM_POLARIZATIONS.md): Proposition (Field and Betti lattice). |
 | ARITH-HURWITZ-LOW-DEFECT-THEOREM-BOUNDARY | claim | proved / partial | For coalesced polynomial degreeN=2b-1, D^(b-1) has defect4b-4 and T D^(b-2) has defect4b-5; both exceedN+1=2b for b>=3. Thus the inspected Khovanskii-Zdravkovska sufficient theorem does not apply, even before the extra marker condition. This is a theorem-applicability boundary, not a proof of orbit distinction. | [arithmetic/ALTERNATING_HURWITZ_CYCLE_FOLDING.md](arithmetic/ALTERNATING_HURWITZ_CYCLE_FOLDING.md): Remaining connectivity problem: exact primary comparison |
 | ARITH-M12-AVERAGED-COUNT | claim | proved / partial | For I=[1/3,2/3], K=Q(zeta_12), h(n)=r_G(n)r_E(n)/24 and rho=Res_(s=1)zeta_K(s)/L(2,chi_12)>0, sum over X<N<=2X with N=2 mod12 of R_I(N) is 128rho^2 X^2+O(X^7/4). The exact Dirichlet-series identity is sum h(n)n^(-s)=zeta_K(s)/L(2s,chi_12), including ramified primes 2 and 3. Exact coefficient identities are h(n)=sum_(d^2\|n)mu(d)chi_12(d)a_K(n/d^2) and a_K(n)=sum_(d^2\|n)chi_12(d)h(n/d^2). Square inversion gives H(x)=rho x+O(x^3/4), H_6(x)=(2/3)rho x+O(x^3/4), and rho=log(2+sqrt(3))/(2sqrt(3)). This is an unconditional dyadic average of unfiltered coordinate tuples, not a pointwise lower bound or primitive C+C coverage. | [arithmetic/SIMULTANEOUS_GAUSSIAN_EISENSTEIN_SUMS.md](arithmetic/SIMULTANEOUS_GAUSSIAN_EISENSTEIN_SUMS.md): Averaged theorem A12 and proof: quartic ideal coefficients, square inversion, H_6 mean and balanced dyadic area X^2/2 |
 | ARITH-ASYM-SWITCHED-HENRIOT-UPPER | claim | proved / partial | A bad surviving value has the unique form b = c p q with c in C12, c <= N^(2epsilon), and primes 7 modulo 12 satisfying z <= p <= q, including p = q. For fixed c and p not dividing N, extract h = gcd(c,N) and retain the content factor U(h). A multiplicative rough indicator majorizes the remaining prime variable, while F_h(t) = U(ht)/U(h) has growth-class constants independent of h. The resulting two linear forms are primitive and satisfy the corrected New Theorem 5 uniformly. Its full Euler factor, including the unit prefactor, is bounded by the actual local integral; its Euler sum alone is not identified with that integral. This yields the bound (14) with the stated target and cofactor factors, uniformly in every target valuation and with constants independent of epsilon. | [arithmetic/ASYMMETRIC_CRITICAL_SWITCHING.md](arithmetic/ASYMMETRIC_CRITICAL_SWITCHING.md): Critical switching canonical proof; exact statement and stated dependencies |
@@ -116720,6 +116781,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; open): In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?
 - **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL** (verification; open): Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.
+- **VERIFY-ARITH-K3-UNIFORM-DEGREE** (verification; open): Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.
 
 Tracked obligations from the catalogue:
 
@@ -116903,6 +116965,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS — mathematical; open.** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
 - **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL — verification; open.** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
+- **VERIFY-ARITH-K3-UNIFORM-DEGREE — verification; open.** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](arithmetic/K3_UNIFORM_POLARIZATIONS.md)
 
 ## Combinatorics
 

@@ -3203,8 +3203,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Infinitely many common twists near each rational point on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Simultaneous density on the full nonzero diagonal at 61 and 8689 and the real place | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
 | Simultaneous approximation on open multiplication images in the zero diagonal | Internal result | proved | [Source](HECKE_KUMMER_DIAGONAL.md) |
+| An explicit geometric Picard discriminant bound for K3 surfaces | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
+| Primitive K3 quasi-polarizations and polarizations of degree bounded only by the field degree | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
+| Effective unpolarized K3 Shafarevich count over K (Goel 7.1) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
+| Norm-free count of geometric K3 classes across bounded extensions (Goel 8.3) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 
-**Computed obligations:** 255 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 256 unresolved; 97 resolved within their exact scope.
 
 
 Scope limits:
@@ -3423,6 +3427,7 @@ Scope limits:
 - A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
 - The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
 - For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.
+- For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 
 Tracked obligations (computed states):
 
@@ -3606,5 +3611,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](HECKE_INTEGRAL_SELMER_TOWER.md) — GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS
 - **mathematical / open:** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](HECKE_KUMMER_DIAGONAL.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
+- **verification / open:** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](K3_UNIFORM_POLARIZATIONS.md) — VERIFY-ARITH-K3-UNIFORM-DEGREE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
