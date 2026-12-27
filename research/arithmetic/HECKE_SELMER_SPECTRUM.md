@@ -661,8 +661,8 @@ The adjoints use [Morgan–Smith, Corollary 4.9](https://arxiv.org/pdf/2206.1340
 with Kummer conditions, preserved by restriction and the local norm.
 Finite descent first gives finiteness upstairs, without global finiteness
 of the odd components. In degree two this gives the [quadratic recursion](HECKE_PAIRED_PATHS.md#elementary-divisors-at-a-quadratic-step).
-In general \(D\) need not be a binary space. Even when it is zero
-the formula does not recover the factors killed by \(n\).
+The kernel need not be binary. Even for \(D=0\) the factors killed by
+\(n\) require more data. [Successive quadratic cuts](HECKE_INTEGRAL_SELMER_TOWER.md) prescribe them in a refined tower.
 
 **Theorem (Simultaneous prescription above the degree).**
 Let \(E\) over a number field \(K\) have full residual \(S_3\)

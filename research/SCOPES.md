@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 1 falsified; 250 open; 96 proved / discharged.
+**Computed obligation progress:** 2 conditional; 1 falsified; 251 open; 96 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68650,6 +68650,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.
 
 **Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
+
+**Authored scope assessment:** The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -111041,7 +111043,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The general argument uses independent binary spaces, disjointness from the residual field and signed restrictions. Volume V states the rational case. The factors killed by the degree are not recovered.
+**Verification limits:** The general argument uses independent binary spaces, disjointness from the residual field and signed restrictions. Volume V states the rational case. Recovering factors killed by the degree uses additional choices in ARITH-HECKE-SHA-INTEGRAL-TOWER.
+
+### ARITH-HECKE-SHA-INTEGRAL-TOWER
+
+[Every elementary divisor in a multiquadratic tower over a number field](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
+
+**Exact scope:** Over a number field, for a rank-zero elliptic curve with full residual S3 at two and finite two-primary Sha, prescribe arbitrary doubled finite abelian two-groups on every nonzero character. A choice of disjoint squarefree supports with local squares at a fixed finite set determines the entire abelian group on every finite affine character space. At the largest varying bit the two signed restrictions give the direct sum 2X, and a local count gives the binary dimension. All finite subfields are included.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written construction. Uses marked higher pairings, graph interpolation and fixed classes of lower intersections. The selected cuts give signed maps. Arbitrary higher-dimensional restriction diagrams are separate.
+
+### ARITH-HECKE-SHA-BIQUADRATIC-RANGE
+
+[The order-two and order-four factors with all biquadratic character groups prescribed](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
+
+**Exact scope:** With the integral tower hypotheses and half binary dimensions a at zero and b≤c≤d on the ordered nonzero characters, the initial plane admits 4u factors of order two and 2v of order four for all u≥0, v≥max(0,a+b−c−d,a−d−u), except (u,v)=(0,1) for all-zero data. The other orders are the character orders multiplied by four. Exact within the indicated prime types and cut, and for a≤d among disjoint squarefree starts with fixed local squares, independent binary spaces and rank zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Python 3.12.3 internal check of 1,999 finite binary graphs and a deleted-link control. No field computations or unrestricted inference from the check. The minimum outside the specified cuts when a>d is only partly covered.
+
+### ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS
+
+[All restriction maps through biquadratic degree in the integral tower](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
+
+**Exact scope:** For the constructed tower, the binary graph, local labels and marked character groups give simultaneous presentations of signed restrictions on all affine spaces of dimension at most two, including the three quadratic subgroups in a common upstairs group. Uses halves compared by their local Weil–Châtelet classes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The result concerns abelian groups with restriction maps. No full integral action or higher-dimensional simultaneous diagram is claimed.
 
 ### ARITH-HECKE-BRAUER-MULTIPLIERS
 
@@ -116559,6 +116603,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY** (verification; open): Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.
 - **GAP-ARITH-HECKE-KUMMER-ORDER-32** (mathematical; open): Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT** (verification; open): Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.
+- **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; open): In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?
 
 Tracked obligations from the catalogue:
 
@@ -116739,6 +116784,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY — verification; open.** [Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.](../unpublished/greenberg-complex-cubics/README.md)
 - **GAP-ARITH-HECKE-KUMMER-ORDER-32 — mathematical; open.** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT — verification; open.** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
+- **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS — mathematical; open.** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
 
 ## Combinatorics
 

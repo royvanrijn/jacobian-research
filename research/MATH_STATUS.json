@@ -159703,7 +159703,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Two-Selmer near-companionship)."
             },
             {
@@ -159732,7 +159732,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Exact simultaneous dimensions)."
             }
           ]
@@ -159759,7 +159759,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Proposition (A common twist at 431)."
             }
           ]
@@ -159783,7 +159783,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Exact two-primary groups with restricted ramification)."
             }
           ]
@@ -159807,7 +159807,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Simultaneous exact two-primary groups)."
             }
           ]
@@ -159831,7 +159831,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Corollary (Independent prescription on all finite products)."
             }
           ]
@@ -160005,7 +160005,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Proposition (Character relations at arbitrary degree)."
             },
             {
@@ -160030,17 +160030,91 @@
           "title": "Prescribing all character groups above the degree in a tower over a number field",
           "scope": "For any elliptic curve over a number field K with full S3 image at two, rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. The generators can be square at any fixed finite set. Every finite intermediate field F of degree n has rank zero and nX(E/F) is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.",
           "proof_type": "written",
-          "verification_note": "The general argument uses independent binary spaces, disjointness from the residual field and signed restrictions. Volume V states the rational case. The factors killed by the degree are not recovered.",
+          "verification_note": "The general argument uses independent binary spaces, disjointness from the residual field and signed restrictions. Volume V states the rational case. Recovering factors killed by the degree uses additional choices in ARITH-HECKE-SHA-INTEGRAL-TOWER.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Simultaneous prescription above the degree)."
             },
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
               "sha256": "ef8d4c2c12c2a3362adf5625cc805e35defc81c3ee70897a1dae8a2476a40a97",
               "locator": "th:prescribetower"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+          "title": "Every elementary divisor in a multiquadratic tower over a number field",
+          "state": "proved",
+          "scope": "Over a number field, for a rank-zero elliptic curve with full residual S3 at two and finite two-primary Sha, prescribe arbitrary doubled finite abelian two-groups on every nonzero character. A choice of disjoint squarefree supports with local squares at a fixed finite set determines the entire abelian group on every finite affine character space. At the largest varying bit the two signed restrictions give the direct sum 2X, and a local count gives the binary dimension. All finite subfields are included.",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Internal written construction. Uses marked higher pairings, graph interpolation and fixed classes of lower intersections. The selected cuts give signed maps. Arbitrary higher-dimensional restriction diagrams are separate.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+              "locator": "Theorem (Integral tower by successive quadratic cuts)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-BIQUADRATIC-RANGE",
+          "title": "The order-two and order-four factors with all biquadratic character groups prescribed",
+          "state": "proved",
+          "scope": "With the integral tower hypotheses and half binary dimensions a at zero and b≤c≤d on the ordered nonzero characters, the initial plane admits 4u factors of order two and 2v of order four for all u≥0, v≥max(0,a+b−c−d,a−d−u), except (u,v)=(0,1) for all-zero data. The other orders are the character orders multiplied by four. Exact within the indicated prime types and cut, and for a≤d among disjoint squarefree starts with fixed local squares, independent binary spaces and rank zero.",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_integral_selmer_tower.py",
+          "artifact_hash": "sha256:a194df9ca4937fd96da9651d3a82aa50ae62b37333d955922069cee2d970e50c",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_integral_selmer_tower.py"
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Written proof. Python 3.12.3 internal check of 1,999 finite binary graphs and a deleted-link control. No field computations or unrestricted inference from the check. The minimum outside the specified cuts when a>d is only partly covered.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+              "locator": "Theorem (Biquadratic prescription)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS",
+          "title": "All restriction maps through biquadratic degree in the integral tower",
+          "state": "proved",
+          "scope": "For the constructed tower, the binary graph, local labels and marked character groups give simultaneous presentations of signed restrictions on all affine spaces of dimension at most two, including the three quadratic subgroups in a common upstairs group. Uses halves compared by their local Weil–Châtelet classes.",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. The result concerns abelian groups with restriction maps. No full integral action or higher-dimensional simultaneous diagram is claimed.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+              "locator": "Proposition (Simultaneous restriction through degree four)."
             }
           ]
         },
@@ -160592,7 +160666,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Keeping the old Selmer classes)."
             },
             {
@@ -160621,7 +160695,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Corollary (Simultaneous rational Kummer images)."
             }
           ]
@@ -160645,12 +160719,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (Common ratios of a binary quartic)."
             },
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Checks and comparison"
             },
             {
@@ -160679,7 +160753,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Theorem (A first pairing test for rational lines)."
             },
             {
@@ -165475,6 +165549,12 @@
           "kind": "verification",
           "question": "Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.",
           "source": "arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
+          "kind": "mathematical",
+          "question": "In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?",
+          "source": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md"
         }
       ],
       "scope_notes": [
@@ -165689,7 +165769,8 @@
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
         "At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.",
-        "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces."
+        "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
+        "The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -166040,7 +166121,8 @@
         "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
         "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
         "GAP-ARITH-HECKE-KUMMER-ORDER-32",
-        "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT"
+        "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
+        "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -490046,7 +490128,7 @@
           },
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+            "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
             "locator": "Character relations at arbitrary degree, Corollary 4.9 on signed restriction and trace"
           }
         ],
@@ -490765,6 +490847,45 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-SHA-HALF-PAIRING",
+        "title": "Cassels–Tate pairing from a global lift and its local discrepancies",
+        "scope": "Morgan–Smith, Definition 3.2, proof of Proposition 3.5 and Example 1.4. For the consecutive Kummer sequence with kernel E[2] over a number field, a global cocycle lift makes the pairing with a binary Selmer class the sum of local cups of its differences from local Kummer lifts.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+            "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+            "locator": "Comparing two halves of one generator, equation (6)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
+        "title": "Simultaneous restriction diagrams above degree four",
+        "scope": "In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+            "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+            "locator": "Checks and scope"
+          }
+        ],
+        "next_action": "On an affine three-space compare the images of halves from intersecting planes in the common binary group, beyond the two parallel planes giving 2X."
       },
       {
         "id": "SRC-HECKE-SHA-PENTAGON-SEED",
@@ -492103,7 +492224,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+            "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
             "locator": "The two local choices, KMR"
           }
         ],
@@ -493217,7 +493338,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+            "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
             "locator": "Theorem (A first pairing test for rational lines)."
           }
         ],
@@ -493235,7 +493356,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+            "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
             "locator": "An exact point predicate under the parity hypothesis"
           }
         ],
@@ -780845,7 +780966,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Two-Selmer near-companionship)."
         }
       },
@@ -780866,7 +780987,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Exact simultaneous dimensions)."
         }
       },
@@ -780882,7 +781003,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Proposition (A common twist at 431)."
         }
       },
@@ -780902,7 +781023,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Exact two-primary groups with restricted ramification)."
         }
       },
@@ -780918,7 +781039,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Simultaneous exact two-primary groups)."
         }
       },
@@ -780934,7 +781055,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Corollary (Independent prescription on all finite products)."
         }
       },
@@ -781909,8 +782030,68 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Simultaneous prescription above the degree)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-INTEGRAL-TOWER",
+        "premises": [
+          "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+          "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "locator": "Theorem (Integral tower by successive quadratic cuts)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-BIQUADRATIC-RANGE",
+        "premises": [
+          "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-BIQUADRATIC-RANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "locator": "Theorem (Biquadratic prescription)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-BIQUADRATIC-RESTRICTIONS",
+        "premises": [
+          "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SHA-HALF-PAIRING",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "locator": "Proposition (Simultaneous restriction through degree four)."
         }
       },
       {
@@ -782316,7 +782497,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Keeping the old Selmer classes)."
         }
       },
@@ -782340,7 +782521,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Corollary (Simultaneous rational Kummer images)."
         }
       },
@@ -782358,7 +782539,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (Common ratios of a binary quartic)."
         }
       },
@@ -782381,7 +782562,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "locator": "Theorem (A first pairing test for rational lines)."
         }
       },
@@ -890290,6 +890471,15 @@
                 "ARITH-HECKE-FIXED-LAMBDA-PLANES",
                 "ARITH-HECKE-FIXED-LAMBDA-SHA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "locator": "Coordinates over the ground field, Lemma 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+                "ARITH-HECKE-SHA-INTEGRAL-TOWER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -916612,6 +916802,18 @@
                 "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
                 "ARITH-HECKE-GREENBERG-DYADIC-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "locator": "Why the cut works and the two necessary conditions, proof of Theorem 3.9 and Propositions 5.8–5.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+                "EXT-HECKE-SPLIT-KUMMER",
+                "EXT-HECKE-ISOTROPIC-SWITCH",
+                "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+                "ARITH-HECKE-SHA-BIQUADRATIC-RANGE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -917524,10 +917726,19 @@
                 "ARITH-HECKE-FIXED-LAMBDA-PLANES",
                 "ARITH-HECKE-FIXED-LAMBDA-SHA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "locator": "Comparing two halves of one generator, Definition 3.2 and Proposition 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-HALF-PAIRING",
+                "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side. Checked additivity in the Baer sum of extensions at Definition 4.3 and Proposition 4.4. Checked the split-sequence calculation for sums of local conditions in Sections 6.1–6.3, especially (6.5). Checked Definition 3.2 and Proposition 3.3 for (T2) with a global cocycle lift, so the auxiliary cochain can be chosen zero.",
+          "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side. Checked additivity in the Baer sum of extensions at Definition 4.3 and Proposition 4.4. Checked the split-sequence calculation for sums of local conditions in Sections 6.1–6.3, especially (6.5). Checked Definition 3.2 and Proposition 3.3 for (T2) with a global cocycle lift, so the auxiliary cochain can be chosen zero. For the integral tower checked Definition 3.2 and the proof of Proposition 3.5, especially the local cup formula on p. 14 when the global lift is a cocycle.",
           "local_sources": []
         },
         {
@@ -920863,6 +921074,16 @@
                 "EXT-HECKE-SHAPIRO-PAIRING",
                 "ARITH-HECKE-TRACE-SECOND"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "locator": "Why the cut works, signed adjunction by Corollary 4.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+                "ARITH-HECKE-SHA-BIQUADRATIC-RANGE"
+              ]
             }
           ]
         },
@@ -922722,7 +922943,7 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Lemma 4.17 and Remark 4.18 identify the local conditions in the restriction of scalars sequence.",
+          "verification_basis": "Lemma 4.17 and Remark 4.18 identify the local conditions in the restriction of scalars sequence. Lemma 4.6 and Corollary 4.8 give the quadratic zero-intersection comparison over Q.",
           "local_sources": [],
           "uses": [
             {
@@ -922767,6 +922988,14 @@
                 "EXT-HECKE-SHA-SPLIT-SUM",
                 "ARITH-HECKE-SHA-PATH-INVERSE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "locator": "Why the cut works, Lemma 4.6 and Corollary 4.8",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-INTEGRAL-TOWER"
+              ]
             }
           ]
         },
@@ -922802,6 +923031,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+              "locator": "Why the cut works, Proposition 2.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-INTEGRAL-TOWER"
               ]
             }
           ]
@@ -938219,7 +938456,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
               "locator": "Comparison with the distribution theorem"
             },
             {
@@ -1267040,7 +1267277,7 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "sha256": "6c8ecb36b1866bc749f1ef19e0667d340ce1e4806670f89a18b04c875da1625e",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SPECTRUM-NEAR",
@@ -1267207,6 +1267444,79 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
+          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+            "ARITH-HECKE-SHA-BIQUADRATIC-RANGE",
+            "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SHA-DEGREE-IMAGE",
+            "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+            "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-HECKE-SHA-HALF-PAIRING"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS"
+          ],
+          "explanation": "Successive quadratic cuts on affine character spaces, exact small factors on the first plane and restriction presentations through degree four.",
+          "statements": [
+            {
+              "locator": "Theorem (Integral tower by successive quadratic cuts).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Integral tower by successive quadratic cuts).",
+              "nodes": [
+                "ARITH-HECKE-SHA-INTEGRAL-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Biquadratic prescription).",
+              "kind": "theorem",
+              "line": 333,
+              "title": "Theorem (Biquadratic prescription).",
+              "nodes": [
+                "ARITH-HECKE-SHA-BIQUADRATIC-RANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Simultaneous restriction through degree four).",
+              "kind": "proposition",
+              "line": 511,
+              "title": "Proposition (Simultaneous restriction through degree four).",
+              "nodes": [
+                "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_integral_selmer_tower.py",
+          "sha256": "a194df9ca4937fd96da9651d3a82aa50ae62b37333d955922069cee2d970e50c",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-BIQUADRATIC-RANGE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Finite binary checks of the initial graph, including a deleted-link control. Supplementary to the written proof.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_snark_transfer.py",

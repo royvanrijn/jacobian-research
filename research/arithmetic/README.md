@@ -3031,6 +3031,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prime spin isolation with a summable divisor tail | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | What signed restriction determines above the field degree | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | Prescribing all character groups above the degree in a tower over a number field | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Every elementary divisor in a multiquadratic tower over a number field | Internal result | proved | [Source](HECKE_INTEGRAL_SELMER_TOWER.md) |
+| The order-two and order-four factors with all biquadratic character groups prescribed | Internal result | proved | [Source](HECKE_INTEGRAL_SELMER_TOWER.md) |
+| All restriction maps through biquadratic degree in the integral tower | Internal result | proved | [Source](HECKE_INTEGRAL_SELMER_TOWER.md) |
 | Every two-power Brauer multiplier in the same tower | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
 | A trace basis computes a difference of second pairings | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | Two biquadratic fields sharing the root of 145 with different primary exponents | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
@@ -3193,7 +3196,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two local tests for lifting a Tate marking from 32 to 64 | Internal result | proved | [Source](HECKE_UNIFORM_KUMMER_EXPONENT.md) |
 | A uniform Selmer height over number fields of bounded degree | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 
-**Computed obligations:** 252 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 253 unresolved; 97 resolved within their exact scope.
 
 
 Scope limits:
@@ -3410,6 +3413,7 @@ Scope limits:
 - For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
 - At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.
 - A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
+- The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
 
 Tracked obligations (computed states):
 
@@ -3590,5 +3594,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.](../../unpublished/greenberg-complex-cubics/README.md) — VERIFY-ARITH-GREENBERG-CUBIC-DENSITY
 - **mathematical / open:** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](HECKE_UNIFORM_KUMMER_EXPONENT.md) — GAP-ARITH-HECKE-KUMMER-ORDER-32
 - **verification / open:** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](HECKE_UNIFORM_KUMMER_EXPONENT.md) — VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT
+- **mathematical / open:** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](HECKE_INTEGRAL_SELMER_TOWER.md) — GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
