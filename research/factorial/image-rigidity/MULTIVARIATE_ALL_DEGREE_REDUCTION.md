@@ -318,6 +318,12 @@ within an order. The cross-order comparison is still needed for
 general profiles.
 
 Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\).
+The [log-concave division test](MULTIVARIATE_LOG_CONCAVE_DIVISION.md)
+excludes \(Y\le1\) if the shared rows all increase, or if the total
+shared decrease is at least the total shared increase. Thus in
+this subinterval retain only lists with both directions and
+strictly larger total increase. The test allows arbitrarily many
+rows and includes the critical value \(Y=1\).
 By the [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
 retain only \(N-1<10^{72}\) for **every** \(Y\).
 For \(Y<1\) exclude
