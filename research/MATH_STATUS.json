@@ -59234,7 +59234,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
           "checker": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-          "artifact_hash": "sha256:424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "artifact_hash": "sha256:1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_axial_seventeen.py"
           ],
@@ -59253,7 +59253,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
           "checker": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-          "artifact_hash": "sha256:424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "artifact_hash": "sha256:1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_axial_seventeen.py"
           ],
@@ -59272,7 +59272,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
           "checker": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-          "artifact_hash": "sha256:424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "artifact_hash": "sha256:1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_axial_seventeen.py"
           ],
@@ -487212,12 +487212,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-            "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+            "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
             "locator": "Proposition PlanarAxialSeventeenCollision."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
             "locator": "scalars, QUINTIC and EVEN"
           }
         ],
@@ -487237,12 +487237,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-            "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+            "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
             "locator": "Proposition PlanarAxialSeventeenPartitions."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
             "locator": "partitions and contact"
           }
         ],
@@ -487262,12 +487262,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-            "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+            "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
             "locator": "Theorem PlanarAxialSeventeenExclusion."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
             "locator": "eleven, eight and fourteen"
           }
         ],
@@ -487287,7 +487287,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-            "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+            "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
             "locator": "Corollary PlanarPartialTwentyFourCutoffEighteenFortyEight."
           }
         ],
@@ -487477,7 +487477,7 @@
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
             "locator": "partitions"
           }
         ],
@@ -487974,7 +487974,7 @@
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
             "locator": "partitions"
           },
           {
@@ -488034,7 +488034,7 @@
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
             "locator": "partitions, QUINTIC, EVEN, multiply and reduce_poly"
           },
           {
@@ -759439,7 +759439,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-          "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+          "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
           "locator": "Proposition PlanarAxialSeventeenCollision."
         },
         "dependency_coverage": "complete"
@@ -759455,7 +759455,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-          "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+          "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
           "locator": "Proposition PlanarAxialSeventeenPartitions."
         },
         "dependency_coverage": "complete"
@@ -759476,7 +759476,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-          "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+          "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
           "locator": "Theorem PlanarAxialSeventeenExclusion."
         },
         "dependency_coverage": "complete"
@@ -759494,7 +759494,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-          "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+          "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
           "locator": "Corollary PlanarPartialTwentyFourCutoffEighteenFortyEight."
         },
         "dependency_coverage": "complete"
@@ -1224880,7 +1224880,7 @@
         },
         {
           "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_SEVENTEEN.md",
-          "sha256": "618b436e053e344ebaaf22bfd685a68dd7bb78a00dde376934b2fc18a51b8f27",
+          "sha256": "3e62b2a75ed97fba0311b1e53b537dd887927232dbd3c4e16ca239dce26c8d52",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
@@ -1224942,7 +1224942,7 @@
         },
         {
           "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
-          "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+          "sha256": "1955eaefe735185fea21e40d75353133ddb0ae515f13da3d9d9ae77aabedd96f",
           "role": "evidence",
           "claims": [
             "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",

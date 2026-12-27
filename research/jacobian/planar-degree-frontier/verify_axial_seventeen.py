@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Check the five scalar classes at 17 and the contact and moment tables."""
 
-from itertools import product
+from argparse import ArgumentParser
+from itertools import combinations, product
 from math import lcm
 
 from flint import fmpq_poly, fq_default_ctx, fq_default_poly_ctx, nmod_poly
@@ -116,7 +117,7 @@ def half_sums(rows):
     return {tuple(sum(column) for column in zip(*choice)) for choice in product(*rows)}
 
 
-def eight():
+def eight(all_splits=False):
     for a, b in ((1, 0), (3, 3)):
         u = X**3+a*X+b
         h = (X**8-3*a*X**6-3*b*X**5+6*a*a*X**4-5*a*b*X**3
@@ -138,9 +139,15 @@ def eight():
             assert y**5 == value and value != 0
             rows.append([tuple(t*e*y**6*r**j for j in range(3))
                          for t in (1, 10) for e in phases])
-        left = half_sums(rows[:4])
-        right = {tuple(-x for x in v) for v in half_sums(rows[4:])}
-        assert len(left) == len(right) == 10000 and left.isdisjoint(right)
+        assert all(len(row) == 10 for row in rows)
+        # One split tests every assignment. Fix root zero on the left when
+        # replaying all unordered splits to avoid repeating complements.
+        splits = combinations(range(1, 8), 3) if all_splits else [(1, 2, 3)]
+        for rest in splits:
+            indices = (0, *rest)
+            left = half_sums([rows[i] for i in indices])
+            right = half_sums([rows[i] for i in range(8) if i not in indices])
+            assert left.isdisjoint(tuple(-x for x in v) for v in right)
 
 
 def fourteen():
@@ -206,9 +213,15 @@ EVEN = (
 
 
 if __name__ == "__main__":
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--all-splits", action="store_true",
+                        help="repeat the eight-root test for all 35 partitions per cubic")
+    args = parser.parse_args()
     scalars()
     contact()
     eleven()
-    eight()
+    eight(args.all_splits)
+    if args.all_splits:
+        print("All 35 partitions into halves verified for each cubic.")
     fourteen()
     print("Scalar field, contact bounds, six partitions and all three local tests verified.")

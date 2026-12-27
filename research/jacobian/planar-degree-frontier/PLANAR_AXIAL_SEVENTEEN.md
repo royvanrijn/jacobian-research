@@ -416,9 +416,11 @@ The checker splits \(P\) and takes the fifth roots of the
 eight \(Q(\beta)\) in \(\mathbb F_{17^4}\) and
 \(\mathbb F_{17^{12}}\), respectively. For each of two halves
 of four roots it forms the set of possible sums of the triples
-in (7). Each set has \(10^4\) elements and is disjoint from
-the negative of the other set. This checks all choices in (7)
-without selecting a phase or a scalar class for any root.
+in (7). Each half has \(10^4\) choices. Repetitions among
+the sums on one side do not affect the test. The two sets
+are disjoint after negating the sums on the second side.
+This checks all choices in (7) for any fixed partition
+into halves, independently of the order of the roots.
 
 ## The last row and the higher moments
 
@@ -598,6 +600,8 @@ The [next exclusion](PLANAR_AXIAL_TWENTY_TWO.md) treats \(r=22\).
 Unrestricted partial degree 24 remains open.
 
 Run `python3 verify_axial_seventeen.py` here with python-flint.
+Add `--all-splits` to repeat the eight-root test on all 35
+unordered partitions into halves for each of the two cubics.
 The internal replay used Python 3.12.3 and python-flint 0.9.0.
 The tables are checked by exact arithmetic. The descent of
 contact, the valuation arguments and the transfer are written
