@@ -63762,7 +63762,7 @@
       "id": "factorial",
       "title": "Factorial moments and rigidity",
       "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division leaves only mixed lists with strictly larger total increase than decrease. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -75800,6 +75800,24 @@
           "external_review": false
         },
         {
+          "id": "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS",
+          "title": "Unequal total degrees through directed curvature one by logarithmic moment paths",
+          "state": "proved",
+          "scope": "For a sole private row (1,0) up to reversal and equal rows, put Y=sum (b-a)^2/b on unequal shared rows. If Y<=1 and total degrees differ, the two ordinary factorial moments at any positive consecutive orders have no common projective zero in characteristic zero. In particular this covers all mixed lists with sum (b-a)>=2 at Y<=1. The upper comparison (1) for the logarithmic coefficients holds for arbitrary directed curvature. For mixed equal-degree lists at Y<=1, (9) and (11) are sufficient tests. Their uniform validity remains open.",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_LOG_MOMENT_PATHS.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_log_moment_paths.py",
+          "artifact_hash": "sha256:21b93f65d1f238d04432b14ebce35c90e88425cd35adb50d7f62b64ec5996cc6",
+          "evidence": [],
+          "proof_type": "written proof by path expansion of logarithmic coefficients, log concavity and conjugate division",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the grid formula, log concavity and conjugate division test of the preceding result. The supplementary checker is not needed for the general theorem.",
+          "verification_note": "Internal run with CPython 3.12.3 and python-flint 0.9.0. Checked 255 rational examples and 48 applications of (9)–(11), including the mixed equal-degree control at orders 14 and 15.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
           "id": "FACTORIAL-LINKED-BETA-ALL-ORDERS",
           "title": "All-order linked beta coprimality and the two-unit bound for SFC(2)",
           "state": "proved",
@@ -85127,7 +85145,7 @@
           "node": "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF"
         },
         {
-          "question": "The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/10<S_sh below 7, 27/4, 13/2, 11/2 for N<=90, 91<=N<=240, 241<=N<=1000000, N>=1000001 respectively, and for P=1 with 1/2<S_sh below 4, 7/2, 13/4, 3, 29/10, 57/20, 15/8 for N<=80, 81<=N<=150, 151<=N<=1000, 1001<=N<=1500, 1501<=N<=3000, 3001<=N<=1000000000, N>=1000000001 respectively. For P=1 oriented with private row (1,0), put Y=sum (b_i-a_i)^2/b_i over shared rows. At Y>1 put tau=min(1,Y-1) and also exclude (N-1) tau^4>=10^13(1+log(5/(2 tau))) and the range S_sh<=15/8, (N-1) h^4>=10^9(1+log(1/(4h))) with h from (4) of the directed curvature theorem. For P=1 with 9/20<=S_sh<=15/8, put n=N-1 and w_n=10^8 sqrt((log n)/n). Retain only physical common roots with absolute principal angle below w_n, both normalized log radii in (ell_0-64w_n,ell_0+w_n) as in (1) and (3) of the moving cutoff theorem, and absolute total-degree difference below 65Nw_n. For P=1 with Y<1 also exclude (N-1)(1-Y)^4>=5*10^25 log(N-1). For P=1 retain only N-1<10^72 for all Y. For fully shared profiles use the following additional exclusion. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i. Exclude X0<=1/9. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. For P=1 after dropping equal rows also exclude all-increasing shared rows with sum a_i<=3D, all-decreasing shared rows with sum b_i<=2D+3, and the pair (1,d+1),(e+1,1) with 1<=d<=e, where D=sum |b_i-a_i| on shared rows. For P=1 at N=25 also exclude the shared list (1,2),(1,2),(H,H-2) with H>=3. Also exclude all-increasing shared rows with d_i=b_i-a_i for which the sum of d_i over a_i<=d_i exceeds the sum of min(d_i,max(a_i-2d_i,0)), or which pass the alternative Newton division test (2). For P=1 also exclude all-increasing lists with d_i=b_i-a_i, R=sum of d_i over a_i<=d_i at least two and sum min(d_i,max(a_i-3d_i,0))<=2(R-1), or passing the weighted test (2) for split shifts. For P=1 with one increasing row (1,1+d), d>=1, and a nonempty decreasing list put e_i=a_i-b_i, X=sum e_i^2/a_i, h=max e_i/a_i on the decreasing rows. Exclude sum b_i<=2 sum e_i+3 there with X+2h>=1 for d=1 or X+h>=d for d>=2. For P=1 also exclude (L,L+1) for every L>=1 with any decreasing shared list of total gap two and no other unequal shared rows. With P=1 oriented as (1,0), at Y=sum_shared (b-a)^2/b<=1 retain only mixed lists whose total shared increase strictly exceeds their total shared decrease. Sums are over unequal shared rows. For fully shared profiles also exclude a single shared gap one or two, or two cooriented shared unit gaps with sum of smaller heights at most 40, in each case allowing added shared rows of combined curvature below tau_* of the two-Gamma twist theorem. Exclude every profile with sum of absolute differences at most two, including both orientations of two unit gaps at arbitrary heights. Up to column reversal and equal rows, exclude (J+1,J) for every integer J>=1 together with either (h,h+2) for 1<=h<=5 or (H,H+1),(K,K+1) for (H,K) in {(0,1),(1,1),(1,2),(2,2),(2,3)}. Exclude every profile with a private variable and sum of absolute shared gaps at most two, allowing equal rows and column reversal. Thus any remaining profile at total absolute gap three is fully shared. The integer profiles remain unbounded. Retain the links between consecutive arrays.",
+          "question": "The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/10<S_sh below 7, 27/4, 13/2, 11/2 for N<=90, 91<=N<=240, 241<=N<=1000000, N>=1000001 respectively, and for P=1 with 1/2<S_sh below 4, 7/2, 13/4, 3, 29/10, 57/20, 15/8 for N<=80, 81<=N<=150, 151<=N<=1000, 1001<=N<=1500, 1501<=N<=3000, 3001<=N<=1000000000, N>=1000000001 respectively. For P=1 oriented with private row (1,0), put Y=sum (b_i-a_i)^2/b_i over shared rows. At Y>1 put tau=min(1,Y-1) and also exclude (N-1) tau^4>=10^13(1+log(5/(2 tau))) and the range S_sh<=15/8, (N-1) h^4>=10^9(1+log(1/(4h))) with h from (4) of the directed curvature theorem. For P=1 with 9/20<=S_sh<=15/8, put n=N-1 and w_n=10^8 sqrt((log n)/n). Retain only physical common roots with absolute principal angle below w_n, both normalized log radii in (ell_0-64w_n,ell_0+w_n) as in (1) and (3) of the moving cutoff theorem, and absolute total-degree difference below 65Nw_n. For P=1 with Y<1 also exclude (N-1)(1-Y)^4>=5*10^25 log(N-1). For P=1 retain only N-1<10^72 for all Y. For fully shared profiles use the following additional exclusion. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i. Exclude X0<=1/9. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. For P=1 after dropping equal rows also exclude all-increasing shared rows with sum a_i<=3D, all-decreasing shared rows with sum b_i<=2D+3, and the pair (1,d+1),(e+1,1) with 1<=d<=e, where D=sum |b_i-a_i| on shared rows. For P=1 at N=25 also exclude the shared list (1,2),(1,2),(H,H-2) with H>=3. Also exclude all-increasing shared rows with d_i=b_i-a_i for which the sum of d_i over a_i<=d_i exceeds the sum of min(d_i,max(a_i-2d_i,0)), or which pass the alternative Newton division test (2). For P=1 also exclude all-increasing lists with d_i=b_i-a_i, R=sum of d_i over a_i<=d_i at least two and sum min(d_i,max(a_i-3d_i,0))<=2(R-1), or passing the weighted test (2) for split shifts. For P=1 with one increasing row (1,1+d), d>=1, and a nonempty decreasing list put e_i=a_i-b_i, X=sum e_i^2/a_i, h=max e_i/a_i on the decreasing rows. Exclude sum b_i<=2 sum e_i+3 there with X+2h>=1 for d=1 or X+h>=d for d>=2. For P=1 also exclude (L,L+1) for every L>=1 with any decreasing shared list of total gap two and no other unequal shared rows. With P=1 oriented as (1,0), at Y=sum_shared (b-a)^2/b<=1 retain only mixed lists with equal total degrees, i.e. sum_shared (b-a)=1. Sums are over unequal shared rows. For fully shared profiles also exclude a single shared gap one or two, or two cooriented shared unit gaps with sum of smaller heights at most 40, in each case allowing added shared rows of combined curvature below tau_* of the two-Gamma twist theorem. Exclude every profile with sum of absolute differences at most two, including both orientations of two unit gaps at arbitrary heights. Up to column reversal and equal rows, exclude (J+1,J) for every integer J>=1 together with either (h,h+2) for 1<=h<=5 or (H,H+1),(K,K+1) for (H,K) in {(0,1),(1,1),(1,2),(2,2),(2,3)}. Exclude every profile with a private variable and sum of absolute shared gaps at most two, allowing equal rows and column reversal. Thus any remaining profile at total absolute gap three is fully shared. The integer profiles remain unbounded. Retain the links between consecutive arrays.",
           "source": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
           "kind": "mathematical",
           "node": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-ABSOLUTE-PRIVATE"
@@ -329854,7 +329872,7 @@
           },
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "Fixed terminal scopes and the absolute eventual cutoff"
           },
           {
@@ -342866,7 +342884,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "Corollary following the positive-curvature theorem"
           }
         ]
@@ -368067,7 +368085,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ],
@@ -368098,7 +368116,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ]
@@ -368301,7 +368319,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining fully shared and one-private-unit ranges after the absolute numerical one-private order bound",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/10<S_sh below 7, 27/4, 13/2, 11/2 for N<=90, 91<=N<=240, 241<=N<=1000000, N>=1000001 respectively, and for P=1 with 1/2<S_sh below 4, 7/2, 13/4, 3, 29/10, 57/20, 15/8 for N<=80, 81<=N<=150, 151<=N<=1000, 1001<=N<=1500, 1501<=N<=3000, 3001<=N<=1000000000, N>=1000000001 respectively. For P=1 oriented with private row (1,0), put Y=sum (b_i-a_i)^2/b_i over shared rows. At Y>1 put tau=min(1,Y-1) and also exclude (N-1) tau^4>=10^13(1+log(5/(2 tau))) and the range S_sh<=15/8, (N-1) h^4>=10^9(1+log(1/(4h))) with h from (4) of the directed curvature theorem. For P=1 with 9/20<=S_sh<=15/8, put n=N-1 and w_n=10^8 sqrt((log n)/n). Retain only physical common roots with absolute principal angle below w_n, both normalized log radii in (ell_0-64w_n,ell_0+w_n) as in (1) and (3) of the moving cutoff theorem, and absolute total-degree difference below 65Nw_n. For P=1 with Y<1 also exclude (N-1)(1-Y)^4>=5*10^25 log(N-1). For P=1 retain only N-1<10^72 for all Y. For fully shared profiles use the following additional exclusion. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i. Exclude X0<=1/9. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. For P=1 after dropping equal rows also exclude all-increasing shared rows with sum a_i<=3D, all-decreasing shared rows with sum b_i<=2D+3, and the pair (1,d+1),(e+1,1) with 1<=d<=e, where D=sum |b_i-a_i| on shared rows. For P=1 at N=25 also exclude the shared list (1,2),(1,2),(H,H-2) with H>=3. Also exclude all-increasing shared rows with d_i=b_i-a_i for which the sum of d_i over a_i<=d_i exceeds the sum of min(d_i,max(a_i-2d_i,0)), or which pass the alternative Newton division test (2). For P=1 also exclude all-increasing lists with d_i=b_i-a_i, R=sum of d_i over a_i<=d_i at least two and sum min(d_i,max(a_i-3d_i,0))<=2(R-1), or passing the weighted test (2) for split shifts. For P=1 with one increasing row (1,1+d), d>=1, and a nonempty decreasing list put e_i=a_i-b_i, X=sum e_i^2/a_i, h=max e_i/a_i on the decreasing rows. Exclude sum b_i<=2 sum e_i+3 there with X+2h>=1 for d=1 or X+h>=d for d>=2. For P=1 also exclude (L,L+1) for every L>=1 with any decreasing shared list of total gap two and no other unequal shared rows. With P=1 oriented as (1,0), at Y=sum_shared (b-a)^2/b<=1 retain only mixed lists whose total shared increase strictly exceeds their total shared decrease. Sums are over unequal shared rows. For fully shared profiles also exclude a single shared gap one or two, or two cooriented shared unit gaps with sum of smaller heights at most 40, in each case allowing added shared rows of combined curvature below tau_* of the two-Gamma twist theorem. Exclude every profile with sum of absolute differences at most two, including both orientations of two unit gaps at arbitrary heights. Up to column reversal and equal rows, exclude (J+1,J) for every integer J>=1 together with either (h,h+2) for 1<=h<=5 or (H,H+1),(K,K+1) for (H,K) in {(0,1),(1,1),(1,2),(2,2),(2,3)}. Exclude every profile with a private variable and sum of absolute shared gaps at most two, allowing equal rows and column reversal. Thus any remaining profile at total absolute gap three is fully shared. The integer profiles are unbounded. Work over any characteristic-zero field.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/10<S_sh below 7, 27/4, 13/2, 11/2 for N<=90, 91<=N<=240, 241<=N<=1000000, N>=1000001 respectively, and for P=1 with 1/2<S_sh below 4, 7/2, 13/4, 3, 29/10, 57/20, 15/8 for N<=80, 81<=N<=150, 151<=N<=1000, 1001<=N<=1500, 1501<=N<=3000, 3001<=N<=1000000000, N>=1000000001 respectively. For P=1 oriented with private row (1,0), put Y=sum (b_i-a_i)^2/b_i over shared rows. At Y>1 put tau=min(1,Y-1) and also exclude (N-1) tau^4>=10^13(1+log(5/(2 tau))) and the range S_sh<=15/8, (N-1) h^4>=10^9(1+log(1/(4h))) with h from (4) of the directed curvature theorem. For P=1 with 9/20<=S_sh<=15/8, put n=N-1 and w_n=10^8 sqrt((log n)/n). Retain only physical common roots with absolute principal angle below w_n, both normalized log radii in (ell_0-64w_n,ell_0+w_n) as in (1) and (3) of the moving cutoff theorem, and absolute total-degree difference below 65Nw_n. For P=1 with Y<1 also exclude (N-1)(1-Y)^4>=5*10^25 log(N-1). For P=1 retain only N-1<10^72 for all Y. For fully shared profiles use the following additional exclusion. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i. Exclude X0<=1/9. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. For P=1 after dropping equal rows also exclude all-increasing shared rows with sum a_i<=3D, all-decreasing shared rows with sum b_i<=2D+3, and the pair (1,d+1),(e+1,1) with 1<=d<=e, where D=sum |b_i-a_i| on shared rows. For P=1 at N=25 also exclude the shared list (1,2),(1,2),(H,H-2) with H>=3. Also exclude all-increasing shared rows with d_i=b_i-a_i for which the sum of d_i over a_i<=d_i exceeds the sum of min(d_i,max(a_i-2d_i,0)), or which pass the alternative Newton division test (2). For P=1 also exclude all-increasing lists with d_i=b_i-a_i, R=sum of d_i over a_i<=d_i at least two and sum min(d_i,max(a_i-3d_i,0))<=2(R-1), or passing the weighted test (2) for split shifts. For P=1 with one increasing row (1,1+d), d>=1, and a nonempty decreasing list put e_i=a_i-b_i, X=sum e_i^2/a_i, h=max e_i/a_i on the decreasing rows. Exclude sum b_i<=2 sum e_i+3 there with X+2h>=1 for d=1 or X+h>=d for d>=2. For P=1 also exclude (L,L+1) for every L>=1 with any decreasing shared list of total gap two and no other unequal shared rows. With P=1 oriented as (1,0), at Y=sum_shared (b-a)^2/b<=1 retain only mixed lists with equal total degrees, i.e. sum_shared (b-a)=1. Sums are over unequal shared rows. For fully shared profiles also exclude a single shared gap one or two, or two cooriented shared unit gaps with sum of smaller heights at most 40, in each case allowing added shared rows of combined curvature below tau_* of the two-Gamma twist theorem. Exclude every profile with sum of absolute differences at most two, including both orientations of two unit gaps at arbitrary heights. Up to column reversal and equal rows, exclude (J+1,J) for every integer J>=1 together with either (h,h+2) for 1<=h<=5 or (H,H+1),(K,K+1) for (H,K) in {(0,1),(1,1),(1,2),(2,2),(2,3)}. Exclude every profile with a private variable and sum of absolute shared gaps at most two, allowing equal rows and column reversal. Thus any remaining profile at total absolute gap three is fully shared. The integer profiles are unbounded. Work over any characteristic-zero field.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -368310,7 +368328,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368330,7 +368348,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368350,7 +368368,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368370,7 +368388,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368390,7 +368408,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368410,7 +368428,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368430,7 +368448,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368450,7 +368468,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368470,7 +368488,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the fully shared branch"
           }
         ],
@@ -368490,7 +368508,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the fully shared branch"
           }
         ],
@@ -368521,7 +368539,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368541,7 +368559,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368561,7 +368579,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368581,7 +368599,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368640,7 +368658,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368688,7 +368706,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368719,7 +368737,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368750,7 +368768,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
@@ -368781,7 +368799,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the fully shared and private-degree-one branches"
           }
         ],
@@ -368823,7 +368841,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the fully shared and private-degree-one branches"
           }
         ],
@@ -368854,7 +368872,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-two and private-degree-one branches"
           }
         ],
@@ -368885,7 +368903,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-two branch"
           }
         ],
@@ -368916,7 +368934,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-three branch"
           }
         ],
@@ -368964,7 +368982,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+            "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
             "locator": "The residual implication and the private-degree-four branch and the smaller caps"
           }
         ],
@@ -617839,7 +617857,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "Theorem and proof by varying-profile subsequences"
         },
         "dependency_coverage": "partial"
@@ -617855,7 +617873,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -617945,7 +617963,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -619076,7 +619094,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -620315,7 +620333,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The fixed-terminal obligation"
         },
         "dependency_coverage": "partial"
@@ -620823,7 +620841,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -639812,7 +639830,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -639849,7 +639867,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -639885,7 +639903,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -639920,7 +639938,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640022,7 +640040,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640058,7 +640076,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640092,7 +640110,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the fully shared and private-degree-one branches"
         },
         "dependency_coverage": "partial"
@@ -640158,7 +640176,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640187,6 +640205,7 @@
         "id": "RULE-ORDINARY-TWO-MONOMIAL-ABSOLUTE-PRIVATE",
         "premises": [
           "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ABSOLUTE",
+          "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS",
           "FACTORIAL-MULTIVARIATE-LOG-CONCAVE-DIVISION",
           "FACTORIAL-MULTIVARIATE-MIXED-UNIT-HEIGHTS",
           "FACTORIAL-MULTIVARIATE-RECIPROCAL-DIFFERENCES",
@@ -640211,7 +640230,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640245,7 +640264,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640278,7 +640297,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640309,7 +640328,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640341,7 +640360,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640370,7 +640389,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640400,7 +640419,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640429,7 +640448,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the fully shared branch"
         },
         "dependency_coverage": "partial"
@@ -640462,7 +640481,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the fully shared branch"
         },
         "dependency_coverage": "partial"
@@ -640496,7 +640515,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the fully shared and private-degree-one branches"
         },
         "dependency_coverage": "partial"
@@ -640531,7 +640550,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -640578,7 +640597,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-two and private-degree-one branches"
         },
         "dependency_coverage": "partial"
@@ -640609,7 +640628,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-two branch"
         },
         "dependency_coverage": "partial"
@@ -640641,7 +640660,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-three branch"
         },
         "dependency_coverage": "partial"
@@ -640709,7 +640728,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication and the private-degree-four branch and the smaller caps"
         },
         "dependency_coverage": "partial"
@@ -666099,7 +666118,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The residual implication: partition by terminal order and private support type"
         },
         "dependency_coverage": "partial"
@@ -666361,7 +666380,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "locator": "The private-degree-five branch: decomposition of the earlier residual with 1<=P<=5"
         },
         "dependency_coverage": "partial"
@@ -778608,6 +778627,20 @@
           "locator": "PPF6 (7)–(9) and halved allowance"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-LOG-CONCAVE-DIVISION"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_LOG_MOMENT_PATHS.md",
+          "sha256": "61724f9024098b2ecc06dfe2bfe9a9f531dd2ab65cd0adbce2c034ee1d1a61ee",
+          "locator": "Opening theorem, logarithmic bounds (1)–(5), coprimality argument, single-root bound (6)–(8) and sufficient tests (9)–(11)."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -817032,6 +817065,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-LOG-CONCAVE-DIVISION"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_LOG_MOMENT_PATHS.md",
+              "locator": "Opening comparison with Theorem 3.2 and Proposition 3.5",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS"
               ]
             }
           ],
@@ -975204,7 +975245,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "29781684a2b729ee72d010714db87522f07bf4461091e5d994c6be34d9d3f7c9",
+          "sha256": "8828afc6b5e925ce4a7e464820397ce24fc23ff9dd563754097caa22e465c109",
           "claims": [
             "FACTORIAL-MULTIVARIATE-UNIFORM-POSITIVE-CURVATURE-FULLY-SHARED",
             "FACTORIAL-MULTIVARIATE-UNIFORM-EVENTUAL-FULLY-SHARED",
@@ -975925,7 +975966,8 @@
             "FACTORIAL-MULTIVARIATE-RECIPROCAL-DIFFERENCES",
             "FACTORIAL-MULTIVARIATE-UNEQUAL-DECREASES",
             "FACTORIAL-MULTIVARIATE-MIXED-UNIT-HEIGHTS",
-            "FACTORIAL-MULTIVARIATE-LOG-CONCAVE-DIVISION"
+            "FACTORIAL-MULTIVARIATE-LOG-CONCAVE-DIVISION",
+            "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS"
           ],
           "role": "proof",
           "gaps": [
@@ -980490,6 +980532,27 @@
             }
           ],
           "explanation": "For a sole private row (1,0), up to simultaneous reversal and insertion of equal rows, put Y=sum (b-a)^2/b over unequal shared rows (a,b). If Y<=1 and either there is no shared decrease or the total shared decrease is at least the total shared increase, consecutive positive ordinary factorial moments have no common projective zero over any characteristic-zero field. This allows unbounded numbers of rows. The two sufficient quotient sign tests can both fail with net shared increase and both directions."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_LOG_MOMENT_PATHS.md",
+          "sha256": "61724f9024098b2ecc06dfe2bfe9a9f531dd2ab65cd0adbce2c034ee1d1a61ee",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-LOG-CONCAVE-DIVISION"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Suppose the two exponent columns have just one private",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS"
+              ]
+            }
+          ],
+          "explanation": "For a sole private row (1,0) up to reversal and equal rows, put Y=sum (b-a)^2/b on unequal shared rows. If Y<=1 and total degrees differ, the two ordinary factorial moments at any positive consecutive orders have no common projective zero in characteristic zero. In particular this covers all mixed lists with sum (b-a)>=2 at Y<=1. The upper comparison (1) for the logarithmic coefficients holds for arbitrary directed curvature. For mixed equal-degree lists at Y<=1, (9) and (11) are sufficient tests. Their uniform validity remains open."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_LONG_NEWTON_CYCLE_ANGULAR_GATE.md",
@@ -995327,6 +995390,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Supplementary rational gcds, log concavity, coefficient quotient and matrix identities, and the negative coefficients for the mixed control."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_log_moment_paths.py",
+          "sha256": "21b93f65d1f238d04432b14ebce35c90e88425cd35adb50d7f62b64ec5996cc6",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-LOG-MOMENT-PATHS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Supplementary rational factorial sums, path identities, logarithmic bounds, quotient signs and coprimality checks, with equal-degree examples of the sufficient tests."
         },
         {
           "path": "factorial/image-rigidity/verify_multivariate_mixed_gamma_dual.py",
