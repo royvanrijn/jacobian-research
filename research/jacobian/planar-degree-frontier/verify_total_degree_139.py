@@ -61,6 +61,23 @@ def splits(x, d, ell, previous):
     return out
 
 
+def triple_split():
+    """The two determinants and the normalized critical coefficient."""
+    S, T, A = sp.symbols("S T A")
+    X, Y = 1 / (S * T**2), S**2 * T**5
+    assert X**2 * Y == T
+    assert sp.cancel(X.diff(S) * Y.diff(T) - X.diff(T) * Y.diff(S)) == -T**2
+    f = T**3 * (T - A)
+    D = (3 * (T - A) ** 2 / 7 + 3 * A * (T - A) / 4) / T
+    assert sp.cancel(D.diff(T) + f.diff(T) * D / (3 * f)) == 1
+    assert sp.expand(T * D).subs(T, 0) == -9 * A**2 / 28
+    M = 6
+    e = 3 * M
+    assert 2 * (e + 1) - 3 * M - 1 == e + 1
+    assert F(-(e + 1) * M, e) == F(-19, 3)
+    print("Triple split: forced order -19/3 at the second face.")
+
+
 def opposite():
     assert splits(11, 4, 1, -1) == {
         (2, 3, (1,)),
@@ -361,6 +378,7 @@ if __name__ == "__main__":
         raise SystemExit("Run without -O.")
     census()
     opposite()
+    triple_split()
     laurent()
     fractional()
     replay_140()

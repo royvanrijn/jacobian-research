@@ -468,6 +468,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | A quartic change and a Laurent square exclude the row at (13,39) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md) |
 | Trace obstructions at degrees 160 and 162 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md) |
 | Planar inversion through total degree 164 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_164.md) |
+| Transport of a pole from a triple root excludes a later split | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

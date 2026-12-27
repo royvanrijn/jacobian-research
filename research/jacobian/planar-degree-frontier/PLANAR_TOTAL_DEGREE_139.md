@@ -19,6 +19,92 @@ All weights select the maximum. We use
 for comparison of the shapes. Coverage comes from the direct
 recursion, independently of completeness of those tables.
 
+## A triple root followed by a split
+
+**Lemma PlanarTripleSplitTransport.**
+Let \(P,Q\in k[X^{\pm1},Y]\) over an algebraically closed
+field of characteristic zero have nonzero constant Jacobian.
+For any integer \(M\ge1\) the following two tops of \(P\)
+cannot occur together, up to nonzero scalars. In the first
+use weight \((1,-2)\), in the second \((1,-5/2)\).
+\[
+ \begin{aligned}
+   &X^{3M} f(T)^M,\qquad T=X^2Y,\qquad f(T)=T^3(T-A),\\
+   &X^{3M/2}\big(\eta(\eta^2-B)\big)^M,\qquad
+       \eta=X^{5/2}Y,\qquad AB\ne0 .
+ \end{aligned}
+\]
+The obstruction concerns the same centered variable \(Y\)
+on both faces. Compare the transport of fractional powers
+in [Jaswal, Lemma 5.1](../monodromy-theory/sources/jaswal-hexagon-2612.01596v1.pdf).
+That lemma treats descending directions. We give the
+argument for these weights directly.
+
+**Proof.**
+Normalize the first top to have scalar one and put \(e=3M\).
+In the coordinates
+\[
+           S=X^{-1}T^{-2},\qquad X=S^{-1}T^{-2},\qquad Y=S^2T^5
+\]
+the two tops say exactly that \(P=S^{-e}T^{-e}U(S,T)\)
+with \(U\) polynomial,
+\[
+               U(0,T)=(T-A)^M,\qquad U(S,0)=c(1-BS)^M
+\]
+for \(c\ne0\). Indeed the exponents in \(S,T\) before
+factoring are the negatives of the first weight and twice
+the second weight, respectively. The common vertex makes
+\(U\) a unit at the origin. Choose
+\[
+              Z=P^{1/M}=S^{-3}T^{-3}U^{1/M}
+\]
+in \(k[[S,T]][S^{-1},T^{-1}]\) by the binomial series.
+Its expansions along each axis have rational coefficients
+in the other variable. In fact the two displayed restrictions
+of \(U\) have rational \(M\)-th roots and the remaining
+coefficients follow recursively. At fixed \(T\) the root can
+be chosen to start with \(X^3 f(T)\).
+
+Subtract finitely many constant multiples of integral powers
+of \(Z\) from \(Q\), allowing negative powers, to get \(W\)
+of highest \(X\)-exponent \(-e-1\) at fixed \(T\). To see this,
+\(J_{X,T}(P,Q)=\kappa X^{-2}\) with \(\kappa\ne0\), unchanged
+by the subtractions. If the current highest term is
+\(X^j R(T)\) for \(j>-e-1\), vanishing of the highest bracket
+gives \(eR'=jM(f'/f)R\). Rationality at the simple root
+\(A\) forces \(3\mid j\), and the term is the top of a
+constant times \(Z^{j/3}\). Exponents are integral, and
+going below \(-e-1\) would miss the bracket.
+
+Now write the term at \(-e-1\) as \(X^{-e-1}f^{-M}D(T)\).
+Its bracket gives
+\[
+             D'+\tfrac13(f'/f)D=\kappa/e .
+\]
+The unique rational solution is
+\[
+       D=\frac{\kappa}{eT}
+          \left(\frac37(T-A)^2+\frac{3A}{4}(T-A)\right).
+\]
+This follows by substitution since the homogeneous solution
+is proportional to \(f^{-1/3}\). The pole at zero is simple
+because \(3/7-3/4\ne0\). Thus every \(S\)-exponent in \(W\)
+is at least \(e+1\), and the coefficient at \(S^{e+1}\) has
+exact \(T\)-order \(2(e+1)-3M-1=e+1\).
+
+Let \(b\) be the lowest \(T\)-exponent in \(W\), with nonzero
+rational coefficient \(W_0(S)\). We have \(b\le e+1\) and
+\(\operatorname{ord}_{S=0}W_0\ge e+1\). Put
+\(P_0=cS^{-e}(1-BS)^M\). Since \(J_{S,T}(P,W)=-\kappa T^2\)
+and \(b-e-1\le0\), the coefficient at \(T^{b-e-1}\) gives
+\[
+                bP_0'W_0+eP_0W_0'=0 .
+\]
+At zero this forces \(\operatorname{ord}_0 W_0=b\), hence
+\(b=e+1\). At \(1/B\) it forces order
+\(-bM/e=-(3M+1)/3\), impossible for a rational function.
+This proves the lemma.
+
 ## The degree-135 chart
 
 **Lemma PlanarDegree135Charts.**
@@ -131,8 +217,19 @@ and exponent \(d(3-s')\) at a later slope \(s'\).
 
 The same pole and orbit tests leave just one possible
 further split, from \(d=3\) at \(s'=5/2\), with simple
-zero and two opposite simple roots. Take the zero root,
-giving \(d=1\). For \(d=2\) in the half-integral lattice
+zero and two opposite simple roots. This would give anchor
+\((4,1)\) after division by three at the zero root, whose
+weight at slope three is still positive. We must exclude
+this split. In the coordinates centered at the triple root
+of the slope-two base, the two tops of \(P\) would be
+exactly those of PlanarTripleSplitTransport with \(M=6\).
+Indeed the first base is \(T^3(T-A)\) up to scale and the
+second has degree three with roots \(0,\pm\sqrt B\),
+by the same power corollary. No pure translation can
+intervene in the integral lattice between \(2\) and \(5/2\).
+The lemma gives the contradiction.
+
+For \(d=2\) in the half-integral lattice
 the only candidate is \(11/4\), giving pole order \(7/2\)
 at a simple root. There are no later pure translations,
 since \(\ell s'\) would have to be integral. This verifies
@@ -486,8 +583,8 @@ question and unrestricted planar inversion remain open here.
 
 Run `python3 verify_total_degree_139.py` in this directory.
 The checker reuses the [all-root recursion](verify_total_degree_134.py).
-It verifies the split lists, quartic restrictions, Laurent
-identities, the five layers, the unit ideal and the further
+It verifies the split lists, the triple-root differential equation,
+the quartic restrictions, Laurent identities, the five layers, the unit ideal and the further
 census. The degree-132 leading classification is covered by
 the earlier pinned replay. For degree 140 the checker
 extracts the [pinned archive](sources/niedbala-giraudin-2611.00717v1.zip)

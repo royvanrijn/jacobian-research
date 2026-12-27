@@ -40581,6 +40581,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-TRIPLE-SPLIT-TRANSPORT
+
+[Transport of a pole from a triple root excludes a later split](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md)
+
+**Exact scope:** For any positive M the specified tops of P with bases T cubed times (T-A) at slope two and eta times (eta squared minus B) at slope five halves cannot coexist for a Laurent Keller pair. The coefficient from the first face would force rational order -(3M+1)/3 on the second.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The two-variable order argument is a written proof. The internal checker verifies the determinant, rational solution, residue and the order for M=6.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

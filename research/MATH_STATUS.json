@@ -59957,7 +59957,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
           "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_total_degree_139.py"
           ],
@@ -59976,7 +59976,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
           "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_total_degree_139.py"
           ],
@@ -59995,7 +59995,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
           "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_total_degree_139.py"
           ],
@@ -60014,7 +60014,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
           "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_total_degree_139.py"
           ],
@@ -60033,7 +60033,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
           "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_total_degree_139.py"
           ],
@@ -60094,7 +60094,7 @@
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
           "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "artifact_hash": "sha256:7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "evidence": [
             "jacobian/planar-degree-frontier/verify_total_degree_139.py"
           ],
@@ -60590,6 +60590,25 @@
               "value": 165
             }
           ]
+        },
+        {
+          "id": "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
+          "title": "Transport of a pole from a triple root excludes a later split",
+          "scope": "For any positive M the specified tops of P with bases T cubed times (T-A) at slope two and eta times (eta squared minus B) at slope five halves cannot coexist for a Laurent Keller pair. The coefficient from the first face would force rational order -(3M+1)/3 on the second.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "checker": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+          "artifact_hash": "sha256:722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_total_degree_139.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The two-variable order argument is a written proof. The internal checker verifies the determinant, rational solution, residue and the order for M=6."
         }
       ],
       "open_questions": [
@@ -492001,12 +492020,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Lemma PlanarDegree135Charts."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "opposite"
           }
         ],
@@ -492025,12 +492044,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Lemma PlanarDegree135Quartic."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "quartic"
           }
         ],
@@ -492049,12 +492068,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Proposition PlanarDegree135PolynomialExclusion."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "laurent"
           }
         ],
@@ -492073,12 +492092,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Proposition PlanarDegree135FractionalExclusion."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "fractional"
           }
         ],
@@ -492097,12 +492116,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Proposition PlanarDegree143FirstFaces."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "census"
           },
           {
@@ -492126,7 +492145,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Theorem PlanarTotalDegree139."
           }
         ],
@@ -492145,7 +492164,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Lemma PlanarDegree140Systems."
           }
         ],
@@ -492164,12 +492183,12 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Proposition PlanarF11Degree140Exclusion."
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "replay_140"
           },
           {
@@ -492198,7 +492217,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-            "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
             "locator": "Corollary PlanarDegree143Residual."
           }
         ],
@@ -492339,7 +492358,7 @@
           },
           {
             "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-            "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
             "locator": "splits"
           }
         ],
@@ -493639,6 +493658,30 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
+        "title": "Evidence for transport of a pole from a triple root excludes a later split",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For any positive M the specified tops of P with bases T cubed times (T-A) at slope two and eta times (eta squared minus B) at slope five halves cannot coexist for a Laurent Keller pair. The coefficient from the first face would force rational order -(3M+1)/3 on the second.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+            "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
+            "locator": "Lemma PlanarTripleSplitTransport."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
+            "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
+            "locator": "triple_split"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -767263,13 +767306,14 @@
           "JAC-PLANE-DEGREE-135-RESIDUAL",
           "JAC-PLANE-COPRIME-SCALAR-EDGE",
           "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
-          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT"
         ],
         "conclusion": "JAC-PLANE-DEGREE-135-CHARTS",
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Lemma PlanarDegree135Charts."
         },
         "dependency_coverage": "complete"
@@ -767284,7 +767328,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Lemma PlanarDegree135Quartic."
         },
         "dependency_coverage": "complete"
@@ -767301,7 +767345,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Proposition PlanarDegree135PolynomialExclusion."
         },
         "dependency_coverage": "complete"
@@ -767318,7 +767362,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Proposition PlanarDegree135FractionalExclusion."
         },
         "dependency_coverage": "complete"
@@ -767334,7 +767378,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Proposition PlanarDegree143FirstFaces."
         },
         "dependency_coverage": "complete"
@@ -767352,7 +767396,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Theorem PlanarTotalDegree139."
         },
         "dependency_coverage": "complete"
@@ -767369,7 +767413,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Lemma PlanarDegree140Systems."
         },
         "dependency_coverage": "complete"
@@ -767384,7 +767428,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Proposition PlanarF11Degree140Exclusion."
         },
         "dependency_coverage": "complete"
@@ -767402,7 +767446,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "locator": "Corollary PlanarDegree143Residual."
         },
         "dependency_coverage": "complete"
@@ -768364,6 +768408,20 @@
           "locator": "Reduction (1), interpolation (2), first integral (3), sign tests (4) through (6) and time-cell enclosures (7)."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TRIPLE-SPLIT-TRANSPORT"
+        ],
+        "conclusion": "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
+          "locator": "Lemma PlanarTripleSplitTransport."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -875120,6 +875178,14 @@
                 "JAC-PLANE-SQUARE-NINE-SHEETS",
                 "JAC-PLANE-SQUARE-POLE-VALUES",
                 "JAC-PLANE-SQUARE-CUBIC-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
+              "locator": "A triple root followed by a split, comparison to Lemma 5.1 on descending directions",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT"
               ]
             }
           ],
@@ -1235825,9 +1235891,10 @@
         },
         {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md",
-          "sha256": "8df3e6e8042cfed5bc14532589b783fba1561245db57e8c36d287a98a699d549",
+          "sha256": "7896060e5c7be8f0a503129bc1c5f190b833c9e212094b271e24cc83a63ab184",
           "role": "proof",
           "claims": [
+            "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
             "JAC-PLANE-DEGREE-135-CHARTS",
             "JAC-PLANE-DEGREE-135-QUARTIC",
             "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
@@ -1235839,6 +1235906,8 @@
             "JAC-PLANE-DEGREE-143-RESIDUAL"
           ],
           "dependencies": [
+            "EVIDENCE-JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
+            "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
             "EVIDENCE-JAC-PLANE-DEGREE-135-CHARTS",
             "JAC-PLANE-DEGREE-135-RESIDUAL",
             "JAC-PLANE-COPRIME-SCALAR-EDGE",
@@ -1235867,6 +1235936,12 @@
             "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
           ],
           "statements": [
+            {
+              "locator": "Lemma PlanarTripleSplitTransport.",
+              "nodes": [
+                "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT"
+              ]
+            },
             {
               "locator": "Lemma PlanarDegree135Charts.",
               "nodes": [
@@ -1235927,9 +1236002,10 @@
         },
         {
           "path": "jacobian/planar-degree-frontier/verify_total_degree_139.py",
-          "sha256": "7d8802afbfefca53b99c767fe5f5c173f1443d235e9ddea393e9f1bc32cb318e",
+          "sha256": "722db373baa88591cff6569257a102330bf2354ccb987954c0ec66f6e2d40066",
           "role": "evidence",
           "claims": [
+            "JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
             "JAC-PLANE-DEGREE-135-CHARTS",
             "JAC-PLANE-DEGREE-135-QUARTIC",
             "JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
@@ -1235938,6 +1236014,7 @@
             "JAC-PLANE-F11-DEGREE-140-EXCLUSION"
           ],
           "dependencies": [
+            "EVIDENCE-JAC-PLANE-TRIPLE-SPLIT-TRANSPORT",
             "EVIDENCE-JAC-PLANE-DEGREE-135-CHARTS",
             "EVIDENCE-JAC-PLANE-DEGREE-135-QUARTIC",
             "EVIDENCE-JAC-PLANE-DEGREE-135-POLYNOMIAL-EXCLUSION",
@@ -1235947,7 +1236024,7 @@
           ],
           "statements": [],
           "gaps": [],
-          "explanation": "Opposite splits, quartic constraints, four Laurent coefficients, five bracket layers with both signs, 388 additional census states and the 17 rational checks for (56,140)."
+          "explanation": "Triple-root differential equation and forced order. Opposite splits, quartic constraints, four Laurent coefficients, five bracket layers with both signs, 388 additional census states and the 17 rational checks for (56,140)."
         },
         {
           "path": "jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md",
