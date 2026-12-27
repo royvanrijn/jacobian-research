@@ -403,6 +403,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Five coefficients at infinity force valuation 4913/5220 for the seventeen-root group | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md) |
 | A denominator divisible by 29 separates the moments and excludes twenty-two axial roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md) |
 | Common partial degree 24 with leading-coefficient degree below 2184 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TWENTY_TWO.md) |
+| Twenty-six axial roots force a split into twenty-four and two at seventeen | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md) |
+| The two exterior roots fix twelve moment valuations on the larger group | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

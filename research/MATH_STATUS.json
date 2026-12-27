@@ -59355,6 +59355,44 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+          "title": "Twenty-six axial roots force a split into twenty-four and two at seventeen",
+          "scope": "For the noninvertible characteristic-zero planar (16,24) profile with 26 roots of A, at every colliding place above 17 the two residue classes have counts (24,60) and (2,5) after normalizing a maximally distant pair of roots of AU. With T=v(t) and delta the minimum difference valuation in the larger class, T=85 delta. The smaller class has all distances of valuation T/6. The next split in the larger class must include an unbalanced group, by a Laurent coefficient obstruction for each of the three balanced alternatives. Realization remains open.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_twenty_six.py",
+          "artifact_hash": "sha256:ba785d123f1064a8049614e2539feadf37ed59a55f02dd501be59d10f90f681d",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_twenty_six.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+          "title": "The two exterior roots fix twelve moment valuations on the larger group",
+          "scope": "Under the twenty-six-root split hypotheses write x_i=pi y_i with v(pi)=delta for the larger group, with one of its roots at zero and a small-group root at one. Use the derivative of its monic A-factor in y multiplied by the two actual exterior factors to form D_i. The unit scalar entries and consistent fifth-root choices force v(sum y_i^j D_i^(-6/5) V_i)=(53/5-j) delta for 0<=j<=11. These necessary conditions leave the split open.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_twenty_six.py",
+          "artifact_hash": "sha256:ba785d123f1064a8049614e2539feadf37ed59a55f02dd501be59d10f90f681d",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_twenty_six.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0."
         }
       ],
       "open_questions": [
@@ -487880,6 +487918,66 @@
             "expression": "1.25*10^(-19)"
           }
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+        "title": "Evidence for twenty-six axial roots force a split into twenty-four and two at seventeen",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the noninvertible characteristic-zero planar (16,24) profile with 26 roots of A, at every colliding place above 17 the two residue classes have counts (24,60) and (2,5) after normalizing a maximally distant pair of roots of AU. With T=v(t) and delta the minimum difference valuation in the larger class, T=85 delta. The smaller class has all distances of valuation T/6. The next split in the larger class must include an unbalanced group, by a Laurent coefficient obstruction for each of the three balanced alternatives. Realization remains open.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+            "sha256": "9b513a3bb281fd885c2bd3113cfde4123b12cac8fb3f48e52f57b92ef9e10399",
+            "locator": "Theorem PlanarAxialTwentySixSplit."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_twenty_six.py",
+            "sha256": "ba785d123f1064a8049614e2539feadf37ed59a55f02dd501be59d10f90f681d",
+            "locator": "unbalanced, fourteen, seventeen and balanced"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_seventeen.py",
+            "sha256": "424d13df31b2f4592ab2b72ff998db9ffe5db654cf77b82f380e999914353e6a",
+            "locator": "partitions"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_twenty_two.py",
+            "sha256": "0b261328c3fd6c9452588c73de45eb6c3aa2eb0523785a3fee6e84088c9a1651",
+            "locator": "series"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+        "title": "Evidence for the two exterior roots fix twelve moment valuations on the larger group",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Under the twenty-six-root split hypotheses write x_i=pi y_i with v(pi)=delta for the larger group, with one of its roots at zero and a small-group root at one. Use the derivative of its monic A-factor in y multiplied by the two actual exterior factors to form D_i. The unit scalar entries and consistent fifth-root choices force v(sum y_i^j D_i^(-6/5) V_i)=(53/5-j) delta for 0<=j<=11. These necessary conditions leave the split open.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+            "sha256": "9b513a3bb281fd885c2bd3113cfde4123b12cac8fb3f48e52f57b92ef9e10399",
+            "locator": "Corollary PlanarAxialTwentySixMoments."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_twenty_six.py",
+            "sha256": "ba785d123f1064a8049614e2539feadf37ed59a55f02dd501be59d10f90f681d",
+            "locator": "balanced"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
       }
     ],
     "implications": [
@@ -759733,6 +759831,45 @@
           "locator": "SAH4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+          "sha256": "9b513a3bb281fd885c2bd3113cfde4123b12cac8fb3f48e52f57b92ef9e10399",
+          "locator": "Theorem PlanarAxialTwentySixSplit."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+          "sha256": "9b513a3bb281fd885c2bd3113cfde4123b12cac8fb3f48e52f57b92ef9e10399",
+          "locator": "Corollary PlanarAxialTwentySixMoments."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1225067,6 +1225204,62 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for lag bounds, sector anchors, circular selection, refitting and nearest-neighbor charges in SAH1–SAH4."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md",
+          "sha256": "9b513a3bb281fd885c2bd3113cfde4123b12cac8fb3f48e52f57b92ef9e10399",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-COLLISION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-VALUATION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarAxialTwentySixSplit.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarAxialTwentySixMoments.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Residue and Frobenius tests on the eight unbalanced partitions, bounds for pole orders in every balanced partition, the forced split and exact moment valuations."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_axial_twenty_six.py",
+          "sha256": "ba785d123f1064a8049614e2539feadf37ed59a55f02dd501be59d10f90f681d",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SEVENTEEN-PARTITIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-TWO-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "All top partitions via the preceding enumeration, series and column rank calculations, recursive pole bounds, three Laurent coefficients and the numerical tests on balanced groups."
         }
       ]
     },

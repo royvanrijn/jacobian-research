@@ -39638,6 +39638,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction using the root-count exclusions, reduced partial-degree profile and numerical Weyl transfer.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-SPLIT
+
+[Twenty-six axial roots force a split into twenty-four and two at seventeen](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md)
+
+**Exact scope:** For the noninvertible characteristic-zero planar (16,24) profile with 26 roots of A, at every colliding place above 17 the two residue classes have counts (24,60) and (2,5) after normalizing a maximally distant pair of roots of AU. With T=v(t) and delta the minimum difference valuation in the larger class, T=85 delta. The smaller class has all distances of valuation T/6. The next split in the larger class must include an unbalanced group, by a Laurent coefficient obstruction for each of the three balanced alternatives. Realization remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWENTY-SIX-MOMENTS
+
+[The two exterior roots fix twelve moment valuations on the larger group](jacobian/planar-degree-frontier/PLANAR_AXIAL_TWENTY_SIX.md)
+
+**Exact scope:** Under the twenty-six-root split hypotheses write x_i=pi y_i with v(pi)=delta for the larger group, with one of its roots at zero and a small-group root at one. Use the derivative of its monic A-factor in y multiplied by the two actual exterior factors to form D_i. The unit scalar entries and consistent fifth-root choices force v(sum y_i^j D_i^(-6/5) V_i)=(53/5-j) delta for 0<=j<=11. These necessary conditions leave the split open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact arithmetic checks using Python 3.12.3 and python-flint 0.9.0.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
