@@ -34087,7 +34087,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 143 independently of the earlier conditional degree-124 census. Through 144 the remaining normalized rows have degrees (96,144) and corner (12,36) with two possible cube faces.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 149 independently of the earlier conditional degree-124 census. Through 150 the remaining normalized row has degrees (100,150) with one square face at (10,40).
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40316,6 +40316,118 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-CUBE-SUCCESSORS
+
+[The second faces after the two degree-144 cube faces](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** At the specified degree-144 cube faces, passing to the heavy root gives a ninefold secondary polynomial. The full multiplicity gcd leaves the eightfold-plus-simple case or the fivefold zero with a simple orbit of length four, with the specified scalar weights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
+
+### JAC-PLANE-CUBE-POLYNOMIAL-CHART
+
+[Transporting the second-face subtraction forces a polynomial chart](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** In the degree-144 systems the subtracted polynomial has ordinary chart degree exactly 20 or 40. Its commutation forces an additional power divisible by three on the opposite side. Together with the eighth power this gives a polynomial chart in both cases.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
+
+### JAC-PLANE-CUBE-FIRST-EXCLUSION
+
+[Degree-144 case I excluded by a Laurent square](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** In case I of the chart lemma the centered Laurent identities give an impossible square of the form 1+z+nu z^4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-CUBE-SECOND-EXCLUSION
+
+[Degree-144 case II excluded by a second polynomial chart](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** In case II original-source regularity yields polynomials of partial degrees two and three with a prescribed nonconstant bracket. Linear elimination and the unit ideal of fifteen equations in seven variables rule them out.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-150-FIRST-FACES
+
+[Two further rows through 149 and the initial anchors at 150](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** Of 208 initial states in maximum degree 145 to 149 only two rows at (6,15) remain after the recursion. Of 138 further initial states at 150 the two possible vertices are (10,40) and (15,35).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-147-F7-F8
+
+[Direct F7 and F8 admission and exact exclusions](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** The degree-147 rows of ratios 2:7 and 3:7 at (6,15) enter the systems of Section 5 of Niedbala Giraudin 2611.00896v1. Both exact ideal certificates rule them out. This application derives the common subring, support and bracket without assuming the successor condition in Standing Data 1.1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
+
+### JAC-PLANE-TOTAL-DEGREE-149
+
+[Planar inversion through total degree 149](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** Over any characteristic-zero field every plane Keller pair whose two total degrees are at most 149 generates the polynomial ring. Coverage uses the direct recursion, both degree-144 cube exclusions and the exact F7 and F8 systems.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-150-SQUARE-RESIDUAL
+
+[The single remaining square face through degree 150](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_149.md)
+
+**Exact scope:** Any plane counterexample through total degree 150 admits a normalization of degrees (100,150), common partial degrees (20,30), primitive base y^(-10)t^2(t-C)^6(t-D)^2 with t=xy^5 and distinct nonzero C,D. The subsequent split and scalar slopes in the recursion are 3/10 and 3/4. No sufficiency assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9 and Singular 4.3.2.
 
 ### Supporting statements and targets
 
