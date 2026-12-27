@@ -112173,7 +112173,7 @@ Tracked obligations from the catalogue:
 
 [Countably many exact central valuations on a universal graph at 431](arithmetic/HECKE_RADO_COLOURS.md)
 
-**Exact scope:** For either fixed multiplier 1 or −3, one increasing sequence of pairwise coprime squarefree labels b_i=p_i m_i with p_i running over the primes 13 modulo 3448 gives every countable array of nonnegative weights k_ij as half the normalized pair valuations on a subsequence. Each pair has rank zero and two-primary Sha (Z/2^k_ij)^2. The extension density for weights k_i is 2^(−sum(k_i+1)) along the sequence, even in compatible progressions of p_j. For both multipliers every subproduct has two-primary Selmer corank equal to the parity of the support size, with central nonvanishing exactly at even size.
+**Exact scope:** For either fixed multiplier δ = 1 or −3, one increasing sequence of pairwise coprime squarefree b_i = p_i m_i with p_i running over all primes 13 modulo 3448 realizes every countable array of nonnegative weights k_ij = v_2(B(δ b_i b_j))/2 on a subsequence. Each pair has nonzero central value, rank zero and two-primary Sha (Z/2^k_ij)^2. The extension density for weights k_i is 2^(−sum(k_i+1)), even in compatible progressions of p_j. Prescribing also every Jacobi sign (b_j/b_i) gives density 2^(−sum(k_i+2)) along the full sequence. Joining pairs of sign +1 realizes every countable weighted simple graph as an induced subgraph, including edges of weight zero. For both multipliers every subproduct has two-primary Selmer corank equal to the parity of the support size, with central nonvanishing exactly at even size.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -112181,7 +112181,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The relative density comes from a constructed sequence using distinct extra transposition primes to assign the targets. Only the finite distribution uses conductor order on all auxiliary products. The exact weights are prescribed for one multiplier at a time.
+**Verification limits:** The exact weights are prescribed for one multiplier at a time. The Jacobi sign reduces to (p_j/b_i) because m_j is locally square at all factors of earlier b_i. The joint density uses every residue class above 13 modulo 3448 before imposing the signs. The extension laws concern the constructed sequence. Only the finite distribution uses conductor order on all auxiliary products.
 
 ### ARITH-HECKE-RADO-COEFFICIENTS
 

@@ -1,18 +1,21 @@
 # A universal graph of exact central valuations
 
-On the [prime graph at 431](HECKE_RADO_VALUES.md) one bit tells
-whether a normalized central value is a unit. Allow each prime to
-carry additional prime factors. Then one fixed sequence realizes
-**every countable assignment of nonnegative integer weights to
-unordered pairs**, with no vanishing pair values. The prime graph
-still specifies exactly the pairs of weight zero.
+One increasing sequence of pairwise coprime squarefree integers
+realizes **every countable assignment of nonnegative integer weights
+to unordered pairs**. The weight is half the two-adic valuation of
+a nonzero central value. It also determines the entire two-primary
+Tate–Shafarevich group. A Jacobi symbol on the same two integers
+can specify adjacency independently, so an edge of weight zero and
+a missing edge are distinguishable.
 
 Write \(E_0=[1,-1,1,-9,-8]\), \(E_D=E_0^{(D)}\), and use
 \[
- V(D)=v_2\left(\frac{L(E_D,1)}{\Omega_D\prod_\ell c_\ell(E_D)}\right),
- \qquad V(D)=+\infty\quad\text{if }L(E_D,1)=0 .
+ B(D)=\frac{L(E_D,1)}{\Omega_D\prod_\ell c_\ell(E_D)},\qquad
+ V(D)=v_2(B(D)),\qquad v_2(0)=+\infty .
 \]
-All discriminants below are odd and prime to 431. Torsion is trivial.
+Here \(\Omega_D\) integrates the absolute minimal differential over
+the whole real curve. All discriminants below are odd and prime to
+431. Rational torsion is trivial.
 By the [ordinary comparison (6)](HECKE_431_ORDINARY.md), \(V\)
 is the length of the full two-primary Selmer group, possibly infinite.
 
@@ -36,7 +39,8 @@ For all \(i<j\) there is a finite integer \(k_{ij}\ge0\) with
  \end{aligned}                                                     \tag{1}
 \]
 The group for \(k_{ij}=0\) is trivial. In both constructions
-\(k_{ij}=0\) exactly on the edges of the original graph on \(p_i,p_j\).
+\(k_{ij}=0\) exactly on the edges of the
+[original prime graph](HECKE_RADO_VALUES.md) on \(p_i,p_j\).
 
 For every finite set \(I\) of old indices and prescribed \(k_i\ge0\),
 the relative density of later \(j\) satisfying \(k_{ij}=k_i\)
@@ -50,6 +54,16 @@ Since both labels increase, one may cut off either \(p_j\) or \(b_j\),
 using the matching denominator. This is no assertion of positive
 density of the \(b_j\) among integers.
 
+Define \(J_{ij}=\left(\frac{b_j}{b_i}\right)\) for \(i\ne j\).
+Quadratic reciprocity makes this Jacobi symbol symmetric since
+all \(b_i\equiv1\bmod4\).
+With no further progression restriction, the relative density of
+later \(j\) satisfying **both** \(J_{ij}=\sigma_i\) and \(k_{ij}=k_i\)
+for every \(i\in I\), for arbitrary signs \(\sigma_i\), is
+\[
+                    2^{-\sum_{i\in I}(k_i+2)} .                    \tag{2a}
+\]
+
 Moreover, for **every** finite set \(S\), simultaneously for
 \(\epsilon=1,-3\), put \(D=\epsilon\prod_{i\in S} b_i\). Then
 \[
@@ -61,15 +75,44 @@ For the even sets the rank is zero. No analytic rank one assertion
 is needed for odd sets. The sequence can depend on \(\delta\).
 The exact weights in (1) are prescribed for the chosen sign only.
 
-Every finite or countable complete graph coloured by nonnegative
-integers embeds with all colours preserved, in increasing order.
-Indeed (2) supplies infinitely many witnesses to each finite extension
-request. The usual [back-and-forth argument](https://arxiv.org/pdf/1301.7544)
-works with exact colours in place of binary edges, giving uniqueness
-among countable graphs with this extension property. For example any
-sequence of ordinary graphs on the same countable vertices in which
-each pair occurs only finitely often can be encoded at once, by
-using the integer whose set bits list the graphs containing the pair.
+### Induced weighted graphs
+
+Take \(\delta=1\). On the complete graph the colours are exactly
+\[
+          w_{ij}=\tfrac12 v_2(B(b_i b_j))=k_{ij}.
+\]
+Equation (2) gives [Truss's extension property for countably many
+colours](https://doi.org/10.1017/S0305004100063428). Every countable
+array of pair weights occurs on a subsequence. For instance, one
+can encode a sequence of graphs on the same vertices if each pair
+is an edge only finitely often. Give each pair the integer whose
+set bits list the graphs containing it.
+
+For ordinary weighted graphs, join \(i,j\) when \(J_{ij}=1\) and
+give that edge weight \(w_{ij}\). Every finite or countable simple
+graph with nonnegative integer edge weights occurs as an induced
+subgraph in increasing order.
+
+Indeed, enumerate the target vertices. For the next vertex prescribe
+the sign \(+1\) and the given weight to each earlier neighbour, and
+the sign \(-1\) and any weight, say zero, to each earlier non-neighbour.
+By (2a) infinitely many later indices meet the entire request. For
+example, an edge of weight zero to one old vertex and a missing edge
+of pair weight zero to another have joint density \(1/16\). The two
+twists both have trivial two-primary group. This is the extension
+argument of [Cameron, Proposition 6](https://arxiv.org/pdf/1301.7544)
+with an additional prescription on every pair. Alternately extending
+from each side gives uniqueness up to colour-preserving isomorphism
+among countable complete graphs with the extension property, for
+either choice of colours \(w_{ij}\) or \((J_{ij},w_{ij})\).
+
+Even if only central valuations are available, one can reserve index
+\(1\) and use the graph on indices \(i,j>1\). For \(i<j\), read
+adjacency from bit \(i-2\) of \(w_{1j}\), starting at bit zero, and
+keep the edge weight \(w_{ij}\). If the earlier neighbours have
+image indices \(N\), prescribe \(w_{1j}=\sum_{i\in N}2^{i-2}\)
+along with all requested pair weights. Equation (2) applies since
+the reserved index is distinct from every image index.
 
 ## A finite distribution before choosing the sequence
 
@@ -223,6 +266,30 @@ have nontrivial Tamagawa indices in a pair, each two. This proves
 [(8)](HECKE_431_ORDINARY.md#the-analytic-degree) is fixed at six
 for every pair. Each \(p_i\equiv5\bmod8\) generates the cyclotomic
 group modulo sign, and the three-cycle factors contribute zero.
+
+### Why the Jacobi signs are free
+
+Fix \(I\) and take \(j>\max I\), with the empty request understood
+as automatic. For every \(i\in I\) the list at stage \(j\) included
+the twist by \(p_j b_i\). Each prime dividing \(b_i\) is bad for
+this twist, since its minimal discriminant has valuation six there
+by the [local calculation](HECKE_431_ORDINARY.md#notation-and-local-data).
+Admissibility therefore makes \(m_j\) a local square at **every**
+prime of \(b_i\), including those of \(m_i\). Hence
+\[
+             J_{ij}=\left(\frac{p_j}{b_i}\right).
+\]
+This adapts [Cameron's prime construction, §1.2](https://arxiv.org/pdf/1301.7544)
+to the full squarefree labels. The Jacobi character modulo \(b_i\)
+takes each sign on half the units. Indeed \(b_i>1\) is odd and squarefree,
+so one can reverse the sign at a single prime factor. The moduli
+\(b_i\) are pairwise coprime and coprime to \(3448\). By the Chinese
+remainder theorem the specified signs select a fraction \(2^{-|I|}\)
+of the reduced classes modulo \(3448\prod_{i\in I}b_i\) above
+\(13\bmod3448\). These classes have equal prime density by
+[Chebotarev in the cyclotomic field](sources/lenstra-chebotarev-density-notes.pdf#page=4).
+Since \(p_j\) runs through the whole progression, (2) applies inside
+each such class. Multiplying the two fractions proves (2a).
 
 ## One Fourier expansion
 
