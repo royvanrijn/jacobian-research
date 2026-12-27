@@ -57465,6 +57465,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-NONCOLLINEAR-FOUR-GRID
+
+[Sharp translated windows for every noncollinear homogeneous quadruple](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md)
+
+**Exact scope:** For every four distinct equal-degree offsets spanning at least an affine plane, and every positive start, the length-four moment system has a regular height specialization. All sublists are included with their own lengths. The result holds for large translations on generic positive integral rays with a start-dependent exception and simultaneously through o(N^(1/5)) on a proportion tending to one of independent N-element grids.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-MARKED-ROW-REMOVAL
+
+[Joint minima on marked rows and the two-column stopping rule](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md)
+
+**Exact scope:** For any number of columns and arbitrary degrees, successive removal by disjoint groups of rows attaining a joint minimum gives a regular specialization if the divisibility compatibility and either the single-survivor condition or the two-survivor conditions in Theorem 2 hold. With two survivors compatibility is automatic from n>=max(1,s-4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-SHIFTED-FINAL-PAIR
+
+[Angular exclusion for a pair of shifted rising factorial products](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md)
+
+**Exact scope:** For n and n+1, the binomial forms (3) have no nonzero common vector if the two rising factorial products at each order m each contain one factor of shift 1-m/(n+2) and a separate factor of shift at most one. All shifts are positive and strides positive integers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-ZERO-TRACE-FOUR-HEIGHTS
+
+[Sharp specializations for planar circuits with identically zero trace](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md)
+
+**Exact scope:** Every homogeneous planar circuit on four offsets with all diagonal sums of the relation Hessian zero has regular height specializations at every positive start. Includes the two-level rectangle and both four-level cases.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)
