@@ -34139,7 +34139,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and normalized vertex (12,33) in the elevenfold row I. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 185 independently of the earlier conditional degree-124 census. The final degree-180 row is excluded by 248 leading classes and four lower coefficient rows. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -41270,6 +41270,76 @@ Tracked obligations from the catalogue:
 [One remaining plane shape through degree 185](jacobian/planar-degree-frontier/PLANAR_PAIRED_FIFTH.md)
 
 **Exact scope:** A noninvertible characteristic-zero plane Keller pair of maximum total degree at most 185 would yield a minimal representative of degrees (135,180) at normalized vertex (12,33), with the specific elevenfold root of row I. Inversion through 179 is unchanged.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-ELEVENFOLD-ADMISSION
+
+[A reciprocal polynomial chart or two fractional charts for the (12,33) face](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md)
+
+**Exact scope:** At the specified elevenfold (12,33) base with quotients three and four, the opposite side admits either a polynomial change in the reciprocal variable or both square-root substitutions. The first uses a second root of the opposite face whenever it splits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-180-LEADING-TREES
+
+[The 248 degree-33 Davenport–Zannier classes for the last degree-180 row](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md)
+
+**Exact scope:** For the stated monic degree-nine and degree-twelve pairs with weighted bracket proportional to w, the passport (3^11,4^8 1) gives exactly 248 scaling classes, all obtained by simple lifts at 10007.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with python-flint 0.9.0.
+
+### JAC-PLANE-DEGREE-180-FOUR-LAYERS
+
+[Four lower coefficient rows and a characteristic-zero column identity](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md)
+
+**Exact scope:** After target normalization the four rows needed for the degree-180 test have three retained free coefficients. The infinitesimal bracket variations give the exact column dependence needed for polynomial admission.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with python-flint 0.9.0.
+
+### JAC-PLANE-DEGREE-180-FINAL-EXCLUSION
+
+[Both admission conditions fail in the (135,180) elevenfold-root case](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md)
+
+**Exact scope:** The fractional equations have rank eight. In the polynomial charts a lifted span covers all weight-ten monomials except b^5, including the tenth power of the homogenizing parameter. This excludes the last (12,33) shape.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with python-flint 0.9.0.
+
+### JAC-PLANE-TOTAL-DEGREE-185
+
+[Planar inversion through total degree 185](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md)
+
+**Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 185 has a polynomial inverse. This is an internal proof using the normalized census.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
