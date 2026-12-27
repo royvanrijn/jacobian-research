@@ -57734,6 +57734,118 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-FOUR-LARGE-PRIME-WINDOWS
+
+[Translated windows for every homogeneous quadruple at large prime factors](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For every four distinct equal-degree offsets in any dimension, a window containing kp with p prime, p>=11 and 4k<p admits a regular height specialization in all four positions. These starts have lower density at least log 2. Includes generic positive rays at each prescribed start for large translations, and simultaneously through o(N^(1/5)) on almost all independent N-element grids, including all shorter sublists at every start through the same terminal.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-LARGE-PRIME-GAMMA-TRIPLE
+
+[Three quadratic Gamma equations at a large prime divisor](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For M=kp under (2) and the four choices (3), the three rational Gamma forms (4) have no nonzero common complex vector.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-GAMMA-FRACTIONAL-QUADRATIC
+
+[The high row forces a fractional quadratic valuation](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** In (2)–(4) a proposed projective zero has B=1 after scaling, v_p(A)>=0 and v_p(C)=1-1/p. In the lower rows quadratic terms are strictly above the corresponding linear terms.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-RESIDUAL-LAGUERRE-LIFTS
+
+[Simple residual Laguerre roots and comparison of lift precision](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For degree L<p and integral parameters as in (8), every nonzero residual root is simple. At a shared residual root simple for one polynomial, the precision of vanishing up to valuation one transfers to the other.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-GAMMA-MINUS-NONUNIT
+
+[Nonunit exclusion for the lower mark by separated errors](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For the three windows with r=M-1, nonunit A is excluded by the leading residual polynomial and next error estimates (11)–(12), including an empty first segment at k=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-GAMMA-PLUS-NONUNIT
+
+[Nonunit exclusion for the upper mark at a simple residual root](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For the window with r=M+1, nonunit A is excluded by the 5/p and 8/p error comparison in the two lower rows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-GAMMA-UNIT-FOUR-JETS
+
+[Separation of the two lower-mark unit roots through degree four](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For r=M-1, two distinct unit branches after division of their difference by lambda are separated modulo p through degree four, including common first residue L=-1. This excludes a simultaneous unit solution at the forced fractional valuation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-GAMMA-EXCEPTIONAL-67
+
+[Cubic separation at the exceptional residue prime 67](factorial/image-rigidity/SFC_FOUR_COLUMNS_LARGE_PRIME_WINDOWS.md)
+
+**Exact scope:** For r=M+1, the constant-unit residual equations can meet only at p=67 and A=28 modulo p. Their cubic coefficients are then different, excluding coincidence at valuation 1-1/p.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)
