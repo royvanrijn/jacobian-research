@@ -160063,7 +160063,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-              "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+              "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
               "locator": "Theorem (Integral tower by successive quadratic cuts)."
             }
           ]
@@ -160089,7 +160089,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-              "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+              "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
               "locator": "Theorem (Biquadratic prescription)."
             }
           ]
@@ -160113,8 +160113,80 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-              "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+              "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
               "locator": "Proposition (Simultaneous restriction through degree four)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-INFINITE",
+          "title": "Divisible two-primary Sha over every infinite intermediate field",
+          "state": "proved",
+          "scope": "In the integral tower over a number field with full residual S3, initial rank zero and finite two-primary Sha, full intrinsic Sha is the injective restriction limit. The top point group is finite of odd order. One nonempty split block gives a countable direct sum of Prüfer two-groups on every tower twist over every infinite intermediate extension. With no split block the group vanishes. At 431 one can have no nonidentity points at the top and zero primary Sha on every rational character.",
+          "canonical_source": "arithmetic/HECKE_INFINITE_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Written proof by local stabilisation, finite support, invariant-free torsion coefficients and the cut count. The zero-target example does not need higher pairing prescription. Internal replay of the existing Python 3.12.3 and PARI/GP 2.15.4 base certificate, with the two small good reductions by substitution. No infinite-field computation.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_INFINITE_SHA.md",
+              "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+              "locator": "Theorem (Divisibility and the zero case)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-INVARIANTS",
+          "title": "Exact recovery by doubling signed invariants and the local descent quotient",
+          "state": "proved",
+          "scope": "For every affine character space in the integral tower the restricted primary group equals twice the corresponding signed invariants in infinite Sha. Over each finite layer the quotient of invariants by that group is two binary permutation copies on the places above each block prime with inertia in the fixing subgroup. Every finite-degree signed trace is the surjective signed norm and every restriction is inclusion.",
+          "canonical_source": "arithmetic/HECKE_INFINITE_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Written proof. The ramified twist calculation includes local degree four. Surjectivity uses binary localisation and a fresh cut. No finiteness assumption away from two.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_INFINITE_SHA.md",
+              "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+              "locator": "Theorem (Signed invariants and norms)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-PREFIX-MODULES",
+          "title": "The integral action and simultaneous maps from finite arithmetic of the tower",
+          "state": "proved",
+          "scope": "For the realised integral tower the sequence of finite prefix module types is a complete invariant with coordinates fixed. Finite division fields, iterated squareclasses and local Kummer data give the action on halves by binary corrections, and the module gives all finite affine restrictions and traces. The same prescribed character groups admit continuum many actions even up to continuous relabelling. Determination from the original graph and marked vertices alone is open.",
+          "canonical_source": "arithmetic/HECKE_INFINITE_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "proof_type": "written",
+          "verification_note": "Written presentation for actual radicands. The finite arithmetic inputs are specified, with no implementation or independent verification of general action matrices. No assertion that graph labels alone suffice.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_INFINITE_SHA.md",
+              "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+              "locator": "Theorem (Prefix modules and simultaneous maps)."
             }
           ]
         },
@@ -166349,7 +166421,7 @@
         {
           "node": "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
           "kind": "mathematical",
-          "question": "In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?",
+          "question": "Do the ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three, without the additional finite Galois and Kummer data of the prefix presentation?",
           "source": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md"
         },
         {
@@ -166586,7 +166658,7 @@
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
-        "The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.",
+        "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. A presentation from the binary graph and marked characters alone is known through degree four.",
         "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points."
@@ -491720,7 +491792,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-            "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+            "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
             "locator": "Comparing two halves of one generator, equation (6)"
           }
         ],
@@ -491728,8 +491800,8 @@
       },
       {
         "id": "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
-        "title": "Simultaneous restriction diagrams above degree four",
-        "scope": "In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?",
+        "title": "Higher restrictions from the ground-field graph and vertex markings alone",
+        "scope": "Do the ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three, without the additional finite Galois and Kummer data of the prefix presentation?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -491741,11 +491813,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-            "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+            "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
             "locator": "Checks and scope"
           }
         ],
-        "next_action": "On an affine three-space compare the images of halves from intersecting planes in the common binary group, beyond the two parallel planes giving 2X."
+        "next_action": "In an affine three-space decide whether the binary corrections in (7) of the infinite-field note can be eliminated from the restriction diagram using only the graph and marked vertices, or exhibit two realisations with different diagrams."
       },
       {
         "id": "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
@@ -783430,7 +783502,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
           "locator": "Theorem (Integral tower by successive quadratic cuts)."
         }
       },
@@ -783448,7 +783520,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
           "locator": "Theorem (Biquadratic prescription)."
         }
       },
@@ -783465,8 +783537,56 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
           "locator": "Proposition (Simultaneous restriction through degree four)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-INFINITE",
+        "premises": [
+          "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+          "ARITH-HECKE-SPECTRUM-431"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-INFINITE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_INFINITE_SHA.md",
+          "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+          "locator": "Theorem (Divisibility and the zero case)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-INVARIANTS",
+        "premises": [
+          "ARITH-HECKE-SHA-INFINITE",
+          "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-INVARIANTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_INFINITE_SHA.md",
+          "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+          "locator": "Theorem (Signed invariants and norms)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PREFIX-MODULES",
+        "premises": [
+          "ARITH-HECKE-SHA-INVARIANTS",
+          "ARITH-HECKE-SHA-INTEGRAL-TOWER"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PREFIX-MODULES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_INFINITE_SHA.md",
+          "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+          "locator": "Theorem (Prefix modules and simultaneous maps)."
         }
       },
       {
@@ -924152,6 +924272,62 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GONZALEZ-AVILES-RESTRICTION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INFINITE_SHA.md",
+              "locator": "Comparisons and scope, finite invariant order in Theorem 4.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-INVARIANTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-KURIHARA-CYCLOTOMIC-SHA",
+          "title": "On the Tate Shafarevich groups over cyclotomic fields of an elliptic curve with supersingular reduction I",
+          "citation": "Masato Kurihara, Inventiones Mathematicae 149 (2002), 195–224. DOI 10.1007/s002220100206.",
+          "urls": [
+            "https://kurihara.math.keio.ac.jp/supersingular.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 0.1(1)–(2) and Remark 0.2(2) for odd supersingular primes, both unit conditions, residual surjectivity, and the distinction between the Selmer and Sha duals. Cyclotomic comparison only.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_INFINITE_SHA.md",
+              "locator": "Comparisons and scope, Theorem 0.1 and Remark 0.2(2)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-INFINITE",
+                "ARITH-HECKE-SHA-INVARIANTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-KURIHARA-OTSUKI-CYCLOTOMIC-SELMER",
+          "title": "On The Growth of Selmer Groups of an Elliptic Curve with Supersingular Reduction in the Z₂-extension of Q",
+          "citation": "Masato Kurihara and Rei Otsuki, Pure and Applied Mathematics Quarterly 2 (2006), 199–210.",
+          "urls": [
+            "https://kurihara.math.keio.ac.jp/ssZ2%28KuriharaOtsuki%29.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 0.1(1)–(3) with supersingular a₂ = ±2 and both unit conditions. The free dual is that of Selmer. Finite positive layers have corank one. Comparison only.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_INFINITE_SHA.md",
+              "locator": "Comparisons and scope, Theorem 0.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-INFINITE",
+                "ARITH-HECKE-SHA-INVARIANTS"
               ]
             }
           ]
@@ -1270305,7 +1270481,7 @@
         },
         {
           "path": "arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md",
-          "sha256": "e710f7e1ab5ea06f6d07ea577a70404b24bb20b64e166313bfa73db8bf619e0a",
+          "sha256": "60c07c24426092b4be435580cade6b85cde299318cfaffb71c668495cec8cf5a",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SHA-INTEGRAL-TOWER",
@@ -1270359,6 +1270535,59 @@
               "title": "Proposition (Simultaneous restriction through degree four).",
               "nodes": [
                 "ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_INFINITE_SHA.md",
+          "sha256": "42db6175ee64f7303ffbd682de7e1d7cf937bb63f6e90335deec5da201fb6245",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-INFINITE",
+            "ARITH-HECKE-SHA-INVARIANTS",
+            "ARITH-HECKE-SHA-PREFIX-MODULES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SHA-INTEGRAL-TOWER",
+            "ARITH-HECKE-SPECTRUM-431",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS"
+          ],
+          "explanation": "Intrinsic local comparison and growth, signed descent including biquadratic completions, and finite arithmetic for the compatible integral actions.",
+          "statements": [
+            {
+              "locator": "Theorem (Divisibility and the zero case).",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem (Divisibility and the zero case).",
+              "nodes": [
+                "ARITH-HECKE-SHA-INFINITE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Signed invariants and norms).",
+              "kind": "theorem",
+              "line": 170,
+              "title": "Theorem (Signed invariants and norms).",
+              "nodes": [
+                "ARITH-HECKE-SHA-INVARIANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Prefix modules and simultaneous maps).",
+              "kind": "theorem",
+              "line": 334,
+              "title": "Theorem (Prefix modules and simultaneous maps).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PREFIX-MODULES"
               ],
               "mapping_kind": "exact-statement"
             }

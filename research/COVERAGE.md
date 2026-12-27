@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 10989/10989 documents; 11690 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 10990/10990 documents; 11693 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -1351,6 +1351,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/HECKE_GROWING_PAIRINGS.md](arithmetic/HECKE_GROWING_PAIRINGS.md) | evidence | 4 | ARITH-HECKE-GROWING-GRAPH, ARITH-HECKE-GRAPH-THRESHOLDS, ARITH-HECKE-GROWING-HYPERGRAPH, ARITH-HECKE-MAXIMAL-DISJOINT-CUBES | Uniform exceptional-field estimates, the labelled tail, overlapping partitions and simultaneous Selmer survival in conductor order. |
 | [arithmetic/HECKE_ICOSAHEDRAL_FIVE.md](arithmetic/HECKE_ICOSAHEDRAL_FIVE.md) | evidence | 2 | ARITH-HECKE-ICOSAHEDRAL-SEXTIC, ARITH-HECKE-ICOSAHEDRAL-FIVE | The six-letter Selmer calculation and an unconditional sextic rank interval at prime level 1628697788147. |
 | [arithmetic/HECKE_ICOSAHEDRAL_SIX.md](arithmetic/HECKE_ICOSAHEDRAL_SIX.md) | evidence | 6 | ARITH-HECKE-ICOSAHEDRAL-SIX, ARITH-HECKE-ICOSAHEDRAL-CHARACTER, ARITH-HECKE-ICOSAHEDRAL-PENCIL, ARITH-HECKE-ICOSAHEDRAL-PENCIL-LIMIT, ARITH-HECKE-ICOSAHEDRAL-EMBEDDING, ARITH-HECKE-ICOSAHEDRAL-TUPLES | Prime-level six-generator lower bound, canonical ordinary character, pencil, geometric obstruction and an equivalent embedding problem. |
+| [arithmetic/HECKE_INFINITE_SHA.md](arithmetic/HECKE_INFINITE_SHA.md) | proof | 3 | ARITH-HECKE-SHA-INFINITE, ARITH-HECKE-SHA-INVARIANTS, ARITH-HECKE-SHA-PREFIX-MODULES, GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS | Intrinsic local comparison and growth, signed descent including biquadratic completions, and finite arithmetic for the compatible integral actions. |
 | [arithmetic/HECKE_INTEGRAL_JL.md](arithmetic/HECKE_INTEGRAL_JL.md) | evidence | 4 | ARITH-HECKE-JL-MULTIPLICITY, ARITH-HECKE-JL-EXPONENTS, ARITH-HECKE-JL-COMPONENTS, ARITH-HECKE-JL-2501 | Integral Jacquet–Langlands with a ramified prime fixed. Character quotients, three different lattices, projector denominators and the discriminant 2501 packet. |
 | [arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md) | proof | 3 | ARITH-HECKE-SHA-INTEGRAL-TOWER, ARITH-HECKE-SHA-BIQUADRATIC-RANGE, ARITH-HECKE-SHA-BIQUADRATIC-RESTRICTIONS, GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS | Successive quadratic cuts on affine character spaces, exact small factors on the first plane and restriction presentations through degree four. |
 | [arithmetic/HECKE_JL_MINIMA.md](arithmetic/HECKE_JL_MINIMA.md) | evidence | 2 | ARITH-HECKE-JL-MINIMA, ARITH-HECKE-JL-GROWTH | Minimum degrees on the binary packet, nonunique minimal kernels, rational realisation and growth with the number of scalar primes. |

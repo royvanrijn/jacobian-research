@@ -68655,7 +68655,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
 
-**Authored scope assessment:** The integral multiquadratic construction specifies the full two-primary group at every finite subfield using additional ramification labels. It gives simultaneous restrictions through degree four and the signed maps at the chosen quadratic cuts. Character groups alone do not determine the small factors.
+**Authored scope assessment:** The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. A presentation from the binary graph and marked characters alone is known through degree four.
 
 **Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689 and infinity on infinitely many common twists in each open. Multiplying the two factors gives open subsets of the zero diagonal. Full adelic density remains unresolved.
 
@@ -111097,6 +111097,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The result concerns abelian groups with restriction maps. No full integral action or higher-dimensional simultaneous diagram is claimed.
 
+### ARITH-HECKE-SHA-INFINITE
+
+[Divisible two-primary Sha over every infinite intermediate field](arithmetic/HECKE_INFINITE_SHA.md)
+
+**Exact scope:** In the integral tower over a number field with full residual S3, initial rank zero and finite two-primary Sha, full intrinsic Sha is the injective restriction limit. The top point group is finite of odd order. One nonempty split block gives a countable direct sum of Prüfer two-groups on every tower twist over every infinite intermediate extension. With no split block the group vanishes. At 431 one can have no nonidentity points at the top and zero primary Sha on every rational character.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by local stabilisation, finite support, invariant-free torsion coefficients and the cut count. The zero-target example does not need higher pairing prescription. Internal replay of the existing Python 3.12.3 and PARI/GP 2.15.4 base certificate, with the two small good reductions by substitution. No infinite-field computation.
+
+### ARITH-HECKE-SHA-INVARIANTS
+
+[Exact recovery by doubling signed invariants and the local descent quotient](arithmetic/HECKE_INFINITE_SHA.md)
+
+**Exact scope:** For every affine character space in the integral tower the restricted primary group equals twice the corresponding signed invariants in infinite Sha. Over each finite layer the quotient of invariants by that group is two binary permutation copies on the places above each block prime with inertia in the fixing subgroup. Every finite-degree signed trace is the surjective signed norm and every restriction is inclusion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The ramified twist calculation includes local degree four. Surjectivity uses binary localisation and a fresh cut. No finiteness assumption away from two.
+
+### ARITH-HECKE-SHA-PREFIX-MODULES
+
+[The integral action and simultaneous maps from finite arithmetic of the tower](arithmetic/HECKE_INFINITE_SHA.md)
+
+**Exact scope:** For the realised integral tower the sequence of finite prefix module types is a complete invariant with coordinates fixed. Finite division fields, iterated squareclasses and local Kummer data give the action on halves by binary corrections, and the module gives all finite affine restrictions and traces. The same prescribed character groups admit continuum many actions even up to continuous relabelling. Determination from the original graph and marked vertices alone is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written presentation for actual radicands. The finite arithmetic inputs are specified, with no implementation or independent verification of general action matrices. No assertion that graph labels alone suffice.
+
 ### ARITH-HECKE-BRAUER-MULTIPLIERS
 
 [Every two-power Brauer multiplier in the same tower](arithmetic/HECKE_BRAUER_TOWER.md)
@@ -116940,7 +116982,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-KUMMER-ORDER-32** (mathematical; open): Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT** (verification; open): Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER** (verification; open): Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.
-- **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; open): In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?
+- **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; open): Do the ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three, without the additional finite Galois and Kummer data of the prefix presentation?
 - **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL** (verification; open): Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.
 - **VERIFY-ARITH-K3-UNIFORM-DEGREE** (verification; open): Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.
@@ -117126,7 +117168,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-KUMMER-ORDER-32 — mathematical; open.** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT — verification; open.** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER — verification; open.** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](arithmetic/UNIFORM_K3_BRAUER.md)
-- **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS — mathematical; open.** [In the integral tower, can all restrictions outside the chosen quadratic cuts be specified simultaneously in dimensions at least three, extending the biquadratic presentations?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
+- **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS — mathematical; open.** [Do the ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three, without the additional finite Galois and Kummer data of the prefix presentation?](arithmetic/HECKE_INTEGRAL_SELMER_TOWER.md)
 - **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the Kummer surface of conductors 431 and 228442499 over Q, prove density in the full Brauer–Manin set or find a further obstruction. The whole zero diagonal at 61 and 8689 and arbitrary additional finite places on either diagonal remain to be treated.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL — verification; open.** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-K3-UNIFORM-DEGREE — verification; open.** [Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3.](arithmetic/K3_UNIFORM_POLARIZATIONS.md)

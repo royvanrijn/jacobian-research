@@ -657,10 +657,13 @@ not compute arithmetic groups or verify the general proof.
 The input groups do not require a uniform exponent bound. Formula
 (2) controls all elementary divisors, and (1) specifies the maps at
 the chosen cuts, also on translates. The presentation through degree
-four addresses simultaneous maps beyond a single chain. A simultaneous
-description of every restriction outside the chosen cuts in higher-dimensional
-spaces, the integral Galois actions and all pairings is a further
-problem. When \(a+b-c-d>\max(0,a-d-u)\), the lower bound \(m(u)\)
+four addresses simultaneous maps beyond a single chain. The
+[infinite-field theorem](HECKE_INFINITE_SHA.md) gives exact descent
+and simultaneous restrictions and traces in every dimension using
+the finite Galois and local data of the realised tower. Whether the
+graph and marked vertices alone suffice in higher dimensions, and
+the determination of all pairings, remain separate questions.
+When \(a+b-c-d>\max(0,a-d-u)\), the lower bound \(m(u)\)
 in (5) uses the specified cut and types. Sharpness outside those
 conditions is not asserted. These are internal
 written arguments, with the same dependence on the number-field
