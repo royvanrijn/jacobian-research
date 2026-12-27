@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2677 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2678 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2733,6 +2733,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [The rank-one Dixmier conjecture for elements of mass at most six](https://hexagonmath.org/2610.00273v1) | paper | source_read | [dixmier/dixmier-formal-lifting/sources/shaik-2610.00273v1.pdf](dixmier/dixmier-formal-lifting/sources/shaik-2610.00273v1.pdf) :: Named theorem or section | 1 uses; EXT-SHAIK-MASS-SIX |
 | [The Rasmussen invariant of a homogeneous knot](https://arxiv.org/pdf/1003.5392v1) | paper | source_read | [meridional-rank/representations/sources/abe-homogeneous-1003.5392v1.pdf](meridional-rank/representations/sources/abe-homogeneous-1003.5392v1.pdf) :: Exact retained primary edition and adopted reader scope | 6 uses; EXT-ABE-HOMOGENEOUS-RASMUSSEN, EXT-CROMWELL-HOMOGENEOUS-GENUS |
 | [The rational points close to a curve](https://www.numdam.org/item/ASNSP_1994_4_21_3_357_0/) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-TWO-TALL-NARROW-POWER-STRIP, ARITH-ABC-WEIGHTED-POWER-MOVING-NEAR-EQUALITY-FIBRE-COUNT |
+| [The rational points close to a curve III](https://www.impan.pl/shop/en/publication/transaction/download/product/83110) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-OVERLAPPING-SPARSE-LEADERS |
 | [The repulsion motif in Diophantine equations](https://arxiv.org/pdf/1005.0315#page=6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HALL-EFFECTIVE-WEAK-BOUND |
 | [The residual map as a stratified fibration over the resonance arrangement](https://arxiv.org/abs/2611.07499) | paper | source_read | [arithmetic/sources/chen-mullane-salter-tahar-residual-stratified-2026.pdf](arithmetic/sources/chen-mullane-salter-tahar-residual-stratified-2026.pdf) :: Theorem5.3; period definitions; Section6 inverse/gluing; Lemma7.8; Proposition8.2 and Example8.5 | 1 uses; ARITH-POLYNOMIAL-COLORED-INTEGER-PERIOD-DIAGONAL, ARITH-POLYNOMIAL-FINITE-RATIONAL-PERIOD-CELL-REDUCTION, EXT-CMST-GENUS-ZERO-POLYHEDRAL-PERIOD-MODEL |
 | [The ring of Malcev-Neumann series and the residue theorem](https://arxiv.org/pdf/math/0405133) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-KELLER-FORMAL-FIXED-LEVEL-DENSITY |
