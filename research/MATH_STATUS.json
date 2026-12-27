@@ -486836,6 +486836,119 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "EXT-ARITH-FISHER-TWO-ISOGENY-BOUND",
+        "title": "The two rational 2-isogeny Selmer bounds",
+        "scope": "Fisher, arXiv:1509.03234, Lemma 2.2 at n=1 and §5 (7)–(8). For a nonsingular y²=x(x²+ax+b) in characteristic zero the connecting map away from the kernel is x modulo squares. Over Q with just one nonzero rational 2-torsion point the 2-Selmer dimension is at most the sum of the two isogeny Selmer dimensions minus one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+            "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+            "locator": "The rational calculation"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-MORGAN-PATERSON-NORM-SELMER",
+        "title": "Local norm conditions and quadratic restriction on 2-Selmer",
+        "scope": "Morgan–Paterson, arXiv:2011.04374, Lemmas 4.3, 4.5, 4.6. For E/Q and quadratic K, the intersection I of the two rational twist conditions is the norm condition. Their sum lies in the inverse image F of the upstairs Selmer group. dim F - dim I is the sum of local norm codimensions and the upstairs dimension is at most dim F + dim I.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+            "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+            "locator": "Two local tests over the quadratic field"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-DOKCHITSER-QUADRATIC-TWO-PARITY",
+        "title": "Local norm parity and 2-Selmer corank parity",
+        "scope": "Dokchitser–Dokchitser, arXiv:0906.1815, Theorem 1.5, Corollary 1.6 and Theorem 1.8. In characteristic zero the local norm sign equals the two local root numbers times the Hilbert symbol of the negative discriminant and twist. Selmer corank parity agrees with the global sign after quadratic extension and for a curve with a rational 2-isogeny.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+            "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+            "locator": "Two local tests over the quadratic field and Coranks, finite levels and rational points"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-QUADRATIC-TEN-TORSION",
+        "title": "Local and covering computations for Voznyy’s rational curve",
+        "scope": "The displayed curve and twist at D=2740223761 only. Isogeny matrix ranks 4 and 4, local norm bits 01110, independent tests at 17 and 61, and a locally soluble quartic mapping to the twist with square class −6651218. The checker verifies the finite inputs to the written proof.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+            "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+            "locator": "The rational calculation, Two local tests over the quadratic field and A covering for the missing direction"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/quadratic_ten_torsion.gp",
+            "sha256": "4915245e5a4fa7d438b3b8de249d30998d877929890d38132eccbb089f142761",
+            "locator": "checkCurve and symbolRank, PARI/GP 2.15.4"
+          }
+        ],
+        "assessment": "Internal worked example only. No independent review, formal verification or reproduction of the reported high point."
+      },
+      {
+        "id": "ARITH-QUADRATIC-TEN-TORSION-SELMER",
+        "title": "The 64-Selmer group at the quadratic torsion record",
+        "scope": "For the specified 2025 curve E of Voznyy, D=2740223761 and K=Q(√D), the 2-Selmer dimensions on E/Q, its twist by D over Q and E/K are 4, 3, 7. The 2-primary coranks are 3, 2, 5. Over K the torsion is C2 × C10 and the 64-Selmer group is C64^5 ⊕ C2^2. No finiteness input.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+            "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+            "locator": "The rational calculation through Coranks, finite levels and rational points"
+          }
+        ],
+        "assessment": "Internal worked example only. No independent review, formal verification or reproduction of the reported high point."
+      },
+      {
+        "id": "ARITH-QUADRATIC-TEN-TORSION-RANK",
+        "title": "Rank five with torsion C2 × C10 and trivial 2-primary Sha",
+        "scope": "For the same explicit model over Q(√2740223761), using the cited finiteness theorem for the rational twist, the rank is 3 + 2 = 5 and all three 2-primary Tate–Shafarevich groups vanish. The quartic of class −6651218 has a rational point. Neither a height nor identity with the model used in the personal communications is asserted.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+            "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+            "locator": "Coranks, finite levels and rational points and A covering for the missing direction"
+          }
+        ],
+        "assessment": "Internal worked example only. No independent review, formal verification or reproduction of the reported high point."
+      },
+      {
         "id": "EXT-HECKE-SHA-SPLIT-SUM",
         "title": "Pairing for a sum of two Kummer conditions",
         "scope": "Morgan–Paterson, Lemma 4.17 and Remark 4.18, identify sum and intersection conditions for a quadratic extension. Morgan–Smith §§6.1–6.3, especially (6.5), give the local pairing expression for the split sequence with those conditions and its classical interpretation.",
@@ -770892,6 +771005,39 @@
         }
       },
       {
+        "id": "RULE-ARITH-QUADRATIC-TEN-TORSION-SELMER",
+        "premises": [
+          "EVIDENCE-QUADRATIC-TEN-TORSION",
+          "EXT-ARITH-FISHER-TWO-ISOGENY-BOUND",
+          "EXT-ARITH-MORGAN-PATERSON-NORM-SELMER",
+          "EXT-ARITH-DOKCHITSER-QUADRATIC-TWO-PARITY"
+        ],
+        "conclusion": "ARITH-QUADRATIC-TEN-TORSION-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+          "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+          "locator": "The rational calculation through Coranks, finite levels and rational points"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUADRATIC-TEN-TORSION-RANK",
+        "premises": [
+          "ARITH-QUADRATIC-TEN-TORSION-SELMER",
+          "EVIDENCE-QUADRATIC-TEN-TORSION",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-QUADRATIC-TEN-TORSION-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+          "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+          "locator": "Coranks, finite levels and rational points and A covering for the missing direction"
+        }
+      },
+      {
         "id": "RULE-HECKE-TWIST-RANK-TRANSFER",
         "premises": [
           "ARITH-HECKE-TWIST-RANK-LAW",
@@ -911291,6 +911437,15 @@
           "verification_basis": "Compared the corrected generator count and High arity explanation. Checked unchanged scopes of Theorem 1.1 and Corollary 1.10. No new proof assurance.",
           "uses": [
             {
+              "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+              "locator": "Coranks, finite levels and rational points (Theorem 1.1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-QUADRATIC-TEN-TORSION-RANK",
+                "EXT-ARITH-OPENAI-SHA-FINITENESS"
+              ]
+            },
+            {
               "path": "arithmetic/HECKE_BSD.md",
               "locator": "External inputs and their scope",
               "role": "mathematical_input",
@@ -912264,6 +912419,98 @@
           ]
         },
         {
+          "id": "REF-ARITH-DUJELLA-TORSQUAD",
+          "title": "High rank elliptic curves with prescribed torsion over quadratic fields",
+          "citation": "Andrej Dujella, High rank elliptic curves with prescribed torsion over quadratic fields.",
+          "urls": [
+            "https://web.math.pmf.unizg.hr/~duje/tors/torsquad.html"
+          ],
+          "resource_type": "table",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "The C2 × C10 row lists the field and lower bound and credits Helm and Voznyy by personal communication.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+              "locator": "Opening paragraph",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUADRATIC-TEN-TORSION-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-DUJELLA-Z10-RANK-THREE",
+          "title": "Torsion group Z/10Z, rank = 3",
+          "citation": "Andrej Dujella, Torsion group Z/10Z, rank = 3.",
+          "urls": [
+            "https://web.math.pmf.unizg.hr/~duje/tors/z10old3.html"
+          ],
+          "resource_type": "table",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read the Voznyy (2025) model and points, checked separately in the accompanying computation.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+              "locator": "The rational calculation",
+              "role": "context",
+              "nodes": [
+                "EVIDENCE-QUADRATIC-TEN-TORSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-FISHER-TWO-ISOGENY",
+          "title": "Higher descents on an elliptic curve with a rational 2-torsion point",
+          "citation": "Tom Fisher, arXiv:1509.03234, Higher descents on an elliptic curve with a rational 2-torsion point.",
+          "urls": [
+            "https://arxiv.org/pdf/1509.03234"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected Lemma 2.2 and the connecting map in §5, equations (7)–(8).",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+              "locator": "The rational calculation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FISHER-TWO-ISOGENY-BOUND"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-DOKCHITSER-ROOT-NUMBERS",
+          "title": "Root numbers and parity of ranks of elliptic curves",
+          "citation": "Tim Dokchitser and Vladimir Dokchitser, arXiv:0906.1815, Root numbers and parity of ranks of elliptic curves.",
+          "urls": [
+            "https://arxiv.org/pdf/0906.1815"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1.5, Corollary 1.6 and Theorem 1.8 for norm indices and 2-primary corank parity.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+              "locator": "Two local tests over the quadratic field and Coranks, finite levels and rational points",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-DOKCHITSER-QUADRATIC-TWO-PARITY"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-ARITH-HECKE-SHA-PATH-MP",
           "title": "On 2-Selmer groups of twists after quadratic extension",
           "citation": "Adam Morgan and Ross Paterson, On 2-Selmer groups of twists after quadratic extension, arXiv:2011.04374.",
@@ -912281,6 +912528,14 @@
           "verification_basis": "Lemma 4.17 and Remark 4.18 identify the local conditions in the restriction of scalars sequence.",
           "local_sources": [],
           "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+              "locator": "Two local tests over the quadratic field (Lemmas 4.3, 4.5, 4.6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MORGAN-PATERSON-NORM-SELMER"
+              ]
+            },
             {
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
               "locator": "Theorem (Inverse matrices for the top layer).",
@@ -1212479,6 +1212734,25 @@
           "gaps": [],
           "statements": [],
           "explanation": "Numerical angular kernel and stationary cone examples with deterministic input grids"
+        },
+        {
+          "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
+          "sha256": "7c5356784d64f52f7ee9e0781e879e25c14647dcdbc0f794f04af07b0a05cf27",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUADRATIC-TEN-TORSION-SELMER",
+            "ARITH-QUADRATIC-TEN-TORSION-RANK",
+            "EVIDENCE-QUADRATIC-TEN-TORSION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-FISHER-TWO-ISOGENY-BOUND",
+            "EXT-ARITH-MORGAN-PATERSON-NORM-SELMER",
+            "EXT-ARITH-DOKCHITSER-QUADRATIC-TWO-PARITY",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Worked example of 2-descent and quadratic restriction for the torsion group C2 × C10. The rank calculation separates the finiteness input from the unconditional 64-Selmer calculation."
         },
         {
           "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
