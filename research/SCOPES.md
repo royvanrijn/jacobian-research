@@ -98436,6 +98436,50 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written faithful toric action, Skolem–Noether and uniqueness of real odd roots. Exact cyclotomic toric centralizer controls and minimum-degree norm computations replayed.
 
+### ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL
+
+[Each marked primitive reciprocal factor contains a regular cyclotomic representation](arithmetic/RECIPROCAL_ARTIN_TWISTS.md)
+
+**Exact scope:** For the OPR pair at ell^k on any common quadratic twist, the multiplicity on either factor over Q(zeta_(ell^k)) is its rational rank for every even character and the partner’s rank for every odd character. Under both OPR3 nonpower conditions the two mark images span one regular copy per target, with an explicit orbit basis. On the full Jacobian their geometric endomorphism span is the sum of two inflated regular copies per level.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** OPR7 uses invertible eigenvectors and the two rational mark lines. The Sage checks test normal bases and character units at 3, 5, 7, 9, 25 and 27. They do not determine ranks or integral indices.
+
+### ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS
+
+[Cyclotomic twists preserve or exchange primitive Euler products according to parity](arithmetic/RECIPROCAL_ARTIN_TWISTS.md)
+
+**Exact scope:** On each common quadratic twist of the OPR factors, a character through level k preserves each primitive level-k factor’s Euler product when even and exchanges the two when odd, at all finite places. On J_n two characters of G_n give equal products exactly when their ratio factors through G_1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** OPR8 intertwines first cohomology before inertia invariants. Frobenius determinants at good primes force the converse on J_n. Finite checks test the determinant kernel. No analytic continuation input.
+
+### ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS
+
+[Simultaneous central zeros for all cyclotomic characters on the marked twists](arithmetic/RECIPROCAL_ARTIN_TWISTS.md)
+
+**Exact scope:** Under OpenAI Theorem 1.1, the central order on either primitive factor for each character of its level equals the rational rank selected by parity. On marked J_n twists every character first appearing at positive level t has order at least 2(n−t+1), with exact order from the rank jumps. For 1 ≤ j ≤ n there are ell^(j−1) distinct products of order at least 2(n−j+1) on every OPR1 basis specialization, on both signs and dyadic types.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI equivariant BSD, 25 December 2026, Theorem 1.1 for the indicated Artin twists (open).
+
+**Conditional assumptions:** OpenAI equivariant BSD, 25 December 2026, Theorem 1.1 for the indicated Artin twists.
+
+**Verification limits:** OPR9 applies the identity idempotent and uses the same quadratic discriminants throughout. The finite controls check marked multiplicities. The upstream theorem is an explicit assumption. No Lean replay, twisted leading terms or numerical L-value computation.
+
 ### ARITH-TWO-PRIME-MIRROR-INTERMEDIATE-FIELD-CLASSIFICATION-DISCRIMINANTS
 
 [Intermediate mirror fields are classified by the additive translation quotient](arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md)

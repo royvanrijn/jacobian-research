@@ -138096,6 +138096,94 @@
           "verification_note": "Written faithful toric action, Skolem–Noether and uniqueness of real odd roots. Exact cyclotomic toric centralizer controls and minimum-degree norm computations replayed."
         },
         {
+          "id": "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL",
+          "title": "Each marked primitive reciprocal factor contains a regular cyclotomic representation",
+          "state": "proved",
+          "scope": "For the OPR pair at ell^k on any common quadratic twist, the multiplicity on either factor over Q(zeta_(ell^k)) is its rational rank for every even character and the partner’s rank for every odd character. Under both OPR3 nonpower conditions the two mark images span one regular copy per target, with an explicit orbit basis. On the full Jacobian their geometric endomorphism span is the sum of two inflated regular copies per level.",
+          "canonical_source": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_reciprocal_artin_twists.py",
+          "artifact_hash": "sha256:dfb178d13e933b78c0694013d54f3b994d914dde20b17bea23e1b84252def6e8",
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For the OPR pair at ell^k on any common quadratic twist, the multiplicity on either factor over Q(zeta_(ell^k)) is its rational rank for every even character and the partner’s rank for every odd character. Under both OPR3 nonpower conditions the two mark images span one regular copy per target, with an explicit orbit basis. On the full Jacobian their geometric endomorphism span is the sum of two inflated regular copies per level.",
+          "verification_note": "OPR7 uses invertible eigenvectors and the two rational mark lines. The Sage checks test normal bases and character units at 3, 5, 7, 9, 25 and 27. They do not determine ranks or integral indices.",
+          "bounds": [
+            {
+              "quantity": "Dimension of the geometric endomorphism span of the marked divisor",
+              "domain": "OPR3 twists with both nonpower marks at m=ell^n, over Q(zeta_m)",
+              "sense": "exact",
+              "expression": "2(m−1)",
+              "units": "rational dimension"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS",
+          "title": "Cyclotomic twists preserve or exchange primitive Euler products according to parity",
+          "state": "proved",
+          "scope": "On each common quadratic twist of the OPR factors, a character through level k preserves each primitive level-k factor’s Euler product when even and exchanges the two when odd, at all finite places. On J_n two characters of G_n give equal products exactly when their ratio factors through G_1.",
+          "canonical_source": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_reciprocal_artin_twists.py",
+          "artifact_hash": "sha256:dfb178d13e933b78c0694013d54f3b994d914dde20b17bea23e1b84252def6e8",
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "On each common quadratic twist of the OPR factors, a character through level k preserves each primitive level-k factor’s Euler product when even and exchanges the two when odd, at all finite places. On J_n two characters of G_n give equal products exactly when their ratio factors through G_1.",
+          "verification_note": "OPR8 intertwines first cohomology before inertia invariants. Frobenius determinants at good primes force the converse on J_n. Finite checks test the determinant kernel. No analytic continuation input.",
+          "bounds": [
+            {
+              "quantity": "Distinct finite Euler products among characters through G_j",
+              "domain": "One OPR Jacobian J_n on a fixed common twist, 1 ≤ j ≤ n, odd prime ell",
+              "sense": "exact",
+              "expression": "ell^(j−1)",
+              "units": "Euler products"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS",
+          "title": "Simultaneous central zeros for all cyclotomic characters on the marked twists",
+          "state": "proved",
+          "scope": "Under OpenAI Theorem 1.1, the central order on either primitive factor for each character of its level equals the rational rank selected by parity. On marked J_n twists every character first appearing at positive level t has order at least 2(n−t+1), with exact order from the rank jumps. For 1 ≤ j ≤ n there are ell^(j−1) distinct products of order at least 2(n−j+1) on every OPR1 basis specialization, on both signs and dyadic types.",
+          "canonical_source": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_reciprocal_artin_twists.py",
+          "artifact_hash": "sha256:dfb178d13e933b78c0694013d54f3b994d914dde20b17bea23e1b84252def6e8",
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Under OpenAI Theorem 1.1, the central order on either primitive factor for each character of its level equals the rational rank selected by parity. On marked J_n twists every character first appearing at positive level t has order at least 2(n−t+1), with exact order from the rank jumps. For 1 ≤ j ≤ n there are ell^(j−1) distinct products of order at least 2(n−j+1) on every OPR1 basis specialization, on both signs and dyadic types.",
+          "verification_note": "OPR9 applies the identity idempotent and uses the same quadratic discriminants throughout. The finite controls check marked multiplicities. The upstream theorem is an explicit assumption. No Lean replay, twisted leading terms or numerical L-value computation.",
+          "bounds": [
+            {
+              "quantity": "Central order of the cyclotomic twist of J_n^(D)",
+              "domain": "OPR3 with both marks, least positive character level t in [1,n] for G_n",
+              "sense": "lower",
+              "expression": "2(n−t+1)",
+              "units": "order at s=1"
+            },
+            {
+              "quantity": "Quadratic discriminants with simultaneous vanishing for the full cyclotomic group",
+              "domain": "Fixed OPR1 basis slice, coefficients, ell, n, sign and dyadic type, |D| ≤ X",
+              "sense": "lower",
+              "expression": "≫ X^(1/m)/(log X)^C",
+              "units": "discriminants"
+            }
+          ]
+        },
+        {
           "id": "ARITH-TWO-PRIME-MIRROR-INTERMEDIATE-FIELD-CLASSIFICATION-DISCRIMINANTS",
           "title": "Intermediate mirror fields are classified by the additive translation quotient",
           "state": "proved",
@@ -485303,6 +485391,27 @@
         ]
       },
       {
+        "id": "EXT-ARITH-OPENAI-ARTIN-TWIST-ORDERS",
+        "title": "Artin orders of abelian varieties for the identity projector",
+        "scope": "For an abelian variety A over Q and a finite Galois extension F/Q, each complex character twist considered here is holomorphic near 1 with order dim Hom_G(chi,A(F) tensor C). Tensor before taking local inertia invariants. Only the identity projector and one-dimensional characters are used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-equivariant-bsd-2026-12-25.pdf",
+            "sha256": "f0d6e32c0660d6b2723ce2e2db02dc5d00b71ce5018c33767a3fd34531c0ed97",
+            "locator": "Theorem 1.1 p. 1, Definition 7.1 and Theorem 7.2 p. 32, conclusion p. 46."
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "OpenAI equivariant BSD, 25 December 2026, Theorem 1.1 for the indicated Artin twists"
+        ]
+      },
+      {
         "id": "SRC-HECKE-431-CALIBRATION",
         "title": "Small conductor calibration of the 431 line",
         "scope": "Rational upper bound below 3.82 on the Fricke series at conductor 3879, using direct point counts through 45. Six direct norm counts including C(3)=1 on the reconstructed Brandt line.",
@@ -693668,6 +693777,55 @@
           "path": "arithmetic/ODD_PRIME_POWER_RECIPROCAL_NORM_CURVES.md",
           "sha256": "130582a05eb730a852d7bd383025537eb2684af3ef5b479dca6c17f3112bcb48",
           "locator": "Theorem OPR6"
+        }
+      },
+      {
+        "id": "RECIPROCAL-HOM-DESCENT-TO-REGULAR-MARKS",
+        "premises": [
+          "ARITH-ODD-PRIME-POWER-NORM-PRIMITIVE-SIMPLE-FACTORS-NEW-RANK-TORSION",
+          "ARITH-ODD-PRIME-POWER-NORM-CROSS-ISOGENY-FIELDS-AND-MINIMUM-DEGREE",
+          "ARITH-TOTALLY-TORIC-IRREDUCIBLE-ODD-INERTIA-ABSOLUTE-SIMPLICITY"
+        ],
+        "conclusion": "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "sha256": "ef3a2b627e3b093ce0946940e0cfcc13739b1c117cd47a61ee6e0a0f583d47ec",
+          "locator": "Theorem OPR7, equations (1)–(4)"
+        }
+      },
+      {
+        "id": "RECIPROCAL-CHARACTER-UNITS-TO-EXACT-EULER-TWISTS",
+        "premises": [
+          "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL"
+        ],
+        "conclusion": "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "sha256": "ef3a2b627e3b093ce0946940e0cfcc13739b1c117cd47a61ee6e0a0f583d47ec",
+          "locator": "Theorem OPR8, equation (5) and determinant converse"
+        }
+      },
+      {
+        "id": "RECIPROCAL-REGULAR-MARKS-TO-SIMULTANEOUS-ARTIN-ZEROS",
+        "premises": [
+          "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL",
+          "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS",
+          "ARITH-ODD-PRIME-POWER-NORM-TWO-INDEPENDENT-GENUINE-PRIME-VECTORS",
+          "ARITH-ODD-PRIME-POWER-NORM-EXACT-COMMON-PRIMITIVE-TWIST-CONDUCTORS",
+          "ARITH-ODD-PRIME-POWER-NORM-CYCLOTOMIC-MIRROR-QUOTIENT-EXACT-DISCRIMINANT",
+          "EXT-ARITH-OPENAI-ARTIN-TWIST-ORDERS"
+        ],
+        "conclusion": "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "sha256": "ef3a2b627e3b093ce0946940e0cfcc13739b1c117cd47a61ee6e0a0f583d47ec",
+          "locator": "Theorem OPR9, equations (6)–(8) and quadratic families"
         }
       },
       {
@@ -909183,7 +909341,7 @@
         {
           "id": "REF-ARITH-OPENAI-EQUIVARIANT-BSD",
           "title": "Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture",
-          "citation": "OpenAI, 25 December 2026, Theorem 7.2 and Corollary 10.1.",
+          "citation": "OpenAI, 25 December 2026, Theorems 1.1 and 7.2 and Corollary 10.1.",
           "identifiers": {
             "git_commit": "0364b3e06d1c3b91010358658966a9ae79491f15"
           },
@@ -909195,13 +909353,13 @@
             {
               "path": "arithmetic/sources/openai-equivariant-bsd-2026-12-25.pdf",
               "sha256": "f0d6e32c0660d6b2723ce2e2db02dc5d00b71ce5018c33767a3fd34531c0ed97",
-              "locator": "Theorem 7.2 and Corollary 10.1."
+              "locator": "Theorems 1.1 and 7.2 and Corollary 10.1."
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the projected Euler convention, the end of the component proof and the newform specialization. Only the quadratic and trivial characters over Q enter. No upstream formal replay.",
+          "verification_basis": "Read the projected Euler convention, the end of the component proof and the newform specialization. The reciprocal application uses Theorem 1.1 for all cyclotomic characters. No full proof audit or upstream formal replay.",
           "uses": [
             {
               "path": "arithmetic/HECKE_BSD.md",
@@ -909218,6 +909376,69 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT"
+              ]
+            },
+            {
+              "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+              "locator": "OPR9, Theorem 1.1 p. 1, Definition 7.1 and Theorem 7.2 p. 32, conclusion p. 46.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ARTIN-TWIST-ORDERS",
+                "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-OPENAI-FAMILY-387-ARTIN-STATEMENT",
+          "title": "Family 387 scope and EquivariantBSDRank Comparator challenge",
+          "citation": "OpenAI, family 387 scope and EquivariantBSDRank.lean, equivariant_bsd_rank, lines 180–189.",
+          "identifiers": {
+            "git_commit": "0364b3e06d1c3b91010358658966a9ae79491f15"
+          },
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md",
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/EquivariantBSDRank.lean#L180-L189"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "statement",
+          "title_status": "descriptive",
+          "verification_basis": "Compared the scope inventory and challenge statement with the unprojected order formula. Statement only, no proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+              "locator": "Scope of the analytic input",
+              "role": "context",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ARTIN-TWIST-ORDERS",
+                "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-FITE-ARTIN-ISOGENOUS-PAIRS",
+          "title": "Artin representations attached to pairs of isogenous abelian varieties",
+          "citation": "Francesc Fité, arXiv:1012.3390, Theorem 3.1.",
+          "identifiers": {
+            "arxiv": "1012.3390"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1012.3390"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 3.1 gives Tate-module containment under isogeny over a finite Galois extension. The individual invertible character maps are proved directly in OPR7–OPR8.",
+          "uses": [
+            {
+              "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+              "locator": "OPR8, comparison with Theorem 3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS"
               ]
             }
           ]
@@ -1146507,6 +1146728,73 @@
           "explanation": "Genuine ell=5 prime ratios, exact mirror discriminants, Dickson factor and conductor terms, and norms of minimum-degree isogeny coefficients. Includes exact real cyclotomic centralizer checks in the toric representation."
         },
         {
+          "path": "arithmetic/RECIPROCAL_ARTIN_TWISTS.md",
+          "sha256": "ef3a2b627e3b093ce0946940e0cfcc13739b1c117cd47a61ee6e0a0f583d47ec",
+          "role": "proof",
+          "claims": [
+            "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL",
+            "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS",
+            "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS"
+          ],
+          "dependencies": [
+            "ARITH-ODD-PRIME-POWER-NORM-PRIMITIVE-SIMPLE-FACTORS-NEW-RANK-TORSION",
+            "ARITH-ODD-PRIME-POWER-NORM-CROSS-ISOGENY-FIELDS-AND-MINIMUM-DEGREE",
+            "ARITH-TOTALLY-TORIC-IRREDUCIBLE-ODD-INERTIA-ABSOLUTE-SIMPLICITY",
+            "ARITH-ODD-PRIME-POWER-NORM-TWO-INDEPENDENT-GENUINE-PRIME-VECTORS",
+            "ARITH-ODD-PRIME-POWER-NORM-EXACT-COMMON-PRIMITIVE-TWIST-CONDUCTORS",
+            "ARITH-ODD-PRIME-POWER-NORM-CYCLOTOMIC-MIRROR-QUOTIENT-EXACT-DISCRIMINANT",
+            "EXT-ARITH-OPENAI-ARTIN-TWIST-ORDERS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem OPR7 (cyclotomic multiplicities).",
+              "kind": "theorem",
+              "line": 27,
+              "title": "Theorem OPR7 (cyclotomic multiplicities).",
+              "nodes": [
+                "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem OPR8 (equality and separation of twists).",
+              "kind": "theorem",
+              "line": 127,
+              "title": "Theorem OPR8 (equality and separation of twists).",
+              "nodes": [
+                "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem OPR9 (using the equivariant rank formula).",
+              "kind": "theorem",
+              "line": 175,
+              "title": "Theorem OPR9 (using the equivariant rank formula).",
+              "nodes": [
+                "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Regular marked copies, exact parity multiplicities, distinct Euler products and simultaneous orders under the equivariant rank formula."
+        },
+        {
+          "path": "arithmetic/verify_reciprocal_artin_twists.py",
+          "sha256": "dfb178d13e933b78c0694013d54f3b994d914dde20b17bea23e1b84252def6e8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL",
+            "ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS",
+            "ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact finite controls for orbit bases, character units, marked multiplicities and the determinant test. No numerical ranks or vanishing claims."
+        },
+        {
           "path": "jacobian/monodromy-theory/verify_sextic_smooth_square_weight_three.py",
           "sha256": "f077daf2059d567aa8a4bad58753c9de8d6a8483bf079a73c86aa93744ef8914",
           "role": "evidence",
@@ -1240245,11 +1240533,12 @@
           "sha256": "f0d6e32c0660d6b2723ce2e2db02dc5d00b71ce5018c33767a3fd34531c0ed97",
           "role": "imported-source",
           "claims": [
-            "EXT-ARITH-OPENAI-NEWFORM-ORDERS"
+            "EXT-ARITH-OPENAI-NEWFORM-ORDERS",
+            "EXT-ARITH-OPENAI-ARTIN-TWIST-ORDERS"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Componentwise ranks and nonvanishing. The local comparison includes ramified twists.",
+          "explanation": "Componentwise ranks and nonvanishing. The local comparison includes ramified twists. Theorem 1.1 supplies the unprojected order formula for the reciprocal twists.",
           "statements": []
         },
         {

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21901 claim/source nodes, 17728 implication rules and 152 documented equivalence components. conditional: 197; falsified: 49; open: 745; proved: 20909; unmapped: 1.
+The graph contains 21905 claim/source nodes, 17731 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 20911; unmapped: 1.
 
 The complete endpoint inventory contains 934 records. Curated topic obligation lists omit 140 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11378,6 +11378,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ODD-PRIME-POWER-NORM-CROSS-ISOGENY-FIELDS-AND-MINIMUM-DEGREE](arithmetic/ODD_PRIME_POWER_RECIPROCAL_NORM_CURVES.md) | proved | partial | none in declared routes |
 | [ARITH-DICKSON-PRESCRIBED-NONSPLIT-GLOBAL-EXACT-DISCRIMINANTS-COUNT](arithmetic/DICKSON_LOCALLY_CYCLIC_GALOIS_REALIZATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-TOTALLY-TORIC-IRREDUCIBLE-ODD-INERTIA-ABSOLUTE-SIMPLICITY](arithmetic/ODD_PRIME_POWER_RECIPROCAL_NORM_CURVES.md) | proved | partial | none in declared routes |
+| [ARITH-RECIPROCAL-CYCLOTOMIC-MORDELL-WEIL](arithmetic/RECIPROCAL_ARTIN_TWISTS.md) | proved | partial | none in declared routes |
+| [ARITH-RECIPROCAL-ARTIN-EULER-PRODUCTS](arithmetic/RECIPROCAL_ARTIN_TWISTS.md) | proved | partial | none in declared routes |
+| [ARITH-RECIPROCAL-SIMULTANEOUS-ARTIN-ZEROS](arithmetic/RECIPROCAL_ARTIN_TWISTS.md) | conditional | partial | OpenAI equivariant BSD, 25 December 2026, Theorem 1.1 for the indicated Artin twists (open) |
 | [ARITH-TWO-PRIME-MIRROR-INTERMEDIATE-FIELD-CLASSIFICATION-DISCRIMINANTS](arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md) | proved | partial | none in declared routes |
 | [ARITH-TWO-PRIME-MIRROR-EXACT-MOVING-PRIME-LOCAL-DEGREE-PROFILES](arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md) | proved | partial | none in declared routes |
 | [ARITH-ODD-PRIME-POWER-AFFINE-FIXED-RESOLVENT-EXACT-VIRTUAL-MASS](arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md) | proved | partial | none in declared routes |
@@ -13171,7 +13174,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7249 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7253 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

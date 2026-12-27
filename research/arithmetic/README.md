@@ -2166,6 +2166,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Dyadic simplicity and toric reduction determine all controlled cross-isogeny fields and minimum degrees | Internal result | proved | [Source](ODD_PRIME_POWER_RECIPROCAL_NORM_CURVES.md) |
 | An explicit Dickson coefficient globalizes every prescribed nonabelian nonsplit LD3 subgroup with exact discriminants and counts | Internal result | proved | [Source](DICKSON_LOCALLY_CYCLIC_GALOIS_REALIZATIONS.md) |
 | Total toric reduction and odd irreducible inertia force absolute simplicity | Internal result | proved | [Source](ODD_PRIME_POWER_RECIPROCAL_NORM_CURVES.md) |
+| Each marked primitive reciprocal factor contains a regular cyclotomic representation | Internal result | proved | [Source](RECIPROCAL_ARTIN_TWISTS.md) |
+| Cyclotomic twists preserve or exchange primitive Euler products according to parity | Internal result | proved | [Source](RECIPROCAL_ARTIN_TWISTS.md) |
+| Simultaneous central zeros for all cyclotomic characters on the marked twists | Internal result | conditional | [Source](RECIPROCAL_ARTIN_TWISTS.md) |
 | Intermediate mirror fields are classified by the additive translation quotient | Internal result | proved | [Source](TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md) |
 | Two genuine moving primes give exact possible local degrees and multiplicities | Internal result | proved | [Source](TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md) |
 | Scalar affine fields have an exact prime-power virtual-class subgroup mass | Internal result | proved | [Source](TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md) |
