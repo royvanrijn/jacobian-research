@@ -746,6 +746,16 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Quantitative junction area QJA1–QJA4](THREE_CELL_JUNCTION_AREA.md)
+give a Euclidean cut penalty quadratic in the full changed area
+for arbitrary bounded measurable changes. Integrating all disk
+truncations gives (5) at every positive correlation and improves
+the gain bound to \(O(hL^5)\) for \(p,h\le L\le.30\).
+In the DAC numerical range with its exterior condition, disagreement
+at most \(.002hp^2\) with the translated tripod from radius
+\(\max(.05h,.065p^{2/5}-.45h)\) to the DAC outer radius suffices
+for deficit at least \(.01hp^2\). The inner disk is free.
+
 [Free disks and rings FAJ1–FAJ4](THREE_CELL_FREE_ANNULI.md)
 compare arbitrary bounded changes of a translated tripod at
 all positive correlations by a Gaussian mixture and reference
