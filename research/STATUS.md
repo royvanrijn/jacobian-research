@@ -4621,7 +4621,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 239 unresolved; 94 resolved within their exact scope.
+**Computed obligations:** 240 unresolved; 94 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7729,6 +7729,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Perfect matchings determine unit central values on all finite supports](arithmetic/HECKE_RADO_VALUES.md) | proved | proved | On the signed products of transposition primes at 431, the unit bit equals the parity of the number of perfect matchings. The normalized valuation is at least the binary adjacency nullity. For any fixed list of old subsets with a common new prime, joint unit patterns have relative density 2^(-rank C) on the image of the deletion matrix C and zero otherwise. |
 | [Exact central values on two finite prime graphs at 431](arithmetic/HECKE_RADO_VALUES.md) | proved | proved | All four neighbourhoods of 7 and 17 occur at 13,31,37,43. On 73,79,239,743 the normalized values around the cycle are 1,25,225,9 with diagonals 0 and 100. The signed twists by 47957 and −57239 give 1 and 4. |
 | [The ordinary two-part for all odd twists away from 431](arithmetic/HECKE_431_ORDINARY.md) | proved | proved | For E=[1,−1,1,−9,−8] twisted by any odd fundamental discriminant prime to 431, including 1, the valuation of L(E^D,1) divided by the real period and Tamagawa product equals the length of the full two-primary Selmer group, with infinity allowed. In particular its unit test is exactly two-Selmer vanishing. |
+| [Exact geometric valuations from one common auxiliary twist](arithmetic/HECKE_RADO_COLOURS.md) | proved | proved | On any fixed finite list of distinct transposition pairs with primes 1 modulo 4 and optional three-cycle factors, a common admissible product m makes the normalized central valuations zero on edges and independently 2h on nonedges with probabilities 2^(-h) for h≥1. Any finite prescription has the same proportion with any fixed auxiliary prime count at least the largest prescribed h and at least one. |
+| [Countably many exact central valuations on a universal graph at 431](arithmetic/HECKE_RADO_COLOURS.md) | proved | proved | For either fixed multiplier 1 or −3, one increasing sequence of pairwise coprime squarefree labels b_i=p_i m_i with p_i running over the primes 13 modulo 3448 gives every countable array of nonnegative weights k_ij as half the normalized pair valuations on a subsequence. Each pair has rank zero and two-primary Sha (Z/2^k_ij)^2. The extension density for weights k_i is 2^(−sum(k_i+1)) along the sequence, even in compatible progressions of p_j. For both multipliers every subproduct has two-primary Selmer corank equal to the parity of the support size, with central nonvanishing exactly at even size. |
+| [Every countable array of positive valuations in a fixed Fourier expansion](arithmetic/HECKE_RADO_COLOURS.md) | proved | proved | For one integral weight-3/2 cusp form of level 1724, a single sequence of pairwise coprime squarefree b_i realizes every countable symmetric array of positive off-diagonal integer valuations of c(3 b_i b_j) on a subsequence. All coefficients at 3 times even subproducts are nonzero. |
 
 Tracked obligations (computed states):
 
@@ -7896,6 +7899,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md) — GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR
 - **mathematical / open:** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) — GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
+- **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 
 ## Combinatorics
 

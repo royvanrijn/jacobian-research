@@ -68225,7 +68225,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 conditional; 1 falsified; 238 open; 93 proved / discharged.
+**Computed obligation progress:** 1 conditional; 1 falsified; 239 open; 93 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68626,6 +68626,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.
 
 **Authored scope assessment:** The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.
+
+**Authored scope assessment:** Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -112153,6 +112155,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and exact PARI/GP 2.15.4 replay. Uses the small-conductor calibrations in the examples, Kato only away from two, and matching residual degrees via the quartic layer and duality. No general rank converse or leading-term assumption. No positive-rank leading coefficient.
 
+### ARITH-HECKE-RADO-GEOMETRIC
+
+[Exact geometric valuations from one common auxiliary twist](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** On any fixed finite list of distinct transposition pairs with primes 1 modulo 4 and optional three-cycle factors, a common admissible product m makes the normalized central valuations zero on edges and independently 2h on nonedges with probabilities 2^(-h) for h≥1. Any finite prescription has the same proportion with any fixed auxiliary prime count at least the largest prescribed h and at least one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the independence of the nonedge wedges on the marked planes and the lifting rule through the prescribed height. The auxiliary population consists of three-cycle products locally square at the excluded places.
+
+### ARITH-HECKE-RADO-COLOURS
+
+[Countably many exact central valuations on a universal graph at 431](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** For either fixed multiplier 1 or −3, one increasing sequence of pairwise coprime squarefree labels b_i=p_i m_i with p_i running over the primes 13 modulo 3448 gives every countable array of nonnegative weights k_ij as half the normalized pair valuations on a subsequence. Each pair has rank zero and two-primary Sha (Z/2^k_ij)^2. The extension density for weights k_i is 2^(−sum(k_i+1)) along the sequence, even in compatible progressions of p_j. For both multipliers every subproduct has two-primary Selmer corank equal to the parity of the support size, with central nonvanishing exactly at even size.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The relative density comes from a constructed sequence using distinct extra transposition primes to assign the targets. Only the finite distribution uses conductor order on all auxiliary products. The exact weights are prescribed for one multiplier at a time.
+
+### ARITH-HECKE-RADO-COEFFICIENTS
+
+[Every countable array of positive valuations in a fixed Fourier expansion](arithmetic/HECKE_RADO_COLOURS.md)
+
+**Exact scope:** For one integral weight-3/2 cusp form of level 1724, a single sequence of pairwise coprime squarefree b_i realizes every countable symmetric array of positive off-diagonal integer valuations of c(3 b_i b_j) on a subsequence. All coefficients at 3 times even subproducts are nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The squarefree theta formula applies to the negative multiplier −3. The two Tamagawa factors on each pair give the shift by one after taking square roots.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115382,6 +115426,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO** (mathematical; open): (D): for an elliptic curve E of odd prime conductor N with E2 (source reference: `Q`)=0 and E[2] contained in E(Q2), prove that the Wiles defect of E in the ordinary 2-adic Hecke block is at most two. With Conjecture I.1.1 at the block (GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER) this makes ARITH-HECKE-WATKINS-CONDITIONAL unconditional: v2(m_E)>=dim Sel_2(K3)-1>=sel2(E)>=rank, and 4 | m_E for N=1 mod 8. (D) is proved only for D=-N with odd cubic class number. At 4481 and 11321, outside that family, the integral blocks give delta=2 at all nine Z_2-points (ARITH-HECKE-WATKINS-4481-DEFECT, ARITH-HECKE-WATKINS-11321-DEFECT).
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS** (mathematical; open): Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].
 - **GAP-ARITH-HECKE-RADO-PAIR-VALUATION** (mathematical; proved / discharged): For every distinct pair of odd transposition primes at 431, v2(R(D_pq)/R(D0))=2 if and only if A_pq=1, without assuming the general leading-term formula.
+- **GAP-ARITH-HECKE-RADO-PRIME-COLOURS** (mathematical; open): Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?
 
 Tracked obligations from the catalogue:
 
@@ -115549,6 +115594,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR — mathematical; open.** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
 - **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO — mathematical; open.** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 \| m_E for N=1 mod 8.](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS — mathematical; open.** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in \[1/2,2\].](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
+- **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 
 ## Combinatorics
 

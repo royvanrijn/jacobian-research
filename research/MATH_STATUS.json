@@ -162291,6 +162291,78 @@
               "locator": "COMMON and gp"
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-GEOMETRIC",
+          "title": "Exact geometric valuations from one common auxiliary twist",
+          "state": "proved",
+          "scope": "On any fixed finite list of distinct transposition pairs with primes 1 modulo 4 and optional three-cycle factors, a common admissible product m makes the normalized central valuations zero on edges and independently 2h on nonedges with probabilities 2^(-h) for h≥1. Any finite prescription has the same proportion with any fixed auxiliary prime count at least the largest prescribed h and at least one.",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the independence of the nonedge wedges on the marked planes and the lifting rule through the prescribed height. The auxiliary population consists of three-cycle products locally square at the excluded places.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+              "locator": "Proposition (One common auxiliary twist)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-COLOURS",
+          "title": "Countably many exact central valuations on a universal graph at 431",
+          "state": "proved",
+          "scope": "For either fixed multiplier 1 or −3, one increasing sequence of pairwise coprime squarefree labels b_i=p_i m_i with p_i running over the primes 13 modulo 3448 gives every countable array of nonnegative weights k_ij as half the normalized pair valuations on a subsequence. Each pair has rank zero and two-primary Sha (Z/2^k_ij)^2. The extension density for weights k_i is 2^(−sum(k_i+1)) along the sequence, even in compatible progressions of p_j. For both multipliers every subproduct has two-primary Selmer corank equal to the parity of the support size, with central nonvanishing exactly at even size.",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The relative density comes from a constructed sequence using distinct extra transposition primes to assign the targets. Only the finite distribution uses conductor order on all auxiliary products. The exact weights are prescribed for one multiplier at a time.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+              "locator": "Theorem (Countably many colours at 431)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-RADO-COEFFICIENTS",
+          "title": "Every countable array of positive valuations in a fixed Fourier expansion",
+          "state": "proved",
+          "scope": "For one integral weight-3/2 cusp form of level 1724, a single sequence of pairwise coprime squarefree b_i realizes every countable symmetric array of positive off-diagonal integer valuations of c(3 b_i b_j) on a subsequence. All coefficients at 3 times even subproducts are nonzero.",
+          "canonical_source": "arithmetic/HECKE_RADO_COLOURS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The squarefree theta formula applies to the negative multiplier −3. The two Tamagawa factors on each pair give the shift by one after taking square roots.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+              "locator": "Corollary (All countable integer colourings at squarefree indices)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -163277,6 +163349,12 @@
           "kind": "mathematical",
           "source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
           "node": "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
+          "kind": "mathematical",
+          "question": "Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?",
+          "source": "arithmetic/HECKE_RADO_COLOURS.md"
         }
       ],
       "scope_notes": [
@@ -163479,7 +163557,8 @@
         "Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.",
         "Nam and Nam give n+1<2^456 in #366 and <2^172 for two cube-full terms. The width-three bound N<2^228 covers #137 and #364. Finite tests leave only fundamental traces in #364 and exclude a^r centers for r>=3 in both problems. Squares still require 2^76<=a<2^114. The base-two and three recorded Pell sweeps diverge. In #936 the binary exceptions are exactly 1 and 9. Direct certificates give 6, 9, 21 and 89 new primes respectively, exceeding the weighted count of eight at D=4099215. The other three exponential counts remain conditional.",
         "At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.",
-        "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two."
+        "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.",
+        "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -163814,7 +163893,8 @@
         "GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR",
         "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
         "GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS",
-        "GAP-ARITH-HECKE-RADO-PAIR-VALUATION"
+        "GAP-ARITH-HECKE-RADO-PAIR-VALUATION",
+        "GAP-ARITH-HECKE-RADO-PRIME-COLOURS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -508928,6 +509008,27 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
+        "title": "Exact finite valuations on bare prime pairs at 431",
+        "scope": "Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RADO_COLOURS.md",
+            "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+            "locator": "What remains on prime vertices"
+          }
+        ],
+        "next_action": "Study the first pairing on several surviving planes as one transposition prime varies. The geometric law for a common auxiliary product does not give that distribution."
       }
     ],
     "implications": [
@@ -792180,6 +792281,59 @@
           "sha256": "001dd4041303f0ef3cde0d1de9f2665e7a22096ca3b5034c07ef327f1a94e64a",
           "locator": "Comparison with earlier criteria"
         }
+      },
+      {
+        "id": "RULE-HECKE-RADO-GEOMETRIC",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-RADO-VALUES",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-GRAPH-FOUR"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-GEOMETRIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+          "locator": "Proposition (One common auxiliary twist)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-COLOURS",
+        "premises": [
+          "ARITH-HECKE-RADO-GEOMETRIC",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-RADO-VALUES",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-COLOURS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+          "locator": "Theorem (Countably many colours at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RADO-COEFFICIENTS",
+        "premises": [
+          "ARITH-HECKE-RADO-COLOURS",
+          "COMB-CODE-THETA-FORM"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-COEFFICIENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+          "locator": "Corollary (All countable integer colourings at squarefree indices)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -919388,6 +919542,14 @@
               "nodes": [
                 "ARITH-HECKE-RADO-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "locator": "§§1.1–1.2, back-and-forth with prescribed colours",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-RADO-COLOURS"
+              ]
             }
           ]
         },
@@ -929260,6 +929422,34 @@
               "path": "arithmetic/HECKE_431_ORDINARY.md",
               "sha256": "652987a028d6516c727f5b5f250fc1f6320f002452fd778a70ab4416a12f5314",
               "locator": "The algebraic degree and Kato’s divisibility and equality"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-RADO-COLOURS",
+          "title": "Exact pair valuations and the countable extension property",
+          "nodes": [
+            "ARITH-HECKE-RADO-COLOURS",
+            "ARITH-HECKE-RADO-GEOMETRIC",
+            "ARITH-HECKE-RADO-COEFFICIENTS"
+          ],
+          "relation": "classical_method",
+          "application": "Use the prime graph to arrange the distribution of integer targets. Theorems G and H in Volume IV give a common auxiliary product realizing every finite request on independent wedges.",
+          "inspection_scope": "Checked the finite extension proof in Cameron, the shared-module hypothesis, the freedom of independent exterior squares, the fixed-count depth in Theorem H, the ordinary comparison and the discriminant condition in the theta identity.",
+          "novelty_limit": "The extension argument and the geometric waiting time are elementary. No priority claim for coloured graphs or for the arithmetic realization.",
+          "remaining_obligation": "The countable realization uses additional three-cycle factors. Exact weights on bare prime pairs remain a separate question.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-RADO-CAMERON",
+              "locator": "Fact 2 and its universality application",
+              "statement": "Back-and-forth constructs an isomorphism using the finite extension property."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_RADO_COLOURS.md",
+              "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+              "locator": "One sequence with all weights and Constructing the countable graph"
             }
           ]
         }
@@ -1271279,6 +1271469,61 @@
               "title": "Theorem (Ordinary comparison at 431).** For every such \\(D\\),",
               "nodes": [
                 "ARITH-HECKE-431-ORDINARY-TWO-PART"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_RADO_COLOURS.md",
+          "sha256": "699afc4448e1231d3c45aa1ce858121da5f053da8cdc92d9f52760e584337caf",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-RADO-COLOURS",
+            "ARITH-HECKE-RADO-GEOMETRIC",
+            "ARITH-HECKE-RADO-COEFFICIENTS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-RADO-VALUES",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-GRAPH-FOUR",
+            "COMB-CODE-THETA-FORM"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-RADO-PRIME-COLOURS"
+          ],
+          "explanation": "Finite geometric law, minimal corank over all subproducts and countable exact colourings of central valuations and Fourier coefficients.",
+          "statements": [
+            {
+              "locator": "Theorem (Countably many colours at 431).",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (Countably many colours at 431).",
+              "nodes": [
+                "ARITH-HECKE-RADO-COLOURS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One common auxiliary twist).",
+              "kind": "proposition",
+              "line": 75,
+              "title": "Proposition (One common auxiliary twist).",
+              "nodes": [
+                "ARITH-HECKE-RADO-GEOMETRIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (All countable integer colourings at squarefree indices).",
+              "kind": "corollary",
+              "line": 228,
+              "title": "Corollary (All countable integer colourings at squarefree indices).",
+              "nodes": [
+                "ARITH-HECKE-RADO-COEFFICIENTS"
               ],
               "mapping_kind": "exact-statement"
             }
