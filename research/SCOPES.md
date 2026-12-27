@@ -58297,6 +58297,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
 
+### FACTORIAL-SFC-CONNECTED-INTERACTIONS
+
+[A finite connected expansion for factorial nonvanishing at one order](factorial/image-rigidity/SFC_FACTORIAL_INTERACTION_WINDOWS.md)
+
+**Exact scope:** For ordinary columns with positive row minima on varying rows, the mixed falling factorial bounds (2) give the one-order lower bound (3). Every moment zero satisfies (4), uniformly in dimension and order, including repeated degrees.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No numerical experiment or executed quantifier elimination is assumed.
+
+### FACTORIAL-SFC-RELATIVE-DEGREE-INTERPOLATION
+
+[Factorial zero counts by relative interpolation at arbitrary degree gaps](factorial/image-rigidity/SFC_FACTORIAL_INTERACTION_WINDOWS.md)
+
+**Exact scope:** For s ordinary columns of distinct degrees and positive minima on varying rows, any s distinct positive orders include a nonzero moment if 64 K^2 E<=1 with K in Section 2 and E the sum of squared row spans over row minima. In particular at most s-1 orders through T vanish under (6), without a restriction on the dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No numerical experiment or executed quantifier elimination is assumed.
+
+### FACTORIAL-SFC-DERIVATIVE-INTERPOLATION
+
+[Growing factorial windows from simultaneous derivative bounds](factorial/image-rigidity/SFC_FACTORIAL_INTERACTION_WINDOWS.md)
+
+**Exact scope:** For distinct degrees the offset interpolation bound (8) gives a nonzero factorial moment among s distinct positive orders. In one variable at most s-1 moments through T vanish if the lowest exponent is at least 2304 s^2 (D+2 T H_(s-1))^2 for degree span D and harmonic number H_(s-1). The finite matrix sufficient condition in Section 3 applies as well.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No numerical experiment or executed quantifier elimination is assumed.
+
+### FACTORIAL-SFC-UNIFORM-NEARBY-PAIRS
+
+[Uniform sharp factorial windows for nearby single and doubled degrees](factorial/image-rigidity/SFC_UNIFORM_NEARBY_DEGREE_BLOCKS.md)
+
+**Exact scope:** For s columns and fixed positive start n, a computable distance cutoff depending only on s,n gives a nonzero factorial moment in the length s window for degree groups of size at most two with pair directions sufficiently close to parallel in the reciprocal-minimum metric. This includes all such nearby bivariate columns. Nearly orthogonal directions also suffice for n>=10 and n>2^b with b distinct degrees. At n=1 through four terms there is no angle condition for groups of size at most two. Dimension, offsets and degree gaps may vary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No numerical experiment or executed quantifier elimination is assumed.
+
+### FACTORIAL-SFC-UNIFORM-GAUSSIAN-TRANSFER
+
+[An effective uniform Gaussian test over all integer degree gaps](factorial/image-rigidity/SFC_UNIFORM_NEARBY_DEGREE_BLOCKS.md)
+
+**Exact scope:** For fixed ordered group sizes, start and compact rational semialgebraic family of correlation matrices, the simultaneous Gaussian test (1) on every contiguous sublist over all integral gaps is decidable. Passing gives a computable distance and Gram neighborhood with sharp factorial windows when each degree group lies on its own line. No bound on dimension, offsets or gap ratios. A failed limiting test has no asserted converse.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No numerical experiment or executed quantifier elimination is assumed.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)
