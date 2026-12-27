@@ -68141,7 +68141,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 conditional; 1 falsified; 238 open; 92 proved / discharged.
+**Computed obligation progress:** 1 conditional; 1 falsified; 239 open; 92 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68540,6 +68540,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Nam and Nam give n+1<2^456 in #366 and <2^172 for two cube-full terms. The width-three bound N<2^228 covers #137 and #364. Finite tests leave only fundamental traces in #364 and exclude a^r centers for r>=3 in both problems. Squares still require 2^76<=a<2^114. The base-two and three recorded Pell sweeps diverge. In #936 the binary exceptions are exactly 1 and 9. Direct certificates give 6, 9, 21 and 89 new primes respectively, exceeding the weighted count of eight at D=4099215. The other three exponential counts remain conditional.
 
 **Authored scope assessment:** At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.
+
+**Authored scope assessment:** The Rado graph at 431 uses every odd prime with (p/431)=−1. The signed product Selmer kernels and fixed-prefix extension densities in compatible progressions are unconditional. Identifying all edges and perfect matching parities from central values assumes strong elliptic BSD. The 21 pairs and two four-prime values use only two small-conductor calibrations.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -111997,6 +111999,66 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice (28 minutes), modulo 2^120 with working precision 2^105 for the algebra; generation of T by the T_p with p<=1887 is the Sturm generation theorem of Agashe-Stein. The curves were taken from the LMFDB list for conductor 11321; their block membership, eigenvalues and modular degrees are recomputed by the script. The predictions e(A)=4, delta=2 at both curves, Phi=(Z/2)^4 at E_a and Phi/2Phi=(Z/2)^4 with lPhi=6 at E_c were fixed before the run, after the LMFDB modular degrees had been seen. No independent replay.
 
+### ARITH-HECKE-RADO-SELMER
+
+[The Rado graph on every transposition prime at 431](arithmetic/HECKE_RADO_VALUES.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8] and all odd primes with (p/431)=−1, the 2-Selmer group of the signed product twist is the kernel of the induced binary adjacency matrix. The zero-Selmer pair graph is Rado. Every neighbourhood on m fixed vertices has relative prime density 2^(-m), even in each compatible fixed progression. Density 1/2 is maximal for the extension property among odd good primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Base vanishing, one transverse local change, global reciprocity and Chebotarev in a finite compositum. The affine extension has no new abelian quotient. Review of the imported proofs is partial. No BSD or uniformity in the prefix.
+
+### ARITH-HECKE-RADO-VALUES
+
+[A central L-value realization of the Rado graph at 431](arithmetic/HECKE_RADO_VALUES.md)
+
+**Exact scope:** Assuming strong elliptic BSD, on odd (p/431)=−1 primes join distinct p,q when the full BSD-normalized central value of the twist by the signed product D_pq congruent to 1 modulo 4 is a 2-adic unit, with zero a nonunit. Equivalently v2(L/Ω)=2. This is the Selmer graph, hence Rado with extension density 2^(-m) relative to these primes and 2^(-m-1) absolutely. The original level-raising subset gives absolute density 2^(-m-3).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** The proof only needs nonvanishing equivalent to rank zero and the rank-zero two-part for these twists. Strong BSD is an explicit assumption. The original subset uses only the whole Selmer space before additional twisting.
+
+### ARITH-HECKE-RADO-MATCHINGS
+
+[Perfect matchings determine unit central values on all finite supports](arithmetic/HECKE_RADO_VALUES.md)
+
+**Exact scope:** Under strong elliptic BSD on the signed products of transposition primes at 431, the unit bit equals the parity of the number of perfect matchings. The normalized valuation is at least the binary adjacency nullity. For any fixed list of old subsets with a common new prime, joint unit patterns have relative density 2^(-rank C) on the image of the deletion matrix C and zero otherwise.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** Kummer, the determinant expansion and counting fibres of a binary linear map. The larger supports also need the leading-term input.
+
+### ARITH-HECKE-RADO-EXAMPLES
+
+[Exact central values on two finite prime graphs at 431](arithmetic/HECKE_RADO_VALUES.md)
+
+**Exact scope:** All four neighbourhoods of 7 and 17 occur at 13,31,37,43. On 73,79,239,743 the normalized values around the cycle are 1,25,225,9 with diagonals 0 and 100. The signed twists by 47957 and −57239 give 1 and 4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and PARI/GP 2.15.4 replay. Exact modular symbols compared with cubic readings on 21 pairs and two four-prime sets. Small-conductor BSD only for 431 and 3879. No replay of the external descent tables or general leading-term assumption.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115225,6 +115287,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR** (mathematical; open): At a raising prime q in Q with d_+=d_-=3 and an odd fundamental discriminant d with q | d and 431 not dividing d, establish (H1) the one-digit comparison of Theorem III.4.2 for the pairs (E,f_pm), of levels 431 and 431q, at precisions j=1,2, and (H2)-(H4) for some d: coefficient rank one and finite 2-primary Sha on all three twists, dim S_1=3 with no cyclic factor of order two in Sha(E^(d)), and the three rational residual lines spanning S_1. ARITH-HECKE-ORDER-FOUR-VISIBILITY-CONDITIONAL then makes every element of Sha(E^(d))[4] visible in a quotient of J_0(431d^2) by a finite odd subgroup. (H4) forces the common step-one form and the lines' step-two form to vanish and needs a joint law across two separation steps, beyond Theorem III.4.3. The order-four case of Jetchev-Stein Conjecture 7.1.1 for general elliptic curves is open and is not addressed.
 - **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO** (mathematical; open): (D): for an elliptic curve E of odd prime conductor N with E2 (source reference: `Q`)=0 and E[2] contained in E(Q2), prove that the Wiles defect of E in the ordinary 2-adic Hecke block is at most two. With Conjecture I.1.1 at the block (GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER) this makes ARITH-HECKE-WATKINS-CONDITIONAL unconditional: v2(m_E)>=dim Sel_2(K3)-1>=sel2(E)>=rank, and 4 | m_E for N=1 mod 8. (D) is proved only for D=-N with odd cubic class number. At 4481 and 11321, outside that family, the integral blocks give delta=2 at all nine Z_2-points (ARITH-HECKE-WATKINS-4481-DEFECT, ARITH-HECKE-WATKINS-11321-DEFECT).
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS** (mathematical; open): Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].
+- **GAP-ARITH-HECKE-RADO-PAIR-VALUATION** (mathematical; open): Can the exact pair criterion v2(R(D_pq)/R(D0))=2 if and only if A_pq=1 be proved directly for every distinct pair of odd transposition primes at 431, without the general leading-term formula?
 
 Tracked obligations from the catalogue:
 
@@ -115392,6 +115455,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR — mathematical; open.** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
 - **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO — mathematical; open.** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 \| m_E for N=1 mod 8.](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS — mathematical; open.** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in \[1/2,2\].](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
+- **GAP-ARITH-HECKE-RADO-PAIR-VALUATION — mathematical; open.** [Can the exact pair criterion v2(R(D_pq)/R(D0))=2 if and only if A_pq=1 be proved directly for every distinct pair of odd transposition primes at 431, without the general leading-term formula?](arithmetic/HECKE_RADO_VALUES.md)
 
 ## Combinatorics
 
