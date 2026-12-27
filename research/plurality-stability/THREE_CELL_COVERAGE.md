@@ -746,6 +746,19 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Relative width flow RWF1–RWF5](THREE_CELL_RELATIVE_WIDTH_FLOW.md)
+gives strict comparison up to simplex symmetries for every
+\(.93\le r<1\) if the Euclidean width deviation is at most
+\(\min(.00625,.028h)\) almost everywhere, \(h=\sqrt{1-r^2}\).
+No angular regularity or radial moment condition is required.
+Through .98 this permits .00557. Alternatively impose only
+\(.12h/T\) out to \(x=|X|/\sqrt2\le T=\max(12,2.4/h)\),
+outside a set of length \(10^{-5}h^5\), with arbitrary exterior.
+The second tolerance is at least .00197 through .98.
+The argument controls excess level crossings of each cap score
+and changes the Gaussian scale in the compatible quadratic form.
+Neither width bound is automatic for maximizers.
+
 [WT1–WT4](THREE_CELL_WIDTH_TRACE.md) give a quantitative comparison
 for \(.93\le r<1\). Through .98 it suffices to have Euclidean
 width deviation at most .00005 on the retained radii. For every

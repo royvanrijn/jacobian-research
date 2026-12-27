@@ -407842,7 +407842,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
+            "sha256": "0fa204c00cd515b2e888b2954ba6051881f1add27c8e05ae7fac5ba63c983eae",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -408999,11 +408999,16 @@
             "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
             "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
             "locator": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF1–RWF5 combine cap score levels with a change of Gaussian scale. Conditional uniform width tolerance .00557 through .98, or .00197 with the stated cutoff and sparse exceptions. Automatic entry remains open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use RWF3–RWF5 to test entry or charge only the radii exceeding the changed-scale width bound, coupling their price to the actual angular deficit. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414452,7 +414457,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
+            "sha256": "0fa204c00cd515b2e888b2954ba6051881f1add27c8e05ae7fac5ba63c983eae",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415609,9 +415614,14 @@
             "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
             "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
             "locator": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF1–RWF5 combine cap score levels with a change of Gaussian scale. Conditional uniform width tolerance .00557 through .98, or .00197 with the stated cutoff and sparse exceptions. Automatic entry remains open."
           }
         ],
-        "next_action": "Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use RWF3–RWF5 to test entry or charge only the radii exceeding the changed-scale width bound, coupling their price to the actual angular deficit. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454494,7 +454504,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
+            "sha256": "0fa204c00cd515b2e888b2954ba6051881f1add27c8e05ae7fac5ba63c983eae",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -454701,10 +454711,15 @@
             "path": "plurality-stability/THREE_CELL_PAIRED_POLAR_FLOW.md",
             "sha256": "d85d54b3ecf2d25b91ef99798a8be6e7fd5de941ee523562a8979b1965ca3ade",
             "locator": "PPF1–PPF6 give joint polar tests at finite noise, a conditional width exclusion through angle .003 and a direct triangle comparison sharp to leading order on the fixed translated core. The uniform small-width obstruction persists after price optimization."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF1–RWF5 combine cap score levels with a change of Gaussian scale. Conditional uniform width tolerance .00557 through .98, or .00197 with the stated cutoff and sparse exceptions. Automatic entry remains open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use RWF3–RWF5 to test entry or charge only the radii exceeding the changed-scale width bound, coupling their price to the actual angular deficit. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -499903,6 +499918,151 @@
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
             "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR8–RR9 and RR12 second derivative formula"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL",
+        "title": "An explicit inverse estimate at a single cap score level",
+        "kind": "claim",
+        "scope": "For two circular sets with C+p <= 1, threshold margin >= 3.8D and centered cap deficit I <= D^2/12, the second set lies within symmetric difference sqrt(8I) of an arc of its mass. D is positive.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF1 score levels and rescaling"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "Directed scalar checks for RWF1 score levels and rescaling"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-PRICED-HALF-CIRCLE",
+        "title": "Angular compatibility by pricing the two half-circle masses",
+        "kind": "claim",
+        "scope": "For any circular partitions within Euclidean width distance delta <= .00625 of equal thirds and width difference D, the centered cap deficit is at least D^2/12 on D <= c <= 1/3 - 8.42 delta.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF2 (3)–(5)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "Directed scalar checks for RWF2 (3)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CAP_ACTION.md",
+            "sha256": "8ae9a17942c7c0f855f13bcd5bc6718603512afbf505f7f816f2a20c723d6002",
+            "locator": "CA1"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
+            "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
+            "locator": "UC1 accounting on cyclic spans"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+        "title": "A compatible width form at a changed Gaussian scale",
+        "kind": "claim",
+        "scope": "For .93 <= r < 1 and delta <= min(.00625,.028 sqrt(1-r^2)), the actual pair gain on good radii satisfies (6). The full surrogate satisfies (7) with q=r(1-79 delta^2), Gaussian scale s=(1-q^2)/(1-r^2) and a localized error.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF3 (6)–(7)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "Directed scalar checks for RWF3 (6)–(7)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+            "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+            "locator": "Centered arc primitive"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md",
+            "sha256": "e89474bfd58d9d07382339220145d4f93e862984e137e10be0b639b44c5570db",
+            "locator": "LO3 square identity"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+        "title": "Strict comparison in a uniform width neighborhood across the upper gap",
+        "kind": "claim",
+        "scope": "For balanced ordinary measurable planar three-cell partitions at .93 <= r < 1, Euclidean circular width deviation <= min(.00625,.028 sqrt(1-r^2)) a.e. implies strict comparison unless a regular tripod up to symmetries and null sets. In particular .00557 suffices through .98. No assertion of automatic entry.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF4 (8)–(10) and (1)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "Directed scalar checks for RWF4 (8)–(10) and (1)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equal-width equality"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RELATIVE-WIDTH-CUTOFF",
+        "title": "A relative width bound allowing arbitrary exterior slices",
+        "kind": "claim",
+        "scope": "In the RWF4 setting let h=sqrt(1-r^2), T=max(12,2.4/h) and x be physical radius divided by sqrt(2). It suffices to have Euclidean width deviation <= .12h/T on [0,T] outside a set of length <= 10^(-5) h^5. Exterior unrestricted. The tolerance is at least .00197 through .98.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF5 (11)–(14) and (2)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "Directed scalar checks for RWF5 (11)–(14) and (2)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+            "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+            "locator": "RC2 mixed and sparse rows"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BERNSTEIN_WIDTH_PRICES.md",
+            "sha256": "2056e5781b4a77255c84430ec50a49a785b22e579500039d4f2edc3c2cc1b539",
+            "locator": "BWP1 (2) and tilted square"
           }
         ]
       }
@@ -741487,7 +741647,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
+          "sha256": "0fa204c00cd515b2e888b2954ba6051881f1add27c8e05ae7fac5ba63c983eae",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -741502,7 +741662,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
+          "sha256": "0fa204c00cd515b2e888b2954ba6051881f1add27c8e05ae7fac5ba63c983eae",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -778639,6 +778799,69 @@
           "path": "factorial/image-rigidity/MULTIVARIATE_LOG_MOMENT_PATHS.md",
           "sha256": "61724f9024098b2ecc06dfe2bfe9a9f531dd2ab65cd0adbce2c034ee1d1a61ee",
           "locator": "Opening theorem, logarithmic bounds (1)–(5), coprimality argument, single-root bound (6)–(8) and sufficient tests (9)–(11)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PRICED-HALF-CIRCLE",
+        "premises": [
+          "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+          "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL",
+          "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-PRICED-HALF-CIRCLE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+          "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+          "locator": "RWF2 (3)–(5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+        "premises": [
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+          "PIS-THREE-CELL-PRICED-HALF-CIRCLE"
+        ],
+        "conclusion": "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+          "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+          "locator": "RWF3 (6)–(7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE"
+        ],
+        "conclusion": "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+          "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+          "locator": "RWF4 (8)–(10) and (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RELATIVE-WIDTH-CUTOFF",
+        "premises": [
+          "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+          "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+          "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+          "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+        ],
+        "conclusion": "PIS-THREE-CELL-RELATIVE-WIDTH-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+          "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+          "locator": "RWF5 (11)–(14) and (2)"
         },
         "dependency_coverage": "partial"
       }
@@ -875281,6 +875504,14 @@
               "locator": "A sharp penalty for a circular cap",
               "role": "application_unverified",
               "application_locator": "Proposition 11.1"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+              "locator": "RWF1 comparison with Proposition 11.1 for strictly admissible triples. The shrinking-margin estimate is proved directly.",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1193437,7 +1193668,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3015c45cccaf179831815cc04d0d202670a30977853e435f2fb72421d8872251",
+          "sha256": "0fa204c00cd515b2e888b2954ba6051881f1add27c8e05ae7fac5ba63c983eae",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1193930,7 +1194161,12 @@
             "PIS-THREE-CELL-PAIRED-POLAR-EXCLUSION",
             "PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE",
             "PIS-THREE-CELL-PAIRED-POLAR-BLUR",
-            "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION"
+            "PIS-THREE-CELL-PAIRED-POLAR-OBSTRUCTION",
+            "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL",
+            "PIS-THREE-CELL-PRICED-HALF-CIRCLE",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-CUTOFF"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1251676,6 +1251912,58 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed bounds on the PPF2 constants, PPF3 all-phase costs and TV neighborhood and PPF6 obstruction constants."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+          "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL",
+            "PIS-THREE-CELL-PRICED-HALF-CIRCLE",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-CUTOFF"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+            "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+            "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "RWF1–RWF5 combine cap score levels with a change of Gaussian scale. Conditional uniform width tolerance .00557 through .98, or .00197 with the stated cutoff and sparse exceptions. Automatic entry remains open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+          "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL",
+            "PIS-THREE-CELL-PRICED-HALF-CIRCLE",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-CUTOFF"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+            "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+            "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of the cap interval union, Hermite trace, changed measure and cutoff costs in RWF1–RWF5."
         }
       ]
     },
