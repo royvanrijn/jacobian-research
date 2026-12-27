@@ -408870,7 +408870,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "5b9046692eddb70a4fc6bfed459bc7dce33997cdd4d11b9acd9a58da063584aa",
+            "sha256": "c87034ede7de64e70156746f31092b597772a20b0bf01945e6d1580bf1ff6d3e",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -410077,11 +410077,16 @@
             "path": "plurality-stability/THREE_CELL_ANNULAR_WIDTH.md",
             "sha256": "a898925de9116dc2b2b57d5ad20a5233496644081c8909286249ab03e1656261",
             "locator": "AWC1–AWC4 give an annular inequality for arbitrary widths and a comparison with an unrestricted pure or fragmented center and unrestricted far tail. The annular and missing-label terms remain uncontrolled for general maximizers."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC1–OWC5 isolate the origin score and exterior shortfalls in a uniform inequality with no equal-width anchoring. General maximizers remain uncontrolled."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -415530,7 +415535,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "5b9046692eddb70a4fc6bfed459bc7dce33997cdd4d11b9acd9a58da063584aa",
+            "sha256": "c87034ede7de64e70156746f31092b597772a20b0bf01945e6d1580bf1ff6d3e",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -416737,9 +416742,14 @@
             "path": "plurality-stability/THREE_CELL_ANNULAR_WIDTH.md",
             "sha256": "a898925de9116dc2b2b57d5ad20a5233496644081c8909286249ab03e1656261",
             "locator": "AWC1–AWC4 give an annular inequality for arbitrary widths and a comparison with an unrestricted pure or fragmented center and unrestricted far tail. The annular and missing-label terms remain uncontrolled for general maximizers."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC1–OWC5 isolate the origin score and exterior shortfalls in a uniform inequality with no equal-width anchoring. General maximizers remain uncontrolled."
           }
         ],
-        "next_action": "Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -455622,7 +455632,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "5b9046692eddb70a4fc6bfed459bc7dce33997cdd4d11b9acd9a58da063584aa",
+            "sha256": "c87034ede7de64e70156746f31092b597772a20b0bf01945e6d1580bf1ff6d3e",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -455879,10 +455889,15 @@
             "path": "plurality-stability/THREE_CELL_ANNULAR_WIDTH.md",
             "sha256": "a898925de9116dc2b2b57d5ad20a5233496644081c8909286249ab03e1656261",
             "locator": "AWC1–AWC4 give an annular inequality for arbitrary widths and a comparison with an unrestricted pure or fragmented center and unrestricted far tail. The annular and missing-label terms remain uncontrolled for general maximizers."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC1–OWC5 isolate the origin score and exterior shortfalls in a uniform inequality with no equal-width anchoring. General maximizers remain uncontrolled."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -503292,6 +503307,119 @@
         "origin": "internal",
         "topics": [
           "jacobian"
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ORIGIN-WIDTH-ROW",
+        "title": "Uniform signed row estimate after removing the origin feature",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1, all bounded measurable circular deviations satisfy (4) with L(x) > .08rx for x>0 in the three pair types (3). The model dominates the aligned integrand whenever all fractions at outer endpoints are at least 1/6.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC1 (3) and OWC2 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_origin_width.py",
+            "sha256": "86e91c250f449d83712fad177475d11a883aa6786683aa8f0a5ec8f5fdd6f779",
+            "locator": "Directed scalar checks for OWC1 (3) and OWC2 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md",
+            "sha256": "ba5164af2b1a93cb4a7629cbbe379671827e21b11b8889df9912d5eac6917427",
+            "locator": "Sharp angular inequality SP2"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ORIGIN-WIDTH",
+        "title": "One origin score and an exterior width test throughout the upper gap",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1, (2) holds for all ordinary planar three-cell partitions. The score and two width floors in (1) imply strict comparison unless a tripod, with arbitrary angular patterns and no pointwise restrictions inside h or beyond 16.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC1 (1)–(2) and OWC3 residual and drift"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_origin_width.py",
+            "sha256": "86e91c250f449d83712fad177475d11a883aa6786683aa8f0a5ec8f5fdd6f779",
+            "locator": "Directed scalar checks for OWC1 (1)–(2) and OWC3 residual and drift"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANNULAR_WIDTH.md",
+            "sha256": "a898925de9116dc2b2b57d5ad20a5233496644081c8909286249ab03e1656261",
+            "locator": "AWC1 comparison and AWC3–AWC4 drift"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
+            "locator": "First harmonic loss GAC2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "Negative Taylor bound CWF1"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ORIGIN-WIDTH-TIE",
+        "title": "Necessary price or displacement of any adjusted tie under exterior width floors",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1 any competitive planar balanced nontripod meeting the two floors in (1) satisfies the strict OWC4 tie bound at every adjusted triple tie. The local aligned obstruction exceeds the score threshold when scaled to meet both floors.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC4 tie inequality and obstruction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_PRESSURE_RADIAL_MODE.md",
+            "sha256": "97c65d92a632107d8d8bce70fd47b17bf230c47c73b47d515e31c89f6c4bbee1",
+            "locator": "Displacement JP2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md",
+            "sha256": "e89474bfd58d9d07382339220145d4f93e862984e137e10be0b639b44c5570db",
+            "locator": "Positive aligned truncations"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ORIGIN-WIDTH-CENTERS",
+        "title": "Moving the Gaussian width test and cancelling the winning prices",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1 an actual balanced planar nontripod maximizer obeys the strict translated inequality (6) for every finite family balanced in translated mass. At most three centers suffice in a finite test. Centers with nonpositive cost lie in one open mass half-plane and opposite mass directions are available on every translation circle.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+            "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+            "locator": "OWC5 (6), contraction and mass directions"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md",
+            "sha256": "2e7d657f2f3b1c48c560ac2f2297be7d5f5aee4e2cabee2082174f0dc0aa2057",
+            "locator": "TD1–TD5 energy, uniqueness and degree"
+          }
         ]
       }
     ],
@@ -744879,7 +745007,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "5b9046692eddb70a4fc6bfed459bc7dce33997cdd4d11b9acd9a58da063584aa",
+          "sha256": "c87034ede7de64e70156746f31092b597772a20b0bf01945e6d1580bf1ff6d3e",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -744894,7 +745022,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "5b9046692eddb70a4fc6bfed459bc7dce33997cdd4d11b9acd9a58da063584aa",
+          "sha256": "c87034ede7de64e70156746f31092b597772a20b0bf01945e6d1580bf1ff6d3e",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -783641,6 +783769,70 @@
           "locator": "Theorem PlaneAllLevelResidueControl."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ORIGIN-WIDTH-ROW",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-POSITIVE-CIRCULAR-TAYLOR-COEFFICIENT"
+        ],
+        "conclusion": "PIS-THREE-CELL-ORIGIN-WIDTH-ROW",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+          "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+          "locator": "OWC1 (3) and OWC2 (4)–(5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ORIGIN-WIDTH",
+        "premises": [
+          "PIS-THREE-CELL-ANNULAR-FAR-DRIFT",
+          "PIS-THREE-CELL-ANNULAR-MIXED-WIDTH",
+          "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+          "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
+          "PIS-THREE-CELL-ORIGIN-WIDTH-ROW"
+        ],
+        "conclusion": "PIS-THREE-CELL-ORIGIN-WIDTH",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+          "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+          "locator": "OWC1 (1)–(2) and OWC3 residual and drift"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ORIGIN-WIDTH-TIE",
+        "premises": [
+          "PIS-THREE-CELL-DISPLACED-JUNCTION-PRICE-RADIAL-FEATURE",
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+          "PIS-THREE-CELL-ORIGIN-WIDTH"
+        ],
+        "conclusion": "PIS-THREE-CELL-ORIGIN-WIDTH-TIE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+          "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+          "locator": "OWC4 tie inequality and obstruction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ORIGIN-WIDTH-CENTERS",
+        "premises": [
+          "PIS-THREE-CELL-ORIGIN-WIDTH",
+          "PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED",
+          "PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-ORIGIN-WIDTH-CENTERS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+          "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+          "locator": "OWC5 (6), contraction and mass directions"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1199577,7 +1199769,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "5b9046692eddb70a4fc6bfed459bc7dce33997cdd4d11b9acd9a58da063584aa",
+          "sha256": "c87034ede7de64e70156746f31092b597772a20b0bf01945e6d1580bf1ff6d3e",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1200114,7 +1200306,11 @@
             "PIS-THREE-CELL-RADIAL-DEFECT",
             "PIS-THREE-CELL-ANNULAR-MIXED-WIDTH",
             "PIS-THREE-CELL-ANNULAR-FAR-DRIFT",
-            "PIS-THREE-CELL-ANNULAR-WIDTH"
+            "PIS-THREE-CELL-ANNULAR-WIDTH",
+            "PIS-THREE-CELL-ORIGIN-WIDTH-ROW",
+            "PIS-THREE-CELL-ORIGIN-WIDTH",
+            "PIS-THREE-CELL-ORIGIN-WIDTH-TIE",
+            "PIS-THREE-CELL-ORIGIN-WIDTH-CENTERS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1258894,6 +1259090,52 @@
           ],
           "gaps": [],
           "explanation": "Character exactness for arbitrary separated rational weights and a smooth family in which all level residues miss the period obstruction."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ORIGIN_WIDTH.md",
+          "sha256": "b2f05f6cded4b037c4af2a9af556fc392f0c1c6ac9289fd331fb665d6dd142df",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ORIGIN-WIDTH-ROW",
+            "PIS-THREE-CELL-ORIGIN-WIDTH",
+            "PIS-THREE-CELL-ORIGIN-WIDTH-TIE",
+            "PIS-THREE-CELL-ORIGIN-WIDTH-CENTERS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-POSITIVE-CIRCULAR-TAYLOR-COEFFICIENT",
+            "PIS-THREE-CELL-ANNULAR-MIXED-WIDTH",
+            "PIS-THREE-CELL-ANNULAR-FAR-DRIFT",
+            "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-DISPLACED-JUNCTION-PRICE-RADIAL-FEATURE",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION",
+            "PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "OWC1–OWC5 isolate the origin score and exterior shortfalls in a uniform inequality with no equal-width anchoring. General maximizers remain uncontrolled."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_origin_width.py",
+          "sha256": "86e91c250f449d83712fad177475d11a883aa6786683aa8f0a5ec8f5fdd6f779",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ORIGIN-WIDTH-ROW",
+            "PIS-THREE-CELL-ORIGIN-WIDTH"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-POSITIVE-CIRCULAR-TAYLOR-COEFFICIENT",
+            "PIS-THREE-CELL-ANNULAR-FAR-DRIFT",
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of all three kernel types, Rayleigh moment rows and tail bounds in OWC1–OWC3."
         }
       ]
     },

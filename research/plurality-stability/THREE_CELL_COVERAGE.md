@@ -746,6 +746,18 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Origin scores OWC1–OWC5](THREE_CELL_ORIGIN_WIDTH.md)
+replace the equal-thirds annulus by one vector measurement
+throughout \(.9335\le r<1\). With \(h=\sqrt{1-r^2}\),
+\(z(x)=P(hx)-\mathbf1/3\), \(d\nu=xe^{-x^2/2}dx\), the condition
+\(|\int z\,d\nu|^2\le .04r\int x|z|^2d\nu\) suffices with
+fractions at least \(1/6\) for \(h\le R<10.4\) and \(1/5\)
+for \(10.4\le R<16\). The inner disk and far tail have no
+pointwise condition. Equation (2) retains the angular loss
+and quantifies width shortfalls for all partitions. Equation (6)
+cancels the prices using at most three translated centers. Controlling
+both the score and shortfalls for arbitrary maximizers remains open.
+
 [Annular widths AWC1–AWC4](THREE_CELL_ANNULAR_WIDTH.md)
 charge distributed changes at \(.9335\le r<1\) to one
 noise-scale annulus, missing labels and an exterior correction
