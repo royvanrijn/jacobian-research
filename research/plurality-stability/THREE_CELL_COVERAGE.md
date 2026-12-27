@@ -746,6 +746,15 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Annular widths AWC1–AWC4](THREE_CELL_ANNULAR_WIDTH.md)
+charge distributed changes at \(.9335\le r<1\) to one
+noise-scale annulus, missing labels and an exterior correction
+in (2). With \(h=\sqrt{1-r^2}\), equal circular thirds at
+\(.1h\le R<2h\), a width floor \(1/6\) at \(2h\le R<10.4\)
+and \(1/5\) at \(10.4\le R<16\) suffice for strict comparison
+unless the partition is a tripod. The inner disk, far tail
+and angular assignments are arbitrary. General entry remains open.
+
 [Radial defect concentration RDC1–RDC4](THREE_CELL_RADIAL_DEFECT.md)
 cover the whole middle interval under one concentration test.
 For \(.9335\le r<1\), \(h=\sqrt{1-r^2}\), all balanced planar
