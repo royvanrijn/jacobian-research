@@ -34139,7 +34139,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and one of three remaining normalized shapes. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and normalized vertex (10,50) or (12,33). The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -41158,6 +41158,62 @@ Tracked obligations from the catalogue:
 [Three candidate rows for a minimal plane counterexample through degree 185](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
 
 **Exact scope:** A noninvertible characteristic-zero plane Keller pair of maximum total degree at most 185 would yield a minimal representative of maximum degree 180 in row A, F or I. The remaining shapes at vertices (10,50), (15,45) and (12,33) are open. The unconditional inversion bound remains 179.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-ELEVENFOLD-MOMENT
+
+[Five degree-22 Davenport–Zannier classes have nonzero second moments](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md)
+
+**Exact scope:** The degree-22 and degree-33 scalar pair of form xi A(xi^3), B(xi^3) with nonzero constant weighted bracket has five complex scaling classes. The sum of the squared second values at the first roots never vanishes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-RECIPROCAL-QUADRATIC-CUBIC
+
+[A quadratic and a cubic with prescribed Jacobian in a reciprocal variable](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md)
+
+**Exact scope:** Exclude polynomial outputs of degrees two and three in r with Jacobian k w r^4 + L r^3 + L2 r^2 + L1 r + L0, k L0 nonzero, under the stated degree bounds, zeros and first coefficient identity at w=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-180-ELEVENFOLD-EXCLUSION
+
+[The elevenfold (15,45) face cannot have a Keller completion](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md)
+
+**Exact scope:** In the rectangles with vertices u(15,45) for u=2,3, exclude the (4,-1) base y^(-15) t^4 (t-C)^11 for t=x y^4 and C nonzero. A trace forces a polynomial chart. A second coordinate change yields the quadratic and cubic obstruction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-185-TWO-ROWS
+
+[Two candidate rows for a minimal plane counterexample through degree 185](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md)
+
+**Exact scope:** A noninvertible characteristic-zero plane Keller pair of maximum total degree at most 185 would yield a minimal representative at degree 180 with normalized vertex (10,50) or (12,33), rows A and I respectively. The three second-face partitions of A remain. Unconditional inversion holds through 179.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

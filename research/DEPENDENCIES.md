@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21532 claim/source nodes, 17461 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 739; proved: 20559.
+The graph contains 21540 claim/source nodes, 17465 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 739; proved: 20567.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 137 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3263,7 +3263,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and one of three remaining normalized shapes. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and normalized vertex (10,50) or (12,33). The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -3806,6 +3806,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-DEGREE-180-THREE-BRANCHES](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-DEGREE-180-TWO-BRANCHES](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-DEGREE-185-REDUCTION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-ELEVENFOLD-MOMENT](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-RECIPROCAL-QUADRATIC-CUBIC](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-180-ELEVENFOLD-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-185-TWO-ROWS](jacobian/planar-degree-frontier/PLANAR_ELEVENFOLD_RECIPROCAL.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4342,7 +4346,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1458 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1466 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
