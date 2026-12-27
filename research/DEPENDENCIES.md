@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21905 claim/source nodes, 17731 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 20911; unmapped: 1.
+The graph contains 21909 claim/source nodes, 17735 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 20915; unmapped: 1.
 
 The complete endpoint inventory contains 934 records. Curated topic obligation lists omit 140 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9108,7 +9108,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Mordell ray spaces have a complete tame-plus-wild basis, normalized pairwise variation and exact full local-symbol evaluation. MCT13 proves a terminating full-matrix algorithm for every admissible parameter, including the wild coordinate, without supplied norm witnesses. Practical quantitative bounds, a Frobenius-only rule with all reference constants evaluated and standard Weil-sign calibration remain open. MCT15-MCT16 independently realize every alternating block on 2r fixed tame coordinates by one moving inert prime; nonsingular targets give infinitely many curves with rank<=1 and dim Sha[3]>=2r. These are internal written proofs with finite exact arithmetic controls where specified, without independent replay, formal verification or external review. MCT18 gives a quadratic point sequence and four exact rank-one controls, all with Sha[3^infinity]=(Z/3)^2. At every nonsingular target MCT19 gives reduced three-primary Sha=(Z/3)^(2r), possible divisible Sha corank1-rank, full3-primary Selmer=Q3/Z3 plus (Z/3)^(2r), and Sel_(3^n)=Z/3^n plus (Z/3)^(2r) for all n>=1. MCT19 alone leaves one divisible Selmer direction unidentified; MCT20 now identifies it with rational rank one by the accepted converse. The OpenAI all-prime converse is accepted as an external theorem. MCT20 now gives analytic and rational rank1, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and full Selmer corank1 at every prime for every nonsingular target. The exact-rank-one existence gap is resolved. OA1--OA4 remain retrospective source-review tasks and do not block these consequences; Kriz repair is unnecessary. Quadratic prime values with the additional Frobenius condition are a separate sufficient alternative; finite controls do not establish that infinitude. MCT21 now sums all nonsingular fixed blocks to obtain delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational moving primes, tending to 5.3250381386... percent; r and R0 are fixed first. This is the exact density of the selected block subfamily, and a lower natural density for the established rank-one arithmetic outcome. MCT22–MCT23 give the exact derivative under the October input or the December comparisons. The normalized derivative after real scaling is a square with exact three-adic valuation 2r. The October proof audit remains separate.
 
-**Authored scope assessment:** Erdős #365: a coefficient-uniform cubic Thue application bounds the fixed (R_D,Q_D) fiber by O(d(R_D)d(Q_D)) without a unit or common-divisor height cap. It gives a summable critical logarithmic sector with a loglog saving and polynomial period counts on Q_D<=tau_D^B for each fixed B>0. The complementary weighted rate and unrestricted polynomial period count remain open.
+**Authored scope assessment:** For Erdős #365 the joint radical estimate bounds each fixed Q fiber uniformly when T>=D^(1+delta), including nonfundamental solutions. The Pell rate has a power-saving tail for epsilon_D<=D^alpha with alpha<3/2 or Q_D<=R_D^(1-eps) with eps>0. Every fixed polynomial unit range has a logarithmic law, including Q_D<=tau_D^B for fixed B. The rate and polylogarithmic count remain open without a cutoff. The separate uniform Thue argument bounds all fixed (R,Q) fibers.
 
 **Authored scope assessment:** Erdős #675: compatible safe assignments of square witnesses at all negative sites have joint modulus at least exp((2+o(1))*sqrt(N)). Their least positive CRT representatives remain uncontrolled; the actual return 2376 through 49 has modulus 44100. No lower exponent beyond Ho's c<25/72 is obtained.
 
@@ -11226,6 +11226,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ABC-RECIPROCAL-GENUS-TWO-REAL-AND-VALUATION-OBSTRUCTIONS](arithmetic/ABC_RECIPROCAL_GENUS_TWO_TANGENT_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-RECIPROCAL-GENUS-TWO-INFINITE-RELAXED-QUADRATIC-FIELDS](arithmetic/ABC_RECIPROCAL_GENUS_TWO_TANGENT_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-GENUS-TWO-WEIGHTED-DEGREE-TWO-PROJECTION-CLASSIFICATION](arithmetic/ABC_RECIPROCAL_GENUS_TWO_TANGENT_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS365-JOINT-PERIOD-QUOTIENT-FIBERS](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS365-CRITICAL-LOGARITHMIC-QUOTIENT-TAIL](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS365-POLYNOMIAL-QUOTIENT-PERIOD-COUNT](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md) | proved | partial | none in declared routes |
@@ -13174,7 +13178,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7253 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7257 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

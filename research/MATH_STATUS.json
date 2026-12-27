@@ -135102,6 +135102,146 @@
           "artifact_hash": null
         },
         {
+          "id": "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+          "title": "One fixed radical divisor for Pell solutions in Erdős #365",
+          "state": "proved",
+          "scope": "For positive integral T^2-DU^2=1 with squarefree D>1 put H=gcd(D,U), R=D/H, Q=U/H, K=rad(DU)/D. At T>=D^(1+delta), delta>0 fixed, there are O_delta(1) triples for each fixed K, or each fixed rad(Q) or Q. For T<=D^A and b|D, R/b<=D^(1/2-theta), there are O_(A,theta)(1) triples per b, uniformly over b>=1 for fixed A>=1 and 0<theta<1/2. Neither estimate requires fundamentality.",
+          "canonical_source": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "checker": "arithmetic/verify_erdos365_radical.py",
+          "artifact_hash": "sha256:f5f47c87086968f0799fd395f10c2484cd63e14fa7b391fed45141d2440807ad",
+          "evidence": [
+            "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+            "arithmetic/verify_erdos365_radical.py",
+            "arithmetic/verify_arithmetic_endpoint_joint_controls.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written deduction from the shared radical estimate. Internal Python 3.12.3 checks for all traces 2 through 100000 test identities and divisor choices only. No formal check or independent review of the Pell deduction.",
+          "bounds": [
+            {
+              "quantity": "Pell triples per fixed K, rad(Q) or Q",
+              "domain": "Squarefree D>1, T,U positive, T^2-DU^2=1, T>=D^(1+delta), fixed delta>0.",
+              "sense": "upper",
+              "expression": "O_delta(1)"
+            },
+            {
+              "quantity": "Pell triples per fixed b",
+              "domain": "Squarefree D>1, T,U positive, T^2-DU^2=1, T<=D^A, b|D, R/b<=D^(1/2-theta), fixed A>=1, 0<theta<1/2.",
+              "sense": "upper",
+              "expression": "O_(A,theta)(1)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+          "title": "Power savings for Pell units below exponent 3/2 and quotients below R",
+          "state": "proved",
+          "scope": "For W<=D<2W squarefree, sum H_D is O(W^(1-s+eta)) for each eta>0. For epsilon_D<=D^alpha with 1/2<=alpha<3/2 take s=min(1/6,3/2-alpha). For K_D=rad(DU_D)/D<=R_D^(1-eps), including Q_D<=R_D^(1-eps), 0<eps<=1, take s=min(1/6,eps/2) with no lower cutoff on R_D. Each restricted rate S converges and the count is S Y+O(Y^(1/(1+sigma))) for every 0<sigma<s.",
+          "canonical_source": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "checker": "arithmetic/verify_erdos365_radical.py",
+          "artifact_hash": "sha256:f5f47c87086968f0799fd395f10c2484cd63e14fa7b391fed45141d2440807ad",
+          "evidence": [
+            "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+            "arithmetic/verify_erdos365_radical.py",
+            "arithmetic/verify_arithmetic_endpoint_joint_controls.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written deduction from the shared radical estimate. Internal Python 3.12.3 checks for all traces 2 through 100000 test identities and divisor choices only. No formal check or independent review of the Pell deduction.",
+          "bounds": [
+            {
+              "quantity": "sum H_D",
+              "domain": "Squarefree W<=D<2W, epsilon_D<=D^alpha, fixed 1/2<=alpha<3/2, eta>0.",
+              "sense": "upper",
+              "expression": "O_(alpha,eta)(W^(1-min(1/6,3/2-alpha)+eta))"
+            },
+            {
+              "quantity": "sum H_D/(D log epsilon_D)",
+              "domain": "Squarefree W<=D<2W, rad(DU_D)/D<=R_D^(1-eps), fixed 0<eps<=1, eta>0.",
+              "sense": "upper",
+              "expression": "O_(eps,eta)(W^(-min(1/6,eps/2)+eta)/log W)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW",
+          "title": "Summable Pell rates on every fixed polynomial unit range",
+          "state": "proved",
+          "scope": "Uniformly for M>=2 the number of positive integral Pell solutions with squarefree D>1, M<=R<2M and T<=D^A is O_A(M/log(2M)) for fixed A>=1. For any fixed subset of kernels with T_D<=D^A the weighted tail for D>Z is O_A(1/log Z), period count O_A(Y/log^2(2Y)), and pair count S Y+O_A(Y/log(2Y)) with finite rate S. This includes rad(DU_D)/D<=tau_D^B and hence Q_D<=tau_D^B for each fixed B>0, with B-dependent constants. No uniformity as the exponent grows.",
+          "canonical_source": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "checker": "arithmetic/verify_erdos365_radical.py",
+          "artifact_hash": "sha256:f5f47c87086968f0799fd395f10c2484cd63e14fa7b391fed45141d2440807ad",
+          "evidence": [
+            "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+            "arithmetic/verify_erdos365_radical.py",
+            "arithmetic/verify_arithmetic_endpoint_joint_controls.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written deduction from the shared radical estimate. Internal Python 3.12.3 checks for all traces 2 through 100000 test identities and divisor choices only. No formal check or independent review of the Pell deduction.",
+          "bounds": [
+            {
+              "quantity": "Pell triples with M<=R<2M",
+              "domain": "Squarefree D>1, T,U positive, T^2-DU^2=1, M>=2, T<=D^A, fixed A>=1.",
+              "sense": "upper",
+              "expression": "O_A(M/log(2M))"
+            },
+            {
+              "quantity": "tail of sum H_D/(D log epsilon_D)",
+              "domain": "Squarefree D>Z>=2, T_D<=D^A, fixed A>=1.",
+              "sense": "upper",
+              "expression": "O_A(1/log Z)"
+            },
+            {
+              "quantity": "Pell period count",
+              "domain": "Squarefree D>1, tau_D<=Y, T_D<=D^A, fixed A>=1, Y>=2.",
+              "sense": "upper",
+              "expression": "O_A(Y/log^2(2Y))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT",
+          "title": "Uniform Pell period count by primes outside the kernel",
+          "state": "proved",
+          "scope": "Uniformly for Y>=2 and V>=1, the number of squarefree D>1 with tau_D<=Y and rad(DU_D)/D<=V is O_eta(V+Y^(5/7+eta)) for each eta>0. In particular this holds with Q_D<=V.",
+          "canonical_source": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "checker": "arithmetic/verify_erdos365_radical.py",
+          "artifact_hash": "sha256:f5f47c87086968f0799fd395f10c2484cd63e14fa7b391fed45141d2440807ad",
+          "evidence": [
+            "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+            "arithmetic/verify_erdos365_radical.py",
+            "arithmetic/verify_arithmetic_endpoint_joint_controls.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written deduction from the shared radical estimate. Internal Python 3.12.3 checks for all traces 2 through 100000 test identities and divisor choices only. No formal check or independent review of the Pell deduction.",
+          "bounds": [
+            {
+              "quantity": "Pell period count",
+              "domain": "Squarefree D>1, tau_D<=Y, rad(DU_D)/D<=V, Y>=2, V>=1, eta>0.",
+              "sense": "upper",
+              "expression": "O_eta(V+Y^(5/7+eta))"
+            }
+          ]
+        },
+        {
           "id": "ARITH-ERDOS365-JOINT-PERIOD-QUOTIENT-FIBERS",
           "title": "Uniform joint fibers of the Pell period ratio and unit quotient",
           "state": "proved",
@@ -162294,7 +162434,7 @@
         "Singular balanced six-cycles have a coherent-gcd upper tail below the trivial bound for G above B^(13/4), with B=2T. The T^2 budget holds for G>=B^(43/12).",
         "Three complementary edge gcds force unit square congruences on actual continuation roots. This counts the singular T^2 sector at g_*>=B^(41/12), and at g_*>=B^(11/4+b/3) when the four-edge divisor product is at most B^b.",
         "Mordell ray spaces have a complete tame-plus-wild basis, normalized pairwise variation and exact full local-symbol evaluation. MCT13 proves a terminating full-matrix algorithm for every admissible parameter, including the wild coordinate, without supplied norm witnesses. Practical quantitative bounds, a Frobenius-only rule with all reference constants evaluated and standard Weil-sign calibration remain open. MCT15-MCT16 independently realize every alternating block on 2r fixed tame coordinates by one moving inert prime; nonsingular targets give infinitely many curves with rank<=1 and dim Sha[3]>=2r. These are internal written proofs with finite exact arithmetic controls where specified, without independent replay, formal verification or external review. MCT18 gives a quadratic point sequence and four exact rank-one controls, all with Sha[3^infinity]=(Z/3)^2. At every nonsingular target MCT19 gives reduced three-primary Sha=(Z/3)^(2r), possible divisible Sha corank1-rank, full3-primary Selmer=Q3/Z3 plus (Z/3)^(2r), and Sel_(3^n)=Z/3^n plus (Z/3)^(2r) for all n>=1. MCT19 alone leaves one divisible Selmer direction unidentified; MCT20 now identifies it with rational rank one by the accepted converse. The OpenAI all-prime converse is accepted as an external theorem. MCT20 now gives analytic and rational rank1, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and full Selmer corank1 at every prime for every nonsingular target. The exact-rank-one existence gap is resolved. OA1--OA4 remain retrospective source-review tasks and do not block these consequences; Kriz repair is unnecessary. Quadratic prime values with the additional Frobenius condition are a separate sufficient alternative; finite controls do not establish that infinitude. MCT21 now sums all nonsingular fixed blocks to obtain delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational moving primes, tending to 5.3250381386... percent; r and R0 are fixed first. This is the exact density of the selected block subfamily, and a lower natural density for the established rank-one arithmetic outcome. MCT22–MCT23 give the exact derivative under the October input or the December comparisons. The normalized derivative after real scaling is a square with exact three-adic valuation 2r. The October proof audit remains separate.",
-        "Erdős #365: a coefficient-uniform cubic Thue application bounds the fixed (R_D,Q_D) fiber by O(d(R_D)d(Q_D)) without a unit or common-divisor height cap. It gives a summable critical logarithmic sector with a loglog saving and polynomial period counts on Q_D<=tau_D^B for each fixed B>0. The complementary weighted rate and unrestricted polynomial period count remain open.",
+        "For Erdős #365 the joint radical estimate bounds each fixed Q fiber uniformly when T>=D^(1+delta), including nonfundamental solutions. The Pell rate has a power-saving tail for epsilon_D<=D^alpha with alpha<3/2 or Q_D<=R_D^(1-eps) with eps>0. Every fixed polynomial unit range has a logarithmic law, including Q_D<=tau_D^B for fixed B. The rate and polylogarithmic count remain open without a cutoff. The separate uniform Thue argument bounds all fixed (R,Q) fibers.",
         "Erdős #675: compatible safe assignments of square witnesses at all negative sites have joint modulus at least exp((2+o(1))*sqrt(N)). Their least positive CRT representatives remain uncontrolled; the actual return 2376 through 49 has modulus 44100. No lower exponent beyond Ho's c<25/72 is obtained.",
         "MO3–MO4 simultaneously give real class 3-rank at least three, imaginary mirror rank at least four, at least forty complex cubic fields of fundamental discriminant -3D, three positive-rank twists of conductors 28D²,252D²,126D², and ≫ X^(1/12)/(log X)^2 distinct real discriminants. Real rank four is not proved. BS4 has the same class-rank and field-count lower bounds on slices where all elliptic bad primes split, with conductors 1540D²,13860D²,6930D². Those slices are disjoint from MO3 by splitting at 5 and 11; the field sets of the two inequivalent covers are not proved disjoint.",
         "The standalone manuscript “A genus-three hyperelliptic curve with rational Jacobian three-torsion of rank three” extracts HG1/HG5 for specialist review; review of this result precedes further extensions. HG1 answers the stated Levin–Yan–Wiljanen genus-three existence question, with specialist proof and historical-priority review still open; HG6 separately determines full torsion [3,6,12], while geometric simplicity remains outside this split example. HG2 has common conductor 10D², with unchanged counting exponents. HG5 identifies all 3^n-Selmer and 3^n-Sha groups for every quadratic twist of either genus-three gluing through a degree-2^9 isogeny, without assuming Sha finite. The genus-eleven Prym addition isogeny has degree 3^6 and does not give this prime-to-three transfer.",
@@ -372514,7 +372654,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Fixed fibers from a trace equation"
           }
         ]
@@ -372533,7 +372673,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Averaging over the cube kernel"
           }
         ]
@@ -372552,7 +372692,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Global bound from four estimates and Exact optimization"
           }
         ]
@@ -372749,12 +372889,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Opening statement and the unrestricted polylogarithmic question"
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic limit and the remaining count"
           },
           {
@@ -372786,7 +372926,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Global bound from four estimates and Exact optimization"
           }
         ],
@@ -373638,7 +373778,7 @@
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Global bound from four estimates, source application"
           }
         ]
@@ -373656,7 +373796,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Averaging over the cube kernel"
           }
         ]
@@ -373674,7 +373814,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Global bound from four estimates and Exact optimization"
           }
         ]
@@ -375749,7 +375889,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Fixed fibers, Global bound, and Internal review of the subquarter argument"
           }
         ],
@@ -377742,7 +377882,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Exact count by Pell periods"
           }
         ]
@@ -377760,7 +377900,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Exact count by Pell periods"
           }
         ],
@@ -377781,7 +377921,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic limit and the remaining count"
           }
         ],
@@ -377802,7 +377942,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic asymptotic for kernels with small common divisor"
           }
         ],
@@ -377823,12 +377963,17 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic limit and the remaining count"
+          },
+          {
+            "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+            "locator": "Joint radicals at the Pell solution, (365.R4)–(365.R7)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Bound or construct the kernels with simultaneously small R_D and log epsilon_D. The restricted logarithmic asymptotic controls gcd(D,U_D)<=B(log D)^b for every fixed B>0 and b<1/2. The logarithmic asymptotic for epsilon_D<=D^alpha, alpha<243/(172+sqrt(1153)), also controls these kernels even when their common divisor is large. A fixed finite union of algebraic curves of Pell solutions cannot produce superpolynomial growth, so a construction must leave every such fixed cover. Near-minimal units also have a logarithmic law under the subpower-multiplier lower cutoff in (365.M1). Equation (365.J4) gives O(Y V log(2V)) kernels with tau_D<=Y,Q_D<=V. For fixed B>0 the sector Q_D<=tau_D^B has polynomial period growth; bound the remaining Q_D>tau_D^B for at least one uniform B. The fiber bound imposes no height restriction on H_D."
+        "next_action": "For some fixed A,B>0 bound the remaining count at tau_D<=Y, T_D>D^A and K_D=rad(DU_D)/D>tau_D^B by a polynomial in Y. Equations (365.R6) and (365.R7) give O(Y/log^2(2Y)) on each fixed polynomial sector and O_eta(V+Y^(5/7+eta)) at K_D<=V respectively. A fixed finite union of algebraic curves of Pell solutions cannot produce superpolynomial growth."
       },
       {
         "id": "GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE",
@@ -377843,22 +377988,27 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic limit and the remaining count"
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (Larger small-unit range for the Pell rate)."
           },
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (A summable range with subpower period multipliers)."
+          },
+          {
+            "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+            "locator": "Joint radicals at the Pell solution, (365.R4)–(365.R7)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Bound the weighted sum of gcd(D,U_D)/(D log epsilon_D) on W<=D<2W outside the proved summable ranges. A bound O((log W)^(-1-eta)) for some fixed eta>0 suffices. In addition to the small-common-divisor, small-unit and subpower-multiplier ranges, (365.P1) gives a power-saving dyadic bound when R_D>=D^(5/16) and Q_D<=R_D^(1/5), and (365.S1) gives a summable tail when log R_D<=(log D)^a and Q_D<=(log D)^b for any fixed a,b>=0 with 2a+b<1. The critical boundary 2a+b=1 is now summable under the additional Q_D cutoff ell(D)^(-2-eta) in (365.J3). The unrestricted large-H_D, large-Q_D complement still needs its weighted estimate."
+        "next_action": "Bound the weighted sum of H_D/(D log epsilon_D) outside the summable sectors. For any fixed A,B>0 one may restrict to T_D>D^A and K_D=rad(DU_D)/D>tau_D^B by (365.R6), and exclude the small-common-divisor sector of (4). A bound O((log W)^(-1-eta)) on W<=D<2W for this residual sum suffices. The polynomial unit estimates lack uniformity as A grows."
       },
       {
         "id": "ARITH-ABC-OPTIMAL-LINEAR-DEGREE-NORM-ONE-TRACE-LIFT",
@@ -378265,7 +378415,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic asymptotic for small fundamental units, equation (6)"
           }
         ],
@@ -378286,7 +378436,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Logarithmic asymptotic for small fundamental units, equation (5)"
           }
         ],
@@ -378307,7 +378457,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Counting with the square factors fixed, equation (9)"
           }
         ],
@@ -378328,7 +378478,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Weighted count and summation, including the three ranges for h"
           }
         ],
@@ -378349,7 +378499,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (Small-unit asymptotic with the square factors fixed)."
           }
         ],
@@ -378370,7 +378520,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Counting on the auxiliary equation"
           }
         ],
@@ -378391,7 +378541,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Larger small-unit range for the Pell rate, equations (365.L1)–(365.L3)"
           }
         ],
@@ -378412,7 +378562,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (Larger small-unit range for the Pell rate)."
           }
         ],
@@ -378433,7 +378583,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Dependence of the point count on the degree, equation (365.M3)"
           }
         ],
@@ -378454,7 +378604,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (A summable range with subpower period multipliers)."
           }
         ],
@@ -378475,7 +378625,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (Weighted estimate with larger square factors)."
           }
         ],
@@ -378496,7 +378646,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Theorem (Weighted tail for very small period multipliers)."
           }
         ],
@@ -378672,7 +378822,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Pell solutions on a fixed algebraic curve"
           }
         ]
@@ -378690,7 +378840,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Pell solutions on a fixed algebraic curve, local derivative calculation and the one- and two-pole bounds"
           }
         ],
@@ -378711,7 +378861,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Pell solutions on a fixed algebraic curve, equation (7)"
           }
         ],
@@ -378732,7 +378882,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-            "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+            "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
             "locator": "Pell solutions on a fixed algebraic curve, Corollary on first-pair Pell triples"
           }
         ],
@@ -673345,7 +673495,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Averaging over the cube kernel"
         },
         "dependency_coverage": "partial"
@@ -673744,7 +673894,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Fixed fibers from a trace equation"
         }
       },
@@ -673759,7 +673909,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Averaging over the cube kernel"
         }
       },
@@ -673774,7 +673924,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Global bound from four estimates and Exact optimization"
         }
       },
@@ -673788,7 +673938,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Equation (1), with delta=353/49920"
         }
       },
@@ -676787,7 +676937,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Exact count by Pell periods"
         }
       },
@@ -676801,7 +676951,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Logarithmic limit and the remaining count"
         }
       },
@@ -676816,7 +676966,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Logarithmic asymptotic for kernels with small common divisor"
         }
       },
@@ -676831,7 +676981,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Logarithmic limit and the remaining count"
         }
       },
@@ -677514,7 +677664,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Logarithmic asymptotic for small fundamental units, equation (6) and exponent calculation"
         }
       },
@@ -677529,7 +677679,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Logarithmic asymptotic for small fundamental units, summing the weighted dyadic tail"
         }
       },
@@ -677682,7 +677832,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Pell solutions on a fixed algebraic curve"
         }
       },
@@ -677697,7 +677847,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Pell solutions on a fixed algebraic curve"
         }
       },
@@ -677712,7 +677862,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Pell solutions on a fixed algebraic curve"
         }
       },
@@ -681562,7 +681712,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Weighted count and summation, including the three ranges for h"
         }
       },
@@ -681577,7 +681727,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Theorem (Small-unit asymptotic with the square factors fixed)."
         }
       },
@@ -681591,7 +681741,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Counting on the auxiliary equation"
         }
       },
@@ -681606,7 +681756,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Larger small-unit range for the Pell rate, equations (365.L1)–(365.L3)"
         }
       },
@@ -681621,7 +681771,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Theorem (Larger small-unit range for the Pell rate)."
         }
       },
@@ -681635,7 +681785,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Dependence of the point count on the degree, equation (365.M3)"
         }
       },
@@ -681651,7 +681801,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Theorem (A summable range with subpower period multipliers)."
         }
       },
@@ -681667,7 +681817,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Theorem (Weighted estimate with larger square factors)."
         }
       },
@@ -681682,7 +681832,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Theorem (Weighted tail for very small period multipliers)."
         }
       },
@@ -681697,7 +681847,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Counting with the square factors fixed, equation (9)"
         }
       },
@@ -688432,7 +688582,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Proposition (Uniform joint fibers)."
         }
       },
@@ -688447,7 +688597,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Corollary (A logarithmic saving on the multiplier boundary)."
         }
       },
@@ -688462,7 +688612,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "locator": "Corollary (Polynomial quotient sector)."
         }
       },
@@ -788165,6 +788315,66 @@
           "sha256": "b4e88313ec0889b2c577a5f4960d8c227a18763657e70e8cd290909a3d6c8cb2",
           "locator": "Theorem (Arbitrary recurrence models with exceptional positions)."
         }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+        "premises": [
+          "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+        ],
+        "conclusion": "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+          "locator": "Proposition (Uniform Pell counts with one shared divisor)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+        "premises": [
+          "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+          "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+          "locator": "Theorem (Power savings for the unit and quotient cutoffs)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW",
+        "premises": [
+          "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+          "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+          "locator": "Theorem (Logarithmic law for polynomial fundamental units)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT",
+        "premises": [
+          "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+          "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+          "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+          "locator": "Corollary (Period count with bounded outside support)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -797595,7 +797805,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-              "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+              "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
               "locator": "Logarithmic limit and the remaining count"
             }
           },
@@ -797610,7 +797820,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-              "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+              "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
               "locator": "Logarithmic limit and the remaining count"
             }
           }
@@ -893243,6 +893453,15 @@
                 "ARITH-JOINT-RADICAL-FIXED-BINARY-FORM"
               ],
               "application_locator": "JointRadicalBound over Q at the images under a fixed polynomial β, including repeated coordinates"
+            },
+            {
+              "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+              "locator": "Joint radicals at the Pell solution, (365.R1)–(365.R7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT"
+              ],
+              "application_locator": "LinearForms.jointRadicalBound via the shared radical divisor estimate for primitive triples in Section 2 of the #943 paper."
             }
           ]
         },
@@ -922467,7 +922686,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-              "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+              "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
               "locator": "A joint count in the period ratio and unit quotient, (365.J1)--(365.J4)"
             }
           ],
@@ -924392,6 +924611,40 @@
           "application": "LY15 counts ordered collisions in a restricted parameter box. Both heights are bounded in advance and the rational branch symmetry group is trivial by reduction at 73. Pull back the joint radical estimate via a fixed polynomial to obtain non-density and interpolate on each power class. Add infinity to the decic for the unrestricted height obstruction.",
           "novelty_limit": "The collision surface and its reduction to curves are classical. No priority claim for the application.",
           "remaining_obligation": "No unrestricted discriminant asymptotic follows. The constant depends on the fixed form. The real rank-four target at exponent 1/5 remains open."
+        },
+        {
+          "id": "ERDOS365-PELL-JOINT-RADICAL-APPLICATION",
+          "title": "The common radical divisor estimate applied before the first powerful pair",
+          "nodes": [
+            "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+            "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+            "ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW",
+            "ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT"
+          ],
+          "relation": "classical_method",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-OPENAI-LEAN-JOINT-RADICAL",
+              "locator": "JointRadical.lean lines 23–40 and Bounds.lean lines 23–24 at 0a7d702ba75db81ba09de7600adeefcd637588c1",
+              "statement": "For a finite family of rational coordinates away from zero and one and fixed positive tolerance, one nonzero exceptional polynomial precedes the points. Off its zeros the sum of logarithmic heights times one minus the tolerance is bounded by the joint marked prime count plus a constant."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
+              "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
+              "locator": "Joint radicals at the Pell solution, (365.R1)–(365.R7)"
+            },
+            {
+              "path": "../results/square-full-sums-and-triples/main.tex",
+              "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
+              "locator": "Section 2, eq:product and lem:grid"
+            }
+          ],
+          "application": "The #943 grid lemma permits a common squarefree divisor at mixed heights. Apply it to 1+DU^2=T^2, taking the primes of Q or a selected divisor of D. Splitting off small primes of R makes the reciprocal weights summable on polynomial unit ranges.",
+          "novelty_limit": "The shared divisor bound is an existing consequence of the joint radical theorem. The Pell specialization and summation are internal deductions without a priority claim.",
+          "remaining_obligation": "Control the rates or period counts for units beyond the fixed polynomial cutoffs.",
+          "inspection_scope": "Checked the pinned Lean interface, theorem declaration, rational specialization and interpolation proof. This check does not formalize the Pell application."
         }
       ]
     },
@@ -1119145,7 +1119398,7 @@
         },
         {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
-          "sha256": "2b468fae5580518b67ab6c1c0ab002395b9ceede466bb641ddee07e83d61a08b",
+          "sha256": "2381d6d0c8ef15300fccfceca789e07176c1442bb1f7b2df86b24e25cf857354",
           "role": "proof",
           "claims": [
             "GAP-ARITH-ERDOS365-FIXED-FIBER-CUBIC-COUNT",
@@ -1119170,7 +1119423,11 @@
             "ARITH-ERDOS365-VERY-SMALL-MULTIPLIER-WEIGHTED-TAIL",
             "ARITH-ERDOS365-JOINT-PERIOD-QUOTIENT-FIBERS",
             "ARITH-ERDOS365-CRITICAL-LOGARITHMIC-QUOTIENT-TAIL",
-            "ARITH-ERDOS365-POLYNOMIAL-QUOTIENT-PERIOD-COUNT"
+            "ARITH-ERDOS365-POLYNOMIAL-QUOTIENT-PERIOD-COUNT",
+            "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+            "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+            "ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW",
+            "ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT"
           ],
           "dependencies": [
             "EXT-ABC-STEWART-PRIMITIVE-FIXED-THUE-VALUE-BOUND",
@@ -1119185,7 +1119442,8 @@
             "SRC-ERDOS365-DEGREE-ONE-CUBE-RATIO-COUNT",
             "SRC-ERDOS365-GROWING-DEGREE-CUBE-RATIO-COUNT",
             "ARITH-ERDOS365-QUANTITATIVE-PAIR-COUNT",
-            "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX"
+            "ARITH-ERDOS365-TRACE-PRIME-BY-INDEX",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT",
@@ -1119266,7 +1119524,7 @@
             {
               "locator": "Theorem (Small-unit asymptotic with the square factors fixed).",
               "kind": "theorem",
-              "line": 327,
+              "line": 590,
               "title": "Theorem (Small-unit asymptotic with the square factors fixed).",
               "nodes": [
                 "ARITH-ERDOS365-EXTENDED-SMALL-UNIT-ASYMPTOTIC"
@@ -1119276,7 +1119534,7 @@
             {
               "locator": "Theorem (Larger small-unit range for the Pell rate).",
               "kind": "theorem",
-              "line": 880,
+              "line": 1143,
               "title": "Theorem (Larger small-unit range for the Pell rate).",
               "nodes": [
                 "ARITH-ERDOS365-DEGREE-ONE-WEIGHTED-PELL-COUNT",
@@ -1119287,7 +1119545,7 @@
             {
               "locator": "Theorem (A summable range with subpower period multipliers).",
               "kind": "theorem",
-              "line": 1105,
+              "line": 1368,
               "title": "Theorem (A summable range with subpower period multipliers).",
               "nodes": [
                 "ARITH-ERDOS365-NEAR-MINIMAL-UNIT-SUBPOWER-MULTIPLIER-RATE"
@@ -1119297,7 +1119555,7 @@
             {
               "locator": "Theorem (Weighted estimate with larger square factors).",
               "kind": "theorem",
-              "line": 1309,
+              "line": 1572,
               "title": "Theorem (Weighted estimate with larger square factors).",
               "nodes": [
                 "ARITH-ERDOS365-LARGER-SQUARE-FACTOR-WEIGHTED-RATE"
@@ -1119307,7 +1119565,7 @@
             {
               "locator": "Theorem (Weighted tail for very small period multipliers).",
               "kind": "theorem",
-              "line": 1397,
+              "line": 1660,
               "title": "Theorem (Weighted tail for very small period multipliers).",
               "nodes": [
                 "ARITH-ERDOS365-VERY-SMALL-MULTIPLIER-WEIGHTED-TAIL"
@@ -1119318,7 +1119576,7 @@
               "locator": "Proposition (Uniform joint fibers).",
               "title": "Proposition (Uniform joint fibers).",
               "kind": "proposition",
-              "line": 1446,
+              "line": 1709,
               "nodes": [
                 "ARITH-ERDOS365-JOINT-PERIOD-QUOTIENT-FIBERS"
               ],
@@ -1119328,7 +1119586,7 @@
               "locator": "Corollary (A logarithmic saving on the multiplier boundary).",
               "title": "Corollary (A logarithmic saving on the multiplier boundary).",
               "kind": "corollary",
-              "line": 1489,
+              "line": 1752,
               "nodes": [
                 "ARITH-ERDOS365-CRITICAL-LOGARITHMIC-QUOTIENT-TAIL"
               ],
@@ -1119338,14 +1119596,54 @@
               "locator": "Corollary (Polynomial quotient sector).",
               "title": "Corollary (Polynomial quotient sector).",
               "kind": "corollary",
-              "line": 1521,
+              "line": 1784,
               "nodes": [
                 "ARITH-ERDOS365-POLYNOMIAL-QUOTIENT-PERIOD-COUNT"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Uniform Pell counts with one shared divisor).",
+              "kind": "proposition",
+              "line": 176,
+              "title": "Proposition (Uniform Pell counts with one shared divisor).",
+              "nodes": [
+                "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Power savings for the unit and quotient cutoffs).",
+              "kind": "theorem",
+              "line": 214,
+              "title": "Theorem (Power savings for the unit and quotient cutoffs).",
+              "nodes": [
+                "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Logarithmic law for polynomial fundamental units).",
+              "kind": "theorem",
+              "line": 291,
+              "title": "Theorem (Logarithmic law for polynomial fundamental units).",
+              "nodes": [
+                "ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Period count with bounded outside support).",
+              "kind": "corollary",
+              "line": 365,
+              "title": "Corollary (Period count with bounded outside support).",
+              "nodes": [
+                "ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Uniform trace fiber, its class group average and the exact all-window optimization. The imported reduced determinant theorem and the unrestricted polylogarithmic question have separate scopes. The exact Pell-period formula and logarithmic limit lead to the equivalent kernel count and to the rate-convergence route. Diao gives a quantitative logarithmic asymptotic for the stated small-common-divisor subset. The separate Reuss window application gives a power-saving tail for the rates when the fundamental Pell unit is at most D^alpha with alpha<64/57. The common-divisor bound on a fixed affine Pell curve, its rate contribution and Zariski density of first-pair triples use the classification of curves with infinitely many integral points. The degree-one cube-ratio projection bounds the weighted small-unit count and proves a restricted logarithmic law for every fixed unit exponent below 243/(172+sqrt(1153)), including 125/106. A growing-degree projection sums the additional near-minimal-unit range in (365.M1), allowing the period multiplier to be smaller than every fixed positive power of D."
+          "explanation": "Uniform trace fiber, its class group average and the exact all-window optimization. The imported reduced determinant theorem and the unrestricted polylogarithmic question have separate scopes. The exact Pell-period formula and logarithmic limit lead to the equivalent kernel count and to the rate-convergence route. Diao gives a quantitative logarithmic asymptotic for the stated small-common-divisor subset. The separate Reuss window application gives a power-saving tail for the rates when the fundamental Pell unit is at most D^alpha with alpha<64/57. The common-divisor bound on a fixed affine Pell curve, its rate contribution and Zariski density of first-pair triples use the classification of curves with infinitely many integral points. The degree-one cube-ratio projection bounds the weighted small-unit count and proves a restricted logarithmic law for every fixed unit exponent below 243/(172+sqrt(1153)), including 125/106. A growing-degree projection sums the additional near-minimal-unit range in (365.M1), allowing the period multiplier to be smaller than every fixed positive power of D. The shared radical count at the Pell solution gives (365.R1)–(365.R7), with power savings below exponent 3/2 and a summable rate for every fixed polynomial unit bound."
         },
         {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
@@ -1265264,6 +1265562,21 @@
             }
           ],
           "explanation": "A factorial divisor and a p-adic pivot shift exclude short kernel vectors. Counting on the integer prefix and a determinant on the fractional suffix constrain arbitrary recurrence models."
+        },
+        {
+          "path": "arithmetic/verify_erdos365_radical.py",
+          "sha256": "f5f47c87086968f0799fd395f10c2484cd63e14fa7b391fed45141d2440807ad",
+          "role": "evidence",
+          "claims": [
+            "ARITH-ERDOS365-ONE-DIVISOR-PELL-COUNT",
+            "ARITH-ERDOS365-JOINT-RADICAL-WEIGHTED-POWER-SAVING",
+            "ARITH-ERDOS365-POLYNOMIAL-UNIT-LOGARITHMIC-LAW",
+            "ARITH-ERDOS365-OUTSIDE-SUPPORT-PERIOD-COUNT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact support, prime overlap and divisor selections at theta=1/64 for every trace 2 through 100000. Uses the prime sieve and assertion helper of verify_arithmetic_endpoint_joint_controls.py. The finite checks are not proof premises."
         }
       ]
     },

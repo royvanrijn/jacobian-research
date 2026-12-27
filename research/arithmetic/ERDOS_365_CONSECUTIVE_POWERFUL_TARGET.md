@@ -12,7 +12,12 @@ with a new use of a fixed quadratic norm fiber and the first moment of
 quadratic class group \(3\)-torsion. The polylogarithmic bound in
 [Erdős #365](https://www.erdosproblems.com/365) remains open. An exact
 Pell-period count gives an [extended limit for \(N(X)/\log X\)](#logarithmic-limit-and-the-remaining-count).
-The [small-unit asymptotic](#a-degree-one-projection-for-larger-pell-units) includes \(\epsilon_D\le D^{125/106}\).
+The [joint radical argument](#joint-radicals-at-the-pell-solution)
+gives a logarithmic asymptotic on every fixed polynomial unit range.
+The error saves a power of \(\log X\) for \(\epsilon_D\le D^\alpha\)
+with \(\alpha<3/2\), or for \(Q_D\le R_D^{1-\varepsilon}\) with
+fixed \(\varepsilon>0\). The determinant bounds below give separate
+proofs on narrower ranges without the joint radical theorem.
 
 [Reuss, Theorem 4](sources/reuss-consecutive-1212.3150v2.pdf) gives
 the exponent \(29/100\).
@@ -143,8 +148,266 @@ The forward problem is therefore to control the small periods
 \(R_D\ge D^\delta\) or \(\log\epsilon_D\ge D^\delta\) give a
 polylogarithmic contribution by (2), since these conditions imply
 \(\tau_D\ge D^\delta\) and there are at most \(Y^{1/\delta}\) such
-kernels below period \(Y\). The following result removes the kernels
-with small common divisor from the convergence question in (3).
+kernels below period \(Y\). We first treat polynomial units and then
+[kernels with small common divisor](#logarithmic-asymptotic-for-kernels-with-small-common-divisor)
+without an upper bound on the unit.
+
+## Joint radicals at the Pell solution
+
+Apply the [shared radical divisor estimate for #943](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate)
+to the unit itself. Passing first to the power that gives a powerful
+pair can increase the logarithmic height by a factor as large as \(2R\).
+At the original height there are two useful choices of shared primes.
+The primes of \(Q\) suffice for large traces. Divisors of \(D\) give a
+second count that works throughout every fixed polynomial unit range.
+
+### One fixed parameter
+
+Allow any positive integral solution \(T^2-DU^2=1\) with squarefree
+\(D>1\). Write
+\[
+ H=(D,U),\quad R=D/H,\quad Q=U/H,\qquad
+ K=\frac{\operatorname{rad}(DU)}{D}
+   =\prod_{\substack{p\mid Q\\p\nmid D}}p.
+\]
+Thus \(K\le Q\), and \(K\) may omit primes of \(Q\). For example
+\(15^2-14\cdot4^2=1\) has \(H=Q=2,\ R=7,\ K=1\).
+Subscripts \(D\) specify the fundamental solution as in (2).
+
+**Proposition (Uniform Pell counts with one shared divisor).**
+For each fixed \(\delta>0\), uniformly for every \(k\ge1\),
+\[
+ \#\{(D,T,U): T\ge D^{1+\delta},\ K=k\}\ll_\delta 1.       \tag{365.R1}
+\]
+In particular the same bound holds on fixing just \(Q\), or even just
+\(\operatorname{rad}(Q)\). For fixed \(A\ge1\), \(0<\theta<1/2\),
+uniformly in the integer \(b\ge1\),
+\[
+ \#\{(D,T,U): T\le D^A,\ b\mid D,\
+              R/b\le D^{1/2-\theta}\}\ll_{A,\theta}1.      \tag{365.R2}
+\]
+Taking \(b=1\) leaves only finitely many solutions with such small
+\(R\). Taking \(b=R\) bounds the count for a fixed period ratio
+throughout this unit range.
+
+Indeed \(1+DU^2=T^2\) is primitive with height \(w=T^2\) and radical
+\[
+ L=DK\operatorname{rad}(T)\le DQT
+   < T^2 R/\sqrt D,\qquad
+ \frac QR=\frac UD=\frac{\sqrt{T^2-1}}{D^{3/2}}.             \tag{365.R3}
+\]
+For \(b\mid L\) it suffices to have \(L/b\le T^{2-c}\) with a fixed
+\(0<c<1\). Since \(b\le L\le T^4\), choose an integer \(m\ge8/c\).
+Then \(b^{1/m}L/b\le w^{1-c/4}\). The cited estimate bounds the
+number of triples by \(O_c(1)\). It uses the joint radical theorem
+in dimension \(m\) with the exceptional polynomial chosen before \(b\).
+The bound counts all heights together. The trace recovers \(D\) as
+the squarefree part of \(T^2-1\) and then recovers \(U>0\).
+
+For (365.R1) take \(b=k\), so \(L/b\le DT\le T^{2-\delta/(1+\delta)}\).
+For a prescribed \(Q\) use \(b=\operatorname{rad}(Q)\) directly.
+It divides \(L\) and is a multiple of \(K\), even when \((D,Q)>1\).
+For (365.R2) use (365.R3) to obtain
+\(L/b<T^2D^{-\theta}\le T^{2-\theta/A}\).
+
+### Power savings below the three-halves exponent
+
+**Theorem (Power savings for the unit and quotient cutoffs).**
+For \(W\ge2\) sum over squarefree \(W\le D<2W\). For either row
+of the table and every \(\eta>0\),
+\[
+ \sum_{D\in\mathcal E} H_D\ll_{\mathcal E,\eta} W^{1-s+\eta},
+ \qquad
+ \sum_{D\in\mathcal E}\frac{H_D}{D\log\epsilon_D}
+          \ll_{\mathcal E,\eta} W^{-s+\eta}/\log W.           \tag{365.R4}
+\]
+
+| Restriction defining \(\mathcal E\) | Saving \(s\) |
+|---|---|
+| \(\epsilon_D\le D^\alpha,\quad 1/2\le\alpha<3/2\) | \(\min(1/6,3/2-\alpha)\) |
+| \(K_D\le R_D^{1-\varepsilon},\quad 0<\varepsilon\le1\) | \(\min(1/6,\varepsilon/2)\) |
+
+In particular the second estimate holds for \(Q_D\le R_D^{1-\varepsilon}\)
+without a lower cutoff on \(R_D\). For either restriction the rate
+\(S_{\mathcal E}=\sum_{D\in\mathcal E}1/\tau_D\) over all kernels
+converges. For any \(0<\sigma<s\) the pair count is
+\[
+ N_{\mathcal E}(X)=S_{\mathcal E}Y+
+ O_{\mathcal E,\sigma}(Y^{1/(1+\sigma)}),\qquad
+ Y=\operatorname{arcosh}(2X+1).
+\]
+
+Here is a proof independent of the determinant and Thue counts.
+Drop the subscripts and take \(0<\theta<1/32\) as small as needed.
+Only \(O(1)\) solutions with \(K\le R\) have \(T>D^3\), since then
+\(L\le D^2T<T^{5/3}\) and we can use \(b=1\) in the proof of (365.R1).
+Consequently both rows have \(T\le D^3\) and \(R>D^{1/2-\theta}\)
+apart from \(O_\theta(1)\) solutions, by (365.R2). Finite exceptions
+can be absorbed in (365.R4).
+
+For \(T\ge D^{1+\theta}\) use (365.R1). In the first row
+\(K/R\le Q/R\le D^{\alpha-3/2}\). In the second,
+\(K/R\le R^{-\varepsilon}\le D^{-\varepsilon(1/2-\theta)}\).
+On \(M\le R<2M\), if \(K/R\le D^{-\gamma}\), there are at most
+\(2M W^{-\gamma}\) possible positive integers \(K\). Each contributes
+\(O_\theta(W/M)\) to the sum of \(H\), so this part costs
+\(O_\theta(W^{1-\gamma}\log(2W))\) over all dyadic \(M\).
+
+For \(T<D^{1+\theta}\), first suppose \(H<D^{1/4+\theta/2}\).
+Here \(U\ll W^{1/2+\theta}\). Fix \(U\) and a divisor \(H\mid U\).
+The congruence \(T^2\equiv1\bmod U^2H\) and the trace interval of
+length \(O(U\sqrt W)\) give a weighted count
+\[
+ \ll_\theta W^\theta(\sqrt W/U+H)
+\]
+including the weight \(H\). Indeed there are at most
+\(4\cdot 2^{\omega(U)}\ll_\theta W^\theta\) roots by the prime-power
+root bounds, and \(T,U\) recover \(D\). Summing over
+\(O_\theta(W^\theta)\) divisors and the indicated \(U\) gives
+\(O_\theta(W^{3/4+4\theta})\).
+
+If \(H\ge D^{1/4+\theta/2}\), then \(H\ge R D^{-1/2+\theta}\).
+Multiply primes of the squarefree \(H\) until their product \(b\)
+first reaches \(R D^{-1/2+\theta}\). The threshold exceeds one
+outside the finite exceptions. Each odd \(p\mid H\) has
+\(p^3\mid T-1\) or \(p^3\mid T+1\), and \(p=2\) costs at most two.
+Thus the last prime is \(O(T^{1/3})\) and
+\[
+ R D^{-1/2+\theta}\le b\ll R D^{-1/6+4\theta/3}.
+\]
+Each \(b\) admits \(O_\theta(1)\) solutions by (365.R2), regardless
+of which primes were selected. Summing by \(M\le R<2M\) as above
+costs \(O_\theta(W^{5/6+4\theta/3}\log(2W))\) in total. Choosing
+\(\theta\) sufficiently small in terms of \(\eta\) proves the first
+bound of (365.R4). The second follows from \(\epsilon_D>\sqrt D\).
+
+Summing dyadically with \(\eta=s-\sigma\) gives a rate tail
+\(O_{\mathcal E,\sigma}(Z^{-\sigma})\) for \(D>Z\) since
+\(1/\tau_D\le H_D/(D\log\epsilon_D)\). In (2) the floor errors
+through \(D\le Z\) cost \(O(Z)\), and the rest cost
+\(O_{\mathcal E,\sigma}(Y Z^{-\sigma})\). Take \(Z=Y^{1/(1+\sigma)}\).
+
+### Summing every fixed polynomial unit range
+
+**Theorem (Logarithmic law for polynomial fundamental units).**
+For any fixed \(A\ge1\) and \(M\ge2\),
+\[
+ \#\{(D,T,U):M\le R<2M,\ T\le D^A\}
+                      \ll_A M/\log(2M).                        \tag{365.R5}
+\]
+Again all positive solutions are allowed. For any fixed subset
+\(\mathcal E\) of the squarefree kernels with \(T_D\le D^A\),
+\[
+ \begin{aligned}
+ \sum_{\substack{D\in\mathcal E\\D>Z}}
+       \frac{H_D}{D\log\epsilon_D}&\ll_A 1/\log Z,\\
+ A_{\mathcal E}(Y)&\ll_A Y/\log^2(2Y),\\
+ N_{\mathcal E}(X)&=S_{\mathcal E}Y+O_A(Y/\log(2Y))
+ \qquad(Z,Y\ge2).
+ \end{aligned}                                                 \tag{365.R6}
+\]
+This covers \(\epsilon_D\le D^\alpha\) for **every** fixed \(\alpha>0\),
+including \(3/2\), with a weaker error than (365.R4) below \(3/2\).
+It also covers \(K_D\le\tau_D^B\), hence \(Q_D\le\tau_D^B\), for each
+fixed \(B>0\), with constants depending on \(B\).
+
+To prove (365.R5), fixing \(R\) in (365.R2) gives \(O_A(1)\)
+solutions, which alone would leave the divergent majorant
+\(\sum_{R\ge2}1/(R\log R)\). Instead we can discard any divisor
+\(a\mid R\) of size at most \(R^{1/4}\). Fixing \(b=R/a\) still
+gives \(O_A(1)\) solutions over **all** such \(a,R\), by (365.R2)
+with \(\theta=1/4\). It suffices to count the possible \(b\).
+
+* If the product of primes of \(R\) at most \(R^{1/8}\) reaches
+  \(R^{1/8}\), stop multiplying them at the first crossing. Their
+  product \(a\) lies in \([R^{1/8},R^{1/4}]\), so \(b\le(2M)^{7/8}\).
+* Otherwise discard their entire product. All primes of \(b\) exceed
+  \(M^{1/8}\). There are \(O(M/\log(2M))\) such \(b\le2M\).
+  Indeed \(b\) has at most eight prime factors for large \(M\).
+  For \(b>1\) write \(b=np\) with \(p\) prime. Given \(n\), the
+  elementary bound \(\pi(x)\ll x/\log x\) gives
+  \(O(M/(n\log M))\) choices since \(2M/n\ge M^{1/8}\) when occupied.
+  The sum of \(1/n\) is at most
+  \(\sum_{j=0}^7(\sum_{M^{1/8}<p\le2M}1/p)^j=O(1)\).
+  The inner sum is bounded by partial summation of the same prime
+  estimate. For completeness, the estimate follows by bounding
+  \(\prod_{n<p\le2n}p\) by \(\binom{2n}{n}\le4^n\) and summing
+  dyadically down to \(\sqrt x\) with the smaller primes counted
+  trivially.
+
+This proves (365.R5). Except for \(O_A(1)\) solutions we have
+\(R>D^{1/4}\) by (365.R2) with \(b=1\). On each dyadic \(R\)-interval
+the weight is at most \(2/(M\log M)\) since \(D\ge R\). Thus the
+total weight for \(D>Z\) is bounded by summing \(O_A(1/\log^2 M)\)
+over doublings from \(M\asymp Z^{1/4}\), plus finite exceptions.
+Summing in \(R\) uses the uniformity across different \(D\)-heights.
+Also \(\tau_D\ge R_D\log\epsilon_D>\tfrac12 R_D\log R_D\)
+implies \(R_D\ll Y/\log(2Y)\) when \(\tau_D\le Y\). Summing (365.R5)
+up to this cutoff gives the period bound, treating \(R_D=1\) by
+(365.R2). Truncating (2) at \(D=\sqrt Y\) proves the last line of
+(365.R6).
+
+Finally, suppose \(K_D\le\tau_D^B\). Since \(\tau_D\le2D\log(2T_D)\),
+(365.R3) gives \(L\le D T_D(2D\log(2T_D))^B\). Only finitely many
+solutions have \(L\le T_D^{3/2}\) by the shared divisor estimate at
+\(b=1\). For all others
+\[
+ T_D^{1/2}\le 2^B D^{1+B}(\log(2T_D))^B,
+\]
+so \(T_D\ll_B D^{4(1+B)}\) by absorbing the logarithm. Increasing
+\(A\) in terms of \(B\) includes all exceptions, as \(D\ge2\).
+
+The constants depend on the fixed exponent. No sum over unbounded
+exponents follows. In particular a sequence with unbounded
+\(\log T_D/\log D\) still needs control for the full rate in (3).
+
+### A uniform cutoff in the period count
+
+**Corollary (Period count with bounded outside support).**
+Uniformly for \(Y\ge2,\ V\ge1\) and fixed \(\eta>0\),
+\[
+ \#\{D>1\text{ squarefree}:\tau_D\le Y,\ K_D\le V\}
+                \ll_\eta V+Y^{5/7+\eta}.                       \tag{365.R7}
+\]
+This also holds for \(Q_D\le V\), improving the dependence on \(Y\)
+in (365.J4).
+
+Indeed the large traces in the proof of (365.R4) cost \(O_\theta(V)\)
+by (365.R1). For the others \(R\ll Y\). In the small \(H\) case
+\(R>D^{3/4-\theta/2}\). On \(W\le D<2W\) simply count by
+\(U\ll W^{1/2+\theta}\) and \(T^2\equiv1\bmod U^2\). The unweighted
+count is
+\[
+ \ll_\theta W^\theta\sum_{U\ll W^{1/2+\theta}}(1+\sqrt W/U)
+ \ll_\theta W^{1/2+2\theta}.
+\]
+Summing dyadically up to \(W\ll Y^{1/(3/4-\theta/2)}\) costs
+\(O_\theta(Y^{(1/2+2\theta)/(3/4-\theta/2)})\), with exponent tending
+to \(2/3\). For the selected divisor of \(H\)
+we have
+\[
+ b\ll\min(D/R,\ R D^{-\nu})\le R^{(1-\nu)/(1+\nu)},
+ \qquad \nu=1/6-4\theta/3.
+\]
+The two bounds cross at \(D=R^{2/(1+\nu)}\). The resulting exponent
+tends to \(5/7\) as \(\theta\) tends to zero. Choose \(\theta\) so
+both exponents are below \(5/7+\eta\) and count \(b\) by (365.R2).
+The finite small-\(R\) exceptions in the low trace range cost
+\(O_\theta(1)\).
+
+### Finite checks of the divisor choices
+
+The [exact check](verify_erdos365_radical.py) enumerates all 99,999
+traces \(2\le T\le100000\) by factoring \(T-1,T+1\), without imposing
+fundamentality. Run from the repository root with
+`python3 research/arithmetic/verify_erdos365_radical.py`.
+With Python 3.12.3 and \(\theta=1/64\), the internal run checked
+(365.R3) and both divisor selections. In 8,955 cases \(Q\) and \(D\)
+shared a prime. There were 1,160 large traces, 98,758 small-\(H\)
+cases and 81 selected divisors of \(H\). The split of \(R\) gave
+27,178 short ranges and 72,821 products with only large primes.
+These tests concern the arithmetic identities and cutoffs. The uniform
+bounds and asymptotics use the proofs above.
 
 ## Logarithmic asymptotic for kernels with small common divisor
 
@@ -1539,12 +1802,15 @@ For any fixed \(B>0\), the fixed sector
 polynomial-period target by this route, one still has to bound the
 complementary kernels with \(Q_D>\tau_D^B\) for some fixed \(B\).
 
+With the joint radical input, (365.R7) strengthens (365.J4) and
+(365.R6) gives a logarithmic law for this entire fixed sector.
 The full rate in (3) remains open. A sufficient estimate on the
 complement of the proved summable ranges is a bound
 \(O((\log W)^{-1-\eta})\) for some \(\eta>0\) on its weighted sum
 \(\sum_{W\le D<2W} H_D/(D\log\epsilon_D)\). In particular the
-estimates above still leave large \(Q_D\) together with large
-\(H_D\) outside their unit and multiplier cutoffs.
+remaining estimate can be restricted, for any fixed \(A,B>0\),
+to \(T_D>D^A\) and \(K_D>\tau_D^B\), where \(K_D\) is the product
+of the distinct primes of \(Q_D\) outside \(D\).
 
 The [joint endpoint control script](verify_arithmetic_endpoint_joint_controls.py)
 was run internally with Python 3.12.3 on 27 November 2026 from the
