@@ -528,6 +528,7 @@ class DependencyGraph:
         found = []
         seen_blockers = set()
         seen_visits = set()
+        empty_subtrees = set()
 
         def add(blocker: dict) -> None:
             if distinct:
@@ -559,6 +560,9 @@ class DependencyGraph:
                 add({"type": "node", "id": current, "state": record["state"], "path": path,
                      "stale_sources": record["stale_sources"]})
                 return
+            if current in empty_subtrees:
+                return
+            start = len(found)
             for route in routes:
                 route_path = [*path, route["id"]]
                 if route["state"] in {"unverified", "refuted"} or route["stale_sources"]:
@@ -573,6 +577,12 @@ class DependencyGraph:
                         visit(premise, [*route_path, premise], ancestors)
                 for assumption in route["assumptions"]:
                     add({"type": "assumption", "id": assumption, "state": "open", "path": route_path})
+
+            # A withdrawn conclusion can have routes with no missing premises.
+            # In full mode every blocker, including an ancestor cycle, appends
+            # a witness. An empty walk therefore stays empty on every path.
+            if not distinct and len(found) == start:
+                empty_subtrees.add(current)
 
         visit(node_id, [node_id])
         return found

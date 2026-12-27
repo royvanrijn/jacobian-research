@@ -416,6 +416,25 @@ class DependencyGraphTests(unittest.TestCase):
             self.assertEqual(record["blockers"], compact[node_id]["blockers"])
             self.assertEqual({**record, "blockers": full_scenario[node_id]["blockers"]}, full_scenario[node_id])
 
+    def test_full_paths_around_repeated_empty_routes(self):
+        self.node("BASE")
+        self.node("WITHDRAWN")
+        self.rule("ground", ["BASE"], "WITHDRAWN")
+        self.node("GAP", "open", None)
+        for side in ("LEFT", "RIGHT"):
+            self.node(side, "open", None)
+            self.rule("via-" + side, ["WITHDRAWN", "GAP"], side)
+        self.rule("join", ["LEFT", "RIGHT"])
+        graph = self.graph()
+        state = graph.evaluate({"WITHDRAWN": "stale"})
+        self.assertEqual(state["WITHDRAWN"]["blockers"], [])
+        self.assertEqual([b["path"] for b in state["CLAIM"]["blockers"]], [
+            ["CLAIM", "join", "LEFT", "via-LEFT", "GAP"],
+            ["CLAIM", "join", "RIGHT", "via-RIGHT", "GAP"],
+        ])
+        self.assertEqual(graph.blockers("CLAIM", state, distinct=True),
+                         state["CLAIM"]["blockers"][:1])
+
     def test_refuted_equivalent_goals_have_no_open_blockers(self):
         self.node("A", "falsified")
         self.node("B", "falsified")
