@@ -34087,7 +34087,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 139 independently of the earlier conditional degree-124 census. Through 143 the remaining normalized row has degrees (84,140).
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 143 independently of the earlier conditional degree-124 census. Through 144 the remaining normalized rows have degrees (96,144) and corner (12,36) with two possible cube faces.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40232,6 +40232,90 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-RAMIFIED-DOUBLE-ORBIT-TRACE
+
+[Generic-fibre trace for a single ramified orbit of double roots](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md)
+
+**Exact scope:** In the precise scalar setting of the lemma with b=2a-1, all other roots simple and one double-root orbit, each integral pole order lbE for l at least two is attained by the trace of Q^l. This gives a necessary inequality for regular opposite charts when the leading coefficient is monomial.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-F9-DOUBLE-ROOT-EXCLUSION
+
+[An unbounded double-root exclusion at the F9 corner (7,21)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md)
+
+**Exact scope:** For coprime ratios 2 <= a < b, the specified support rectangles and primitive tops with partition 2+1 at (7,-2) are impossible. The scalar denominator forces b=2a-1 while the trace of Q^2 would have only a simple pole. The numerical degrees alone do not specify this shape.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TOTAL-DEGREE-143
+
+[Planar inversion through total degree 143](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md)
+
+**Exact scope:** Over any characteristic-zero field every plane Keller pair whose two total degrees are at most 143 generates the polynomial ring. The final normalized degrees (84,140) are excluded by a double-root orbit trace.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-144-TRIPLE-EXCLUSION
+
+[The two triple-root moments cannot cancel at (8,28)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md)
+
+**Exact scope:** At the degree-144 corner (8,28) of ratio 3:4 and the specified primitive face, the one and two triple-root possibilities contradict the trace bound. The two-point test compares the fifth power of the moment with the mate equation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-DEGREE-144-RESIDUAL
+
+[Five first faces from the recursion through total degree 144](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md)
+
+**Exact scope:** Any plane counterexample through total degree 144 has a normalized representative of degrees (96,144), common partial degrees (24,36), at the corner (12,36) with one of five positive-slope rows. These necessary first faces need not admit completions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
+
+### JAC-PLANE-DEGREE-144-CUBE-FACES
+
+[Only two cube faces remain through total degree 144](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md)
+
+**Exact scope:** Among the five initial rows at (12,36), the full multiplicity gcd and scalar test at zero leave only bases y^(-12)t^3(t-C)^9 or y^(-12)t^9(t-C)^3 with t=xy^4 and C nonzero. No sufficiency assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0.
 
 ### Supporting statements and targets
 

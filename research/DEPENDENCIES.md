@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21315 claim/source nodes, 17311 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 739; proved: 20342.
+The graph contains 21327 claim/source nodes, 17317 implication rules and 152 documented equivalence components. conditional: 188; falsified: 46; open: 739; proved: 20354.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 137 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3263,7 +3263,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 139 independently of the earlier conditional degree-124 census. Through 143 the remaining normalized row has degrees (84,140).
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 143 independently of the earlier conditional degree-124 census. Through 144 the remaining normalized rows have degrees (96,144) and corner (12,36) with two possible cube faces.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -3743,6 +3743,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-DEGREE-140-SYSTEMS](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-F11-DEGREE-140-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-DEGREE-143-RESIDUAL](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_139.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-RAMIFIED-DOUBLE-ORBIT-TRACE](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-F9-DOUBLE-ROOT-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-TOTAL-DEGREE-143](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-144-TRIPLE-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-144-RESIDUAL](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DEGREE-144-CUBE-FACES](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_143.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4279,7 +4285,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1332 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1344 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
