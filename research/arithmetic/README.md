@@ -3259,8 +3259,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The Watkins Selmer bound at odd squarefree conductor with S3 image | Internal result | proved | [Source](HECKE_WATKINS_RAMIFIED_TWO.md) |
 | The supersingular crystalline tangent projects onto the local Kummer line | Internal result | proved | [Source](HECKE_WATKINS_RAMIFIED_TWO.md) |
 | Minimal integral comparison for ramified two-division at good reduction | Internal result | proved | [Source](HECKE_WATKINS_RAMIFIED_TWO.md) |
+| Watkins’s rank divisibility for all semistable elliptic curves over Q with the stated preprint inputs | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
+| Cyclic cubic residual image is impossible at squarefree conductor | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
+| The Watkins Selmer bound for multiplicative two with arbitrary odd valuations | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
+| An integral framed sign condition at multiplicative two | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
+| An augmented parameter quotient at even squarefree conductor | Internal result | proved | [Source](HECKE_WATKINS_SEMISTABLE.md) |
 
-**Computed obligations:** 265 unresolved; 101 resolved within their exact scope.
+**Computed obligations:** 268 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3492,6 +3497,7 @@ Scope limits:
 - For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
 - One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
+- At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 
 Tracked obligations (computed states):
 
@@ -3685,5 +3691,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
 - **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
 - **verification / open:** [Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.](K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
+- **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
+- **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
+- **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

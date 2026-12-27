@@ -4623,7 +4623,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 265 unresolved; 101 resolved within their exact scope.
+**Computed obligations:** 268 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7878,6 +7878,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [The Watkins Selmer bound at odd squarefree conductor with S3 image](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | proved | Let E/Q have odd squarefree conductor N′ and image S3 on E[2]. Then v2(m_E)≥dim Sel_2(E)+ω(N′)−1 for the optimal modular degree, with no restriction on the cubic discriminant or class number. At ramified two the full and simultaneous new defects are twice the sum of scalar depths at completely split added odd primes. The proof uses the October 2026 Fontaine–Mazur preprint. |
 | [The supersingular crystalline tangent projects onto the local Kummer line](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | proved | At good supersingular reduction over Q_2 the fixed-determinant crystalline tangent maps onto the Kummer image in H¹(Q_2,E[2]) under projection from trace-zero matrices modulo scalars. |
 | [Minimal integral comparison for ramified two-division at good reduction](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | proved | Let E/Q have odd squarefree conductor N′ and image S3 on E[2]. If E[2] ramifies at 2 the weight-two minimal ring at its odd Artin conductor is a flat parameter quotient and equals the integral Hecke order. Covers the ordinary and supersingular charts with the cited preprint inputs. |
+| [Watkins’s rank divisibility for all semistable elliptic curves over Q with the stated preprint inputs](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | For every E/Q of squarefree conductor N, 2^rank E(Q) divides the modular degree. If E(Q)[2]=0 then v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν, with ν=1 only for nonsplit multiplicative reduction at 2 with even minimal discriminant valuation and zero otherwise. Uses the October 2026 Fontaine–Mazur preprint and Tang v1, Proposition 4.6, in their respective branches. |
+| [Cyclic cubic residual image is impossible at squarefree conductor](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | If E/Q has squarefree conductor and E(Q)[2]=0 then its mod-two image is S3. At even squarefree conductor at least one odd bad prime has odd minimal discriminant valuation. |
+| [The Watkins Selmer bound for multiplicative two with arbitrary odd valuations](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | For E/Q of even squarefree conductor with image S3, (2) bounds v2(m_E)−dim Sel_2(E) below by k+t−j−ν+Σ_Q m_q+Σ_R(m_p+a(p)−1)≥ω(N)−1−ν. Here k,t,r count odd ramified, transvection and scalar bad primes, j counts nonsplit primes in Q and ν indicates nonsplit multiplicative reduction at two with even n_2. No class-number restriction. Uses FM. |
+| [An integral framed sign condition at multiplicative two](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | Over Z_2 with cyclotomic determinant and multiplicative residue, three untwisted cocycle matrices with prescribed traces and common image minors, together with a free unramified sign, give a flat Cohen–Macaulay framed local condition of relative dimension four. At scalar residue the elliptic two-by-six matrix has depth one. |
+| [An augmented parameter quotient at even squarefree conductor](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | proved | For E/Q with 2 exactly dividing squarefree N and image S3, the strict signed dyadic problem with all odd marks is a finite flat parameter cut receiving a surjection from the full local Hecke order. At odd unramified bad primes the same equations work for any subset of new conditions. Uses FM. |
 
 Tracked obligations (computed states):
 
@@ -8071,6 +8076,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](arithmetic/K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
 - **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](arithmetic/HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
 - **verification / open:** [Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.](arithmetic/K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
+- **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
+- **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
+- **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](arithmetic/HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE
 
 ## Combinatorics
 

@@ -68245,7 +68245,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 263 open; 99 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 266 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68700,6 +68700,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
 
 **Authored scope assessment:** For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
+
+**Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -114293,6 +114295,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the characteristic-two component argument of the October 2026 Fontaine–Mazur preprint and the completed forms support at one fixed tame level. The irreducible local calculation uses compact coinvariants. Internal proof only.
 
+### ARITH-HECKE-WATKINS-SEMISTABLE
+
+[Watkins’s rank divisibility for all semistable elliptic curves over Q with the stated preprint inputs](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+
+**Exact scope:** For every E/Q of squarefree conductor N, 2^rank E(Q) divides the modular degree. If E(Q)[2]=0 then v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν, with ν=1 only for nonsplit multiplicative reduction at 2 with even minimal discriminant valuation and zero otherwise. Uses the October 2026 Fontaine–Mazur preprint and Tang v1, Proposition 4.6, in their respective branches.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal synthesis. Tang is used only for the squarefree rank assertion with rational two-torsion. The other branch depends on the specified FM component, finiteness and modularity results. No independent review of the new proof or the preprints is recorded.
+
+### ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE
+
+[Cyclic cubic residual image is impossible at squarefree conductor](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+
+**Exact scope:** If E/Q has squarefree conductor and E(Q)[2]=0 then its mod-two image is S3. At even squarefree conductor at least one odd bad prime has odd minimal discriminant valuation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Tate inertia, the tame relation at two, Minkowski and the unramified cubic extension of the quadratic resolvent. No preprint input needed.
+
+### ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3
+
+[The Watkins Selmer bound for multiplicative two with arbitrary odd valuations](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+
+**Exact scope:** For E/Q of even squarefree conductor with image S3, (2) bounds v2(m_E)−dim Sel_2(E) below by k+t−j−ν+Σ_Q m_q+Σ_R(m_p+a(p)−1)≥ω(N)−1−ν. Here k,t,r count odd ramified, transvection and scalar bad primes, j counts nonsplit primes in Q and ν indicates nonsplit multiplicative reduction at two with even n_2. No class-number restriction. Uses FM.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal calculation in an augmented quotient of the full order. Five divided rows at scalar two cost at most three binary directions after the toric pairing test. The proof does not show the loss ν is necessary.
+
+### ARITH-HECKE-WATKINS-SIGNED-TWO
+
+[An integral framed sign condition at multiplicative two](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+
+**Exact scope:** Over Z_2 with cyclotomic determinant and multiplicative residue, three untwisted cocycle matrices with prescribed traces and common image minors, together with a free unramified sign, give a flat Cohen–Macaulay framed local condition of relative dimension four. At scalar residue the elliptic two-by-six matrix has depth one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit integral Kummer cocycles and pivot or rank-one cone calculation. Only the stated condition is asserted.
+
+### ARITH-HECKE-WATKINS-EVEN-COMPARISON
+
+[An augmented parameter quotient at even squarefree conductor](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+
+**Exact scope:** For E/Q with 2 exactly dividing squarefree N and image S3, the strict signed dyadic problem with all odd marks is a finite flat parameter cut receiving a surjection from the full local Hecke order. At odd unramified bad primes the same equations work for any subset of new conditions. Uses FM.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the variable-sign obstruction count and FM special-fibre propagation with constant dyadic trace. Generic adjoint vanishing is used before imposing the old quadratic roots. No saturation at an even lower level or reverse map is assumed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -117603,6 +117675,10 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-ISOGENY-CLASSES** (verification; open): Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.
 - **VERIFY-ARITH-HK-BRAUER** (verification; open): Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.
 - **VERIFY-ARITH-K3-FREY-MAZUR** (verification; open): Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.
+- **GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES** (mathematical; proved / discharged): For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.
+- **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT** (mathematical; open): For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.
+- **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY** (mathematical; open): For the separate Shimura comparison at odd squarefree conductor with S3 image and odd cubic discriminant, verify Jacquet–Langlands for the marked order new at the discriminant, including the other old translates, local signs and the rational involution group.
+- **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE** (verification; open): Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently.
 
 Tracked obligations from the catalogue:
 
@@ -117796,6 +117872,9 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-ISOGENY-CLASSES — verification; open.** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](arithmetic/K3_ISOGENY_CLASSES.md)
 - **VERIFY-ARITH-HK-BRAUER — verification; open.** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](arithmetic/HYPERKAHLER_BRAUER.md)
 - **VERIFY-ARITH-K3-FREY-MAZUR — verification; open.** [Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.](arithmetic/K3_FREY_MAZUR.md)
+- **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT — mathematical; open.** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+- **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY — mathematical; open.** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+- **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE — verification; open.** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 
 ## Combinatorics
 

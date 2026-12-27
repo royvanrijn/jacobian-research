@@ -166528,6 +166528,126 @@
               "locator": "Proposition (Minimal comparison at ramified two)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SEMISTABLE",
+          "title": "Watkins’s rank divisibility for all semistable elliptic curves over Q with the stated preprint inputs",
+          "scope": "For every E/Q of squarefree conductor N, 2^rank E(Q) divides the modular degree. If E(Q)[2]=0 then v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν, with ν=1 only for nonsplit multiplicative reduction at 2 with even minimal discriminant valuation and zero otherwise. Uses the October 2026 Fontaine–Mazur preprint and Tang v1, Proposition 4.6, in their respective branches.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "proof_type": "written",
+          "verification_note": "Internal synthesis. Tang is used only for the squarefree rank assertion with rational two-torsion. The other branch depends on the specified FM component, finiteness and modularity results. No independent review of the new proof or the preprints is recorded.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+              "locator": "Theorem (Semistable Watkins divisibility)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE",
+          "title": "Cyclic cubic residual image is impossible at squarefree conductor",
+          "scope": "If E/Q has squarefree conductor and E(Q)[2]=0 then its mod-two image is S3. At even squarefree conductor at least one odd bad prime has odd minimal discriminant valuation.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "proof_type": "written",
+          "verification_note": "Tate inertia, the tame relation at two, Minkowski and the unramified cubic extension of the quadratic resolvent. No preprint input needed.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+              "locator": "Lemma (Residual image and odd ramification)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3",
+          "title": "The Watkins Selmer bound for multiplicative two with arbitrary odd valuations",
+          "scope": "For E/Q of even squarefree conductor with image S3, (2) bounds v2(m_E)−dim Sel_2(E) below by k+t−j−ν+Σ_Q m_q+Σ_R(m_p+a(p)−1)≥ω(N)−1−ν. Here k,t,r count odd ramified, transvection and scalar bad primes, j counts nonsplit primes in Q and ν indicates nonsplit multiplicative reduction at two with even n_2. No class-number restriction. Uses FM.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "proof_type": "written",
+          "verification_note": "Internal calculation in an augmented quotient of the full order. Five divided rows at scalar two cost at most three binary directions after the toric pairing test. The proof does not show the loss ν is necessary.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+              "locator": "Theorem (Multiplicative two with arbitrary odd valuations)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "title": "An integral framed sign condition at multiplicative two",
+          "scope": "Over Z_2 with cyclotomic determinant and multiplicative residue, three untwisted cocycle matrices with prescribed traces and common image minors, together with a free unramified sign, give a flat Cohen–Macaulay framed local condition of relative dimension four. At scalar residue the elliptic two-by-six matrix has depth one.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "proof_type": "written",
+          "verification_note": "Explicit integral Kummer cocycles and pivot or rank-one cone calculation. Only the stated condition is asserted.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+              "locator": "Proposition (The framed sign chart)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-EVEN-COMPARISON",
+          "title": "An augmented parameter quotient at even squarefree conductor",
+          "scope": "For E/Q with 2 exactly dividing squarefree N and image S3, the strict signed dyadic problem with all odd marks is a finite flat parameter cut receiving a surjection from the full local Hecke order. At odd unramified bad primes the same equations work for any subset of new conditions. Uses FM.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "proof_type": "written",
+          "verification_note": "Uses the variable-sign obstruction count and FM special-fibre propagation with constant dyadic trace. Generic adjoint vanishing is used before imposing the old quadratic roots. No saturation at an even lower level or reverse map is assumed.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+              "locator": "Proposition (A parameter quotient retaining the odd marks)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -167670,6 +167790,24 @@
           "kind": "verification",
           "question": "Independently check the spin norm and lattice, absolute Hodge descent, both number-field counterexamples, short Hom estimates, coefficient extension and descent of the marked triples.",
           "source": "arithmetic/K3_FREY_MAZUR.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
+          "kind": "mathematical",
+          "question": "What determines the exact remaining exponent after fixing the new signs at transvection primes?",
+          "source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
+          "kind": "mathematical",
+          "question": "Does the separate Shimura-curve comparison hold with all the specified marks and involutions?",
+          "source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE",
+          "kind": "verification",
+          "question": "Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.",
+          "source": "arithmetic/HECKE_WATKINS_SEMISTABLE.md"
         }
       ],
       "scope_notes": [
@@ -167899,7 +168037,8 @@
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
         "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.",
-        "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison."
+        "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
+        "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -168267,7 +168406,11 @@
         "VERIFY-ARITH-HK-SHAFAREVICH",
         "VERIFY-ARITH-K3-ISOGENY-CLASSES",
         "VERIFY-ARITH-HK-BRAUER",
-        "VERIFY-ARITH-K3-FREY-MAZUR"
+        "VERIFY-ARITH-K3-FREY-MAZUR",
+        "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
+        "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
+        "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
+        "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -518493,6 +518636,179 @@
             "locator": "Supersingular support in completed forms"
           }
         ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SEMISTABLE",
+        "title": "Signed local lifts, odd cuts and the six-column cotangent estimate",
+        "scope": "Written argument for the dyadic cocycle chart, integral relative presentation with the odd full factors, characteristic-two propagation, Hecke quotient, scalar corrections and the five divided minor rows.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "The signed dyadic condition"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "The comparison with the full Hecke order"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Changing the odd conditions"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Tangents after the odd cuts"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "The five dyadic rows"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
+            "locator": "Finiteness and the integral comparison"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "0cf5fa457c1eb2ceeb650732ad11800ad2025abb08acfcb391fe71f6d7c43da6",
+            "locator": "The split imaginary case and characteristic-two support"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
+            "locator": "The exact formula"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-TANG-SQUAREFREE",
+        "title": "Tang’s squarefree rational two-torsion case",
+        "scope": "Qiyue Tang, hexagon:2611.00285v1, Lemma 1.2 and Proposition 4.6. For E/Q of squarefree conductor N with nonzero rational two-torsion, the degree of every nonconstant rational morphism X_0(N) → E is divisible by 2^rank. Taken as a preprint input for rank only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Reduction to multiplicative two"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+        "title": "Semistable Kummer extensions and the crystalline unit line",
+        "scope": "Brinon–Conrad, Lemma 8.3.9 and Examples 9.2.8–9. Over Q_2 every extension of the trivial representation by Q_2(1) is semistable. The crystalline subspace is the Kummer image of units after tensoring with Q_2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "The comparison with the full Hecke order"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
+        "title": "Selmer divisibility beyond the cubic class-rank criterion",
+        "scope": "For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Scope and remaining questions"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+            "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+            "locator": "Statement"
+          }
+        ],
+        "assessment": "Resolved by the odd squarefree theorem using its specified inputs. No exact-exponent formula or independent review is inferred.",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
+        "title": "Exact congruence exponent after transvection raises",
+        "scope": "For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Scope and remaining questions"
+          }
+        ],
+        "next_action": "Characterize equality in the split-prime lower bound k+r for complex and k+r+1 for real cubic fields.",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
+        "title": "Shimura-curve compatibility in the Atkin–Lehner argument",
+        "scope": "For the separate Shimura comparison at odd squarefree conductor with S3 image and odd cubic discriminant, verify Jacquet–Langlands for the marked order new at the discriminant, including the other old translates, local signs and the rational involution group.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Scope and remaining questions"
+          }
+        ],
+        "next_action": "Check the marked image and the rational action for discriminant the product of Q with one prime of P added when t is odd. This route is unnecessary for divisibility.",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE",
+        "title": "Independent review of semistable Watkins divisibility",
+        "scope": "Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+            "locator": "Scope and remaining questions"
+          }
+        ],
+        "next_action": "Check the integral relation count, old roots, dyadic sign chart and the five divided rows in the scalar case."
       }
     ],
     "implications": [
@@ -805676,6 +805992,110 @@
           "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
           "locator": "Proposition (Minimal comparison at ramified two)."
         }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SEMISTABLE",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE",
+          "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3",
+          "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3",
+          "EXT-HECKE-WATKINS-TANG-SQUAREFREE",
+          "SRC-HECKE-WATKINS-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SEMISTABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+          "locator": "Theorem (Semistable Watkins divisibility)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SEMISTABLE-IMAGE",
+        "premises": [
+          "SRC-HECKE-WATKINS-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+          "locator": "Lemma (Residual image and odd ramification)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-EVEN-SQUAREFREE-S3",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "ARITH-HECKE-WATKINS-EVEN-COMPARISON",
+          "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "SRC-HECKE-WATKINS-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+          "locator": "Theorem (Multiplicative two with arbitrary odd valuations)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SIGNED-TWO",
+        "premises": [
+          "SRC-HECKE-WATKINS-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SIGNED-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+          "locator": "Proposition (The framed sign chart)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-EVEN-COMPARISON",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "EXT-HECKE-WATKINS-FM-PROPAGATION",
+          "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+          "EXT-HECKE-SAITO-COMPATIBILITY",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "SRC-HECKE-WATKINS-SEMISTABLE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-EVEN-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+          "locator": "Proposition (A parameter quotient retaining the odd marks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-RAISES-CLASS-RANK",
+        "premises": [
+          "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
+          "sha256": "48c7b4e8385845f90315f73bfdebdb5131f3a0390ca0ee7396cea1d4d3b43ec7",
+          "locator": "Statement"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -891572,6 +891992,14 @@
               "nodes": [
                 "EXT-HECKE-GENERIC-ADJOINT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "The comparison with the full Hecke order",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GENERIC-ADJOINT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -893431,6 +893859,14 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
                 "ARITH-HECKE-WATKINS-SPLIT-BLOCKS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "Changing the odd conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3"
               ]
             }
           ]
@@ -920546,6 +920982,14 @@
               "nodes": [
                 "EXT-HECKE-SAITO-COMPATIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "The comparison with the full Hecke order",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SAITO-COMPATIBILITY"
+              ]
             }
           ],
           "local_sources": [
@@ -925953,6 +926397,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "Theorem (Semistable Watkins divisibility).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3"
               ]
             }
           ]
@@ -937434,6 +937886,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-FM-PROPAGATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "The comparison with the full Hecke order",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-PROPAGATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -937564,6 +938024,52 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the correspondence for absolutely irreducible nonordinary Banach representations and the unitary completion statement, including the discussion at 2.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-TANG-WATKINS-2611-00285",
+          "title": "Watkins’s conjecture for elliptic curves with rational two-torsion",
+          "citation": "Qiyue Tang, hexagon:2611.00285v1, November 10, 2026, Proposition 4.6, pp. 20–21.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.00285v1#page=20"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "Reduction to multiplicative two",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-TANG-SQUAREFREE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1.1, Lemma 1.2, the semistable rank and equality arguments in §3 and the proof of Proposition 4.6 in §4. Only the squarefree case with nonzero rational two-torsion is imported. No independent verification of the full proof. PDF SHA-256 488355a68b43269ec239e69f84bd0d817839df571de01b4e8518b56de163ef19.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-BRINON-CONRAD-KUMMER",
+          "title": "CMI Summer School Notes on p-adic Hodge Theory",
+          "citation": "Olivier Brinon and Brian Conrad, preliminary version, Lemma 8.3.9 and Examples 9.2.8–9.",
+          "urls": [
+            "https://math.stanford.edu/~conrad/papers/notes#page=125"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+              "locator": "The comparison with the full Hecke order",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the all-prime statement and the proof via Kummer units and the noncrystalline semistable extension of a Tate curve. Applied at p=2, with scalar extension and an unramified sign twist.",
           "local_sources": []
         }
       ],
@@ -1294449,6 +1294955,92 @@
               "title": "Proposition (Minimal comparison at ramified two).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+          "sha256": "00d77edc940cd630e2e8e5dd7457b7117c0f57d7a1eb213212b25724f4d82c21",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-SEMISTABLE",
+            "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE",
+            "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3",
+            "ARITH-HECKE-WATKINS-SIGNED-TWO",
+            "ARITH-HECKE-WATKINS-EVEN-COMPARISON",
+            "SRC-HECKE-WATKINS-SEMISTABLE",
+            "EXT-HECKE-WATKINS-TANG-SQUAREFREE",
+            "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+            "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+            "ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3",
+            "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+            "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-SAITO-COMPATIBILITY",
+            "EXT-HECKE-WATKINS-FM-PROPAGATION"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
+            "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
+            "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
+            "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+          ],
+          "explanation": "Semistable rank divisibility with FM and Tang as explicit inputs. The even S3 proof uses a sign at two, a simultaneous odd presentation and the divided six-column minor calculation.",
+          "statements": [
+            {
+              "locator": "Theorem (Semistable Watkins divisibility).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Semistable Watkins divisibility).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SEMISTABLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Residual image and odd ramification).",
+              "kind": "lemma",
+              "line": 44,
+              "title": "Lemma (Residual image and odd ramification).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Multiplicative two with arbitrary odd valuations).",
+              "kind": "theorem",
+              "line": 99,
+              "title": "Theorem (Multiplicative two with arbitrary odd valuations).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The framed sign chart).",
+              "kind": "proposition",
+              "line": 139,
+              "title": "Proposition (The framed sign chart).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SIGNED-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A parameter quotient retaining the odd marks).",
+              "kind": "proposition",
+              "line": 209,
+              "title": "Proposition (A parameter quotient retaining the odd marks).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-EVEN-COMPARISON"
               ],
               "mapping_kind": "exact-statement"
             }
