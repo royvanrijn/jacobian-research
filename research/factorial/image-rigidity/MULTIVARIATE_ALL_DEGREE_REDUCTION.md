@@ -286,6 +286,15 @@ with \(\sum b_i\le2D+3\), and the opposite pair
 \((1,d+1),(e+1,1)\) with \(1\le d\le e\). At terminal \(N=25\)
 also exclude \((1,2),(1,2),(H,H-2)\) for every integer \(H\ge3\)
 by the divided coefficient test in the same theorem.
+The [split shifts](MULTIVARIATE_SPLIT_FACTORIAL_SHIFTS.md)
+also exclude all-increasing lists with
+\(R=\sum_{a_i\le d_i} d_i\ge2\) and
+\(\sum_i\min\{d_i,(a_i-3d_i)_+\}\le2(R-1)\), or passing
+their weighted test (2). For one increasing row \((1,1+d)\)
+and a nonempty decreasing list, put \(e_i=a_i-b_i\),
+\(X=\sum e_i^2/a_i,\ h=\max e_i/a_i\) on the decreasing rows.
+Exclude \(\sum b_i\le2\sum e_i+3\) there if \(X+2h\ge1\)
+for \(d=1\), or \(X+h\ge d\) for \(d\ge2\).
 All these sums and lists use only unequal shared rows.
 The cyclic comparison gives strictly decreasing upper root angles
 under Gaussian deformation at each order, with the
