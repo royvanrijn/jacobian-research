@@ -228,6 +228,17 @@ In the four fully shared rows take either orientation with
 \(\sum_i d_i^3/a_i^2\ge0\), where \(d_i=b_i-a_i\).
 The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-path-and-its-orientation)
 also excludes \(X_0=\sum_i d_i^2/a_i\le1/9\).
+Also exclude, up to simultaneous reversal, a single positive
+shared row of gap one or two, or two shared rows
+\((H,H+1),(K,K+1)\) with \(H+K\le40\), in both cases allowing
+additional shared rows of combined curvature below \(\tau_*\)
+from the [two-Gamma comparison](MULTIVARIATE_TWO_GAMMA_VELOCITY.md).
+It proves all integer twists for the cores. For the exact pair
+\((1,2),(K,K+1)\) with no further unequal rows its successive
+shape shifts give ordinary coprimality at arbitrary positive
+integer \(K\), also up to reversal. For two increasing
+unit gaps at arbitrary heights it gives squarefreeness and a
+strict initial sign for Gaussian angular velocity at each order.
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 After dropping equal rows, exclude the following profiles by the
