@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22099 claim/source nodes, 17879 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 753; proved: 21092.
+The graph contains 22106 claim/source nodes, 17883 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 753; proved: 21099.
 
 The complete endpoint inventory contains 950 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9256,6 +9256,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
+**Authored scope assessment:** The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -12381,6 +12383,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-GREENBERG-TWO-SIX](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-ORDINARY](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-LAYERS](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-CYCLOTOMIC-MAIN-TWO](arithmetic/HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-BT-RF](arithmetic/HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-STRICT-RESIDUAL-SIX](arithmetic/HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-BT-INTERPOLATION](arithmetic/HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-WEIGHTS](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD](arithmetic/HECKE_RADO_FAMILY.md) | conditional | partial | OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
@@ -13271,7 +13277,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7349 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7356 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

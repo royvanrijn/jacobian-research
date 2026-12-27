@@ -3131,6 +3131,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Six irreducible twist families with classical μ equal to zero | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Ordinary comparisons at six levels and five central-value graphs | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| The integral cyclotomic main conjecture at 2 in six twist families | Internal result | proved | [Source](HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) |
+| One algebraic layer implies the Burungale–Tian residual condition | Internal result | proved | [Source](HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) |
+| Exact residual localization and dyadic generation of narrow classes at every layer | Internal result | proved | [Source](HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) |
+| Burungale–Tian interpolation for nonabelian two-division fields | Internal result | proved | [Source](HECKE_CYCLOTOMIC_MAIN_CONJECTURE.md) |
 | Density of central-value graphs in each certified twist family | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Arbitrary pair valuations and Jacobi signs beyond level 431 | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Conditional positive lower density by height for the central-value graph | Internal result | conditional | [Source](HECKE_RADO_FAMILY.md) |
@@ -3348,6 +3352,7 @@ Scope limits:
 - Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.
 - At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 - At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
+- The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
 
 Tracked obligations (computed states):
 
