@@ -162407,7 +162407,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Proposition (Modular degree, cotangent space and Wiles defect)."
             }
           ]
@@ -162431,12 +162431,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Lemma (Shape of the regime)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Proposition (Cubic-field 2-descent with trivial dyadic restriction)."
             }
           ]
@@ -162455,12 +162455,12 @@
           "state": "proved",
           "id": "ARITH-HECKE-WATKINS-CONDITIONAL",
           "title": "Selmer form of Watkins's conjecture at odd prime conductor, conditional",
-          "scope": "In the setting of ARITH-HECKE-WATKINS-SCALAR-DESCENT assume (T) e(A)=1+s for the ordinary block (Conjecture I.1.1 there) and (D) delta_E<=2. Then v2(m_E)>=s-1>=sel2(E)>=rank E(Q); in particular 2^sel2(E) divides m_E, and 4 divides m_E when N=1 mod 8. The row bound gives e(A)<=1+s unconditionally; (T) is known for D=-N with odd or twice-odd cubic class number, in the transverse h2=1 case, and at 4481 and 11321. (D) is proved only for D=-N with odd cubic class number and computed at 4481 and 11321 (ARITH-HECKE-WATKINS-4481-DEFECT, ARITH-HECKE-WATKINS-11321-DEFECT).",
+          "scope": "In the setting of ARITH-HECKE-WATKINS-SCALAR-DESCENT assume (T) e(A)=1+s for the ordinary block (Conjecture I.1.1 there) and (D) delta_E<=2. Then v2(m_E)>=s-1>=sel2(E)>=rank E(Q); in particular 2^sel2(E) divides m_E, and 4 divides m_E when N=1 mod 8. The row bound gives e(A)<=1+s unconditionally; (T) is known for D=-N with odd or twice-odd cubic class number, in the transverse h2=1 case, and at 4481 and 11321. Both hypotheses follow throughout this elliptic setting, with preprint inputs for general negative D split at two, by ARITH-HECKE-WATKINS-LOCAL-DEFECT. The nine points at 4481 and 11321 give separate finite checks.",
           "verification_note": "Written deduction from the defect chain and the descent. Allen's Theorem 1.2 needs N even; the prime-conductor results of Kazalicki-Kohen and Kazalicki-Slijepcevic (abstracts read) cover rank two and positive rank with root number +1. This does not establish novelty. No independent review.",
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Theorem (Selmer form of Watkins's conjecture, conditional)."
             }
           ]
@@ -162484,7 +162484,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Corollary (Negative prime discriminant with odd cubic class number)."
             }
           ]
@@ -162513,7 +162513,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Computation (The two curves of conductor 431)."
             }
           ]
@@ -162540,7 +162540,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Computation (Survey of 249 isogeny classes)."
             }
           ]
@@ -162567,7 +162567,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Computation (The integral Hecke block at 4481)."
             }
           ]
@@ -162594,7 +162594,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-              "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+              "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
               "locator": "Computation (The integral Hecke block at 11321)."
             }
           ]
@@ -164256,7 +164256,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Proposition (One valuation bit and the remaining unit equation)."
             }
           ]
@@ -164280,17 +164280,17 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Theorem (Watkins bound including completely split primes)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Lemma (Signed evaluation on a free lattice)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Proposition (Degree bound from the unrestricted scalar signs)."
             }
           ]
@@ -164314,26 +164314,26 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Lemma (Congruence ideal across a nonprincipal cut)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Theorem (Exact change of congruence ideal at scalar primes)."
             }
           ]
         },
         {
           "id": "ARITH-HECKE-WATKINS-SPLIT-BLOCKS",
-          "title": "Full, new and signed congruence exponents at 17671 and 26291",
-          "scope": "For [1,1,0,8,−37] and [1,1,0,13,−32] of conductor 17671 the exponents in the full order, new image at 41 and image with its sign fixed are (4,3,2) and (5,4,3). For [1,0,0,358,−26101] of conductor 26291 at 61 they are (5,4,3). In each case the annihilator of U_p^2−1 needs three generators with character image (2). The Selmer dimensions are 0,1,1.",
+          "title": "Full, new and signed congruence exponents and defects at 17671 and 26291",
+          "scope": "For [1,1,0,8,−37] and [1,1,0,13,−32] of conductor 17671 the exponents in the full order, new image at 41 and image with its sign fixed are (4,3,2) and (5,4,3). For [1,0,0,358,−26101] of conductor 26291 at 61 they are (5,4,3). In each case the annihilator of U_p^2−1 needs three generators with character image (2). The Selmer dimensions are 0,1,1. All nine order-point pairs have defect four. At [1,1,0,8,−37] the full cotangent has six factors of order two and one of order four, so δ>2+length(2Φ) at this raised level.",
           "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
           "proof_type": "written+exact_certificate",
-          "verification_note": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes. PARI/GP checks the Kummer matrices. No independent review.",
+          "verification_note": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes. PARI/GP checks the Kummer matrices. No independent review. The augmentation-square matrices give the cotangent elementary divisors with all pivots of valuation at most two.",
           "state": "proved",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
-          "artifact_hash": "sha256:547f794c46d92dcb020925499647674b9aac4ded5910e772d032f9d110b1cbad",
+          "artifact_hash": "sha256:e319c4ba971accf49635b4216a6daedc50518f2acd68b9d5e378a3479afb8fc5",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
             "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
@@ -164351,7 +164351,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Proposition (Congruence and Kummer calculations at 41 and 61)."
             }
           ]
@@ -164378,7 +164378,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-              "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+              "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
               "locator": "Proposition (The 27 remaining classes)."
             }
           ]
@@ -166312,6 +166312,150 @@
               "locator": "Proposition (A cyclic six-isogeny example)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-LOCAL-DEFECT",
+          "title": "Local Wiles defects and the Selmer inequality beyond the cubic class bound",
+          "scope": "Let E/Q have odd squarefree conductor N′, mod-two image S3 and cubic two-division field K of odd discriminant D. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. Then v2(m_E)−dim Sel_2(E)≥ω(N′)−1 for arbitrary cubic class rank. In the full and simultaneously new orders the elliptic defect is twice the indicator of scalar dyadic restriction plus twice the sum of the scalar depths at completely split added primes. At minimal scalar level e=k+2+d+h2 and v2(m_E)=k+d+h2+length(2Φ).",
+          "canonical_source": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "proof_type": "written",
+          "verification_note": "Uses common local parameter presentations and the integral change of congruence ideal. The split imaginary comparison relies on recent preprint results outside known independent comparisons.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "locator": "Theorem (Selmer divisibility from the minimal comparison)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "title": "Wiles defect of a regular cut of two-by-four rank-one matrices",
+          "scope": "Independent generic two-by-four cones over Z_2, with free variables and a finite flat parameter cut at a generically smooth section with finite cotangent. Matrix entry ideals (2^a) contribute 2a to the defect and at least 3(a−1) to length(2Φ), additively.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "proof_type": "written",
+          "verification_note": "Internal Koszul comparison and an explicit cut after unramified scalar extension. No odd-residue-characteristic defect theorem is assumed.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "locator": "Lemma (Changing the parameter cut)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+          "title": "Marked minimal comparison outside the split imaginary case",
+          "scope": "Let E/Q have odd squarefree conductor N′, mod-two image S3 and cubic two-division field K of odd discriminant D. At level |D| for D>0 or D≡5 mod 8 the marked minimal deformation ring for the specified ordinary charts equals the full ordinary Hecke order integrally and has a regular parameter presentation. The presentation also follows from the minimal isomorphism in the split imaginary case.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "proof_type": "written",
+          "verification_note": "Internal proof using a mixed-characteristic relation count, Allen’s special-fibre finiteness input after a totally real base change, modularity and generic tangent vanishing.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "locator": "Proposition (Minimal comparison outside the split imaginary case)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-NEW-TANGENT",
+          "title": "Selmer directions in the simultaneous new quotient",
+          "scope": "Let E/Q have odd squarefree conductor N′, mod-two image S3 and cubic two-division field K of odd discriminant D. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. For the simultaneously new image B, impose the transvection Frobenius trace tests and, at nonscalar 2, the connected square test on Sel_2(E) to get S′. Then e(B)≥dim S′+k+ε+t+2r, with codimension at most j+1−ε in Sel_2(E).",
+          "canonical_source": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "proof_type": "written",
+          "verification_note": "Internal construction by the equivariant plane section, quadratic characters and independent marks.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "locator": "Lemma (Tangent directions surviving newness)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-CLASS-QUOTIENT",
+          "title": "Exact surviving cubic class directions after unit corrections",
+          "scope": "Let E/Q have odd squarefree conductor N′, mod-two image S3 and cubic two-division field K of odd discriminant D. In the zero-parity part of the Selmer group the class image is the kernel of Cl(K)[2] → coker L_U given by the local columns of class lifts. The unit, surviving class and parity dimensions give the exact residual congruence requirement without a deformation comparison.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "proof_type": "written",
+          "verification_note": "Internal proof by the ideal sequence and successive ranks of the local descent matrix. The length-twelve example uses the specified unit and class rows.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "locator": "Proposition (Class directions modulo unit corrections)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON",
+          "title": "Finiteness and minimal comparison at split imaginary discriminant",
+          "scope": "In the odd cubic discriminant elliptic S3 setting with D negative and 1 mod 8 the marked minimal special fibre is finite. Under the cited preprint inputs this gives the integral comparison. An unramified characteristic-two trace curve in completed forms would yield a divisible Iwahori subspace contradicting admissibility.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "proof_type": "written",
+          "verification_note": "Internal argument using the October 2026 Fontaine–Mazur preprint, including its special-fibre component result, and Paškūnas–Tung. The preprint and the new scalar-block argument have not been independently checked here.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+              "locator": "Proposition (Finiteness at split imaginary discriminant)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -167282,12 +167426,6 @@
           "source": "arithmetic/HECKE_COTANGENT_OPEN_ROW.md"
         },
         {
-          "node": "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
-          "kind": "mathematical",
-          "question": "At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.",
-          "source": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md"
-        },
-        {
           "question": "Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].",
           "kind": "mathematical",
           "source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
@@ -167346,12 +167484,6 @@
           "kind": "mathematical",
           "question": "Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?",
           "source": "arithmetic/HECKE_RADO_FAMILY.md"
-        },
-        {
-          "node": "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
-          "kind": "mathematical",
-          "question": "Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?",
-          "source": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
@@ -167694,7 +167826,8 @@
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
-        "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail."
+        "One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.",
+        "For odd squarefree conductor and S3 image with odd cubic discriminant D, the Selmer inequality has ω(N′)−1 additional factors of two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. The class-direction test is independent of comparison. Even cubic discriminant is outside this calculation."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -478473,7 +478606,7 @@
       {
         "id": "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
         "title": "Embedding dimension of the mod 2 Hecke factor of an S_3 cubic field",
-        "scope": "Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. The row bound gives the upper inequality. For D<0 the dihedral quotient gives e>=omega(N). For D=-N of prime absolute value, h the cubic class group 2-rank, all unramified characters and T2-1 are realised, and max(3,h+1)<=e<=h+3. Here e=1+h+delta where delta is the rank of the realised dyadic inertia bits. The conjecture holds in this subfamily for h=0. General realisation of the remaining ramified directions is open. The field-specific results and the composite-level reconstructions have their own proof routes. All proof and calculation review is internal. At negative prime discriminant with h>0 the class quotient forces T2 J not contained in the odd trace algebra for the dihedral kernel. The full reciprocity row count leaves automorphic realisation open. At negative prime discriminant the trace image modulo its conductor in the full block has embedding dimension h. The missing rank delta is the dimension of the image of the conductor in the full cotangent space. At negative prime discriminants the formula also holds for h=1 under the dyadic transversality hypothesis of ARITH-HECKE-TRANSVERSE-COTANGENT. At negative prime discriminants with cubic class number twice an odd number, ARITH-HECKE-SINGLE-CLASS-COTANGENT proves the formula without any Frobenius-column condition. At any such prime and any h the scalar direction occurs in C by ARITH-HECKE-ODD-SCALAR-DESCENT. The map kappa from the conductor measures what adjoining the ordinary mark loses. At negative prime discriminants with h=1, e(C)=3, and e(A)=4 if and only if the total sign survives in the full cotangent space. A possible failure leaves a nonscalar ramified tangent. For h=1 the formula also holds when the class Frobenius column is nonzero and aligned with the inertia column modulo 111 and the Frobenius bit of the ramified class at the exceptional place is one, by ARITH-HECKE-ALIGNED-CLASS-COTANGENT. In the remaining nonzero aligned case ARITH-HECKE-ALIGNED-MOD-FOUR makes loss of the sign equivalent to exactly eight maps to Z/4, without ruling this count out. The remaining h=1 row with 4 | n and b=000 is GAP-ARITH-HECKE-COTANGENT-OPEN-ROW.",
+        "scope": "Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. The row bound gives the upper inequality. For D<0 the dihedral quotient gives e>=omega(N). For D=-N of prime absolute value, h the cubic class group 2-rank, all unramified characters and T2-1 are realised, and max(3,h+1)<=e<=h+3. Here e=1+h+delta where delta is the rank of the realised dyadic inertia bits. The conjecture holds in this subfamily for h=0. General realisation of the remaining ramified directions is open. The field-specific results and the composite-level reconstructions have their own proof routes. All proof and calculation review is internal. At negative prime discriminant with h>0 the class quotient forces T2 J not contained in the odd trace algebra for the dihedral kernel. The full reciprocity row count leaves automorphic realisation open. At negative prime discriminant the trace image modulo its conductor in the full block has embedding dimension h. The missing rank delta is the dimension of the image of the conductor in the full cotangent space. At negative prime discriminants the formula also holds for h=1 under the dyadic transversality hypothesis of ARITH-HECKE-TRANSVERSE-COTANGENT. At negative prime discriminants with cubic class number twice an odd number, ARITH-HECKE-SINGLE-CLASS-COTANGENT proves the formula without any Frobenius-column condition. At any such prime and any h the scalar direction occurs in C by ARITH-HECKE-ODD-SCALAR-DESCENT. The map kappa from the conductor measures what adjoining the ordinary mark loses. At negative prime discriminants with h=1, e(C)=3, and e(A)=4 if and only if the total sign survives in the full cotangent space. A possible failure leaves a nonscalar ramified tangent. For h=1 the formula also holds when the class Frobenius column is nonzero and aligned with the inertia column modulo 111 and the Frobenius bit of the ramified class at the exceptional place is one, by ARITH-HECKE-ALIGNED-CLASS-COTANGENT. In the remaining nonzero aligned case ARITH-HECKE-ALIGNED-MOD-FOUR makes loss of the sign equivalent to exactly eight maps to Z/4, without ruling this count out. The remaining h=1 row with 4 | n and b=000 is GAP-ARITH-HECKE-COTANGENT-OPEN-ROW. In the elliptic setting of ARITH-HECKE-WATKINS-LOCAL-DEFECT the prediction follows at minimal scalar level, with preprint inputs for general negative D split at 2.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -478676,6 +478809,11 @@
             "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
             "sha256": "8c015fddf18426eb5230aaa5101b0dab6325cfc5bbe17ee5269d0d8cce1b348a",
             "locator": "conj:cubic-cotangent"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Remaining questions"
           }
         ],
         "next_action": "At h=1 with cubic class number divisible by four and either zero class Frobenius or aligned columns and zero exceptional Frobenius bit, prove or disprove that (T2-1)V^c lies in the good trace radical square. Here V is a class trace and c the odd weight-one dimension. The only possible nonzero reading is the class of 1+U_p. For arbitrary rank and composite levels the total sign row alone does not establish realisation. In the nonzero aligned case test whether the two ordinary lines among eight maps could occur, using the ramified-ideal bit to fix the lower Frobenius entry."
@@ -496284,27 +496422,27 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-            "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+            "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
             "locator": "Lemma (Shape of the regime)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-            "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+            "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
             "locator": "Proposition (Modular degree, cotangent space and Wiles defect)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-            "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+            "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
             "locator": "Proposition (Cubic-field 2-descent with trivial dyadic restriction)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-            "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+            "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
             "locator": "Theorem (Selmer form of Watkins's conjecture, conditional)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-            "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+            "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
             "locator": "Corollary (Negative prime discriminant with odd cubic class number)."
           }
         ]
@@ -496368,10 +496506,10 @@
       {
         "id": "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
         "title": "Wiles defect at most two in the prime-level regime with trivial dyadic restriction",
-        "scope": "(D): for an elliptic curve E of odd prime conductor N with E[2](Q)=0 and E[2] contained in E(Q2), prove that the Wiles defect of E in the ordinary 2-adic Hecke block is at most two. With Conjecture I.1.1 at the block (GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER) this makes ARITH-HECKE-WATKINS-CONDITIONAL unconditional: v2(m_E)>=dim Sel_2(K3)-1>=sel2(E)>=rank, and 4 | m_E for N=1 mod 8. (D) is proved only for D=-N with odd cubic class number. At 4481 and 11321, outside that family, the integral blocks give delta=2 at all nine Z_2-points (ARITH-HECKE-WATKINS-4481-DEFECT, ARITH-HECKE-WATKINS-11321-DEFECT).",
+        "scope": "(D): for an elliptic curve E of odd prime conductor N with E[2](Q)=0 and E[2] contained in E(Q2), prove that the Wiles defect of E in the ordinary 2-adic Hecke block is at most two. With Conjecture I.1.1 at the block (GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER) this makes ARITH-HECKE-WATKINS-CONDITIONAL unconditional: v2(m_E)>=dim Sel_2(K3)-1>=sel2(E)>=rank, and 4 | m_E for N=1 mod 8. At every such point the defect equals two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available.",
         "topic": "arithmetic",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "evidence_type": "mathematical_obligation",
@@ -496379,11 +496517,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-            "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+            "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
             "locator": "What remains open"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Statement"
           }
         ],
-        "next_action": "Extend delta=2t/e of Theorem I.1.B.2 beyond the prime normal form, starting from the explicit integral presentations at 4481 and 11321 (Theorems I.1.3.9 and I.1.4.1), where delta=2 has now been computed. A further computational test needs a level where (T) is proved by another route."
+        "assessment": "Internal argument via the minimal comparison. The FM preprint input in the general split imaginary case is explicit. No independent review."
       },
       {
         "id": "SRC-HECKE-WATKINS-4481-DEFECT-COMPUTATION",
@@ -515568,17 +515711,17 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
             "locator": "The local equations"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
             "locator": "A sign on forms with both old translates"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
             "locator": "The exact formula"
           }
         ]
@@ -515586,7 +515729,7 @@
       {
         "id": "SRC-HECKE-WATKINS-SPLIT-BLOCKS",
         "title": "Integral block computations over 431 at 41 and 61",
-        "scope": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes.",
+        "scope": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes. The augmentation-square matrices give the cotangent elementary divisors with all pivots of valuation at most two.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -515596,8 +515739,8 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
-            "sha256": "547f794c46d92dcb020925499647674b9aac4ded5910e772d032f9d110b1cbad",
-            "locator": "check, congruence, kernel"
+            "sha256": "e319c4ba971accf49635b4216a6daedc50518f2acd68b9d5e378a3479afb8fc5",
+            "locator": "check, congruence, cotangent, kernel"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
@@ -515647,10 +515790,10 @@
       {
         "id": "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
         "title": "Inertia annihilators beyond the minimal parameter presentation",
-        "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation? Here p is in R and any subset of the other primes of Q and R may already be required new. The sign bound and all 27 outstanding survey cases are independent of this question.",
+        "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. For a completely split added prime p, after any subset of the other new cuts, the annihilator of the inertia ideal equals (U_p^2−1) modulo every positive power of two. This follows by supplying the minimal parameter presentation. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available.",
         "topic": "arithmetic",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "evidence_type": "mathematical_obligation",
@@ -515658,11 +515801,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-            "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
             "locator": "Remaining questions"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Lifting the comparison and measuring the defect"
           }
         ],
-        "next_action": "Compare the kernel of multiplication by the tuple of inertia entries with the image of U_p^2−1 modulo two after imposing the earlier cuts, starting with bases outside the known comparison."
+        "assessment": "Internal argument via the minimal comparison. The FM preprint input in the general split imaginary case is explicit. No independent review."
       },
       {
         "id": "CERT-HECKE-FIXED-LAMBDA-PLANES",
@@ -518074,6 +518222,126 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Control the possible loss of the derivative at d divisible by three and the missing projected highest term in (10) at d congruent to two."
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-LOCAL-DEFECT",
+        "title": "Parameter cuts, local charts and scalar corrections",
+        "scope": "Internal argument for the top Koszul comparison, the marked dyadic charts, the integral variable-sign equation count, mixed cuts and simultaneous local tangent tests.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Defect of a determinantal presentation"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "The two dyadic charts"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Finiteness and the integral comparison"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Lifting the comparison and measuring the defect"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "From descent to cotangent length"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Which class directions are needed"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-ORDINARY-FAMILIES",
+        "title": "Allen’s ordinary families for residual dihedral representations at two",
+        "scope": "Under the hypotheses of §§4.1 and 4.4, including dyadic degrees at least four, the CM nonsplitting or non-CM rank condition and an initial ordinary form, every prime is pro-modular. The ordinary Hecke ring is finite over weight space. Theorem 5.2.1 supplies characteristic-zero modularity under its separate hypotheses.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/allen-ordinary-1301.1113v2.pdf",
+            "sha256": "b4db0628258efffd82624ac06b0b12fd103929261f13e314e2680bc38be40416",
+            "locator": "§§1.4–1.5, Proposition 2.1.10, Corollary 2.3.4, §§2.4 and 4.1, Proposition 4.4.3, Theorem 5.2.1"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Finiteness and the integral comparison"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-SOLUBLE-BASE-CHANGE",
+        "title": "Cuspidal soluble base change in weight two",
+        "scope": "Thorne, Lemma 7.1(1), gives weight-two cuspidal base change over a soluble totally real extension when the associated Galois representation stays irreducible.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "Finiteness and the integral comparison"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-FM-PROPAGATION",
+        "title": "Potential pro-modularity and completed forms at two",
+        "scope": "The October 2026 OpenAI preprint supplies the characteristic-two component argument at absolutely irreducible residue via Proposition 6.1 and Lemmas 7.4–5, including the seed construction in §7.4, admissibility and local compatibility in Propositions 4.1–2 and pointwise modularity in Theorem 1.1. The preprint proof is taken as input without independent verification.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "The split imaginary case and characteristic-two support"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-PT-BLOCK",
+        "title": "The scalar block of GL2(Q2) and its Steinberg corner",
+        "scope": "Paškūnas–Tung §4, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.10(3) give the compact equivalence, the Cayley–Hamilton surjection to the opposite Steinberg corner, integral finiteness and the central character of generic continuous inductions.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+            "locator": "The split imaginary case and characteristic-two support"
+          }
+        ]
       }
     ],
     "implications": [
@@ -788146,7 +788414,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Proposition (Modular degree, cotangent space and Wiles defect)."
         }
       },
@@ -788160,7 +788428,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Proposition (Cubic-field 2-descent with trivial dyadic restriction)."
         }
       },
@@ -788176,7 +788444,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Theorem (Selmer form of Watkins's conjecture, conditional)."
         }
       },
@@ -788196,7 +788464,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Corollary (Negative prime discriminant with odd cubic class number)."
         }
       },
@@ -788212,7 +788480,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Computation (The two curves of conductor 431)."
         }
       },
@@ -788228,7 +788496,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Computation (Survey of 249 isogeny classes)."
         }
       },
@@ -788246,7 +788514,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Computation (The integral Hecke block at 4481)."
         }
       },
@@ -788264,7 +788532,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "locator": "Computation (The integral Hecke block at 11321)."
         }
       },
@@ -803208,7 +803476,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
           "locator": "Proposition (One valuation bit and the remaining unit equation)."
         }
       },
@@ -803230,7 +803498,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
           "locator": "Theorem (Watkins bound including completely split primes)."
         }
       },
@@ -803248,7 +803516,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
           "locator": "Theorem (Exact change of congruence ideal at scalar primes)."
         }
       },
@@ -803268,7 +803536,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
           "locator": "Proposition (Congruence and Kummer calculations at 41 and 61)."
         }
       },
@@ -803285,7 +803553,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
           "locator": "Proposition (The 27 remaining classes)."
         }
       },
@@ -805051,6 +805319,151 @@
           "locator": "Theorem (restricted exclusion) and conclusion after the finite lemma"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-LOCAL-DEFECT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "ARITH-HECKE-WATKINS-NEW-TANGENT",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-NEW-QUOTIENT",
+          "ARITH-HECKE-CLASS-MULTIPLICITY",
+          "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+          "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+          "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-LOCAL-DEFECT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Theorem (Selmer divisibility from the minimal comparison)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-DETERMINANTAL-CUT",
+        "premises": [
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Lemma (Changing the parameter cut)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-MINIMAL-COMPARISON",
+        "premises": [
+          "EXT-HECKE-WATKINS-ORDINARY-FAMILIES",
+          "EXT-HECKE-WATKINS-SOLUBLE-BASE-CHANGE",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "EXT-HECKE-GENERIC-FINITE",
+          "EXT-HECKE-SAITO-COMPATIBILITY",
+          "EXT-HECKE-MARKED-CRYSTALLINE-CLOSURE",
+          "ARITH-HECKE-THREE-SOCLE-CLASSES",
+          "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+          "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Proposition (Minimal comparison outside the split imaginary case)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-NEW-TANGENT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-MS-BINARY-FLAT",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-NEW-QUOTIENT",
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT",
+          "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-NEW-TANGENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Lemma (Tangent directions surviving newness)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-CLASS-QUOTIENT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+          "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-CLASS-QUOTIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Proposition (Class directions modulo unit corrections)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON",
+        "premises": [
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT",
+          "EXT-HECKE-WATKINS-FM-PROPAGATION",
+          "EXT-HECKE-WATKINS-PT-BLOCK",
+          "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "EXT-HECKE-GENERIC-FINITE",
+          "EXT-HECKE-SAITO-COMPATIBILITY"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Proposition (Finiteness at split imaginary discriminant)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SCALAR-AT-TWO-DEFECT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-LOCAL-DEFECT"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Statement"
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-MIXED-ANNIHILATOR",
+        "premises": [
+          "ARITH-HECKE-WATKINS-LOCAL-DEFECT"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "locator": "Lifting the comparison and measuring the defect"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -890939,6 +891352,14 @@
               "locator": "bibitem I.2-NTAdj",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "Finiteness and the integral comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GENERIC-ADJOINT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -893031,6 +893452,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXACT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "Defect of a determinantal presentation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT"
               ]
             }
           ]
@@ -920464,15 +920893,23 @@
               "nodes": [
                 "EXT-HECKE-HILBERT-AL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "Finiteness and the integral comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-ORDINARY-FAMILIES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "§2.4.1 and conventions on Frobenius. Uses the local compatibility and ordinary quotient statement, including the unit eigenvalue in weight two. Theorem 5.2.1 requires a nonsplit dyadic place in the inducing CM field and is not used for modularity.",
+          "verification_basis": "§2.4.1 and conventions on Frobenius. Uses the local compatibility and ordinary quotient statement, including the unit eigenvalue in weight two. Theorem 5.2.1 requires a nonsplit dyadic place if the inducing field is CM. For the Watkins comparison checked the marked local conditions, transfer, weight finiteness, pro-modularity and the separate characteristic-zero theorem in §§1.4–1.5, Proposition 2.1.10, Corollary 2.3.4, §§2.4 and 4.1, Proposition 4.4.3, Theorem 5.2.1.",
           "local_sources": [
             {
               "path": "arithmetic/sources/allen-ordinary-1301.1113v2.pdf",
               "sha256": "b4db0628258efffd82624ac06b0b12fd103929261f13e314e2680bc38be40416",
-              "locator": "§2.4.1 and conventions on Frobenius"
+              "locator": "§§1.4–1.5, Proposition 2.1.10, Corollary 2.3.4, §§2.4 and 4.1, Proposition 4.4.3, Theorem 5.2.1"
             }
           ]
         },
@@ -925288,6 +925725,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "Finiteness and the integral comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON"
               ]
             }
           ]
@@ -936720,6 +937165,101 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the complex Hodge algebra comparison and the Picard rank 20 construction in §A.3."
+        },
+        {
+          "id": "REF-HECKE-THORNE-SOLUBLE-BASE-CHANGE",
+          "title": "Automorphy of some residually dihedral Galois representations",
+          "citation": "Jack A. Thorne, 3 April 2015, Lemma 7.1(1), pp. 39–40.",
+          "urls": [
+            "https://www.dpmms.cam.ac.uk/~jat58/version_over_F.pdf#page=39"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "Finiteness and the integral comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SOLUBLE-BASE-CHANGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the weight-two soluble totally real base change statement with irreducibility upon restriction and its deduction from Langlands. Only part (1) is used.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-FM-AT-TWO-2026",
+          "title": "Fontaine–Mazur modularity at the prime 2",
+          "citation": "OpenAI, preprint, October 6, 2026, commit 4eaee87548250b2682affda7d05d947c05554bae.",
+          "urls": [
+            "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "The split imaginary case and characteristic-two support",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-PROPAGATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1.1, §§2–4, Theorem 5.1, Proposition 6.1, Lemmas 7.4–5 and the §7.4 seed argument in the linked version. Theorem 7.1 on families through a target point by itself would not suffice. The preprint proofs are external inputs.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-PASKUNAS-TUNG-FINITENESS",
+          "title": "Finiteness properties of the category of mod p representations of GL2(Qp)",
+          "citation": "Vytautas Paškūnas and Shen-Ning Tung, arXiv:2104.08948v2, 2021.",
+          "urls": [
+            "https://arxiv.org/pdf/2104.08948v2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "The split imaginary case and characteristic-two support",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-PT-BLOCK"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked block (vi), the character quotient, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.10(3). The last is used at generic characteristic-zero specialisations only.",
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "2104.08948v2"
+          }
+        },
+        {
+          "id": "REF-HECKE-DIEULEFAIT-2-ADIC-FM",
+          "title": "On the Fontaine–Mazur conjecture for 2-adic representations",
+          "citation": "Luis V. Dieulefait, hexagon:2611.00067v1, Proposition 8.8.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.00067v1#page=18"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+              "locator": "The split imaginary case and characteristic-two support",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the generic-block hypothesis and proof of Proposition 8.8 and the deduction of Theorem 8.9. The scalar block here requires a separate argument.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1279424,7 +1279964,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
-          "sha256": "7d15f93a158091decc9fd755eefc856aaee50cf27c0c8676bcfd586cf21f27cf",
+          "sha256": "217ab185f4c1a59abb0a12c23a78dfbc8be1cbfa487c2a6b43855c68ff775584",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
@@ -1279449,7 +1279989,8 @@
             "ARITH-HECKE-REFINED-DEFORMATION-COMPARISON",
             "ARITH-HECKE-CLASS-MULTIPLICITY",
             "ARITH-HECKE-SINGLE-CLASS-COTANGENT",
-            "ARITH-HECKE-TRANSVERSE-COTANGENT"
+            "ARITH-HECKE-TRANSVERSE-COTANGENT",
+            "ARITH-HECKE-WATKINS-LOCAL-DEFECT"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
@@ -1279460,7 +1280001,7 @@
             {
               "locator": "Lemma (Shape of the regime).",
               "kind": "lemma",
-              "line": 103,
+              "line": 106,
               "title": "Lemma (Shape of the regime).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SCALAR-DESCENT"
@@ -1279470,7 +1280011,7 @@
             {
               "locator": "Proposition (Modular degree, cotangent space and Wiles defect).",
               "kind": "proposition",
-              "line": 129,
+              "line": 132,
               "title": "Proposition (Modular degree, cotangent space and Wiles defect).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-DEFECT-CHAIN"
@@ -1279480,7 +1280021,7 @@
             {
               "locator": "Proposition (Cubic-field 2-descent with trivial dyadic restriction).",
               "kind": "proposition",
-              "line": 166,
+              "line": 169,
               "title": "Proposition (Cubic-field 2-descent with trivial dyadic restriction).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SCALAR-DESCENT"
@@ -1279490,7 +1280031,7 @@
             {
               "locator": "Theorem (Selmer form of Watkins's conjecture, conditional).",
               "kind": "theorem",
-              "line": 246,
+              "line": 249,
               "title": "Theorem (Selmer form of Watkins's conjecture, conditional).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CONDITIONAL"
@@ -1279500,7 +1280041,7 @@
             {
               "locator": "Corollary (Negative prime discriminant with odd cubic class number).",
               "kind": "corollary",
-              "line": 291,
+              "line": 301,
               "title": "Corollary (Negative prime discriminant with odd cubic class number).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-NEGATIVE-PRIME-FAMILY"
@@ -1279510,7 +1280051,7 @@
             {
               "locator": "Computation (The two curves of conductor 431).",
               "kind": "proposition",
-              "line": 331,
+              "line": 342,
               "title": "Computation (The two curves of conductor 431).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-431-CONTROLS"
@@ -1279520,7 +1280061,7 @@
             {
               "locator": "Computation (Survey of 249 isogeny classes).",
               "kind": "proposition",
-              "line": 375,
+              "line": 386,
               "title": "Computation (Survey of 249 isogeny classes).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SCALAR-SURVEY"
@@ -1279530,7 +1280071,7 @@
             {
               "locator": "Computation (The integral Hecke block at 4481).",
               "kind": "proposition",
-              "line": 429,
+              "line": 440,
               "title": "Computation (The integral Hecke block at 4481).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-4481-DEFECT"
@@ -1279540,7 +1280081,7 @@
             {
               "locator": "Computation (The integral Hecke block at 11321).",
               "kind": "proposition",
-              "line": 491,
+              "line": 502,
               "title": "Computation (The integral Hecke block at 11321).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-11321-DEFECT"
@@ -1291385,7 +1291926,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
-          "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
+          "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
@@ -1291410,7 +1291951,8 @@
             "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
             "ARITH-HECKE-WATKINS-SCALAR-DESCENT",
             "EXT-HECKE-KATZ-AND-STABLE-MODELS",
-            "EXT-HECKE-ORDINARY-REDUCTION"
+            "EXT-HECKE-ORDINARY-REDUCTION",
+            "ARITH-HECKE-WATKINS-LOCAL-DEFECT"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR"
@@ -1291420,7 +1291962,7 @@
             {
               "locator": "Theorem (Watkins bound including completely split primes).",
               "kind": "theorem",
-              "line": 48,
+              "line": 54,
               "title": "Theorem (Watkins bound including completely split primes).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
@@ -1291430,7 +1291972,7 @@
             {
               "locator": "Proposition (One valuation bit and the remaining unit equation).",
               "kind": "proposition",
-              "line": 108,
+              "line": 114,
               "title": "Proposition (One valuation bit and the remaining unit equation).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DESCENT"
@@ -1291440,7 +1291982,7 @@
             {
               "locator": "Lemma (Signed evaluation on a free lattice).",
               "kind": "lemma",
-              "line": 212,
+              "line": 218,
               "title": "Lemma (Signed evaluation on a free lattice).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
@@ -1291450,7 +1291992,7 @@
             {
               "locator": "Proposition (Degree bound from the unrestricted scalar signs).",
               "kind": "proposition",
-              "line": 228,
+              "line": 234,
               "title": "Proposition (Degree bound from the unrestricted scalar signs).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-DEGREE"
@@ -1291460,7 +1292002,7 @@
             {
               "locator": "Lemma (Congruence ideal across a nonprincipal cut).",
               "kind": "lemma",
-              "line": 358,
+              "line": 364,
               "title": "Lemma (Congruence ideal across a nonprincipal cut).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXACT"
@@ -1291470,7 +1292012,7 @@
             {
               "locator": "Theorem (Exact change of congruence ideal at scalar primes).",
               "kind": "theorem",
-              "line": 377,
+              "line": 383,
               "title": "Theorem (Exact change of congruence ideal at scalar primes).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXACT"
@@ -1291480,7 +1292022,7 @@
             {
               "locator": "Proposition (Congruence and Kummer calculations at 41 and 61).",
               "kind": "proposition",
-              "line": 498,
+              "line": 504,
               "title": "Proposition (Congruence and Kummer calculations at 41 and 61).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-BLOCKS"
@@ -1291490,7 +1292032,7 @@
             {
               "locator": "Proposition (The 27 remaining classes).",
               "kind": "proposition",
-              "line": 561,
+              "line": 592,
               "title": "Proposition (The 27 remaining classes).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-SURVEY"
@@ -1291501,14 +1292043,14 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_watkins_split.py",
-          "sha256": "547f794c46d92dcb020925499647674b9aac4ded5910e772d032f9d110b1cbad",
+          "sha256": "e319c4ba971accf49635b4216a6daedc50518f2acd68b9d5e378a3479afb8fc5",
           "role": "evidence",
           "claims": [
             "SRC-HECKE-WATKINS-SPLIT-BLOCKS"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes.",
+          "explanation": "Internal Python 3.12.3 and NumPy 1.26.4 replay from signed Manin symbols modulo 2^32, with 31 bits certified for the congruence lines. The computation does not use the predicted congruence changes. The augmentation-square matrices give the cotangent elementary divisors with all pivots of valuation at most two.",
           "statements": []
         },
         {
@@ -1293441,6 +1293983,109 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks the split identity and computes the exact weighted ideal certificates at indices one through seven."
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+          "sha256": "b51fcb12b69ae5af5ce4ba6a90229c2c2456a2beaa7d3371a6b11f06361ab01f",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-LOCAL-DEFECT",
+            "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+            "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON",
+            "ARITH-HECKE-WATKINS-NEW-TANGENT",
+            "ARITH-HECKE-WATKINS-CLASS-QUOTIENT",
+            "SRC-HECKE-WATKINS-LOCAL-DEFECT",
+            "EXT-HECKE-WATKINS-ORDINARY-FAMILIES",
+            "EXT-HECKE-WATKINS-SOLUBLE-BASE-CHANGE",
+            "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON",
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-PT-BLOCK"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CLASS-MULTIPLICITY",
+            "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+            "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+            "ARITH-HECKE-MS-BINARY-FLAT",
+            "ARITH-HECKE-NEW-QUOTIENT",
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-THREE-SOCLE-CLASSES",
+            "ARITH-HECKE-WATKINS-DEFECT-CHAIN",
+            "ARITH-HECKE-WATKINS-SPLIT-DEGREE",
+            "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+            "ARITH-HECKE-WATKINS-SPLIT-EXACT",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-GENERIC-FINITE",
+            "EXT-HECKE-MARKED-CRYSTALLINE-CLOSURE",
+            "EXT-HECKE-SAITO-COMPATIBILITY"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO",
+            "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
+            "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
+          ],
+          "explanation": "Regular cuts, local defects, the comparison via Allen or the October 2026 Fontaine–Mazur preprint, simultaneous new quotients, Selmer tangents and an independent class-direction test.",
+          "statements": [
+            {
+              "locator": "Theorem (Selmer divisibility from the minimal comparison).",
+              "kind": "theorem",
+              "line": 43,
+              "title": "Theorem (Selmer divisibility from the minimal comparison).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-LOCAL-DEFECT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Changing the parameter cut).",
+              "kind": "lemma",
+              "line": 103,
+              "title": "Lemma (Changing the parameter cut).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Minimal comparison outside the split imaginary case).",
+              "kind": "proposition",
+              "line": 280,
+              "title": "Proposition (Minimal comparison outside the split imaginary case).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-MINIMAL-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Finiteness at split imaginary discriminant).",
+              "kind": "proposition",
+              "line": 517,
+              "title": "Proposition (Finiteness at split imaginary discriminant).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-IMAGINARY-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Tangent directions surviving newness).",
+              "kind": "lemma",
+              "line": 885,
+              "title": "Lemma (Tangent directions surviving newness).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-NEW-TANGENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Class directions modulo unit corrections).",
+              "kind": "proposition",
+              "line": 969,
+              "title": "Proposition (Class directions modulo unit corrections).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CLASS-QUOTIENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

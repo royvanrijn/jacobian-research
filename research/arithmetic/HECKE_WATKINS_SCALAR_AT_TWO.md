@@ -11,7 +11,10 @@ survives in the series' regime. The Hecke algebra there is not a complete
 intersection and the residual representation is trivial at 2. Allen's theorem
 does not reach this regime, because the conductor is odd.
 
-The answer:
+The [local defect theorem](HECKE_WATKINS_LOCAL_DEFECT.md#statement)
+gives both hypotheses below for either sign of the discriminant.
+For negative discriminant split at 2 the general argument relies on
+the October 2026 Fontaine–Mazur preprint.
 
 - Without the complete-intersection property, Allen's chain loses exactly the
   Wiles defect: \(v_2(m_E)\ge e(A)-\delta_E\) for the special fibre \(A\) of the
@@ -28,7 +31,7 @@ The answer:
   and odd cubic class number. There the Selmer group has dimension at most one,
   so Watkins's inequality is elementary. The non-complete-intersection structure
   adds exact values of \(v_2(m_E)\) and sharpness.
-- Outside that family, both hypotheses hold at 4481 and 11321, where the
+- Two examples in the positive family are 4481 and 11321, where the
   discriminant is positive. Integral computations of the Hecke blocks there
   give defect exactly two at each \(\mathbb Z_2\)-point: five at 4481, three
   of them elliptic curves, and four at 11321, two of them elliptic curves.
@@ -279,9 +282,16 @@ is proved:
 - in the transverse case with \(h_2=1\)
   (`ARITH-HECKE-TRANSVERSE-COTANGENT`).
 
-The remaining cases are the open gap `GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER`.
+The [minimal comparison](HECKE_WATKINS_LOCAL_DEFECT.md#finiteness-and-the-integral-comparison)
+now gives (T) throughout the present elliptic setting, with the
+[additional preprint inputs](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
+for general negative \(D\) split at two. The broader question
+`GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER` concerns cubic
+fields without the elliptic hypothesis as well.
 
-Hypothesis (D) is proved only in the first family. It has also been computed
+Hypothesis (D) follows from the same comparison by the
+[determinantal calculation](HECKE_WATKINS_LOCAL_DEFECT.md#defect-of-a-determinantal-presentation).
+It has also been computed
 at 4481 and 11321 (see the computations of the integral blocks below), where
 \(\delta=2\) at every \(\mathbb Z_2\)-point. In the first family Theorem I.1.B.2 gives
 \(\delta_\lambda=2\min\{1,\nu(\lambda(x))/e\}\), which is \(2\) at a
@@ -545,20 +555,10 @@ Output: [watkins_defect_11321.txt](hecke-slice-profiles/data/watkins_defect_1132
 
 ## What remains open
 
-- **(D) beyond the first family.** Prove \(\delta_E\le2\) for the scalar-at-2
-  prime regime, for example by extending \(\delta_\lambda=2t_\lambda/e\) of
-  Theorem I.1.B.2. The blocks checked outside that family are those at 4481
-  and 11321, the two levels where (T) is known from Theorems I.1.3.9 and
-  I.1.4.1. There \(\delta=2\) at all nine \(\mathbb Z_2\)-points, including the
-  four that are not elliptic curves. This matches the value \(2\) that
-  Theorem I.1.B.2 gives at \(\mathbb Z_2\)-points of its family. A further
-  test needs a level where (T) is proved by another route, for example the
-  single-class family with \(e(A)=4\).
-- **(T) in general** is Conjecture I.1.1, recorded as
-  `GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER`.
-- **Other dyadic restrictions** (2 inert or ramified in \(K\)) and composite
-  levels are not treated.
-- **No new case of Watkins's conjecture is proved unconditionally.** In the
-  first family it follows from the descent and Calegari–Emerton. The bound
-  \(v_2(m_E)\ge s-1\) for \(D>0\) (giving \(4\mid m_E\)) and for \(h_2>0\)
-  remains conditional on (T) and (D).
+An argument for negative \(D\) split at 2 independent of the
+Fontaine–Mazur preprint would be useful outside the known minimal
+comparisons. The [local defect theorem](HECKE_WATKINS_LOCAL_DEFECT.md#remaining-questions)
+also gives the relaxation \(\delta_E\le2+\ell(2\Phi_E)\) under (T).
+For positive \(D\), including the result \(4\mid m_E\) when
+\(N\equiv1\bmod8\), the general proof uses Allen's ordinary
+families. The computed blocks above give separate finite checks.

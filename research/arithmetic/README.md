@@ -3187,7 +3187,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Watkins divisibility for k+t+b ≥ 1+h2 with any number of completely split bad primes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
-| Full, new and signed congruence exponents at 17671 and 26291 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
+| Full, new and signed congruence exponents and defects at 17671 and 26291 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | The split-prime bound covers all 27 outstanding survey classes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Independent two-primary heights at λ = 4 and 6 on the conductor-431 curve | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
 | Distribution of rank-zero two-primary Sha at fixed Iwasawa λ at 431 | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
@@ -3250,8 +3250,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Geometric hyperkähler counts across bounded-degree extensions | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 | Polynomial Brauer bounds in every hyperkähler deformation type | Internal result | proved | [Source](HYPERKAHLER_BRAUER.md) |
 | Fixed Brauer classes at two and three on a generalized Kummer fourfold | Internal result | proved | [Source](HYPERKAHLER_BRAUER.md) |
+| Local Wiles defects and the Selmer inequality beyond the cubic class bound | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
+| Wiles defect of a regular cut of two-by-four rank-one matrices | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
+| Marked minimal comparison outside the split imaginary case | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
+| Selmer directions in the simultaneous new quotient | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
+| Exact surviving cubic class directions after unit corrections | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
+| Finiteness and minimal comparison at split imaginary discriminant | Internal result | proved | [Source](HECKE_WATKINS_LOCAL_DEFECT.md) |
 
-**Computed obligations:** 267 unresolved; 99 resolved within their exact scope.
+**Computed obligations:** 265 unresolved; 101 resolved within their exact scope.
 
 
 Scope limits:
@@ -3482,6 +3488,7 @@ Scope limits:
 - The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
 - For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
 - One large-prime Galois isometry of K3 cohomology gives a compatible rational Hodge isomorphism and infinitely many congruence primes. A polynomial bounds the union of partners up to K-isomorphism. The geometric bound even allows all rational Hodge isomorphisms on the transcendental part. Rational similarity can fail.
+- For odd squarefree conductor and S3 image with odd cubic discriminant D, the Selmer inequality has ω(N′)−1 additional factors of two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available. The class-direction test is independent of comparison. Even cubic discriminant is outside this calculation.
 
 Tracked obligations (computed states):
 
@@ -3646,7 +3653,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](HECKE_KUMMER_OCTICS.md) — GAP-ARITH-HECKE-KUMMER-ALL
 - **mathematical / open:** [Why do exactly the Frobenius classes of order 3 with odd genus character give the h-direction of the tight-ideal quotients at 1055, 3639 and 3431, and what do the slice operators outside the Hecke image mean?](HECKE_TIGHT_IDEALS_3431.md) — GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING
 - **mathematical / open:** [For h=1, 4 | n and b=000, is e(A)=4? The quartic lift of chi_a exists there, so the twice-odd argument stops, and no database level lies in the row.](HECKE_COTANGENT_OPEN_ROW.md) — GAP-ARITH-HECKE-COTANGENT-OPEN-ROW
-- **mathematical / open:** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.](HECKE_WATKINS_SCALAR_AT_TWO.md) — GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
 - **mathematical / conditional:** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-TWO-NONEDGES
 - **mathematical / open:** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-ROWS
@@ -3657,7 +3663,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](HECKE_FREY_MAZUR_TWISTS.md) — GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS
 - **verification / open:** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](HECKE_FREY_MAZUR_TWISTS.md) — VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
-- **mathematical / open:** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](HECKE_WATKINS_SPLIT_PRIMES.md) — GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR
 - **verification / open:** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.](HECKE_KUMMER_BRAUER_DEPTH.md) — VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH
 - **verification / open:** [Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.](../../unpublished/greenberg-complex-cubics/README.md) — VERIFY-ARITH-GREENBERG-CUBIC-DENSITY
 - **verification / open:** [Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.](GREENBERG_CUBIC_PROPAGATION.md) — VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION
