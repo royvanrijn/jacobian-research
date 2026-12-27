@@ -295,6 +295,18 @@ and a nonempty decreasing list, put \(e_i=a_i-b_i\),
 \(X=\sum e_i^2/a_i,\ h=\max e_i/a_i\) on the decreasing rows.
 Exclude \(\sum b_i\le2\sum e_i+3\) there if \(X+2h\ge1\)
 for \(d=1\), or \(X+h\ge d\) for \(d\ge2\).
+The [reciprocal difference test](MULTIVARIATE_RECIPROCAL_DIFFERENCES.md)
+extends the mixed pair \((1,2),(H,H-2)\) to **all** \(H\ge3\).
+It also covers \((1,2),(K,K-1),(K,K-1)\) for every \(K\ge2\),
+with \(H=2K\) in the proof.
+For \(H\ge9,\ n\ge14\), after scaling by a candidate common root radius,
+the coefficients of \(P_n/P_{n+1}\) through degree \(n\)
+decrease then increase weakly. The conjugate quadratic factor
+and positivity of the original coefficients exclude such a list.
+The [unequal height comparison](MULTIVARIATE_UNEQUAL_DECREASES.md)
+also allows \((1,2),(J,J-1),(K,K-1)\) with independent
+\(J,K\ge2\). Thus with sole private row \((1,0)\) exclude
+\((1,2)\) together with any decreasing list of total gap two.
 All these sums and lists use only unequal shared rows.
 The cyclic comparison gives strictly decreasing upper root angles
 under Gaussian deformation at each order, with the
