@@ -15,7 +15,15 @@ E_D(\mathbb Q)=0\}\). Conditional on \(\mathcal N\),
 \]
 The same law holds after prescribing one exact central value of
 \(\lambda(E_D)\), even with any fixed doubled finite two-group \(A\) prescribed.
-The valuation is **even**. The result also holds conditional on
+The valuation is **even**. In fact, for even \(v\), with or without
+one exact central cyclotomic degree prescribed, its mass is
+\[
+ \frac{2}{\sqrt{7L/6}}\left(\varphi\left(\frac{v-5L/6}{\sqrt{7L/6}}\right)
+                   +o(1)\right)
+\]
+uniformly in \(v\), where \(\varphi\) is the standard normal density.
+The [summation argument](#summation-at-a-common-valuation) proves
+this after forgetting the group. The result also holds conditional on
 \(\mathcal R\), with the corank-one input specified below.
 
 Two primes paying the same amount towards \(\lambda\) can have
@@ -499,48 +507,517 @@ pair to obtain the conditional laws. For the uniform statement,
 sum (6) only over \(h(G)=2j\) with \(m=v-2j\), then remove the
 shift against the mass \(q_j\) as in (7).
 
-## What summation over the group would require
+## Summation at a common valuation
 
-**Open question (Local valuation after forgetting the group).**
-On every central \(\lambda\)-fibre, can one sum the absolute errors
-in the last line of (9) over all \(G\) **at the same** \(v\), still
-uniformly for \(|x_v|\le M\)? This would in particular give the
-pointwise Gaussian equivalent for the valuation alone there.
-
-The precise missing estimate is
+**Theorem (Local valuation after forgetting the group).**
+On the fibres of (9), uniformly for all finite \(v\equiv e\bmod2\),
 \[
  \lim_{J\to\infty}\limsup_{X\to\infty}
- \sup_{\substack{|y_k|,|x_v|\le M\\v\equiv e\bmod2}}
- \sigma\,\mathbb P_0(V=v,\ h(A)>2J\mid S=2k)=0.                     \tag{15}
+ \sup_{s,v}\sigma\,\mathbb P_0(V=v,\ h(A)>2J\mid S=s)=0.              \tag{15}
 \]
-Indeed, bounded orders give finitely many groups, so (9) proves
-sufficiency. Conversely even the scalar local equivalent would
-give (15) by subtracting the finite sums and using (14).
-The grouped estimate (6) sums at a common \(T\). At a common
-\(V\) the contributing \(T=v-h(G)\) vary with \(G\). Qualitative
-total variation convergence alone cannot supply (15). For example
-in the rounded product model for \((T,A)\) one could redirect mass
-\(1/\sigma\) from \(T\le v-2\) into groups of order \(2^{v-T}\),
-keeping \(T\) fixed, for \(v\) nearest the centre on the allowed
-lattice. Taking a proportion \(O(1/\sigma)\) at each such \(T\)
-preserves an \(o(1)\) error at the scale of (6), yet creates a
-spike at \(V=v\). This is a distinction between estimates, with
-no assertion of such arithmetic behaviour.
+In fact for every fixed \(D_*>0\), uniformly for \(m\in\mathbb Z\)
+and \(H\ge0\),
+\[
+ \sigma\,\mathbb P_0(T=m,\ h(A)\ge H\mid S=s)
+       \ll_{E,M,D_*} 2^{-H/2}+L^{-D_*}.                             \tag{16}
+\]
+Thus on \(0\le H\le L^C\) for any fixed \(C>0\) one has the
+summable bound \(\ll_{E,M,C}(1+H)^{-2}\).
+For this take \(D_*>2C\). The additive error gives no such
+assertion for unrestricted \(H\). The conclusion at a common valuation is
+\[
+ \begin{aligned}
+ \sup_{s,v}\sum_G\left|
+ \frac{\sigma}{2}\mathbb P_0(V=v,A\simeq G\mid S=s)
+             -\varphi(x_v)\nu(G)\right|&=o(1),\\
+ \frac{\sigma}{2}\mathbb P_0(V=v\mid S=s)&=\varphi(x_v)+o(1).
+ \end{aligned}                                                       \tag{17}
+\]
+Equations (15)–(17) also hold without prescribing \(S\).
+In (7) the absolute errors can likewise be summed over \(G\)
+uniformly in both rows, including all \(k\) in the first.
+For bounded \(x_v\), (17) gives a relative Gaussian equivalent
+and convergence in total variation of the group law given \(v,s\)
+to \(\nu\). The finite-valuation conclusions carry over to rational
+rank zero under the hypothesis of the rank corollary.
 
-There is an averaged consequence without (15). On each central
-fibre the scalar equivalent and conditional group law hold outside
-\(o(\sigma)\) admissible \(v\) in each bounded Gaussian window.
-Indeed the sum over \(v,G\) of absolute mass errors is uniformly
-\(o(1)\) by (9). Remove \(v\)'s with group-summed error exceeding
-\(\sqrt{\varepsilon_X}/\sigma\), where \(\varepsilon_X\to0\) is a
-positive uniform bound on that sum, then
-use \(Q_X(v)\gg_M1/\sigma\) on the window. The same argument
-applies without a fibre restriction or in the translated window.
+The issue is that (6) sums at a common \(T\). Even in the rounded
+product model one could redirect a fraction \(1/\sigma\) at each
+\(T\le v-2\) into groups of order \(2^{v-T}\), keeping \(T\)
+fixed, for \(v\) nearest the centre on the allowed lattice. This
+preserves the \(o(1)\) error at the scale of (6) but creates a
+spike at \(V=v\). We keep the actual first rank and approximate
+only the subsequent transitions. The depth needed is a constant
+times \(\log L\). In [Smith I, Theorem 6.2, (6.2)](https://arxiv.org/pdf/2207.05674v2#page=42)
+even a path staying at two would require the square of the depth
+to be \(O(\log L)\).
+
+We use the [differencing argument for the degree transition](HECKE_LAMBDA_TRANSITION.md#differencing-the-first-j-1-positions)
+one more time, including at the first pairing. This leaves an
+obstruction to lifting **binary** classes through a quadratic
+induction. Two split primes read this obstruction through a
+bilinear symbol. Its field only needs the small pairs used for
+differencing. In particular there is no requirement that the
+last test prime dominate the remaining support in size.
+
+### A quantitative estimate on the boxes
+
+Write \(U=E[2]\), \(K=\mathbb Q(U)\), and \(R_a=\exp(\exp(L^a))\).
+Use the refined boxes of (13), with the fixed set of places
+\(V_0\) and the elementary two-extension of \(K\) denoted by \(A_0=K(V_0)\) as in
+[the box construction](HECKE_ST_PETERSBURG_LOCAL.md#partition-into-products-of-prime-intervals).
+Require in addition at least
+\(L^{0.55}\) moving three-cycle positions with intervals in
+\([R_{0.54},R_{0.60}]\). The same [divisor moment estimate](HECKE_ST_PETERSBURG_LOCAL.md#partition-into-products-of-prime-intervals)
+on \([R_{0.55},R_{0.59}]\), with mean asymptotic to \(L^{0.59}/3\),
+costs \(o(\eta)\) globally. Call these positions early. Use as
+late positions the at least \(L^{0.9}\) identity positions above
+\(R_{0.80}\) already required there. Keep the algebraic prime
+lifts of the [grid measure](HECKE_ST_PETERSBURG_LOCAL.md#passing-to-a-grid).
+Write \(\mathbb P_{\mathcal B}\) for the product probability on
+a retained box.
+
+**Lemma (Growing depth on a refined box).**
+Fix \(C,D_*>0\). Uniformly over these boxes the law of the first
+\(1+\lfloor C\log L\rfloor\) dimensions differs in total variation
+by \(O_{E,C,D_*}(L^{-D_*})\) from the chain started at the
+**observed distribution** of \(n_1\) on the box with transitions
+\(P\) of (5). Moreover \(\mathbb E_{\mathcal B}2^{n_1}\ll_E1\).
+
+First we ensure enough late inertia projections. Put
+\(a_*=\lceil c_*\sqrt{\log L}\rceil\), with \(c_*\) sufficiently
+large in terms of \(D_*\). For \(1\le a\le a_*\) the
+[first-layer argument](HECKE_ST_PETERSBURG_LOCAL.md#first-layer-moments-on-each-refined-box)
+gives
+\[
+ \mathbb E_{\mathcal B}J_a(n_1)=2^{a(a+1)/2}+O_E(e^{-c_0 L})
+\]
+with \(c_0>0\), where \(J_a(n)=\prod_{i=0}^{a-1}(2^n-2^i)\).
+Indeed in [Smith II, Assumption 7.6 and Proposition 7.7](https://arxiv.org/pdf/2207.05143v2#page=39)
+the constant depends only on the fixed starting tuple, the corank
+is \(2a\), and the error is bounded by
+\(\exp(-c_E L+O_E(a^2))+\exp(O_E(aL))O_E(e^{-L^5})\).
+The two character maxima in (19) of the linked proof have the
+same bounds for these copies. Each witnessing pair still uses
+a single nontrivial character of the same symbol, with arbitrary
+separate sign weights, or a single nontrivial character of the
+small-prime symbols. There is no sum over tuples in those maxima.
+The full ramification criterion and absence of cancellable maps
+there hold for every \(a\).
+
+For the subset estimate, before the local conditions at \(V_0\)
+the late images of an ordered tuple are independent uniform in
+\(U^a\). The probability that some value occurs fewer than twice
+is \(\le 4^a\exp(-cL^{0.9}4^{-a})\) by the binomial bound.
+The local equations cost at most \(2^{O_E(a)}\) by taking copies.
+The complementary event implies full ramification, so the bad
+fraction among full parameters is \(\ll\exp(-L^{0.8})\).
+The same proposition applied to this subset bounds the expected
+number of bad independent tuples by \(O_E(\exp(-L^{0.7}))\).
+Also \(J_{a_*}(a_*)\gg 2^{a_*^2}\), giving
+\(\mathbb P_{\mathcal B}(n_1\ge a_*)\ll 2^{-a_*(a_*-1)/2}\).
+Thus outside \(O_{E,D_*}(L^{-D_*})\) every linear map of the
+first space into \(U\) occurs at least twice as a late inertia
+projection. Apply the subset bound to bases of each possible
+positive dimension below \(a_*\). The moment with \(a=1\)
+gives the claimed exponential moment.
+
+### Coordinates during differencing
+
+Let \(F_i\) be the successive spaces of dimensions \(n_i\) and
+\(B_i\) their [alternating lifting pairings](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex),
+with \(F_{i+1}=\operatorname{rad}B_i\). For \(1\le j\le C\log L\)
+take a specified good first space in the coordinates below, a
+history \(B_1,\ldots,B_{j-1}\), and a nonzero test
+\(t_0\in\bigwedge^2 F_j\). Extend the sign of \(B_j(t_0)\)
+by zero off these specifications. We show its mean is
+\(O(\exp(-\exp(L^{0.5})))\). We always bound sums normalized by
+the original prime set sizes, without dividing by the probability
+of any specification.
+
+Choose distinct late positions \(p,q\) with inertia maps
+\(x\mapsto\alpha(x)u,\ x\mapsto\beta(x)w\) on \(F_1\), where
+\((\alpha\wedge\beta)(t_0)=1\) and \(e_U(u,w)=1\) for the binary
+Weil pairing \(e_U\). Such functionals exist by reading a nonzero
+wedge coefficient in a basis of \(F_j\) and extending to \(F_1\).
+Here and below \(p,q\) also denote the primes in those positions. Take \(j\) distinct early positions,
+freeze every other position and keep \(p,q\) variable until the end.
+Partition by each early prime's square class at two, infinity,
+the primes of \(N\) and every prime with positive contribution
+to \(T\), including \(p,q\). At the latter two this
+just specifies individual Legendre symbols. These labels
+have \(O_E(jL)\) bits. A label indicator stays inside the sum.
+Duplicating one early variable by Cauchy–Schwarz therefore produces
+two primes \(r_i,r'_i\) with \(r_i r'_i\) locally square at all
+these places, on the contributing set.
+
+After \(d\) duplications off the diagonals take
+\(K_J=\mathbb Q(\sqrt{r_i r'_i}:i\in J)\) for \(J\subseteq[d]\).
+The varieties used are restrictions of scalars from these fields
+of the twists obtained by choosing one prime from each duplicated
+pair. Their binary modules are
+\[
+ W_J=U[\operatorname{Gal}(K_J/\mathbb Q)],\qquad \pi_J:W_J\to U
+                  \quad\text{(coordinate sum)} .
+\]
+The action combines the residual action and translations, and the
+pairing is the orthogonal sum on the coordinates. The fields of
+the pairs are independent of one another and of \(K\) by disjoint
+new ramification. The augmentation filtration refines to factors
+\(U\). Thus there is no rational two-torsion and at every three-cycle
+prime local \(H^1\) is zero, even at duplicated primes, by the
+vanishing for \(U\) and exactness. The sum of the origin divisors
+gives the alternating lifting rule. For fixed \(p,q\) the first
+spaces are independent of the remaining early variables on their
+labels. At the comparison places the twists are fixed locally, at
+three-cycle primes the local groups vanish, and elsewhere we use
+unramified conditions. The coordinate sums map first spaces to
+the initial first space, by split local conditions at comparison
+places and the unramified condition elsewhere.
+
+Here are common finite coordinates, so partitions made before
+the last average are unambiguous. Normalize cocycles to vanish at
+one fixed Galois element over a three-cycle. Subtracting a unique
+coboundary does this on every \(W_J\) by the filtration. Record
+inertia at the positive positions (one tame generator per chosen
+place) and values on a fixed finite set of Galois elements separating
+all \(U\)-cocycles unramified outside \(2N,\infty\). Such a set
+exists by finiteness of the bounded-ramification cohomology, or
+by restriction to \(K\) and finiteness of the corresponding square
+classes. These coordinates are injective. For a cocycle with zero
+records, project to a quotient \(U\) of the filtration. At each
+three-cycle prime the projection is locally a coboundary and hence
+unramified. It is unramified also at all other good odd primes
+by the inertia records and good reduction away from the support.
+Thus it is zero. Repeat in the kernel, using local vanishing for
+each filtration submodule. The coordinates commute with the sums
+of copies. In particular all recorded subspaces, maps, histories
+and characters use \(L^{O_C(1)}\) bits, since there are at most
+\(3^d\) varieties, each module has dimension at most \(2^{d+1}\)
+and there are \(O_E(L)\) positions. At each stage we can partition
+by the new binary spaces in these coordinates.
+
+### Reducing a test to binary lifts
+
+At depth \(d\) the signed test on the current tuple of forms at
+height \(b=j-d\) has wedges \(t_i\) on the current spaces, with
+\[
+               \sum_{i:J_i=[d]}(\wedge^2\pi_{J_i})t_i=t_0.          \tag{18}
+\]
+This holds initially. If \(r\) is the next early variable and \(z\)
+denotes all the others, Cauchy–Schwarz gives for the signed test \(f\)
+\[
+ \left|\mathbb E_{z,r} f(z,r)\right|^2
+   \le \mathbb E_{r,r'}\left|\mathbb E_z f(z,r) f(z,r')\right|.
+\]
+All indicators are inside \(f\). The diagonal over the same rational prime costs
+\(O(\exp(-\tfrac12\exp(L^{0.54})))\) by (18) of the refined-box
+proof and bounded lift multiplicities.
+
+For \(b\ge2\) include for each old variety the two separate twists
+and the restriction of one over the new quadratic field. Use the
+[orthogonal lift identity (*)](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+Explicitly, on inputs surviving on both twists the sum of their
+height-\(b\) pairings is the height-\((b-1)\) pairing of the
+restriction on lifts orthogonal to the kernel of the new sum map
+on its \((b-1)\)-st space. The sum-and-difference isogeny \(\phi\)
+has \(\phi^\dagger\phi=2\). For matched \(2^b\)-Selmer lifts \(z\),
+\(\phi z\) is killed by \(2^{b-1}\), since \(\phi\) kills the
+residual diagonal. Then \(2^{b-2}\phi z\) gives the required lift
+by naturality and \(\phi^\dagger=(\pi,\pi)\) on binary classes,
+where \(\pi\) sums the new pair. Indeed testing against a kernel
+element pairs \(z\) with its zero adjoint image. For matched lifts
+\(z,z'\) the value is
+\(2^{b-2}\langle\phi z,\phi z'\rangle_{\rm CT}
+=2^{b-1}\langle z,z'\rangle_{\rm CT}\) on their images in \(\Sha\).
+Orthogonal choices differ by a
+kernel element pairing trivially with the other lift.
+
+Partition by the enlarged first spaces and histories through
+\(b-2\). The product, including both earlier history indicators,
+is a function of the \((b-1)\)-st forms, extended by zero on
+failed tests or missing orthogonal lifts. Translate every form
+using all \(d+1\) pairs by the pullback of the same alternating
+form \(\gamma\) on \(F_1\) along the total sum map. This fixes the
+separate twist tests and all tests against the kernel. The sign
+is multiplied by \((-1)^{\gamma(t_0)}\) by (18). Hence in the
+finite Fourier expansion **every** character with nonzero
+coefficient satisfies (18) at the next depth, by testing all
+\(\gamma\). The coefficients have modulus at most one. Only
+binary space and prime labels persist outside the new signed
+history tests. In particular no unspecified dependence on higher
+forms remains after the next duplication.
+
+When \(b=1\) duplicate once more. There are now \(j\) fixed
+pairs and only \(p,q\) vary. No lower history is left. For each
+term with \(J\subseteq[j-1]\), the sum of the two first pairings
+on its common classes is the Cassels–Tate pairing for
+\[
+ 0\longrightarrow W_J\xrightarrow{\mathrm{diag}} W_{J\cup\{j\}}
+                   \xrightarrow{\pi}W_J\longrightarrow0.            \tag{19}
+\]
+This is [Morgan–Smith, Field change, §8.2, (8.2)–(8.4) and the equality following (8.4)](https://arxiv.org/pdf/2206.13403#page=35)
+applied to the old restriction of scalars and the last quadratic
+twist, with the product polarisation. The endpoint local conditions
+agree by the labels, vanishing and good reduction above. The middle
+one is Kummer on the restriction. We have specified binary spaces
+only for subsets omitting the last index. We impose **no** condition
+on the middle Selmer space of (19).
+
+### The last two primes
+
+Set \(F=K K_{[j]}\), with group \(\Gamma=S_3\times C_2^j\).
+Both \(p,q\) split completely in \(F\) on the contributing set.
+After fixing the duplicated primes their label requirements at
+\(p,q\) are separate conditions on those two primes. Enlarge the
+fixed \(V_0\) by all frozen primes and the pairs, and unpack
+\((F/\mathbb Q,\Sigma,2)\) by [Smith I, Proposition 3.12](https://arxiv.org/pdf/2207.05674v2#page=16),
+calling the resulting set \(\Sigma\). Auxiliary places can avoid
+both finite prime sets by Chebotarev in the construction (also
+for primes representing ideal classes). Fix a ramification
+section \(B_{\ell,W}\) as in I, Definition 3.10, natural in the
+binary \(\Gamma\)-module \(W\).
+
+We describe the information depending on the two primes together.
+For any module used here, every global class unramified outside
+\(\Sigma,p,q\) is uniquely
+\[
+             x=x_0+B_{p,W}(x_p)+B_{q,W}(x_q),                       \tag{20}
+\]
+where \(x_0\) is unramified outside \(\Sigma\) and \(x_p,x_q\)
+are the inertia values. This follows by subtraction since both
+primes split. Partition the two sets **separately** by their
+Smith classes and the following finite data.
+
+* Record the restrictions of the sections at \(\Sigma\), their
+  normalized cocycle records at the fixed tests, and their own
+  local values at the indexing prime. Record the evaluations of
+  a basis of the fixed \(x_0\)-space at that prime.
+* Record square classes at the fixed comparison places and the
+  Kummer conditions at the indexing prime for either possible
+  unit square class of the other prime. At \(p,q\) use the
+  common local coordinates of inertia and a chosen lift of
+  Frobenius, since the modules are trivial locally.
+  Record also the difference between the rational quadratic
+  class of the indexing prime and its section for the trivial
+  binary module. This difference is supported on \(\Sigma\).
+
+Data for linear maps are needed only on bases. In (20) the
+records at the other moving position for a section have zero
+inertia. The only missing local data are the two cross Frobenius
+evaluations, including those for the trivial module to read
+\((p/q),(q/p)\). Write \(z_g\) for the binary symbol entries
+indexed so that the contribution from \(p\) at \(q\) is
+\[
+                         \sum_{g\in\Gamma} z_g\, g x_p .            \tag{21}
+\]
+Indeed both decomposition groups in \(F\) are trivial. Apply
+[Smith I, Propositions 3.16–17 and 3.22, (3.4)](https://arxiv.org/pdf/2207.05674v2#page=20).
+There is one free bit per group element in the uniform symbol
+model. In the reverse direction a change of \(z_g\) acts by
+\(g^{-1}\), by reciprocity with the classes fixed. Explicitly
+for the approximate generators \(a_p,a_q\) in \(F\), the two
+bits compare \(g a_p\) at the prime above \(q\) and
+\(g^{-1}a_q\) at the prime above \(p\). Apply Hilbert reciprocity
+to \(g a_p,a_q\). The other symbols away from \(\Sigma\) are
+trivial by even valuations, and the symbols at \(\Sigma\)
+are fixed by I, Notation 3.8. Thus all earlier binary space
+records can be computed from the separate data and the symbol
+on modules omitting \(j\). This includes the spaces at intermediate
+stages, since the still unduplicated early primes there can be
+taken at their eventual choices. Their labels give the same
+local conditions. The fixed tests in (20) are additive under
+our unique normalization.
+
+Change the symbol by toggling precisely
+\[
+                    z_{(1,\delta)},\qquad \delta\in C_2^j .          \tag{22}
+\]
+The change in either direction is the norm
+\(\sum_\delta\delta\). It vanishes on all proper subsets of
+indices by even multiplicity, including the trivial module.
+Consequently the labels, both unit square classes and **all**
+the binary specifications made so far are preserved. On the full
+module the norm gives the constant vector of the total sum.
+
+To compute how (19) changes we need an unrestricted global
+cohomology lift of \(x\) on the right, with its dependence on the
+two primes explicit. Lift \(x_p,x_q\) arbitrarily as vectors in
+the middle module and use the corresponding sections. By
+naturality it remains to lift \(x_0\). Its connecting obstruction
+is locally zero. Indeed \(x\) has allowed local lifts by (19)
+and we have subtracted global lifts of its two sections.
+The kernel of localization in \(H^2(\mathbb Q,W_J)\) is zero by
+[Poitou–Tate duality, Morgan–Smith (3.6)](https://arxiv.org/pdf/2103.08530v3#page=13).
+For the dual module, everywhere locally trivial classes restrict
+to homomorphisms on \(G_F\) vanishing by Chebotarev, and
+\(H^1(\Gamma,W_J^\vee)=0\) by the normal subgroup of order three
+with zero invariants and odd order. Thus \(x_0\) lifts globally.
+Remove any ramification outside \(\Sigma\) by subtracting sections
+of the kernel module, since the inertia values there lie in that
+kernel. Choose these lifts once on a basis of the liftable
+\(x_0\)-subspace and use their local evaluations as further
+separate data. Equivalently they belong to the fixed space for
+the middle module already recorded.
+
+Use the [global cocycle lift formula, Morgan–Smith, Definition 3.2 and proof of Proposition 3.5](https://arxiv.org/pdf/2103.08530v3#page=14).
+Pair the difference between this lift and allowed local lifts
+with the second input \(y\) by local Tate duality and sum the
+invariants. There is no global primitive term since the lift is
+a cocycle. Only \(\Sigma,p,q\) matter by unramifiedness.
+At \(\Sigma\) the local data are fixed. In particular at the
+fixed bad and support places the local twist is determined by the
+separate square classes. At auxiliary good places the condition
+is unramified. The local discrepancy pairing only needs the
+cohomology classes. Any ambiguity in a preimage from the kernel
+module lies in the diagonal preimage of the middle condition,
+which is orthogonal to \(y\). At \(p,q\) the endpoint classes and
+the allowed conditions stay fixed, so use identical local lifts
+in the split sequence. For \(J\ne[j-1]\) even the
+middle module is unchanged under (22). For \(J=[j-1]\) the
+global lift at \(q\) changes by an unramified class, with
+Frobenius value the constant vector of \(\pi_J x_p\), embedded
+diagonally. This is independent of the chosen vector lift.
+The same holds at \(p\) with the roles reversed. Pairing an
+unramified class with \(y\) reads its Frobenius value against
+inertia, by the odd-prime Hilbert symbol. Summing the orthogonal
+copies, the change in the bit is exactly
+\[
+       e_U(\pi_J x_p,\pi_J y_q)+e_U(\pi_J x_q,\pi_J y_p).
+\]
+Thus on the full-index terms it is the pullback of
+\(\alpha\wedge\beta\) and the combined bit changes by one by
+(18). For \(j=1\) this toggles the two bits over the residual
+identity. The old binary evaluations are fixed and a single
+pair of complementary inertia values contributes one.
+
+More precisely, for fixed separate data the summand is constant
+at each realized symbol, and opposite at the toggled symbol
+whenever both are realized. For the first assertion use the same
+calculation with zero change in (21). On each two-element orbit
+extend the summand to be odd under (22), using zero on orbits
+without realizations. This pairs opposite signs **in the uniform
+symbol sum**, without requiring an arithmetic involution of primes.
+
+### Uniform errors
+
+Here are the sizes needed to justify that replacement. We have
+\(n=[F:\mathbb Q]=6\cdot2^j=L^{O_C(1)}\) and
+\[
+       \log|\Delta_F|+|\Sigma|\le \exp(L^{0.62})
+\]
+eventually. Indeed the only new ramification in \(F\) is at
+the early pairs and possibly two. The discriminant bound follows
+also by multiplying the discriminant bounds for the quadratic
+fields in the compositum, with degree factors. Unpacking costs
+at most \(n+\log_2|\mathrm{Cl}_F|\) places, using the class
+number bound before I, (5.6). Even very large frozen primes
+enter \(\Sigma\) only by their **number**.
+
+The logarithm of \([F(\Sigma):\mathbb Q]\) for the elementary
+two-extension in Smith's notation is \(\le\exp(L^{0.63})\)
+by I, (5.6). Each fixed class space in (20) factors through this
+group by restriction to \(G_F\). Its binary dimension is at most
+the dimension of the module times the log to base two of the
+group order, by evaluating cocycles on generators. Local \(H^1\)
+dimensions are \(O(\dim W)\) by the local Euler characteristic
+formula over \(\mathbb Q_v\) and duality (at infinity use the
+cyclic group directly). Consequently even recording the indicated
+matrices, subspaces and evaluations for all modules costs at most
+\(\exp(L^{0.65})\) bits. One may record all fixed-space restriction
+matrices as well. This larger partition occurs only **after**
+all early primes have been duplicated.
+
+Apply [Smith I, Theorem 5.2](https://arxiv.org/pdf/2207.05674v2#page=35)
+on each pair of subsets. No two chosen lifts are over the same
+place of \(F(\Sigma)\), which contains \(A_0=K(V_0)\), and the
+intervals are disjoint. The theorem has exponent \(1/(3n+2)\)
+and prefactor with logarithm
+\(O(n(|\Sigma|+\log\log(2|\Delta_F|))+\log|\Delta_F|)\).
+For upper endpoints \(Y_p,Y_q\) the original set sizes are
+\(\ge Y_i\exp(-O_E(L^2))\) by the box estimate. Hence even
+after summing over the separate data and all \(2^n\) symbols
+the normalized absolute error is at most
+\[
+       \exp\left(\exp(L^{0.67})-
+                  \frac{\exp(L^{0.80})}{3n+2}\right)
+              \le \exp(-\exp(L^{0.75})).
+\]
+Here the unnormalized bound uses increasing powers of the
+endpoints, so it applies even to very small subsets. The uniform
+term vanishes by (22).
+
+At every preceding step, the number of partitions and Fourier
+terms is at most \(\exp(L^{O_C(1)})\). Taking at most \(j\)
+square roots divides the negative exponents from this last
+estimate and the early diagonals by at most \(2^j=L^{O_C(1)}\).
+All products of the preceding losses have logarithm polynomial
+in \(L\). This proves the claimed sign estimate. Fourier inversion
+on each history now replaces the next form by a fresh uniform
+alternating form in summed absolute error. Indeed each atom error
+against the **actual** history mass times the uniform probability
+is bounded by the maximum nontrivial sign error. The number of
+atoms, histories and first spaces still costs only
+\(\exp(L^{O_C(1)})\). Summing step errors by contraction and
+restoring the exceptional first spaces proves the lemma.
+
+### The cutoff and the diagonal
+
+On an even box start the model chain at the actual first
+dimension \(r\). The sum of the later dimensions has the law
+of the determinant valuation of a Haar alternating matrix of
+size \(r\), by the proof of (14). Its tail at \(l\ge0\) is
+\(\ll 2^{-l/2}\) uniformly in even \(r\), including zero.
+Indeed half the valuation is a sum of the first \(r/2\)
+independent geometric variables in the product formula for \(Q\),
+dominated by the infinite sum of law (14). Including \(r\)
+itself gives tail \(\ll 2^{r/2}2^{-H/2}\) at \(H\), so the box
+average is \(\ll_E 2^{-H/2}\). Survival through \(j+1\)
+dimensions requires each of them to be at least two and thus
+costs \(O_E(2^{-j})\). Take \(j=\lfloor C\log L\rfloor\)
+with \(C\log 2>D_*\). In the actual family the event in (23)
+is contained in the union of two prefix events. Either the last
+dimension is positive, or it is zero and the sum of the recorded
+dimensions is at least \(H\). Indeed on absorption that sum is
+exactly \(h(A)\). The lemma and the two model bounds give
+\[
+ \mathbb P_{\mathcal B}(\mathcal N,\ h(A)\ge H)
+        \ll_{E,D_*}2^{-H/2}+L^{-D_*}.                               \tag{23}
+\]
+On odd boxes the left side vanishes. No rate of convergence to
+the initial law (5) has been used.
+
+Sum (23) on boxes of prescribed \(m,s\). By (4) their total
+mass is \(O(1/(u\sigma))\), and the omitted \(o(\eta)\) is
+negligible after multiplication by \(u\sigma L^{D_*}\).
+This gives (16) by the lower bound on
+\(\mathbb P(\mathcal N,S=s)\) in (9), (12) and its translate.
+Without \(S\) use the first estimate in (12).
+
+For fixed \(v,s\) sum over \(h=2i>2J\) up to
+\(H_0=2\lceil 2\log_2 L\rceil\), using (23) at \(m=v-2i\).
+After scaling by \(u\sigma\) the cost is
+\(\ll 2^{-J}+O(L^{-2}\log L)+o(1)\), taking \(D_*=2\).
+Above \(H_0\) use (23) just once over **all** boxes with
+\(S=s\), of total mass \(O(1/u)\). The scaled cost is
+\(O(\sigma L^{-2})+o(1)\). These estimates also work without
+\(S\), omitting \(u\). This proves (15), including uniformity
+in \(v\) without a Gaussian window. The model tail costs
+\(O(2^{-J})\) by (14). Bounded orders give only finitely many
+groups, so (7) and (9) now give all the asserted summed errors
+and (17). For the converse on a central window, subtracting
+the bounded-order sums from the scalar equivalent gives (15).
+At finite \(v\) the change to rational rank zero uses the same
+denominator argument as before.
 
 ## Evidence
 
 This is a written argument using the internal ordinary comparison
-and the uniform refined-box proof. The six finite inputs can be
+and the uniform refined-box proof. The growing-depth estimate uses
+the binary comparison (19) and the bilinear average (21)–(22).
+The main points for review are preservation of earlier binary
+spaces under (22), the choice of global lifts and the uniform
+losses in the two different partitions. The six finite inputs can be
 replayed from the repository root with Python 3.12.3 and PARI/GP
 2.15.4.
 
