@@ -746,6 +746,16 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Angular tilt and radial bands AT1–AT6](THREE_CELL_ANGULAR_TILT.md)
+allow arbitrary angular assignments on the entire upper interval.
+For balanced planar partitions it suffices that the raw origin score
+deviation and the mean positive shortfall of the smallest fraction
+below .21 on each tested radial band of length \(h=\sqrt{1-r^2}\)
+are below an absolute positive tolerance. This includes a uniform
+width neighborhood and a Gaussian disagreement neighborhood of
+size \(c h^2\) about a tripod. The constants are existential.
+General entry remains open.
+
 [Angular reversals OR1–OR6](THREE_CELL_ANGULAR_REVERSALS.md)
 give a fixed angular neighborhood for every \(.9335\le r<1\).
 Outside the arbitrary disk of radius \(10^{-5}h\),
