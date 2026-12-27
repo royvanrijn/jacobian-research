@@ -7920,7 +7920,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 3 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 4 unresolved; 0 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7968,6 +7968,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [Every codeword from one moving prime of h + O(log h) bits](combinatorics/THETA_INTERVALS.md) | proved | proved | For h >= 2 a single pool of at most 6h primes of at most 6h+O(log h) bits works for all binary codes of dimension <= h in any length. Every word has a moving prime q <= 2^(h+41)h^2 for the squarefree readings c(M_j q)/2^h modulo two. A second pool gives uniform O(1/h) relative error at q in (X,2X] with 2X <= 2^(h+45)h^6. |
 | [Counting bounds for prime encodings of words, graphs and codes](combinatorics/THETA_INTERVALS.md) | proved | proved | A fixed decoder with a single word-dependent prime for 2^b outputs needs b+log_2 b−O(1) bits in the worst case. Ordered n-prime descriptions of every labelled n-vertex graph need Omega(n^2) total bits. Shared-pool descriptions of all labelled l-coordinate dimension-b codes need b(l−b) bits in the worst case. |
 | [One pool with uniform relative error at every larger cutoff](combinatorics/THETA_INTERVALS.md) | proved | proved | For h >= 2 the same pool of at most 6h primes of 6h+O(log h) bits gives q <= 2^(h+41)h^2 for every word and relative error O(1/h) for every z >= 2^(h+40)h^7, both up to z and on (z,2z] in P_3. Uniform in length, dimension b <= h, code and word. |
+| [Recurrent codeword blocks at consecutive primes](combinatorics/THETA_CONSECUTIVE.md) | proved | proved | For any fixed theta reading of a k-word code in any one eligible residue modulo 1724, the number p(t) of length-t blocks recurring infinitely often satisfies p(t+1)−p(t) >= k−1. The letter counts of closed walks in every recurrent block graph span k dimensions. |
+| [An optimal finite window for all codes up to a fixed dimension](combinatorics/THETA_CONSECUTIVE.md) | proved | proved | For any h>=2 and any fixed horizon T>=1, any prescribed window of 2^(hT)+T−1 consecutive primes in a fixed eligible class admits one pool of at most 6h primes for all codes of dimension at most h. Each code has a single list of multipliers reading all strings up to length T within the window. This window length is optimal for dimension h. |
+| [A sufficient short-interval estimate for consecutive codewords](combinatorics/THETA_CONSECUTIVE.md) | proved | proved | An implication for any fixed length-t target, t>=2. A lower bound of order lambda^(t−1) per prime for ordered tuples of diameter at most lambda times the mean gap at arbitrarily small fixed lambda implies positive lower frequency of consecutive starts. A subsequential version suffices for recurrence. Joint asymptotics (5) at all orders would give the product law. |
 | [A Petersen twist and two complete arithmetic cover counts](combinatorics/CYCLE_COVERS.md) | proved | proved | Eight triangle twists, 64 tetrahedron twists and one marked Petersen twist realise the indicated counts 10, 180 and 6000. The independent pairing construction is checked on the first two graphs at the matrix level only. |
 | [Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions](combinatorics/BERGE_FULKERSON.md) | proved | proved | Six classes of weight four at every edge prime encode the ordered six perfect matchings of a finite loopless cubic graph. The exact counts for weights four and two are disjoint-pair sums in the two different cosets of the cycle space, using the existing indexed Selmer dimensions. |
 | [One extra class tests a marked split into triples](combinatorics/BERGE_FULKERSON.md) | proved | proved | A split retains the three original rows in the displayed five-cover construction exactly when one cycle fits the two prescribed edge sets, equivalently when each crossing component has evenly many leaves. |
@@ -8023,6 +8026,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](combinatorics/KEMPE_RINGS.md) — GAP-COMB-KEMPE-TRIPLE
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
+- **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
 
 ## Formal verification
 

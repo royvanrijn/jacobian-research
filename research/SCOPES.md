@@ -115728,7 +115728,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 open.
+**Computed obligation progress:** 4 open.
 
 The order-52 result does not establish that these are the smallest counterexamples.
 
@@ -115745,6 +115745,8 @@ A fixed four-prime test modulo eight reads independent uniform cuts. The resulti
 Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
 
 At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
+
+On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
 ### COMB-PETERSEN-52
 
@@ -116365,6 +116367,48 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Simultaneous splits on ordered blocks of eligible primes, a two-boundary-block estimate and the fixed-prefix tail. The data are chosen for the dimension bound.
+
+### COMB-THETA-RECURRENT-BLOCKS
+
+[Recurrent codeword blocks at consecutive primes](combinatorics/THETA_CONSECUTIVE.md)
+
+**Exact scope:** For any fixed theta reading of a k-word code in any one eligible residue modulo 1724, the number p(t) of length-t blocks recurring infinitely often satisfies p(t+1)−p(t) >= k−1. The letter counts of closed walks in every recurrent block graph span k dimensions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Kisilevsky and Rubinstein, Theorem 3, over Q with zero-mean class weights. No signed oscillation is assumed. The finite check with the same four-word reading finds all 65536 lists of length eight in 1025289 primes in 7 modulo 1724 up to 20 billion. It verifies twelve coefficients directly and uses cubic readings throughout the scan.
+
+### COMB-THETA-UNIVERSAL-WINDOW
+
+[An optimal finite window for all codes up to a fixed dimension](combinatorics/THETA_CONSECUTIVE.md)
+
+**Exact scope:** For any h>=2 and any fixed horizon T>=1, any prescribed window of 2^(hT)+T−1 consecutive primes in a fixed eligible class admits one pool of at most 6h primes for all codes of dimension at most h. Each code has a single list of multipliers reading all strings up to length T within the window. This window length is optimal for dimension h.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Prescribe the data edges to a de Bruijn string before choosing check primes. The pool may depend on the window and T.
+
+### COMB-THETA-SHORT-TUPLE-CRITERION
+
+[A sufficient short-interval estimate for consecutive codewords](combinatorics/THETA_CONSECUTIVE.md)
+
+**Exact scope:** An implication for any fixed length-t target, t>=2. A lower bound of order lambda^(t−1) per prime for ordered tuples of diameter at most lambda times the mean gap at arbitrarily small fixed lambda implies positive lower frequency of consecutive starts. A subsequential version suffices for recurrence. Joint asymptotics (5) at all orders would give the product law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Self-contained upper sieve and deletion bound. The lower bound (3) and asymptotics (5) remain hypotheses. Only the implications are established.
 
 ### COMB-CDC-431
 
@@ -117057,12 +117101,14 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 - **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
+- **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
 
 Tracked obligations from the catalogue:
 
 - **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](combinatorics/KEMPE_RINGS.md)
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
+- **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)
 
 ## Formal verification
 

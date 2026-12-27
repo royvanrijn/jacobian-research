@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22059 claim/source nodes, 17853 implication rules and 152 documented equivalence components. conditional: 204; falsified: 49; open: 747; proved: 21059.
+The graph contains 22064 claim/source nodes, 17856 implication rules and 152 documented equivalence components. conditional: 204; falsified: 49; open: 748; proved: 21063.
 
-The complete endpoint inventory contains 943 records. Curated topic obligation lists omit 142 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 944 records. Curated topic obligation lists omit 142 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,9 +38,9 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 435 | 135 | 1 | 299 | 56 | 133 |
-| Combinatorics | 3 | 0 | 0 | 3 | 0 | 3 |
+| Combinatorics | 4 | 0 | 0 | 4 | 0 | 4 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 943 | 294 | 28 | 621 | 142 | 293 |
+| **Distinct endpoints** | 944 | 294 | 28 | 622 | 142 | 294 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -13257,7 +13257,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 open.
+**Computed obligation progress:** 4 open.
 
 The order-52 result does not establish that these are the smallest counterexamples.
 
@@ -13274,6 +13274,8 @@ A fixed four-prime test modulo eight reads independent uniform cuts. The resulti
 Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
 
 At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
+
+On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13321,6 +13323,9 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 | [COMB-THETA-SHORT-CODEWORDS](combinatorics/THETA_INTERVALS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-ENCODING-COST](combinatorics/THETA_INTERVALS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-ALL-CUTOFFS](combinatorics/THETA_INTERVALS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-RECURRENT-BLOCKS](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
+| [COMB-THETA-UNIVERSAL-WINDOW](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
+| [COMB-THETA-SHORT-TUPLE-CRITERION](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
 | [COMB-CDC-431](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-BF-COUNTS](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
 | [COMB-BF-SPLIT](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
@@ -13375,6 +13380,7 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 |---|---|---|---|---|---|
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-COMB-KEMPE-TRIPLE (open) |
+| GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-CONSECUTIVE (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
 
 ```mermaid
@@ -13944,7 +13950,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 85 routes (128 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 85 routes (133 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -165813,6 +165813,127 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_theta_consecutive.py",
+          "artifact_hash": "sha256:70b4a4c1d2ecfc2e5c736c0627aceccf0197862f03c6ba354d4b1180d19252bb",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_CONSECUTIVE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_theta_consecutive.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-RECURRENT-BLOCKS",
+          "title": "Recurrent codeword blocks at consecutive primes",
+          "scope": "For any fixed theta reading of a k-word code in any one eligible residue modulo 1724, the number p(t) of length-t blocks recurring infinitely often satisfies p(t+1)−p(t) >= k−1. The letter counts of closed walks in every recurrent block graph span k dimensions.",
+          "proof_type": "written",
+          "verification_note": "Kisilevsky and Rubinstein, Theorem 3, over Q with zero-mean class weights. No signed oscillation is assumed. The finite check with the same four-word reading finds all 65536 lists of length eight in 1025289 primes in 7 modulo 1724 up to 20 billion. It verifies twelve coefficients directly and uses cubic readings throughout the scan.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_CONSECUTIVE.md",
+              "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+              "locator": "Theorem (Recurrent blocks with fixed multipliers)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_CONSECUTIVE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-THETA-UNIVERSAL-WINDOW",
+          "title": "An optimal finite window for all codes up to a fixed dimension",
+          "scope": "For any h>=2 and any fixed horizon T>=1, any prescribed window of 2^(hT)+T−1 consecutive primes in a fixed eligible class admits one pool of at most 6h primes for all codes of dimension at most h. Each code has a single list of multipliers reading all strings up to length T within the window. This window length is optimal for dimension h.",
+          "proof_type": "written",
+          "verification_note": "Prescribe the data edges to a de Bruijn string before choosing check primes. The pool may depend on the window and T.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_CONSECUTIVE.md",
+              "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+              "locator": "Theorem (A universal finite window)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_CONSECUTIVE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-THETA-SHORT-TUPLE-CRITERION",
+          "title": "A sufficient short-interval estimate for consecutive codewords",
+          "scope": "An implication for any fixed length-t target, t>=2. A lower bound of order lambda^(t−1) per prime for ordered tuples of diameter at most lambda times the mean gap at arbitrarily small fixed lambda implies positive lower frequency of consecutive starts. A subsequential version suffices for recurrence. Joint asymptotics (5) at all orders would give the product law.",
+          "proof_type": "written",
+          "verification_note": "Self-contained upper sieve and deletion bound. The lower bound (3) and asymptotics (5) remain hypotheses. Only the implications are established.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_CONSECUTIVE.md",
+              "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+              "locator": "Proposition (From short tuples to consecutive blocks)."
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_cycle_covers.py",
           "artifact_hash": "sha256:1aa257c8bb6514f55f142bd55366bf7d437c8dfe595dc186aba8969296e63d86",
           "independent_replay": false,
@@ -167086,12 +167207,19 @@
           "kind": "verification",
           "question": "Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).",
           "source": "combinatorics/CODE_L_VALUES.md"
+        },
+        {
+          "node": "GAP-COMB-THETA-CONSECUTIVE",
+          "kind": "mathematical",
+          "question": "With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?",
+          "source": "combinatorics/THETA_CONSECUTIVE.md"
         }
       ],
       "gap_ids": [
         "GAP-COMB-KEMPE-TRIPLE",
         "GAP-COMB-CODE-LINEAR-CUBE",
-        "VERIFY-COMB-CODE-LOCAL-PAIRINGS"
+        "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
+        "GAP-COMB-THETA-CONSECUTIVE"
       ],
       "scope_notes": [
         "The order-52 result does not establish that these are the smallest counterexamples.",
@@ -167101,7 +167229,8 @@
         "On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. The limiting law fixes the old primes.",
         "A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.",
         "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.",
-        "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime."
+        "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
+        "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension."
       ]
     },
     {
@@ -489695,6 +489824,24 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "EXT-COMB-CHEBOTAREV-DISCREPANCY",
+        "title": "Discrepancy for a nonzero mean-zero Frobenius class function",
+        "scope": "Kisilevsky and Rubinstein, Theorem 3, (1.10), restricted to a fixed Galois extension of Q and nonzero class weights of group mean zero. The absolute partial sums over unramified rational primes are Omega(sqrt(X)/log X) along a sequence.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_CONSECUTIVE.md",
+            "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+            "locator": "Theorem (Recurrent blocks with fixed multipliers)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "EXT-COMB-MAC-LANE-PLANARITY",
         "title": "Mac Lane’s algebraic planarity criterion",
         "scope": "For a finite simple graph, planarity is equivalent to the binary cycle space having a cycle basis using each edge at most twice. Disconnected graphs are treated componentwise. Kelmans, statement 1.3 and §3.",
@@ -489977,6 +490124,26 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-COMB-THETA-CONSECUTIVE",
+        "title": "Every finite codeword list on consecutive eligible primes",
+        "scope": "With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_CONSECUTIVE.md",
+            "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+            "locator": "Fixed multipliers and the open question"
+          }
+        ],
+        "next_action": "Obtain the subsequential lower bound in (3) for general prescribed words, or another mechanism forcing ordered blocks without changing the multipliers."
       },
       {
         "id": "GAP-COMB-CODE-LINEAR-CUBE",
@@ -777128,6 +777295,50 @@
         }
       },
       {
+        "id": "RULE-COMB-THETA-RECURRENT-BLOCKS",
+        "premises": [
+          "COMB-THETA-WORD-CLASSES",
+          "EXT-COMB-CHEBOTAREV-DISCREPANCY"
+        ],
+        "conclusion": "COMB-THETA-RECURRENT-BLOCKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_CONSECUTIVE.md",
+          "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+          "locator": "Theorem (Recurrent blocks with fixed multipliers)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-UNIVERSAL-WINDOW",
+        "premises": [
+          "COMB-THETA-CODE-DISTRIBUTIONS",
+          "ARITH-HECKE-RADO-SELMER"
+        ],
+        "conclusion": "COMB-THETA-UNIVERSAL-WINDOW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_CONSECUTIVE.md",
+          "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+          "locator": "Theorem (A universal finite window)."
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-SHORT-TUPLE-CRITERION",
+        "premises": [
+          "COMB-THETA-WORD-CLASSES"
+        ],
+        "conclusion": "COMB-THETA-SHORT-TUPLE-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_CONSECUTIVE.md",
+          "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+          "locator": "Proposition (From short tuples to consecutive blocks)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -921742,6 +921953,76 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-KISILEVSKY-RUBINSTEIN-CHEBOTAREV",
+          "title": "Chebotarev Sets",
+          "citation": "Hershy Kisilevsky and Michael O. Rubinstein, arXiv:1112.4945v6 (2015).",
+          "urls": [
+            "https://arxiv.org/pdf/1112.4945v6#page=6"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/THETA_CONSECUTIVE.md",
+              "locator": "Theorem 3, (1.8)–(1.10) over the rational base field",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-CHEBOTAREV-DISCREPANCY",
+                "COMB-THETA-RECURRENT-BLOCKS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the primary theorem, its mean-zero specialization, the jump argument in section 3 and the distinction from a two-sided sign bound."
+        },
+        {
+          "id": "EXT-LAU-RESIDUE-PATTERNS",
+          "title": "Residue Class Patterns of Consecutive Primes",
+          "citation": "Cheuk Fung Lau, arXiv:2409.12819v2 (2026).",
+          "urls": [
+            "https://arxiv.org/pdf/2409.12819#page=4"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/THETA_CONSECUTIVE.md",
+              "locator": "Definition 1.4 and Theorem 1.5",
+              "role": "context",
+              "nodes": [
+                "GAP-COMB-THETA-CONSECUTIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the index selection rule and the squarefree residue modulus in the primary statement."
+        },
+        {
+          "id": "EXT-ASH-BATE-GROSS-SUCCESSIVE",
+          "title": "Frequencies of Successive Tuples of Frobenius Classes",
+          "citation": "Avner Ash, Brandon Bate and Robert Gross, Experimental Mathematics 18 (2009), 55–63.",
+          "urls": [
+            "https://sites.bc.edu/rob-gross/wp-content/uploads/sites/88/2020/01/ABG.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/THETA_CONSECUTIVE.md",
+              "locator": "Introduction and protocols for consecutive Frobenius classes",
+              "role": "context",
+              "nodes": [
+                "GAP-COMB-THETA-CONSECUTIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the experimental comparison to independent class frequencies."
         }
       ],
       "internal_citations": [
@@ -1259852,6 +1260133,72 @@
           ],
           "gaps": [],
           "explanation": "Five-data-prime example, exact splitting field discriminants, root counts, columns and determinant tests.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_CONSECUTIVE.md",
+          "sha256": "313ca54b32c3bc6a2a1e1cb869830c5916723cd70a56d0e7b0e26e9e05381ee1",
+          "role": "proof",
+          "claims": [
+            "COMB-THETA-RECURRENT-BLOCKS",
+            "COMB-THETA-UNIVERSAL-WINDOW",
+            "COMB-THETA-SHORT-TUPLE-CRITERION"
+          ],
+          "dependencies": [
+            "COMB-THETA-WORD-CLASSES",
+            "EXT-COMB-CHEBOTAREV-DISCREPANCY",
+            "COMB-THETA-CODE-DISTRIBUTIONS",
+            "ARITH-HECKE-RADO-SELMER",
+            "COMB-THETA-WORD-PROGRESSIONS"
+          ],
+          "gaps": [
+            "GAP-COMB-THETA-CONSECUTIVE"
+          ],
+          "explanation": "Recurrent blocks, construction for a finite horizon and the implication from a short-tuple estimate. Fixed multipliers at all lengths remain a separate goal.",
+          "statements": [
+            {
+              "locator": "Theorem (Recurrent blocks with fixed multipliers).",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem (Recurrent blocks with fixed multipliers).",
+              "nodes": [
+                "COMB-THETA-RECURRENT-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A universal finite window).",
+              "kind": "theorem",
+              "line": 94,
+              "title": "Theorem (A universal finite window).",
+              "nodes": [
+                "COMB-THETA-UNIVERSAL-WINDOW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (From short tuples to consecutive blocks).",
+              "kind": "proposition",
+              "line": 140,
+              "title": "Proposition (From short tuples to consecutive blocks).",
+              "nodes": [
+                "COMB-THETA-SHORT-TUPLE-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_theta_consecutive.py",
+          "sha256": "70b4a4c1d2ecfc2e5c736c0627aceccf0197862f03c6ba354d4b1180d19252bb",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-RECURRENT-BLOCKS",
+            "COMB-THETA-CODE-DISTRIBUTIONS"
+          ],
+          "gaps": [],
+          "explanation": "Two prime enumerations, cubic graph readings through 20 billion, all consecutive blocks of length eight and twelve direct theta coefficients.",
           "statements": []
         },
         {
