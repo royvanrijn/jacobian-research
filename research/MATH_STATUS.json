@@ -487148,6 +487148,101 @@
         "assessment": "Internal worked example only. No independent review, formal verification or reproduction of the reported high point."
       },
       {
+        "id": "EXT-ARITH-QUADRATIC-TEN-ISOGENY-RATIO",
+        "title": "Local and global isogeny Selmer ratios",
+        "scope": "Bhargava–Klagsbrun–Lemke Oliver–Shnidman, Propositions 2.1, 2.4 and Morgan–Paterson, Theorem 3.4. For a prime degree isogeny over a number field the forward to dual Selmer ratio is the product of the local cokernel to kernel ratios times the forward to dual global kernel ratio. At finite places with unit differential the local ratio is the Tamagawa ratio.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+            "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+            "locator": "The local ratios"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-QUADRATIC-TEN-ISOGENY-IMAGE",
+        "title": "The image of an isogeny on Tate–Shafarevich groups",
+        "scope": "Fisher, arXiv:1509.03234, Theorem 3.1(ii). The image on Tate–Shafarevich groups of an elliptic curve isogeny over a number field is the annihilator of the dual kernel under the Cassels–Tate pairing, without a finiteness hypothesis.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+            "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+            "locator": "Points, torsors and the trace"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-QUADRATIC-TEN-ISOGENIES",
+        "title": "Arithmetic of the degree-ten quotient of Voznyy’s example",
+        "scope": "Both paths by degrees two and five, function field identities, minimal differentials, all bad reductions, finite ratio exponents −9 and −11, certified quadratic class group, independent residue tests at 61 and 1031, Tamagawa products and counts for the specified model only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+            "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+            "locator": "The local ratios, Vanishing at five and The numerical balance"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/quadratic_ten_quotient.gp",
+            "sha256": "8ece49180a8275d76e24bc3de8e173d59d614eddafa3887df5ada7c684545bac",
+            "locator": "quotientTen and verifyTen, PARI/GP 2.15.4"
+          }
+        ],
+        "assessment": "Internal calculation and argument. No independent review, formal verification or list of equations for the torsors."
+      },
+      {
+        "id": "ARITH-QUADRATIC-TEN-ISOGENY",
+        "title": "At least 234,360 torsor classes of exact period ten",
+        "scope": "Over K = Q(√2740223761) quotient the specified Voznyy curve E by its rational subgroup of order ten to get A. Both prime forward Selmer groups vanish. The quotient is onto on K-points and identifies Sha(E/K) with 10 Sha(A/K). For rank r the two and five dimensions of Sha(A/K)[10] are 9−r and 11−r, with all binary classes fixed and two positive dimensions at five. At least 234,360 classes have exact period ten, at least 360 of these are fixed, and none of period ten restricts from rational Sha. Sel_10 is C2^10 ⊕ C5^11 and Sel_(2^a) is C_(2^a)^5 ⊕ C2^5 for all a ≥ 1. No finiteness input.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+            "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+            "locator": "The local ratios through The full tower at two"
+          }
+        ],
+        "assessment": "Internal calculation and argument. No independent review, formal verification or list of equations for the torsors."
+      },
+      {
+        "id": "ARITH-QUADRATIC-TEN-ISOGENY-COUNT",
+        "title": "A factor of 250,000 in the order of the Tate–Shafarevich group",
+        "scope": "With the stated number-field finiteness input, the same degree-ten quotient over K has regulator multiplied by 100,000 and Tate–Shafarevich order multiplied by 250,000. At rank five alone the 234,360 classes and 360 invariant classes of exact period ten are exact counts. They count torsors with their action. No absolute order of Sha(E/K) is asserted.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+            "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+            "locator": "Points, torsors and the trace through The numerical balance"
+          }
+        ],
+        "assessment": "Internal calculation and argument. No independent review, formal verification or list of equations for the torsors."
+      },
+      {
         "id": "EXT-HECKE-SHA-SPLIT-SUM",
         "title": "Pairing for a sum of two Kummer conditions",
         "scope": "Morgan–Paterson, Lemma 4.17 and Remark 4.18, identify sum and intersection conditions for a quadratic extension. Morgan–Smith §§6.1–6.3, especially (6.5), give the local pairing expression for the split sequence with those conditions and its classical interpretation.",
@@ -771276,6 +771371,39 @@
         }
       },
       {
+        "id": "RULE-ARITH-QUADRATIC-TEN-ISOGENY",
+        "premises": [
+          "ARITH-QUADRATIC-TEN-TORSION-SELMER",
+          "EXT-ARITH-QUADRATIC-TEN-ISOGENY-RATIO",
+          "EXT-ARITH-QUADRATIC-TEN-ISOGENY-IMAGE",
+          "EVIDENCE-QUADRATIC-TEN-ISOGENIES"
+        ],
+        "conclusion": "ARITH-QUADRATIC-TEN-ISOGENY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+          "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+          "locator": "The local ratios through The full tower at two"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUADRATIC-TEN-ISOGENY-COUNT",
+        "premises": [
+          "ARITH-QUADRATIC-TEN-ISOGENY",
+          "ARITH-QUADRATIC-TEN-TORSION-RANK",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-QUADRATIC-TEN-ISOGENY-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+          "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+          "locator": "Points, torsors and the trace through The numerical balance"
+        }
+      },
+      {
         "id": "RULE-HECKE-TWIST-RANK-TRANSFER",
         "premises": [
           "ARITH-HECKE-TWIST-RANK-LAW",
@@ -911876,6 +912004,15 @@
           "verification_basis": "Compared the corrected generator count and High arity explanation. Checked unchanged scopes of Theorem 1.1 and Corollary 1.10. No new proof assurance.",
           "uses": [
             {
+              "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+              "locator": "The numerical balance (Theorem 1.1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-QUADRATIC-TEN-ISOGENY-COUNT",
+                "EXT-ARITH-OPENAI-SHA-FINITENESS"
+              ]
+            },
+            {
               "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
               "locator": "Coranks, finite levels and rational points (Theorem 1.1)",
               "role": "mathematical_input",
@@ -912858,6 +912995,33 @@
           ]
         },
         {
+          "id": "REF-ARITH-BKLOS-ISOGENY-RATIO",
+          "title": "Elements of given order in Tate-Shafarevich groups of abelian varieties in quadratic twist families",
+          "citation": "Manjul Bhargava, Zev Klagsbrun, Robert J. Lemke Oliver and Ari Shnidman, Elements of given order in Tate-Shafarevich groups of abelian varieties in quadratic twist families, arXiv:1904.00116.",
+          "identifiers": {
+            "arxiv": "1904.00116"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1904.00116",
+            "https://arxiv.org/pdf/1904.00116#page=5"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected Propositions 2.1 and 2.4 for number fields and the ratio conventions.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+              "locator": "The local ratios",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-TEN-ISOGENY-RATIO"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-ARITH-DUJELLA-TORSQUAD",
           "title": "High rank elliptic curves with prescribed torsion over quadratic fields",
           "citation": "Andrej Dujella, High rank elliptic curves with prescribed torsion over quadratic fields.",
@@ -912908,7 +913072,8 @@
           "title": "Higher descents on an elliptic curve with a rational 2-torsion point",
           "citation": "Tom Fisher, arXiv:1509.03234, Higher descents on an elliptic curve with a rational 2-torsion point.",
           "urls": [
-            "https://arxiv.org/pdf/1509.03234"
+            "https://arxiv.org/pdf/1509.03234",
+            "https://arxiv.org/pdf/1509.03234#page=6"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -912916,6 +913081,14 @@
           "verification_basis": "Inspected Lemma 2.2 and the connecting map in §5, equations (7)–(8).",
           "local_sources": [],
           "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+              "locator": "Points, torsors and the trace (Theorem 3.1(ii))",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-TEN-ISOGENY-IMAGE"
+              ]
+            },
             {
               "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
               "locator": "The rational calculation",
@@ -912959,6 +913132,7 @@
           "urls": [
             "https://arxiv.org/abs/2011.04374",
             "https://arxiv.org/pdf/2011.04374",
+            "https://arxiv.org/pdf/2011.04374#page=7",
             "https://arxiv.org/pdf/2011.04374#page=13"
           ],
           "resource_type": "paper",
@@ -912967,6 +913141,14 @@
           "verification_basis": "Lemma 4.17 and Remark 4.18 identify the local conditions in the restriction of scalars sequence.",
           "local_sources": [],
           "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+              "locator": "The local ratios (Theorem 3.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-TEN-ISOGENY-RATIO"
+              ]
+            },
             {
               "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
               "locator": "Two local tests over the quadratic field (Lemmas 4.3, 4.5, 4.6)",
@@ -1213281,6 +1213463,38 @@
           "gaps": [],
           "statements": [],
           "explanation": "Numerical angular kernel and stationary cone examples with deterministic input grids"
+        },
+        {
+          "path": "arithmetic/QUADRATIC_TEN_ISOGENY.md",
+          "sha256": "af1d26236d39923c4558f11daf03942e4b9d81e51f2d19f54e1dbae7184ce5b2",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUADRATIC-TEN-ISOGENY",
+            "ARITH-QUADRATIC-TEN-ISOGENY-COUNT",
+            "EVIDENCE-QUADRATIC-TEN-ISOGENIES"
+          ],
+          "dependencies": [
+            "ARITH-QUADRATIC-TEN-TORSION-SELMER",
+            "ARITH-QUADRATIC-TEN-TORSION-RANK",
+            "EXT-ARITH-QUADRATIC-TEN-ISOGENY-RATIO",
+            "EXT-ARITH-QUADRATIC-TEN-ISOGENY-IMAGE",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (The degree-ten quotient).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (The degree-ten quotient).",
+              "nodes": [
+                "ARITH-QUADRATIC-TEN-ISOGENY",
+                "ARITH-QUADRATIC-TEN-ISOGENY-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Prime isogeny descent over the quadratic field with signed trace. The lower bounds and Selmer groups use no finiteness. The exact ratio of finite orders imports the stated finiteness result."
         },
         {
           "path": "arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md",
