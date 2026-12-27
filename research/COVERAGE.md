@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 10977/10977 documents; 11666 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 10978/10978 documents; 11669 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -1394,6 +1394,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/HECKE_SQUAREFREE_FOUR.md](arithmetic/HECKE_SQUAREFREE_FOUR.md) | evidence | 1 | ARITH-HECKE-SQUAREFREE-FOUR | Order-four class, tangent obstruction to halving and exact primary group at positive strict dimension. |
 | [arithmetic/HECKE_SQUAREFREE_LIFTING.md](arithmetic/HECKE_SQUAREFREE_LIFTING.md) | evidence | 3 | ARITH-HECKE-SQUAREFREE-FIRST-BIT, ARITH-HECKE-SQUAREFREE-STOPPING, ARITH-HECKE-SQUAREFREE-RAY-SIGN | First pairing after a semistable change of the cubic parameters, higher stopping rule at one old prime, and the difference between ambient prime ideals and binary values. See HECKE_BSD.md for consequences using the December finiteness theorem. |
 | [arithmetic/HECKE_ST_PETERSBURG.md](arithmetic/HECKE_ST_PETERSBURG.md) | proof | 3 | ARITH-HECKE-ST-PETERSBURG, ARITH-HECKE-ST-PETERSBURG-SELMER, ARITH-HECKE-ST-PETERSBURG-SHA | Uniform dyadic prime sums, St Petersburg phase limits, fixed-pair averaging and the law with rank and two-primary Sha. |
+| [arithmetic/HECKE_ST_PETERSBURG_LOCAL.md](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md) | proof | 3 | ARITH-HECKE-ST-PETERSBURG-LOCAL, ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER, ARITH-HECKE-ST-PETERSBURG-LOCAL-SHA | Local limit and large dyadic translates, conditional Selmer law on rare payoff events and the rank and group at individual values. |
 | [arithmetic/HECKE_TIGHT_HECKE_ACTIONS.md](arithmetic/HECKE_TIGHT_HECKE_ACTIONS.md) | proof | 1 | ARITH-HECKE-TIGHT-HECKE-ACTIONS, GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING | Named Hecke operators on the tight-ideal quotients and the order-3 genus rule for the listed primes. |
 | [arithmetic/HECKE_TIGHT_IDEALS_3431.md](arithmetic/HECKE_TIGHT_IDEALS_3431.md) | proof | 1 | ARITH-HECKE-SLICE-TIGHT-IDEALS-3431, SRC-HECKE-TIGHT-3431-PROOF, GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES, GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING | Model of V at level 3431 over the algebra of slice operators and the count of its tight ideals over every finite field of characteristic 2. |
 | [arithmetic/HECKE_TWIST_LOGARITHMS.md](arithmetic/HECKE_TWIST_LOGARITHMS.md) | evidence | 6 | ARITH-HECKE-TWIST-LOG-TRANSFER, ARITH-HECKE-TWIST-LOG-HISTORIES, ARITH-HECKE-TWIST-LOG-SHIFT, ARITH-HECKE-TWIST-LOG-UPPER, ARITH-HECKE-TWIST-LOG-SPACING, ARITH-HECKE-TWIST-LOG-BSD-PRODUCT, GAP-ARITH-HECKE-TWIST-LOG-CENTRE | Gaussian fluctuations of shifted values with finite arithmetic conditions, central upper tails and a reduction to individual marginal laws. The full central limit remains open. A single arithmetic lower bound suffices for all conjugates. |

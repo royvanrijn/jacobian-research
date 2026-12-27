@@ -68641,7 +68641,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
 
-**Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.
+**Authored scope assessment:** At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.
 
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
 
@@ -113168,6 +113168,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** For corank one this uses the imported low-corank Selmer converse at two. Corank zero gives the actual group by Kummer alone. The proof and imported preprint have not been independently reviewed here.
+
+### ARITH-HECKE-ST-PETERSBURG-LOCAL
+
+[Local St Petersburg law and the effect of one large prime contribution](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. Set L=log log X, t=2L/3, θ=t/2^floor(log₂ t), y=2k/t−log₂ t and S=λ(E_D)−λ(E). Uniformly over integers k, (t/2)P(S=2k)=f_θ(y)+o(1) with strictly positive continuous phase densities. For bounded y and powers B=2^h from L^4 to exp(L^(1/3)/2), P(S=B+2k)∼2f_θ(y)/B. Removing one B on this fibre recovers the central conditional count law in total variation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using short prime intervals, effective Chebotarev, Fourier inversion and a multinomial deletion identity. No Selmer statistics needed for these local probabilities.
+
+### ARITH-HECKE-ST-PETERSBURG-LOCAL-SELMER
+
+[Selmer dimensions conditioned on rare events in the λ contribution counts](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. For every set U of nonzero payoff count vectors, the sum of absolute joint mass errors against the product with the fair-parity alternating chain over U is at most ε_X P(U)+ρ_X with ε_X→0 and ρ_X=o(exp(−(log log X)^(1/3))) independent of U. This controls the full path and the finite quotient of the two-primary group by its divisible part.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written application of Smith I and II to grids with fixed growing dyadic residues. The uniform symbol and exceptional-set estimates and the moment inversion are internal arguments. No pair independence or low-corank converse is used.
+
+### ARITH-HECKE-ST-PETERSBURG-LOCAL-SHA
+
+[Rank and the full two-primary group on each central λ fibre and its dyadic translates](arithmetic/HECKE_ST_PETERSBURG_LOCAL.md)
+
+**Exact scope:** For E/Q of odd squarefree conductor N>1, ordinary at two with full binary image, negative minimal discriminant of odd valuation at every bad prime and classical real cyclotomic Selmer dual torsion with μ=0, take uniform positive odd fundamental D≤X prime to N. The uniform rare-event estimate (13) holds for the rank and two-primary Sha with law (10). The joint local limit (14) is uniform in the lattice point. On each exact fibre in (12), the conditional law of the pair tends to (10) in total variation. The deletion law (12a) also holds jointly with this pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Corank zero uses Kummer. The corank-one identification imports the low-corank converse at two. No independent review of the extension to growing residues or of the imported preprint is claimed.
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 

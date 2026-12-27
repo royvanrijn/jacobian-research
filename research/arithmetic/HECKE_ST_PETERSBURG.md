@@ -27,6 +27,9 @@ give lower bounds for prescribed values. The [fixed-value law at 431](HECKE_FIXE
 shows strong dependence in every fixed fibre. Those fibres have
 vanishing mass. The independence here controls an average over fibres,
 without giving relative errors on arbitrarily rare ones.
+The [local limit theorem](HECKE_ST_PETERSBURG_LOCAL.md) gives
+relative asymptotics and conditional independence at each central
+value and at its translates by large powers of two.
 
 ## The family and the payoffs
 
@@ -37,7 +40,8 @@ on \(E[2]\). Suppose the classical \(2^\infty\)-Selmer dual over the real
 cyclotomic \(\mathbb Z_2\)-extension is torsion with \(\mu=0\).
 Write \(d=\lambda(E)\) for its Iwasawa degree. Use
 \[
- \mathcal D(X)=\{1\le D\le X:D\text{ squarefree},                       D\equiv1\bmod4,\ (D,N)=1\}.
+ \mathcal D(X)=\{1\le D\le X:D\text{ squarefree},
+                       D\equiv1\bmod4,\ (D,N)=1\}.
 \]
 All six [quartic layer examples](HECKE_RADO_FAMILY.md#six-tests-including-a-failure-of-base-vanishing)
 qualify, with \(d=3,2,2,2,2,3\) at \(307,431,433,503,537,741\)
@@ -96,7 +100,7 @@ with phase defined using the ceiling. We verify the match directly.
 
 Uniformly for \(j\ge1,\ x\ge3\),
 \[
- \sum_{\substack{p\le x\p\in\mathcal P_j}}\frac1p
+ \sum_{\substack{p\le x\\p\in\mathcal P_j}}\frac1p
         =\frac{(2/3)\log\log x+O_E(j+1)}{2^j}.                    \tag{4}
 \]
 The same estimate holds for \(1/(p+1)\), since \(p\gg2^j\) and
@@ -265,7 +269,8 @@ At every larger state a strict drop has positive probability.
 **Theorem (Independence of the payoff counts and Selmer dimensions).**
 For the uniform measure on \(\mathcal D(X)\),
 \[
- d_{\rm TV}\!\left(\mathcal L_X(C,\mathbf n),                       \mathcal L_X(C)\otimes\Pi\right)\to0 .       \tag{7}
+ d_{\rm TV}\!\left(\mathcal L_X(C,\mathbf n),
+                       \mathcal L_X(C)\otimes\Pi\right)\to0 .       \tag{7}
 \]
 Here \(d_{\rm TV}\) denotes half the sum of absolute differences
 of the masses. In particular (7) allows any test of \(C\) varying
@@ -330,7 +335,7 @@ For \(D=pn\), \(C(pn)=C(n)\) and \(n\in\mathcal D(X/p)\).
 The modified expectation is
 \[
  \frac1{|\mathcal D(X)|}\sum_{n\in\mathcal D(X)}h_X(C(n))
-         \sum_{\substack{p\in P,\ p\nmid n\pn\le X}}f(pn).
+         \sum_{\substack{p\in P,\ p\nmid n\\pn\le X}}f(pn).
 \]
 Cauchy–Schwarz bounds its squared modulus by the mean square of
 the inner sum. The diagonal is at most \(W+o(1)\). Each off-diagonal
