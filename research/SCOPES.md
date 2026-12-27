@@ -57846,6 +57846,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-ARBITRARY-SUPPORT-TRANSLATION-WINDOW
+
+[Uniform windows on generic translations of arbitrary supports](factorial/image-rigidity/SFC_TRANSLATION_WINDOWS_ARBITRARY_SUPPORT.md)
+
+**Exact scope:** All s>=2 distinct nonnegative exponent offsets in any dimension admit a witness at each start for length 2^(2(s-1)^2+1), or 2^((s-1)^2+1) for equal degrees, with the sharper row bounds (2). The bound is 2^(s-1) for collinear homogeneous lists. Holds at sufficiently large integral translations along positive integral rays outside a proper algebraic set for each start, and simultaneously through o(N^(1/(s+1))) with probability tending to one on independent N-element integer grids, including sublists. No assertion at every height.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-VALUATION-ROUNDING-LOSS
+
+[The multinomial valuation covers the rounding losses in every selected row](factorial/image-rigidity/SFC_TRANSLATION_WINDOWS_ARBITRARY_SUPPORT.md)
+
+**Exact scope:** With t separating rows and K>=(t-1)Q, at the common algebraic heights of Section 1 every term coefficient of (1) at v_p(m)=K+q, 0<=q<=Q, has valuation at least the weighted sum from (4). Equality holds on pure powers, so a zero needs a tie.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-LOWER-ENVELOPE-TIES
+
+[Counting ties of affine functions plus a common exponential](factorial/image-rigidity/SFC_TRANSLATION_WINDOWS_ARBITRARY_SUPPORT.md)
+
+**Exact scope:** For l active columns with distinct C_j, the functions (4) plus arbitrary real constants have at most 2l-2 distinct tied minima on q>=0. Constant degree outside the chosen rows or constant total degree with sufficiently small perturbations gives at most l-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-PRESCRIBED-VALUATION-ORDERS
+
+[Witnesses for orders of prescribed valuations](factorial/image-rigidity/SFC_TRANSLATION_WINDOWS_ARBITRARY_SUPPORT.md)
+
+**Exact scope:** Any 2s-1 distinct valuations K through K+Q, K>=(t-1)Q, supply an order set with a witness, simultaneously for arbitrary unit parts at any prime. The two monotonicity cases need only s valuations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-CYCLE-PRIME-EXCLUSION
+
+[Cycle exclusion gives one equation per column at suitable primes](factorial/image-rigidity/SFC_TRANSLATION_WINDOWS_ARBITRARY_SUPPORT.md)
+
+**Exact scope:** For s distinct offsets projected injectively on t rows, outside at most B_s primes from Theorem 5 a single algebraic height vector works on all l-column sublists for every l orders of distinct valuations in [(t-1)(s-1),t(s-1)]. No consecutive-order requirement.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-SPARSE-MULTIPLICATION-ALGEBRA
+
+[A finite multiplication algebra on the selected orders](factorial/image-rigidity/SFC_TRANSLATION_WINDOWS_ARBITRARY_SUPPORT.md)
+
+**Exact scope:** On the s selected orders of Theorem 5, at its heights and on a nonempty Zariski open set, the first s-1 equations in any coefficient chart give a finite-dimensional algebra spanned below the indicated degree. Each coefficient coordinate and the last form act invertibly.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)
