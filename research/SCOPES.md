@@ -57925,6 +57925,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The finite search is proved to terminate. A numerical length has not been computed.
 
+### FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE
+
+[Dimension-free factorial moment dominance and an absolute normalized binomial annulus](factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md)
+
+**Exact scope:** For any ordinary support in any dimension and at every positive order m, a term whose pure factorial size |c_i| times the m-th root of its pure factorial exceeds or equals 10^30 times the sum of the others forces a nonzero moment. All binomial roots after endpoint normalization have modulus strictly between 10^-30 and 10^30.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-VERTEX-CORRECTION
+
+[Uniform correction for factorial moments near a multinomial vertex](factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md)
+
+**Exact scope:** In any dimension, the part of an ordinary moment with at most floor(m/16) off-pivot factors has relative error below 1/16 from an exponential with controlled logarithmic derivative, under the exponentially weighted smallness condition of (2)–(3). No homogeneity or minimum positive exponent is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS
+
+[All-order sharp windows for separated columns with ordered growth rates](factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md)
+
+**Exact scope:** In arbitrary dimension with distinct degrees, the explicit pairwise distance and log-slope tests (1) imply at most s-1 zero moments at positive orders in total for actual support size s. Hence every consecutive window of length s contains a nonzero factorial moment.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS
+
+[Degree-independent sparse orders for all distinct total degrees](factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md)
+
+**Exact scope:** For any s-term polynomial in r variables with distinct total degrees, some factorial moment is nonzero among any 2s-1 positive integer orders with successive ratios at least (10^30 s)^8 10^(8r). For coordinatewise chains, s tests with ratios at least (10^30 s)^8 suffice. No bound on exponent sizes. The general sharp consecutive window remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-VELOCITY-WINDOWS
+
+[Sharp factorial windows from separated logarithmic velocities](factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md)
+
+**Exact scope:** For any ordinary s-term support and start n at least 10^14 s^6 satisfying the three explicit pairwise tests (1) on logarithmic velocities, degree gaps and distances, a factorial moment in n through n+s-1 is nonzero for arbitrary nonzero coefficients. Velocities are ordered at n and the total degrees may repeat.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-DISTINCT-DEGREE-SHARP-TAIL
+
+[Eventual sharp factorial windows for separated columns of distinct degrees](factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md)
+
+**Exact scope:** For any support with distinct total degrees satisfying the distance test (2), a factorial moment is nonzero in every s-term consecutive window from a computable threshold independent of coefficients. Degree gaps may equal one. No assertion for earlier starts without further hypotheses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)

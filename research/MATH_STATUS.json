@@ -64000,7 +64000,7 @@
       "id": "factorial",
       "title": "Factorial moments and rigidity",
       "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. For homogeneous binary phases of arbitrary support size, every prescribed positive start has a computable window independent of degree. The length may depend on the start and support size. Both the initial and second homogeneous bivariate trinomial windows have absolute finite degree reductions. For orders 2, 3, 4 this uses a certified Gaussian resultant including coincident nodes. The second degree bound is unevaluated and both finite residuals remain open. For any fixed support size, mixed coefficient decay gives eventual sharp windows, including every fixed matrix with at least two private units per term and arbitrary shared rows. With one private variable per term it suffices to have distinct homogeneous cores at support size at most four. The general starting threshold is unevaluated. With one separate private linear variable per term, repetitions of the remaining cores are allowed under disjoint intervals within each degree, and for all homogeneous lists through three terms. At four homogeneous terms only two multiplicity and positive-entry count patterns remain in this approach. A linear entropy margin also allows supports without private variables, including all homogeneous lists through four terms satisfying the margin. With that margin, three unequal-degree terms require an exceptional count difference of four for unbounded failures. For balanced columns with distinct positive sets and pairwise distance (1) at least 8192 s^2 log(64s), every positive start works, including examples without private rows. In fixed dimension, large square-root separation suffices at every order for identical positive lists, including fully shared columns. For homogeneous bivariate supports of any fixed size, separation alone suffices at all starts. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. For Y<1 a queue exploration excludes n(1-Y)^3>=2400Y at lower order n. For Y<=1 a first-mark estimate also excludes n>=10^51. Unequal degrees are excluded through Y<=1+1/(5 n^(1/3)) by a root radius comparison. At n>=10^51 cancellation at each queue length also excludes equal degrees throughout that band. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. A dimension-free dominance bound at each order puts all normalized binomial roots between 10^-30 and 10^30 in modulus. For arbitrary supports with distinct total degrees, 2s-1 sufficiently spaced orders suffice, with spacing depending only on dimension and support size. Under explicit pairwise separation and slope conditions at most s-1 positive orders vanish in total. Separation alone gives the sharp consecutive window for all sufficiently large starts when the degrees are distinct, including unit gaps. For homogeneous binary phases of arbitrary support size, every prescribed positive start has a computable window independent of degree. The length may depend on the start and support size. Both the initial and second homogeneous bivariate trinomial windows have absolute finite degree reductions. For orders 2, 3, 4 this uses a certified Gaussian resultant including coincident nodes. The second degree bound is unevaluated and both finite residuals remain open. For any fixed support size, mixed coefficient decay gives eventual sharp windows, including every fixed matrix with at least two private units per term and arbitrary shared rows. With one private variable per term it suffices to have distinct homogeneous cores at support size at most four. The general starting threshold is unevaluated. With one separate private linear variable per term, repetitions of the remaining cores are allowed under disjoint intervals within each degree, and for all homogeneous lists through three terms. At four homogeneous terms only two multiplicity and positive-entry count patterns remain in this approach. A linear entropy margin also allows supports without private variables, including all homogeneous lists through four terms satisfying the margin. With that margin, three unequal-degree terms require an exceptional count difference of four for unbounded failures. For balanced columns with distinct positive sets and pairwise distance (1) at least 8192 s^2 log(64s), every positive start works, including examples without private rows. In fixed dimension, large square-root separation suffices at every order for identical positive lists, including fully shared columns. For homogeneous bivariate supports of any fixed size, separation alone suffices at all starts. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. For Y<1 a queue exploration excludes n(1-Y)^3>=2400Y at lower order n. For Y<=1 a first-mark estimate also excludes n>=10^51. Unequal degrees are excluded through Y<=1+1/(5 n^(1/3)) by a root radius comparison. At n>=10^51 cancellation at each queue length also excludes equal degrees throughout that band. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -84235,6 +84235,114 @@
           "review_status": "internal_only",
           "graph_scope_note": "Uses the positive sum theorem and estimates proved in this source for all cluster sizes. No sharp Gaussian computation is required.",
           "verification_note": "The finite search is proved to terminate. A numerical length has not been computed.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+          "title": "Dimension-free factorial moment dominance and an absolute normalized binomial annulus",
+          "state": "proved",
+          "scope": "For any ordinary support in any dimension and at every positive order m, a term whose pure factorial size |c_i| times the m-th root of its pure factorial exceeds or equals 10^30 times the sum of the others forces a nonzero moment. All binomial roots after endpoint normalization have modulus strictly between 10^-30 and 10^30.",
+          "canonical_source": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Full moment part of the Gamma argument.",
+          "verification_note": "Internal mathematical argument. No finite computation is a proof premise.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-VERTEX-CORRECTION",
+          "title": "Uniform correction for factorial moments near a multinomial vertex",
+          "state": "proved",
+          "scope": "In any dimension, the part of an ordinary moment with at most floor(m/16) off-pivot factors has relative error below 1/16 from an exponential with controlled logarithmic derivative, under the exponentially weighted smallness condition of (2)–(3). No homogeneity or minimum positive exponent is required.",
+          "canonical_source": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Vertex part of the Gamma argument.",
+          "verification_note": "Internal mathematical argument. No finite computation is a proof premise.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+          "title": "All-order sharp windows for separated columns with ordered growth rates",
+          "state": "proved",
+          "scope": "In arbitrary dimension with distinct degrees, the explicit pairwise distance and log-slope tests (1) imply at most s-1 zero moments at positive orders in total for actual support size s. Hence every consecutive window of length s contains a nonzero factorial moment.",
+          "canonical_source": "factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the vertex estimate and the trigamma bounds proved in the same source.",
+          "verification_note": "Internal mathematical argument. No finite computation is a proof premise.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS",
+          "title": "Degree-independent sparse orders for all distinct total degrees",
+          "state": "proved",
+          "scope": "For any s-term polynomial in r variables with distinct total degrees, some factorial moment is nonzero among any 2s-1 positive integer orders with successive ratios at least (10^30 s)^8 10^(8r). For coordinatewise chains, s tests with ratios at least (10^30 s)^8 suffice. No bound on exponent sizes. The general sharp consecutive window remains open.",
+          "canonical_source": "factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses full dominance at each tested order and the elementary trigamma bounds in that proof.",
+          "verification_note": "Internal mathematical argument. No finite computation is a proof premise.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-VELOCITY-WINDOWS",
+          "title": "Sharp factorial windows from separated logarithmic velocities",
+          "state": "proved",
+          "scope": "For any ordinary s-term support and start n at least 10^14 s^6 satisfying the three explicit pairwise tests (1) on logarithmic velocities, degree gaps and distances, a factorial moment in n through n+s-1 is nonzero for arbitrary nonzero coefficients. Velocities are ordered at n and the total degrees may repeat.",
+          "canonical_source": "factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the vertex proof with smaller errors, its multinomial omission estimates in Section 3 of the all-order comparison, and the ordered assignment argument. Interpolation estimate proved directly.",
+          "verification_note": "Internal mathematical argument. No finite computation is a proof premise.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-DISTINCT-DEGREE-SHARP-TAIL",
+          "title": "Eventual sharp factorial windows for separated columns of distinct degrees",
+          "state": "proved",
+          "scope": "For any support with distinct total degrees satisfying the distance test (2), a factorial moment is nonzero in every s-term consecutive window from a computable threshold independent of coefficients. Degree gaps may equal one. No assertion for earlier starts without further hypotheses.",
+          "canonical_source": "factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Velocity theorem and the trigamma bounds in the vertex proof.",
+          "verification_note": "Internal mathematical argument. No finite computation is a proof premise.",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false
@@ -502489,6 +502597,22 @@
             "locator": "First moment comparison GAC2"
           }
         ]
+      },
+      {
+        "id": "SRC-FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+        "kind": "source",
+        "topic": "factorial",
+        "title": "Complex Gamma shape change for normalized factorial moments",
+        "scope": "Sections 1–5, including the rotated density, centered moment estimates and scalar analytic truncation.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+            "sha256": "48282f886bcc1372d336d77427f85142f2dc81641d4acf179775800c61d88d7b",
+            "locator": "Equations (4)–(14) and final disk estimate"
+          }
+        ]
       }
     ],
     "implications": [
@@ -782437,6 +782561,93 @@
           "locator": "AWC1 (2)–(3), AWC4 and opening table"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+        "premises": [
+          "SRC-FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE"
+        ],
+        "conclusion": "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+          "sha256": "48282f886bcc1372d336d77427f85142f2dc81641d4acf179775800c61d88d7b",
+          "locator": "Dominance theorem and (1), Sections 1–5, full moment estimate via (13)–(14)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-VERTEX-CORRECTION",
+        "premises": [
+          "SRC-FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE"
+        ],
+        "conclusion": "FACTORIAL-SFC-VERTEX-CORRECTION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+          "sha256": "48282f886bcc1372d336d77427f85142f2dc81641d4acf179775800c61d88d7b",
+          "locator": "Vertex theorem (2)–(3), Sections 1–5, truncation through floor(m/16)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+        "premises": [
+          "FACTORIAL-SFC-VERTEX-CORRECTION"
+        ],
+        "conclusion": "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md",
+          "sha256": "65869051cf4f8480df19007b2cbc7f29617dc7b90198c5b2e40e5545c4d36205",
+          "locator": "All-order theorem (1), Sections 1, 3 and 4, clipped corrections, omitted multinomial terms and simultaneous score comparison (6)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS",
+        "premises": [
+          "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE"
+        ],
+        "conclusion": "FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md",
+          "sha256": "65869051cf4f8480df19007b2cbc7f29617dc7b90198c5b2e40e5545c4d36205",
+          "locator": "Sparse orders theorem (2), Sections 1 and 2, log slopes and three-order chord estimate."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-VELOCITY-WINDOWS",
+        "premises": [
+          "FACTORIAL-SFC-VERTEX-CORRECTION",
+          "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+          "FACTORIAL-SFC-SEPARATED-DEGREE-CLUSTER-WINDOWS-ASSIGNMENT"
+        ],
+        "conclusion": "FACTORIAL-SFC-VELOCITY-WINDOWS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md",
+          "sha256": "ce517e0e51b805ff35da6bc0042759376523688ea300469756b10ac8c2651000",
+          "locator": "Velocity theorem (1), Sections 1–4, relative interpolation bound and comparison on assigned rows."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-DISTINCT-DEGREE-SHARP-TAIL",
+        "premises": [
+          "FACTORIAL-SFC-VELOCITY-WINDOWS",
+          "FACTORIAL-SFC-VERTEX-CORRECTION"
+        ],
+        "conclusion": "FACTORIAL-SFC-DISTINCT-DEGREE-SHARP-TAIL",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md",
+          "sha256": "ce517e0e51b805ff35da6bc0042759376523688ea300469756b10ac8c2651000",
+          "locator": "Consequence for distinct degrees (2), velocity approximation and explicit sufficient threshold before Section 1."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -883913,6 +884124,15 @@
               "nodes": [
                 "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+              "locator": "5.8.2, product differentiated for (4) and used in (9) for the exact Gamma modulus.",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+                "FACTORIAL-SFC-VERTEX-CORRECTION"
+              ]
             }
           ]
         },
@@ -908336,6 +908556,80 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Theorem 2.1 inspected for rational composition under vanishing on all simple cycles. The argument here starts with local equality at ramification and supplies the global step."
+        },
+        {
+          "id": "EXT-SFC-BARVINOK-QUADRATIC-PRODUCTS",
+          "title": "Integrating products of quadratic forms",
+          "citation": "Alexander Barvinok, arXiv:2002.07249v1, 17 February 2020.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/2002.07249v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Primary theorem statement and scope inspected for comparison. Not invoked as a premise.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+              "locator": "Theorem 1.2, Gaussian product zero-free region under a quadratic norm bound.",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+                "FACTORIAL-SFC-VERTEX-CORRECTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-SFC-BAREZ-ALL-DIMENSIONS-2026",
+          "title": "The Factorial Conjecture in all dimensions",
+          "citation": "Sayed Barez, hexagon:2612.05689v1, 21 December 2026.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.05689v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Primary theorem statement and scope inspected for comparison. Not invoked as a premise.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md",
+              "locator": "Theorem 1.2, fixed dimension and degree, width independent of positive start. No sharp bound is asserted there.",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+                "FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-SFC-GAUTSCHI-VANDERMONDE-NORMS",
+          "title": "Norm Estimates for Inverses of Vandermonde Matrices",
+          "citation": "Walter Gautschi, Numerische Mathematik 23 (1975), 337–347.",
+          "identifiers": {},
+          "urls": [
+            "https://www.cs.purdue.edu/homes/wxg/selected_works/section_01/051.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Primary source inspected for comparison. The relative bound in the application is proved directly.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md",
+              "locator": "Sections 3–4, Lagrange coefficients and the inverse row norm bound (4.1).",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-VELOCITY-WINDOWS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -998655,6 +998949,35 @@
           "explanation": "For any fixed distinct ordinary exponent columns, choose positive integral row weights giving distinct weighted total degrees. Above a computable uniform dilation threshold in those columns, every characteristic-zero coefficient vector with active support size s has at most s-1 zero moments across all positive orders. The construction preserves dimension and exponent zero pattern."
         },
         {
+          "path": "factorial/image-rigidity/SFC_DISTINCT_DEGREE_WINDOWS.md",
+          "sha256": "65869051cf4f8480df19007b2cbc7f29617dc7b90198c5b2e40e5545c4d36205",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+            "FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-VERTEX-CORRECTION",
+            "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "All-order theorem.** Suppose for every \\(i<j\\)",
+              "nodes": [
+                "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS"
+              ]
+            },
+            {
+              "locator": "Sparse orders theorem.** Without (1), put",
+              "nodes": [
+                "FACTORIAL-SFC-DISTINCT-DEGREE-SPARSE-ORDERS"
+              ]
+            }
+          ],
+          "explanation": "In arbitrary dimension with distinct degrees, the explicit pairwise distance and log-slope tests (1) imply at most s-1 zero moments at positive orders in total for actual support size s. Hence every consecutive window of length s contains a nonzero factorial moment. For any s-term polynomial in r variables with distinct total degrees, some factorial moment is nonzero among any 2s-1 positive integer orders with successive ratios at least (10^30 s)^8 10^(8r). For coordinatewise chains, s tests with ratios at least (10^30 s)^8 suffice. No bound on exponent sizes. The general sharp consecutive window remains open."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_DIVIDED_POWER_DOMINANCE_WINDOWS.md",
           "sha256": "88f6ab92832d652f76a022484bf7d26f265b7e0a6de9e332b8dffd044022b678",
           "role": "proof",
@@ -998766,6 +999089,36 @@
             }
           ],
           "explanation": "When an ordering of the support has disjoint existing row blocks exposing each column as the strict simultaneous minimum against all later columns in the specified sense, independent row translations supply explicit CRT residue grids and a density-one finite-window statement for any finite collection of order sets and active supports. No rows are appended. The binary absolute cutoff supplies all-order grids."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_FACTORIAL_VELOCITY_WINDOWS.md",
+          "sha256": "ce517e0e51b805ff35da6bc0042759376523688ea300469756b10ac8c2651000",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-VELOCITY-WINDOWS",
+            "FACTORIAL-SFC-DISTINCT-DEGREE-SHARP-TAIL"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-VERTEX-CORRECTION",
+            "FACTORIAL-SFC-DISTINCT-DEGREE-ORDERED-WINDOWS",
+            "FACTORIAL-SFC-SEPARATED-DEGREE-CLUSTER-WINDOWS-ASSIGNMENT"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Velocity theorem (1)",
+              "nodes": [
+                "FACTORIAL-SFC-VELOCITY-WINDOWS"
+              ]
+            },
+            {
+              "locator": "Consequence for distinct degrees (2)",
+              "nodes": [
+                "FACTORIAL-SFC-DISTINCT-DEGREE-SHARP-TAIL"
+              ]
+            }
+          ],
+          "explanation": "For any ordinary s-term support and start n at least 10^14 s^6 satisfying the three explicit pairwise tests (1) on logarithmic velocities, degree gaps and distances, a factorial moment in n through n+s-1 is nonzero for arbitrary nonzero coefficients. Velocities are ordered at n and the total degrees may repeat. For any support with distinct total degrees satisfying the distance test (2), a factorial moment is nonzero in every s-term consecutive window from a computable threshold independent of coefficients. Degree gaps may equal one. No assertion for earlier starts without further hypotheses."
         },
         {
           "path": "factorial/image-rigidity/SFC_FIRST_DIGIT_PACKING_DISCREPANCY.md",
@@ -999923,6 +1000276,34 @@
             }
           ],
           "explanation": "Section 1 isolates a full even-index monomial. Section 2 gives the independent-height determinant and exact bivariate fiber decision."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_UNIFORM_FACTORIAL_DOMINANCE.md",
+          "sha256": "48282f886bcc1372d336d77427f85142f2dc81641d4acf179775800c61d88d7b",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE",
+            "FACTORIAL-SFC-VERTEX-CORRECTION"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Dominance theorem.** If \\(\\sum_j |z_j|\\le10^{-30}\\), then",
+              "nodes": [
+                "FACTORIAL-SFC-UNIFORM-FACTORIAL-DOMINANCE"
+              ]
+            },
+            {
+              "locator": "Vertex theorem.** There is a function \\(\\Phi(t,z)\\), analytic",
+              "nodes": [
+                "FACTORIAL-SFC-VERTEX-CORRECTION"
+              ]
+            }
+          ],
+          "explanation": "For any ordinary support in any dimension and at every positive order m, a term whose pure factorial size |c_i| times the m-th root of its pure factorial exceeds or equals 10^30 times the sum of the others forces a nonzero moment. All binomial roots after endpoint normalization have modulus strictly between 10^-30 and 10^30. In any dimension, the part of an ordinary moment with at most floor(m/16) off-pivot factors has relative error below 1/16 from an exponential with controlled logarithmic derivative, under the exponentially weighted smallness condition of (2)–(3). No homogeneity or minimum positive exponent is required."
         },
         {
           "path": "factorial/image-rigidity/verify_linked_beta_all_orders.py",
