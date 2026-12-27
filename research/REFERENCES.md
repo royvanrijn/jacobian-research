@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2675 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2676 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7676 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7677 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -691,6 +691,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Bridge number and integral Dehn surgery](https://msp.org/agt/2016/16-1/agt-v16-n1-p01-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE |
 | [Bridge numbers for virtual and welded knots](https://math.mcmaster.ca/~boden/preprints/hub29.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; MRC-PROTECTED-ALEXANDER-CEILING |
 | [Browkin and Brzeziński's abc table and Remark 6](https://artefacts-discovery.researcher.life/full_text/DA-2/b4/b454fe563255359f879217a088e015db/full_text/8415a403048c5756f392b86da2303c78.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Brownian excursions, critical random graphs and the multiplicative coalescent](https://doi.org/10.1214/aop/1024404421) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-SUBCRITICAL-EXPLORATION |
 | [Brownian motion in a Weyl chamber, non-colliding particles, and random matrices](https://www.numdam.org/article/AIHPB_1999__35_2_177_0.pdf) | paper | source_read | [plurality-stability/sources/grabiner-weyl-chamber-1999.pdf](plurality-stability/sources/grabiner-weyl-chamber-1999.pdf) :: Theorem3, formula6, Sections6.1-6.2, Theorem7; pp179,186,197-200 | 4 uses; EXT-PIS-GRABINER-HERMITIAN-VANDERMONDE-TRANSITION, PIS-ALL-CELL-HIGHER-EXTERIOR-HOOK-ALL-CORRELATION-GAP, PIS-ALL-CELL-ORDERED-SIGN-KERNEL-DETERMINANT, PIS-ALL-CELL-SIGN-ALL-CORRELATION-GAP, PIS-GAUSSIAN-TILT-ORDERED-AND-SIGNED-MOMENT-DETERMINANTS, PIS-REFLECTION-CHAMBER-JACOBIAN-COMPARISON |
 | [Bugeaud–Győry, Theorem 3](https://matwbn.icm.edu.pl/ksiazki/aa/aa74/aa7437.pdf#page=3) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Bugeaud–Mignotte, Theorem 4](https://irma.math.unistra.fr/~bugeaud/travaux/PolSurvRev1.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

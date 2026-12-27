@@ -329,9 +329,11 @@ By the [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
 retain only \(N-1<10^{72}\) for **every** \(Y\).
 For \(Y<1\) exclude
 \[
-                 (N-1)(1-Y)^4\ge5\cdot10^{25}\log(N-1)
+                     (N-1)(1-Y)^3\ge2400Y
 \]
-by the [subcritical comparison](MULTIVARIATE_PRIVATE_ONE_SUBCRITICAL.md).
+by the [marked queue calculation](MULTIVARIATE_SUBCRITICAL_EXPLORATION.md).
+This strengthens the [earlier subcritical bound](MULTIVARIATE_PRIVATE_ONE_SUBCRITICAL.md)
+on the remaining orders.
 For \(Y>1\) exclude
 \[
                   \tau=\min(1,Y-1),\qquad (N-1)\tau^4\ge10^{13}(1+\log(5/(2\tau))).
