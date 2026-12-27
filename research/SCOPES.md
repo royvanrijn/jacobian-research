@@ -58237,6 +58237,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
 
+### FACTORIAL-SFC-HOLOMORPHIC-VERTEX-AMPLITUDES
+
+[Dimension-free holomorphic amplitudes for separated factorial vertices](factorial/image-rigidity/SFC_HOLOMORPHIC_VERTEX_AMPLITUDES.md)
+
+**Exact scope:** At a pivot of an ordinary support with s columns in any dimension, distances at least 2^20 s^2 log(100s) give a fixed exponential and a holomorphic amplitude on the order disk of relative radius 1/4. The vertex through floor(n/128) off-pivot factors has exponentially small relative remainder (2) at the stated ratios and integer orders from n to 5n/4, n>=2^16. No degree or zero-pattern restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-RECIPROCAL-LIST-WINDOWS
+
+[Sharp homogeneous factorial windows from distances between reciprocal exponent lists](factorial/image-rigidity/SFC_SEPARATED_REPEATED_DEGREES.md)
+
+**Exact scope:** For s ordinary columns of equal degree and equal positive-entry count, assume every S_ij>=2^20 s^2 log(100s). The actual support-size window holds over characteristic zero at n>=(100s)^(8s^2) R for R the maximum pairwise l1 distance of sorted reciprocal positive lists. In particular every start works for equal lists or R<=(100s)^(-8s^2). Fully shared positive sets are allowed, with no dimension bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-SEPARATED-REPEATED-DEGREES
+
+[Eventual sharp factorial windows with separated repeated degrees](factorial/image-rigidity/SFC_SEPARATED_REPEATED_DEGREES.md)
+
+**Exact scope:** For s ordinary columns satisfying the distances (1), require each column of a different degree from a repeated-degree pivot to have a positive entry outside that pivot. Every sufficiently large start then gives a nonzero factorial moment in the actual support-size window, uniformly over coefficients in characteristic zero for fixed support. No common dilation is needed. The cutoff is unevaluated.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
+### FACTORIAL-SFC-SEPARATED-HOMOGENEOUS-TAIL
+
+[Eventual homogeneous factorial windows under a term-count separation threshold](factorial/image-rigidity/SFC_SEPARATED_REPEATED_DEGREES.md)
+
+**Exact scope:** For a fixed homogeneous support with s columns and S_ij>=2^20 s^2 log(100s) for every pair, every sufficiently late window of the actual support size contains a nonzero factorial moment, uniformly over coefficients in characteristic zero. All zero patterns and entry sizes are allowed. The separation threshold depends only on s. The starting-order threshold can depend on the support.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No finite computation is a proof premise.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)
