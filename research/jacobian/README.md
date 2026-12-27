@@ -564,6 +564,15 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | A simple pole in a source coordinate forces ramification over the target | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
 | Exact separated rational weights on a cyclic pencil with a pole of the base density | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md) |
 | Zero action residues on every level can coexist with nonexactness for all polynomial weights in x | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_RATIONAL_WEIGHTS.md) |
+| Time exactness is detected faithfully by a twisted volume class | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
+| Finite one-variable polynomial system for the full time class | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
+| Reduction of JC(2) to nonvanishing of the twisted volume class | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
+| A tensor criterion for time classes on a product of curves | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md) |
+| Torsion for additive and logarithmic differentiation on a curve | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md) |
+| Finite tensor exactness calculation including the contributions lost by localization | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md) |
+| Nonzero time periods for two negative powers in a plane chart | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md) |
+| Fixed points can force a nonzero second kind class | Internal result | proved | [Source](monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md) |
+| Independent second kind time classes with one pole on every completed level | Internal result | proved | [Source](monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

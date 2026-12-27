@@ -42032,6 +42032,132 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-TWISTED-VOLUME
+
+[Time exactness is detected faithfully by a twisted volume class](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md)
+
+**Exact scope:** For a complex plane polynomial submersion P with all fibres irreducible, and polynomial G, generic rational exactness of Gω is equivalent to G=J(P,Q) with Q polynomial and to zero class of G over C(s) modulo the sum of the images of ∂x−sP_x and ∂y−sP_y. The quotient by J(P,−) is torsion-free for differentiation in the level parameter.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TIME-MATRIX
+
+[Finite one-variable polynomial system for the full time class](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md)
+
+**Exact scope:** In the preceding submersion setting with P monic of y-degree n equal to total degree, reduction in y gives a polynomial differential system of rank n−1 for generic exactness. Scalar eliminations give finite degree bounds even for a singular leading matrix. For G=1 the dual recurrence detects nonvanishing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TWISTED-REDUCTION
+
+[Reduction of JC(2) to nonvanishing of the twisted volume class](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md)
+
+**Exact scope:** JC(2) over C is equivalent to nonvanishing of the specified volume class over C(s) for every noncoordinate polynomial submersion with every fibre irreducible. The universal nonvanishing assertion remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SEPARATED-TENSOR
+
+[A tensor criterion for time classes on a product of curves](jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md)
+
+**Exact scope:** For a complex plane submersion P with irreducible fibres, suppose x,y pull back dominantly to finite sums of separated functions on two curves and P becomes f+g or fg, one nonconstant function on each. Generic exactness of Gω for polynomial G is equivalent to vanishing of the area tensor over the common ordinary or logarithmic differentiation ring.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TENSOR-TORSION
+
+[Torsion for additive and logarithmic differentiation on a curve](jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md)
+
+**Exact scope:** For a complex curve field K and nonconstant f, torsion under differentiation by f is C[f]. Under f times differentiation by f it is the Laurent ring of a maximal root of f in K. Both admit module projections. Non-torsion in both factors obstructs a pure tensor primitive in the plane chart.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TENSOR-FINITE-TEST
+
+[Finite tensor exactness calculation including the contributions lost by localization](jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md)
+
+**Exact scope:** In the product chart of PlaneSeparatedTensor, mixed coefficients are tested by relations over the rational differentiation field and one-curve primitive or eigenvalue equations on the torsion summands. Explicit pole bounds give finite dimensional linear systems on the individual curves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TWO-POWER-PERIOD
+
+[Nonzero time periods for two negative powers in a plane chart](jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md)
+
+**Exact scope:** For q>r>0, ℓ≥1, w=x^ℓy+R(x) with deg R<ℓ and R(0)=0, let P=x^(−q)A(w)+x^(−r)B(w) be polynomial, a complex submersion with every fibre irreducible, A,B nonzero polynomials. Unless affine linear in a source variable the generic time form is nonexact. When ord₀ A and r exceed one the proof gives a beta period on every sufficiently large level.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-EIGENFORM-ZEROS
+
+[Fixed points can force a nonzero second kind class](jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md)
+
+**Exact scope:** On a smooth complete connected complex curve an eigenform of the second kind for a finite automorphism is nonexact if the sum of one plus its order over regular points with stabilizer acting nontrivially on the character exceeds the pole degree of a possible primitive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SECOND-KIND-FAMILY
+
+[Independent second kind time classes with one pole on every completed level](jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md)
+
+**Exact scope:** For integers r≥4, k≥2, b=kr(r−1)−1, N=r+b, d=N−1, w=x^d+x^(d+r)y, the displayed P=w^r(w−1)^b/x^(rN)+(1−Nw/b)/x^r is a polynomial submersion with irreducible fibres. On every completed level all action residues vanish and the b−2 classes x^jω for 0≤j≤b−3 are linearly independent. Each has one pole of order 1+b(d−1−j)−rd and zero residue.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -42459,6 +42585,7 @@ Tracked obligations from the catalogue:
 | JAC-PF158-S5 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  The half-degree threshold cannot be weakened merely because two is a necessary whole-line degree. Consider local polynomials  P=w^d*(1-t^a*w)^e, D=d+e.  Put j=gcd(e,a*d), alpha=e/j, h=a*alpha, k0=a*d/j and  t=s^alpha, Z=1/w=s^h*(1+s^k0*Y),     Y^e=p*(1+s^k0*Y)^D.                                      (13)  For any lambda^e=p, the last equation has a unique Hensel solution Y=lambda+O(s^k0), since e*lambda^(e-1)!=0. The parameter is normalized: gcd(alpha,k0)=1. The first parameter coefficient of Z is at index r=h+k0=D*h/e, so (1) is SHARP on these branches.  For D=4,d=2, any a>=1, alpha=1 and partial_p w has order zero; omega is holomorphic, even for arbitrarily high leading multiplicity. For D=4,d=1,a=3, alpha=1 and omega has order -2. This illustrates why the actual PF52 degree-two condition matters. For D=5,d=2,a=4, alpha=3,h=12,r=20 and omega again has order -2. Thus the present argument DOES NOT close ruling degree five from line degree two. These are local polynomial controls, not Keller pairs or counterexamples. | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 5. Sharp local boundaries and a genuine new surface test family |
 | JAC-PLANE-GENERIC-TIME-NONEXACTNESS | goal | open / partial | Every complex polynomial submersion P of the affine plane with every fibre irreducible that is not a coordinate has no rational primitive of dy/P_x on its generic fibre. | [jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md](jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md): Corollary PlanePeriodReduction and the remaining global question |
 | JAC-PLANE-SELECTED-PERIOD-NONVANISHING | goal | open / partial | For every noncoordinate complex plane polynomial submersion with all fibres irreducible, the finite test for G=1 detects a nonexact selected fractional coefficient or a nonzero selected integral residue at an extra attachment. Equivalently this holds for every allowed model, tree and operator. | [jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md): Corollary PlaneSelectedPeriodReduction and its open assertion |
+| JAC-PLANE-TWISTED-VOLUME-NONVANISHING | goal | open / partial | For every complex polynomial submersion P of the plane with all fibres irreducible that is not a coordinate, 1 lies outside the sum of the images of ∂x−sP_x and ∂y−sP_y on C(s)[x,y]. Equivalently a normalized dual functional exists in the one-variable matrix test. | [jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md): Corollary PlaneTwistedReduction and its open assertion |
 | JAC-WITT-ALL-SEED-UNIFORM-DEPTH | goal | open / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
 | JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION | claim | proved / partial | In the exceptional immersed sole-transposition six-sheet (2,1,5) fold of the retained degree-60 theorem, the normalized source frame has maximum longitudinal partial degree at least 60. The equality restriction degrees (8,10) are compatible with full longitudinal partial degrees (48,60). The transverse axis and other source frames are outside this conclusion. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, exceptional immersed six-sheet fold |
 | JAC-INDEX4-COMPLETE-PARALLEL-UNIVERSAL-SHARP207 | claim | proved / partial | The universal cube-zero inverse theorem supplies polynomial invertibility and D,B<=29 for every base in the stated architecture, in arbitrary dimension. Thus every such two-parallel-layer map has inverse degree<=207, and the retained sharp base plus PS attains207. This is not an unrestricted Engel-index-four bound. | [jacobian/subtree-shuffling/CUBIC_INDEX_FOUR_COMPLETE_PARALLEL_RESTART.md](jacobian/subtree-shuffling/CUBIC_INDEX_FOUR_COMPLETE_PARALLEL_RESTART.md): UniversalParallelRestartCeiling and sharp literal instance |

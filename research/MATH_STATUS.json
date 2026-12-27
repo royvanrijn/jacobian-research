@@ -62325,6 +62325,159 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TWISTED-VOLUME",
+          "title": "Time exactness is detected faithfully by a twisted volume class",
+          "scope": "For a complex plane polynomial submersion P with all fibres irreducible, and polynomial G, generic rational exactness of Gω is equivalent to G=J(P,Q) with Q polynomial and to zero class of G over C(s) modulo the sum of the images of ∂x−sP_x and ∂y−sP_y. The quotient by J(P,−) is torsion-free for differentiation in the level parameter.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TIME-MATRIX",
+          "title": "Finite one-variable polynomial system for the full time class",
+          "scope": "In the preceding submersion setting with P monic of y-degree n equal to total degree, reduction in y gives a polynomial differential system of rank n−1 for generic exactness. Scalar eliminations give finite degree bounds even for a singular leading matrix. For G=1 the dual recurrence detects nonvanishing.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TWISTED-REDUCTION",
+          "title": "Reduction of JC(2) to nonvanishing of the twisted volume class",
+          "scope": "JC(2) over C is equivalent to nonvanishing of the specified volume class over C(s) for every noncoordinate polynomial submersion with every fibre irreducible. The universal nonvanishing assertion remains open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SEPARATED-TENSOR",
+          "title": "A tensor criterion for time classes on a product of curves",
+          "scope": "For a complex plane submersion P with irreducible fibres, suppose x,y pull back dominantly to finite sums of separated functions on two curves and P becomes f+g or fg, one nonconstant function on each. Generic exactness of Gω for polynomial G is equivalent to vanishing of the area tensor over the common ordinary or logarithmic differentiation ring.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TENSOR-TORSION",
+          "title": "Torsion for additive and logarithmic differentiation on a curve",
+          "scope": "For a complex curve field K and nonconstant f, torsion under differentiation by f is C[f]. Under f times differentiation by f it is the Laurent ring of a maximal root of f in K. Both admit module projections. Non-torsion in both factors obstructs a pure tensor primitive in the plane chart.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TENSOR-FINITE-TEST",
+          "title": "Finite tensor exactness calculation including the contributions lost by localization",
+          "scope": "In the product chart of PlaneSeparatedTensor, mixed coefficients are tested by relations over the rational differentiation field and one-curve primitive or eigenvalue equations on the torsion summands. Explicit pole bounds give finite dimensional linear systems on the individual curves.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TWO-POWER-PERIOD",
+          "title": "Nonzero time periods for two negative powers in a plane chart",
+          "scope": "For q>r>0, ℓ≥1, w=x^ℓy+R(x) with deg R<ℓ and R(0)=0, let P=x^(−q)A(w)+x^(−r)B(w) be polynomial, a complex submersion with every fibre irreducible, A,B nonzero polynomials. Unless affine linear in a source variable the generic time form is nonexact. When ord₀ A and r exceed one the proof gives a beta period on every sufficiently large level.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-EIGENFORM-ZEROS",
+          "title": "Fixed points can force a nonzero second kind class",
+          "scope": "On a smooth complete connected complex curve an eigenform of the second kind for a finite automorphism is nonexact if the sum of one plus its order over regular points with stabilizer acting nontrivially on the character exceeds the pole degree of a possible primitive.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SECOND-KIND-FAMILY",
+          "title": "Independent second kind time classes with one pole on every completed level",
+          "scope": "For integers r≥4, k≥2, b=kr(r−1)−1, N=r+b, d=N−1, w=x^d+x^(d+r)y, the displayed P=w^r(w−1)^b/x^(rN)+(1−Nw/b)/x^r is a polynomial submersion with irreducible fibres. On every completed level all action residues vanish and the b−2 classes x^jω for 0≤j≤b−3 are linearly independent. Each has one pole of order 1+b(d−1−j)−rd and zero residue.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -504616,6 +504769,194 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TWISTED-VOLUME",
+        "title": "Evidence for time exactness is detected faithfully by a twisted volume class",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane polynomial submersion P with all fibres irreducible, and polynomial G, generic rational exactness of Gω is equivalent to G=J(P,Q) with Q polynomial and to zero class of G over C(s) modulo the sum of the images of ∂x−sP_x and ∂y−sP_y. The quotient by J(P,−) is torsion-free for differentiation in the level parameter.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "locator": "Theorem PlaneTwistedVolume."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TIME-MATRIX",
+        "title": "Evidence for finite one-variable polynomial system for the full time class",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the preceding submersion setting with P monic of y-degree n equal to total degree, reduction in y gives a polynomial differential system of rank n−1 for generic exactness. Scalar eliminations give finite degree bounds even for a singular leading matrix. For G=1 the dual recurrence detects nonvanishing.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "locator": "Theorem PlaneTimeMatrix."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TWISTED-REDUCTION",
+        "title": "Evidence for reduction of jc(2) to nonvanishing of the twisted volume class",
+        "kind": "source",
+        "status": "proved",
+        "scope": "JC(2) over C is equivalent to nonvanishing of the specified volume class over C(s) for every noncoordinate polynomial submersion with every fibre irreducible. The universal nonvanishing assertion remains open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "locator": "Corollary PlaneTwistedReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "JAC-PLANE-TWISTED-VOLUME-NONVANISHING",
+        "title": "Uniform nonvanishing of the twisted volume class on noncoordinate plane submersions",
+        "scope": "For every complex polynomial submersion P of the plane with all fibres irreducible that is not a coordinate, 1 lies outside the sum of the images of ∂x−sP_x and ∂y−sP_y on C(s)[x,y]. Equivalently a normalized dual functional exists in the one-variable matrix test.",
+        "kind": "goal",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "locator": "Corollary PlaneTwistedReduction and its open assertion"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SEPARATED-TENSOR",
+        "title": "Evidence for a tensor criterion for time classes on a product of curves",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane submersion P with irreducible fibres, suppose x,y pull back dominantly to finite sums of separated functions on two curves and P becomes f+g or fg, one nonconstant function on each. Generic exactness of Gω for polynomial G is equivalent to vanishing of the area tensor over the common ordinary or logarithmic differentiation ring.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+            "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+            "locator": "Theorem PlaneSeparatedTensor."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TENSOR-TORSION",
+        "title": "Evidence for torsion for additive and logarithmic differentiation on a curve",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex curve field K and nonconstant f, torsion under differentiation by f is C[f]. Under f times differentiation by f it is the Laurent ring of a maximal root of f in K. Both admit module projections. Non-torsion in both factors obstructs a pure tensor primitive in the plane chart.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+            "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+            "locator": "Lemma PlaneTensorTorsion."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TENSOR-FINITE-TEST",
+        "title": "Evidence for finite tensor exactness calculation including the contributions lost by localization",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the product chart of PlaneSeparatedTensor, mixed coefficients are tested by relations over the rational differentiation field and one-curve primitive or eigenvalue equations on the torsion summands. Explicit pole bounds give finite dimensional linear systems on the individual curves.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+            "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+            "locator": "Proposition PlaneTensorFiniteTest."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TWO-POWER-PERIOD",
+        "title": "Evidence for nonzero time periods for two negative powers in a plane chart",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For q>r>0, ℓ≥1, w=x^ℓy+R(x) with deg R<ℓ and R(0)=0, let P=x^(−q)A(w)+x^(−r)B(w) be polynomial, a complex submersion with every fibre irreducible, A,B nonzero polynomials. Unless affine linear in a source variable the generic time form is nonexact. When ord₀ A and r exceed one the proof gives a beta period on every sufficiently large level.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+            "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+            "locator": "Theorem PlaneTwoPowerPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-EIGENFORM-ZEROS",
+        "title": "Evidence for fixed points can force a nonzero second kind class",
+        "kind": "source",
+        "status": "proved",
+        "scope": "On a smooth complete connected complex curve an eigenform of the second kind for a finite automorphism is nonexact if the sum of one plus its order over regular points with stabilizer acting nontrivially on the character exceeds the pole degree of a possible primitive.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+            "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
+            "locator": "Lemma PlaneEigenformZeros."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SECOND-KIND-FAMILY",
+        "title": "Evidence for independent second kind time classes with one pole on every completed level",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For integers r≥4, k≥2, b=kr(r−1)−1, N=r+b, d=N−1, w=x^d+x^(d+r)y, the displayed P=w^r(w−1)^b/x^(rN)+(1−Nw/b)/x^r is a polynomial submersion with irreducible fibres. On every completed level all action residues vanish and the b−2 classes x^jω for 0≤j≤b−3 are linearly independent. Each has one pole of order 1+b(d−1−j)−rd and zero residue.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+            "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
+            "locator": "Theorem PlaneSecondKindFamily."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -785748,6 +786089,149 @@
           "sha256": "ae5815bb2264dc199f85591240444b8b8fddd0f252ccb7b394d438db443ef757",
           "locator": "Proposition (Last partial block).** Suppose"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TWISTED-VOLUME",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TWISTED-VOLUME",
+          "JAC-PLANE-TIME-PRIMITIVE",
+          "JAC-PLANE-PERIOD-OPERATOR",
+          "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+          "JAC-PLANE-FINITE-VERTICAL-TEST",
+          "JAC-KELLER-LEADING-PAIR-DE-RHAM-OBSTRUCTION"
+        ],
+        "conclusion": "JAC-PLANE-TWISTED-VOLUME",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "locator": "Theorem PlaneTwistedVolume."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TIME-MATRIX",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TIME-MATRIX",
+          "JAC-PLANE-TWISTED-VOLUME"
+        ],
+        "conclusion": "JAC-PLANE-TIME-MATRIX",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "locator": "Theorem PlaneTimeMatrix."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TWISTED-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TWISTED-REDUCTION",
+          "JAC-PLANE-TWISTED-VOLUME",
+          "JAC-PLANE-TIME-MATRIX",
+          "JAC-PLANE-PERIOD-REDUCTION"
+        ],
+        "conclusion": "JAC-PLANE-TWISTED-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "locator": "Corollary PlaneTwistedReduction."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SEPARATED-TENSOR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SEPARATED-TENSOR",
+          "JAC-PLANE-TIME-PRIMITIVE"
+        ],
+        "conclusion": "JAC-PLANE-SEPARATED-TENSOR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+          "locator": "Theorem PlaneSeparatedTensor."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TENSOR-TORSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TENSOR-TORSION",
+          "JAC-PLANE-SEPARATED-TENSOR"
+        ],
+        "conclusion": "JAC-PLANE-TENSOR-TORSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+          "locator": "Lemma PlaneTensorTorsion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TENSOR-FINITE-TEST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TENSOR-FINITE-TEST",
+          "JAC-PLANE-SEPARATED-TENSOR",
+          "JAC-PLANE-TENSOR-TORSION"
+        ],
+        "conclusion": "JAC-PLANE-TENSOR-FINITE-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+          "locator": "Proposition PlaneTensorFiniteTest."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TWO-POWER-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TWO-POWER-PERIOD",
+          "JAC-PLANE-SEPARATED-TENSOR",
+          "JAC-PLANE-TENSOR-TORSION"
+        ],
+        "conclusion": "JAC-PLANE-TWO-POWER-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+          "locator": "Theorem PlaneTwoPowerPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-EIGENFORM-ZEROS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-EIGENFORM-ZEROS",
+          "JAC-KELLER-LEADING-PAIR-DE-RHAM-OBSTRUCTION"
+        ],
+        "conclusion": "JAC-PLANE-EIGENFORM-ZEROS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+          "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
+          "locator": "Lemma PlaneEigenformZeros."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SECOND-KIND-FAMILY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SECOND-KIND-FAMILY",
+          "JAC-PLANE-EIGENFORM-ZEROS"
+        ],
+        "conclusion": "JAC-PLANE-SECOND-KIND-FAMILY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+          "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
+          "locator": "Theorem PlaneSecondKindFamily."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -785769,7 +786253,8 @@
           "GOAL-DIX-GENERALIZED-DC1",
           "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
           "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
-          "JAC-PLANE-SELECTED-PERIOD-NONVANISHING"
+          "JAC-PLANE-SELECTED-PERIOD-NONVANISHING",
+          "JAC-PLANE-TWISTED-VOLUME-NONVANISHING"
         ],
         "directions": [
           {
@@ -786236,6 +786721,36 @@
               "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
               "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
               "locator": "Corollary PlaneSelectedPeriodReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "TWISTED-VOLUME-TO-GENERIC-TIME",
+            "premises": [
+              "JAC-PLANE-TWISTED-VOLUME-NONVANISHING",
+              "JAC-PLANE-TWISTED-VOLUME"
+            ],
+            "conclusion": "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+              "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+              "locator": "Corollary PlaneTwistedReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "GENERIC-TIME-TO-TWISTED-VOLUME",
+            "premises": [
+              "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+              "JAC-PLANE-TWISTED-VOLUME"
+            ],
+            "conclusion": "JAC-PLANE-TWISTED-VOLUME-NONVANISHING",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+              "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+              "locator": "Corollary PlaneTwistedReduction."
             },
             "dependency_coverage": "complete"
           }
@@ -801630,6 +802145,22 @@
               "nodes": [
                 "EXT-GWOZDZIEWICZ-ONE-LINE",
                 "JAC-PLANE-HYPERBOLA-INVERSION"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+              "locator": "Two negative powers, comparison after (3)",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TWO-POWER-PERIOD"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+              "locator": "Closing scope after the character calculation",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SECOND-KIND-FAMILY"
               ]
             }
           ],
@@ -912016,6 +912547,52 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the run lemma for nonzero representatives, the rising factorial functional, vanishing minors, overlap and growth proof, and the unit hypothesis of the subset sum theorem. Here the product bound is proved directly using the complementary kernel minors over the full interval."
+        },
+        {
+          "id": "EXT-JC2-SABBAH-TWISTED-DR",
+          "title": "On a twisted de Rham complex",
+          "citation": "Claude Sabbah, arXiv:math/9805087v1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/9805087"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+              "locator": "A faithful test with one indeterminate, comparison with Theorem 1",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TWISTED-VOLUME"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 1 and the projectivity assumption in §0.3 inspected. Its dimension comparison is not used for a nonproper plane polynomial."
+        },
+        {
+          "id": "EXT-JC2-BARLET-SAITO-BRIESKORN",
+          "title": "Brieskorn modules and Gauss-Manin systems for non-isolated hypersurface singularities",
+          "citation": "Daniel Barlet and Morihiko Saito, arXiv:math/0411406v2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/0411406"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+              "locator": "Opening comparison with Theorem 4.2",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SEPARATED-TENSOR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 4.2 and the external product in §4.1 inspected for the local sum with one isolated singularity. The rational tensor and product tests are proved separately."
         }
       ],
       "internal_citations": [
@@ -1261882,6 +1262459,132 @@
             }
           ],
           "explanation": "Complementary integer minors bound a product of primitive polynomial values. A lifted Eisenstein polynomial gives a genuine unit frequency close to the deterministic run bound."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-TWISTED-VOLUME",
+            "JAC-PLANE-TIME-MATRIX",
+            "JAC-PLANE-TWISTED-REDUCTION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-TWISTED-VOLUME",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "JAC-PLANE-PERIOD-OPERATOR",
+            "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+            "JAC-PLANE-FINITE-VERTICAL-TEST",
+            "JAC-KELLER-LEADING-PAIR-DE-RHAM-OBSTRUCTION",
+            "EVIDENCE-JAC-PLANE-TIME-MATRIX",
+            "JAC-PLANE-TWISTED-VOLUME",
+            "EVIDENCE-JAC-PLANE-TWISTED-REDUCTION",
+            "JAC-PLANE-TIME-MATRIX",
+            "JAC-PLANE-PERIOD-REDUCTION"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneTwistedVolume.",
+              "nodes": [
+                "JAC-PLANE-TWISTED-VOLUME"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneTimeMatrix.",
+              "nodes": [
+                "JAC-PLANE-TIME-MATRIX"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneTwistedReduction.",
+              "nodes": [
+                "JAC-PLANE-TWISTED-REDUCTION"
+              ]
+            }
+          ],
+          "gaps": [
+            "JAC-PLANE-TWISTED-VOLUME-NONVANISHING"
+          ],
+          "explanation": "A faithful twisted volume test for polynomial Jacobian equations, finite matrix reduction and the remaining uniform question."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
+          "sha256": "bb85443e3f2a9bb600a1f8ef0824b9086e020489fe4a6d5e43fb85592cdf26ca",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SEPARATED-TENSOR",
+            "JAC-PLANE-TENSOR-TORSION",
+            "JAC-PLANE-TENSOR-FINITE-TEST",
+            "JAC-PLANE-TWO-POWER-PERIOD"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SEPARATED-TENSOR",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "EVIDENCE-JAC-PLANE-TENSOR-TORSION",
+            "JAC-PLANE-SEPARATED-TENSOR",
+            "EVIDENCE-JAC-PLANE-TENSOR-FINITE-TEST",
+            "JAC-PLANE-TENSOR-TORSION",
+            "EVIDENCE-JAC-PLANE-TWO-POWER-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneSeparatedTensor.",
+              "nodes": [
+                "JAC-PLANE-SEPARATED-TENSOR"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneTensorTorsion.",
+              "nodes": [
+                "JAC-PLANE-TENSOR-TORSION"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneTensorFiniteTest.",
+              "nodes": [
+                "JAC-PLANE-TENSOR-FINITE-TEST"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneTwoPowerPeriod.",
+              "nodes": [
+                "JAC-PLANE-TWO-POWER-PERIOD"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Exact tensor criterion on sums and products of curves, finite calculations including torsion, and a two-power application."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
+          "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-EIGENFORM-ZEROS",
+            "JAC-PLANE-SECOND-KIND-FAMILY"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-EIGENFORM-ZEROS",
+            "JAC-KELLER-LEADING-PAIR-DE-RHAM-OBSTRUCTION",
+            "EVIDENCE-JAC-PLANE-SECOND-KIND-FAMILY",
+            "JAC-PLANE-EIGENFORM-ZEROS"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlaneEigenformZeros.",
+              "nodes": [
+                "JAC-PLANE-EIGENFORM-ZEROS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneSecondKindFamily.",
+              "nodes": [
+                "JAC-PLANE-SECOND-KIND-FAMILY"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Eigenform obstruction and uniform independence on all completed fibres for a family with one pole of unbounded order."
         }
       ]
     },
