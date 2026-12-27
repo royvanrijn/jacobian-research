@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21957 claim/source nodes, 17771 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 20964.
+The graph contains 21964 claim/source nodes, 17777 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 20971.
 
 The complete endpoint inventory contains 937 records. Curated topic obligation lists omit 141 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -6435,6 +6435,12 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-SFC-MARKED-ROW-REMOVAL](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-SHIFTED-FINAL-PAIR](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-ZERO-TRACE-FOUR-HEIGHTS](factorial/image-rigidity/SFC_MARKED_ROWS_AND_FOUR_COLUMNS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-FOUR-DYADIC-TRANSLATIONS](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-OPPOSITE-HEIGHT-REDUCTION](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-THREE-GAMMA-VALUATIONS](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HIGH-EVEN-GAMMA](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-UPPER-DYADIC-GAMMA](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-LOWER-DYADIC-GAMMA](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-BINARY-QUADRATIC-QUARTER-GRID-NONPOLYNOMIAL-ALL-CONSTANT-SIX-WINDOW](factorial/image-rigidity/BINARY_QUADRATIC_QUARTER_GRID_ALL_CONSTANT_NONPOLYNOMIAL_RESIDUE_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-DENSE-BINARY-QUADRATIC-QUARTER-GRID-STRONG-FACTORIAL](factorial/image-rigidity/BINARY_QUADRATIC_QUARTER_GRID_ALL_CONSTANT_NONPOLYNOMIAL_RESIDUE_WINDOWS.md) | proved | partial | none in declared routes |
@@ -7280,7 +7286,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4238 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4245 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

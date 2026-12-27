@@ -57650,6 +57650,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-FOUR-DYADIC-TRANSLATIONS
+
+[Sharp translated windows for every homogeneous quadruple across powers of two](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md)
+
+**Exact scope:** All four distinct equal-degree offsets have witnesses for every window containing a power of two. At M=2^t u with u odd, t>=3 and 4M<2^(2t), starts M-1,M also work, and M-3,M-2 work if u has no adjacent ones in binary. Includes generic positive rays at each fixed start for large translations. On independent N-element grids all selected windows hold with probability tending to one through o(N^(2/9)), or o(N^(1/4)) for the powers of two, including all shorter sublists at all starts through those bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-OPPOSITE-HEIGHT-REDUCTION
+
+[An exponent-independent test from opposite binary heights](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md)
+
+**Exact scope:** For s distinct binary homogeneous offsets with additional rows of common remaining degree, and s distinct positive orders, mark r dividing none of the others. If (2) forces the polynomial of degree at most s-2 to vanish, the stripped moments admit a regular height specialization. The system depends only on the orders and size.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-THREE-GAMMA-VALUATIONS
+
+[A dyadic valuation test on three quadratic Gamma equations](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md)
+
+**Exact scope:** For four consecutive orders, odd mark r>=3 dividing none of the others and assumption (5), a common nonzero solution of (2) has B=1 after scaling, v(C)>1, and either a unit A with v(A-1)>=v(1+1/r) or v(A)>=1/2. Both lower minima must tie, with even minimum multiplicity for a unit A.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-HIGH-EVEN-GAMMA
+
+[Dominance at the high even order for a large dyadic divisor](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md)
+
+**Exact scope:** When M is divisible by 2^t exactly, t>=3 and 4M<2^(2t), both marks M+1 and M-1 satisfy (5).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-UPPER-DYADIC-GAMMA
+
+[Quadratic Gamma exclusion on the upper side of a dyadic boundary](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md)
+
+**Exact scope:** For t>=3, M=2^t u with u odd and 4M<2^(2t), no nonzero quadratic or lower polynomial solves (2) at starts M-1,M with mark M+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-LOWER-DYADIC-GAMMA
+
+[Quadratic Gamma exclusion by adjacent pairing on the lower side](factorial/image-rigidity/SFC_OPPOSITE_HEIGHTS_AND_DYADIC_WINDOWS.md)
+
+**Exact scope:** For the same size bound and u with no adjacent ones, (2) has no nonzero solution of degree at most two at starts M-3,M-2 with mark M-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)
