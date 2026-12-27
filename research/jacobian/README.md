@@ -558,6 +558,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Mixed cyclic time differentials admit an exact character by character test | Internal result | proved | [Source](monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) |
 | A mixed quadratic period vanishes exactly when the combined germ descends | Internal result | proved | [Source](monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) |
 | Time nonexactness for shifted powers in reciprocal plane charts | Internal result | proved | [Source](monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) |
+| A weighted residue on one level restricts every root of its initial polynomial | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
+| All leading level polynomials at the critical order are monomials | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
+| Boundedness of one component on a shifted hyperbola forces inversion | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
+| A simple pole in a source coordinate forces ramification over the target | Internal result | proved | [Source](monodromy-theory/PLANE_CRITICAL_RESIDUE.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

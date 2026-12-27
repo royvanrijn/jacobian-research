@@ -41930,6 +41930,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-CRITICAL-RESIDUE
+
+[A weighted residue on one level restricts every root of its initial polynomial](jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md)
+
+**Exact scope:** For J(P,Q)=G in the complex polynomial plane with A_y=G and x=z^(−n), y=B(z)+z^ℓv, assume ℓ+ord G≥n in this chart. The squarefree part of the lowest coefficient polynomial of P−c divides [z^n]A for every c. For submersions with irreducible fibres, failure forces nonzero selected boundary period data of Gω.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-CRITICAL-MONOMIAL
+
+[All leading level polynomials at the critical order are monomials](jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md)
+
+**Exact scope:** For a complex plane Keller component P and x=z^(−n), y=B(z)+z^n v, n≥1, with all exponents of B below n, the lowest polynomial of P−c in v is a monomial for every c. Finite limit on one arc with nonzero limiting v forces the same limit on the whole disk.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-HYPERBOLA-INVERSION
+
+[Boundedness of one component on a shifted hyperbola forces inversion](jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md)
+
+**Exact scope:** A complex plane Keller pair is invertible if one component is bounded along y=Y(x)+b/x+o(1/x) at x=∞ for some polynomial Y and b≠0 in polynomial source coordinates. No degree or second component restriction. For a submersion with every fibre irreducible the same arc gives a period obstruction unless P=c+a(y−Y(x)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SIMPLE-POLAR-PRIME
+
+[A simple pole in a source coordinate forces ramification over the target](jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md)
+
+**Exact scope:** At a prime of the finite target normalization of a complex plane Keller map with x of pole order one and index m over the target, take z=1/x and subtract the polynomial part of y. A nonzero term must occur at some order from 2 through m. In particular m>1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

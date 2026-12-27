@@ -62223,6 +62223,74 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-CRITICAL-RESIDUE",
+          "title": "A weighted residue on one level restricts every root of its initial polynomial",
+          "scope": "For J(P,Q)=G in the complex polynomial plane with A_y=G and x=z^(−n), y=B(z)+z^ℓv, assume ℓ+ord G≥n in this chart. The squarefree part of the lowest coefficient polynomial of P−c divides [z^n]A for every c. For submersions with irreducible fibres, failure forces nonzero selected boundary period data of Gω.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-CRITICAL-MONOMIAL",
+          "title": "All leading level polynomials at the critical order are monomials",
+          "scope": "For a complex plane Keller component P and x=z^(−n), y=B(z)+z^n v, n≥1, with all exponents of B below n, the lowest polynomial of P−c in v is a monomial for every c. Finite limit on one arc with nonzero limiting v forces the same limit on the whole disk.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-HYPERBOLA-INVERSION",
+          "title": "Boundedness of one component on a shifted hyperbola forces inversion",
+          "scope": "A complex plane Keller pair is invertible if one component is bounded along y=Y(x)+b/x+o(1/x) at x=∞ for some polynomial Y and b≠0 in polynomial source coordinates. No degree or second component restriction. For a submersion with every fibre irreducible the same arc gives a period obstruction unless P=c+a(y−Y(x)).",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SIMPLE-POLAR-PRIME",
+          "title": "A simple pole in a source coordinate forces ramification over the target",
+          "scope": "At a prime of the finite target normalization of a complex plane Keller map with x of pole order one and index m over the target, take z=1/x and subtract the polynomial part of y. A nonzero term must occur at some order from 2 through m. In particular m>1.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -503077,6 +503145,82 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-CRITICAL-RESIDUE",
+        "title": "Evidence for a weighted residue on one level restricts every root of its initial polynomial",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For J(P,Q)=G in the complex polynomial plane with A_y=G and x=z^(−n), y=B(z)+z^ℓv, assume ℓ+ord G≥n in this chart. The squarefree part of the lowest coefficient polynomial of P−c divides [z^n]A for every c. For submersions with irreducible fibres, failure forces nonzero selected boundary period data of Gω.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+            "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+            "locator": "Theorem PlaneCriticalResidue."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-CRITICAL-MONOMIAL",
+        "title": "Evidence for all leading level polynomials at the critical order are monomials",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller component P and x=z^(−n), y=B(z)+z^n v, n≥1, with all exponents of B below n, the lowest polynomial of P−c in v is a monomial for every c. Finite limit on one arc with nonzero limiting v forces the same limit on the whole disk.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+            "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+            "locator": "Corollary PlaneCriticalMonomial."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-HYPERBOLA-INVERSION",
+        "title": "Evidence for boundedness of one component on a shifted hyperbola forces inversion",
+        "kind": "source",
+        "status": "proved",
+        "scope": "A complex plane Keller pair is invertible if one component is bounded along y=Y(x)+b/x+o(1/x) at x=∞ for some polynomial Y and b≠0 in polynomial source coordinates. No degree or second component restriction. For a submersion with every fibre irreducible the same arc gives a period obstruction unless P=c+a(y−Y(x)).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+            "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+            "locator": "Theorem PlaneHyperbolaInversion."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIMPLE-POLAR-PRIME",
+        "title": "Evidence for a simple pole in a source coordinate forces ramification over the target",
+        "kind": "source",
+        "status": "proved",
+        "scope": "At a prime of the finite target normalization of a complex plane Keller map with x of pole order one and index m over the target, take z=1/x and subtract the polynomial part of y. A nonzero term must occur at some order from 2 through m. In particular m>1.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+            "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+            "locator": "Corollary PlaneSimplePolarPrime."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -783331,6 +783475,69 @@
           "sha256": "cf276fe14400cb9fa5c9cc2d365673caef2f45102f39e593ff5885d440cc614b",
           "locator": "Corollary (One step at a range of highly divisible boundaries)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-CRITICAL-RESIDUE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-CRITICAL-RESIDUE",
+          "JAC-PLANE-FINITE-VERTICAL-TEST"
+        ],
+        "conclusion": "JAC-PLANE-CRITICAL-RESIDUE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+          "locator": "Theorem PlaneCriticalResidue."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-CRITICAL-MONOMIAL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-CRITICAL-MONOMIAL",
+          "JAC-PLANE-CRITICAL-RESIDUE"
+        ],
+        "conclusion": "JAC-PLANE-CRITICAL-MONOMIAL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+          "locator": "Corollary PlaneCriticalMonomial."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-HYPERBOLA-INVERSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-HYPERBOLA-INVERSION",
+          "JAC-PLANE-CRITICAL-MONOMIAL",
+          "EXT-GWOZDZIEWICZ-ONE-LINE",
+          "JAC-PLANE-TIME-PRIMITIVE"
+        ],
+        "conclusion": "JAC-PLANE-HYPERBOLA-INVERSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+          "locator": "Theorem PlaneHyperbolaInversion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIMPLE-POLAR-PRIME",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIMPLE-POLAR-PRIME",
+          "JAC-PLANE-CRITICAL-RESIDUE",
+          "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE"
+        ],
+        "conclusion": "JAC-PLANE-SIMPLE-POLAR-PRIME",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+          "locator": "Corollary PlaneSimplePolarPrime."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -799204,6 +799411,15 @@
               "nodes": [
                 "EXT-GWOZDZIEWICZ-ONE-LINE",
                 "HESSIAN-DIRECTIONAL-DEGREE-TWO-ELEMENT-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+              "locator": "Boundedness along one shifted hyperbola, Theorem 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-GWOZDZIEWICZ-ONE-LINE",
+                "JAC-PLANE-HYPERBOLA-INVERSION"
               ]
             }
           ],
@@ -909355,6 +909571,29 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Lemma 4.1 inspected for integration by parts on a real oval of a Hamiltonian quadratic in one variable. The mixed character exactness criterion is proved separately."
+        },
+        {
+          "id": "EXT-JC2-CHAU-POLES-1999",
+          "title": "Non-zero constant Jacobian polynomial maps of C²",
+          "citation": "Nguyen Van Chau, Annales Polonici Mathematici 71 (1999), no. 3.",
+          "identifiers": {},
+          "urls": [
+            "https://eudml.org/serve/262821/accessibleLayeredPdf/0"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+              "locator": "Opening comparison with Theorem A",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-CRITICAL-RESIDUE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem A inspected for equivalence with a unique pole of the companion on one level. The residue obstruction uses no pole count."
         }
       ],
       "internal_citations": [
@@ -1258469,6 +1258708,57 @@
             }
           ],
           "explanation": "Integer interpolation and a shift by one control short relations for distant runs. Joint prediction bounds the fraction of common unit choices permitting an obstruction at any boundary."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_CRITICAL_RESIDUE.md",
+          "sha256": "ea7f263daab5e1d3dc95fa73fb16c707b7d083963b8dd0196a6f5a837b75dc17",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-CRITICAL-RESIDUE",
+            "JAC-PLANE-CRITICAL-MONOMIAL",
+            "JAC-PLANE-HYPERBOLA-INVERSION",
+            "JAC-PLANE-SIMPLE-POLAR-PRIME"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-CRITICAL-RESIDUE",
+            "JAC-PLANE-FINITE-VERTICAL-TEST",
+            "EVIDENCE-JAC-PLANE-CRITICAL-MONOMIAL",
+            "JAC-PLANE-CRITICAL-RESIDUE",
+            "EVIDENCE-JAC-PLANE-HYPERBOLA-INVERSION",
+            "JAC-PLANE-CRITICAL-MONOMIAL",
+            "EXT-GWOZDZIEWICZ-ONE-LINE",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "EVIDENCE-JAC-PLANE-SIMPLE-POLAR-PRIME",
+            "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneCriticalResidue.",
+              "nodes": [
+                "JAC-PLANE-CRITICAL-RESIDUE"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneCriticalMonomial.",
+              "nodes": [
+                "JAC-PLANE-CRITICAL-MONOMIAL"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneHyperbolaInversion.",
+              "nodes": [
+                "JAC-PLANE-HYPERBOLA-INVERSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneSimplePolarPrime.",
+              "nodes": [
+                "JAC-PLANE-SIMPLE-POLAR-PRIME"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "A residue restriction on initial polynomials for weighted companions, translated to selected period failure, inversion on a shifted arc and a polar prime restriction."
         }
       ]
     },
