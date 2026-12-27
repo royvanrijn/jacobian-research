@@ -746,6 +746,17 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Uniform quadratic stability UQ1–UQ7](THREE_CELL_UNIFORM_QUADRATIC_STABILITY.md)
+give absolute \(c,\delta>0\) such that at \(.9335\le r<1\)
+a balanced planar partition at Gaussian disagreement distance
+\(d\le\delta\) from the tripod orbit loses at least
+\(c\sqrt{1-r^2}\,d^2\). The distance restriction drops out for
+all sufficiently high correlations. A single fitted circle
+joins an arbitrary core to the sharp exterior cost of restoring
+balance. No width or score hypothesis is required here.
+The constants are existential. Distant competitors in the
+middle interval remain open.
+
 [Angular tilt and radial bands AT1–AT6](THREE_CELL_ANGULAR_TILT.md)
 allow arbitrary angular assignments on the entire upper interval.
 For balanced planar partitions it suffices that the raw origin score
