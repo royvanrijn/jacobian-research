@@ -2,7 +2,7 @@
 
 <!-- Generated from research/MATH_STATUS.json; run make render-navigation. -->
 
-Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
 **Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
 
@@ -28,6 +28,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A linear number of primes for all adaptive queries | Internal result | proved | [Source](CODE_L_VALUES.md) |
 | Polynomially many primes for a whole cube of elementary groups | Internal result | proved | [Source](CODE_L_VALUES.md) |
 | Eight rank-zero twists for the triangle with common prime 417649 | Internal result | proved | [Source](CODE_L_VALUES.md) |
+| The fixed level-1724 cusp form and its uniform central-value formula | Internal result | proved | [Source](CODE_THETA.md) |
+| Every labelled binary code from squarefree coefficients modulo four | Internal result | proved | [Source](CODE_THETA.md) |
+| Odd Fourier coefficients on fixed products of three-cycle primes | Internal result | proved | [Source](CODE_THETA.md) |
+| Every binary linear code in one Fourier expansion | Internal result | proved | [Source](CODE_THETA.md) |
+| Arbitrary integer tables from coefficient differences | Internal result | proved | [Source](CODE_THETA.md) |
+| One negative discriminant family for the full Selmer cube | Internal result | proved | [Source](CODE_THETA.md) |
+| All Gram nullities at squarefree indices | Internal result | proved | [Source](CODE_THETA.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
 | One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
@@ -86,6 +93,7 @@ Scope limits:
 - The order-52 result does not establish that these are the smallest counterexamples.
 - The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 - The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.
+- For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 
 Tracked obligations (computed states):
 

@@ -163822,7 +163822,7 @@
       "id": "combinatorics",
       "title": "Combinatorics",
       "readme": "combinatorics/README.md",
-      "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.",
+      "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.",
       "status": "The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.",
       "results": [
         {
@@ -164409,6 +164409,252 @@
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
               "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-THETA-FORM",
+          "title": "The fixed level-1724 cusp form and its uniform central-value formula",
+          "scope": "For the integral ternary cusp form g attached to E=[1,-1,1,-9,-8], c(3)=1 and c(23)=-1. For odd negative fundamental -d inert at 431 and positive squarefree P coprime to 862d, c(dP^2)^2 equals the full Néron-period quotient for E^(-d) times the product of (a_p-(-d/p))^2 over p dividing P.",
+          "proof_type": "written",
+          "verification_note": "Uses the calibrated formula at fundamental discriminants and the signed Hecke recursion. The nonfundamental indices are reached by Hecke operators.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Proposition (One theta eigenform)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_code_theta.py",
+          "artifact_hash": "sha256:90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-CODE-THETA-PAIRS",
+          "title": "Every labelled binary code from squarefree coefficients modulo four",
+          "scope": "With fixed marker 17, m further distinct primes suffice. The bit c(pq)=2 modulo 4 realizes every finite bipartite graph on primes in opposite classes modulo four with (p/431)=-1. Marker and cross queries recover the labelled code of dimension b in m+b(m-b) readings.",
+          "proof_type": "written",
+          "verification_note": "Uses the internal ordinary comparison via the central-value graph. Sage 10.9 direct counts on all ten pairs for the four labelled coordinates 7,37,89,101 and marker 17.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Theorem (Squarefree pair readings modulo four)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-THETA-UNITS",
+          "title": "Odd Fourier coefficients on fixed products of three-cycle primes",
+          "scope": "For any distinct three-cycle primes r_j congruent to 1 modulo 4 outside 2,23,431, every coefficient at 23 times a subproduct is odd.",
+          "proof_type": "written",
+          "verification_note": "Zhai applied to the optimal curve in the isogeny class of the twist by -23. The odd isogeny and Manin constant checks use no general BSD assumption.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Lemma (Odd coefficients on the entire cube)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_code_theta.py",
+          "artifact_hash": "sha256:90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-CODE-THETA-SYNDROME",
+          "title": "Every binary linear code in one Fourier expansion",
+          "scope": "For any fixed coordinate primes as above and any h by m binary matrix H and affine offset e, a single product P of h fresh primes gives v2(c(23 P^2 product r_j^{x_j}))=h+wt(Hx+e) simultaneously for every binary x. With h=m and zero offset the minimum can be any labelled code. Singleton and pair valuations recover it with the specified check basis.",
+          "proof_type": "written",
+          "verification_note": "Internal Sage 10.9 and g++ 13.3.0 replay of 32 direct lattice counts for the repetition example. Binary decoder checked on all 3,290 reduced check spaces through length six. No bound on prime sizes or evaluation time.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Theorem (Binary syndromes in one Fourier expansion)."
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-THETA-TABLES",
+          "title": "Arbitrary integer tables from coefficient differences",
+          "scope": "For m>=1 and any integer table F on the binary cube, on the same squarefree parts the valuations after a common square multiplier differ from the empty reading by 2^(m-1)(F(x)-F(0)).",
+          "proof_type": "written",
+          "verification_note": "Binary character orthogonality and repeated affine checks. The number of primes need not be polynomial.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Corollary (Integer tables up to shift and scale)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-THETA-NEGATIVE",
+          "title": "One negative discriminant family for the full Selmer cube",
+          "scope": "For every binary generator of rank b in length m, disjoint squarefree blocks give negative odd fundamental discriminants inert at 431 simultaneously. The twists have rank zero and elementary two-primary Sha of dimension twice the selected Gram nullity. The Tamagawa exponent is divisible by 2(m+1) and the central quotient is a square of the same theta coefficient.",
+          "proof_type": "written",
+          "verification_note": "Uses the enlarged graph and a fixed -23 twist before the common pairing adjustment. The construction permits exponential size. No leading-term formula is used for these groups.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Proposition (A negative family for the whole cube)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CODE_THETA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-CODE-THETA-SQUAREFREE",
+          "title": "All Gram nullities at squarefree indices",
+          "scope": "On the negative family the least residue modulo m+1 of each squarefree coefficient valuation equals the selected Gram nullity. At most 1+m+b(m-b) readings recover the code.",
+          "proof_type": "written",
+          "verification_note": "The 431 ordinary comparison gives the valuation from full two-power Selmer length. The two BSD hypotheses give separate conditional routes. The syndrome theorem uses none of these inputs.",
+          "sources": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+              "locator": "Theorem (Squarefree readings of all Gram nullities)."
             }
           ]
         },
@@ -165696,7 +165942,8 @@
       "scope_notes": [
         "The order-52 result does not establish that these are the smallest counterexamples.",
         "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
-        "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted."
+        "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.",
+        "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD."
       ]
     },
     {
@@ -488443,6 +488690,60 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "EXT-COMB-PACETTI-TORNARIA-THETA",
+        "title": "Quaternionic theta map and the good-prime recursion",
+        "scope": "Pacetti–Tornaría, Propositions 1.7, 1.10 and 1.11. At a maximal order of discriminant 431 the half theta of a degree-zero ideal divisor is cuspidal of weight 3/2, level 1724 and trivial character. At odd primes p away from 431, t_p transfers to T(p^2), with middle term (-n/p)c(n).",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/CODE_THETA.md",
+            "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+            "locator": "The form and the uniform identity, identification with the ideal-class theta map and Propositions 1.7, 1.10, 1.11"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-ZHAI-INERT-TWISTS",
+        "title": "Unit central quotients for inert twists",
+        "scope": "Zhai, Theorem 1.1. For an optimal elliptic curve over Q of negative discriminant with odd Manin constant, no rational two-torsion and a unit central quotient at two, a nonempty squarefree product of odd good primes inert in its cubic field, signed to be one modulo four, preserves that unit.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/CODE_THETA.md",
+            "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+            "locator": "The squarefree parts are units, Zhai Theorem 1.1 and the optimal-curve comparison"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-MANIN-OPTIMAL-ODD",
+        "title": "Odd Manin constant at odd conductor for the optimal quotient",
+        "scope": "Česnavičius, Theorem 1.2 with H of type Gamma_0 and p=2. A new elliptic optimal quotient at a level not divisible by four has 2-adic unit Manin constant.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cesnavicius-manin-semistable.pdf",
+            "sha256": "61cde659ac3089225539b58bfdf0082cb63ce39d1ca8bd7f8952b424e7132b6c",
+            "locator": "Theorem 1.2 on p. 2, local conclusion at 2"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "GAP-COMB-CODE-LINEAR-CUBE",
         "title": "Linear cost for simultaneous perfection on the entire cube",
         "scope": "Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?",
@@ -774940,6 +775241,156 @@
         }
       },
       {
+        "id": "RULE-COMB-CODE-THETA-FORM",
+        "premises": [
+          "ARITH-HECKE-431-ABSOLUTE-THETA",
+          "SRC-HECKE-PRIME-THETA",
+          "EXT-HECKE-PRIME-WALDSPURGER",
+          "EXT-COMB-PACETTI-TORNARIA-THETA"
+        ],
+        "conclusion": "COMB-CODE-THETA-FORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Proposition (One theta eigenform)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-PAIRS",
+        "premises": [
+          "COMB-CODE-THETA-FORM",
+          "ARITH-HECKE-RADO-VALUES",
+          "ARITH-HECKE-RADO-SELMER",
+          "COMB-CODE-PAIRS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "COMB-CODE-THETA-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Theorem (Squarefree pair readings modulo four)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-UNITS",
+        "premises": [
+          "COMB-CODE-THETA-FORM",
+          "EXT-COMB-ZHAI-INERT-TWISTS",
+          "EXT-COMB-MANIN-OPTIMAL-ODD",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-CODE-THETA-UNITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Lemma (Odd coefficients on the entire cube)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-SYNDROME",
+        "premises": [
+          "COMB-CODE-THETA-UNITS",
+          "COMB-CODE-THETA-FORM",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-CODE-THETA-SYNDROME",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Theorem (Binary syndromes in one Fourier expansion)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-TABLES",
+        "premises": [
+          "COMB-CODE-THETA-SYNDROME"
+        ],
+        "conclusion": "COMB-CODE-THETA-TABLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Corollary (Integer tables up to shift and scale)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-NEGATIVE",
+        "premises": [
+          "COMB-CODE-THETA-FORM",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "COMB-CDC-PRIMARY",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "COMB-CODE-THETA-NEGATIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Proposition (A negative family for the whole cube)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-SQUAREFREE",
+        "premises": [
+          "COMB-CODE-THETA-NEGATIVE",
+          "COMB-CDC-INVERSE",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "COMB-CODE-THETA-SQUAREFREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Theorem (Squarefree readings of all Gram nullities)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-SQUAREFREE-STRONG-BSD",
+        "premises": [
+          "COMB-CODE-THETA-NEGATIVE",
+          "COMB-CDC-INVERSE",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+        ],
+        "conclusion": "COMB-CODE-THETA-SQUAREFREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Theorem (Squarefree readings of all Gram nullities)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-THETA-SQUAREFREE-LOW-CORANK",
+        "premises": [
+          "COMB-CODE-THETA-NEGATIVE",
+          "COMB-CDC-INVERSE",
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ],
+        "conclusion": "COMB-CODE-THETA-SQUAREFREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "locator": "Theorem (Squarefree readings of all Gram nullities)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-431",
         "premises": [
           "COMB-CDC-SELMER",
@@ -828177,6 +828628,16 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-RADO-SELMER"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "locator": "Theorem 3.1 for the residual and 8-division composita",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "COMB-CODE-THETA-UNITS",
+                "COMB-CODE-THETA-SYNDROME"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -879938,6 +880399,15 @@
                 "ARITH-HECKE-RADO-VALUES",
                 "ARITH-HECKE-RADO-EXAMPLES"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "locator": "Tate algorithm, simple-root cubic for the graph and three-cycle primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-TATE-CUBIC",
+                "COMB-CODE-THETA-NEGATIVE"
+              ]
             }
           ]
         },
@@ -880901,6 +881371,15 @@
                 "EXT-HECKE-VISIBILITY-ADJOINT",
                 "ARITH-HECKE-VISIBILITY-LATTICE"
               ]
+            },
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "locator": "Theorem 1.2, p. 2 at p=2 for an optimal elliptic quotient of odd conductor",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-MANIN-OPTIMAL-ODD",
+                "COMB-CODE-THETA-UNITS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -881514,6 +881993,15 @@
               "nodes": [
                 "EXT-HECKE-LOG-POSITIVITY",
                 "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
+            },
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "locator": "Theorem 1.2 at trivial ring class character and conductor one",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PRIME-WALDSPURGER",
+                "COMB-CODE-THETA-FORM"
               ]
             }
           ]
@@ -913068,6 +913556,33 @@
           ]
         },
         {
+          "id": "REF-COMB-PACETTI-TORNARIA-SHIMURA",
+          "title": "Shimura correspondence for level p² and the central values of L-series",
+          "citation": "Ariel Pacetti and Gonzalo Tornaría, arXiv:math/0606578, §§1.4–1.5.",
+          "identifiers": {
+            "arxiv": "math/0606578"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0606578#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the special-point recursion, ternary lattice, factor one half, cuspidality and Hecke compatibility in Propositions 1.7, 1.10 and 1.11. The general order construction in §1 applies at the maximal order.",
+          "uses": [
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "locator": "Propositions 1.7, 1.10 and 1.11, pp. 6–8",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-PACETTI-TORNARIA-THETA",
+                "COMB-CODE-THETA-FORM"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-COMB-CHINBURG-ZHANG-HILBERT-CODES",
           "title": "Every Binary Self-Dual Code Arises From Hilbert Symbols",
           "citation": "Ted Chinburg and Ying Zhang, arXiv:1204.3115, Theorem 1.3, p. 2.",
@@ -918883,6 +919398,15 @@
               "role": "context",
               "nodes": [
                 "GAP-ARITH-HECKE-RADO-PAIR-VALUATION"
+              ]
+            },
+            {
+              "path": "combinatorics/CODE_THETA.md",
+              "locator": "Theorem 1.1, p. 2, applied after passing to an optimal curve of conductor 431 times 23 squared",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ZHAI-INERT-TWISTS",
+                "COMB-CODE-THETA-UNITS"
               ]
             }
           ]
@@ -1256421,6 +1256945,134 @@
           ],
           "gaps": [],
           "explanation": "Exact binary checks of the decoder, units model, projection and induced half-kernels for all 3,290 codes of lengths zero through six and the 508 plane diagonal patterns. PARI ellrank at the eight triangle twists and one negative control.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/CODE_THETA.md",
+          "sha256": "3a5c499fae7d30854d8782160fb8abd9da748422b0e3aa67d3d78165d631f6b1",
+          "role": "proof",
+          "claims": [
+            "COMB-CODE-THETA-FORM",
+            "COMB-CODE-THETA-UNITS",
+            "COMB-CODE-THETA-SYNDROME",
+            "COMB-CODE-THETA-TABLES",
+            "COMB-CODE-THETA-NEGATIVE",
+            "COMB-CODE-THETA-SQUAREFREE",
+            "COMB-CODE-THETA-PAIRS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-431-ABSOLUTE-THETA",
+            "SRC-HECKE-PRIME-THETA",
+            "EXT-HECKE-PRIME-WALDSPURGER",
+            "EXT-COMB-PACETTI-TORNARIA-THETA",
+            "COMB-CODE-THETA-FORM",
+            "ARITH-HECKE-RADO-VALUES",
+            "ARITH-HECKE-RADO-SELMER",
+            "COMB-CODE-PAIRS",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "EXT-COMB-ZHAI-INERT-TWISTS",
+            "EXT-COMB-MANIN-OPTIMAL-ODD",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "COMB-CODE-THETA-UNITS",
+            "COMB-CODE-THETA-SYNDROME",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "COMB-CDC-PRIMARY",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "COMB-CODE-THETA-NEGATIVE",
+            "COMB-CDC-INVERSE",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+          ],
+          "gaps": [],
+          "explanation": "The 431 theta lift, unit discriminants, prescribed binary syndromes and arbitrary integer tables. Separate negative Selmer family and conditional squarefree decoder.",
+          "statements": [
+            {
+              "locator": "Proposition (One theta eigenform).",
+              "kind": "proposition",
+              "line": 37,
+              "title": "Proposition (One theta eigenform).",
+              "nodes": [
+                "COMB-CODE-THETA-FORM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Squarefree pair readings modulo four).",
+              "kind": "theorem",
+              "line": 92,
+              "title": "Theorem (Squarefree pair readings modulo four).",
+              "nodes": [
+                "COMB-CODE-THETA-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Odd coefficients on the entire cube).",
+              "kind": "lemma",
+              "line": 171,
+              "title": "Lemma (Odd coefficients on the entire cube).",
+              "nodes": [
+                "COMB-CODE-THETA-UNITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Binary syndromes in one Fourier expansion).",
+              "kind": "theorem",
+              "line": 207,
+              "title": "Theorem (Binary syndromes in one Fourier expansion).",
+              "nodes": [
+                "COMB-CODE-THETA-SYNDROME"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Integer tables up to shift and scale).",
+              "kind": "corollary",
+              "line": 267,
+              "title": "Corollary (Integer tables up to shift and scale).",
+              "nodes": [
+                "COMB-CODE-THETA-TABLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A negative family for the whole cube).",
+              "kind": "proposition",
+              "line": 294,
+              "title": "Proposition (A negative family for the whole cube).",
+              "nodes": [
+                "COMB-CODE-THETA-NEGATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Squarefree readings of all Gram nullities).",
+              "kind": "theorem",
+              "line": 348,
+              "title": "Theorem (Squarefree readings of all Gram nullities).",
+              "nodes": [
+                "COMB-CODE-THETA-SQUAREFREE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_code_theta.py",
+          "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-CODE-THETA-FORM",
+            "COMB-CODE-THETA-PAIRS",
+            "COMB-CODE-THETA-UNITS",
+            "COMB-CODE-THETA-SYNDROME"
+          ],
+          "gaps": [],
+          "explanation": "Exact counts on ten pair products and eight squarefree parts with four multipliers and exhaustive small binary decoder controls.",
           "statements": []
         },
         {

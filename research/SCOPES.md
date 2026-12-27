@@ -115552,7 +115552,7 @@ Tracked obligations from the catalogue:
 
 ## Combinatorics
 
-**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input.
+**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
 **Computed obligation progress:** 3 open.
 
@@ -115561,6 +115561,8 @@ The order-52 result does not establish that these are the smallest counterexampl
 The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 
 The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.
+
+For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 
 ### COMB-PETERSEN-52
 
@@ -115847,6 +115849,104 @@ The m+2 prime bound covers every pair in the marked graph. Subset queries on the
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal PARI/GP 2.15.4 ellrank computation, stack 768M and seed 1. Negative control at 29761 on mask 3. No independent replay or direct central value evaluation.
+
+### COMB-CODE-THETA-FORM
+
+[The fixed level-1724 cusp form and its uniform central-value formula](combinatorics/CODE_THETA.md)
+
+**Exact scope:** For the integral ternary cusp form g attached to E=[1,-1,1,-9,-8], c(3)=1 and c(23)=-1. For odd negative fundamental -d inert at 431 and positive squarefree P coprime to 862d, c(dP^2)^2 equals the full Néron-period quotient for E^(-d) times the product of (a_p-(-d/p))^2 over p dividing P.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the calibrated formula at fundamental discriminants and the signed Hecke recursion. The nonfundamental indices are reached by Hecke operators.
+
+### COMB-CODE-THETA-PAIRS
+
+[Every labelled binary code from squarefree coefficients modulo four](combinatorics/CODE_THETA.md)
+
+**Exact scope:** With fixed marker 17, m further distinct primes suffice. The bit c(pq)=2 modulo 4 realizes every finite bipartite graph on primes in opposite classes modulo four with (p/431)=-1. Marker and cross queries recover the labelled code of dimension b in m+b(m-b) readings.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the internal ordinary comparison via the central-value graph. Sage 10.9 direct counts on all ten pairs for the four labelled coordinates 7,37,89,101 and marker 17.
+
+### COMB-CODE-THETA-UNITS
+
+[Odd Fourier coefficients on fixed products of three-cycle primes](combinatorics/CODE_THETA.md)
+
+**Exact scope:** For any distinct three-cycle primes r_j congruent to 1 modulo 4 outside 2,23,431, every coefficient at 23 times a subproduct is odd.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Zhai applied to the optimal curve in the isogeny class of the twist by -23. The odd isogeny and Manin constant checks use no general BSD assumption.
+
+### COMB-CODE-THETA-SYNDROME
+
+[Every binary linear code in one Fourier expansion](combinatorics/CODE_THETA.md)
+
+**Exact scope:** For any fixed coordinate primes as above and any h by m binary matrix H and affine offset e, a single product P of h fresh primes gives v2(c(23 P^2 product r_j^{x_j}))=h+wt(Hx+e) simultaneously for every binary x. With h=m and zero offset the minimum can be any labelled code. Singleton and pair valuations recover it with the specified check basis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Sage 10.9 and g++ 13.3.0 replay of 32 direct lattice counts for the repetition example. Binary decoder checked on all 3,290 reduced check spaces through length six. No bound on prime sizes or evaluation time.
+
+### COMB-CODE-THETA-TABLES
+
+[Arbitrary integer tables from coefficient differences](combinatorics/CODE_THETA.md)
+
+**Exact scope:** For m>=1 and any integer table F on the binary cube, on the same squarefree parts the valuations after a common square multiplier differ from the empty reading by 2^(m-1)(F(x)-F(0)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Binary character orthogonality and repeated affine checks. The number of primes need not be polynomial.
+
+### COMB-CODE-THETA-NEGATIVE
+
+[One negative discriminant family for the full Selmer cube](combinatorics/CODE_THETA.md)
+
+**Exact scope:** For every binary generator of rank b in length m, disjoint squarefree blocks give negative odd fundamental discriminants inert at 431 simultaneously. The twists have rank zero and elementary two-primary Sha of dimension twice the selected Gram nullity. The Tamagawa exponent is divisible by 2(m+1) and the central quotient is a square of the same theta coefficient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the enlarged graph and a fixed -23 twist before the common pairing adjustment. The construction permits exponential size. No leading-term formula is used for these groups.
+
+### COMB-CODE-THETA-SQUAREFREE
+
+[All Gram nullities at squarefree indices](combinatorics/CODE_THETA.md)
+
+**Exact scope:** On the negative family the least residue modulo m+1 of each squarefree coefficient valuation equals the selected Gram nullity. At most 1+m+b(m-b) readings recover the code.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The 431 ordinary comparison gives the valuation from full two-power Selmer length. The two BSD hypotheses give separate conditional routes. The syndrome theorem uses none of these inputs.
 
 ### COMB-CDC-431
 
