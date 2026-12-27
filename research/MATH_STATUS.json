@@ -165481,6 +165481,103 @@
           ]
         },
         {
+          "id": "ARITH-PPAV-ISOGENY-TARGETS",
+          "title": "Short geometric isogenies and a polynomial count of principally polarized targets",
+          "state": "proved",
+          "scope": "For any two isogenous principally polarized complex abelian g-folds whose underlying varieties have models of degrees ≤ e, there is an isogeny of squared Rosati norm ≤ W and degree ≤ W^g. Formula (7) counts polarized targets across all fields in the unpolarized isogeny class. The map need not preserve polarizations or descend to either field.",
+          "canonical_source": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the geometric regular discriminant theorem. No local replay of project 01 or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+              "locator": "Proposition (Small map and polarized targets)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "minimum squared Rosati norm of an isogeny",
+              "domain": "Principally polarized complex abelian g-folds in one unpolarized isogeny class, underlying varieties admitting number field models of degree ≤ e (ordered pairs)",
+              "parameters": {
+                "e": "positive integer",
+                "g": "positive integer",
+                "n": "2g",
+                "M": "n²",
+                "a": "ack(6,2g+9)",
+                "W": "(nM)² M^M (2n)^(2M) (ae)^a"
+              },
+              "sense": "upper",
+              "expression": "W",
+              "units": "trace on real homology"
+            },
+            {
+              "quantity": "number of principally polarized targets",
+              "domain": "Principally polarized complex abelian g-folds in one unpolarized isogeny class, underlying varieties admitting number field models of degree ≤ e",
+              "parameters": {
+                "e": "positive integer",
+                "g": "positive integer",
+                "n": "2g",
+                "M": "n²",
+                "a": "ack(6,2g+9)",
+                "W": "(nM)² M^M (2n)^(2M) (ae)^a"
+              },
+              "sense": "upper",
+              "expression": "W^(g(M+1)) (1+2W)^M",
+              "units": "geometric isomorphism classes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES",
+          "title": "Polynomial uniformity of arithmetic K3 isogeny and similarity classes",
+          "state": "proved",
+          "scope": "For every complex projective K3 surface X, at most P(1)D^A geometric K3 classes with a model of degree ≤ D have rational transcendental Hodge structure isomorphic to that of X without a pairing condition. This includes all rational similarities and Valloni 1.4 at multiplier one. The computable constants in (10) are independent of X.",
+          "canonical_source": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the geometric regular discriminant theorem. No local replay of project 01 or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+              "locator": "Theorem (Uniform similarity count)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "number of arithmetic K3 surfaces with a fixed rational transcendental Hodge structure",
+              "domain": "Any complex projective K3 reference, counted surfaces admitting number field models of degree ≤ D",
+              "parameters": {
+                "D": "positive integer",
+                "g": "2^27",
+                "M": "(2g)²",
+                "a_j": "ack(6,j+9)",
+                "A": "(g(M+1)+M)a_{2g}+1261a_g",
+                "P": "(2), (5)–(10) with e=2·3^784 D"
+              },
+              "sense": "upper",
+              "expression": "P(D) ≤ P(1) D^A",
+              "units": "geometric isomorphism classes"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
           "title": "The full relaxed localization law and the two Selmer dimensions at 431",
           "state": "proved",
@@ -166835,6 +166932,12 @@
           "kind": "verification",
           "question": "Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.",
           "source": "arithmetic/HYPERKAHLER_SHAFAREVICH.md"
+        },
+        {
+          "node": "VERIFY-ARITH-K3-ISOGENY-CLASSES",
+          "kind": "verification",
+          "question": "Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.",
+          "source": "arithmetic/K3_ISOGENY_CLASSES.md"
         }
       ],
       "scope_notes": [
@@ -167058,7 +167161,8 @@
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
         "Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.",
-        "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence."
+        "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
+        "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -167419,7 +167523,8 @@
         "VERIFY-ARITH-K3-UNIFORM-DEGREE",
         "VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION",
         "GAP-ARITH-HK-ALL-TYPES",
-        "VERIFY-ARITH-HK-SHAFAREVICH"
+        "VERIFY-ARITH-HK-SHAFAREVICH",
+        "VERIFY-ARITH-K3-ISOGENY-CLASSES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -515934,6 +516039,117 @@
         "next_action": "Check the integral period representative and determinant powers in (1)–(4), then verify the two applications against the exact preprint versions."
       },
       {
+        "id": "EXT-K3-GLOBAL-TORELLI",
+        "title": "Global Torelli for complex K3 surfaces",
+        "scope": "Huybrechts, Lectures on K3 surfaces, Chapter 7, Theorem 5.3. An integral Hodge isometry of second cohomology carrying a Kähler class to a Kähler class is induced by a unique isomorphism.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+            "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+            "locator": "Recovering the K3 surfaces, final paragraph of the polarized geometric fibre proof"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-PRINCIPAL-CLIFFORD",
+        "title": "Principal Riemann form on the full rank-28 Clifford construction",
+        "scope": "For the fixed-level complex abelian variety with homology C(U² ⊕ E₈³), dividing its regular trace alternating form by 2^14 gives an integral unimodular Riemann form. No field of definition of the principal form is needed.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+            "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+            "locator": "Lemma (Principal normalization)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-SIMILAR-PERIODS",
+        "title": "From transcendental similarities to full Clifford isogenies",
+        "scope": "A rational Hodge similarity of rank t transcendental lattices yields a complex isogeny between the rank-28 ambient lifts. Each rational realization contains exactly 2^(29−t) copies in the displayed decomposition into even Clifford realizations. No integral similarity is required.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+            "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+            "locator": "Lemma (Similar periods)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-CLIFFORD-CHANGE-OF-FORM",
+        "title": "The full Clifford isogeny class is independent of the transcendental pairing",
+        "scope": "A rational Hodge isomorphism of transcendental parts suffices for a complex isogeny of the two full lifts. Conjugate real square roots preserve the oriented plane and yield a rational linear intertwiner, with no assertion of a rational Clifford algebra isomorphism.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+            "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+            "locator": "Lemma (Independence up to isogeny)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-POLARIZED-FIBRE",
+        "title": "K3 pairs above a single principally polarized full Clifford target",
+        "scope": "The principal target in (4) allows at most F₀ integral transcendental Hodge lattices. Each allows at most F₁ geometric K3 pairs with ample square ≤ Q_* and Picard discriminant ≤ B as in (8)–(9), including Picard ranks 1 and 20.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+            "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+            "locator": "Lemma (Polarized geometric fibre)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-K3-ISOGENY-CLASSES",
+        "title": "Review the polynomial K3 isogeny and similarity count",
+        "scope": "Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+            "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+            "locator": "Scope of verification"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the integral homology convention of the period lift and reduced trace, then verify the index, packing and field-degree factors in (5)–(10). Check each real coefficient conjugate against the same period."
+      },
+      {
         "id": "SRC-HECKE-KUMMER-431-SWITCH",
         "title": "Specializations of the 431 cubic at the switching and fixed primes",
         "scope": "Ten rows at each of 61 and 8689, smooth cubic counts, index and derivative tests, two fixed-prime group orders and all twelve zero labels per nonsquare unit twist.",
@@ -802321,6 +802537,99 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-PRINCIPAL-CLIFFORD",
+        "premises": [
+          "ARITH-K3-FIXED-LEVEL-LIFT"
+        ],
+        "conclusion": "ARITH-K3-PRINCIPAL-CLIFFORD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "locator": "Lemma (Principal normalization)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SIMILAR-PERIODS",
+        "premises": [
+          "ARITH-K3-FIXED-LEVEL-LIFT",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-K3-SIMILAR-PERIODS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "locator": "Lemma (Similar periods)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-CLIFFORD-CHANGE-OF-FORM",
+        "premises": [
+          "ARITH-K3-SIMILAR-PERIODS",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-K3-CLIFFORD-CHANGE-OF-FORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "locator": "Lemma (Independence up to isogeny)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-PPAV-ISOGENY-TARGETS",
+        "premises": [
+          "EXT-K3-REGULAR-GEOMETRIC-END",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-PPAV-ISOGENY-TARGETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "locator": "A short isogeny in the geometric Hom lattice, (5)–(7)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-POLARIZED-FIBRE",
+        "premises": [
+          "ARITH-K3-PRINCIPAL-CLIFFORD",
+          "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+          "EXT-K3-GLOBAL-TORELLI"
+        ],
+        "conclusion": "ARITH-K3-POLARIZED-FIBRE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "locator": "Lemma (Polarized geometric fibre)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES",
+        "premises": [
+          "ARITH-K3-UNIFORM-DEGREE",
+          "ARITH-K3-CLIFFORD-CHANGE-OF-FORM",
+          "ARITH-K3-PRINCIPAL-CLIFFORD",
+          "ARITH-PPAV-ISOGENY-TARGETS",
+          "ARITH-K3-POLARIZED-FIBRE"
+        ],
+        "conclusion": "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "locator": "Putting the bounds together, (10)"
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-431-RELAXED-LAW",
         "premises": [
           "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
@@ -863923,6 +864232,16 @@
                 "EXT-K3-ABELIAN-REALIZATION",
                 "ARITH-HK-AMBIENT-COUNT",
                 "ARITH-HK-GEOMETRIC-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "I, Theorem 2.9 and Remark 8.12, torus realization and kernels determining quotients",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABELIAN-REALIZATION",
+                "ARITH-K3-SIMILAR-PERIODS",
+                "ARITH-PPAV-ISOGENY-TARGETS"
               ]
             }
           ],
@@ -932187,6 +932506,16 @@
                 "EXT-K3-REGULAR-GEOMETRIC-END",
                 "ARITH-HK-TRACE-PROJECTION"
               ]
+            },
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Arithmetic inputs (3) and geometric product (5) over a compositum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-REGULAR-GEOMETRIC-END",
+                "ARITH-PPAV-ISOGENY-TARGETS",
+                "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -932604,9 +932933,10 @@
         {
           "id": "REF-ARITH-K3-HUYBRECHTS",
           "title": "Lectures on K3 surfaces",
-          "citation": "D. Huybrechts, Chapter 8, §2, Proposition 2.6 and Corollaries 2.9 and 2.11.",
+          "citation": "D. Huybrechts, Chapter 8, §2, Proposition 2.6 and Corollaries 2.9 and 2.11. Also Chapter 7, Theorem 5.3.",
           "urls": [
-            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=150"
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=150",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=135"
           ],
           "resource_type": "book",
           "uses": [
@@ -932618,10 +932948,124 @@
                 "ARITH-K3-INVARIANT-NEF",
                 "ARITH-K3-AMPLE-UPGRADE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Recovering the K3 surfaces, Chapter 7, Theorem 5.3, ample case",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GLOBAL-TORELLI",
+                "ARITH-K3-POLARIZED-FIBRE"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287."
+          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287. Read the integral Hodge and Kähler class hypotheses and proof in Chapter 7, §§5.2–5.5."
+        },
+        {
+          "id": "REF-K3-VALLONI-NEIGHBORS",
+          "title": "Neighbors and arithmetic of isogenous K3 surfaces",
+          "citation": "D. Valloni, arXiv:2206.02560v1, Introduction, Conjecture 1.4 and Theorem 1.6.",
+          "urls": [
+            "https://arxiv.org/pdf/2206.02560#page=3"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Uniform similarity count, multiplier one",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the rational isometry convention, the quantifiers in Conjecture 1.4, the fixed-reference and endomorphism hypotheses of Theorem 1.6 and the remarks on an abelian proof. Inspected PDF SHA-256 8b41aaa2536497404503bd526d6cdbb8e1741b232e2f98409d0345ea2d56a22e."
+        },
+        {
+          "id": "REF-K3-VARESCO-SIMILARITIES",
+          "title": "Hodge similarities, algebraic classes, and Kuga–Satake varieties",
+          "citation": "M. Varesco, arXiv:2304.02519v3, Definitions 1.1–1.2, Proposition 3.1 and Lemmas 3.2–3.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2304.02519#page=11"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Similar periods, even Clifford map proved in the text",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-SIMILAR-PERIODS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the multiplier, even word formula and complex structure calculation. The rational argument is given directly and extended to the full ambient realization. Inspected PDF SHA-256 b5066234bbaad62b7b589f2ebab55d9e1bca4c77ee5ae612aa1e56b43adf4824."
+        },
+        {
+          "id": "REF-K3-VAN-GEEMEN-TWISTS",
+          "title": "Real multiplication on K3 surfaces and Kuga Satake varieties",
+          "citation": "B. van Geemen, arXiv:math/0609839v1, §§4.1–4.3, 4.7 and 5.1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0609839#page=13"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Changing the transcendental pairing",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-CLIFFORD-CHANGE-OF-FORM"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared total positivity and the square case for real twists with descent on the even Clifford realization. Inspected PDF SHA-256 59ca2359bf970179bc709f0589ae60e77d9dcfa9f795679ab78bed8cec3889c6."
+        },
+        {
+          "id": "REF-K3-GAUDRON-REMOND-POLARISATIONS",
+          "title": "Polarisations et isogénies",
+          "citation": "É. Gaudron and G. Rémond, Duke Math. J. 163 (2014), 2057–2108, Propositions 2.9, 2.11 and 4.1.",
+          "urls": [
+            "https://lmbp.uca.fr/~gaudron/art13.pdf#page=11"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Small map and polarized targets, mixed determinant and singular values",
+              "role": "context",
+              "nodes": [
+                "ARITH-PPAV-ISOGENY-TARGETS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the product of directional covolumes, product splitting on p. 2068, norm to degree inequality, and the simplicity assumption in §4. The principal case is proved directly. Inspected PDF SHA-256 6d62ddb8a0aa8f8b8f803d70060c6a26c7a6f2a00936b85867c830946cf3db12."
+        },
+        {
+          "id": "REF-K3-REMOND-UNIFORMES",
+          "title": "Conjectures uniformes sur les variétés abéliennes",
+          "citation": "G. Rémond, author version dated August 2017, Theorem 1.1 and Proposition 2.13(2).",
+          "urls": [
+            "https://www-fourier.univ-grenoble-alpes.fr/~remond/8573.pdf#page=11"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Comparison following (7)",
+              "role": "context",
+              "nodes": [
+                "ARITH-PPAV-ISOGENY-TARGETS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the ground-field conventions, pairwise discriminant hypothesis, product of isogeny degrees and maximal order reduction. Inspected PDF SHA-256 447a3443e472295a1e82b6d384e86670aaad20d87aaa4e444675bc6bd6483967."
         },
         {
           "id": "REF-ARITH-K3-GOEL-POLARIZED",
@@ -932693,6 +933137,14 @@
               "nodes": [
                 "ARITH-HK-GOEL-7-2",
                 "GAP-ARITH-HK-ALL-TYPES"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "locator": "Polarized geometric fibre, adaptation of Theorem 3.1 Step 3 to the full Clifford representation",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-POLARIZED-FIBRE"
               ]
             }
           ],
@@ -943706,6 +944158,77 @@
               "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
               "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
               "locator": "Theorem (Binary approximation at both exceptional primes)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-K3-ISOGENY-CLASSES",
+          "title": "Arithmetic K3 similarity classes via polarized abelian targets",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES",
+            "ARITH-K3-PRINCIPAL-CLIFFORD",
+            "ARITH-K3-SIMILAR-PERIODS",
+            "ARITH-K3-CLIFFORD-CHANGE-OF-FORM",
+            "ARITH-PPAV-ISOGENY-TARGETS",
+            "ARITH-K3-POLARIZED-FIBRE"
+          ],
+          "application": "Pass from isomorphic transcendental Hodge structures to a fixed full Clifford isogeny class, normalize the polarizations, bound a full-rank map on a finite grid and count kernels, pullback forms and integral K3 extensions.",
+          "inspection_scope": "Checked the fixed-surface and uniform quantifiers, even Clifford argument, product discriminant and degree bounds, projector calculation, geometric order statement and Torelli hypotheses.",
+          "novelty_limit": "Valloni points to the isogeny strategy. The even similarity map, covolume identity, degree estimate and projector method have antecedents. No priority claim.",
+          "remaining_obligation": "Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.",
+          "references": [
+            {
+              "paper_id": "REF-K3-VALLONI-NEIGHBORS",
+              "locator": "Introduction, Conjecture 1.4 and Theorem 1.6",
+              "statement": "The uniform question is distinct from fixed-surface finiteness for integral Hodge endomorphism ring ℤ."
+            },
+            {
+              "paper_id": "REF-K3-VARESCO-SIMILARITIES",
+              "locator": "Lemmas 3.2–3.3",
+              "statement": "A Hodge similarity induces an even Clifford isomorphism compatible with the period complex structures."
+            },
+            {
+              "paper_id": "REF-K3-VAN-GEEMEN-TWISTS",
+              "locator": "§§4.1–4.3 and 4.7",
+              "statement": "Totally positive twists can change the pairing while keeping the underlying Hodge structure. Squares give isometries."
+            },
+            {
+              "paper_id": "REF-K3-GAUDRON-REMOND-POLARISATIONS",
+              "locator": "Proposition 2.9, p. 2068 and Proposition 2.11",
+              "statement": "The product of opposite Hom volumes is the absolute mixed trace determinant and a small norm controls degree."
+            },
+            {
+              "paper_id": "REF-K3-REMOND-UNIFORMES",
+              "locator": "Proposition 2.13(2)",
+              "statement": "Discriminant bounds throughout a ground-field isogeny class give a polynomial bound on isogeny degrees."
+            },
+            {
+              "paper_id": "REF-ARITH-ALPOGE-UNIFORM-END-RINGS",
+              "locator": "UniformEndRings, geometric Order clause",
+              "statement": "The regular discriminant bound applies to each geometric product over the compositum."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-GOEL-POLARIZED",
+              "locator": "Theorem 3.1 Step 3",
+              "statement": "Pack scaled projectors for the polarized even Clifford representation."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-HUYBRECHTS",
+              "locator": "Chapter 7, Theorem 5.3",
+              "statement": "The integral Hodge isometry carrying the ample class is induced by an isomorphism."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+              "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+              "locator": "Principal normalization through (10)"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-01/AbelianVarietyEndomorphismRings.lean",
+              "sha256": "58932ae057980123da68d4487b41be5fff7ae572ff1270ac89a740c20d40eaf4",
+              "locator": "Order, traceDiscr, HasEndRing and the geometric conclusion of UniformEndRings"
             }
           ]
         }
@@ -1288555,6 +1289078,93 @@
           ],
           "explanation": "Exact inputs for the reduction groups, both global witnesses, the simultaneous span, formal steps and unit ratios.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/K3_ISOGENY_CLASSES.md",
+          "sha256": "5ebb9e9074a5f65dd045dff20f1aeb1434e27e4661b28e7a1900f3490c52c24b",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES",
+            "ARITH-K3-PRINCIPAL-CLIFFORD",
+            "ARITH-K3-SIMILAR-PERIODS",
+            "ARITH-K3-CLIFFORD-CHANGE-OF-FORM",
+            "ARITH-PPAV-ISOGENY-TARGETS",
+            "ARITH-K3-POLARIZED-FIBRE"
+          ],
+          "dependencies": [
+            "ARITH-K3-FIXED-LEVEL-LIFT",
+            "ARITH-K3-GEOMETRIC-PICARD-DISCRIMINANT",
+            "ARITH-K3-UNIFORM-DEGREE",
+            "EXT-K3-REGULAR-GEOMETRIC-END",
+            "EXT-K3-ABELIAN-REALIZATION",
+            "EXT-K3-GLOBAL-TORELLI"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-ISOGENY-CLASSES"
+          ],
+          "explanation": "Full Clifford principal form, even multiplicity and descent for different pairings, geometric Hom lattice and small isogeny, polarized targets, projectors and integral K3 extensions.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform similarity count).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (Uniform similarity count).",
+              "nodes": [
+                "ARITH-K3-POLYNOMIAL-ISOGENY-CLASSES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Principal normalization).",
+              "kind": "lemma",
+              "line": 89,
+              "title": "Lemma (Principal normalization).",
+              "nodes": [
+                "ARITH-K3-PRINCIPAL-CLIFFORD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Similar periods).",
+              "kind": "lemma",
+              "line": 123,
+              "title": "Lemma (Similar periods).",
+              "nodes": [
+                "ARITH-K3-SIMILAR-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Independence up to isogeny).",
+              "kind": "lemma",
+              "line": 158,
+              "title": "Lemma (Independence up to isogeny).",
+              "nodes": [
+                "ARITH-K3-CLIFFORD-CHANGE-OF-FORM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Small map and polarized targets).",
+              "kind": "proposition",
+              "line": 236,
+              "title": "Proposition (Small map and polarized targets).",
+              "nodes": [
+                "ARITH-PPAV-ISOGENY-TARGETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Polarized geometric fibre).",
+              "kind": "lemma",
+              "line": 360,
+              "title": "Lemma (Polarized geometric fibre).",
+              "nodes": [
+                "ARITH-K3-POLARIZED-FIBRE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "arithmetic/K3_UNIFORM_POLARIZATIONS.md",

@@ -3225,6 +3225,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Primitive K3 quasi-polarizations and polarizations of degree bounded only by the field degree | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 | Effective unpolarized K3 Shafarevich count over K (Goel 7.1) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
 | Norm-free count of geometric K3 classes across bounded extensions (Goel 8.3) | Internal result | proved | [Source](K3_UNIFORM_POLARIZATIONS.md) |
+| Short geometric isogenies and a polynomial count of principally polarized targets | Internal result | proved | [Source](K3_ISOGENY_CLASSES.md) |
+| Polynomial uniformity of arithmetic K3 isogeny and similarity classes | Internal result | proved | [Source](K3_ISOGENY_CLASSES.md) |
 | The full relaxed localization law and the two Selmer dimensions at 431 | Internal result | proved | [Source](HECKE_KUMMER_LOCALIZATION.md) |
 | Independent first pairings and prescribed rational Kummer classes on rank-one common twists | Internal result | proved | [Source](HECKE_KUMMER_LOCALIZATION.md) |
 | Switching one exceptional squareclass on the cubic pencil | Internal result | proved | [Source](HECKE_KUMMER_LOCALIZATION.md) |
@@ -3234,7 +3236,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Effective unpolarized Shafarevich counts for four hyperkähler types | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 | Geometric hyperkähler counts across bounded-degree extensions | Internal result | proved | [Source](HYPERKAHLER_SHAFAREVICH.md) |
 
-**Computed obligations:** 262 unresolved; 97 resolved within their exact scope.
+**Computed obligations:** 263 unresolved; 97 resolved within their exact scope.
 
 
 Scope limits:
@@ -3460,6 +3462,7 @@ Scope limits:
 - All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 - Every doubled finite abelian two-group also occurs on a positive density of rank-zero twists of 431a with the entire two-primary group visible in one modular quotient at higher level. Each partner has one unramified raising prime. The proof uses the December finiteness preprint for its rational line. At d=205 both classes split over Q(√−255), giving a modular surface without that input.
 - For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
+- The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
 
 Tracked obligations (computed states):
 
@@ -3650,5 +3653,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations.](HECKE_KUMMER_LOCALIZATION.md) — VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION
 - **mathematical / open:** [Give an explicit coefficient for arbitrary projective hyperkähler deformation type without supplied wall, monodromy and automorphism bounds, including any low-rank cases outside the construction.](HYPERKAHLER_SHAFAREVICH.md) — GAP-ARITH-HK-ALL-TYPES
 - **verification / open:** [Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K.](HYPERKAHLER_SHAFAREVICH.md) — VERIFY-ARITH-HK-SHAFAREVICH
+- **verification / open:** [Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count.](K3_ISOGENY_CLASSES.md) — VERIFY-ARITH-K3-ISOGENY-CLASSES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
