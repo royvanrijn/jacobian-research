@@ -746,6 +746,17 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Balanced projections BPC1–BPC4](THREE_CELL_BALANCED_PROJECTION.md)
+handle broad annuli without any repeated width strips for
+\(.93\le r<1\). With \(h=\sqrt{1-r^2}\), project circular
+deviations onto a common label disk of radius \(R=.014h/3\)
+centered within \(.9R\) of zero. The disk must contain the
+central deviations through \(x=Lh\) with \(L\) given there.
+If the projected mean vanishes or satisfies (2), deviation
+at most .25 everywhere or .04 through \(x=5\) suffices.
+BPC1 gives a directional test for the center. The skew law
+in BPC4 shows why ordinary balance does not ensure entry.
+
 [Radial paths HAP1–HAP4](THREE_CELL_RADIAL_ANCHOR_CHAIN.md)
 allow arbitrary width violations between controlled radii.
 For \(.93\le r<1,\ h=\sqrt{1-r^2}\), require deviation at most

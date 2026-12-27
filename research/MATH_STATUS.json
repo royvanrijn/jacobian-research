@@ -407914,7 +407914,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
+            "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -409086,11 +409086,16 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
             "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
             "locator": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Control the central width error and long radial runs in HAP2 (5) and HAP4 (8), using the signed balance defect or angular loss beyond centered arcs. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Handle central displacement and skew width laws beyond BPC2 (2) by retaining the residual angular cost on long runs. BPC4 rules out automatic entry from balance. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414539,7 +414544,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
+            "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415711,9 +415716,14 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
             "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
             "locator": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
           }
         ],
-        "next_action": "Control the central width error and long radial runs in HAP2 (5) and HAP4 (8), using the signed balance defect or angular loss beyond centered arcs. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Handle central displacement and skew width laws beyond BPC2 (2) by retaining the residual angular cost on long runs. BPC4 rules out automatic entry from balance. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454596,7 +454606,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
+            "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -454818,10 +454828,15 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
             "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
             "locator": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Control the central width error and long radial runs in HAP2 (5) and HAP4 (8), using the signed balance defect or angular loss beyond centered arcs. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Handle central displacement and skew width laws beyond BPC2 (2) by retaining the residual angular cost on long runs. BPC4 rules out automatic entry from balance. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -500478,6 +500493,124 @@
             "path": "plurality-stability/check_three_cell_relative_width_flow.py",
             "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
             "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-LABEL-DISK-CENTER",
+        "title": "Directional test for a centered projected mean",
+        "kind": "claim",
+        "scope": "Under (1) a disk center within .9R of zero fixes the central width vectors under projection and makes the Gaussian mean of the projected field zero. For balanced inputs the search is convex.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC1 (1)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-BALANCED-PROJECTION",
+        "title": "Width comparison on broad annuli from a common projected mean",
+        "kind": "claim",
+        "scope": "For ordinary balanced planar three-cell partitions at .93 <= r < 1 let h=sqrt(1-r^2). Assume the BPC central disk inclusion through Lh, projected mean bound (2) and actual deviations at most .25 everywhere almost surely. Strict comparison follows up to simplex symmetries with no radial run bound.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC2 (2)–(4)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_projection.py",
+            "sha256": "e0b96f4be3e444832089eaf4d1765bd682202e786d184dfd50f538b27c26babd",
+            "locator": "Directed scalar checks for BPC2 (2)–(4)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1 projection and angular estimates"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF3–RWF4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF3 (8)–(9)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+        "title": "A moving label disk with arbitrary exterior widths",
+        "kind": "claim",
+        "scope": "Under the BPC2 central and mean conditions, a width deviation bound .04 on x <= 5 also suffices without width control outside, via signed drift on the excess above .04.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_projection.py",
+            "sha256": "e0b96f4be3e444832089eaf4d1765bd682202e786d184dfd50f538b27c26babd",
+            "locator": "Directed scalar checks for BPC3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF1–CWF2 angular coefficient and signed drift"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW",
+        "title": "Ordinary balance can leave every allowed projected mean too large",
+        "kind": "claim",
+        "scope": "The BPC4 balanced consecutive-arc example at h=10^(-5) satisfies both outer bounds and the central inclusion for every allowed projection disk but violates (2) for every center. This concerns the method only.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+            "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+            "locator": "BPC4"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_projection.py",
+            "sha256": "e0b96f4be3e444832089eaf4d1765bd682202e786d184dfd50f538b27c26babd",
+            "locator": "Directed scalar checks for BPC4"
           }
         ]
       }
@@ -742066,7 +742199,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
+          "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -742081,7 +742214,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
+          "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -779485,6 +779618,39 @@
           "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
           "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
           "locator": "HAP4 (6)–(8) and second test"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BALANCED-PROJECTION",
+        "premises": [
+          "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+          "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+          "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+        ],
+        "conclusion": "PIS-THREE-CELL-BALANCED-PROJECTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+          "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+          "locator": "BPC2 (2)–(4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+        "premises": [
+          "PIS-THREE-CELL-BALANCED-PROJECTION",
+          "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT"
+        ],
+        "conclusion": "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+          "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+          "locator": "BPC3"
         },
         "dependency_coverage": "partial"
       }
@@ -1194483,7 +1194649,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
+          "sha256": "d6559641cbb2fee00e025d2fab9aa7aa6d9f3ad9b8cad0a3d264eba80a94fd16",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1194990,7 +1195156,11 @@
             "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
             "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
             "PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
-            "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN"
+            "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN",
+            "PIS-THREE-CELL-LABEL-DISK-CENTER",
+            "PIS-THREE-CELL-BALANCED-PROJECTION",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1252892,6 +1253062,53 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks of projection costs, drift, balance, local density and the radial path lower integral for HAP1–HAP4."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_BALANCED_PROJECTION.md",
+          "sha256": "8fe9cb62163cbdf4d6a5c03742a4d9935b888cdf91d9858c9cb8a38f7152bf6e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-LABEL-DISK-CENTER",
+            "PIS-THREE-CELL-BALANCED-PROJECTION",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT",
+            "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "BPC1–BPC4 remove all repeated strip hypotheses using the mean of a single common projection. Central inclusion, a moderate width bound and control of the projected mean remain. A skew balanced law evades every allowed center."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_balanced_projection.py",
+          "sha256": "e0b96f4be3e444832089eaf4d1765bd682202e786d184dfd50f538b27c26babd",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BALANCED-PROJECTION",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-EXTERIOR",
+            "PIS-THREE-CELL-BALANCED-PROJECTION-SKEW"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT",
+            "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of angular and trace costs, exterior drift and the skew example in BPC2–BPC4."
         }
       ]
     },
