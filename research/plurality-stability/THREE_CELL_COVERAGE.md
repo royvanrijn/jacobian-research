@@ -746,6 +746,20 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Radial paths HAP1–HAP4](THREE_CELL_RADIAL_ANCHOR_CHAIN.md)
+allow arbitrary width violations between controlled radii.
+For \(.93\le r<1,\ h=\sqrt{1-r^2}\), require deviation at most
+\(.007h\) below \(Lh\) in \(x\le5\), with \(L\) given there.
+Elsewhere in the disk it suffices to have at most \(.05h\)
+exceptional length per interval of length \(h\). Alternatively,
+for \(h\le.2\), arbitrary widths are allowed on disjoint intervals
+starting at \(b\ge30h\) of length up to \(.012b\) preceded by
+controlled strips of length \(1.5h\), with deviation at most
+\(.007h\) elsewhere in the disk. In particular the required set
+can have length \(O(h\log(1/h))\) as \(h\to0\). The exterior
+is arbitrary. Neither the central hypothesis nor the test (8)
+for general runs is automatic.
+
 [Clipped width flow CWF1–CWF5](THREE_CELL_CLIPPED_WIDTH_FLOW.md)
 requires width control only on the fixed disk \(x=|X|/\sqrt2\le5\)
 for **every** \(.93\le r<1\). With \(h=\sqrt{1-r^2}\), it suffices

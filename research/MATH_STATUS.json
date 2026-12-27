@@ -407914,7 +407914,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "a41ae6fa8366cc738fbe0596ba3ff890ae5415b3e87dc456747f35008dfbbacf",
+            "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -409081,11 +409081,16 @@
             "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
             "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
             "locator": "CWF1–CWF5 remove all width requirements outside physical radius 5 sqrt(2) throughout the upper gap. Inside, .00517 suffices through .98 with sparse exceptions. The charge in (10) still needs control on arbitrary interior exceptional sets."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use CWF3 (10) on the interior width violations, retaining their angular gain and signed balance defect. No exterior width bound beyond physical radius 5 sqrt(2) is needed. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control the central width error and long radial runs in HAP2 (5) and HAP4 (8), using the signed balance defect or angular loss beyond centered arcs. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -414534,7 +414539,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "a41ae6fa8366cc738fbe0596ba3ff890ae5415b3e87dc456747f35008dfbbacf",
+            "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -415701,9 +415706,14 @@
             "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
             "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
             "locator": "CWF1–CWF5 remove all width requirements outside physical radius 5 sqrt(2) throughout the upper gap. Inside, .00517 suffices through .98 with sparse exceptions. The charge in (10) still needs control on arbitrary interior exceptional sets."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
           }
         ],
-        "next_action": "Use CWF3 (10) on the interior width violations, retaining their angular gain and signed balance defect. No exterior width bound beyond physical radius 5 sqrt(2) is needed. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control the central width error and long radial runs in HAP2 (5) and HAP4 (8), using the signed balance defect or angular loss beyond centered arcs. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -454586,7 +454596,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "a41ae6fa8366cc738fbe0596ba3ff890ae5415b3e87dc456747f35008dfbbacf",
+            "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -454803,10 +454813,15 @@
             "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
             "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
             "locator": "CWF1–CWF5 remove all width requirements outside physical radius 5 sqrt(2) throughout the upper gap. Inside, .00517 suffices through .98 with sparse exceptions. The charge in (10) still needs control on arbitrary interior exceptional sets."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Use CWF3 (10) on the interior width violations, retaining their angular gain and signed balance defect. No exterior width bound beyond physical radius 5 sqrt(2) is needed. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Control the central width error and long radial runs in HAP2 (5) and HAP4 (8), using the signed balance defect or angular loss beyond centered arcs. Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -500325,6 +500340,139 @@
             "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
             "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
             "locator": "RWF4 inverse multiplier bound"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+        "title": "Angular cost retained throughout the radial projection",
+        "kind": "claim",
+        "scope": "Under the HAP central width hypothesis, (3) bounds the integrated excess over the RWF surrogate while retaining (2) for the residual on every comparable pair, including all interior width violations.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP1 (2)–(3)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_anchor_chain.py",
+            "sha256": "ab4c149fa23cfaa889d8d316f15ce684b7401ae48d2e164b7429e6e528c75342",
+            "locator": "Directed scalar checks for HAP1 (2)–(3)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF3 (6)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF1–CWF2 angular and tail estimates"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
+        "title": "Separate Gaussian drift from the remaining nonnegative edge cost",
+        "kind": "claim",
+        "scope": "For ordinary balanced planar partitions under HAP1, (5) retains W on every comparable pair after accounting for the projection mean, radial drift and unrestricted exterior.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP2 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_anchor_chain.py",
+            "sha256": "ab4c149fa23cfaa889d8d316f15ce684b7401ae48d2e164b7429e6e528c75342",
+            "locator": "Directed scalar checks for HAP2 (4)–(5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_WIDTH_FLOW.md",
+            "sha256": "fb68b4336b0d68b747b1992c14e30d5157c3c47af748e399f8ae445d926cbc72",
+            "locator": "RWF4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_WIDTH_FLOW.md",
+            "sha256": "4f96da1f2e5d092308e0d5f10b6eda629f741296536fd2332bea3452a2d9067d",
+            "locator": "CWF2–CWF3 signed test and balance defect"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
+        "title": "A local density test for arbitrary exceptional radii",
+        "kind": "claim",
+        "scope": "For ordinary balanced Gaussian three-cell partitions in the plane at .93 <= r < 1 let h=sqrt(1-r^2). Under the HAP central condition inside x <= 5, deviation above .007h on at most .05h length per interval of length h in this disk implies strict comparison except for a regular tripod.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP3 and first test"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_anchor_chain.py",
+            "sha256": "ab4c149fa23cfaa889d8d316f15ce684b7401ae48d2e164b7429e6e528c75342",
+            "locator": "Directed scalar checks for HAP3 and first test"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_relative_width_flow.py",
+            "sha256": "1819577bee2d40b94f9e7519fd8ead1719e0bc24e8e3b154b279f61269f45c6b",
+            "locator": "rates function for the RWF4 trace test"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN",
+        "title": "Average radial paths through runs of arbitrary widths",
+        "kind": "claim",
+        "scope": "Under HAP1 with h <= .2 and interior exceptions only at x >= 30h, (6) charges all runs by an integrated path weight. Good strips of length 1.5h before disjoint exceptional intervals of relative length at most .012 suffice for strict comparison up to simplex symmetries. Width control can be confined to length O(h log(1/h)) in this pattern. No general entry result.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+            "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+            "locator": "HAP4 (6)–(8) and second test"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_anchor_chain.py",
+            "sha256": "ab4c149fa23cfaa889d8d316f15ce684b7401ae48d2e164b7429e6e528c75342",
+            "locator": "Directed scalar checks for HAP4 (6)–(8) and second test"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
           },
           {
             "path": "plurality-stability/check_three_cell_relative_width_flow.py",
@@ -741918,7 +742066,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "a41ae6fa8366cc738fbe0596ba3ff890ae5415b3e87dc456747f35008dfbbacf",
+          "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -741933,7 +742081,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "a41ae6fa8366cc738fbe0596ba3ff890ae5415b3e87dc456747f35008dfbbacf",
+          "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -779275,6 +779423,68 @@
           "path": "factorial/image-rigidity/MULTIVARIATE_SUPERCRITICAL_MARK_CANCELLATION.md",
           "sha256": "1f7cc4827a1a6b7b7ed2880d40f09d58f4b80d673383d1c34da6bfd66639284c",
           "locator": "Opening theorem (1), signed comparison (2), mean bound (6), first correction (7)–(8), mark cancellation (9)–(11) and finite comparison."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+        "premises": [
+          "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+          "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT",
+          "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+          "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+          "locator": "HAP1 (2)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
+        "premises": [
+          "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+          "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+          "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+          "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+          "locator": "HAP2 (4)–(5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+          "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+          "locator": "HAP3 and first test"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+          "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+          "locator": "HAP4 (6)–(8) and second test"
         },
         "dependency_coverage": "partial"
       }
@@ -1194273,7 +1194483,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "a41ae6fa8366cc738fbe0596ba3ff890ae5415b3e87dc456747f35008dfbbacf",
+          "sha256": "54b1479ac5518d332c6fc6a458b4913285742963691f4b56a03920e8d69ffe21",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1194776,7 +1194986,11 @@
             "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT",
             "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
             "PIS-THREE-CELL-CLIPPED-SPARSE-ROW",
-            "PIS-THREE-CELL-CLIPPED-SPARSE-WIDTH-FLOW"
+            "PIS-THREE-CELL-CLIPPED-SPARSE-WIDTH-FLOW",
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
+            "PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
+            "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1252630,6 +1252844,54 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks of angular costs, drift, sparse radii, changed-scale trace and absorption in CWF1–CWF5."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RADIAL_ANCHOR_CHAIN.md",
+          "sha256": "1eb37d343e066d8f0abcb9dacfed13fdd6b91655f51f69e15e47369f153f73dc",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
+            "PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
+            "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT",
+            "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "HAP1–HAP4 permit arbitrary interior width violations under a local density test or on disjoint intervals with preceding good strips. The central width condition and control of long runs remain open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_radial_anchor_chain.py",
+          "sha256": "ab4c149fa23cfaa889d8d316f15ce684b7401ae48d2e164b7429e6e528c75342",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-PROJECTION-EXCESS",
+            "PIS-THREE-CELL-RADIAL-DRIFT-REMAINDER",
+            "PIS-THREE-CELL-RADIAL-LOCAL-RETURNS",
+            "PIS-THREE-CELL-RADIAL-ANCHOR-CHAIN"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CLIPPED-ANGULAR-EXCESS",
+            "PIS-THREE-CELL-CLIPPED-EXTERIOR-DRIFT",
+            "PIS-THREE-CELL-CLIPPED-WIDTH-FLOW",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-EFFECTIVE-GAUSSIAN-WIDTH-SCALE",
+            "PIS-THREE-CELL-RELATIVE-WIDTH-FLOW"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed checks of projection costs, drift, balance, local density and the radial path lower integral for HAP1–HAP4."
         }
       ]
     },
