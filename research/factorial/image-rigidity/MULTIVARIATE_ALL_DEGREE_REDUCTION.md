@@ -230,6 +230,17 @@ The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-pat
 also excludes \(X_0=\sum_i d_i^2/a_i\le1/9\).
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
+After dropping equal rows, exclude the following profiles by the
+[cyclic factor comparison](MULTIVARIATE_PRIVATE_CYCLIC_COMPARISON.md#comparing-the-two-orders):
+all shared rows increasing with either \(b_i\ge2a_i\) for every
+row or \(\sum a_i\le2\), and all shared rows decreasing with
+\(\sum b_i\le2\). Both sums use only unequal shared rows.
+The same comparison gives strictly decreasing upper root angles
+under Gaussian deformation at each order, with the
+[pairwise bound](MULTIVARIATE_PRIVATE_CYCLIC_COMPARISON.md#pairwise-bound)
+within an order. The cross-order comparison is still needed for
+general profiles.
+
 Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\).
 By the [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
 retain only \(N-1<10^{72}\) for **every** \(Y\).
