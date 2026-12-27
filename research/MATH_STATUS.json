@@ -162852,6 +162852,102 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+          "title": "Odd Selmer parity and a cubic criterion for the first cyclotomic layer",
+          "state": "proved",
+          "scope": "Under the ordinary one-layer hypotheses, B_1=0 iff Δ_min=3 or 5 mod 8 and the rational two-Selmer group has dimension one with nonzero étale projection at two. Equivalently in those residues the inverted cubic class number is odd and the norm kernel on two-units has formal image of dimension two. The conductor 61 example has rank one, μ=0 and λ=1.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written localization, theta splitting, quadratic descent and Minkowski calculation. No height frequency is inferred from the example.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "locator": "Theorem (Odd parity at the first layer)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+          "title": "A rational Selmer kernel detects the cyclic quartic test",
+          "state": "proved",
+          "scope": "Under the ordinary hypotheses and the dyadic model (1), let s be the dimension of the kernel S of the original étale projection on the rational two-Selmer group of the twist by 2. Then dim B_1 is odd and between 1+s and 1+2s, and dim B_1 ≤ dim B_2 ≤ 1+4s. The quartic test passes iff s=0, equivalently μ=0 and λ=2.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Successive norm bounds use the Hilbert symbol of the projected class. Parity uses the local Kummer intersection and elliptic alternation modulo divisibles.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "locator": "Theorem (The quartic test over the rationals)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+          "title": "A height average for the ordinary quartic condition and an exact frequency reduction",
+          "state": "proved",
+          "scope": "On the specified positive-density family of short models, the mean orders of S and C are 2 and 3/2. The upper average of dim B_2 is at most 5. Positive lower frequency of passing is equivalent there to positive lower frequency of dim S at least two.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Paterson is applied on the rational twist family. The all-curves second moment controls the exceptional set in a first moment. Nonconcentration at order two remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "locator": "Theorem (A quartic average and an exact density reduction)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+          "title": "Positive density of fine Selmer μ-vanishing and strict localization in every layer",
+          "state": "proved",
+          "scope": "At least half in lower density in the indicated positive-density family have U_m=0 for all m, giving RF and fine μ=0 for the entire residual representation. At least a constant times X^(5/6) distinct cubic fields of negative squarefree discriminant of magnitude comparable to X occur below height X with dyadic generation modulo squares of the narrow class group in every real cyclotomic layer.",
+          "canonical_source": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the smaller subgroup C and the exact strict localization sequence. The field count uses an embedding determinant on the large-discriminant portion. The classical height problem is separate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+              "locator": "Theorem (Positive density for strict localization)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-GREENBERG-TWO-SIX",
           "title": "Six irreducible twist families with classical μ equal to zero",
           "state": "proved",
@@ -512156,6 +512252,42 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-HECKE-GREENBERG-PATERSON-BUNDLE",
+        "title": "First moment for a two-Selmer bundle",
+        "scope": "Paterson v1, Corollary 3.4, Definition 5.1 and Theorem 5.11. For a large family and an admissible selection of soluble local quartic orbits, the mean number of nonidentity classes is twice the product of the local masses up to o(1).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+            "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+            "locator": "Local masses, bundle conditions and the two selected dyadic subgroups"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-GREENBERG-SELMER-MOMENT",
+        "title": "Bounded second moment for classical two-Selmer size",
+        "scope": "Bhargava, Shankar and Swaminathan, arXiv:2110.09063v1 Theorem 1.1. The limsup of the second moment of the order of the classical two-Selmer group over all curves by short height is at most 15.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+            "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+            "locator": "The remaining distribution problem, Cauchy–Schwarz on the scaled family"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "CERT-HECKE-GREENBERG-TWO-QUARTIC",
         "title": "Quartic norm kernels and dyadic projections at six conductors",
         "scope": "In conductor order 307,431,433,503,537,741, the models have discriminant −N, negative squarefree, irreducible two-division cubic and odd trace at two. Certified class groups generated at two and local Hilbert ranks give d_2=3,2,2,2,2,3.",
@@ -512262,9 +512394,14 @@
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
             "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
             "locator": "Open question (Frequency of the algebraic test)."
+          },
+          {
+            "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+            "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+            "locator": "What the height average decides, (6) and Scope of the comparison"
           }
         ],
-        "next_action": "Control the joint distribution of the norm kernel and dyadic projection at the quartic cyclotomic layer. The base strict Selmer average alone does not bound this group."
+        "next_action": "On the positive-density split family of (1)–(2), show that the étale kernel S on the twist by 2 has dimension at least two with positive lower frequency. This is equivalent to positive lower frequency of d_2<4 there by (4) and (6). Alternatively count rational rank-one two-Selmer groups with nonzero étale projection for Δ=3 or 5 mod 8. Fine μ alone does not settle the classical question."
       },
       {
         "id": "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
@@ -796967,6 +797104,76 @@
         }
       },
       {
+        "id": "RULE-HECKE-GREENBERG-FIRST-LAYER",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-TWO",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-SHA-TWIST-LINES"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "locator": "Theorem (Odd parity at the first layer)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-QUARTIC-DESCENT",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+          "ARITH-HECKE-GREENBERG-TWO",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "locator": "Theorem (The quartic test over the rationals)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-QUARTIC-AVERAGE",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+          "EXT-HECKE-GREENBERG-PATERSON-BUNDLE",
+          "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+          "EXT-HECKE-GREENBERG-SELMER-MOMENT"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "locator": "Theorem (A quartic average and an exact density reduction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GREENBERG-FINE-HEIGHT",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+          "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-BT-RESIDUAL"
+        ],
+        "conclusion": "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "locator": "Theorem (Positive density for strict localization)."
+        }
+      },
+      {
         "id": "RULE-HECKE-GREENBERG-TWO-SIX",
         "premises": [
           "ARITH-HECKE-GREENBERG-TWO",
@@ -915059,6 +915266,17 @@
               "nodes": [
                 "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Theorem 3.9 including its localization proof, (5.1), Lemmas 5.2 and 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ISOTROPIC-SWITCH",
+                "EXT-HECKE-SHA-TWIST-LINES",
+                "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+                "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -916408,6 +916626,15 @@
               "nodes": [
                 "ARITH-HECKE-MS-FINITE-PARITY",
                 "ARITH-HECKE-MS-PARITY-SIGNS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Parity, elliptic alternation modulo divisibles in §1 and after Corollary 12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ELLIPTIC-ALTERNATION",
+                "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT"
               ]
             }
           ],
@@ -921200,6 +921427,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Scope of the comparison, Theorems 1.2 and 2.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
+              ]
             }
           ]
         },
@@ -925717,6 +925952,15 @@
                 "EXT-HECKE-BT-INTERPOLATION",
                 "ARITH-HECKE-BT-INTERPOLATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Strict localization and the tower of narrow class groups, Lemmas 3.9, 3.11–12 and Remark 3.15",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BT-RESIDUAL",
+                "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+              ]
             }
           ]
         },
@@ -925791,6 +926035,53 @@
           "verification_basis": "Inspected the experimental comparison to independent class frequencies."
         },
         {
+          "id": "REF-HECKE-GREENBERG-BSS-SELMER",
+          "title": "The second moment of the size of the 2-Selmer group of elliptic curves",
+          "citation": "Manjul Bhargava, Arul Shankar and Ashvin A. Swaminathan, arXiv:2110.09063v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2110.09063"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Theorem 1.1 and the final bound in its proof. Only the all-curves limsup bound is needed, with the height rescaling handled in the note.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Theorem 1.1, the remaining distribution problem",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GREENBERG-SELMER-MOMENT",
+                "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-GREENBERG-BSS-CUBIC",
+          "title": "The second moment of 2-torsion in class groups of n-monogenized cubic fields",
+          "citation": "Manjul Bhargava, Arul Shankar and Ashvin A. Swaminathan, Hexagon 2612.08564v1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.08564v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Theorems 1, 3 and 12.1 for the ordering, local restrictions and object averaged. No application to tower class groups is inferred.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Scope of the comparison, Theorems 1 and 3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-RADO-PATERSON",
           "title": "Quadratic Twists as Random Variables",
           "citation": "Ross Paterson, Quadratic Twists as Random Variables, arXiv:2401.08836v1.",
@@ -925801,7 +926092,8 @@
             "https://arxiv.org/abs/2401.08836v1",
             "https://arxiv.org/pdf/2401.08836v1",
             "https://arxiv.org/pdf/2401.08836v1#page=18",
-            "https://arxiv.org/pdf/2401.08836v1#page=27"
+            "https://arxiv.org/pdf/2401.08836v1#page=27",
+            "https://arxiv.org/pdf/2401.08836v1#page=24"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -925816,6 +926108,15 @@
               "nodes": [
                 "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Theorem 3.3, Corollary 3.4, Definition 5.1, Example 5.6 and Theorem 5.11",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GREENBERG-PATERSON-BUNDLE",
+                "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
               ]
             }
           ]
@@ -925845,6 +926146,15 @@
               "nodes": [
                 "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "The two height measures, Proposition 3.16 and Theorem 3.17",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+                "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
               ]
             }
           ]
@@ -926098,6 +926408,14 @@
               "nodes": [
                 "ARITH-HECKE-GREENBERG-TWO",
                 "ARITH-HECKE-GREENBERG-TWO-DESCENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+              "locator": "Scope of the comparison, §1.4 and Theorem 5.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
               ]
             }
           ],
@@ -962024,6 +962342,77 @@
             }
           ],
           "sha256": "d846c5cee66940f186519bab0bb1c1bb1c132579dd5ab243ca74d922e9e6259a"
+        },
+        {
+          "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
+          "sha256": "b956602b30e393fd11359c59ec6aafef7690cf501a511d1055cb652f9a4e5940",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+            "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+            "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+            "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-GREENBERG-TWO",
+            "EXT-HECKE-431-TOWER-DUALITY",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "ARITH-HECKE-GREENBERG-FIRST-LAYER",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT",
+            "EXT-HECKE-GREENBERG-PATERSON-BUNDLE",
+            "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+            "EXT-HECKE-GREENBERG-SELMER-MOMENT",
+            "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE",
+            "EXT-HECKE-BT-RESIDUAL"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
+          ],
+          "explanation": "Quadratic and cyclic quartic descent, the two rational Selmer averages, strict localization and the remaining classical density question.",
+          "statements": [
+            {
+              "locator": "Theorem (Odd parity at the first layer).",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem (Odd parity at the first layer).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-FIRST-LAYER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The quartic test over the rationals).",
+              "kind": "theorem",
+              "line": 161,
+              "title": "Theorem (The quartic test over the rationals).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-QUARTIC-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A quartic average and an exact density reduction).",
+              "kind": "theorem",
+              "line": 268,
+              "title": "Theorem (A quartic average and an exact density reduction).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Positive density for strict localization).",
+              "kind": "theorem",
+              "line": 358,
+              "title": "Theorem (Positive density for strict localization).",
+              "nodes": [
+                "ARITH-HECKE-GREENBERG-FINE-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",

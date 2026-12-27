@@ -112485,6 +112485,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Inflation–restriction and a bound on the difference of finite local conditions suffice. No integral comparison, analytic hypothesis or λ formula for the wider range is used.
 
+### ARITH-HECKE-GREENBERG-FIRST-LAYER
+
+[Odd Selmer parity and a cubic criterion for the first cyclotomic layer](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** Under the ordinary one-layer hypotheses, B_1=0 iff Δ_min=3 or 5 mod 8 and the rational two-Selmer group has dimension one with nonzero étale projection at two. Equivalently in those residues the inverted cubic class number is odd and the norm kernel on two-units has formal image of dimension two. The conductor 61 example has rank one, μ=0 and λ=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written localization, theta splitting, quadratic descent and Minkowski calculation. No height frequency is inferred from the example.
+
+### ARITH-HECKE-GREENBERG-QUARTIC-DESCENT
+
+[A rational Selmer kernel detects the cyclic quartic test](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** Under the ordinary hypotheses and the dyadic model (1), let s be the dimension of the kernel S of the original étale projection on the rational two-Selmer group of the twist by 2. Then dim B_1 is odd and between 1+s and 1+2s, and dim B_1 ≤ dim B_2 ≤ 1+4s. The quartic test passes iff s=0, equivalently μ=0 and λ=2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Successive norm bounds use the Hilbert symbol of the projected class. Parity uses the local Kummer intersection and elliptic alternation modulo divisibles.
+
+### ARITH-HECKE-GREENBERG-QUARTIC-AVERAGE
+
+[A height average for the ordinary quartic condition and an exact frequency reduction](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** On the specified positive-density family of short models, the mean orders of S and C are 2 and 3/2. The upper average of dim B_2 is at most 5. Positive lower frequency of passing is equivalent there to positive lower frequency of dim S at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Paterson is applied on the rational twist family. The all-curves second moment controls the exceptional set in a first moment. Nonconcentration at order two remains open.
+
+### ARITH-HECKE-GREENBERG-FINE-HEIGHT
+
+[Positive density of fine Selmer μ-vanishing and strict localization in every layer](arithmetic/HECKE_GREENBERG_HEIGHT.md)
+
+**Exact scope:** At least half in lower density in the indicated positive-density family have U_m=0 for all m, giving RF and fine μ=0 for the entire residual representation. At least a constant times X^(5/6) distinct cubic fields of negative squarefree discriminant of magnitude comparable to X occur below height X with dyadic generation modulo squares of the narrow class group in every real cyclotomic layer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the smaller subgroup C and the exact strict localization sequence. The field count uses an embedding determinant on the large-discriminant portion. The classical height problem is separate.
+
 ### ARITH-HECKE-GREENBERG-TWO-SIX
 
 [Six irreducible twist families with classical μ equal to zero](arithmetic/HECKE_RADO_FAMILY.md)

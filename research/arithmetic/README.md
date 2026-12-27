@@ -3134,6 +3134,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Positive lower density by height for the full Selmer graph | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A residual criterion for μ-vanishing for each sign of odd quadratic twist | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Odd Selmer parity and a cubic criterion for the first cyclotomic layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| A rational Selmer kernel detects the cyclic quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| A height average for the ordinary quartic condition and an exact frequency reduction | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| Positive density of fine Selmer μ-vanishing and strict localization in every layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Six irreducible twist families with classical μ equal to zero | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Ordinary comparisons at six levels and five central-value graphs | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
