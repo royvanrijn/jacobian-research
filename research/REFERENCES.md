@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2696 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2697 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1065,6 +1065,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Euler and the Four-Squares Theorem: Lucia answer](https://mathoverflow.net/a/141096) | webpage | source_read | not retained; citation/application boundary recorded | 1 uses; ARITHMETIC-EISENSTEIN-ANGULAR-DISTRIBUTION |
 | [Euler systems](https://swc-math.github.io/aws/1999/99RubinES.pdf) | paper | source_read | [arithmetic/sources/rubin-euler-systems-aws-1999.pdf](arithmetic/sources/rubin-euler-systems-aws-1999.pdf) :: Chapter I, Definition 1.3 and Example 1.4, printed p. 2 (PDF p. 12); Theorem 4.1, printed p. 8 (PDF p. 18): Cartier dual includes epsilon_cyc | 1 uses; VERIFY-ARITH-MORDELL-RAMIFIED-CM-CONVERSE-PROOF-CHAIN |
 | [Euler's 1747 conjecture on sums of integers with restricted prime factors](https://hexagonmath.org/2611.00370v1) | paper | source_read | not retained; citation/application boundary recorded | 6 uses;  |
+| [Euler’s factorial series and global relations](https://arxiv.org/abs/1703.02633) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-FACTORIAL-CARRY-KERNEL |
 | [Eventual interlacing of large-block set-partition polynomials](https://hexagonmath.org/2611.01129v1) | paper | source_read | [factorial/image-rigidity/sources/fang-2611.01129v1.pdf](factorial/image-rigidity/sources/fang-2611.01129v1.pdf) :: Named theorem or section | 1 uses; EXT-FANG-SAME-CONTOUR-CANCELLATION |
 | [Every graph with no K7 minor is 7-colorable](https://arxiv.org/pdf/2612.22338v1#page=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-HADWIGER-POSITIVE |
 | [Every graph with no K7 minus one edge minor is six-colourable](https://arxiv.org/pdf/2612.04223v2#page=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-HADWIGER-POSITIVE |
