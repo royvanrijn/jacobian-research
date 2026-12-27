@@ -520,6 +520,20 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Four lower coefficient rows and a characteristic-zero column identity | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md) |
 | Both admission conditions fail in the (135,180) elevenfold-root case | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md) |
 | Planar inversion through total degree 185 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_185.md) |
+| A boundary symmetry detects a strict intermediate field | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md) |
+| Dimension and support of the first nonsymmetric correction | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md) |
+| An immersed degree-preserving ramified chart excludes primitive covers | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md) |
+| Double-order compatibility and the ordinary cusp exception | Internal result | proved | [Source](monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md) |
+| One scalar function for a lower planar bracket equation | Internal result | proved | [Source](planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md) |
+| A global residue criterion and a one-dimensional kernel | Internal result | proved | [Source](planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md) |
+| An incompatible opposite translation in all degrees | Internal result | proved | [Source](planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md) |
+| Seven residue equations recover both degree-185 chart exclusions | Internal result | proved | [Source](planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md) |
+| A generic primitive lifts across irreducible plane fibres | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
+| Uniform target shears with irreducible pullbacks at every level | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
+| Reduction of JC(2) to nonexact time differentials | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
+| Escaping periods from the coefficients on a cyclic cover | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
+| A strict descent test at every vertical boundary vertex | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
+| Nonzero periods in a family containing Briançon’s polynomial | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

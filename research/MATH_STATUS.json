@@ -61574,6 +61574,247 @@
               "value": 186
             }
           ]
+        },
+        {
+          "id": "JAC-PLANE-LINE-IMAGE-FIELD",
+          "title": "A boundary symmetry detects a strict intermediate field",
+          "scope": "For a complex plane Keller pair in the stated formal chart affine along source lines, with primitive value group, support of both outputs in multiples of b>1 forces a strict intermediate field generated over the target by rational functions of the transverse source coordinate. No rational deck transformation is assumed or inferred.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+          "title": "Dimension and support of the first nonsymmetric correction",
+          "scope": "For a complex plane Keller pair with chart density of order m-1 and polynomial limiting curve (p,q), the first normalized row outside multiples of any divisor b>1 of m lies in a tangent space of dimension at most the transverse degree loss plus deg gcd(p',q').",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+          "title": "An immersed degree-preserving ramified chart excludes primitive covers",
+          "scope": "No complex plane Keller pair with primitive source extension has the stated chart of primitive value group, index m>1, immersed limiting parametrization and retention of one positive transverse degree.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-BOUNDARY-CUSP-SYMMETRY",
+          "title": "Double-order compatibility and the ordinary cusp exception",
+          "scope": "In the same charts a nonconstant derivative gcd g imposes r H^2 W = 1_{2r=m} modulo g at twice the first positive order r, with 2r at most m. With one degree retained and all velocity zeros ordinary cusps, a primitive extension requires m=2.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SCALAR-DEFORMATION",
+          "title": "One scalar function for a lower planar bracket equation",
+          "scope": "Over C at each deficit k the rational bracket equation is parametrized by S=mAg-nBd for k different from m+n. At equality it requires a primitive of the forcing and one linear relation. Polynomial admission is separate.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+          "title": "A global residue criterion and a one-dimensional kernel",
+          "scope": "For m<n, mAB'-nA'B=κw, A(0)=B(0)=0 with balanced degrees a,b and a at least two, the specified degree and origin bounds at k=n give a complete moment test. With the new first row free only the residue sum of H/A remains and the freedom in that row is the line spanned by A'-A/w.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+          "title": "An incompatible opposite translation in all degrees",
+          "scope": "Under the scalar residue hypotheses with missing first-output rows 1 through n-1, no opposite shift of degree below n and zero constant term can have a nonzero order-n coefficient in a power from 2 through a-1. The leading passports exist for all (2L,3L) with powers 2,3 and L at least two.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-RESIDUE-REGRESSION-185",
+          "title": "Seven residue equations recover both degree-185 chart exclusions",
+          "scope": "On the 248 leading classes of the (135,180) elevenfold-root case, omitting the fourth bracket solve gives ranks 7, 3 and 90 in the two admission tests at all seven factor representatives. This yields the same exclusion by lifting, with the original leading classification and column identity.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "checker": "jacobian/planar-degree-frontier/verify_scalar_residue_185.py",
+          "artifact_hash": "sha256:ff31fc7d04cccaa2d085acedcc285428bf90828361b657ca02b42f089a2a08b4",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_scalar_residue_185.py",
+            "jacobian/planar-degree-frontier/verify_total_degree_185.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay of both residue and original degree-185 checks. Shared inputs, Python 3.12.3 with python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-TIME-PRIMITIVE",
+          "title": "A generic primitive lifts across irreducible plane fibres",
+          "scope": "For complex polynomial submersions with every fibre irreducible, generic rational exactness of dy/P_x on the fibre is equivalent to existence of a polynomial Jacobian companion.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-UNIFORM-SHEAR",
+          "title": "Uniform target shears with irreducible pullbacks at every level",
+          "scope": "For any complex plane Keller map after a linear target choice, for every sufficiently large N one can choose ρ so that for all large real T each level of ξ+T(η^N+ρη) pulls back irreducibly.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-PERIOD-REDUCTION",
+          "title": "Reduction of JC(2) to nonexact time differentials",
+          "scope": "Complex plane inversion is equivalent to generic rational nonexactness of the time differential for every noncoordinate polynomial submersion with all fibres irreducible. Both endpoints remain open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-VERTICAL-PERIOD-TEST",
+          "title": "Escaping periods from the coefficients on a cyclic cover",
+          "scope": "In a vertical chart P-c=z^e f, area z^(a-1)h dz wedge dw as stated, nonexactness of any of the extracted cyclic-cover differentials forces a nonzero period on all sufficiently near punctured levels, excluding a polynomial companion. This tests the transported loops in the chart.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-VERTICAL-MINIMUM",
+          "title": "A strict descent test at every vertical boundary vertex",
+          "scope": "For a resolved plane polynomial fibre under the stated chart and crossing hypotheses, every vertical boundary vertex with a polynomial companion needs a neighbour of strictly smaller area-to-fibre order ratio or a horizontal neighbour with negative shifted area order.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-QUADRATIC-CHART-PERIOD",
+          "title": "Nonzero periods in a family containing Briançon’s polynomial",
+          "scope": "For s=xy+1, w=xs+1 over C, a submersion yA(w)+sC(w) with all fibres irreducible is a nonzero multiple of y or has nonzero generic time periods. At a simple root of (w-1)C-A the escaping loop has explicit nonzero limiting period, including the Briançon example.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -499050,6 +499291,299 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-LINE-IMAGE-FIELD",
+        "title": "Evidence for a boundary symmetry detects a strict intermediate field",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair in the stated formal chart affine along source lines, with primitive value group, support of both outputs in multiples of b>1 forces a strict intermediate field generated over the target by rational functions of the transverse source coordinate. No rational deck transformation is assumed or inferred.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "locator": "Theorem PlaneLineImageField."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+        "title": "Evidence for dimension and support of the first nonsymmetric correction",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair with chart density of order m-1 and polynomial limiting curve (p,q), the first normalized row outside multiples of any divisor b>1 of m lies in a tangent space of dimension at most the transverse degree loss plus deg gcd(p',q').",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "locator": "Lemma PlaneBoundaryCorrectionSpace."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+        "title": "Evidence for an immersed degree-preserving ramified chart excludes primitive covers",
+        "kind": "source",
+        "status": "proved",
+        "scope": "No complex plane Keller pair with primitive source extension has the stated chart of primitive value group, index m>1, immersed limiting parametrization and retention of one positive transverse degree.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "locator": "Corollary PlaneImmersedPrimitiveExclusion."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-BOUNDARY-CUSP-SYMMETRY",
+        "title": "Evidence for double-order compatibility and the ordinary cusp exception",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the same charts a nonconstant derivative gcd g imposes r H^2 W = 1_{2r=m} modulo g at twice the first positive order r, with 2r at most m. With one degree retained and all velocity zeros ordinary cusps, a primitive extension requires m=2.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "locator": "Theorem PlaneBoundaryCuspSymmetry."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SCALAR-DEFORMATION",
+        "title": "Evidence for one scalar function for a lower planar bracket equation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over C at each deficit k the rational bracket equation is parametrized by S=mAg-nBd for k different from m+n. At equality it requires a primitive of the forcing and one linear relation. Polynomial admission is separate.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+            "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+            "locator": "Lemma PlaneScalarDeformation."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+        "title": "Evidence for a global residue criterion and a one-dimensional kernel",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For m<n, mAB'-nA'B=κw, A(0)=B(0)=0 with balanced degrees a,b and a at least two, the specified degree and origin bounds at k=n give a complete moment test. With the new first row free only the residue sum of H/A remains and the freedom in that row is the line spanned by A'-A/w.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+            "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+            "locator": "Theorem PlaneScalarResidueHyperplane."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+        "title": "Evidence for an incompatible opposite translation in all degrees",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Under the scalar residue hypotheses with missing first-output rows 1 through n-1, no opposite shift of degree below n and zero constant term can have a nonzero order-n coefficient in a power from 2 through a-1. The leading passports exist for all (2L,3L) with powers 2,3 and L at least two.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+            "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+            "locator": "Corollary PlaneScalarShiftExclusion."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-RESIDUE-REGRESSION-185",
+        "title": "Evidence for seven residue equations recover both degree-185 chart exclusions",
+        "kind": "source",
+        "status": "proved",
+        "scope": "On the 248 leading classes of the (135,180) elevenfold-root case, omitting the fourth bracket solve gives ranks 7, 3 and 90 in the two admission tests at all seven factor representatives. This yields the same exclusion by lifting, with the original leading classification and column identity.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+            "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+            "locator": "Proposition PlaneResidueRegression185."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_scalar_residue_185.py",
+            "sha256": "ff31fc7d04cccaa2d085acedcc285428bf90828361b657ca02b42f089a2a08b4",
+            "locator": "first_three, moments and test_charts"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_total_degree_185.py",
+            "sha256": "437c233bb004c3db3e5fce096f6842c0c108716501c4f363183710290610035d",
+            "locator": "DATA, leading, admission and arithmetic utilities"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TIME-PRIMITIVE",
+        "title": "Evidence for a generic primitive lifts across irreducible plane fibres",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For complex polynomial submersions with every fibre irreducible, generic rational exactness of dy/P_x on the fibre is equivalent to existence of a polynomial Jacobian companion.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Proposition PlaneTimePrimitive."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-UNIFORM-SHEAR",
+        "title": "Evidence for uniform target shears with irreducible pullbacks at every level",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For any complex plane Keller map after a linear target choice, for every sufficiently large N one can choose ρ so that for all large real T each level of ξ+T(η^N+ρη) pulls back irreducibly.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Lemma PlaneUniformShear."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PERIOD-REDUCTION",
+        "title": "Evidence for reduction of jc(2) to nonexact time differentials",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Complex plane inversion is equivalent to generic rational nonexactness of the time differential for every noncoordinate polynomial submersion with all fibres irreducible. Both endpoints remain open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Corollary PlanePeriodReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-VERTICAL-PERIOD-TEST",
+        "title": "Evidence for escaping periods from the coefficients on a cyclic cover",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In a vertical chart P-c=z^e f, area z^(a-1)h dz wedge dw as stated, nonexactness of any of the extracted cyclic-cover differentials forces a nonzero period on all sufficiently near punctured levels, excluding a polynomial companion. This tests the transported loops in the chart.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Theorem PlaneVerticalPeriodTest."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-VERTICAL-MINIMUM",
+        "title": "Evidence for a strict descent test at every vertical boundary vertex",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a resolved plane polynomial fibre under the stated chart and crossing hypotheses, every vertical boundary vertex with a polynomial companion needs a neighbour of strictly smaller area-to-fibre order ratio or a horizontal neighbour with negative shifted area order.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Corollary PlaneVerticalMinimum."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-QUADRATIC-CHART-PERIOD",
+        "title": "Evidence for nonzero periods in a family containing briançon’s polynomial",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For s=xy+1, w=xs+1 over C, a submersion yA(w)+sC(w) with all fibres irreducible is a nonzero multiple of y or has nonzero generic time periods. At a simple root of (w-1)C-A the escaping loop has explicit nonzero limiting period, including the Briançon example.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Theorem PlaneQuadraticChartPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+        "title": "Nonexactness of the time form on noncoordinate plane submersions",
+        "scope": "Every complex polynomial submersion P of the affine plane with every fibre irreducible that is not a coordinate has no rational primitive of dy/P_x on its generic fibre.",
+        "kind": "goal",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "locator": "Corollary PlanePeriodReduction and the remaining global question"
+          }
+        ]
       }
     ],
     "implications": [
@@ -777388,6 +777922,232 @@
           "locator": "Theorem, radius (1), shifted matrix (2) and (3), power sums (4) and (5), successive pole removal and divided difference bounds (6) through (9), finite verification."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-LINE-IMAGE-FIELD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-LINE-IMAGE-FIELD"
+        ],
+        "conclusion": "JAC-PLANE-LINE-IMAGE-FIELD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "locator": "Theorem PlaneLineImageField."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-BOUNDARY-CORRECTION-SPACE"
+        ],
+        "conclusion": "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "locator": "Lemma PlaneBoundaryCorrectionSpace."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+          "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+          "JAC-PLANE-LINE-IMAGE-FIELD"
+        ],
+        "conclusion": "JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "locator": "Corollary PlaneImmersedPrimitiveExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-BOUNDARY-CUSP-SYMMETRY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-BOUNDARY-CUSP-SYMMETRY",
+          "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+          "JAC-PLANE-LINE-IMAGE-FIELD"
+        ],
+        "conclusion": "JAC-PLANE-BOUNDARY-CUSP-SYMMETRY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "locator": "Theorem PlaneBoundaryCuspSymmetry."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SCALAR-DEFORMATION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SCALAR-DEFORMATION"
+        ],
+        "conclusion": "JAC-PLANE-SCALAR-DEFORMATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+          "locator": "Lemma PlaneScalarDeformation."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+          "JAC-PLANE-SCALAR-DEFORMATION"
+        ],
+        "conclusion": "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+          "locator": "Theorem PlaneScalarResidueHyperplane."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+          "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+          "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509"
+        ],
+        "conclusion": "JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+          "locator": "Corollary PlaneScalarShiftExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-RESIDUE-REGRESSION-185",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-RESIDUE-REGRESSION-185",
+          "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+          "JAC-PLANE-ELEVENFOLD-ADMISSION",
+          "JAC-PLANE-DEGREE-180-LEADING-TREES",
+          "JAC-PLANE-DEGREE-180-FOUR-LAYERS"
+        ],
+        "conclusion": "JAC-PLANE-RESIDUE-REGRESSION-185",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+          "locator": "Proposition PlaneResidueRegression185."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "RESIDUE-CHARTS-TO-PLANE-185",
+        "premises": [
+          "JAC-PLANE-DEGREE-185-ONE-ROW",
+          "JAC-PLANE-RESIDUE-REGRESSION-185"
+        ],
+        "conclusion": "JAC-PLANE-TOTAL-DEGREE-185",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+          "locator": "Proposition PlaneResidueRegression185 and the one-row reduction"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TIME-PRIMITIVE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TIME-PRIMITIVE"
+        ],
+        "conclusion": "JAC-PLANE-TIME-PRIMITIVE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "locator": "Proposition PlaneTimePrimitive."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-UNIFORM-SHEAR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-UNIFORM-SHEAR"
+        ],
+        "conclusion": "JAC-PLANE-UNIFORM-SHEAR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "locator": "Lemma PlaneUniformShear."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PERIOD-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PERIOD-REDUCTION",
+          "JAC-PLANE-TIME-PRIMITIVE",
+          "JAC-PLANE-UNIFORM-SHEAR"
+        ],
+        "conclusion": "JAC-PLANE-PERIOD-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "locator": "Corollary PlanePeriodReduction."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-VERTICAL-PERIOD-TEST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-VERTICAL-PERIOD-TEST"
+        ],
+        "conclusion": "JAC-PLANE-VERTICAL-PERIOD-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "locator": "Theorem PlaneVerticalPeriodTest."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-VERTICAL-MINIMUM",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-VERTICAL-MINIMUM",
+          "JAC-PLANE-VERTICAL-PERIOD-TEST"
+        ],
+        "conclusion": "JAC-PLANE-VERTICAL-MINIMUM",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "locator": "Corollary PlaneVerticalMinimum."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-QUADRATIC-CHART-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-QUADRATIC-CHART-PERIOD",
+          "JAC-PLANE-VERTICAL-PERIOD-TEST"
+        ],
+        "conclusion": "JAC-PLANE-QUADRATIC-CHART-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "locator": "Theorem PlaneQuadraticChartPeriod."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -777407,7 +778167,8 @@
           "GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT",
           "GOAL-DIX-RANK2-POSITIONAL",
           "GOAL-DIX-GENERALIZED-DC1",
-          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH"
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+          "JAC-PLANE-GENERIC-TIME-NONEXACTNESS"
         ],
         "directions": [
           {
@@ -777814,6 +778575,36 @@
               "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "JC2-TO-GENERIC-TIME-NONEXACTNESS",
+            "premises": [
+              "GOAL-JC2",
+              "JAC-PLANE-PERIOD-REDUCTION"
+            ],
+            "conclusion": "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+              "locator": "Corollary PlanePeriodReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "GENERIC-TIME-NONEXACTNESS-TO-JC2",
+            "premises": [
+              "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+              "JAC-PLANE-PERIOD-REDUCTION"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+              "locator": "Corollary PlanePeriodReduction."
+            },
+            "dependency_coverage": "complete"
           }
         ]
       },
@@ -801127,6 +801918,15 @@
               "nodes": [
                 "JAC-PLANE-DISJOINT-BLOCK-MERIDIANS"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+              "locator": "Initial chart comparison with Lemma 5",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-LINE-IMAGE-FIELD",
+                "JAC-PLANE-BOUNDARY-CORRECTION-SPACE"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -823601,6 +824401,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-DEGREE-180-LEADING-TREES"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+              "locator": "Shift family, Assumption 1.1 and Proposition 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-SCALAR-SHIFT-EXCLUSION"
               ]
             }
           ],
@@ -852638,6 +853446,14 @@
               "role": "context",
               "nodes": [
                 "JAC-PLANE-PAIRED-FIFTH-CHART"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+              "locator": "Motivation from Sections 4–6",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE"
               ]
             }
           ],
@@ -902663,6 +903479,122 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Checked title and Theorem 2 with the direct sum hypothesis on cyclic subgroups. The perimeter comparison is proved separately for dependent directions."
+        },
+        {
+          "id": "EXT-JC2-BONNET-RELATIVE",
+          "title": "Relative exactness modulo a polynomial map and algebraic (C^p,+)-actions",
+          "citation": "Philippe Bonnet, Bull. Soc. Math. France 131 (2003), 373–398, arXiv:math/0602223.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/0602223"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "locator": "Proposition 1.2 and discussion of the connected reduced plane case",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TIME-PRIMITIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Proposition 1.2 and discussion of the connected reduced plane case inspected for context. The new proofs do not rely on this comparison."
+        },
+        {
+          "id": "EXT-JC2-BGM-TIME",
+          "title": "Jacobian mates for non-singular polynomial maps in C^n with one-dimensional fibers",
+          "citation": "Álvaro Bustinduy, Luis Giraldo and Jesús Muciño-Raymundo, Journal of Singularities 9 (2014), 27–42.",
+          "identifiers": {},
+          "urls": [
+            "https://www.journalofsing.org/volume9/bustiunduy-giraldo-mucino-raymundo.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "locator": "Theorem 1 and Section 3.5, exact time forms and the reducible fibre issue",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TIME-PRIMITIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 1 and Section 3.5, exact time forms and the reducible fibre issue inspected for context. The new proofs do not rely on this comparison."
+        },
+        {
+          "id": "EXT-JC2-KALIMAN-IRREDUCIBLE",
+          "title": "On the Jacobian conjecture",
+          "citation": "Shulim Kaliman, Proc. Amer. Math. Soc. 117 (1993), 45–51.",
+          "identifiers": {},
+          "urls": [
+            "https://doi.org/10.1090/S0002-9939-1993-1106179-7"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "locator": "Main theorem and Lemmas 1 and 8, reduction to irreducible fibres",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-UNIFORM-SHEAR",
+                "JAC-PLANE-PERIOD-REDUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Main theorem and Lemmas 1 and 8, reduction to irreducible fibres inspected for context. The new proofs do not rely on this comparison."
+        },
+        {
+          "id": "EXT-JC2-BODIN-IRREGULAR",
+          "title": "Irregular fibers of complex polynomials",
+          "citation": "Arnaud Bodin, Revista Matemática Complutense 17 (2004), 67–81.",
+          "identifiers": {},
+          "urls": [
+            "https://revistas.ucm.es/index.php/REMA/es/article/download/REMA0404120067A/15926"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "locator": "Section 1.9, Briançon polynomial and parameters",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-QUADRATIC-CHART-PERIOD"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Section 1.9, Briançon polynomial and parameters inspected for context. The new proofs do not rely on this comparison."
+        },
+        {
+          "id": "EXT-JC2-CHAU-GENUS",
+          "title": "A note on the plane Jacobian conjecture",
+          "citation": "Nguyen Van Chau, Ann. Polon. Math. 105 (2012), 13–19.",
+          "identifiers": {},
+          "urls": [
+            "https://www.impan.pl/shop/publication/transaction/download/product/84755"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+              "locator": "Theorem 3, constant genus and irreducible fibres",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-GENERIC-TIME-NONEXACTNESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 3, constant genus and irreducible fibres inspected for context. The new proofs do not rely on this comparison."
         }
       ],
       "internal_citations": [
@@ -1249743,12 +1250675,14 @@
           "claims": [
             "JAC-PLANE-DEGREE-180-LEADING-TREES",
             "JAC-PLANE-DEGREE-180-FOUR-LAYERS",
-            "JAC-PLANE-DEGREE-180-FINAL-EXCLUSION"
+            "JAC-PLANE-DEGREE-180-FINAL-EXCLUSION",
+            "JAC-PLANE-RESIDUE-REGRESSION-185"
           ],
           "dependencies": [
             "EVIDENCE-JAC-PLANE-DEGREE-180-LEADING-TREES",
             "EVIDENCE-JAC-PLANE-DEGREE-180-FOUR-LAYERS",
-            "EVIDENCE-JAC-PLANE-DEGREE-180-FINAL-EXCLUSION"
+            "EVIDENCE-JAC-PLANE-DEGREE-180-FINAL-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-RESIDUE-REGRESSION-185"
           ],
           "statements": [],
           "gaps": [],
@@ -1249820,6 +1250754,188 @@
             }
           ],
           "explanation": "Reciprocal fibre deficits and a simultaneous change of payment sites force a small sum of absolute distances across the entire prescribed window."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
+          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-LINE-IMAGE-FIELD",
+            "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+            "JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+            "JAC-PLANE-BOUNDARY-CUSP-SYMMETRY"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-LINE-IMAGE-FIELD",
+            "EVIDENCE-JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+            "EVIDENCE-JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION",
+            "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+            "JAC-PLANE-LINE-IMAGE-FIELD",
+            "EVIDENCE-JAC-PLANE-BOUNDARY-CUSP-SYMMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneLineImageField.",
+              "nodes": [
+                "JAC-PLANE-LINE-IMAGE-FIELD"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneBoundaryCorrectionSpace.",
+              "nodes": [
+                "JAC-PLANE-BOUNDARY-CORRECTION-SPACE"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneImmersedPrimitiveExclusion.",
+              "nodes": [
+                "JAC-PLANE-IMMERSED-PRIMITIVE-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneBoundaryCuspSymmetry.",
+              "nodes": [
+                "JAC-PLANE-BOUNDARY-CUSP-SYMMETRY"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Detection of intermediate fields, the normalized first multiplier and the cusp constraint."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
+          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "JAC-PLANE-UNIFORM-SHEAR",
+            "JAC-PLANE-PERIOD-REDUCTION",
+            "JAC-PLANE-VERTICAL-PERIOD-TEST",
+            "JAC-PLANE-VERTICAL-MINIMUM",
+            "JAC-PLANE-QUADRATIC-CHART-PERIOD",
+            "JAC-PLANE-GENERIC-TIME-NONEXACTNESS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-TIME-PRIMITIVE",
+            "EVIDENCE-JAC-PLANE-UNIFORM-SHEAR",
+            "EVIDENCE-JAC-PLANE-PERIOD-REDUCTION",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "JAC-PLANE-UNIFORM-SHEAR",
+            "EVIDENCE-JAC-PLANE-VERTICAL-PERIOD-TEST",
+            "EVIDENCE-JAC-PLANE-VERTICAL-MINIMUM",
+            "JAC-PLANE-VERTICAL-PERIOD-TEST",
+            "EVIDENCE-JAC-PLANE-QUADRATIC-CHART-PERIOD",
+            "GOAL-JC2",
+            "JAC-PLANE-PERIOD-REDUCTION"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition PlaneTimePrimitive.",
+              "nodes": [
+                "JAC-PLANE-TIME-PRIMITIVE"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneUniformShear.",
+              "nodes": [
+                "JAC-PLANE-UNIFORM-SHEAR"
+              ]
+            },
+            {
+              "locator": "Corollary PlanePeriodReduction.",
+              "nodes": [
+                "JAC-PLANE-PERIOD-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneVerticalPeriodTest.",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-PERIOD-TEST"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneVerticalMinimum.",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-MINIMUM"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneQuadraticChartPeriod.",
+              "nodes": [
+                "JAC-PLANE-QUADRATIC-CHART-PERIOD"
+              ]
+            }
+          ],
+          "gaps": [
+            "JAC-PLANE-GENERIC-TIME-NONEXACTNESS"
+          ],
+          "explanation": "Uniform shear reduction, time differential, period coefficients at infinity and an unbounded family."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANE_SCALAR_RESIDUE_OBSTRUCTIONS.md",
+          "sha256": "f47f96030b568a42e151b3de69d17aaccbaf530bc866df212bb45271e7aac038",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SCALAR-DEFORMATION",
+            "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+            "JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+            "JAC-PLANE-RESIDUE-REGRESSION-185"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SCALAR-DEFORMATION",
+            "EVIDENCE-JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+            "JAC-PLANE-SCALAR-DEFORMATION",
+            "EVIDENCE-JAC-PLANE-SCALAR-SHIFT-EXCLUSION",
+            "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE",
+            "EXT-PAKOVICH-ZVONKIN-DZ-PAIRS-1509",
+            "EVIDENCE-JAC-PLANE-RESIDUE-REGRESSION-185",
+            "JAC-PLANE-ELEVENFOLD-ADMISSION",
+            "JAC-PLANE-DEGREE-180-LEADING-TREES",
+            "JAC-PLANE-DEGREE-180-FOUR-LAYERS",
+            "JAC-PLANE-DEGREE-185-ONE-ROW"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlaneScalarDeformation.",
+              "nodes": [
+                "JAC-PLANE-SCALAR-DEFORMATION"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneScalarResidueHyperplane.",
+              "nodes": [
+                "JAC-PLANE-SCALAR-RESIDUE-HYPERPLANE"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneScalarShiftExclusion.",
+              "nodes": [
+                "JAC-PLANE-SCALAR-SHIFT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneResidueRegression185.",
+              "nodes": [
+                "JAC-PLANE-RESIDUE-REGRESSION-185"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Scalar reduction, the global residue hyperplane, a uniform chart exclusion and both degree-185 tests."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_scalar_residue_185.py",
+          "sha256": "ff31fc7d04cccaa2d085acedcc285428bf90828361b657ca02b42f089a2a08b4",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-RESIDUE-REGRESSION-185"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-RESIDUE-REGRESSION-185"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Exact Laurent moments at the seven factor representatives with the original leading data and no fourth bracket solve."
         }
       ]
     },
