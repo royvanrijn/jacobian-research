@@ -87,6 +87,7 @@ Restricted Hessian classes, polynomial graphs and formal termination.
 | Directional degrees through twenty-three give four-variable Hessian inversion | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) |
 | Three directional derivative bounds through twenty-six give four-variable Hessian inversion | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
 | Three directional derivative bounds through twenty-seven give four-variable Hessian inversion | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| Three directional derivative bounds through twenty-nine give four-variable Hessian inversion | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 
 **Computed obligations:** 11 unresolved; 3 resolved within their exact scope.
 

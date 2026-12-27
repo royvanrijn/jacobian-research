@@ -59647,6 +59647,131 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "title": "Scalar edge test for coprime quotient degrees on a fractional lattice",
+          "scope": "For the two characteristic-zero Keller faces in the lemma with coprime quotient powers and coprime endpoint abscissae, the polynomial mate has degree i times the weight gap divided by L. At any nonzero root of multiplicity m with L/m below that gap the denominator of the scaled scalar slope divides am or bm.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+          "title": "All six primitive corner rows at partial degrees (21,28) are impossible",
+          "scope": "A characteristic-zero planar Keller pair with partial degrees (21,28) in one common source variable is invertible. The scalar denominators are incompatible at all six primitive corner rows.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+          "artifact_hash": "sha256:dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+          "title": "Polynomial normal form with boundary equality from partial-degree gcd four",
+          "scope": "If a characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four is noninvertible, those degrees are 4(2j+1), 4(3j+1) for a positive integer j. The polynomial normal form (2) holds over the algebraic closure, including the two coefficient equalities at the boundary, without any global minimality hypothesis.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+          "title": "Two leading possibilities at j equal to two fail the boundary equality",
+          "scope": "In characteristic zero the polynomial normal form (2) at j equal to two is impossible. Each normalized extension ideal with the boundary equality is the unit ideal. The bracket equations with the same endpoints admit a family if the boundary equality is dropped.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+          "artifact_hash": "sha256:dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+          "title": "Partial-degree gcd four forces degrees at least 36 and 52",
+          "scope": "In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four, the integer j of the polynomial normal form is at least four. Thus those partial degrees are at least 36 and 52 in increasing order.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+          "title": "Planar inversion through common partial degree twenty-nine",
+          "scope": "Over any characteristic-zero field, a polynomial pair with nonzero constant Jacobian and degrees at most 29 in one common source variable generates the plane polynomial ring. There is no bound on the degrees in the other variable.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+          "artifact_hash": "sha256:dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+          "title": "Sextic inversion from a quintic generic fibre chart with a common leading zero",
+          "scope": "For a characteristic-zero Keller triple assume the generic R-level admits an everywhere geometric rank-two polynomial plane chart over K(t) on which P,Q have degree at most 29 in a common parameter. Then the triple is invertible. For sextics it suffices that the chart have degree at most five in this parameter with leading vector annihilated by both degree-six parts.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -61483,6 +61608,23 @@
           "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^28 H is constant in three independent constant directions w.",
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE",
+          "title": "Three directional derivative bounds through twenty-nine give four-variable Hessian inversion",
+          "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^30 H is constant in three independent constant directions w.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
           "checker": null,
           "artifact_hash": null,
           "evidence": [],
@@ -87434,6 +87576,23 @@
           "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 27, with unrestricted polynomial coefficient degrees.",
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+          "title": "Common differential orders through twenty-nine force first Weyl generation",
+          "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 29, with unrestricted polynomial coefficient degrees.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
           "checker": null,
           "artifact_hash": null,
           "evidence": [],
@@ -489763,6 +489922,199 @@
           "hessian",
           "jacobian"
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COPRIME-SCALAR-EDGE",
+        "title": "Evidence for scalar edge test for coprime quotient degrees on a fractional lattice",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the two characteristic-zero Keller faces in the lemma with coprime quotient powers and coprime endpoint abscissae, the polynomial mate has degree i times the weight gap divided by L. At any nonzero root of multiplicity m with L/m below that gap the denominator of the scaled scalar slope divides am or bm.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Lemma PlanarCoprimeScalarEdge."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+        "title": "Evidence for all six primitive corner rows at partial degrees (21,28) are impossible",
+        "kind": "source",
+        "status": "proved",
+        "scope": "A characteristic-zero planar Keller pair with partial degrees (21,28) in one common source variable is invertible. The scalar denominators are incompatible at all six primitive corner rows.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Proposition PlanarTwentyOneTwentyEightExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+            "sha256": "dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+            "locator": "corners"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+        "title": "Evidence for polynomial normal form with boundary equality from partial-degree gcd four",
+        "kind": "source",
+        "status": "proved",
+        "scope": "If a characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four is noninvertible, those degrees are 4(2j+1), 4(3j+1) for a positive integer j. The polynomial normal form (2) holds over the algebraic closure, including the two coefficient equalities at the boundary, without any global minimality hypothesis.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Theorem PlanarFourNormalForm."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+        "title": "Evidence for two leading possibilities at j equal to two fail the boundary equality",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In characteristic zero the polynomial normal form (2) at j equal to two is impossible. Each normalized extension ideal with the boundary equality is the unit ideal. The bracket equations with the same endpoints admit a family if the boundary equality is dropped.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Proposition PlanarFourSecondExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+            "sha256": "dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+            "locator": "extension"
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+            "sha256": "4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+            "locator": "singular"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+        "title": "Evidence for partial-degree gcd four forces degrees at least 36 and 52",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four, the integer j of the polynomial normal form is at least four. Thus those partial degrees are at least 36 and 52 in increasing order.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Corollary PlanarFourQuotientFloor."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+        "title": "Evidence for planar inversion through common partial degree twenty-nine",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over any characteristic-zero field, a polynomial pair with nonzero constant Jacobian and degrees at most 29 in one common source variable generates the plane polynomial ring. There is no bound on the degrees in the other variable.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Theorem PlanarCommonPartialDegreeTwentyNine."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+            "sha256": "dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+            "locator": "corners"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+        "title": "Evidence for common differential orders through twenty-nine force first weyl generation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 29, with unrestricted polynomial coefficient degrees.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Corollary WeylCommonDifferentialOrderTwentyNine."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "dixmier",
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+        "title": "Evidence for sextic inversion from a quintic generic fibre chart with a common leading zero",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a characteristic-zero Keller triple assume the generic R-level admits an everywhere geometric rank-two polynomial plane chart over K(t) on which P,Q have degree at most 29 in a common parameter. Then the triple is invertible. For sextics it suffices that the chart have degree at most five in this parameter with leading vector annihilated by both degree-six parts.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Corollary SexticQuinticGenericFibreChart."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE",
+        "title": "Evidence for three directional derivative bounds through twenty-nine give four-variable hessian inversion",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^30 H is constant in three independent constant directions w.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "locator": "Corollary HessianDirectionalDegreeTwentyNine."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "hessian",
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -762652,6 +763004,163 @@
           "locator": "Corollary PlanarTwoDegree135Shapes."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COPRIME-SCALAR-EDGE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS"
+        ],
+        "conclusion": "JAC-PLANE-COPRIME-SCALAR-EDGE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Lemma PlanarCoprimeScalarEdge."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+          "JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+          "EXT-JC2-DEGREE-100",
+          "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+          "DIX-JAC-AXIS-LEADING-FACTOR-ROOT-TRANSLATION",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-THREE"
+        ],
+        "conclusion": "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Proposition PlanarTwentyOneTwentyEightExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+          "JAC-PLANE-COPRIME-SCALAR-EDGE",
+          "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Theorem PlanarFourNormalForm."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Proposition PlanarFourSecondExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+          "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+          "EXT-JC2-DEGREE-100",
+          "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+          "JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Corollary PlanarFourQuotientFloor."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+          "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+          "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+          "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+          "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Theorem PlanarCommonPartialDegreeTwentyNine."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+        "premises": [
+          "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+          "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN"
+        ],
+        "conclusion": "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Corollary WeylCommonDifferentialOrderTwentyNine."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+        "premises": [
+          "EVIDENCE-JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+          "JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS"
+        ],
+        "conclusion": "JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Corollary SexticQuinticGenericFibreChart."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE",
+        "premises": [
+          "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+          "OWN-TANG-STRUCTURAL-AUDIT",
+          "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN"
+        ],
+        "conclusion": "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "locator": "Corollary HessianDirectionalDegreeTwentyNine."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -843767,6 +844276,15 @@
                 "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
                 "JAC-PLANE-TWO-DEGREE-135-SHAPES"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+              "locator": "Gcd four and recovery of the original source, Proposition 6.4, Corollaries 7.4 and 7.10 and comparison with Theorem 8.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+                "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM"
+              ]
             }
           ],
           "verification": "source_read",
@@ -873843,6 +874361,14 @@
               "role": "context",
               "nodes": [
                 "SRC-OREVKOV-TWENTY-ONE-POLYNOMIAL-SYSTEMS"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+              "locator": "Two leading possibilities and their extensions, Section 3.5",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION"
               ]
             }
           ]
@@ -1229043,6 +1229569,132 @@
           "statements": [],
           "gaps": [],
           "explanation": "Twelve primitive corner rows, scalar trace unit ideal, negative Laurent coefficients, squarefree quartic and two exact degree-135 ideals."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
+          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-COPRIME-SCALAR-EDGE",
+            "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+            "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+            "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+            "JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+            "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+            "JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+            "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-COPRIME-SCALAR-EDGE",
+            "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+            "EVIDENCE-JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+            "JAC-PLANE-COPRIME-SCALAR-EDGE",
+            "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+            "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+            "EXT-JC2-DEGREE-100",
+            "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+            "DIX-JAC-AXIS-LEADING-FACTOR-ROOT-TRANSLATION",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-THREE",
+            "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+            "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+            "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
+            "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+            "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+            "JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+            "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+            "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+            "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+            "EVIDENCE-JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR",
+            "JAC-SEXTIC-QUARTIC-GENERIC-FIBRE-CHART-UNRESTRICTED-COEFFICIENTS",
+            "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE",
+            "OWN-TANG-STRUCTURAL-AUDIT",
+            "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlanarCoprimeScalarEdge.",
+              "nodes": [
+                "JAC-PLANE-COPRIME-SCALAR-EDGE"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarTwentyOneTwentyEightExclusion.",
+              "nodes": [
+                "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarFourNormalForm.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarFourSecondExclusion.",
+              "nodes": [
+                "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarFourQuotientFloor.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarCommonPartialDegreeTwentyNine.",
+              "nodes": [
+                "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE"
+              ]
+            },
+            {
+              "locator": "Corollary WeylCommonDifferentialOrderTwentyNine.",
+              "nodes": [
+                "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE"
+              ]
+            },
+            {
+              "locator": "Corollary SexticQuinticGenericFibreChart.",
+              "nodes": [
+                "JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR"
+              ]
+            },
+            {
+              "locator": "Corollary HessianDirectionalDegreeTwentyNine.",
+              "nodes": [
+                "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Scalar slope lemma, six gcd-seven rows, gcd-four chart and polynomial agreement, extension ideals, partial-degree theorem and transfers."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
+          "sha256": "dfcb1e9386b91315cbe4c0ff3bb35b57188800e7bde5b4d02c79716eb3f00cfd",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+            "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Partial-degree list, six corner rows, top equations, two rational unit ideals and control. Imports the pinned Singular interface of the degree-27 checker."
         }
       ]
     },

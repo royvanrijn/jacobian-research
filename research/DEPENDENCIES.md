@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21243 claim/source nodes, 17267 implication rules and 152 documented equivalence components. conditional: 200; falsified: 46; open: 741; proved: 20256.
+The graph contains 21261 claim/source nodes, 17276 implication rules and 152 documented equivalence components. conditional: 200; falsified: 46; open: 741; proved: 20274.
 
 The complete endpoint inventory contains 925 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3718,6 +3718,13 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-TWO-DEGREE-135-SHAPES](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-COPRIME-SCALAR-EDGE](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
+| [JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4254,7 +4261,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1280 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1296 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -4387,6 +4394,7 @@ Restricted Hessian classes, polynomial graphs and formal termination.
 | [HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-THREE](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) | proved | complete | none in declared routes |
 | [HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) | proved | complete | none in declared routes |
 | [HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) | proved | complete | none in declared routes |
+| [HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4413,84 +4421,6 @@ Restricted Hessian classes, polynomial graphs and formal termination.
 
 ```mermaid
 flowchart LR
-  subgraph e0["PLANE-INVERSE-TRACE-ENERGY-<br/>EQUIVALENCES<br/>independent grounding required"]
-  n72["DIX-GAP-RANK2-BOUNDED-GAUGE<br/>open<br/>OR routes"]
-  class n72 open
-  n73["GAP-AUTOMATIC-T3-PERFECTION<br/>open"]
-  class n73 open
-  n74["GAP-HESSIAN-AUTOMATIC-ONE-<br/>VELOCITY-CODIFFERENT<br/>open<br/>OR routes"]
-  class n74 open
-  n75["GOAL-DIX-GENERALIZED-DC1<br/>open"]
-  class n75 open
-  n76(["GOAL-DIX-RANK2-POSITIONAL<br/>open"])
-  class n76 open
-  n77(["GOAL-HC4<br/>open<br/>OR routes"])
-  class n77 open
-  n78(["GOAL-JC2<br/>open<br/>OR routes"])
-  class n78 open
-  n79["HESS-GAP-ACTUAL-L4<br/>open"]
-  class n79 open
-  n80["HESS-GAP-FULL-CODIFFERENT-<br/>MULTIPLICATION<br/>open<br/>OR routes"]
-  class n80 open
-  n81["JAC-GAP-DERIVATIVE-INTEGRALITY<br/>open<br/>OR routes"]
-  class n81 open
-  n82(["JAC-WITT-ALL-SEED-UNIFORM-<br/>DEPTH<br/>open"])
-  class n82 open
-  r0{"AND<br/>JC2-TO-SIXTH-TRACE-PERFECTION<br/>blocked"}
-  class r0 open
-  r1{"AND<br/>GENERIC-FIRST-VELOCITY-<br/>LANDING-TO-ONE-CODIFFERENT-<br/>VELOCITY<br/>+1 omitted proof premise<br/>blocked"}
-  class r1 open
-  r2{"AND<br/>JC2-TO-ONE-CODIFFERENT-<br/>VELOCITY<br/>+1 omitted proof premise<br/>blocked"}
-  class r2 open
-  r3{"AND<br/>JC2-AND-ADAMUS-HAJTO-TO-HC4<br/>+1 omitted proof premise<br/>blocked"}
-  class r3 open
-  r4{"AND<br/>JC2-AND-TANG-TO-HC4<br/>+1 omitted proof premise<br/>blocked"}
-  class r4 open
-  r5{"AND<br/>LEAN-JC2-TO-HC4<br/>blocked"}
-  class r5 open
-  r6{"AND<br/>DIX-RANK2-POSITIONAL-TO-JC2<br/>+1 omitted proof premise<br/>blocked"}
-  class r6 open
-  r7{"AND<br/>FULL-CODIFFERENT-TO-JC2-EQUIV<br/>+3 omitted proof premises<br/>blocked"}
-  class r7 open
-  r8{"AND<br/>GENERIC-FIRST-VELOCITY-<br/>LANDING-TO-JC2<br/>+2 omitted proof premises<br/>blocked"}
-  class r8 open
-  r9{"AND<br/>HC4-TO-JC2<br/>blocked"}
-  class r9 open
-  r10{"AND<br/>KF-GENERALIZED-DC1-AND-DENSE-<br/>OPEN-GRAPHS-TO-JC2<br/>+2 omitted proof premises<br/>blocked"}
-  class r10 open
-  r11{"AND<br/>KF-GENERALIZED-DC1-AND-<br/>FAITHFUL-GRAPHS-TO-JC2<br/>+2 omitted proof premises<br/>blocked"}
-  class r11 open
-  r12{"AND<br/>LEAN-HC4-TO-JC2<br/>blocked"}
-  class r12 open
-  r13{"AND<br/>ONE-CODIFFERENT-VELOCITY-TO-<br/>JC2<br/>+1 omitted proof premise<br/>blocked"}
-  class r13 open
-  r14{"AND<br/>RANK2-BOUNDED-GAUGE-TO-JC2<br/>+1 omitted proof premise<br/>blocked"}
-  class r14 open
-  r15{"AND<br/>SIXTH-TRACE-PERFECTION-TO-JC2<br/>blocked"}
-  class r15 open
-  r16{"AND<br/>SIXTH-TRACE-TO-JC2-EQUIV<br/>+1 omitted proof premise<br/>blocked"}
-  class r16 open
-  r17{"AND<br/>WITT-EQUIV-JAC-WITT-ALL-SEED-<br/>UNIFORM-DEPTH-TO-GOAL-JC2<br/>+1 omitted proof premise<br/>blocked"}
-  class r17 open
-  r18{"AND<br/>JC2-TO-ACTUAL-L4<br/>blocked"}
-  class r18 open
-  r19{"AND<br/>ACTUAL-L4-TO-CODIFFERENT-EQUIV<br/>+1 omitted proof premise<br/>blocked"}
-  class r19 open
-  r20{"AND<br/>JC2-TO-FULL-CODIFFERENT<br/>blocked"}
-  class r20 open
-  r21{"AND<br/>JC2-TO-RANK2-COTANGENT-<br/>BOUNDED-GAUGE<br/>+1 omitted proof premise<br/>blocked"}
-  class r21 open
-  r22{"AND<br/>JC2-TO-KF-GENERALIZED-DC1<br/>blocked"}
-  class r22 open
-  r23{"AND<br/>JC2-TO-DIX-RANK2-POSITIONAL<br/>+1 omitted proof premise<br/>blocked"}
-  class r23 open
-  r24{"AND<br/>JC2-TO-GENERIC-FIRST-VELOCITY-<br/>LANDING<br/>blocked"}
-  class r24 open
-  r25{"AND<br/>ONE-CODIFFERENT-VELOCITY-TO-<br/>DERIVATIVE-INTEGRALITY<br/>+1 omitted proof premise<br/>blocked"}
-  class r25 open
-  r26{"AND<br/>WITT-EQUIV-GOAL-JC2-TO-JAC-<br/>WITT-ALL-SEED-UNIFORM-DEPTH<br/>+1 omitted proof premise<br/>blocked"}
-  class r26 open
-  end
   n0["HESSIAN-DIRECT-REPLICA-INDEX<br/>proved"]
   class n0 proved
   n1["HESSIAN-REDUCED-BRANCH<br/>proved"]
@@ -4635,404 +4565,351 @@ flowchart LR
   class n70 proved
   n71["HESSIAN-GLOBAL-CONDUCTOR-<br/>SIXTEEN-EXCLUSION<br/>proved"]
   class n71 proved
-  n83["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-THREE<br/>proved"]
-  class n83 proved
-  n84["HESSIAN-GLOBAL-CONDUCTOR-<br/>EIGHTEEN-EXCLUSION<br/>proved"]
-  class n84 proved
-  n85["HESSIAN-GLOBAL-CONDUCTOR-<br/>TWENTY-EXCLUSION<br/>proved"]
-  class n85 proved
-  n86["HESSIAN-COORDINATE-CONDUCTOR<br/>proved"]
-  class n86 proved
-  n87["HESSIAN-GENERIC-SOURCE-LINE-<br/>TRANSVERSE-COLLISIONS<br/>proved"]
-  class n87 proved
-  n88["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-SIX<br/>proved"]
-  class n88 proved
-  n89["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-SEVEN<br/>proved"]
-  class n89 proved
-  n78 --> r0
-  r0 --> n73
-  n81 --> r1
-  r1 --> n74
-  n78 --> r2
-  r2 --> n74
-  n78 --> r3
+  n72["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-THREE<br/>proved"]
+  class n72 proved
+  n73["HESSIAN-GLOBAL-CONDUCTOR-<br/>EIGHTEEN-EXCLUSION<br/>proved"]
+  class n73 proved
+  n74["HESSIAN-GLOBAL-CONDUCTOR-<br/>TWENTY-EXCLUSION<br/>proved"]
+  class n74 proved
+  n75["HESSIAN-COORDINATE-CONDUCTOR<br/>proved"]
+  class n75 proved
+  n76["HESSIAN-GENERIC-SOURCE-LINE-<br/>TRANSVERSE-COLLISIONS<br/>proved"]
+  class n76 proved
+  n77["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-SIX<br/>proved"]
+  class n77 proved
+  n78["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-SEVEN<br/>proved"]
+  class n78 proved
+  n79["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-NINE<br/>proved"]
+  class n79 proved
+  r0{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r0 proved
+  r0 --> n70
+  r1{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-NINE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r1 proved
+  n78 --> r1
+  r1 --> n79
+  r2{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-SEVEN<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r2 proved
+  n77 --> r2
+  r2 --> n78
+  r3{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-SIX<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r3 proved
+  n70 --> r3
   r3 --> n77
-  n78 --> r4
-  r4 --> n77
-  n78 --> r5
-  r5 --> n77
-  n76 --> r6
-  r6 --> n78
-  n80 --> r7
-  r7 --> n78
-  n81 --> r8
-  n7 --> r8
-  r8 --> n78
-  n77 --> r9
-  r9 --> n78
-  n75 --> r10
-  r10 --> n78
-  n75 --> r11
-  r11 --> n78
-  n77 --> r12
-  r12 --> n78
-  n74 --> r13
-  r13 --> n78
-  n72 --> r14
-  r14 --> n78
-  n32 --> r15
-  n73 --> r15
-  r15 --> n78
-  n73 --> r16
-  r16 --> n78
-  n82 --> r17
-  r17 --> n78
-  n78 --> r18
-  r18 --> n79
-  n79 --> r19
-  r19 --> n80
-  n78 --> r20
-  r20 --> n80
-  n78 --> r21
-  r21 --> n72
-  n78 --> r22
-  r22 --> n75
-  n78 --> r23
-  r23 --> n76
-  n78 --> r24
-  r24 --> n81
-  n74 --> r25
-  r25 --> n81
-  n78 --> r26
-  r26 --> n82
-  r27{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r4{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-THREE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r4 proved
+  n70 --> r4
+  r4 --> n72
+  r5{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>EIGHTEENTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r5 proved
+  n65 --> r5
+  r5 --> n68
+  r6{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>TWELFTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r6 proved
+  r6 --> n65
+  r7{"AND<br/>DERIVE-HESS-HC4-THREE-BOUNDED-<br/>DIRECTIONS-MAX11<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r7 proved
+  r7 --> n60
+  r8{"AND<br/>DERIVE-HESSIAN-ALL-UNRAMIFIED-<br/>OMITTED-PRIMES-SMOOTH<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  class r8 proved
+  r8 --> n5
+  r9{"AND<br/>DERIVE-HESSIAN-CANONICAL-<br/>COMPLETION-TOPOLOGY<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  class r9 proved
+  r9 --> n8
+  r10{"AND<br/>DERIVE-HESSIAN-CODIFFERENT-<br/>DERIVATION-PREIMAGES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r10 proved
+  n1 --> r10
+  r10 --> n9
+  r11{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-HAMILTONIAN<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  class r11 proved
+  r11 --> n6
+  r12{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-ROOT-CHARTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r12 proved
+  n8 --> r12
+  n6 --> r12
+  r12 --> n27
+  r13{"AND<br/>DERIVE-HESSIAN-COMMON-SOURCE-<br/>PENCIL<br/>+1 pinned source<br/>proved"}
+  class r13 proved
+  n49 --> r13
+  n8 --> r13
+  n27 --> r13
+  n6 --> r13
+  r13 --> n53
+  r14{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r14 proved
+  r14 --> n34
+  r15{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-NORM-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  class r15 proved
+  r15 --> n4
+  r16{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+2 omitted proof premises<br/>proved"}
+  class r16 proved
+  r16 --> n12
+  r17{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r17 proved
+  r17 --> n35
+  r18{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-SEPTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r18 proved
+  r18 --> n36
+  r19{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-SEXTIC-NONIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r19 proved
+  r19 --> n37
+  r20{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  class r20 proved
+  r20 --> n13
+  r21{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CABLE-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r21 proved
+  r21 --> n38
+  r22{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-OCTIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  class r22 proved
+  n47 --> r22
+  r22 --> n52
+  r23{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-ORDER-<br/>ALTERNATE-EMBEDDINGS<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r23 proved
+  n26 --> r23
+  r23 --> n48
+  r24{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-DEGREE-NINE-CABLE-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r24 proved
+  r24 --> n39
+  r25{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
+  class r25 proved
+  n25 --> r25
+  r25 --> n45
+  r26{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-HYPERELLIPTIC-<br/>EMBEDDING-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  class r26 proved
+  r26 --> n45
+  r27{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r27 proved
-  r27 --> n70
-  r28{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-SEVEN<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r27 --> n40
+  r28{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-THREE-STAGE-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
   class r28 proved
-  n88 --> r28
-  r28 --> n89
-  r29{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-SIX<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r28 --> n41
+  r29{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>SIXTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r29 proved
-  n70 --> r29
-  r29 --> n88
-  r30{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-THREE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r29 --> n51
+  r30{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-CABLE-EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
   class r30 proved
-  n70 --> r30
-  r30 --> n83
-  r31{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>EIGHTEENTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r30 --> n42
+  r31{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-HYPERELLIPTIC-CUBIC-<br/>EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
   class r31 proved
-  n65 --> r31
-  r31 --> n68
-  r32{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>TWELFTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r31 --> n43
+  r32{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-QUARTIC-QUINTIC-<br/>EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
   class r32 proved
-  r32 --> n65
-  r33{"AND<br/>DERIVE-HESS-HC4-THREE-BOUNDED-<br/>DIRECTIONS-MAX11<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r32 --> n44
+  r33{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-CUBIC-UNDECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r33 proved
-  r33 --> n60
-  r34{"AND<br/>DERIVE-HESSIAN-ALL-UNRAMIFIED-<br/>OMITTED-PRIMES-SMOOTH<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r33 --> n14
+  r34{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r34 proved
-  r34 --> n5
-  r35{"AND<br/>DERIVE-HESSIAN-CANONICAL-<br/>COMPLETION-TOPOLOGY<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r34 --> n15
+  r35{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUARTIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r35 proved
-  r35 --> n8
-  r36{"AND<br/>DERIVE-HESSIAN-CODIFFERENT-<br/>DERIVATION-PREIMAGES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r35 --> n16
+  r36{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUINTIC-SEXTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r36 proved
-  n1 --> r36
-  r36 --> n9
-  r37{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-HAMILTONIAN<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r36 --> n17
+  r37{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-SEXTIC-NONIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r37 proved
-  r37 --> n6
-  r38{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-ROOT-CHARTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r37 --> n18
+  r38{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r38 proved
-  n8 --> r38
-  n6 --> r38
-  r38 --> n27
-  r39{"AND<br/>DERIVE-HESSIAN-COMMON-SOURCE-<br/>PENCIL<br/>+1 pinned source<br/>proved"}
+  r38 --> n19
+  r39{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-FIVE-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r39 proved
-  n49 --> r39
-  n8 --> r39
-  n27 --> r39
-  n6 --> r39
-  r39 --> n53
-  r40{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r39 --> n20
+  r40{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-TEN-FIVE-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r40 proved
-  r40 --> n34
-  r41{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-NORM-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r40 --> n21
+  r41{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-QUARTIC-TETRADECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r41 proved
-  r41 --> n4
-  r42{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+2 omitted proof premises<br/>proved"}
+  r41 --> n22
+  r42{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-TWELVE-EIGHT-SIX-<br/>ELEVEN-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r42 proved
-  r42 --> n12
-  r43{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r42 --> n23
+  r43{"AND<br/>DERIVE-HESSIAN-COORDINATE-<br/>CONDUCTOR<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
-  r43 --> n35
-  r44{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-SEPTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n74 --> r43
+  r43 --> n75
+  r44{"AND<br/>DERIVE-HESSIAN-CUBIC-QUINTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r44 proved
-  r44 --> n36
-  r45{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-SEXTIC-NONIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r44 --> n33
+  r45{"AND<br/>DERIVE-HESSIAN-DIRECT-REPLICA-<br/>INDEX<br/>+1 pinned source<br/>proved"}
   class r45 proved
-  r45 --> n37
-  r46{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r45 --> n0
+  r46{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>CONDUCTOR-COLLISION-SCHEME<br/>+1 omitted proof premise<br/>proved"}
   class r46 proved
-  r46 --> n13
-  r47{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CABLE-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r46 --> n24
+  r47{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>DEGREE-TWO-ELEMENT-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
   class r47 proved
-  r47 --> n38
-  r48{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-OCTIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r47 --> n25
+  r48{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>THREE-TWO-LAURENT-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r48 proved
-  n47 --> r48
-  r48 --> n52
-  r49{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-ORDER-<br/>ALTERNATE-EMBEDDINGS<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r48 --> n26
+  r49{"AND<br/>DERIVE-HESSIAN-ENTIRE-ETALE-<br/>CYCLIC-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r49 proved
-  n26 --> r49
-  r49 --> n48
-  r50{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-DEGREE-NINE-CABLE-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n56 --> r49
+  n53 --> r49
+  n27 --> r49
+  n8 --> r49
+  n0 --> r49
+  r49 --> n59
+  r50{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-DOUBLE-MARKED-TRACE-POLE<br/>proved"}
   class r50 proved
-  r50 --> n39
-  r51{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
+  n58 --> r50
+  n9 --> r50
+  r50 --> n62
+  r51{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-MINIMAL-WEIGHT-BOUNDARY-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r51 proved
-  n25 --> r51
-  r51 --> n45
-  r52{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-HYPERELLIPTIC-<br/>EMBEDDING-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n64 --> r51
+  n58 --> r51
+  r51 --> n67
+  r52{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-SOURCE-DEGREE-BOUND<br/>+2 omitted proof premises<br/>proved"}
   class r52 proved
-  r52 --> n45
-  r53{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n58 --> r52
+  r52 --> n63
+  r53{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WEIGHTED-DEGREE-BOUND<br/>+3 omitted proof premises<br/>proved"}
   class r53 proved
-  r53 --> n40
-  r54{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-THREE-STAGE-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
+  n58 --> r53
+  r53 --> n64
+  r54{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WHOLE-CHART-AND-IMAGE<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r54 proved
-  r54 --> n41
-  r55{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>SIXTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n55 --> r54
+  n2 --> r54
+  r54 --> n58
+  r55{"AND<br/>DERIVE-HESSIAN-FIRST-SOURCE-<br/>FIELD<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r55 proved
-  r55 --> n51
-  r56{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-CABLE-EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
+  r55 --> n7
+  r56{"AND<br/>DERIVE-HESSIAN-GENERIC-SOURCE-<br/>LINE-TRANSVERSE-COLLISIONS<br/>+1 omitted proof premise<br/>proved"}
   class r56 proved
-  r56 --> n42
-  r57{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-HYPERELLIPTIC-CUBIC-<br/>EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
+  n24 --> r56
+  n74 --> r56
+  r56 --> n76
+  r57{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-EIGHTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r57 proved
-  r57 --> n43
-  r58{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-QUARTIC-QUINTIC-<br/>EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
+  n71 --> r57
+  n34 --> r57
+  n36 --> r57
+  n35 --> r57
+  n37 --> r57
+  r57 --> n73
+  r58{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-FOURTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r58 proved
-  r58 --> n44
-  r59{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-CUBIC-UNDECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n66 --> r58
+  n25 --> r58
+  n38 --> r58
+  n52 --> r58
+  n48 --> r58
+  n41 --> r58
+  n39 --> r58
+  n40 --> r58
+  r58 --> n69
+  r59{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-SIXTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r59 proved
-  r59 --> n14
-  r60{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n69 --> r59
+  n51 --> r59
+  r59 --> n71
+  r60{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r60 proved
-  r60 --> n15
-  r61{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUARTIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n57 --> r60
+  n46 --> r60
+  n33 --> r60
+  r60 --> n61
+  r61{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWELVE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r61 proved
-  r61 --> n16
-  r62{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUINTIC-SEXTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n61 --> r61
+  n43 --> r61
+  n44 --> r61
+  n42 --> r61
+  n25 --> r61
+  r61 --> n66
+  r62{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWENTY-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r62 proved
-  r62 --> n17
-  r63{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-SEXTIC-NONIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n73 --> r62
+  n17 --> r62
+  n14 --> r62
+  n16 --> r62
+  n18 --> r62
+  r62 --> n74
+  r63{"AND<br/>DERIVE-HESSIAN-GLOBAL-OCTIC-<br/>CONDUCTOR-EXCLUSION<br/>+4 omitted proof premises<br/>proved"}
   class r63 proved
-  r63 --> n18
-  r64{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n33 --> r63
+  n25 --> r63
+  r63 --> n57
+  r64{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r64 proved
-  r64 --> n19
-  r65{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-FIVE-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r64 --> n46
+  r65{"AND<br/>DERIVE-HESSIAN-OCTIC-<br/>HYPERELLIPTIC-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
   class r65 proved
-  r65 --> n20
-  r66{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-TEN-FIVE-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n25 --> r65
+  r65 --> n46
+  r66{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>TARGET-COORDINATE-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
   class r66 proved
-  r66 --> n21
-  r67{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-QUARTIC-TETRADECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r66 --> n47
+  r67{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>COORDINATE-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
   class r67 proved
-  r67 --> n22
-  r68{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-TWELVE-EIGHT-SIX-<br/>ELEVEN-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n25 --> r67
+  r67 --> n47
+  r68{"AND<br/>DERIVE-HESSIAN-INDIVIDUAL-<br/>BOUNDARY-COORDINATES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r68 proved
-  r68 --> n23
-  r69{"AND<br/>DERIVE-HESSIAN-COORDINATE-<br/>CONDUCTOR<br/>+1 omitted proof premise<br/>proved"}
+  n8 --> r68
+  n27 --> r68
+  r68 --> n49
+  r69{"AND<br/>DERIVE-HESSIAN-LOGARITHMIC-<br/>TRACE-DEFECT<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r69 proved
-  n85 --> r69
-  r69 --> n86
-  r70{"AND<br/>DERIVE-HESSIAN-CUBIC-QUINTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n9 --> r69
+  n1 --> r69
+  r69 --> n29
+  r70{"AND<br/>SOURCE-ROUTE-HESSIAN-MOMENT-<br/>TRACE<br/>+1 omitted proof premise<br/>proved"}
   class r70 proved
-  r70 --> n33
-  r71{"AND<br/>DERIVE-HESSIAN-DIRECT-REPLICA-<br/>INDEX<br/>+1 pinned source<br/>proved"}
+  r70 --> n32
+  r71{"AND<br/>DERIVE-HESSIAN-PLINTH-AND-<br/>INVARIANT-REPLICA-EXTENSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r71 proved
-  r71 --> n0
-  r72{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>CONDUCTOR-COLLISION-SCHEME<br/>+1 omitted proof premise<br/>proved"}
+  n53 --> r71
+  n27 --> r71
+  n6 --> r71
+  n9 --> r71
+  r71 --> n54
+  r72{"AND<br/>SOURCE-ROUTE-HESSIAN-QUINTIC-<br/>GRAPH<br/>+1 omitted proof premise<br/>proved"}
   class r72 proved
-  r72 --> n24
-  r73{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>DEGREE-TWO-ELEMENT-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
+  r72 --> n50
+  r73{"AND<br/>DERIVE-HESSIAN-RAMIFIED-FOLD-<br/>COMMON-POLES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r73 proved
-  r73 --> n25
-  r74{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>THREE-TWO-LAURENT-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n53 --> r73
+  r73 --> n55
+  r74{"AND<br/>DERIVE-HESSIAN-REDUCED-BRANCH<br/>+1 pinned source<br/>proved"}
   class r74 proved
-  r74 --> n26
-  r75{"AND<br/>DERIVE-HESSIAN-ENTIRE-ETALE-<br/>CYCLIC-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r74 --> n1
+  r75{"AND<br/>DERIVE-HESSIAN-REPLICA-SOURCE-<br/>IMAGE<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r75 proved
-  n56 --> r75
-  n53 --> r75
-  n27 --> r75
-  n8 --> r75
-  n0 --> r75
-  r75 --> n59
-  r76{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-DOUBLE-MARKED-TRACE-POLE<br/>proved"}
+  n10 --> r75
+  r75 --> n31
+  r76{"AND<br/>SOURCE-ROUTE-HESSIAN-RICCI-<br/>FLAT<br/>+1 omitted proof premise<br/>proved"}
   class r76 proved
-  n58 --> r76
-  n9 --> r76
-  r76 --> n62
-  r77{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-MINIMAL-WEIGHT-BOUNDARY-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r76 --> n11
+  r77{"AND<br/>DERIVE-HESSIAN-ROOT-CHART-<br/>CYCLIC-KELLER-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r77 proved
-  n64 --> r77
-  n58 --> r77
-  r77 --> n67
-  r78{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-SOURCE-DEGREE-BOUND<br/>+2 omitted proof premises<br/>proved"}
+  n53 --> r77
+  n27 --> r77
+  n8 --> r77
+  r77 --> n56
+  r78{"AND<br/>DERIVE-HESSIAN-SOURCE-<br/>COORDINATE-COMPLETIONS<br/>+1 pinned source<br/>proved"}
   class r78 proved
-  n58 --> r78
-  r78 --> n63
-  r79{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WEIGHTED-DEGREE-BOUND<br/>+3 omitted proof premises<br/>proved"}
+  r78 --> n2
+  r79{"AND<br/>DERIVE-HESSIAN-SOURCE-REGULAR-<br/>INTERMEDIATE-ALGEBRA<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r79 proved
-  n58 --> r79
-  r79 --> n64
-  r80{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WHOLE-CHART-AND-IMAGE<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r79 --> n10
+  r80{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>INVARIANTS-AND-TRACE-TRANSPORT<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r80 proved
-  n55 --> r80
-  n2 --> r80
-  r80 --> n58
-  r81{"AND<br/>DERIVE-HESSIAN-FIRST-SOURCE-<br/>FIELD<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n0 --> r80
+  n9 --> r80
+  n1 --> r80
+  r80 --> n30
+  r81{"AND<br/>DERIVE-HESSIAN-UNRAMIFIED-<br/>RESIDUE-DEGREE<br/>+1 pinned source<br/>proved"}
   class r81 proved
-  r81 --> n7
-  r82{"AND<br/>DERIVE-HESSIAN-GENERIC-SOURCE-<br/>LINE-TRANSVERSE-COLLISIONS<br/>+1 omitted proof premise<br/>proved"}
+  n8 --> r81
+  r81 --> n28
+  r82{"AND<br/>DERIVE-HESSIAN-VALUATION-ONLY-<br/>COORDINATE-COUNTERCONTROL<br/>+1 pinned source<br/>proved"}
   class r82 proved
-  n24 --> r82
-  n85 --> r82
-  r82 --> n87
-  r83{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-EIGHTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r83 proved
-  n71 --> r83
-  n34 --> r83
-  n36 --> r83
-  n35 --> r83
-  n37 --> r83
-  r83 --> n84
-  r84{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-FOURTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r84 proved
-  n66 --> r84
-  n25 --> r84
-  n38 --> r84
-  n52 --> r84
-  n48 --> r84
-  n41 --> r84
-  n39 --> r84
-  n40 --> r84
-  r84 --> n69
-  r85{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-SIXTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r85 proved
-  n69 --> r85
-  n51 --> r85
-  r85 --> n71
-  r86{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r86 proved
-  n57 --> r86
-  n46 --> r86
-  n33 --> r86
-  r86 --> n61
-  r87{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWELVE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r87 proved
-  n61 --> r87
-  n43 --> r87
-  n44 --> r87
-  n42 --> r87
-  n25 --> r87
-  r87 --> n66
-  r88{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWENTY-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r88 proved
-  n84 --> r88
-  n17 --> r88
-  n14 --> r88
-  n16 --> r88
-  n18 --> r88
-  r88 --> n85
-  r89{"AND<br/>DERIVE-HESSIAN-GLOBAL-OCTIC-<br/>CONDUCTOR-EXCLUSION<br/>+4 omitted proof premises<br/>proved"}
-  class r89 proved
-  n33 --> r89
-  n25 --> r89
-  r89 --> n57
-  r90{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
-  class r90 proved
-  r90 --> n46
-  r91{"AND<br/>DERIVE-HESSIAN-OCTIC-<br/>HYPERELLIPTIC-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
-  class r91 proved
-  n25 --> r91
-  r91 --> n46
-  r92{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>TARGET-COORDINATE-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
-  class r92 proved
-  r92 --> n47
-  r93{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>COORDINATE-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
-  class r93 proved
-  n25 --> r93
-  r93 --> n47
-  r94{"AND<br/>DERIVE-HESSIAN-INDIVIDUAL-<br/>BOUNDARY-COORDINATES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
-  class r94 proved
-  n8 --> r94
-  n27 --> r94
-  r94 --> n49
-  r95{"AND<br/>DERIVE-HESSIAN-LOGARITHMIC-<br/>TRACE-DEFECT<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
-  class r95 proved
-  n9 --> r95
-  n1 --> r95
-  r95 --> n29
-  r96{"AND<br/>SOURCE-ROUTE-HESSIAN-MOMENT-<br/>TRACE<br/>+1 omitted proof premise<br/>proved"}
-  class r96 proved
-  r96 --> n32
-  r97{"AND<br/>DERIVE-HESSIAN-PLINTH-AND-<br/>INVARIANT-REPLICA-EXTENSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
-  class r97 proved
-  n53 --> r97
-  n27 --> r97
-  n6 --> r97
-  n9 --> r97
-  r97 --> n54
-  r98{"AND<br/>SOURCE-ROUTE-HESSIAN-QUINTIC-<br/>GRAPH<br/>+1 omitted proof premise<br/>proved"}
-  class r98 proved
-  r98 --> n50
-  r99{"AND<br/>DERIVE-HESSIAN-RAMIFIED-FOLD-<br/>COMMON-POLES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
-  class r99 proved
-  n53 --> r99
-  r99 --> n55
-  r100{"AND<br/>DERIVE-HESSIAN-REDUCED-BRANCH<br/>+1 pinned source<br/>proved"}
-  class r100 proved
-  r100 --> n1
-  r101{"AND<br/>DERIVE-HESSIAN-REPLICA-SOURCE-<br/>IMAGE<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
-  class r101 proved
-  n10 --> r101
-  r101 --> n31
-  r102{"AND<br/>SOURCE-ROUTE-HESSIAN-RICCI-<br/>FLAT<br/>+1 omitted proof premise<br/>proved"}
-  class r102 proved
-  r102 --> n11
-  r103{"AND<br/>DERIVE-HESSIAN-ROOT-CHART-<br/>CYCLIC-KELLER-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
-  class r103 proved
-  n53 --> r103
-  n27 --> r103
-  n8 --> r103
-  r103 --> n56
-  r104{"AND<br/>DERIVE-HESSIAN-SOURCE-<br/>COORDINATE-COMPLETIONS<br/>+1 pinned source<br/>proved"}
-  class r104 proved
-  r104 --> n2
-  r105{"AND<br/>DERIVE-HESSIAN-SOURCE-REGULAR-<br/>INTERMEDIATE-ALGEBRA<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
-  class r105 proved
-  r105 --> n10
-  r106{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>INVARIANTS-AND-TRACE-TRANSPORT<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
-  class r106 proved
-  n0 --> r106
-  n9 --> r106
-  n1 --> r106
-  r106 --> n30
-  r107{"AND<br/>DERIVE-HESSIAN-UNRAMIFIED-<br/>RESIDUE-DEGREE<br/>+1 pinned source<br/>proved"}
-  class r107 proved
-  n8 --> r107
-  r107 --> n28
-  r108{"AND<br/>DERIVE-HESSIAN-VALUATION-ONLY-<br/>COORDINATE-COUNTERCONTROL<br/>+1 pinned source<br/>proved"}
-  class r108 proved
-  r108 --> n3
-  r109{"AND<br/>BOTH-DECK-CASES-TO-GOAL-JC2<br/>+4 omitted proof premises<br/>blocked"}
-  class r109 open
-  r109 --> n78
+  r82 --> n3
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -5041,7 +4918,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 90 statements and 110 routes (357 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (359 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -7480,6 +7357,7 @@ Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstru
 | [DIX-LONG-INVOLUTION-INDEX-BOUND](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) | proved | partial | none in declared routes |
 | [DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) | proved | complete | none in declared routes |
 | [DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) | proved | complete | none in declared routes |
+| [DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -8046,7 +7924,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (748 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (750 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

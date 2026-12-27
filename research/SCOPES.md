@@ -39874,6 +39874,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-COPRIME-SCALAR-EDGE
+
+[Scalar edge test for coprime quotient degrees on a fractional lattice](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** For the two characteristic-zero Keller faces in the lemma with coprime quotient powers and coprime endpoint abscissae, the polynomial mate has degree i times the weight gap divided by L. At any nonzero root of multiplicity m with L/m below that gap the denominator of the scaled scalar slope divides am or bm.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION
+
+[All six primitive corner rows at partial degrees (21,28) are impossible](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** A characteristic-zero planar Keller pair with partial degrees (21,28) in one common source variable is invertible. The scalar denominators are incompatible at all six primitive corner rows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM
+
+[Polynomial normal form with boundary equality from partial-degree gcd four](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** If a characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four is noninvertible, those degrees are 4(2j+1), 4(3j+1) for a positive integer j. The polynomial normal form (2) holds over the algebraic closure, including the two coefficient equalities at the boundary, without any global minimality hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION
+
+[Two leading possibilities at j equal to two fail the boundary equality](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** In characteristic zero the polynomial normal form (2) at j equal to two is impossible. Each normalized extension ideal with the boundary equality is the unit ideal. The bracket equations with the same endpoints admit a family if the boundary equality is dropped.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR
+
+[Partial-degree gcd four forces degrees at least 36 and 52](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four, the integer j of the polynomial normal form is at least four. Thus those partial degrees are at least 36 and 52 in increasing order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE
+
+[Planar inversion through common partial degree twenty-nine](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** Over any characteristic-zero field, a polynomial pair with nonzero constant Jacobian and degrees at most 29 in one common source variable generates the plane polynomial ring. There is no bound on the degrees in the other variable.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-SEXTIC-QUINTIC-GENERIC-FIBRE-CHART-LEADING-VECTOR
+
+[Sextic inversion from a quintic generic fibre chart with a common leading zero](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** For a characteristic-zero Keller triple assume the generic R-level admits an everywhere geometric rank-two polynomial plane chart over K(t) on which P,Q have degree at most 29 in a common parameter. Then the triple is invertible. For sextics it suffices that the chart have degree at most five in this parameter with leading vector annihilated by both degree-six parts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -41616,6 +41714,20 @@ Tracked obligations from the catalogue:
 [Three directional derivative bounds through twenty-seven give four-variable Hessian inversion](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
 
 **Exact scope:** Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^28 H is constant in three independent constant directions w.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-NINE
+
+[Three directional derivative bounds through twenty-nine give four-variable Hessian inversion](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^30 H is constant in three independent constant directions w.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -61999,6 +62111,20 @@ Tracked obligations from the catalogue:
 [Common differential orders through twenty-seven force first Weyl generation](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
 
 **Exact scope:** Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 27, with unrestricted polynomial coefficient degrees.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-NINE
+
+[Common differential orders through twenty-nine force first Weyl generation](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+
+**Exact scope:** Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 29, with unrestricted polynomial coefficient degrees.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

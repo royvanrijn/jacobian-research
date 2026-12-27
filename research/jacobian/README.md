@@ -419,6 +419,13 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | The single-root case in (18,27) enters the degree-135 finite system | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
 | Planar inversion through common partial degree twenty-seven | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
 | Two degree-135 exclusions follow from actual common partial degrees | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| Scalar edge test for coprime quotient degrees on a fractional lattice | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| All six primitive corner rows at partial degrees (21,28) are impossible | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| Polynomial normal form with boundary equality from partial-degree gcd four | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| Two leading possibilities at j equal to two fail the boundary equality | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| Partial-degree gcd four forces degrees at least 36 and 52 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| Planar inversion through common partial degree twenty-nine | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| Sextic inversion from a quintic generic fibre chart with a common leading zero | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
