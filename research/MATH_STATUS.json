@@ -61815,6 +61815,176 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+          "title": "Boundary cycles generate the affine first homology after continuation",
+          "scope": "For a complex plane polynomial submersion with every fibre irreducible, deck differences on the individual vertical covers and one neck per extra attachment to the main curve span rational first homology of a regular affine fibre after transport along all paths from all finite exceptional values.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-PERIOD-OPERATOR",
+          "title": "A polynomial identity for a common scalar period operator",
+          "scope": "For such a plane submersion and a nonzero polynomial G, iterating X+div X from G with X(P)=1 gives a dependence modulo polynomial Jacobians over C[P] through order at most the first Betti number. It annihilates all periods of the weighted time form.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-FINITE-VERTICAL-TEST",
+          "title": "A finite criterion at infinity for the polynomial Jacobian equation",
+          "scope": "For a complex plane polynomial submersion with all fibres irreducible and nonzero polynomial G, J(P,H)=G has a polynomial solution exactly when all selected fractional coefficients are rationally exact and the selected integral coefficients have zero residues at the extra attachments. At most the first Betti number of indices per vertical component need testing for a fixed operator of the stated order.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+          "title": "Reduction of plane inversion to selected coefficients on vertical covers",
+          "scope": "Complex JC(2) is equivalent to failure of at least one selected exactness or extra-edge residue test at G=1 for every noncoordinate polynomial submersion with all fibres irreducible. This proves the equivalence only.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+          "title": "A degree-two bound for exactness of leading vertical forms",
+          "scope": "For a nonzero weighted vertical leading differential on a cyclic cover of a rational boundary component, mark the s local exponents δ different from one. Exactness requires no zero exponent and a sum of marked positive integral exponents at least s−2. A rational vector field on the line gives an equivalent differential equation.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+          "title": "Nonvanishing at branching vertices with an inadmissible parent order",
+          "scope": "For the time form of a complex plane polynomial submersion with every fibre irreducible, at each finite vertical vertex with a positive shifted area order and at least three marked incidences, a polynomial companion requires the exponent of the parent toward the horizontal to be integral and at least max(2,s−2). Otherwise a nearby time period is nonzero.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-DELAYED-NECK-PERIOD",
+          "title": "An arbitrarily late first neck period with holomorphic generic time form",
+          "scope": "For every positive integer ℓ a complex plane polynomial submersion with all fibres irreducible of generic genus 2ℓ has a holomorphic generic time form and a neck period beginning at order ℓ in the base parameter. On this chart the leading differential is exact and the next has a nonzero residue. The weighted equation J(P,H)=x is also excluded for the displayed family.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SUBSTITUTION-BALANCE",
+          "title": "One critical value and balanced degrees in a substituted plane chart",
+          "scope": "For a complex plane polynomial submersion with every fibre irreducible of the displayed form P=yA(w)+X^(q−2)sC(w), w=1+X^(q−1)s, s=Xy+1, X=φ(x) nonconstant, q≥2, either P is a multiple of y or X becomes x^m by an affine change, F and B are coprime and deg F=q deg B>0.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+          "title": "Nonzero time periods for every substitution degree in the quadratic chart",
+          "scope": "Under the substitution hypotheses with q=2, unless P is a multiple of y there is a nonzero time period on every general fibre. For m>1 a hypothetical primitive descends after multiplication by x^(m−1) and would force a fractional logarithmic residue at w=1.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+          "title": "Multiple-root degenerations and a divisibility obstruction in higher powers",
+          "scope": "In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. No sufficiency for existence of a companion in the remaining configurations.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -499962,7 +500132,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Proposition PlaneTimePrimitive."
           }
         ],
@@ -499981,7 +500151,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Lemma PlaneUniformShear."
           }
         ],
@@ -500000,7 +500170,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Corollary PlanePeriodReduction."
           }
         ],
@@ -500019,7 +500189,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Theorem PlaneVerticalPeriodTest."
           }
         ],
@@ -500038,7 +500208,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Corollary PlaneVerticalMinimum."
           }
         ],
@@ -500057,7 +500227,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Theorem PlaneQuadraticChartPeriod."
           }
         ],
@@ -500079,7 +500249,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-            "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+            "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
             "locator": "Corollary PlanePeriodReduction and the remaining global question"
           }
         ]
@@ -501583,6 +501753,231 @@
             "sha256": "b0c6c37d266273060e5b376b82d7852a5401449aa2b70f0b78cf0ef8a78f1729",
             "locator": "QJA2 full area penalty"
           }
+        ]
+      },
+      {
+        "id": "EXT-DELIGNE-HODGE-II-COMPACT-MONODROMY",
+        "title": "Semisimplicity of rational monodromy for smooth projective families",
+        "scope": "For a smooth projective morphism over a smooth connected separated complex algebraic base the global monodromy representation on rational first cohomology and hence its dual is semisimple. No assertion for an open fibre or for restriction to one cyclic subgroup.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Passing to global homology, Deligne Proposition 4.2.5 (i), (iii) and Theorem 4.2.6"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+        "title": "Evidence for boundary cycles generate the affine first homology after continuation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane polynomial submersion with every fibre irreducible, deck differences on the individual vertical covers and one neck per extra attachment to the main curve span rational first homology of a regular affine fibre after transport along all paths from all finite exceptional values.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Theorem PlaneVerticalCycleGeneration."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PERIOD-OPERATOR",
+        "title": "Evidence for a polynomial identity for a common scalar period operator",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For such a plane submersion and a nonzero polynomial G, iterating X+div X from G with X(P)=1 gives a dependence modulo polynomial Jacobians over C[P] through order at most the first Betti number. It annihilates all periods of the weighted time form.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Lemma PlanePeriodOperator."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-FINITE-VERTICAL-TEST",
+        "title": "Evidence for a finite criterion at infinity for the polynomial jacobian equation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane polynomial submersion with all fibres irreducible and nonzero polynomial G, J(P,H)=G has a polynomial solution exactly when all selected fractional coefficients are rationally exact and the selected integral coefficients have zero residues at the extra attachments. At most the first Betti number of indices per vertical component need testing for a fixed operator of the stated order.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Theorem PlaneFiniteVerticalTest."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+        "title": "Evidence for reduction of plane inversion to selected coefficients on vertical covers",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Complex JC(2) is equivalent to failure of at least one selected exactness or extra-edge residue test at G=1 for every noncoordinate polynomial submersion with all fibres irreducible. This proves the equivalence only.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Corollary PlaneSelectedPeriodReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+        "title": "Evidence for a degree-two bound for exactness of leading vertical forms",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a nonzero weighted vertical leading differential on a cyclic cover of a rational boundary component, mark the s local exponents δ different from one. Exactness requires no zero exponent and a sum of marked positive integral exponents at least s−2. A rational vector field on the line gives an equivalent differential equation.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Lemma PlaneVerticalIntegerBudget."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+        "title": "Evidence for nonvanishing at branching vertices with an inadmissible parent order",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the time form of a complex plane polynomial submersion with every fibre irreducible, at each finite vertical vertex with a positive shifted area order and at least three marked incidences, a polynomial companion requires the exponent of the parent toward the horizontal to be integral and at least max(2,s−2). Otherwise a nearby time period is nonzero.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Corollary PlaneVerticalBranchPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DELAYED-NECK-PERIOD",
+        "title": "Evidence for an arbitrarily late first neck period with holomorphic generic time form",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For every positive integer ℓ a complex plane polynomial submersion with all fibres irreducible of generic genus 2ℓ has a holomorphic generic time form and a neck period beginning at order ℓ in the base parameter. On this chart the leading differential is exact and the next has a nonzero residue. The weighted equation J(P,H)=x is also excluded for the displayed family.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Proposition PlaneDelayedNeckPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "JAC-PLANE-SELECTED-PERIOD-NONVANISHING",
+        "title": "Nonvanishing of a selected boundary period on every noncoordinate submersion",
+        "scope": "For every noncoordinate complex plane polynomial submersion with all fibres irreducible, the finite test for G=1 detects a nonexact selected fractional coefficient or a nonzero selected integral residue at an extra attachment. Equivalently this holds for every allowed model, tree and operator.",
+        "kind": "goal",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+            "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+            "locator": "Corollary PlaneSelectedPeriodReduction and its open assertion"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SUBSTITUTION-BALANCE",
+        "title": "Evidence for one critical value and balanced degrees in a substituted plane chart",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane polynomial submersion with every fibre irreducible of the displayed form P=yA(w)+X^(q−2)sC(w), w=1+X^(q−1)s, s=Xy+1, X=φ(x) nonconstant, q≥2, either P is a multiple of y or X becomes x^m by an affine change, F and B are coprime and deg F=q deg B>0.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+            "locator": "Lemma PlaneSubstitutionBalance."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+        "title": "Evidence for nonzero time periods for every substitution degree in the quadratic chart",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Under the substitution hypotheses with q=2, unless P is a multiple of y there is a nonzero time period on every general fibre. For m>1 a hypothetical primitive descends after multiplication by x^(m−1) and would force a fractional logarithmic residue at w=1.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+            "locator": "Theorem PlaneSubstitutedQuadraticPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+        "title": "Evidence for multiple-root degenerations and a divisibility obstruction in higher powers",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. No sufficiency for existence of a companion in the remaining configurations.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+            "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+            "locator": "Theorem PlaneSubstitutionRootPeriods."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
         ]
       }
     ],
@@ -780076,7 +780471,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "locator": "Proposition PlaneTimePrimitive."
         },
         "dependency_coverage": "complete"
@@ -780090,7 +780485,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "locator": "Lemma PlaneUniformShear."
         },
         "dependency_coverage": "complete"
@@ -780106,7 +780501,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "locator": "Corollary PlanePeriodReduction."
         },
         "dependency_coverage": "complete"
@@ -780120,7 +780515,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "locator": "Theorem PlaneVerticalPeriodTest."
         },
         "dependency_coverage": "complete"
@@ -780135,7 +780530,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "locator": "Corollary PlaneVerticalMinimum."
         },
         "dependency_coverage": "complete"
@@ -780150,7 +780545,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "locator": "Theorem PlaneQuadraticChartPeriod."
         },
         "dependency_coverage": "complete"
@@ -781142,6 +781537,166 @@
           "locator": "RDC4 and (1)"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+          "EXT-DELIGNE-HODGE-II-COMPACT-MONODROMY"
+        ],
+        "conclusion": "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Theorem PlaneVerticalCycleGeneration."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PERIOD-OPERATOR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PERIOD-OPERATOR",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "JAC-PLANE-PERIOD-OPERATOR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Lemma PlanePeriodOperator."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-FINITE-VERTICAL-TEST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-FINITE-VERTICAL-TEST",
+          "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+          "JAC-PLANE-PERIOD-OPERATOR",
+          "JAC-PLANE-VERTICAL-PERIOD-TEST"
+        ],
+        "conclusion": "JAC-PLANE-FINITE-VERTICAL-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Theorem PlaneFiniteVerticalTest."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+          "JAC-PLANE-FINITE-VERTICAL-TEST",
+          "JAC-PLANE-TIME-PRIMITIVE",
+          "JAC-PLANE-PERIOD-REDUCTION"
+        ],
+        "conclusion": "JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Corollary PlaneSelectedPeriodReduction."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+          "JAC-PLANE-VERTICAL-PERIOD-TEST"
+        ],
+        "conclusion": "JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Lemma PlaneVerticalIntegerBudget."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+          "JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+          "JAC-PLANE-VERTICAL-MINIMUM",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Corollary PlaneVerticalBranchPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DELAYED-NECK-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DELAYED-NECK-PERIOD",
+          "JAC-PLANE-VERTICAL-PERIOD-TEST",
+          "JAC-PLANE-PERIOD-OPERATOR",
+          "JAC-PLANE-VERTICAL-INTEGER-BUDGET"
+        ],
+        "conclusion": "JAC-PLANE-DELAYED-NECK-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "locator": "Proposition PlaneDelayedNeckPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SUBSTITUTION-BALANCE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SUBSTITUTION-BALANCE"
+        ],
+        "conclusion": "JAC-PLANE-SUBSTITUTION-BALANCE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "locator": "Lemma PlaneSubstitutionBalance."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+          "JAC-PLANE-SUBSTITUTION-BALANCE",
+          "JAC-PLANE-QUADRATIC-CHART-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "locator": "Theorem PlaneSubstitutedQuadraticPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+          "JAC-PLANE-SUBSTITUTION-BALANCE",
+          "JAC-PLANE-VERTICAL-INTEGER-BUDGET"
+        ],
+        "conclusion": "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "locator": "Theorem PlaneSubstitutionRootPeriods."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -781162,7 +781717,8 @@
           "GOAL-DIX-RANK2-POSITIONAL",
           "GOAL-DIX-GENERALIZED-DC1",
           "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
-          "JAC-PLANE-GENERIC-TIME-NONEXACTNESS"
+          "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+          "JAC-PLANE-SELECTED-PERIOD-NONVANISHING"
         ],
         "directions": [
           {
@@ -781580,7 +782136,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-              "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+              "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
               "locator": "Corollary PlanePeriodReduction."
             },
             "dependency_coverage": "complete"
@@ -781595,8 +782151,40 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-              "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+              "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
               "locator": "Corollary PlanePeriodReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "GENERIC-TIME-TO-SELECTED-BOUNDARY-PERIOD",
+            "premises": [
+              "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+              "JAC-PLANE-TIME-PRIMITIVE",
+              "JAC-PLANE-FINITE-VERTICAL-TEST"
+            ],
+            "conclusion": "JAC-PLANE-SELECTED-PERIOD-NONVANISHING",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+              "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+              "locator": "Corollary PlaneSelectedPeriodReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "SELECTED-BOUNDARY-PERIOD-TO-GENERIC-TIME",
+            "premises": [
+              "JAC-PLANE-SELECTED-PERIOD-NONVANISHING",
+              "JAC-PLANE-TIME-PRIMITIVE",
+              "JAC-PLANE-FINITE-VERTICAL-TEST"
+            ],
+            "conclusion": "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+              "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+              "locator": "Corollary PlaneSelectedPeriodReduction."
             },
             "dependency_coverage": "complete"
           }
@@ -842368,6 +842956,16 @@
               "nodes": [
                 "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
                 "GMC3-VERTICAL-DIVISOR-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+              "locator": "The model and the loops, Theorems 1.10 and 1.6 for the pencil and embedded resolution",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+                "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+                "JAC-PLANE-PERIOD-OPERATOR"
               ]
             }
           ],
@@ -906826,6 +907424,105 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Checked title and the polynomial columns in Section 2, Lemma 2.1. The proof here uses the determinant pattern with r=s=2, with its own complex estimate, rank argument and primitive height bound."
+        },
+        {
+          "id": "EXT-DELIGNE-HODGE-II-COMPACT-MONODROMY",
+          "title": "Théorie de Hodge II",
+          "citation": "Pierre Deligne, Publications Mathématiques de l’IHÉS 40 (1971), 5–57.",
+          "identifiers": {},
+          "urls": [
+            "https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+              "locator": "Passing to global homology, Proposition 4.2.5 (i), (iii) and Theorem 4.2.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-DELIGNE-HODGE-II-COMPACT-MONODROMY",
+                "JAC-PLANE-VERTICAL-CYCLE-GENERATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Publisher PDF SHA-256 748edefb44fded8af67869abfed87062d66977d25b5d12f7d014f1810a063c3f. Proposition 4.2.5 (i), (iii), Theorem 4.2.6 and its proof inspected for semisimplicity on the smooth proper family over the whole algebraic base."
+        },
+        {
+          "id": "EXT-JC2-NEUMANN-NORBURY-UNFOLDING",
+          "title": "Unfolding polynomial maps at infinity",
+          "citation": "Walter D. Neumann and Paul Norbury, Math. Ann. 318 (2000), 149–180.",
+          "identifiers": {
+            "arxiv": "math/9910054"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/9910054"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+              "locator": "Opening comparison with Theorems 2.2–2.3",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-CYCLE-GENERATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorems 2.2–2.3 inspected for comparison with variations of relative cycles. The single-component generation proof is supplied separately."
+        },
+        {
+          "id": "EXT-JC2-SEGERS-VEYS-POLES",
+          "title": "On the smallest poles of topological zeta functions",
+          "citation": "Dirk Segers and Willem Veys, Compositio Math. 140 (2004), 130–144.",
+          "identifiers": {
+            "doi": "10.1112/S0010437X03000344"
+          },
+          "urls": [
+            "https://doi.org/10.1112/S0010437X03000344"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+              "locator": "A consequence for branching in the resolved tree, local order sum",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-BRANCH-PERIOD"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Section 2.3, equation (3) inspected for comparison with the numerical identity in a local resolution. The identity at infinity is proved directly."
+        },
+        {
+          "id": "EXT-JC2-MOSKOWICZ-INVOLUTIONS",
+          "title": "Involutions and the Jacobian conjecture",
+          "citation": "Vered Moskowicz, arXiv:1410.7705.",
+          "identifiers": {
+            "arxiv": "1410.7705"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1410.7705"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+              "locator": "Opening comparison, Theorem 4.7 and even powers",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 4.7 inspected for the exchange symmetry hypothesis of a component of a Keller pair. Used only for context."
         }
       ],
       "internal_citations": [
@@ -1254553,7 +1255250,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md",
-          "sha256": "7f9ca801b9fbcb43eb4fa58c6d93c3ff5b9d02c6902e03736f839a6a1004338a",
+          "sha256": "9d948d16373d6d96b86e8d75eab6240e32db00727d1aa25e06f7dd351980acb7",
           "role": "proof",
           "claims": [
             "JAC-PLANE-TIME-PRIMITIVE",
@@ -1255285,6 +1255982,129 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks of angular regret, radial concentration, signed truncation error and the exterior transfer in RDC1–RDC4."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md",
+          "sha256": "763a404f8db5d36876cd29e368fab1cefe2878a6ef1367fec673767b2454655e",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+            "JAC-PLANE-PERIOD-OPERATOR",
+            "JAC-PLANE-FINITE-VERTICAL-TEST",
+            "JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+            "JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+            "JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+            "JAC-PLANE-DELAYED-NECK-PERIOD",
+            "JAC-PLANE-SELECTED-PERIOD-NONVANISHING"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+            "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+            "EXT-DELIGNE-HODGE-II-COMPACT-MONODROMY",
+            "EVIDENCE-JAC-PLANE-PERIOD-OPERATOR",
+            "EVIDENCE-JAC-PLANE-FINITE-VERTICAL-TEST",
+            "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+            "JAC-PLANE-PERIOD-OPERATOR",
+            "JAC-PLANE-VERTICAL-PERIOD-TEST",
+            "EVIDENCE-JAC-PLANE-SELECTED-PERIOD-REDUCTION",
+            "JAC-PLANE-FINITE-VERTICAL-TEST",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "JAC-PLANE-PERIOD-REDUCTION",
+            "EVIDENCE-JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+            "EVIDENCE-JAC-PLANE-VERTICAL-BRANCH-PERIOD",
+            "JAC-PLANE-VERTICAL-INTEGER-BUDGET",
+            "JAC-PLANE-VERTICAL-MINIMUM",
+            "EVIDENCE-JAC-PLANE-DELAYED-NECK-PERIOD",
+            "JAC-PLANE-GENERIC-TIME-NONEXACTNESS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneVerticalCycleGeneration.",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-CYCLE-GENERATION"
+              ]
+            },
+            {
+              "locator": "Lemma PlanePeriodOperator.",
+              "nodes": [
+                "JAC-PLANE-PERIOD-OPERATOR"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneFiniteVerticalTest.",
+              "nodes": [
+                "JAC-PLANE-FINITE-VERTICAL-TEST"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneSelectedPeriodReduction.",
+              "nodes": [
+                "JAC-PLANE-SELECTED-PERIOD-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneVerticalIntegerBudget.",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-INTEGER-BUDGET"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneVerticalBranchPeriod.",
+              "nodes": [
+                "JAC-PLANE-VERTICAL-BRANCH-PERIOD"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneDelayedNeckPeriod.",
+              "nodes": [
+                "JAC-PLANE-DELAYED-NECK-PERIOD"
+              ]
+            }
+          ],
+          "gaps": [
+            "JAC-PLANE-SELECTED-PERIOD-NONVANISHING"
+          ],
+          "explanation": "Generation by vertical deck differences and selected neck circles, the finite polynomial Jacobian test, its open universal assertion and an unbounded family of delayed periods."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md",
+          "sha256": "1934f94e099f06648f2dcc9e5298fb72933c0efd746a0f6b033cbac0aa3a1f3d",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SUBSTITUTION-BALANCE",
+            "JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+            "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SUBSTITUTION-BALANCE",
+            "EVIDENCE-JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD",
+            "JAC-PLANE-SUBSTITUTION-BALANCE",
+            "JAC-PLANE-QUADRATIC-CHART-PERIOD",
+            "EVIDENCE-JAC-PLANE-SUBSTITUTION-ROOT-PERIODS",
+            "JAC-PLANE-VERTICAL-INTEGER-BUDGET"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlaneSubstitutionBalance.",
+              "nodes": [
+                "JAC-PLANE-SUBSTITUTION-BALANCE"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneSubstitutedQuadraticPeriod.",
+              "nodes": [
+                "JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneSubstitutionRootPeriods.",
+              "nodes": [
+                "JAC-PLANE-SUBSTITUTION-ROOT-PERIODS"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Balanced degrees after substitution, an all-degree quadratic exclusion via a logarithmic residue, and two root degenerations in higher powers."
         }
       ]
     },

@@ -534,6 +534,16 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Escaping periods from the coefficients on a cyclic cover | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
 | A strict descent test at every vertical boundary vertex | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
 | Nonzero periods in a family containing Briançon’s polynomial | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_AT_INFINITY.md) |
+| Boundary cycles generate the affine first homology after continuation | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| A polynomial identity for a common scalar period operator | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| A finite criterion at infinity for the polynomial Jacobian equation | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| Reduction of plane inversion to selected coefficients on vertical covers | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| A degree-two bound for exactness of leading vertical forms | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| Nonvanishing at branching vertices with an inadmissible parent order | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| An arbitrarily late first neck period with holomorphic generic time form | Internal result | proved | [Source](monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md) |
+| One critical value and balanced degrees in a substituted plane chart | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| Nonzero time periods for every substitution degree in the quadratic chart | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| Multiple-root degenerations and a divisibility obstruction in higher powers | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

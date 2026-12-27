@@ -41591,6 +41591,146 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-VERTICAL-CYCLE-GENERATION
+
+[Boundary cycles generate the affine first homology after continuation](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** For a complex plane polynomial submersion with every fibre irreducible, deck differences on the individual vertical covers and one neck per extra attachment to the main curve span rational first homology of a regular affine fibre after transport along all paths from all finite exceptional values.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-PERIOD-OPERATOR
+
+[A polynomial identity for a common scalar period operator](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** For such a plane submersion and a nonzero polynomial G, iterating X+div X from G with X(P)=1 gives a dependence modulo polynomial Jacobians over C[P] through order at most the first Betti number. It annihilates all periods of the weighted time form.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FINITE-VERTICAL-TEST
+
+[A finite criterion at infinity for the polynomial Jacobian equation](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** For a complex plane polynomial submersion with all fibres irreducible and nonzero polynomial G, J(P,H)=G has a polynomial solution exactly when all selected fractional coefficients are rationally exact and the selected integral coefficients have zero residues at the extra attachments. At most the first Betti number of indices per vertical component need testing for a fixed operator of the stated order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SELECTED-PERIOD-REDUCTION
+
+[Reduction of plane inversion to selected coefficients on vertical covers](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** Complex JC(2) is equivalent to failure of at least one selected exactness or extra-edge residue test at G=1 for every noncoordinate polynomial submersion with all fibres irreducible. This proves the equivalence only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-VERTICAL-INTEGER-BUDGET
+
+[A degree-two bound for exactness of leading vertical forms](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** For a nonzero weighted vertical leading differential on a cyclic cover of a rational boundary component, mark the s local exponents δ different from one. Exactness requires no zero exponent and a sum of marked positive integral exponents at least s−2. A rational vector field on the line gives an equivalent differential equation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-VERTICAL-BRANCH-PERIOD
+
+[Nonvanishing at branching vertices with an inadmissible parent order](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** For the time form of a complex plane polynomial submersion with every fibre irreducible, at each finite vertical vertex with a positive shifted area order and at least three marked incidences, a polynomial companion requires the exponent of the parent toward the horizontal to be integral and at least max(2,s−2). Otherwise a nearby time period is nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DELAYED-NECK-PERIOD
+
+[An arbitrarily late first neck period with holomorphic generic time form](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+
+**Exact scope:** For every positive integer ℓ a complex plane polynomial submersion with all fibres irreducible of generic genus 2ℓ has a holomorphic generic time form and a neck period beginning at order ℓ in the base parameter. On this chart the leading differential is exact and the next has a nonzero residue. The weighted equation J(P,H)=x is also excluded for the displayed family.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SUBSTITUTION-BALANCE
+
+[One critical value and balanced degrees in a substituted plane chart](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** For a complex plane polynomial submersion with every fibre irreducible of the displayed form P=yA(w)+X^(q−2)sC(w), w=1+X^(q−1)s, s=Xy+1, X=φ(x) nonconstant, q≥2, either P is a multiple of y or X becomes x^m by an affine change, F and B are coprime and deg F=q deg B>0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SUBSTITUTED-QUADRATIC-PERIOD
+
+[Nonzero time periods for every substitution degree in the quadratic chart](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** Under the substitution hypotheses with q=2, unless P is a multiple of y there is a nonzero time period on every general fibre. For m>1 a hypothetical primitive descends after multiplication by x^(m−1) and would force a fractional logarithmic residue at w=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SUBSTITUTION-ROOT-PERIODS
+
+[Multiple-root degenerations and a divisibility obstruction in higher powers](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md)
+
+**Exact scope:** In the balanced substituted family with q≥3 a nonzero period is forced unless m divides deg B, B is squarefree, and F has at least one multiple root with every such multiplicity f satisfying q/f+1/m integral. No sufficiency for existence of a companion in the remaining configurations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -41611,6 +41751,7 @@ Tracked obligations from the catalogue:
 | EXT-BORISOV-MINIMAL-LABEL-ONE | claim | proved / partial | Specialized consequence of the inspected proof of Theorem4.3: in a polynomial-coordinate P2 compactification minimizing ancestor count, an infinity valuation with augmented canonical label1 and negative determinant has extraction beginning with two FREE centers. Case2 label1 determinants are nonnegative. This is not inferred from the bounded-family statement alone. | [hessian/hc4-triangular-graphs/sources/borisov-divisorial-valuations-2013.pdf](hessian/hc4-triangular-graphs/sources/borisov-divisorial-valuations-2013.pdf): Author version printed12-15, especially Case1/Case2 and Lemmas4.3-4.4; conventions printed3-6 and9-10; replacement-P2 move printed11-12; [hessian/hc4-triangular-graphs/INDIVIDUAL_SOURCE_COORDINATES_AND_UNCONDITIONAL_BOUNDARY_CHARTS.md](hessian/hc4-triangular-graphs/INDIVIDUAL_SOURCE_COORDINATES_AND_UNCONDITIONAL_BOUNDARY_CHARTS.md): Section4, precise adopted minimal-coordinate proof consequence |
 | EXT-BORISOV-MINIMAL-LABEL-TWO | claim | proved / partial | Specialized consequence of the inspected Theorem4.3 minimal-coordinate proof: for an infinity valuation ending at augmented label2 in minimal Case2, actual negative determinant forces d=-1. The one-parent formula is (m+1)^2*c+m^2+m-1, c>=0,m>=0; the two-parent formula is (2m+1)^2*c+4m^2-1 with m>=1 and is positive. This is not a classification of arbitrary blowup presentations or all ramified valuations. | [hessian/hc4-triangular-graphs/sources/borisov-divisorial-valuations-2013.pdf](hessian/hc4-triangular-graphs/sources/borisov-divisorial-valuations-2013.pdf): Author version Theorem4.3 proof printed12-15, especially the TWO label2 formulas printed15 and their m restrictions; [hessian/hc4-triangular-graphs/RAMIFIED_FOLD_VALUATIONS_AND_COMMON_COORDINATE_POLES.md](hessian/hc4-triangular-graphs/RAMIFIED_FOLD_VALUATIONS_AND_COMMON_COORDINATE_POLES.md): Section4, exact imported minimality scope and arithmetic specialization |
 | EXT-CHAU-COMPONENT | claim | proved / partial | A nonsingular polynomial map of C2 has no irreducible exceptional-value component isomorphic to A1. For Keller maps critical values are empty, so this excludes affine-line nonproperness components; it does not prohibit every contractible curve or arbitrary exceptional subset. | [jacobian/affine-complements/sources/global-boundary-topology/chau-2003-two-remarks.pdf](jacobian/affine-complements/sources/global-boundary-topology/chau-2003-two-remarks.pdf): Remark on printed page 43 / full PDF page 5, specifically the component Remark, not Corollary 3 |
+| EXT-DELIGNE-HODGE-II-COMPACT-MONODROMY | claim | proved / partial | For a smooth projective morphism over a smooth connected separated complex algebraic base the global monodromy representation on rational first cohomology and hence its dual is semisimple. No assertion for an open fibre or for restriction to one cyclic subgroup. | [jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md): Passing to global homology, Deligne Proposition 4.2.5 (i), (iii) and Theorem 4.2.6 |
 | EXT-DOMRINA-GENERAL-FOUR-SHEET | claim | proved / partial | Domrina2000 PartII unnumbered main theorem, Introductionp1: a polynomialC2->C2map with four generic preimages cannot have nonzero constantJacobian. The source explicitly treats all remaining cases beyond PartI one-dicritical restriction. This published theorem is adopted; its full diagram proof is not independently replayed. | [jacobian/monodromy-theory/sources/domrina-four-sheeted-general-2000.pdf](jacobian/monodromy-theory/sources/domrina-four-sheeted-general-2000.pdf): Introduction main theorem and degree definition, p1; Proposition1.2 p2; final proof conclusionp32; [jacobian/monodromy-theory/plane_a4_exclusion_source_ledger.json](jacobian/monodromy-theory/plane_a4_exclusion_source_ledger.json): Exact scope and source reading limits |
 | EXT-FURTER-THEOREM-B | claim | proved / partial | For complex plane polynomial automorphisms and m,n>=1, Furter's Theorem B implies from R(m,n) that the ind-Zariski closure of G_(m+1,n+1) is the union of strata G_e for e below (m+1,n+1) in his order. | [factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md](factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md): Length-two multidegree closures, Furter's published theorem and proof locator |
 | EXT-FZ-POLYNOMIAL-CURVES-QUOTIENT | claim | proved / partial | Normal affine complex algebraic surface V and singular p: if general points lie on polynomial curves avoiding p, then (V,p) is a finite quotient singularity. Primary authors Theorem2.1 adopted with its classical Miyanishi cylinder input; no independent reproof of every input. | [hessian/hc4-triangular-graphs/sources/flenner-zaidenberg-math-0109221v1.pdf](hessian/hc4-triangular-graphs/sources/flenner-zaidenberg-math-0109221v1.pdf): Section2.1, Theorem2.1 and proof, PDF pp13-14; Lemma2.2, Proposition2.3 and attributed Theorem2.4; [hessian/hc4-triangular-graphs/FULL_NORMALIZATION_QUOTIENT_POINTS_AND_CANONICAL_L2_EXTENSION.md](hessian/hc4-triangular-graphs/FULL_NORMALIZATION_QUOTIENT_POINTS_AND_CANONICAL_L2_EXTENSION.md): Section1 exact hypotheses and source audit |
@@ -42016,6 +42157,7 @@ Tracked obligations from the catalogue:
 | JAC-PF158-S4 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  By [PF157](jacobian/affine-complements/CANONICAL_DECK_JET_FIELDS_AND_RATIONAL_POLE_ATLAS_COVERAGE.md), EVERY actual quadratic factor L/E, with no minimality assumption, has marked source image  V_R0: w^2=u*Sigma(u)^2+u*A(u)*z,     u=t^2, w=t*(Sigma+A*x), z=2*Sigma*x+A*x^2,                   (8)  where A is monic, A(0)=0, gcd(A,Sigma)=1, and deg A>=1. The form comes from the reduced fraction Sigma/A=R0+2uR0' for proper rational R0 with a pole at zero. This includes every order-two subgroup of a larger deck group. Original target functions P,Q are regular on THIS actual image.  Suppose an actual target coordinate has generic ruling degree FOUR. Its unique regular expression is  P=c(u)*z^2+b1(u)*z+b0(u)+w*(a1(u)*z+a0(u)), c!=0.           (9)  All lower coefficient polynomials and c are arbitrary. There is no coprimality, root-multiplicity, Newton-support or companion-degree bound. Pull back (9) by the original whole-plane map (8). Its x-degree is four, and its leading x coefficient is EXACTLY | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 4. Close the entire covered quadratic ruling-four family |
 | JAC-PF158-S5 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  The half-degree threshold cannot be weakened merely because two is a necessary whole-line degree. Consider local polynomials  P=w^d*(1-t^a*w)^e, D=d+e.  Put j=gcd(e,a*d), alpha=e/j, h=a*alpha, k0=a*d/j and  t=s^alpha, Z=1/w=s^h*(1+s^k0*Y),     Y^e=p*(1+s^k0*Y)^D.                                      (13)  For any lambda^e=p, the last equation has a unique Hensel solution Y=lambda+O(s^k0), since e*lambda^(e-1)!=0. The parameter is normalized: gcd(alpha,k0)=1. The first parameter coefficient of Z is at index r=h+k0=D*h/e, so (1) is SHARP on these branches.  For D=4,d=2, any a>=1, alpha=1 and partial_p w has order zero; omega is holomorphic, even for arbitrarily high leading multiplicity. For D=4,d=1,a=3, alpha=1 and omega has order -2. This illustrates why the actual PF52 degree-two condition matters. For D=5,d=2,a=4, alpha=3,h=12,r=20 and omega again has order -2. Thus the present argument DOES NOT close ruling degree five from line degree two. These are local polynomial controls, not Keller pairs or counterexamples. | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 5. Sharp local boundaries and a genuine new surface test family |
 | JAC-PLANE-GENERIC-TIME-NONEXACTNESS | goal | open / partial | Every complex polynomial submersion P of the affine plane with every fibre irreducible that is not a coordinate has no rational primitive of dy/P_x on its generic fibre. | [jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md](jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md): Corollary PlanePeriodReduction and the remaining global question |
+| JAC-PLANE-SELECTED-PERIOD-NONVANISHING | goal | open / partial | For every noncoordinate complex plane polynomial submersion with all fibres irreducible, the finite test for G=1 detects a nonexact selected fractional coefficient or a nonzero selected integral residue at an extra attachment. Equivalently this holds for every allowed model, tree and operator. | [jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md): Corollary PlaneSelectedPeriodReduction and its open assertion |
 | JAC-WITT-ALL-SEED-UNIFORM-DEPTH | goal | open / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
 | JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION | claim | proved / partial | In the exceptional immersed sole-transposition six-sheet (2,1,5) fold of the retained degree-60 theorem, the normalized source frame has maximum longitudinal partial degree at least 60. The equality restriction degrees (8,10) are compatible with full longitudinal partial degrees (48,60). The transverse axis and other source frames are outside this conclusion. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, exceptional immersed six-sheet fold |
 | JAC-INDEX4-COMPLETE-PARALLEL-UNIVERSAL-SHARP207 | claim | proved / partial | The universal cube-zero inverse theorem supplies polynomial invertibility and D,B<=29 for every base in the stated architecture, in arbitrary dimension. Thus every such two-parallel-layer map has inverse degree<=207, and the retained sharp base plus PS attains207. This is not an unrestricted Engel-index-four bound. | [jacobian/subtree-shuffling/CUBIC_INDEX_FOUR_COMPLETE_PARALLEL_RESTART.md](jacobian/subtree-shuffling/CUBIC_INDEX_FOUR_COMPLETE_PARALLEL_RESTART.md): UniversalParallelRestartCeiling and sharp literal instance |

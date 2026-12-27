@@ -301,6 +301,8 @@ shows that a noncoordinate polynomial with irreducible fibres must
 have varying genus. Variation alone gives no specified nonzero
 period. In particular even the local model \(P=u^a+v^2\) with area
 \(a u^{a-1}du\wedge dv\) has time form \(dv\), exactly.
-To use the reduction in general we still need a nonexact coefficient
-on some escaping chart, a period not carried in a single chart, or a
-different obstruction. The family theorem does not give that coverage.
+The [finite vertical test](PLANE_VERTICAL_PERIOD_COMPLETENESS.md)
+now gives coverage by individual charts when one uses all finite
+exceptional values and all transport paths. What remains is to force
+one of its selected coefficients to witness nonexactness for each
+noncoordinate submersion with every fibre irreducible.
