@@ -2,7 +2,7 @@
 
 <!-- Generated from research/MATH_STATUS.json; run make render-navigation. -->
 
-Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
 **Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
 
@@ -21,7 +21,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A common prime making every term elementary and rank zero | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Recovering the binary code from indexed Selmer dimensions | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | All pair twists for a labelled binary code on m+2 primes | Internal result | proved | [Source](CODE_L_VALUES.md) |
-| Two rounds of valuations in {0,2} recover the labelled code | Internal result | conditional | [Source](CODE_L_VALUES.md) |
+| Two rounds of valuations in {0,2} recover the labelled code | Internal result | proved | [Source](CODE_L_VALUES.md) |
 | Six exact central values for a code on five primes | Internal result | proved | [Source](CODE_L_VALUES.md) |
 | Recovering labelled binary codes from normalised central values at 431 | Internal result | conditional | [Source](CODE_L_VALUES.md) |
 | Column bases from 2-adic units with no auxiliary prime | Internal result | conditional | [Source](CODE_L_VALUES.md) |
@@ -92,7 +92,7 @@ Scope limits:
 
 - The order-52 result does not establish that these are the smallest counterexamples.
 - The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
-- The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.
+- The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.
 - For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 
 Tracked obligations (computed states):

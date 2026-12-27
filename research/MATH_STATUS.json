@@ -163822,7 +163822,7 @@
       "id": "combinatorics",
       "title": "Combinatorics",
       "readme": "combinatorics/README.md",
-      "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.",
+      "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.",
       "status": "The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.",
       "results": [
         {
@@ -164147,7 +164147,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Theorem (All pairs on at most m+2 primes)."
             }
           ],
@@ -164182,7 +164182,7 @@
           "id": "COMB-CODE-PAIRS-VALUES",
           "title": "Two rounds of valuations in {0,2} recover the labelled code",
           "state": "proved",
-          "scope": "Under rank-zero BSD on the pair twists, the full BSD-normalised valuation is zero on edges and two on nonedges. The m marker readings determine the information set B and b. Its b(m−b) cross pairs recover the systematic rows. With first independent columns and no dimension given, this count is worst-case sharp at each b for deterministic pair-valuation decoders. A fixed list needs every pair.",
+          "scope": "For the signed pair twists with the common prime at 431, the full BSD-normalised valuation is zero on edges and two on nonedges. The m marker readings determine the information set B and b. Its b(m−b) cross pairs recover the systematic rows. With first independent columns and no dimension given, this count is worst-case sharp at each b for deterministic pair-valuation decoders. A fixed list needs every pair.",
           "canonical_source": "combinatorics/CODE_L_VALUES.md",
           "checker": null,
           "artifact_hash": null,
@@ -164192,12 +164192,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Only nonvanishing and the two-part at rank zero are needed. Both BSD routes remain assumptions. The lower bound concerns this encoding and reading model only. Linear cost for the full disjoint-block cube remains open.",
+          "verification_note": "The internal ordinary comparison (6) applies to these odd fundamental discriminants prime to 431, including the three-cycle factor. Rank-zero BSD provides an alternative. No independent proof review. Sharpness concerns this encoding and reading model only.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Corollary (Two rounds of binary readings)."
             }
           ],
@@ -164242,7 +164242,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Proposition (A labelled three-coordinate example)."
             }
           ],
@@ -164283,7 +164283,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Theorem (Central values with labelled coordinates)."
             }
           ]
@@ -164307,7 +164307,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Proposition (Detecting bases by units)."
             }
           ]
@@ -164335,7 +164335,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Theorem (One extra prime per coordinate and one common prime)."
             }
           ],
@@ -164369,7 +164369,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Theorem (Perfect pairings on the full cube)."
             }
           ]
@@ -164397,7 +164397,7 @@
           "sources": [
             {
               "path": "combinatorics/CODE_L_VALUES.md",
-              "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+              "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
               "locator": "Proposition (A common prime for the triangle)."
             }
           ],
@@ -165942,7 +165942,7 @@
       "scope_notes": [
         "The order-52 result does not establish that these are the smallest counterexamples.",
         "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
-        "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.",
+        "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.",
         "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD."
       ]
     },
@@ -488757,7 +488757,7 @@
         "sources": [
           {
             "path": "combinatorics/CODE_L_VALUES.md",
-            "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+            "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
             "locator": "Comparison and review boundary"
           }
         ],
@@ -488777,7 +488777,7 @@
         "sources": [
           {
             "path": "combinatorics/CODE_L_VALUES.md",
-            "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+            "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
             "locator": "Comparison and review boundary"
           }
         ],
@@ -775077,8 +775077,23 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Theorem (All pairs on at most m+2 primes)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CODE-PAIRS-VALUES-ORDINARY",
+        "premises": [
+          "COMB-CODE-PAIRS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "COMB-CODE-PAIRS-VALUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CODE_L_VALUES.md",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
+          "locator": "Corollary (Two rounds of binary readings)."
         }
       },
       {
@@ -775092,7 +775107,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Corollary (Two rounds of binary readings)."
         }
       },
@@ -775107,7 +775122,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Corollary (Two rounds of binary readings)."
         }
       },
@@ -775125,7 +775140,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Proposition (A labelled three-coordinate example)."
         }
       },
@@ -775144,7 +775159,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Theorem (Central values with labelled coordinates)."
         }
       },
@@ -775163,7 +775178,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Theorem (Central values with labelled coordinates)."
         }
       },
@@ -775181,7 +775196,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Proposition (Detecting bases by units)."
         }
       },
@@ -775199,7 +775214,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Theorem (One extra prime per coordinate and one common prime)."
         }
       },
@@ -775221,7 +775236,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Theorem (Perfect pairings on the full cube)."
         }
       },
@@ -775236,7 +775251,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "locator": "Proposition (A common prime for the triangle)."
         }
       },
@@ -1256793,7 +1256808,7 @@
         },
         {
           "path": "combinatorics/CODE_L_VALUES.md",
-          "sha256": "89cb2d5179ba5dd2ed50ee8fc1e8579f8145062ab9450877bef7bd9410c664b7",
+          "sha256": "a6ee4cfc243a17902f7e887aaa5adbe1247596cf42213455d7ed157338292823",
           "role": "proof",
           "claims": [
             "COMB-CODE-PAIRS",
@@ -1256827,7 +1256842,8 @@
             "ARITH-HECKE-RADO-EXAMPLES",
             "CERT-HECKE-RADO-SYMBOLS",
             "EXT-HECKE-SEMISTABLE-MODULAR",
-            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART"
           ],
           "gaps": [
             "GAP-COMB-CODE-LINEAR-CUBE",
@@ -1256838,7 +1256854,7 @@
             {
               "locator": "Theorem (All pairs on at most m+2 primes).",
               "kind": "theorem",
-              "line": 55,
+              "line": 56,
               "title": "Theorem (All pairs on at most m+2 primes).",
               "nodes": [
                 "COMB-CODE-PAIRS"
@@ -1256848,7 +1256864,7 @@
             {
               "locator": "Corollary (Two rounds of binary readings).",
               "kind": "corollary",
-              "line": 106,
+              "line": 107,
               "title": "Corollary (Two rounds of binary readings).",
               "nodes": [
                 "COMB-CODE-PAIRS-VALUES"
@@ -1256858,7 +1256874,7 @@
             {
               "locator": "Proposition (A labelled three-coordinate example).",
               "kind": "proposition",
-              "line": 154,
+              "line": 168,
               "title": "Proposition (A labelled three-coordinate example).",
               "nodes": [
                 "COMB-CODE-PAIRS-EXAMPLE"
@@ -1256868,7 +1256884,7 @@
             {
               "locator": "Theorem (Central values with labelled coordinates).",
               "kind": "theorem",
-              "line": 203,
+              "line": 217,
               "title": "Theorem (Central values with labelled coordinates).",
               "nodes": [
                 "COMB-CODE-L-VALUES"
@@ -1256878,7 +1256894,7 @@
             {
               "locator": "Proposition (Detecting bases by units).",
               "kind": "proposition",
-              "line": 283,
+              "line": 297,
               "title": "Proposition (Detecting bases by units).",
               "nodes": [
                 "COMB-CODE-UNIT-BASES"
@@ -1256888,7 +1256904,7 @@
             {
               "locator": "Theorem (One extra prime per coordinate and one common prime).",
               "kind": "theorem",
-              "line": 343,
+              "line": 357,
               "title": "Theorem (One extra prime per coordinate and one common prime).",
               "nodes": [
                 "COMB-CODE-LINEAR-PRIMES"
@@ -1256898,7 +1256914,7 @@
             {
               "locator": "Theorem (Perfect pairings on the full cube).",
               "kind": "theorem",
-              "line": 405,
+              "line": 419,
               "title": "Theorem (Perfect pairings on the full cube).",
               "nodes": [
                 "COMB-CODE-POLYNOMIAL-CUBE"
@@ -1256908,7 +1256924,7 @@
             {
               "locator": "Proposition (A common prime for the triangle).",
               "kind": "proposition",
-              "line": 713,
+              "line": 727,
               "title": "Proposition (A common prime for the triangle).",
               "nodes": [
                 "COMB-CODE-TRIANGLE"

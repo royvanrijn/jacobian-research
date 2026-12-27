@@ -24,8 +24,9 @@ The prime counts depend on the guarantee.
 These statements concern existence. They give no bound on prime
 sizes, conductor, work to find primes or work to evaluate an exact
 central value. The arithmetic constructions below use the internal
-431 graph and joint pairing theorems. The general analytic
-translation uses an explicit external hypothesis. The polynomial
+431 graph and joint pairing theorems. The pair readings follow
+from the ordinary comparison at 431 or from rank-zero BSD. The
+subset results below state their BSD inputs separately. The polynomial
 construction needs independent review of the local cochain argument.
 
 ## A marked graph on the coordinates
@@ -105,8 +106,7 @@ group is the displayed kernel. The union of twist supports consists of the
 \(m+1\) vertex primes and \(\ell\) for \(m\ge1\).
 
 **Corollary (Two rounds of binary readings).**
-Assume the rank-zero BSD translation [specified below](#the-reading-and-the-code)
-on these twists. With the full real period and all finite factors,
+For the pair twists, using the full real period and all finite factors,
 \[
  a_{uv}=v_2\left(\frac{L(T_{uv},1)\,\#T_{uv}(\mathbb Q)_{\rm tors}^{\,2}}
                         {\Omega_{T_{uv}}\prod_p c_p(T_{uv})}\right)
@@ -116,10 +116,24 @@ A **zero valuation** signals an edge. Every central value is nonzero.
 The same decoder works unconditionally with two-Selmer dimensions
 or the dimensions of the two-primary groups.
 
-**Proof.** The regulator is one and the two-primary order is
-\(2^{s_{uv}}\). Kummer gives finite full two-power Selmer, so
-the low-corank alternative below also applies. Only nonvanishing and the two-part of the rank-zero
-formula are needed. Given \(m\) and the indexed readings alone, ask
+**Proof.** At rank zero Kummer identifies the full two-power
+Selmer group with the two-primary Sha, of length \(s_{uv}\).
+The [ordinary comparison at 431, (6)](../arithmetic/HECKE_431_ORDINARY.md)
+applies to \(D=\ell p_u^*p_v^*\). Indeed the three primes are
+distinct, odd and away from \(431\), the two signed primes are
+one modulo four and \(\ell\equiv1\bmod8\) by local squareness.
+Thus \(D\) is an odd fundamental discriminant prime to \(431\).
+The comparison allows a three-cycle factor. It equates the valuation
+with this finite length and gives trivial rational torsion. This
+also rules out vanishing. This route uses the internal ordinary
+comparison with its own proof and review limits.
+
+Alternatively assume [rank-zero BSD](#the-reading-and-the-code)
+on the pair twists. The regulator is one and the two-primary
+order is \(2^{s_{uv}}\), giving the same conclusion. The finite
+Selmer group also meets the low-corank hypothesis below.
+
+Given \(m\) and the indexed readings alone, ask
 first for all \(m\) pairs through \(*\). Then
 \[
  B=\{i:a_{*i}=0\},\qquad b=|B|.

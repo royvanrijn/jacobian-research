@@ -115552,7 +115552,7 @@ Tracked obligations from the catalogue:
 
 ## Combinatorics
 
-**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. Binary codes are also recovered from indexed central values under the stated BSD input. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
+**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
 **Computed obligation progress:** 3 open.
 
@@ -115560,7 +115560,7 @@ The order-52 result does not establish that these are the smallest counterexampl
 
 The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 
-The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. The general central-value decoding rules assume BSD. No conductor bound is asserted.
+The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.
 
 For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 
@@ -115750,17 +115750,15 @@ For the weight-3/2 form at level 1724, a common square gives unconditional syndr
 
 [Two rounds of valuations in {0,2} recover the labelled code](combinatorics/CODE_L_VALUES.md)
 
-**Exact scope:** Under rank-zero BSD on the pair twists, the full BSD-normalised valuation is zero on edges and two on nonedges. The m marker readings determine the information set B and b. Its b(m−b) cross pairs recover the systematic rows. With first independent columns and no dimension given, this count is worst-case sharp at each b for deterministic pair-valuation decoders. A fixed list needs every pair.
+**Exact scope:** For the signed pair twists with the common prime at 431, the full BSD-normalised valuation is zero on edges and two on nonedges. The m marker readings determine the information set B and b. Its b(m−b) cross pairs recover the systematic rows. With first independent columns and no dimension given, this count is worst-case sharp at each b for deterministic pair-valuation decoders. A fixed list needs every pair.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
-
-**Verification limits:** Only nonvanishing and the two-part at rank zero are needed. Both BSD routes remain assumptions. The lower bound concerns this encoding and reading model only. Linear cost for the full disjoint-block cube remains open.
+**Verification limits:** The internal ordinary comparison (6) applies to these odd fundamental discriminants prime to 431, including the three-cycle factor. Rank-zero BSD provides an alternative. No independent proof review. Sharpness concerns this encoding and reading model only.
 
 ### COMB-CODE-PAIRS-EXAMPLE
 
