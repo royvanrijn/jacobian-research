@@ -34107,7 +34107,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 164 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 167 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -40602,6 +40602,146 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The two-variable order argument is a written proof. The internal checker verifies the determinant, rational solution, residue and the order for M=6.
+
+### JAC-PLANE-DEGREE-165-ROWS
+
+[Five initial rows and three remaining possibilities through degree 167](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** Given the degree-164 theorem, a counterexample through degree 167 would normalize to degree 165. Among 201 additional states the recursion retains five rows. Scalar cuts leave two vertices with degrees (110,165) and one with degrees (99,165).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-165-SLOPE-ZERO
+
+[A unique double pole excludes the slope-zero row at (11,44)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** The height-33 group forces the 16-sheet moment at zero. All other finite groups are bounded, and the trace at infinity rules out this double pole.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-FIFTH-SLOPE-MOMENTS
+
+[Second and third trace moments at the degree-165 fifth slope](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** At the specified (10,45) face the triple-root second moments have vanishing sum and seventh powers proportional to the inverse cubes of the local coefficients. In the case with only double and simple roots the normalized double-root values have vanishing second and third sums.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-165-MOMENT-EXCLUSION
+
+[The first-face differential equation prevents cancellation at (10,45)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** The first-face equation is incompatible with the required sums for each of the ten allowed root partitions. The five finite algebras requiring a unit test have rational dimensions 12, 72, 6, 42 and 30.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-165-OPPOSITE
+
+[One polynomiality condition for the opposite charts at degrees 99 and 165](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** In the degree-165 row at (9,24), both outputs become polynomials in z,v and in w,t under z=1/w and v=rho w+tau w squared+t w cubed. This covers no split and both possible opposite splits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-165-LEADING
+
+[Nine leading solutions and two quadratic choices at (9,24)](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** After the stated scalings the normalized scalar algebra is a field of degree nine. The quadratic boundary choices give a compositum of degree eighteen with the specified reduction at 191.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-21-PASSPORT
+
+[Nine rational covers with the degree-21 passport of the (99,165) row](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** Over an algebraically closed characteristic-zero field, up to source automorphisms, the degree-21 rational maps with marked fibres (3^7), (5^4,1), (11,1^10) at zero, infinity and one comprise nine classes in a single Galois orbit. These classify leading data only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-HOMOGENEOUS-SPECIALIZATION
+
+[Homogeneous specialization and the absence of nonzero solutions](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** For equations with strictly positive integral variable weights over a domain, a finite-dimensional homogeneous quotient in one field specialization rules out nonzero solutions over extensions of the fraction field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-165-LAYER-EXCLUSION
+
+[Twelve coefficient layers exclude the (99,165) row](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** The second chart forces coefficients from earlier layers. The 27 homogeneous conditions in seven variables have quotient dimension 2216 in the specified specialization, excluding the row in characteristic zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0, python-flint 0.9.0 and Singular 4.3.2.
+
+### JAC-PLANE-TOTAL-DEGREE-167
+
+[Planar inversion through total degree 167](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_167.md)
+
+**Exact scope:** Over any characteristic-zero field all plane polynomial maps of nonzero constant Jacobian and maximum component total degree at most 167 have polynomial inverses. This internal proof uses the direct normalized census.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
 
 ### Supporting statements and targets
 
