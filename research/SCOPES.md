@@ -57037,6 +57037,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-QUANTITATIVE-INVERSE-WINDOWS
+
+[Uniform lower bounds for polynomial exponential and quadratic Gaussian windows](factorial/image-rigidity/SFC_QUANTITATIVE_LOGARITHMIC_INVERSE.md)
+
+**Exact scope:** At normalized complex parameters of maximum modulus one, the largest modulus over d consecutive orders starting at n is at least exp(-D_d n^2) for the exponential coefficients of a polynomial of degree at most d, or for d=3 the quadratic Gaussian system, also with the factorial prefactors. The effective constant is uniform across degree drops.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-SQUARE-ROOT-LOGARITHMIC-RANGE
+
+[A square-root logarithmic range of factorial windows from leading cumulants](factorial/image-rigidity/SFC_QUANTITATIVE_LOGARITHMIC_INVERSE.md)
+
+**Exact scope:** For any fixed homogeneous list of s offsets passing the first s cumulant test on a compact positive weight set, log T >= D M^2 suffices at terminal M. Successive row separation gives density one for M=o(sqrt(log T)). Every fixed homogeneous triple allows this bound on every positive integral ray and in the comparable box, with subsets. The absolute sufficient distance for collinear homogeneous triples is exp(-D M^2) in arbitrary dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)

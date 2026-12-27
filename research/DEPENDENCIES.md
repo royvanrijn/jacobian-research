@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21820 claim/source nodes, 17676 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 739; proved: 20838.
+The graph contains 21822 claim/source nodes, 17678 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 739; proved: 20840.
 
 The complete endpoint inventory contains 927 records. Curated topic obligation lists omit 139 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -6383,6 +6383,8 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-SFC-LEADING-CUMULANT-CRITERION](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-SUCCESSIVE-ROW-SEPARATION](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES](factorial/image-rigidity/SFC_LEADING_CUMULANTS_AND_TRANSLATED_WINDOWS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-QUANTITATIVE-INVERSE-WINDOWS](factorial/image-rigidity/SFC_QUANTITATIVE_LOGARITHMIC_INVERSE.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-SQUARE-ROOT-LOGARITHMIC-RANGE](factorial/image-rigidity/SFC_QUANTITATIVE_LOGARITHMIC_INVERSE.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-BINARY-QUADRATIC-QUARTER-GRID-NONPOLYNOMIAL-ALL-CONSTANT-SIX-WINDOW](factorial/image-rigidity/BINARY_QUADRATIC_QUARTER_GRID_ALL_CONSTANT_NONPOLYNOMIAL_RESIDUE_WINDOWS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-DENSE-BINARY-QUADRATIC-QUARTER-GRID-STRONG-FACTORIAL](factorial/image-rigidity/BINARY_QUADRATIC_QUARTER_GRID_ALL_CONSTANT_NONPOLYNOMIAL_RESIDUE_WINDOWS.md) | proved | partial | none in declared routes |
@@ -7228,7 +7230,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4199 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4201 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
