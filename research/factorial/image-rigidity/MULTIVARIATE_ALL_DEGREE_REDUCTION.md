@@ -267,8 +267,10 @@ rows decreasing with \(\sum b_i\le2\). The
 [intermediate polynomial comparison](MULTIVARIATE_PRIVATE_INTERMEDIATE_POLYNOMIAL.md)
 also excludes increasing shared rows with
 \(\sum_i(2a_i-b_i)_+\le\sum_i(b_i-a_i)\) and decreasing shared
-rows with \(\sum_i b_i\le1+\sum_i(a_i-b_i)\). For increasing
-rows put \(d_i=b_i-a_i\). The
+rows with \(\sum_i b_i\le1+\sum_i(a_i-b_i)\). The
+[extra reciprocal factor](MULTIVARIATE_PRIVATE_DECREASING_SHIFT.md)
+extends the decreasing bound to \(\sum_i b_i\le2+\sum_i(a_i-b_i)\).
+For increasing rows put \(d_i=b_i-a_i\). The
 [Newton division theorem](MULTIVARIATE_PRIVATE_NEWTON_DESCENT.md)
 also excludes
 \[
