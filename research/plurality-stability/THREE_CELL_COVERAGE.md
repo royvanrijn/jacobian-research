@@ -746,6 +746,16 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Free disks and rings FAJ1–FAJ4](THREE_CELL_FREE_ANNULI.md)
+compare arbitrary bounded changes of a translated tripod at
+all positive correlations by a Gaussian mixture and reference
+crossings. In the numerical range and exterior condition of DAC
+below, the same disagreement tolerance is needed only on the
+annulus from \(.17\min(p^{2/3},p/\sqrt h)\) to
+\(.46+h\sqrt{20\log(1/h)}\) for deficit at least \(.006hp^2\).
+The central disk is unrestricted. FAJ3 also allows several exceptional
+sets with a common signed mass and a pair interaction term.
+
 [Displaced cores DAC1–DAC5](THREE_CELL_DISPLACED_CORE.md)
 price the return to balance outside any physical radius at
 any \(0<r<1\). Multiple radii can share one angular cost.
