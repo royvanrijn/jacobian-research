@@ -162003,7 +162003,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
               "locator": "Lemma (Several first differences from one base)."
             }
           ]
@@ -162011,7 +162011,7 @@
         {
           "canonical_source": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
-          "artifact_hash": "sha256:a33228354c1933733c7df63608c0fac14c6530b7062d190653618f71d3f4fa12",
+          "artifact_hash": "sha256:cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
           ],
@@ -162029,7 +162029,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
               "locator": "Theorem (Simultaneous visibility at several levels)."
             }
           ]
@@ -162053,7 +162053,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
               "locator": "Corollary (A simultaneous elliptic target)."
             }
           ]
@@ -162061,7 +162061,7 @@
         {
           "canonical_source": "arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
-          "artifact_hash": "sha256:a33228354c1933733c7df63608c0fac14c6530b7062d190653618f71d3f4fa12",
+          "artifact_hash": "sha256:cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
           ],
@@ -162081,6 +162081,37 @@
               "path": "arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md",
               "sha256": "00bc9b2fd78566d08206c6ce168ac19995f0626eb5442913aaecd4c7c1cc0a19",
               "locator": "Theorem (Elliptic visibility with two opposite signs)."
+            }
+          ]
+        },
+        {
+          "canonical_source": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
+          "artifact_hash": "sha256:cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_visibility.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "state": "proved",
+          "id": "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY",
+          "title": "Simultaneous visibility for every doubled two-group on rank-one twists of 431a",
+          "scope": "For every fixed finite abelian two-group B, including zero, a positive natural density subfamily of signed fundamental discriminants ordered by |d| consists of odd d prime to 431 with rank E^(d)(Q)=1 and Sha(E^(d)/Q)[2^∞] ≅ B ⊕ B killed by the inclusion into J₀(431d²), for E=[1,−1,1,−9,−8]. Formula (7) gives the relative density of the specified event in D_Q. For B=Z/4 ⊕ Z/8 both signs at 10687 and 1663 give C/2^42 in that family.",
+          "verification_note": "Internal written proof. The first elliptic differences agree at all depths. After each drop the simultaneous test applies on spaces with independent exterior squares. Uses Theorem 1.1 of the December finiteness preprint for rational lines. Python 3.12.3 checks the prime data, radicals and 64 restriction pairs for the mixed example. No twist computation, independent proof replay or external review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
+              "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+              "locator": "Theorem (Simultaneous visibility for every doubled two-group)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
+              "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
+              "locator": "check_raise, check_prime and check_mixed"
             }
           ]
         },
@@ -165238,7 +165269,7 @@
         "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.",
         "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
-        "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.",
+        "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. The prime 10687 works for s=2. For every fixed finite abelian two-group B there is a positive-density family of rank-one twists of 431a with full two-primary Sha B ⊕ B visible under one inclusion at the primitive level. Both signs at 10687 and 1663 give the mixed orders four and eight. The rational lines use the December finiteness preprint. No individual twist, general elliptic case or external review is claimed.",
         "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.",
@@ -493472,7 +493503,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-            "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+            "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
             "locator": "Lemma (Common integral realization)."
           }
         ]
@@ -493508,13 +493539,36 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-            "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+            "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
             "locator": "Lemma (The elliptic model)."
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
-            "sha256": "a33228354c1933733c7df63608c0fac14c6530b7062d190653618f71d3f4fa12",
+            "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
             "locator": "check_prime, Frobenius at 11"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-COMMON-SPACE-TRANSITIONS",
+        "title": "Simultaneous alternating transitions on subspaces of one residual Selmer space",
+        "scope": "For fixed 431 lists and twists in D_Q, on good common initial grid classes of bounded dimension, impose earlier histories up to a fixed step k−1. When the exterior squares of the selected current spaces inject in direct sum into the exterior square of the initial space, each joint step-k prescription has the product uniform mass times the history mass, with additive o(1) relative to the initial class. Initial difference forms may be imposed. This uses the restricted diagonal test.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
+            "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+            "locator": "Simultaneous transitions after a drop"
+          },
+          {
+            "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+            "sha256": "1980487399340e17addeffebff14d0acd5bdb5421fd7ee611ab7e6bc336552c4",
+            "locator": "Enough independent coordinates, step 1, and A restricted simultaneous grid test, (6)–(7)"
           }
         ]
       },
@@ -782605,7 +782659,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
           "locator": "Lemma (Common integral realization)."
         }
       },
@@ -782622,7 +782676,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
           "locator": "Lemma (The elliptic model)."
         }
       },
@@ -782644,7 +782698,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
           "locator": "Lemma (Several first differences from one base)."
         }
       },
@@ -782665,7 +782719,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
           "locator": "Theorem (Simultaneous visibility at several levels)."
         }
       },
@@ -782686,7 +782740,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
           "locator": "Corollary (A simultaneous elliptic target)."
         }
       },
@@ -782711,6 +782765,57 @@
           "path": "arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md",
           "sha256": "00bc9b2fd78566d08206c6ce168ac19995f0626eb5442913aaecd4c7c1cc0a19",
           "locator": "Theorem (Elliptic visibility with two opposite signs)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-COMMON-SPACE-TRANSITIONS",
+        "premises": [
+          "ARITH-HECKE-VISIBILITY-COMMON-LEVEL",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-COMMON-SPACE-TRANSITIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "locator": "Simultaneous transitions after a drop"
+        }
+      },
+      {
+        "id": "RULE-HECKE-MIXED-ELLIPTIC-VISIBILITY",
+        "premises": [
+          "ARITH-HECKE-COMMON-SPACE-TRANSITIONS",
+          "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS",
+          "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "ARITH-HECKE-INVERSE-RAISED-LISTS",
+          "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
+          "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "ARITH-HECKE-VISIBILITY-COMMON-LEVEL",
+          "ARITH-HECKE-431-TWIST-ISOGENY-CLASS",
+          "ARITH-HECKE-VISIBILITY-TRANSPORT",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
+          "locator": "Theorem (Simultaneous visibility for every doubled two-group)."
         }
       },
       {
@@ -915734,10 +915839,12 @@
             },
             {
               "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-              "locator": "Remark 3.7, Proposition 4.8, Definition 6.1 and Theorem 6.2",
+              "locator": "Remark 3.7, Proposition 4.8, Definition 6.1 and Theorem 6.2, Definition 4.19 and §§6–8 for the restricted test",
               "role": "mathematical_input",
               "nodes": [
-                "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS"
+                "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS",
+                "ARITH-HECKE-COMMON-SPACE-TRANSITIONS",
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
             }
           ],
@@ -916395,7 +916502,8 @@
               "locator": "Definition 3.2, common middle term for each pair",
               "role": "mathematical_input",
               "nodes": [
-                "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS"
+                "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS",
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
             },
             {
@@ -918262,7 +918370,9 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS",
-                "ARITH-HECKE-SIMULTANEOUS-VISIBILITY"
+                "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
+                "ARITH-HECKE-COMMON-SPACE-TRANSITIONS",
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
             },
             {
@@ -920561,7 +920671,8 @@
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
                 "ARITH-HECKE-SIMULTANEOUS-ELLIPTIC-TARGET",
-                "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY"
+                "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
             }
           ]
@@ -924124,7 +924235,8 @@
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
                 "ARITH-HECKE-SIMULTANEOUS-ELLIPTIC-TARGET",
-                "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY"
+                "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
             }
           ]
@@ -924160,7 +924272,8 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
-                "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY"
+                "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ]
             }
           ]
@@ -1251775,7 +1251888,8 @@
             "ARITH-HECKE-JOINT-PRIMARY-5603",
             "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
             "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
-            "ARITH-HECKE-FIRST-SELMER-SEPARATION"
+            "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+            "ARITH-HECKE-COMMON-SPACE-TRANSITIONS"
           ],
           "dependencies": [
             "EXT-HECKE-SMITH-GRID-TESTS",
@@ -1268380,14 +1268494,16 @@
         },
         {
           "path": "arithmetic/HECKE_SIMULTANEOUS_VISIBILITY.md",
-          "sha256": "1b51146756fa1b8a30caf3553f1a7de08c549c0ae0de33d7250ced03daf503e9",
+          "sha256": "e40c5cc9fec1e04ed9afdee391d91286fb187017c4bf06d7d592ce009e4b8ddd",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
             "ARITH-HECKE-VISIBILITY-COMMON-LEVEL",
             "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS",
             "ARITH-HECKE-SIMULTANEOUS-ELLIPTIC-TARGET",
-            "ARITH-HECKE-431-TWIST-ISOGENY-CLASS"
+            "ARITH-HECKE-431-TWIST-ISOGENY-CLASS",
+            "ARITH-HECKE-COMMON-SPACE-TRANSITIONS",
+            "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
           ],
           "dependencies": [
             "ARITH-HECKE-MS-PAIR-DEGREES",
@@ -1268413,15 +1268529,18 @@
             "ARITH-HECKE-VISIBILITY-SPANNING",
             "EXT-HECKE-NEKOVAR-TWIST-PARITY",
             "EXT-ARITH-OPENAI-SHA-FINITENESS",
-            "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES"
+            "ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES",
+            "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
+            "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+            "ARITH-HECKE-VISIBILITY-TRANSPORT"
           ],
           "gaps": [],
-          "explanation": "Common integral realization, simultaneous visibility, first differences from one base at unequal depths, and the elliptic target.",
+          "explanation": "Common integral realization, simultaneous visibility, first differences from one base, the elliptic target and simultaneous transitions after a drop for arbitrary doubled groups.",
           "statements": [
             {
               "locator": "Theorem (Simultaneous visibility at several levels).",
               "kind": "theorem",
-              "line": 77,
+              "line": 86,
               "title": "Theorem (Simultaneous visibility at several levels).",
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-VISIBILITY"
@@ -1268431,7 +1268550,7 @@
             {
               "locator": "Lemma (Common integral realization).",
               "kind": "lemma",
-              "line": 115,
+              "line": 124,
               "title": "Lemma (Common integral realization).",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-COMMON-LEVEL"
@@ -1268441,7 +1268560,7 @@
             {
               "locator": "Lemma (Several first differences from one base).",
               "kind": "lemma",
-              "line": 275,
+              "line": 284,
               "title": "Lemma (Several first differences from one base).",
               "nodes": [
                 "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS"
@@ -1268451,7 +1268570,7 @@
             {
               "locator": "Corollary (A simultaneous elliptic target).",
               "kind": "corollary",
-              "line": 378,
+              "line": 387,
               "title": "Corollary (A simultaneous elliptic target).",
               "nodes": [
                 "ARITH-HECKE-SIMULTANEOUS-ELLIPTIC-TARGET"
@@ -1268461,10 +1268580,20 @@
             {
               "locator": "Lemma (The elliptic model).",
               "kind": "lemma",
-              "line": 416,
+              "line": 425,
               "title": "Lemma (The elliptic model).",
               "nodes": [
                 "ARITH-HECKE-431-TWIST-ISOGENY-CLASS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous visibility for every doubled two-group).",
+              "kind": "theorem",
+              "line": 442,
+              "title": "Theorem (Simultaneous visibility for every doubled two-group).",
+              "nodes": [
+                "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1268472,16 +1268601,17 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_visibility.py",
-          "sha256": "a33228354c1933733c7df63608c0fac14c6530b7062d190653618f71d3f4fa12",
+          "sha256": "cd529b7c05b889ebd647df0b1a82d3edee954b6239708f61869b641549a7273d",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SIMULTANEOUS-VISIBILITY",
             "ARITH-HECKE-OPPOSITE-SIGN-ELLIPTIC-VISIBILITY",
-            "ARITH-HECKE-431-TWIST-ISOGENY-CLASS"
+            "ARITH-HECKE-431-TWIST-ISOGENY-CLASS",
+            "ARITH-HECKE-MIXED-ELLIPTIC-VISIBILITY"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Finite prime and trace checks at 10687 and 11 and an exhaustive count of binary radical triples. No Selmer or density replay.",
+          "explanation": "Finite prime and trace checks at 10687, 1663 and 11, spanning triples and the mixed radical and restriction calculations. No Selmer or density replay.",
           "statements": []
         },
         {

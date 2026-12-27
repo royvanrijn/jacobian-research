@@ -1,5 +1,14 @@
 # Simultaneous visibility at unbounded powers of two
 
+For the elliptic curve of conductor 431 below, **every** doubled
+finite abelian two-group occurs as the full two-primary
+Tate–Shafarevich group on a positive density of rank-one twists,
+with all its classes visible under one inclusion at the primitive
+level. The [mixed exponent theorem](#arbitrary-doubled-groups-on-the-elliptic-curve)
+assigns partners to the steps where the elliptic Selmer filtration
+drops. For [orders four and eight](#orders-four-and-eight-together)
+two raising primes suffice.
+
 Three forms, one from each of three squarefree levels, can supply a
 basis of one Selmer group. On dividing out any one rational line, the
 other two then give **both** generators of the marked Tate–Shafarevich
@@ -428,3 +437,369 @@ Any isogeny out of the twist of degree divisible by \(\ell\) therefore
 kills the whole \(\ell\)-torsion and factors through multiplication
 by \(\ell\). Repeating leaves an isomorphism. This applies to the
 isogeny to the embedded dual. ∎
+
+## Arbitrary doubled groups on the elliptic curve
+
+**Theorem (Simultaneous visibility for every doubled two-group).**
+Let \(B\) be any fixed finite abelian two-group. There is a set of
+positive natural density among signed fundamental discriminants,
+ordered by absolute value, on which \(d\) is odd, \(431\nmid d\) and
+\[
+ \operatorname{rank} E^{(d)}(\mathbb Q)=1,\qquad
+ X=\Sha(E^{(d)}/\mathbb Q)[2^\infty]\simeq B\oplus B,\qquad
+ X\longrightarrow H^1(\mathbb Q,J_0(431d^2))\ \text{is zero}.
+\]
+The map comes from the embedded elliptic dual. One can fix
+\(2\dim_{\mathbb F_2}B[2]\) raised partners before counting twists,
+one for each generator of the displayed direct sum. The density
+below counts a sufficient event. We use the same
+[finiteness input](#from-radicals-to-rational-lines) as above.
+
+The [plane prescription for exact primary groups](HECKE_SELMER_SPECTRUM.md#how-the-forms-determine-the-group)
+specifies the directions lost at each step. Here we retain a line
+throughout for the elliptic points. At each drop we arrange that
+the corresponding partners keep precisely the lost directions and
+that line. They can then acquire distinct rational lines on their
+own smaller space. The common line causes no overlap in the
+alternating entries which must be prescribed simultaneously.
+
+### Orders four and eight together
+
+For \(B=\mathbb Z/4\oplus\mathbb Z/8\) take both signs at each prime
+in the following table. Here \(a\) is the Galois depth from \(E\),
+\(t\) the last unramified precision at the raising prime and \(D\)
+the mutual depth of the two signs.
+
+| Order supplied | \(q\) | \(a_q(E)\) | \(v_2(q+1)\) | \(a\) | \(t\) | \(D\) |
+|---|---:|---:|---:|---:|---:|---:|
+| 4 | 10687 | −104 | 6 | 3 | 5 | 6 |
+| 8 | 1663 | 16 | 7 | 4 | 6 | 7 |
+
+Write \(S=R\oplus P_2\oplus P_3\) with \(R\) a line and \(P_2,P_3\)
+planes. Write \(\omega_j\) for the exchange form on \(P_j\),
+extended by zero. The elliptic forms are \(0,\omega_2,\omega_3\)
+on the successive spaces of dimensions \(5,5,3\). The elliptic
+rational line is \(R\). A single initial difference form
+\(\omega_2+\omega_3\) works at **both** depths.
+
+* At step two the 10687 signs use \(\omega_3\). This leaves
+  \(R\oplus P_2\). Keep both forms zero there at steps three and
+  four. At step five give the two signs the two coordinate lines
+  of \(P_2\) as radicals.
+* The 1663 signs follow the elliptic curve through step two.
+  At step three their difference from the elliptic form restricts
+  to \(\omega_3\), so their form is zero on \(R\oplus P_3\).
+  Keep it zero at steps four and five and give them the two
+  coordinate lines of \(P_3\) at step six.
+
+Thus the elliptic dimensions are \(5,5,3,1\). The construction below
+gives relative density \(C/2^{42}\) in
+\(\mathcal D_{\{10687,1663\}}\) for this prescription up to change
+of basis. The four transported classes generate a group of order
+\(4^2\,8^2=1024\).
+
+For [10687](HECKE_VISIBILITY_ORDER_FOUR.md#a-raising-prime-for-the-order-four-case)
+the prime data were given previously. At 1663 the cubic factors as
+\((y+772)(y^2+891y+629)\) modulo the prime. The second factor is
+irreducible and the norm of \(6y-13\) there is the nonsquare 846.
+The generator \(-5y^2+11y+1\) has norm 1663, vanishes at the
+linear root and reduces to the nonzero square 11 at the double
+root \(-12\bmod431\). Its ordered dyadic residues are \(1,3,5\),
+as required for \(\mathcal Q\). The [integer check](hecke-slice-profiles/replay/check_visibility.py)
+uses Python 3.12.3. Run
+
+    python3 research/arithmetic/hecke-slice-profiles/replay/check_visibility.py
+
+from the repository root. It checks the primes, point counts,
+radicals and the simultaneous restriction of forms for this example.
+These finite checks do not count twists or find an individual \(d\).
+
+### Choosing the partners
+
+*Proof of the theorem.* Write
+\[
+ B=\bigoplus_{j\in I}(\mathbb Z/2^j)^{m_j},\qquad
+ c_j=2m_j,\quad n=1+\sum_{j\in I}c_j
+\]
+with \(I\) a finite set of positive indices and \(m_j>0\). For \(B=0\) take no partners. In \(\mathcal D_\varnothing\)
+initial dimension one has probability \(p_1(1)=2C\), and the line
+persists by alternation. Finiteness and Kummer give rank one and
+trivial primary group. Henceforth take \(I\ne\varnothing\) and put \(H=\max I\).
+
+For each \(j\in I\) we need \(c_j\) forms in a list indexed by
+\(l=1,\ldots,c_j\). Write \(A_{j,l}\) for the marked factor,
+using \(A_{j,1}\) as representative. By
+[Theorem I.2.6.1 and its proof](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex)
+there are infinitely many primes of \(\mathcal Q\) with plus sign
+of elliptic depth \(a_j=j+1\). Omit 3. The last unramified
+precision at such a prime is
+\[
+             t_j=\begin{cases}5&j=1,\\ j+3&j\ge2.\end{cases}
+\]
+The [trace comparison](HECKE_VISIBILITY_ORDER_FOUR.md#raising-primes-with-an-order-four-triangle)
+gives exact Galois depth \(a_j\) from \(E\).
+
+Take an infinite subset with a common representation modulo
+\(2^{t_j}\). Indeed all these reductions are unramified outside
+\(2,431,\infty\), so there are only finitely many possibilities
+as in the [several-level selection](HECKE_SELMER_INVERSE.md#full-reconstruction-on-arbitrarily-long-lists-at-squarefree-levels).
+Take \(c_j\) distinct primes there, avoiding all earlier lists.
+Within this list the exact mutual depth is \(D_j=t_j\), detected
+on inertia at either added prime. Put \(r_j=D_j-1\). In particular
+\(r_1=4\) if \(1\in I\).
+
+Alternatively for \(c_j=2,\ j\ge2\) one may use
+[both signs at one prime](HECKE_VISIBILITY_ORDER_FOUR.md#two-separations-at-one-raising-prime)
+of elliptic depths \(a_j,a_j\) with \(v_2(q+1)\ge t_j\).
+Now \(D_j=t_j+1\) and \(r_j=t_j\). In either choice, the leading
+difference of each nonrepresentative from its representative
+is nonzero on inertia at its own prime. For the opposite signs
+this uses the Steinberg calculation there. The two primitive
+inertia matrices after dividing by \(2^{t_j}\) agree modulo two,
+but agreement modulo four would contradict the opposite quotient
+eigenvalues at a common Frobenius modulo four.
+
+Fix all these lists, with union of primes \(Q\), and count in
+\(\mathcal D_Q\). All pairings below have common residual space
+\(S\) by [common integral realization](#matching-inside-the-primitive-jacobian).
+The root numbers are negative. Work on the local refinements used
+above and condition on \(\dim S=n\), of mass \(p_1(n)\).
+Use one uniformly chosen ordered basis of \(S\).
+
+### The initial differences at all depths
+
+Use the cocycles \(Z\) and initial forms \(L\) of (4) for the
+following comparisons, each at its own depth. Compare each
+representative with \(E\) at \(a_j\), and each remaining member
+with its representative at \(D_j\). We need the following facts.
+
+1. The comparisons with \(E\) all have the **same** initial form \(L\).
+2. This form and all the within-list difference forms \(L_{j,l}\)
+   for \(l>1\) are jointly uniform independent alternating forms
+   on \(S\) in the limit. They are fixed on each initial grid class
+   in common coordinates.
+
+First the leading cohomology classes from \(E\) coincide. In the
+signed order at 431 use the basis \(1,x,y'\) with \(x=T_3-3\) and
+\(2y'=x(x+2)\) from “Two individual coefficients” in the
+[proof of Theorem I.2.6.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex).
+At depth \(a=a_j\) the raised evaluation away from the added prime
+factors through this order modulo \(2^{a+2}\), since \(t_j\ge a+2\).
+Here \(v_2(x)=a\) and \(y'\equiv x\bmod 2^{a+1}\) since \(2a-1\ge a+1\).
+Both vanish on \(E\). Thus for
+\(T_\ell=a_\ell(E)+u_\ell x+v_\ell y'\) at every common good odd
+prime, the trace difference divided by \(2^a\) is
+\(u_\ell+v_\ell\bmod2\), independently of the comparison. This
+holds before twisting. Chebotarev and the
+[trace test](HECKE_SELMER_INVERSE.md#why-these-are-exactly-trace-relations)
+identify the classes, since the divided trace is
+\(\operatorname{tr}(Z(g)\bar\rho(g))\) at every depth. The class
+is nonzero by \(T_3\). It vanishes on inertia at all added primes.
+By the inertia tests above the within-list classes are independent
+of it and each other. Coboundaries vanish on those inertia groups.
+
+We explain why equality of the elliptic classes also identifies
+the fixed terms of (4) **across** depths. Match to the same elliptic
+lattice and change bases by \(1+2^a X\) separately to make the
+cocycles equal. These changes leave the matching modulo \(2^a\)
+unchanged. The [local computation](HECKE_SELMER_INVERSE.md#what-happens-at-the-fixed-places)
+then uses just this cocycle and the residual argument.
+
+* At an odd ramified twist prime the invariant half is \(v/2\),
+  with \(\bar v\) read from residual inertia. Indeed the original
+  inertia difference is divisible by four. Subtract the connecting
+  cocycles formed with \(v/2^{a+1}\). The residual difference at
+  \(g\) is \(Z(g)\bar\rho(g)\bar v\), independently of \(a\).
+* At two use a fixed elliptic basis with horizontal connected line.
+  The shear carrying it to the other line modulo \(2^a\) is
+  \(1+2^{a-1}Z(\tau)_{21}E_{21}\), for the same inertia \(\tau\)
+  of cyclotomic value \(-1\) as above. It commutes with the common
+  local action by residual triviality and matches the flat conditions.
+  The difference on lifts is therefore \(Z(\tau)_{21}E_{21}\)
+  applied to the residual cocycle.
+* The primitive sign at 431 gives identical lifts on the inertia
+  line. Other good unramified conditions coincide and real
+  cohomology vanishes.
+
+This proves the first assertion. For the second, apply the
+[character count for (4)](#first-differences-at-unequal-depths)
+to **one** elliptic comparison and all the within-list comparisons.
+Here the bases of the pairs can differ. The counting argument up
+to the uniformity of upper entries uses only the common residual
+parameters and independence of the leading classes. Indeed (4)
+holds pair by pair. Each fixed-place contribution has bounded
+rank, and every nontrivial upper-entry character has a nonzero
+polar block on a growing set of split positions, by restriction
+of its nonzero combined class to \(G_{\mathbb Q(U)}\).
+The full-parameter count and parity inversion use copies of \(E\)
+alone. No higher form of a representative occurs in that count.
+All the initial forms are constant on the same initial grid classes
+since the residual restrictions and ramification readings are common.
+On almost all such classes of dimension \(n\), each individual base
+has positive probability of surviving to its comparison step with
+space \(S\), by the [single-module estimate](HECKE_JOINT_PRIMARY.md#independence-from-the-common-history).
+Hence each difference is alternating on all of \(S\) there.
+These witnesses can be different twists. This proves the second
+assertion without conditioning the eventual construction on any
+joint zero history.
+
+### Simultaneous transitions after a drop
+
+We use a consequence of the
+[restricted simultaneous grid test (6)–(7)](HECKE_JOINT_PRIMARY.md#a-restricted-simultaneous-grid-test).
+On a common initial grid class, consider any sublist of the factors
+including or omitting \(E\). Fix its earlier forms through step
+\(k-1\). If its current spaces \(V_i=F_{i,k}\) satisfy
+\[
+           \bigoplus_i\bigwedge^2 V_i
+                 \longrightarrow\bigwedge^2 S
+                 \quad\text{injective},                         \tag{5}
+\]
+then prescribing one current form per factor multiplies the mass of
+the earlier history by \(2^{-\sum_i h(\dim V_i)}\), where
+\(h(b)=\binom b2\), up to additive \(o(1)\) relative to the initial
+class. As throughout, we discard initial classes of negligible total
+mass and keep all dimensions and steps bounded.
+
+Indeed the prefix and late positions of
+[Smith I, Definition 4.19](https://arxiv.org/pdf/2207.05674v2)
+have the required patterns on the **one** common initial space.
+For a basis of \(S\) use the
+[full ramification count](HECKE_JOINT_PRIMARY.md#enough-independent-coordinates),
+step 1, just for \(E\). On the growing sets of identity positions
+each pattern of basis values occurs more than any fixed number of
+times outside negligible mass. Failure has exponentially small
+proportion in the free parameters, still negligible after the
+bounded-codimension local conditions and the full-submodule tuple
+count of [Smith II, Proposition 7.7](https://arxiv.org/pdf/2207.05143v2).
+This also supplies constant inertia readings detecting \(S\) outside
+any fixed active set. All components use these same readings.
+Their determinant pairings on \(U\) coincide, their quadratic
+refinements add on direct sums, and the grid size and initial class
+bounds are common. The size inequality of Smith I (6.2) holds
+eventually for the fixed sum and fixed \(k\).
+
+For a nonzero character \((w_i)_i\), with \(w_i\in\bigwedge^2 V_i\),
+choose linear functionals \(f,g\) on \(S\) such that
+\((f\wedge g)(\sum_i w_i)=1\), possible by (5).
+Take \(k\) prefix positions with zero readings. At the two late
+positions take the maps \(f(\cdot)u,g(\cdot)v\) on every component,
+where \(e(u,v)=1\). The first map has rank at most one on each
+initial space, and the translations (6) of the restricted test are
+the restrictions of \(f\wedge g\). Thus (7) of that test kills this character
+with the prior forms imposed. Binary Fourier inversion gives the
+mass assertion. This uses the restricted test proved for diagonal
+forms in the linked argument. Smith's single-module rank law alone
+would not give the assertion. Since the error is relative to the
+initial class, we may sum with any restrictions on the initial
+difference forms.
+
+### A history with the required rational lines
+
+Use the ordered basis to write
+\[
+ S=R\oplus\bigoplus_{j\in I}P_j,\qquad
+ \dim R=1,\quad P_j=\langle e_{j,1},\ldots,e_{j,c_j}\rangle .
+\]
+Order the blocks by increasing \(j\). On \(P_j\) pair consecutive
+basis vectors by exchange forms, extended by zero to give \(\omega_j\)
+on \(S\). Set \(\omega_j=0\) for missing indices. Put
+\[
+ \Omega=\sum_j\omega_j,\qquad
+ V_k=R\oplus\bigoplus_{j\ge k}P_j,\qquad W_j=R\oplus P_j ,
+\]
+where sums of spaces use just \(j\in I\).
+For \(1\le l\le c_j\) fix \(C_{j,l}\) on \(W_j\) with radical
+\(\langle e_{j,l}\rangle\), by pairing the remaining basis vectors
+in order, starting with the generator of \(R\).
+
+On the initial space require
+\[
+         L=\Omega,\qquad
+         L_{j,l}|_{W_j}=C_{j,1}+C_{j,l}\quad(l>1).              \tag{6}
+\]
+The cost is \(h(n)+\sum_j(c_j-1)h(c_j+1)\) independent binary
+entries, since restriction of alternating forms is onto.
+Now prescribe the elliptic form at step \(1\le k\le H\) to be
+\(\omega_k|_{V_k}\). Its radical is \(V_{k+1}\). The \(j\)-th
+list follows \(E\) up to \(F_j=V_j\) by integral realization.
+At step \(j\) its common form is forced by (4) and (6) to be
+\[
+              (\omega_j+\Omega)|_{V_j}
+                   =\left.\sum_{i>j}\omega_i\right|_{V_j}.
+\]
+Its radical is exactly \(W_j\), also when \(j=H\).
+Keep the representative form zero on \(W_j\) for \(j<k<r_j\).
+All members agree through these forms by depth \(D_j\).
+At step \(r_j\) prescribe \(C_{j,1}\) for the representative.
+By (6) the others have exactly \(C_{j,l}\). Every factor now
+ending in a line stays there by alternation.
+
+To justify the simultaneous prescriptions, proceed in increasing
+order of \(k\). Ask only for the elliptic form if \(k\le H\)
+and for one representative per list with \(j<k\le r_j\).
+Earlier forms on this sublist have all been specified or forced.
+Its spaces are \(V_k\) when present and the indicated \(W_j\).
+Every pair of distinct basis vectors belonging to any one of
+these spaces occurs in no other space on this sublist. This proves
+(5), including when different lists separate at the same step.
+Retain every finished representative and the finished elliptic
+factor in the test to keep their history imposed. Each then has
+only a line, with zero exterior square. The conditions on the other
+members follow from (6) and the history of the representatives.
+This accounts for all earlier conditions in the test.
+
+Consequently, with
+\[
+ T=\sum_{k=1}^{H}h(\dim V_k)
+       +\sum_{j\in I}(r_j-j-1+c_j)h(c_j+1),
+\]
+the labelled event has limiting probability
+\(p_1(n)2^{-h(n)-T}\) in \(\mathcal D_Q\). The second sum counts
+\(r_j-j\) representative forms and \(c_j-1\) restricted differences.
+All estimates have boundedly many steps and apply on every fixed
+local refinement. Forgetting the ordered basis multiplies the
+probability by \(|\mathrm{GL}_n(\mathbb F_2)|\). Indeed the final
+elliptic and ordered partner radical lines recover every basis
+vector uniquely over \(\mathbb F_2\). Thus by (1) the relative density
+of this subfamily is
+\[
+                        C\,2^{n-T}.                             \tag{7}
+\]
+Multiply by the [density of the local family](#the-family-and-its-density)
+for the absolute density. In the example \(n=5\),
+\(T=(10+10+3)+(4+4)3=47\), giving the stated \(C/2^{42}\).
+
+### Transport at the separate precisions
+
+For every factor the surviving line is the residual rational line
+and the coefficient rank is one, by the
+[divisible Selmer and finiteness argument](#from-radicals-to-rational-lines).
+Explicitly, the Kummer sequence splits abstractly because its kernel
+is divisible. In the elliptic case
+\[
+             \dim V_k=1+\#\{\text{cyclic summands of }X
+                                      \text{ of order }\ge2^k\}.
+\]
+The drops \(c_j\) therefore give \(X\simeq B\oplus B\).
+
+For each \(j,l\) take a generator of the projected rational Kummer
+image of \(A_{j,l}\) **at precision \(j\)**. By
+[common integral realization](#matching-inside-the-primitive-jacobian)
+with \(k=j+1\), it represents an elliptic Selmer class at that
+precision in the very same torsion subgroup. Let \(x_{j,l}\in X[2^j]\)
+be its image. Its cocycle becomes a coboundary on the partner and
+hence in the Jacobian. Moreover under \(X[2]=S/R\) we have
+\[
+                      2^{j-1}x_{j,l}= e_{j,l}\bmod R .
+\]
+This follows from reduction of the division-point cocycle, or
+[reciprocal transport](HECKE_RECIPROCAL_VISIBILITY.md#the-exact-kernel-in-the-graph-quotient).
+Thus the homomorphism
+\(\bigoplus_{j\in I}(\mathbb Z/2^j)^{c_j}\to X\)
+sending the generators to \(x_{j,l}\) is injective on two-torsion.
+Every nonzero kernel would contain an element of order two. The
+orders agree, so the map is an isomorphism. This proves visibility
+of every class under the single inclusion using
+[the elliptic model](#the-elliptic-model). It avoids any freeness
+assumption on the Selmer group at the largest precision. ∎
