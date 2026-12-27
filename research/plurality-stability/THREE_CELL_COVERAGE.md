@@ -746,6 +746,18 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Polynomial neighborhood PN1–PN6](THREE_CELL_POLYNOMIAL_NEIGHBORHOOD.md)
+give an explicit local deficit throughout \(.9335\le r<1\).
+For \(h=\sqrt{1-r^2}\), minimum tripod score regret
+\(L\le10^{-130}h^{22}\) implies deficit at least
+\(10^{-80}h^{20}L^{10/9}\) for every balanced ordinary planar
+partition. The global angular comparison (6) also gives strict
+optimality unless a tripod from weighted squared width error
+\(Z\le10^{-190}h^{34}\) alone, allowing arbitrary angular
+fragmentation. A displaced center and the signed balance term
+(12) remove the local translation obstruction. The neighborhood
+is small and general entry remains open.
+
 [Origin scores OWC1–OWC5](THREE_CELL_ORIGIN_WIDTH.md)
 replace the equal-thirds annulus by one vector measurement
 throughout \(.9335\le r<1\). With \(h=\sqrt{1-r^2}\),
