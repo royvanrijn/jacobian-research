@@ -1,0 +1,30 @@
+{
+  "title": "Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Strict vanishing implies pseudo-nullity at two. A first moment of quadratic characters gives lower density at least one half in every dyadic type by absolute discriminant.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-27",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "The lower density of complex cubic fields satisfying Greenberg's\ngeneralized conjecture at two is at least \\(1/2\\) when fields are\nordered by absolute discriminant. The same bound holds for each prescribed dyadic algebra,\nalso with squarefree odd part of the discriminant imposed.\nWhen two splits completely\nwe obtain simultaneously \\(\\mu=0\\) and \\(\\lambda=1\\) for the ordinary\ncyclotomic class module. We detect generation by the dyadic primes in\nevery cyclotomic layer using a single group of quadratic characters.\nCounting its nonzero elements by quartic fields requires allowing a\nramified quadratic character at two. Its discriminant contribution\ncancels the change of scale in the quartic count.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Internal written proof review of descent at the odd-degree dyadic place, the relative unit trace in the first cyclotomic layer, inertia and coinvariants, local lift multiplicities and the change of discriminant cutoff. Inspected Bhargava Theorem 1.3 and §4.3. Compared Yanagisawa v1 Corollary 1.17 and v2 Corollary 1.19, and Klagsbrun v3 Theorem 4(ii). Built with latexmk 4.83, checked log and inspected all seven rendered pages.",
+    "sha256": {
+      "main.tex": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+      "paper.pdf": "2b7e5e86b5185ae246b14b1825c63373d12b52fcaeb4470487f5af0c53c59f13"
+    },
+    "limits": "No independent specialist review, PDF-only blind-reader test, formalization, or priority determination. The proof does not depend on numerical experiments."
+  },
+  "next_steps": [
+    "Independently check the two real-place conventions and both rank bounds over L(sqrt(2)), including the removal of torsion before descent.",
+    "Audit the global and local S4 lift counts, the exceptional cyclotomic squareclass and the acceptable specifications at odd primes.",
+    "Obtain a PDF-only reading and specialist review, including comparison with the full complex cubic literature, before considering submission."
+  ]
+}

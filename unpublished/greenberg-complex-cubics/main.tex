@@ -1,0 +1,596 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[hmargin=1.1in,vmargin=1.00in]{geometry}
+\usepackage{amssymb,booktabs}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Lt}{\widetilde L}
+\newcommand{\exc}{R_{\mathrm{exc}}}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Cl}{Cl}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\Disc}{Disc}
+\newcommand{\tor}{\mathrm{tors}}
+\title[Greenberg's generalized conjecture at two]{Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields}
+\author{Roy van Rijn}
+\subjclass[2020]{11R23, 11R45, 11R16}
+\keywords{Iwasawa modules, complex cubic fields, quadratic characters, quartic fields}
+\begin{document}
+\begin{abstract}
+The lower density of complex cubic fields satisfying Greenberg's
+generalized conjecture at two is at least \(1/2\) when fields are
+ordered by absolute discriminant. The same bound holds for each prescribed dyadic algebra,
+also with squarefree odd part of the discriminant imposed.
+When two splits completely
+we obtain simultaneously \(\mu=0\) and \(\lambda=1\) for the ordinary
+cyclotomic class module. We detect generation by the dyadic primes in
+every cyclotomic layer using a single group of quadratic characters.
+Counting its nonzero elements by quartic fields requires allowing a
+ramified quadratic character at two. Its discriminant contribution
+cancels the change of scale in the quartic count.
+\end{abstract}
+\maketitle
+
+\section{The result}
+
+Let \(L\) be a cubic field of signature \((1,1)\). Write
+\(K=L\Q_\infty\), where \(\Q_\infty\) is the cyclotomic \(\Z_2\)-extension
+of \(\Q\), and write \(\Lt\) for the compositum of all \(\Z_2\)-extensions
+of \(L\). For an algebraic extension \(D\) of \(L\), let \(X(D)\) be the
+Galois group of its maximal abelian pro-\(2\) extension unramified at
+finite places and split at real places. We also consider \(X^+(D)\),
+where real ramification is allowed. Actions are by conjugation.
+Greenberg's generalized conjecture asks that \(X(\Lt)\) be pseudo-null
+over \(\Lambda=\Z_2[[\Gal(\Lt/L)]]\), that is, finitely generated
+with zero localization at all primes of height at most one
+\cite[Conjecture~1.13]{Yan}.
+
+We count fields up to isomorphism by \(|\Disc L|\). All proportions
+below are lower limits of ratios of counts with the same bound.
+Put
+\[
+ R_L=L\otimes\Q_2,\qquad
+ \exc=\Q_2\times\Q_2(\sqrt2),\qquad
+ K_m=L\Q(\zeta_{2^{m+2}})^+ .
+\]
+Thus \(K_m\) is the compositum of \(L\) with the maximal real subfield
+of \(\Q(\zeta_{2^{m+2}})\), and \([K_m:L]=2^m\) by coprimality.
+Say that \(L\) satisfies \emph{strict vanishing} if
+\begin{equation}\label{eq:strict}
+ \Cl^+(K_m)\big/
+ \left(\Cl^+(K_m)^2\langle [w]:w\mid 2\rangle\right)=0
+ \qquad(m\ge0),
+\end{equation}
+where \(\Cl^+\) is the narrow class group.
+
+\begin{theorem}\label{thm:main}
+The lower proportion of complex cubic fields satisfying
+\eqref{eq:strict} and Greenberg's generalized conjecture at two for both
+conventions at infinity is at least \(1/2\). For each fixed \'etale cubic \(\Q_2\)-algebra
+\(R\), the lower proportion within \(R_L\simeq R\) is at least
+\(1/2\). This last bound also holds upon requiring squarefree odd part
+of the discriminant.
+\end{theorem}
+
+The key to the implication from \eqref{eq:strict} is that the
+dyadic Frobenius elements generate the unramified cyclotomic module.
+Each is fixed as soon as the corresponding prime stops splitting.
+This lets us compute the rank by abelian class field theory over a
+finite layer. When two splits completely, the rank-one
+quotient \(\Gal(\Lt/K)\) already realizes the resulting upper bound. The extra
+direction therefore removes the entire free part over \(\Z_2\).
+In the other cases the cyclotomic module itself is finite, and the
+remaining issue is relative ramification in \(\Lt/K\).
+
+\newpage
+\begin{theorem}\label{thm:tower}
+Suppose \(L\) satisfies \eqref{eq:strict}.
+Then \(X(\Lt)\) and \(X^+(\Lt)\) are pseudo-null. Write
+\(\Gamma=\Gal(K/L)\) and \(H=\Gal(\Lt/K)\).
+Then \(X(\Lt)_H\) is finite. The action of \(\Gamma\) on \(X(K)\)
+is trivial if \(R_L\not\simeq\exc\).
+\begin{enumerate}
+\item If two splits completely, there is an exact sequence
+\[
+ 0\longrightarrow X(\Lt)_H\longrightarrow X(K)
+   \longrightarrow H\longrightarrow0
+\]
+in which \(H\simeq\Z_2\) and \(X(\Lt)_H=X(K)_{\tor}\) is finite.
+In particular the ordinary cyclotomic invariants are \(\mu=0,\ \lambda=1\).
+\item Otherwise \(X(K)\) is finite, so \(\mu=\lambda=0\).
+\end{enumerate}
+The same statements hold with \(X^+\) throughout.
+\end{theorem}
+
+In the completely split case the characteristic ideal downstairs is
+\((\gamma-1)\) for a generator \(\gamma\) of \(\Gamma\). Its single
+linear factor comes from the second \(\Z_2\)-direction itself.
+When two has fewer primes, a relative inertia group can take its place
+in the descent from \(\Lt\). The algebra \(\exc\) requires a separate unit calculation,
+since the quadratic completion splits into two primes on passing to
+\(K_1\).
+
+For comparison, Yanagisawa's criterion for one complex place
+\cite[Corollary~1.19]{Yan} assumes an odd completely split prime,
+a class number condition, local unit conditions and finite splitting
+in a restricted extension. This is Corollary~1.17 in the June version.
+See also the complex cubic result of Kataoka stated in
+\cite[Theorem~1.15]{Yan}. Our hypothesis concerns the ordinary
+cyclotomic direction through the dyadic primes in the narrow class
+groups. The coinvariant arguments below are instances of
+\cite[Lemmas~2.1 and~8.5]{Yan}. We give them explicitly to keep track
+of relative inertia and the real primes.
+
+On the counting side, Klagsbrun \cite[Theorem~4(ii)]{Kla} computes
+the average size of the two-torsion of the class group modulo the
+primes over a prescribed set. When two splits completely, the mean
+number of nonidentity classes for the set \(\{2\}\) is \(1/8\).
+A quadratic extension that splits at two after climbing the tower
+can already be ramified at two downstairs. We will see three further
+local choices with combined contribution \(3/8\). The resulting
+first moment suffices for the theorem.
+
+\section{A test over the cubic field}
+
+Let \(W(L)\) be the group of squareclasses \(a\in L^\times/L^{\times2}\)
+that satisfy
+\begin{equation}\label{eq:test}
+ N_{L/\Q}a=1\ \text{in }\Q^\times/\Q^{\times2},\qquad
+ v(a)\equiv0\pmod2\ (v\nmid2\infty),\qquad
+ a_v\in C_v\subset L_v^\times/L_v^{\times2}\ (v\mid2).
+\end{equation}
+Here \(C_v\) consists of the two quadratic characters (including the identity) killed by the local
+cyclotomic \(\Z_2\)-extension, written as squareclasses. Explicitly
+\[
+ C_v=\begin{cases}
+ \langle 2+\sqrt2\rangle & L_v=\Q_2(\sqrt2),\\
+ \langle 2\rangle & \text{otherwise}.
+ \end{cases}
+\]
+Indeed the local cyclotomic tower of \(\Q_2\) has unique quadratic
+layer \(\Q_2(\sqrt2)\), and its next layer adjoins \(\sqrt{2+\sqrt2}\).
+The two signs of \(\sqrt2\) give the same class since the product
+is \(2\). The group \(W(L)\) is finite by the unit
+theorem and finiteness of the class group, applied after inverting two.
+A square norm forces positivity at the unique real place.
+
+\begin{proposition}\label{prop:test}
+For every complex cubic field, strict vanishing is equivalent to
+\(W(L)=1\), and it suffices to check \eqref{eq:strict} at \(m=1\) if \(R_L\not\simeq\exc\), or at
+\(m=2\) in all cases.
+Under these conditions \(X^+(K)\) is topologically generated by the
+Frobenius elements at the primes over two.
+\end{proposition}
+
+\begin{proof}
+By ray class reciprocity \cite[V, \S3]{CFT}, the dual over \(\F_2\)
+of the quotient in \eqref{eq:strict} consists of quadratic characters
+unramified at all finite places and trivial at each dyadic place.
+The analogous characters over \(K\) annihilate all dyadic Frobenius
+elements in \(X^+(K)\). We show that a nonzero such character at
+any level, finite or infinite, produces a nonidentity member of \(W(L)\).
+
+Write \(D=K_m\) or \(K\). The space of characters in question is stable
+under \(P=\Gal(D/L)\). Every character has a finite orbit, also at the
+infinite level. Indeed its quadratic extension is given by a square
+root of an element lying in a finite layer. A nonzero orbit span
+therefore has a nonzero fixed vector, since a generator of a finite
+cyclic two-group acts unipotently over \(\F_2\).
+
+Let \(B/D\) correspond to a fixed nonzero character. Then \(B/L\)
+is Galois and the kernel of \(\Gal(B/L)\to P\) is central of order two.
+There is a dyadic prime of \(L\) with odd local degree. At this prime
+the decomposition group in \(D/L\) is all of \(P\), since a local
+extension of odd degree is disjoint from the cyclotomic two-tower.
+The decomposition group in \(B/L\) maps isomorphically to \(P\) by
+dyadic splitting over \(D\). This gives a direct product, hence
+\(B=D(\sqrt a)\) with \(a\in L^\times\).
+
+At odd primes the tower is unramified, so the valuations of \(a\)
+are even. An odd valuation would still be odd after any unramified
+base change and would give ramification in \(B/D\). At a dyadic \(v\), the quadratic character becomes trivial
+over the local cyclotomic tower, giving \(a_v\in C_v\).
+Thus the rational squareclass \(Na\) lies in \(\langle-1,2\rangle\).
+Locally at two it lies in \(\langle2\rangle\), including in the exceptional
+case because \(N(2+\sqrt2)=2\). Hence \(Na=1\) or \(2\) globally.
+Multiplying \(a\) by \(2\) in the latter case gives square norm since
+the degree is odd. This preserves the local conditions and leaves
+\(B\) unchanged if \(D\supset K_1\). Even for \(D=L\) the normalized
+class is nontrivial, since \(L(\sqrt2)/L\) ramifies at the odd-degree
+dyadic place, whereas \(B/L\) in that case is unramified there.
+
+Conversely, a nonidentity member of \(W(L)\) stays nonsquare in \(K\).
+The only quadratic subextension is \(K_1\), and \(2\) has nonsquare
+norm. The corresponding extension is unramified away from two at
+finite primes and splits above two at the indicated test layer and
+thereafter. This proves the equivalences. Finally, any nonzero
+pro-\(2\) abelian quotient by the closed subgroup generated by dyadic
+Frobenius elements would admit a nonzero quadratic character as above.
+\end{proof}
+
+\section{The cyclotomic and second directions}
+
+In this section write \(M(D)\) for the field defining \(X(D)\).
+The proof works throughout with either convention for real places.
+The defining ramification conditions are invariant under conjugation,
+so \(M(K)\) and \(M(\Lt)\) are Galois over \(L\).
+Real places stay real in a \(\Z_2^d\)-extension, since their inertia
+would have order two. All such extensions of a number field are
+unramified at odd primes by local reciprocity, since the pro-\(2\)
+quotient of the local unit group there is finite.
+
+\subsection{Ranks from local units}
+For a number field \(B\), the Galois group of the maximal abelian
+pro-\(2\) extension unramified outside two and infinity is finitely
+generated over \(\Z_2\). Up to finite groups, it is the product of the
+pro-\(2\) dyadic unit groups modulo the closure of the global units.
+Indeed take the two-parts of the ray class sequences for powers of two
+with the desired real places, then inverse limits
+\cite[I, Theorem~1.1 and V, Theorems~1.7, 3.5--3.6 and \S5]{CFT}.
+The class group and sign factors are finite, and the kernel on units
+in the limit is the closure since this is tested at all finite moduli.
+Under reciprocity the local units map onto inertia. After tensoring
+with \(\Q_2\), the logarithm identifies their spaces with \(B_v\),
+as it is an isomorphism on sufficiently deep principal units.
+In particular its kernel on units consists of roots of unity.
+
+For \(B=L\) the local dimension is three. The global unit rank is
+one \cite[Theorem~5.1]{ANT}, and a nontorsion unit has nonzero logarithm
+at every dyadic place. The rank is thus two. Killing torsion gives
+exactly \(\Gal(\Lt/L)\), since the maps to \(\Z_2\) separate a free
+\(\Z_2\)-module. Consequently \(H\simeq\Z_2\).
+At a degree-one dyadic place the inertia in \(\Lt/L\) has rank one
+and maps onto cyclotomic inertia. It therefore maps injectively,
+so there is no relative ramification at such a place in \(\Lt/K\).
+
+\begin{lemma}\label{lem:cyclo}
+Assume strict vanishing. Put \(B=L\) unless \(R_L\simeq\exc\), in
+which case put \(B=K_1\). Then \(M(K)/B\) is abelian.
+The \(\Z_2\)-rank of \(X(K)\) is one when two splits completely in
+\(L\), and zero otherwise.
+\end{lemma}
+
+\begin{proof}
+Every prime over two in \(B\) has a unique prolongation to \(K\).
+For \(B=L\) this follows by intersecting the completion with the
+cyclotomic tower of \(\Q_2\). For \(B=K_1\) all three completions
+are \(\Q_2(\sqrt2)\), with the first cyclotomic layer already in the
+base. Thus \(\Gal(K/B)\) fixes each dyadic Frobenius in \(X(K)\).
+Indeed conjugation transports arithmetic Frobenius to arithmetic
+Frobenius at the transported prime, and the residue fields in the
+tower are finite since the local cyclotomic inertia is open.
+Proposition~\ref{prop:test} shows that the action is trivial.
+A central extension of a procyclic group is abelian, by adjoining a
+lift of one generator. This proves the first assertion.
+
+In \(\Gal(M(K)/B)\) every dyadic inertia maps isomorphically to its
+cyclotomic image since \(M(K)/K\) is unramified. Rationally, each
+local unit space thus contributes one coordinate, the trace of the
+logarithm to \(\Q_2\). To see this, let \(k=B_v\) and let \(P\)
+run through the finite local cyclotomic layers over \(\Q_2\).
+A unit in the kernel of cyclotomic reciprocity over \(k\) is a norm
+from \(kP/k\) for each \(P\). Its norm to \(\Q_2\) is therefore a
+norm from \(P\) by transitivity. The cyclotomic map on \(\Z_2^\times\)
+has finite kernel, since inertia surjects onto \(\Z_2\) by total
+ramification and the units have rank one. Thus the trace of the
+logarithm vanishes on the kernel over \(k\). Both kernels have
+codimension one over \(\Q_2\), since the cyclotomic inertia over \(k\)
+is open and the trace is nonzero. Relations include the vectors of
+these traces for global units. The resulting dimension bound includes
+the one dimension of \(\Gal(K/B)\).
+
+For three split places the bound is \(3-1=2\), and equality holds
+since \(\Lt/K\) is everywhere unramified. In fact in this case
+\(\Lt\subset M(K)\). For one place the bound is already one.
+For two places with \(B=L\), the degree-one coordinate of a fundamental
+unit is nonzero, giving the bound \(2-1=1\).
+
+For \(B=K_1\) write \(F=\Q(\sqrt2)\) and \(E=\Q_2(\sqrt2)\).
+Label the primes \(v_0,v_+,v_-\), the first over the rational
+completion of \(L\) and the other two over \(E\). A nontorsion unit
+of \(L\) has nonzero trace of its logarithm at \(v_0\).
+We need a second independent relation. Let \(\sigma\) be the
+nontrivial automorphism of \(B/L\). Since \(B\) has signature
+\((2,2)\), its unit rank is three. The unit norm to \(L\) contains all squares of units of \(L\)
+in its image, so its kernel has rank two. Since \(F\) has unit rank
+one, we can take a unit \(u\) in this kernel with no positive power in \(F\). We have \(\sigma u=u^{-1}\), giving trace zero at
+\(v_0\) and opposite traces at \(v_+\) and \(v_-\).
+
+The trace at \(v_+\) is nonzero. Embed the normal closure of \(B\)
+at this prime. Its completion is \(E\), since the three roots of a
+defining cubic already lie in \(E\). In the global group
+\(S_3\times\langle\sigma\rangle\) (the quadratic resolvent is imaginary)
+the local involution is \(\tau\sigma\), where \(\tau\) interchanges
+the two cubic embeddings belonging to the quadratic factor. Thus
+\[
+ \operatorname{Tr}_{E/\Q_2}(\log u)=\log(u/\tau u).
+\]
+If this vanished, some positive power of \(u\) would be fixed by
+\(\tau\). It is also fixed by the stabilizer in \(S_3\) of the chosen
+cubic embedding. That stabilizer is a different transposition, so
+the power lies in \(F\), a contradiction. This proves the bound
+\(3-2=1\) and finishes the rank calculation.
+\end{proof}
+
+\subsection{Coinvariants}
+
+\begin{proof}[Proof of Theorem~\ref{thm:tower}]
+Put \(Y=X(\Lt)\) and let \(A\) be the Galois group of the maximal
+subextension of \(M(\Lt)\) abelian over \(K\), taken over \(K\).
+Equivalently, \(A=\Gal(M(\Lt)/K)^{\mathrm{ab}}\), with its natural
+\(\Gamma\)-action.
+The exact sequence
+\begin{equation}\label{eq:coinv}
+ 0\longrightarrow Y_H\longrightarrow A\longrightarrow H
+ \longrightarrow0
+\end{equation}
+follows by abelianizing. Indeed a lift of a generator of \(H\)
+gives a section since it generates a procyclic pro-\(2\) group mapping
+onto \(\Z_2\). Its commutators with \(Y\) generate the closed
+commutator subgroup.
+
+If two splits completely, \(A=X(K)\). The full tower through \(\Lt\)
+is unramified over \(K\), and conversely \(M(K)\) contains \(\Lt\)
+and is included in \(M(\Lt)\). Lemma~\ref{lem:cyclo} and
+\eqref{eq:coinv} now identify \(Y_H\) with the finite
+\(\Z_2\)-torsion in \(X(K)\). The quotient by this torsion is a
+trivial \(\Gamma\)-module of rank one over \(\Z_2\). The characteristic
+ideal is therefore \((\gamma-1)\), since finite modules over the
+one-variable Iwasawa algebra have support only at its maximal ideal.
+
+In the other cases \(X(K)\) is finite by Lemma~\ref{lem:cyclo}.
+The quotient of \(A\) by its dyadic inertia groups is a quotient of
+\(X(K)\), and each such inertia group injects into \(H\).
+In particular \(A\) is finitely generated over \(\Z_2\), since there
+are only finitely many dyadic primes in \(K\). Only primes above
+places of \(L\) of local degree greater than one can contribute.
+Outside the exceptional case there is at most one such prime in \(K\),
+so \(A\) has rank at most one and \(Y_H\) is finite.
+
+Suppose now that \(R_L\simeq\exc\). Keep \(B,E,v_0,v_+,v_-,u\)
+from the lemma. The two possible inertia groups generate an open
+subgroup of \(A\). Each is stable under \(\Gal(K/B)\), and the action
+is trivial on it by the injection into \(H\) and commutativity of
+\(\Gal(\Lt/L)\). Hence \(\Gal(K/B)\) acts trivially on \(A/A_{\tor}\).
+After killing \(A_{\tor}\), the extension over \(B\) is again abelian,
+of rank \(1+\operatorname{rank}_{\Z_2} A\).
+
+We bound that rank by two. The prime \(v_0\) lies above
+a degree-one place of \(L\), so over \(K\) its inertia is trivial
+even in \(M(\Lt)\). Thus over \(B\) its inertia maps injectively
+to cyclotomic inertia, and the local unit map factors rationally
+through the trace. At \(v_\pm\) allow the
+entire local spaces. The possible inertia thus comes from
+\[
+ \Q_2\oplus E\oplus E,\qquad
+ b\longmapsto
+ (\operatorname{Tr}_{E/\Q_2}\log b_0,\log b_+,\log b_-).
+\]
+The three global units used here are a fundamental unit of \(L\),
+the unit \(u\), and a fundamental unit of \(F\). Their images are
+independent. The first is detected by the first coordinate, the
+second by taking the trace of the middle coordinate on the last
+two vectors, and the third has nonzero middle coordinate of trace
+zero. Thus the rank is at most \(5-3=2\), as claimed. In particular
+\(Y_H\) is finite in this case too.
+
+Finally write \(\Lambda=\Z_2[[S,T]]\), with \(S=h-1\) for a generator
+\(h\) of \(H\). Finiteness of \(Y/SY\) gives finite generation of the
+compact module \(Y\). Indeed, lift finitely many generators and quotient
+by their \(\Lambda\)-span, which is closed by compactness. A nonzero quotient would have a nonzero finite
+stable quotient, on which \(h-1\) cannot be surjective by reduction
+modulo two and unipotence. Such finite quotients exist since an open
+subgroup has only finitely many translates under the compact acting
+group, and we can take their intersection. The stabilizer is open by
+continuity and compactness of the subgroup.
+If a prime \(\mathfrak p\) of height at most one were in the support,
+then some prime over \(\mathfrak p+(S)\) of height at most two would
+be in the support of \(Y/SY\) by local Nakayama. Here we use the
+height theorem in the regular local power series ring, where a
+height-one prime is principal. But the finite module \(Y/SY\) is
+supported only at the maximal ideal of height three. This proves
+pseudo-nullity.
+\end{proof}
+
+\section{Counting the characters}
+
+\begin{proposition}\label{prop:mean}
+Fix any \'etale cubic \(\Q_2\)-algebra \(R\). Among complex cubic
+fields with \(R_L\simeq R\), the mean of \(\#W(L)-1\) is \(1/2\).
+The same holds if the odd part of the discriminant is required to
+be squarefree.
+\end{proposition}
+
+\subsection{From squareclasses to quartic fields}
+Let \(V\) be the sum-zero plane in the permutation module
+\(\F_2^3\) on the embeddings of \(L\). The constants split off since
+three is odd. Shapiro's lemma \cite[II, Proposition~1.11]{CFT},
+applied on finite quotients, and Kummer theory give
+\[
+ H^1(\Q,V)=
+ \ker\big(L^\times/L^{\times2}\xrightarrow{N}\Q^\times/\Q^{\times2}\big),
+\]
+and the same formula holds over each completion with the corresponding
+cubic algebra. Explicitly, restriction to the stabilizer of a letter
+and evaluation at that letter gives the corresponding quadratic
+character. The sum of the three coordinates induces corestriction,
+which on squareclasses is the norm. Indeed, take square roots
+of the conjugates of a representative. Their product is a square
+root of its norm, and its sign character sums the coordinate signs.
+
+The embedding action \(\rho\) has image \(S_3\) by the signature.
+A cocycle \(c\) lifts it to the action
+\(x\mapsto\rho(g)x+c(g)\) on the four points of \(V\).
+The affine group \(V\rtimes S_3\) is \(S_4\), and projection to \(S_3\)
+is its action on the three partitions into pairs.
+Translation conjugacy is exactly change by a coboundary.
+A nonzero class gives full image. Indeed the intersection with the
+translation group is an \(S_3\)-submodule, hence either zero or all
+of \(V\). In the first case a subgroup of order six fixes a letter
+in the four-point action, since its normal subgroup of order three
+has a unique fixed letter. This makes the cocycle a coboundary.
+
+Conversely, an \(S_4\)-quartic field with cubic resolvent \(L\)
+gives such a lift after identifying its projection with \(\rho\).
+The centralizer of the image of \(\rho\) in \(S_3\) is trivial,
+so the only remaining conjugacies are translations. This proves a
+bijection for isomorphism classes with no marking of \(L\).
+Complex conjugation projects to a transposition, hence is a
+transposition in \(S_4\) and the quartic signature is \((2,1)\).
+
+\subsection{Local conditions and masses}
+For a finite prime \(p\) and an \'etale algebra \(D/\Q_p\), write
+\(d_p(D)=p^{v_p(\Disc D)}\). Use the unnormalized local mass
+\(1/(d_p(D)|\Aut D|)\). Fix a local cubic algebra \(D\) with
+associated action \(\rho_p\) of \(G_p=\Gal(\overline{\Q}_p/\Q_p)\).
+For a set \(U\subset H^1(G_p,V)\) stable under \(\Aut D\), the
+associated quartic algebras \(J\) satisfy
+\begin{equation}\label{eq:mass}
+ \sum_J\frac1{|\Aut J|}
+   =\frac{\# U}{|V^{G_p}|\,|\Aut D|}.
+\end{equation}
+Indeed, for the fixed projection there are \(|V|/|V^{G_p}|\)
+cocycles per class. Allowing all conjugate projections multiplies
+this count by \(6/|\Aut D|\). Divide by \(24\) to weight each
+conjugacy class by its inverse stabilizer. This argument includes
+disconnected algebras and actions of smaller image.
+
+At odd \(p\), even valuations correspond exactly to unramified
+quadratic characters on every factor. Equivalently the cocycle class
+is trivial on inertia \(I\). To see this, restrict the permutation
+module to \(I\) and evaluate on each orbit stabilizer, which is the
+inertia group for that embedding. The split inclusion of \(V\)
+also splits on inertia. Thus the allowed space is
+\[
+ U=H^1(G_p/I,V^I)=V^I/(\mathrm{Fr}-1)V^I,\qquad
+ \# U=|V^{G_p}|.
+\]
+Here a continuous cocycle on the procyclic unramified quotient is
+determined by an arbitrary value on Frobenius, since the finite
+affine action factors through a finite cyclic quotient.
+After translation the action on inertia is the cubic action plus
+a fixed point. Hence \(d_p(J)=d_p(D)\). Indeed the two \'etale
+algebras \(J\) and \(D\times\Q_p\) become isomorphic after a finite
+unramified base change, which preserves discriminant exponents.
+This includes wild ramification at three. Consequently the allowed
+quartic mass above \(D\) equals its cubic mass.
+
+At two let \(s\) be the number of factors of \(R\).
+The fixed plane has size \(2^{s-1}\), as the coordinate sum on
+the fixed permutation module is onto. Each factor offers exactly
+two local choices in \eqref{eq:test}. Their product norm has image
+\(\langle2\rangle\), since some factor has odd degree and in the
+exceptional factor \(N(2+\sqrt2)=2\). Thus \(\#U=2^{s-1}\)
+again. The conditions are invariant under all automorphisms of \(R\).
+The discriminant exponents can now differ, which is essential in
+applying \eqref{eq:mass}.
+
+\begin{proof}[Proof of Proposition~\ref{prop:mean}]
+Apply Bhargava's local specification theorem
+\cite[Theorem~1.3 and \S4.3]{Bha} in degrees three and four.
+It counts \(S_n\)-fields of absolute discriminant at most \(x\)
+by a main term linear in \(x\) with error \(o(x)\). Its constant
+is the archimedean inverse automorphism weight divided by two,
+times the product of the local masses above with factors \(1-1/p\).
+
+Our specifications contain all algebras with discriminant exponent
+at most one at all sufficiently large primes. Indeed for \(p>3\)
+a quartic algebra with this property has trivial inertia or inertia
+generated by a transposition, by the tame discriminant formula.
+Such inertia fixes a point, which is exactly the required triviality
+of the restricted cocycle. Its resolvent has the same exponent.
+Thus the theorem applies also with the optional squarefree condition.
+The cubic constants are positive, since even the unramified and
+simply ramified algebras give normalized factors \(1-p^{-2}\) for
+\(p>3\) \cite[(49)]{Bha}.
+
+For each allowed dyadic quartic algebra \(J\), the global discriminants
+have the same odd part. The quartic cutoff corresponding to
+\(|\Disc L|\le x\) is therefore
+\[
+                       x\,d_2(J)/d_2(R).
+\]
+There are only finitely many \(J\). After rescaling, their combined
+dyadic weight is
+\[
+ \sum_J \frac{d_2(J)}{d_2(R)}
+         \frac1{d_2(J)|\Aut J|}
+      =\frac1{d_2(R)|\Aut R|}
+\]
+by \eqref{eq:mass}. At every odd prime the masses already agree
+after summing over the allowed cubic algebras. The ratio of the
+archimedean factors is \(2/4=1/2\), from
+\(\R\times\C\) and \(\R^2\times\C\).
+The quartic count is exactly the sum of \(\#W(L)-1\), proving the claim.
+\end{proof}
+
+For example, when \(R=\Q_2^3\), the nonzero local choices translate
+the four points by a nonzero vector through the quadratic character
+of \(E=\Q_2(\sqrt2)\). These translations are double transpositions.
+The two possible algebras give the following contributions, including
+the archimedean ratio.
+\[
+\begin{array}{ccccc}
+\toprule
+ J & |\Aut J| & d_2(J) & \text{quartic cutoff} & \text{mean contribution}\\
+\midrule
+ \Q_2^4 &24&1&x&1/8\\
+ E\times E &8&64&64x&3/8\\
+\bottomrule
+\end{array}
+\]
+In particular the ramified row counts one local algebra, with the
+multiplicity of the three translations already reflected in its weight.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+By Proposition~\ref{prop:mean}, the fraction with \(W(L)\ne1\)
+is at most \(1/2+o(1)\), since each contributes at least one.
+Proposition~\ref{prop:test} and Theorem~\ref{thm:tower} give the result
+in each specified family. The finite partition by dyadic algebras gives
+the same lower bound for all complex cubic fields. In particular,
+within the completely split squarefree family the cubic count is
+\[
+ \frac14\cdot\frac1{12}\prod_{p>2}(1-p^{-2})\,x+o(x)
+     =\frac{x}{36\zeta(2)}+o(x).
+\]
+Here the odd local factors follow from \cite[(49)]{Bha}.
+Hence the lower limit of the simultaneous count divided by \(x\)
+is at least \(1/(72\zeta(2))\) even with these two restrictions.
+\end{proof}
+
+The first moment does not determine the frequency of nontrivial
+groups of order at least four. Thus the bound above gives no exact
+density. The argument also allows finite torsion in the split
+cyclotomic module and does not assert vanishing of the module over
+\(\Lt\).
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{Bha} M. Bhargava, \emph{The geometric sieve and the density of
+squarefree values of invariant polynomials},
+\href{https://arxiv.org/abs/1402.0031v1}{arXiv:1402.0031v1} (2014).
+\bibitem{Kla} Z. Klagsbrun, \emph{Two-torsion subgroups of class groups
+of cubic fields},
+\href{https://arxiv.org/abs/1701.02838v3}{arXiv:1701.02838v3} (2017).
+\bibitem{ANT} J. S. Milne, \emph{Algebraic Number Theory},
+\href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{version 3.08} (2020).
+\bibitem{CFT} J. S. Milne, \emph{Class Field Theory},
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{version 4.03} (2020).
+\bibitem{Yan} T. Yanagisawa, \emph{On finiteness properties of the
+unramified Iwasawa module of a \(\Z_p\)-extension with restricted ramification},
+\href{https://arxiv.org/abs/2606.22324v2}{arXiv:2606.22324v2} (2026).
+\end{thebibliography}
+\end{document}

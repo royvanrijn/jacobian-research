@@ -162979,6 +162979,103 @@
           ]
         },
         {
+          "id": "ARITH-GREENBERG-CUBIC-TOWER",
+          "title": "Strict vanishing implies generalized Greenberg at two for complex cubic fields",
+          "state": "proved",
+          "scope": "If the narrow class group modulo squares and dyadic primes vanishes throughout the cyclotomic tower K/L, the H=Gal(tilde L/K) coinvariants upstairs are finite and the module is pseudo-null for both real-place conventions. When two splits completely, X(K) has trivial cyclotomic action, μ=0, λ=1 and X(tilde L)_H identifies with X(K)_tors. Otherwise X(K) is finite.",
+          "canonical_source": "../unpublished/greenberg-complex-cubics/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Relative inertia is controlled separately over L(√2) when a quadratic completion splits at the first layer. No torsion-freeness or vanishing upstairs is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+              "locator": "thm:tower"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GREENBERG-CUBIC-MEAN",
+          "title": "Mean number of quadratic obstructions to strict vanishing",
+          "state": "proved",
+          "scope": "In each dyadic type the mean of #W(L)−1 by absolute discriminant is 1/2 for complex cubics, also imposing squarefree odd discriminant part. At complete splitting the local contributions are 1/8 and 3/8.",
+          "canonical_source": "../unpublished/greenberg-complex-cubics/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the affine action on four letters, inverse automorphism weights and the cutoff x d2(J)/d2(R) separately for each allowed quartic completion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+              "locator": "prop:mean"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Mean of #W(L)−1",
+              "domain": "Complex cubic fields up to isomorphism by absolute discriminant, with any fixed dyadic algebra, optionally with squarefree odd part.",
+              "sense": "exact",
+              "expression": "1/2",
+              "units": "characters per field"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GREENBERG-CUBIC-DENSITY",
+          "title": "Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields",
+          "state": "proved",
+          "scope": "Lower density at least 1/2 of complex cubic fields by absolute discriminant satisfy strict vanishing and generalized Greenberg at two. The same holds for each dyadic algebra, optionally imposing squarefree odd discriminant part. For complete splitting and squarefree discriminant the simultaneous count has liminf after division by x at least 1/(72ζ(2)).",
+          "canonical_source": "../unpublished/greenberg-complex-cubics/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Direct count of fields, independent of any elliptic curve realization or height bound. First moment only. Exact density and the unrestricted conjecture remain outside the proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+              "locator": "thm:main"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Lower density with strict vanishing and pseudo-nullity at two",
+              "domain": "Complex cubic fields up to isomorphism by absolute discriminant, with any fixed dyadic algebra, optionally with squarefree odd part. Also unconditioned.",
+              "sense": "lower",
+              "expression": "1/2",
+              "units": "proportion"
+            },
+            {
+              "quantity": "Liminf of simultaneous field count divided by x",
+              "domain": "Complex cubic fields with |Disc|≤x, squarefree discriminant, complete splitting at two and strict vanishing, satisfying generalized Greenberg at two.",
+              "sense": "lower",
+              "expression": "1/(72ζ(2))",
+              "units": "fields per unit discriminant bound"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-GREENBERG-HEIGHT-EXAMPLES",
           "title": "Strict vanishing at every layer with opposite outcomes of the quartic test",
           "state": "proved",
@@ -165061,6 +165158,12 @@
           "kind": "verification",
           "question": "Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.",
           "source": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md"
+        },
+        {
+          "node": "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+          "kind": "verification",
+          "question": "Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.",
+          "source": "../unpublished/greenberg-complex-cubics/README.md"
         }
       ],
       "scope_notes": [
@@ -165273,7 +165376,8 @@
         "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.",
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.",
-        "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689."
+        "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
+        "At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -165621,7 +165725,8 @@
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
-        "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH"
+        "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
+        "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -513098,6 +513203,124 @@
           }
         ],
         "next_action": "Check the completion and two changes of Weil pairing level in (3), the Sylow restriction in (5), the squareclass transport at two and at ramified primes, and independently replay both local rows."
+      },
+      {
+        "id": "EXT-GREENBERG-CUBIC-RECIPROCITY",
+        "title": "Class field theory and the unit rank for the dyadic tower",
+        "scope": "Milne CFT 4.03 and ANT 3.08. Local reciprocity identifies norm kernels and sends units to inertia. Ray class reciprocity and the unit exact sequence give the maximal abelian pro-2 group outside two up to finite groups. Unit rank is r1+r2−1. Use Shapiro for the permutation module on finite quotients.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "I 1.1, II 1.11, III 3.4, V 1.7, 3.5–6 and §5, Shapiro, local units, reciprocity and ray class fields"
+          },
+          {
+            "path": "arithmetic/sources/milne-ant308.pdf",
+            "sha256": "24b83c789a89f25aebffb3cbe4ae5ca29edd0075acc072de093d140770630847",
+            "locator": "Theorems 5.1 and 5.9, unit rank"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS",
+        "title": "Cubic and quartic fields with acceptable local specifications",
+        "scope": "Bhargava 1402.0031v1, Theorem 1.3 and §4.3. Count Sn-fields of degree n=3 or 4 up to absolute discriminant x with any local specifications containing all exponent-zero and exponent-one algebras for large primes. The linear coefficient is half the archimedean inverse automorphism weight times the product of normalized finite masses. Equation (49) gives the odd squarefree factors.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bhargava-geometric-sieve-1402.0031v1.pdf",
+            "sha256": "f7bbd98a2382e170df8f0d4279332a25541f47ba56df1b59879a36c004078c66",
+            "locator": "Theorem 1.3, (1), §§4.1–4.3 and (49), n=3,4"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-GREENBERG-CUBIC-STRICT",
+        "title": "Quadratic characters detecting strict vanishing",
+        "scope": "For a complex cubic field, dyadic generation modulo squares of the narrow class group in every cyclotomic layer is equivalent to triviality of the norm-square group W in (2). Test layer one suffices except for Q2 × Q2(√2), where layer two suffices. Strict vanishing gives dyadic Frobenius generation at infinity.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+            "locator": "prop:test"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GREENBERG-CUBIC-RANK",
+        "title": "Cyclotomic rank in every dyadic decomposition type",
+        "scope": "Under strict vanishing the maximal unramified abelian pro-2 extension of the cyclotomic tower is abelian over L, or over L(√2) in the exceptional dyadic type Q2 × Q2(√2). The cyclotomic class module has Z2-rank one in the completely split case and zero otherwise, for either convention at real places.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+            "locator": "lem:cyclo"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GREENBERG-CUBIC-DIVISION-FIELDS",
+        "title": "Pseudo-nullity for the cubic division fields counted by height",
+        "scope": "The same ≫ X^(5/6) distinct split complex cubic division fields from the strict localization theorem at height below X satisfy ordinary cyclotomic class-module μ=0, λ=1 and generalized Greenberg at two. No classical elliptic Selmer frequency follows.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/greenberg-complex-cubics/README.md",
+            "sha256": "b3540f7f357967c38f070b2fd0a7772db2ff1a02ffef21f88fbb6de2c682af69",
+            "locator": "Application to division fields"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+        "title": "Review the complex cubic density and generalized Greenberg argument",
+        "scope": "Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "../unpublished/greenberg-complex-cubics/README.md",
+            "sha256": "b3540f7f357967c38f070b2fd0a7772db2ff1a02ffef21f88fbb6de2c682af69",
+            "locator": "Proof inputs and review"
+          },
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+            "locator": "Theorems 1 and 2, Propositions 3 and 5 and Lemma 4"
+          }
+        ],
+        "next_action": "Obtain an independent proof review of the descent, logarithmic unit relations and weighted field count. Record a separate PDF-only reading."
       }
     ],
     "implications": [
@@ -798131,6 +798354,97 @@
           "sha256": "98ff91874cccb58ae1b5d4e1d388dde5cbd251a37811b618a7189d7e2276c55a",
           "locator": "Theorem (Two places detect weak approximation)."
         }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-STRICT",
+        "premises": [
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-STRICT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+          "locator": "prop:test and (2), including the local cyclotomic characters"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-RANK",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-STRICT",
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+          "locator": "lem:cyclo and §3.1, including the two independent trace relations"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-TOWER",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-RANK",
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-TOWER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+          "locator": "thm:tower, §3.2 and (3), relative inertia and support"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-MEAN",
+        "premises": [
+          "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS",
+          "EXT-GREENBERG-CUBIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-MEAN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+          "locator": "prop:mean, §§4.1–4.2 and (4), norm kernel, affine correspondence and rescaled masses"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-DENSITY",
+        "premises": [
+          "ARITH-GREENBERG-CUBIC-MEAN",
+          "ARITH-GREENBERG-CUBIC-STRICT",
+          "ARITH-GREENBERG-CUBIC-TOWER",
+          "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+          "locator": "thm:main, final first-moment argument and squarefree constant"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GREENBERG-CUBIC-DIVISION-FIELDS",
+        "premises": [
+          "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+          "ARITH-GREENBERG-CUBIC-TOWER"
+        ],
+        "conclusion": "ARITH-GREENBERG-CUBIC-DIVISION-FIELDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/greenberg-complex-cubics/README.md",
+          "sha256": "b3540f7f357967c38f070b2fd0a7772db2ff1a02ffef21f88fbb6de2c682af69",
+          "locator": "Application to division fields"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -831531,6 +831845,18 @@
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
                 "ARITH-HECKE-RADO-QUARTIC-SPIN"
               ]
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem CFT — I 1.1, II 1.11, III 3.4, V 1.7, 3.5–6 and §5, Shapiro, local units, reciprocity and ray class fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-GREENBERG-CUBIC-RECIPROCITY",
+                "ARITH-GREENBERG-CUBIC-STRICT",
+                "ARITH-GREENBERG-CUBIC-RANK",
+                "ARITH-GREENBERG-CUBIC-TOWER",
+                "ARITH-GREENBERG-CUBIC-MEAN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -838794,6 +839120,16 @@
               "nodes": [
                 "EXT-HECKE-PRIME-TANGENT-CHEBOTAREV",
                 "COMB-CODE-POLYNOMIAL-CUBE"
+              ]
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem ANT — Theorems 5.1 and 5.9, unit rank",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-GREENBERG-CUBIC-RECIPROCITY",
+                "ARITH-GREENBERG-CUBIC-RANK",
+                "ARITH-GREENBERG-CUBIC-TOWER"
               ]
             }
           ],
@@ -876148,9 +876484,16 @@
           "title": "The geometric sieve and the density of squarefree values of invariant polynomials",
           "citation": "Manjul Bhargava, arXiv:1402.0031, Theorems 3.3 and 3.5.",
           "urls": [
-            "https://arxiv.org/pdf/1402.0031"
+            "https://arxiv.org/pdf/1402.0031",
+            "https://arxiv.org/abs/1402.0031v1"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bhargava-geometric-sieve-1402.0031v1.pdf",
+              "sha256": "f7bbd98a2382e170df8f0d4279332a25541f47ba56df1b59879a36c004078c66",
+              "locator": "Theorem 1.3, (1), §§4.1–4.3 and (49), n=3,4"
+            }
+          ],
           "identifiers": {},
           "resource_type": "paper",
           "uses": [
@@ -876161,11 +876504,21 @@
               "nodes": [
                 "ARITH-ABC-DENSE-RATIONAL-ROOT-CARRIERS-SIMULTANEOUS-RESULTANT-PRIMITIVE-PRICE"
               ]
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem Bha — Theorem 1.3, (1), §§4.1–4.3 and (49), n=3,4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS",
+                "ARITH-GREENBERG-CUBIC-MEAN",
+                "ARITH-GREENBERG-CUBIC-DENSITY"
+              ]
             }
           ],
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Primary theorem statement and application hypotheses inspected."
+          "verification_basis": "Primary theorem statement and application hypotheses inspected. For the cubic application inspected Theorem 1.3, the field specializations in §4 and the odd squarefree masses in (49)."
         },
         {
           "id": "REF-STACKS-PROPER-HORIZONTAL-CLOSED-POINTS",
@@ -926956,6 +927309,55 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-GREENBERG-CUBIC-YANAGISAWA",
+          "title": "On finiteness properties of the unramified Iwasawa module of a Zp-extension with restricted ramification",
+          "citation": "Takuya Yanagisawa, arXiv:2606.22324v1 (June 2026) and v2 (November 2026).",
+          "urls": [
+            "https://arxiv.org/abs/2606.22324v2",
+            "https://arxiv.org/pdf/2606.22324v1#page=6",
+            "https://arxiv.org/pdf/2606.22324v2#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected v1 Corollary 1.17 and v2 Corollary 1.19, both for odd p, as well as v2 Conjecture 1.13, Theorem 1.15 as a secondary statement of Kataoka, and Lemmas 2.1 and 8.5. Coinvariant arguments are given directly in the paper.",
+          "uses": [
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem Yan — §1, odd-prime criteria and coinvariant comparisons",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-TOWER",
+                "ARITH-GREENBERG-CUBIC-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-GREENBERG-CUBIC-KLAGSBRUN",
+          "title": "Two-torsion subgroups of class groups of cubic fields",
+          "citation": "Zev Klagsbrun, arXiv:1701.02838v3 (2017), PDF title.",
+          "urls": [
+            "https://arxiv.org/abs/1701.02838v3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 4(ii), Propositions 2.4 and 2.6 and §§3–4 concern a quotient of the base class group. In the split case the nonidentity mean 1/8 omits the ramified local choice needed for the tower.",
+          "uses": [
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem Kla — §1, comparison with Theorem 4(ii)",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-MEAN"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -943222,14 +943624,15 @@
             "CM-SPLIT-RELATIVE-FROBENIUS-NORM-BOUNDS",
             "CM-RANK-TWO-ALL-BALANCED-FINITE-FIELD-SHARPNESS",
             "ARITH-ERDOS937-TWO-TERM",
-            "ARITH-HECKE-ATKIN-LEHNER-FREENESS"
+            "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+            "ARITH-GREENBERG-CUBIC-DENSITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "ebc12af781fdc64238940dbd3091e8392c890b19e47fcdcdfee122d39b92e225",
+          "sha256": "6954b11be860ece66098275d7bf6bfcd1205c74ad12d101bfe492afaa92cc5c0",
           "unmapped_statements": []
         },
         {
@@ -1280936,6 +1281339,148 @@
           ],
           "explanation": "Recomputes the rational model identities, traces, root matches and local witnesses without a division-field search.",
           "statements": []
+        },
+        {
+          "path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "sha256": "04967b0c24e14e1f79b1b56b9ddc474e4304493e693cd40e80b9925e98e020c3",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-GREENBERG-CUBIC-DENSITY",
+            "ARITH-GREENBERG-CUBIC-TOWER",
+            "ARITH-GREENBERG-CUBIC-STRICT",
+            "ARITH-GREENBERG-CUBIC-RANK",
+            "ARITH-GREENBERG-CUBIC-MEAN"
+          ],
+          "dependencies": [
+            "EXT-GREENBERG-CUBIC-RECIPROCITY",
+            "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS",
+            "ARITH-GREENBERG-CUBIC-STRICT",
+            "ARITH-GREENBERG-CUBIC-RANK",
+            "ARITH-GREENBERG-CUBIC-TOWER",
+            "ARITH-GREENBERG-CUBIC-MEAN"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+          ],
+          "explanation": "Fieldwise descent and the count by absolute discriminant for each dyadic algebra.",
+          "statements": [
+            {
+              "locator": "thm:main",
+              "kind": "theorem",
+              "line": 75,
+              "title": "thm:main",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:tower",
+              "kind": "theorem",
+              "line": 95,
+              "title": "thm:tower",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:test",
+              "kind": "proposition",
+              "line": 166,
+              "title": "prop:test",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-STRICT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:cyclo",
+              "kind": "lemma",
+              "line": 255,
+              "title": "lem:cyclo",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:mean",
+              "kind": "proposition",
+              "line": 406,
+              "title": "prop:mean",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-MEAN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/greenberg-complex-cubics/README.md",
+          "sha256": "b3540f7f357967c38f070b2fd0a7772db2ff1a02ffef21f88fbb6de2c682af69",
+          "role": "proof",
+          "claims": [
+            "ARITH-GREENBERG-CUBIC-DIVISION-FIELDS"
+          ],
+          "dependencies": [
+            "ARITH-GREENBERG-CUBIC-TOWER",
+            "ARITH-HECKE-GREENBERG-FINE-HEIGHT",
+            "ARITH-GREENBERG-CUBIC-DENSITY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+          ],
+          "explanation": "Apply the fieldwise theorem to the existing division fields and distinguish height from discriminant.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/greenberg-complex-cubics/metadata.json",
+          "sha256": "d7b883ff86479291a7208ef3e3c8f3b7a58f98ddb0d1ec10a6d247f476b3c3a5",
+          "role": "documentation",
+          "claims": [
+            "ARITH-GREENBERG-CUBIC-DENSITY",
+            "ARITH-GREENBERG-CUBIC-TOWER"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+          ],
+          "explanation": "Draft edition, source hashes and review obligations.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/greenberg-complex-cubics/paper.pdf",
+          "sha256": "2b7e5e86b5185ae246b14b1825c63373d12b52fcaeb4470487f5af0c53c59f13",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-GREENBERG-CUBIC-DENSITY",
+            "ARITH-GREENBERG-CUBIC-TOWER",
+            "ARITH-GREENBERG-CUBIC-STRICT",
+            "ARITH-GREENBERG-CUBIC-RANK",
+            "ARITH-GREENBERG-CUBIC-MEAN"
+          ],
+          "dependencies": [
+            "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS",
+            "EXT-GREENBERG-CUBIC-RECIPROCITY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+          ],
+          "explanation": "Seven-page review PDF built from main.tex.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/bhargava-geometric-sieve-1402.0031v1.pdf",
+          "sha256": "f7bbd98a2382e170df8f0d4279332a25541f47ba56df1b59879a36c004078c66",
+          "role": "reference",
+          "claims": [
+            "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Bhargava on counting cubic and quartic fields with acceptable specifications.",
+          "statements": []
         }
       ]
     },
@@ -1296668,6 +1297213,90 @@
           "proof_locator": "proof of cor:fourselmer beginning at ../results/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex:167",
           "routes": [
             "RULE-HECKE-FOUR-SELMER-NEAR-COMPANIONS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:main; reference prop:mean at line 555",
+          "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-MEAN",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "prop:mean",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:554",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:main; reference prop:test at line 557",
+          "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-STRICT",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "prop:test",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:554",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:main; reference thm:tower at line 557",
+          "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-TOWER",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:tower",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:554",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of lem:cyclo; reference prop:test at line 271",
+          "conclusion": "ARITH-GREENBERG-CUBIC-RANK",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-STRICT",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "prop:test",
+          "proof_locator": "proof of lem:cyclo beginning at ../unpublished/greenberg-complex-cubics/main.tex:262",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-RANK"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:tower; reference lem:cyclo at line 343",
+          "conclusion": "ARITH-GREENBERG-CUBIC-TOWER",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-RANK",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "lem:cyclo",
+          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:326",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-TOWER"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:tower; reference lem:cyclo at line 350",
+          "conclusion": "ARITH-GREENBERG-CUBIC-TOWER",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-RANK",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "lem:cyclo",
+          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:326",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-TOWER"
           ]
         }
       ],

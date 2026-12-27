@@ -3139,6 +3139,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A rational Selmer kernel detects the cyclic quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | A height average for the ordinary quartic condition and an exact frequency reduction | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Positive density of fine Selmer μ-vanishing and strict localization in every layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
+| Strict vanishing implies generalized Greenberg at two for complex cubic fields | Unpublished; independent review pending | proved | [Source](../../unpublished/greenberg-complex-cubics/README.md) |
+| Mean number of quadratic obstructions to strict vanishing | Unpublished; independent review pending | proved | [Source](../../unpublished/greenberg-complex-cubics/README.md) |
+| Greenberg's generalized conjecture at two for a positive proportion of complex cubic fields | Unpublished; independent review pending | proved | [Source](../../unpublished/greenberg-complex-cubics/README.md) |
 | Strict vanishing at every layer with opposite outcomes of the quartic test | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
 | Six irreducible twist families with classical μ equal to zero | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A one-layer sufficient test for the ordinary two-part on all odd twists | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
@@ -3179,7 +3182,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cyclic transcendental groups of orders four and two for the pair of conductors 431 and 228442499 | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
 | The full Brauer–Manin condition at 61 and 8689 and failure of weak approximation | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
 
-**Computed obligations:** 250 unresolved; 96 resolved within their exact scope.
+**Computed obligations:** 251 unresolved; 96 resolved within their exact scope.
 
 
 Scope limits:
@@ -3394,6 +3397,7 @@ Scope limits:
 - At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X, with a circle of St Petersburg limits on scale L. For positive odd fundamental twists prime to the conductor, the exact λ and the pair of rank and two-primary group are asymptotically independent in total variation. This averages over fibres. The corank-one identification uses the low-corank converse.
 - With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The unrestricted uniform problem and the remaining rational two-torsion twists are open here.
 - For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
+- At two, strict vanishing and generalized Greenberg hold in lower density at least 1/2 among complex cubic fields by discriminant in each dyadic type. Complete splitting gives cyclotomic class-module μ=0 and λ=1 on this subfamily. These are distinct from the ordinary elliptic Selmer invariants by curve height.
 
 Tracked obligations (computed states):
 
@@ -3572,5 +3576,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
 - **mathematical / open:** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](HECKE_WATKINS_SPLIT_PRIMES.md) — GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR
 - **verification / open:** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.](HECKE_KUMMER_BRAUER_DEPTH.md) — VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH
+- **verification / open:** [Independently audit the exceptional completion Q2(√2), the two rank bounds, both real-place conventions and the cubic-to-quartic local masses including the rescaled dyadic cutoff.](../../unpublished/greenberg-complex-cubics/README.md) — VERIFY-ARITH-GREENBERG-CUBIC-DENSITY
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
