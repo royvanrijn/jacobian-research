@@ -34133,7 +34133,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
-**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
+**Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 179 independently of the earlier conditional degree-124 census. Through 185 a minimal plane counterexample would have degree 180 and one of three remaining normalized shapes. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.
 
 **Authored scope assessment:** A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.
 
@@ -41054,6 +41054,104 @@ Tracked obligations from the catalogue:
 [Planar inversion through total degree 179](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_179.md)
 
 **Exact scope:** Over any characteristic-zero field every plane polynomial map with nonzero constant Jacobian and maximum component total degree at most 179 has a polynomial inverse. This is an internal proof using the normalized census.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-180-PATHS
+
+[Fourteen paths in the plane degree census from 180 through 185](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** For a minimal counterexample through degree 185, 699 additional states leave 751 initial options and then fourteen paths at degree 180 under earlier-face divisibilities and the centered-line test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-180-SHORT-EXCLUSIONS
+
+[Six exclusions with degree quotients two and three at 180](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** Exclude paths B, C, D, E, G and H by trace bounds, transport of the subtracted degree and polynomial chart obstructions. Each conclusion is restricted to the indicated faces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-180-SHIFTED-LAYERS
+
+[A Laurent coefficient rules out splitting at the smaller leading root](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** In the (108,180) path J the first negative cube-root coefficient would decay too rapidly on the fractional split. The resulting shifted polynomial conditions have an obstruction in twelve layers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-180-BRANCH-BOUNDS
+
+[Power bounds by division on general approximate-root levels](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** For degree-180 paths K and L, division on the two or three branches of an approximate fourth root yields simultaneous lower and upper bounds on reciprocal exponents. The cubic chart includes both opposite centers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-DEGREE-180-THREE-BRANCHES
+
+[Three branches exclude the (8,28) path with a quintuple root](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** For path L the weight-four remainder on three branches forces an extra relation on the degree-five scalar polynomial, inconsistent with the leading Keller equations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-180-TWO-BRANCHES
+
+[Two branches exclude the (6,30) path with a quadruple root](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** For path K the division bounds and the first lower equation force evenness. The reduced quartic and quintic with specified nonconstant Jacobian have an obstruction modulo 137 that lifts by homogeneity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-DEGREE-185-REDUCTION
+
+[Three candidate rows for a minimal plane counterexample through degree 185](jacobian/planar-degree-frontier/PLANAR_TOTAL_DEGREE_180.md)
+
+**Exact scope:** A noninvertible characteristic-zero plane Keller pair of maximum total degree at most 185 would yield a minimal representative of maximum degree 180 in row A, F or I. The remaining shapes at vertices (10,50), (15,45) and (12,33) are open. The unconditional inversion bound remains 179.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
