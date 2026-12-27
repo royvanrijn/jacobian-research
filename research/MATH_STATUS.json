@@ -64461,7 +64461,7 @@
       "id": "factorial",
       "title": "Factorial moments and rigidity",
       "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. A dimension-free dominance bound at each order puts all normalized binomial roots between 10^-30 and 10^30 in modulus. For arbitrary supports with distinct total degrees, 2s-1 sufficiently spaced orders suffice, with spacing depending only on dimension and support size. Under explicit pairwise separation and slope conditions at most s-1 positive orders vanish in total. Separation alone gives the sharp consecutive window for all sufficiently large starts when the degrees are distinct, including unit gaps. For homogeneous supports a distance threshold depending only on the term count gives the sharp window at all sufficiently large starts. Matching or sufficiently close reciprocal exponent lists give all starts under this separation, including fully shared columns. An eventual mixed-degree theorem permits repeated degrees under an additional coordinate condition. For nearby columns, finite bounds with distinct degrees allow growing order ranges. Logarithmic inverse rigidity excludes every quadratic Gaussian window of length three and every polynomial exponential window of degree length. For fixed lists of at most three terms in any dimension, every positive integral translation ray gives sharp factorial windows simultaneously from start one through c(log T/log log T)^(1/s) at large T. For homogeneous lists of any size the first s leading cumulants give a sufficient test independent of the start. Successive separation by rows ensures this test generically. A quantitative inverse estimate gives the larger range through c sqrt(log T) for any fixed homogeneous list passing the test and for all fixed homogeneous triples on each positive integral ray. The same range holds generically for homogeneous lists of any size admitting successive removal by rows down to a collinear triple, despite the affine dependence. For every fixed triple of any degrees and for those larger lists, a proportion tending to one of independent translations on grids of side N works simultaneously through o(N^(1/(s+1))) with actual term count. Successive strict minima in distinct rows give the grid estimate for starts n>=max(1,s-2) without a degree restriction. At each fixed start a computable distance cutoff depending only on the start and term count gives the sharp window for single and doubled degrees with nearly parallel paired differences, automatically in two variables. A nearly orthogonal version holds under a start bound. For single and doubled degrees through four terms, all directions are covered at start one. For any number of single and doubled degrees at a fixed start, the exceptional limiting correlations form a closed null set. Almost all independent integer translations work when the differences in the pairs share a varying coordinate. For two degree pairs alone every positive integral translation ray works eventually at each prescribed start. The finite exceptional squared cosines are irrational and already occur in the Gaussian limit at start two. On fixed positive integral rays with at most three paired degrees and arbitrary singleton degrees, sharp windows hold simultaneously in a growing range of starts above a fixed threshold. With four pairs the even variances can vanish together at every start, obstructing the Gaussian test. A second Gaussian calculation excludes lifting in the entire displayed family with a multiple of four pairs at sufficiently high prescribed starts and then sufficiently large translations. For homogeneous binary phases of arbitrary support size, every prescribed positive start has a computable window independent of degree. The length may depend on the start and support size. Both the initial and second homogeneous bivariate trinomial windows have absolute finite degree reductions. For orders 2, 3, 4 this uses a certified Gaussian resultant including coincident nodes. The second degree bound is unevaluated and both finite residuals remain open. For any fixed support size, mixed coefficient decay gives eventual sharp windows, including every fixed matrix with at least two private units per term and arbitrary shared rows. With one private variable per term it suffices to have distinct homogeneous cores at support size at most four. The general starting threshold is unevaluated. With one separate private linear variable per term, repetitions of the remaining cores are allowed under disjoint intervals within each degree, and for all homogeneous lists through three terms. At four homogeneous terms only two multiplicity and positive-entry count patterns remain in this approach. A linear entropy margin also allows supports without private variables, including all homogeneous lists through four terms satisfying the margin. With that margin, three unequal-degree terms require an exceptional count difference of four for unbounded failures. For balanced columns with distinct positive sets and pairwise distance (1) at least 8192 s^2 log(64s), every positive start works, including examples without private rows. In fixed dimension, large square-root separation suffices at every order for identical positive lists, including fully shared columns. For homogeneous bivariate supports of any fixed size, separation alone suffices at all starts. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. For Y<1 a queue exploration excludes n(1-Y)^3>=2400Y at lower order n. For Y<=1 a first-mark estimate also excludes n>=10^51. Unequal degrees are excluded through Y<=1+1/(5 n^(1/3)) by a root radius comparison. At n>=10^51 cancellation at each queue length also excludes equal degrees throughout that band. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. A dimension-free dominance bound at each order puts all normalized binomial roots between 10^-30 and 10^30 in modulus. For arbitrary supports with distinct total degrees, 2s-1 sufficiently spaced orders suffice, with spacing depending only on dimension and support size. Under explicit pairwise separation and slope conditions at most s-1 positive orders vanish in total. Separation alone gives the sharp consecutive window for all sufficiently large starts when the degrees are distinct, including unit gaps. For homogeneous supports a distance threshold depending only on the term count gives the sharp window at all sufficiently large starts. Matching or sufficiently close reciprocal exponent lists give all starts under this separation, including fully shared columns. An eventual mixed-degree theorem permits repeated degrees under an additional coordinate condition. For nearby columns, finite bounds with distinct degrees allow growing order ranges. Logarithmic inverse rigidity excludes every quadratic Gaussian window of length three and every polynomial exponential window of degree length. For fixed lists of at most three terms in any dimension, every positive integral translation ray gives sharp factorial windows simultaneously from start one through c(log T/log log T)^(1/s) at large T. For homogeneous lists of any size the first s leading cumulants give a sufficient test independent of the start. Successive separation by rows ensures this test generically. A quantitative inverse estimate gives the larger range through c sqrt(log T) for any fixed homogeneous list passing the test and for all fixed homogeneous triples on each positive integral ray. The same range holds generically for homogeneous lists of any size admitting successive removal by rows down to a collinear triple, despite the affine dependence. For every fixed triple of any degrees and for those larger lists, a proportion tending to one of independent translations on grids of side N works simultaneously through o(N^(1/(s+1))) with actual term count. Successive strict minima in distinct rows give the grid estimate for starts n>=max(1,s-2) without a degree restriction. For four homogeneous offsets spanning at least a plane, generic positive translation rays give sharp windows through c sqrt(log T) for affine rank three or a collinear triple. For planar circuits the same range uses five orders. Nontrivial trace gives four orders at every prescribed start outside a start-dependent algebraic exception. All three conclusions allow additional successively removable columns with the corresponding increase in length. At each fixed start a computable distance cutoff depending only on the start and term count gives the sharp window for single and doubled degrees with nearly parallel paired differences, automatically in two variables. A nearly orthogonal version holds under a start bound. For single and doubled degrees through four terms, all directions are covered at start one. For any number of single and doubled degrees at a fixed start, the exceptional limiting correlations form a closed null set. Almost all independent integer translations work when the differences in the pairs share a varying coordinate. For two degree pairs alone every positive integral translation ray works eventually at each prescribed start. The finite exceptional squared cosines are irrational and already occur in the Gaussian limit at start two. On fixed positive integral rays with at most three paired degrees and arbitrary singleton degrees, sharp windows hold simultaneously in a growing range of starts above a fixed threshold. With four pairs the even variances can vanish together at every start, obstructing the Gaussian test. A second Gaussian calculation excludes lifting in the entire displayed family with a multiple of four pairs at sufficiently high prescribed starts and then sufficiently large translations. For homogeneous binary phases of arbitrary support size, every prescribed positive start has a computable window independent of degree. The length may depend on the start and support size. Both the initial and second homogeneous bivariate trinomial windows have absolute finite degree reductions. For orders 2, 3, 4 this uses a certified Gaussian resultant including coincident nodes. The second degree bound is unevaluated and both finite residuals remain open. For any fixed support size, mixed coefficient decay gives eventual sharp windows, including every fixed matrix with at least two private units per term and arbitrary shared rows. With one private variable per term it suffices to have distinct homogeneous cores at support size at most four. The general starting threshold is unevaluated. With one separate private linear variable per term, repetitions of the remaining cores are allowed under disjoint intervals within each degree, and for all homogeneous lists through three terms. At four homogeneous terms only two multiplicity and positive-entry count patterns remain in this approach. A linear entropy margin also allows supports without private variables, including all homogeneous lists through four terms satisfying the margin. With that margin, three unequal-degree terms require an exceptional count difference of four for unbounded failures. For balanced columns with distinct positive sets and pairwise distance (1) at least 8192 s^2 log(64s), every positive start works, including examples without private rows. In fixed dimension, large square-root separation suffices at every order for identical positive lists, including fully shared columns. For homogeneous bivariate supports of any fixed size, separation alone suffices at all starts. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/10 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The paired disks and signed Poisson comparison give S_sh>=7 for 14<=n<90, S_sh>=27/4 for 90<=n<240 and S_sh>=13/2 for n>=240. Splitting the Gamma integral gives S_sh>=11/2 for n>=1000000. For P=0 a single shared gap one or two and two cooriented unit gaps with sum of smaller heights at most 40 admit every integer twist. These cores allow arbitrary shared tails of combined curvature below one computable positive tolerance for ordinary SFC(2). Ordinary SFC(2) holds for the exact rows (H,H+1),(K,K+1) at all nonnegative integer heights. The linked beta theorem covers the opposed unit gaps at all heights and orders. Together these results settle every pair of columns at sum of absolute differences at most two. The regular Euclidean chain for unequal positive heights remains separate. When the positive gaps sum to two and the absolute negative gaps sum to at most two, the ordinary moment polynomials are squarefree and upper zeros have negative initial Gaussian angular velocity. Mixed Gamma interpolation also allows certain unit changes of shape between orders. A dual comparison proves ten mixed families at total absolute gap three, each with an arbitrary positive height on the opposed unit row. For one private unit with two shared unit gaps of opposite signs, both shared heights are now arbitrary. Every ordinary pair with a private row and total absolute shared gap at most two satisfies SFC(2) at all orders. Any remaining case at total absolute gap three is fully shared. A three-coordinate transfer and an exact boundary test cover the remaining 699843 height pairs uniformly in order. Whenever either monomial has a private variable, every individual moment polynomial is squarefree in every dimension and degree by a positive resolvent formula. Every upper root then has strictly decreasing argument under Gaussian deformation. For P=1, SFC(2) holds through S_sh<=1/2 at every order. At P=1 oriented as (1,0), put D=sum |b_i-a_i| on unequal shared rows. Three successive moment factors and differentiation at a conjugate pair give all orders for increasing rows with sum a_i<=3D, decreasing rows with sum b_i<=2D+3, or the pair (1,d+1),(e+1,1) with 1<=d<=e. Splitting the shifts also allows (1,3) with three arbitrary unit increases. Reciprocal differences cover (L,L+1) for all L>=1 together with either (H,H-2) for all H>=3 or (J,J-1),(K,K-1) for all J,K>=2. With private row (1,0) and directed curvature Y=sum (b-a)^2/b over shared rows at most one, log-concave division and a path comparison for logarithmic coefficients leave only mixed lists of equal total degrees. For Y<1 a queue exploration excludes n(1-Y)^3>=2400Y at lower order n. For Y<=1 a first-mark estimate also excludes n>=10^51. Unequal degrees are excluded through Y<=1+1/(5 n^(1/3)) by a root radius comparison. At n>=10^51 cancellation at each queue length also excludes equal degrees throughout that band. Repeated Newton division also covers increasing rows with d_i=b_i-a_i and sum of d_i over a_i<=d_i greater than the sum of min(d_i,max(a_i-2d_i,0)), as well as an alternative factor test. At maximum relative shared gap X<=1/3 in this range the finite velocity comparison gives disjoint arguments, with angular gap greater than 1/(300n(n+1)) for n>=14. The only other profile has a single unequal shared row (1,2) or (2,1) and uses physical coprimality. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. Paired disks, connected graph bounds and the shifted logarithm comparison give S_sh>=4 for 14<=n<80, S_sh>=7/2 for 80<=n<150, S_sh>=13/4 for 150<=n<1000, S_sh>=3 for 1000<=n<1500, S_sh>=29/10 for 1500<=n<3000 and S_sh>=57/20 for n>=3000. The averaged exponential section gives S_sh>=15/8 for P=1 and n>=1000000000. Orienting the private unit as (1,0), directed shared curvature Y=sum (b_i-a_i)^2/b_i>1 suffices at n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1). At every Y for P=1 and n>=10^9, any common ray has angle below w_n=10^8 sqrt((log n)/n), and any physical common root requires absolute total-degree difference below 65(n+1)w_n. For P=1 and Y<1, n(1-Y)^4>=5*10^25 log n with n>=14 suffices for disjoint arguments. The cubic comparison gives disjoint arguments also for P=1, n>=10^72 and n^(1/3) abs(1-Y)<=10^(-5), including Y=1. For P=1, n>=10^72 and every Y<=1, including profiles varying with n, the roots have disjoint arguments by a uniform comparison at the saddle scale. For P=1 the same starting order n>=10^72 gives disjoint arguments for every Y, by a saddle phase comparison and quantitative Airy estimates above one. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -83207,6 +83207,150 @@
           "dependency_coverage": "partial",
           "review_status": "internal_only",
           "graph_scope_note": "The specialized polynomial forms are triangular by the order assignment. The integer probability estimate uses the grid theorem.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION",
+          "title": "Sharp windows by adjoining columns to one affine circuit",
+          "state": "proved",
+          "scope": "For a fixed homogeneous circuit of dimension q>=2 passing (1) with distinct eigenvalues and nontrivial trace polynomial, with r additional successively removable columns, the window of length s=q+r+2 holds at any fixed positive start on generic positive integral translation rays at sufficiently large heights. The algebraic exception can depend on the start. Sublists require the ordinary test on proper circuit sublists. The grid consequence holds through o(N^(1/(s+1))).",
+          "canonical_source": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the fixed-weight proposition with the one-pole estimate after specialization. Additional columns use triangular tree coefficients, ordinary adjunction and chart specialization.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA",
+          "title": "One extra order on generic planar circuit rays",
+          "state": "proved",
+          "scope": "For a fixed homogeneous planar circuit passing (1) with distinct eigenvalues, with r additional successively removable columns and s=4+r, length s+1 suffices on generic positive rays for log T >= D M^2, including identically zero trace. The algebraic exception is independent of the start. Sublists allow their own lengths plus one.",
+          "canonical_source": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Applies the two-pole part of the transfer at stationary weights constructed by the row scaling. Proper circuit subsets use the ordinary theorem.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER",
+          "title": "A spectral cumulant test for translated factorial windows",
+          "state": "proved",
+          "scope": "At positive weights passing the three stationary conditions, regularity of (4) gives the length s factorial window for sufficiently large heights at the given start, uniformly on compact sets passing the tests. With two eigenvalues, length s+1 suffices under the three stationary conditions alone at log T >= D M^2.",
+          "canonical_source": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Extends the single-coordinate cancellation and signed Gamma calculation. Uses the logarithmic inverse contact and quantitative disk method for the two-pole case.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-RESTORE-AFFINE-RANK",
+          "title": "Restoring one affine dimension from a circuit projection",
+          "state": "proved",
+          "scope": "When q+2 affinely independent integral points project onto a circuit meeting the stationary test with distinct eigenvalues, the ordinary leading cumulant test passes generically in the original coordinates. The projection need not preserve equal degrees.",
+          "canonical_source": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the original stationary equations and full-rank criterion. The nonzero projected eigenvalues give the required Vandermonde determinant.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-FOUR-COLUMN-PROJECTIONS",
+          "title": "Translated windows for four columns spanning at least a plane",
+          "state": "proved",
+          "scope": "For four fixed homogeneous offsets of affine dimension at least two, generic rays give length four for affine dimension three or a collinear triple and length five for a planar circuit at log T >= D M^2. A planar circuit with nonzero trace polynomial allows length four at every prescribed start for large heights outside a start-dependent algebraic exception. Includes sublists, additional removable columns with corresponding length increase, and the sharp cases on grids through o(N^(1/(s+1))).",
+          "canonical_source": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Combines the plane calculation, rank-three restoration and the separate row adjunction arguments. No four-order conclusion is claimed for arbitrary trace-zero circuits.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-PLANAR-FOUR-STATIONARY",
+          "title": "First four stationary forms on four planar points",
+          "state": "proved",
+          "scope": "For any four distinct integral points spanning two coordinate dimensions, at generic positive weights the first four stationary equations force the gradient to vanish. The two eigenvalues at the relation are distinct. Includes projections with three collinear points and rectangles.",
+          "canonical_source": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the four explicit stationary derivatives and a rational identity test.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR",
+          "title": "Generic leading cumulant regularity in affine dimension three",
+          "state": "proved",
+          "scope": "Every four affinely independent integral columns pass the ordinary leading cumulant test for generic positive weights, without a row separation condition or a degree requirement on the projection.",
+          "canonical_source": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the plane calculation, the rank increase argument in the circuit case and the cubic obstruction in the collinear projection case.",
+          "verification_note": "Internal mathematical proof without numerical proof premises.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false
+        },
+        {
+          "id": "FACTORIAL-SFC-LINE-TEST-ADJUNCTION",
+          "title": "Adjoining a separating row to a passing collinear triple test",
+          "state": "proved",
+          "scope": "Given a collinear triple and r>=1 further points passing the two stationary tests at some positive weights, a new column separated by a row constant on all old columns preserves passage at some positive weights.",
+          "canonical_source": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "review_status": "internal_only",
+          "graph_scope_note": "Uses the line coefficient adjustment, old local estimate and strict log convexity of the triangular coefficients.",
           "verification_note": "Internal mathematical proof without numerical proof premises.",
           "independent_replay": false,
           "formal_verification": false,
@@ -505422,6 +505566,42 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+        "title": "Ordinary leading cumulant test under successive row adjunction",
+        "scope": "On an affinely independent base passing the ordinary test at one choice of positive weights, adjoining a column by a row constant on survivors gives generic passage.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+            "sha256": "8095fc7f7336f8b0c45d9a2c220b49629eecf6e35f82996c79c0b5f9623daf45",
+            "locator": "Section 8, large separating row and the highest added form."
+          }
+        ]
+      },
+      {
+        "id": "SRC-FACTORIAL-SFC-FOUR-STATIONARY-FORMS",
+        "title": "Four explicit stationary forms in weighted coordinates",
+        "scope": "Through degree four the stationary forms are given by (2), allowing zero weights by coordinate omission.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+            "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
+            "locator": "Section 2, expansion at the stationary point."
+          }
+        ]
       }
     ],
     "implications": [
@@ -786947,6 +787127,154 @@
           "sha256": "059560af30e35858669018e60b4ad46b2b12d6aab310a6b50c222136612df184",
           "locator": "Theorem (High rank and simultaneous escape with a missing target)."
         }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION",
+        "premises": [
+          "FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER",
+          "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+          "FACTORIAL-SFC-TRIANGULAR-GEOMETRIC-EXCLUSION",
+          "FACTORIAL-SFC-ONE-POLE-QUANTITATIVE-INVERSE",
+          "FACTORIAL-SFC-TRANSLATION-GRID-WINDOWS",
+          "SRC-FACTORIAL-SFC-MACAULAY-MARGIN",
+          "FACTORIAL-SFC-SUCCESSIVE-ROW-SEPARATION",
+          "FACTORIAL-SFC-REMOVAL-TO-COLLINEAR-TRIPLE"
+        ],
+        "conclusion": "FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "sha256": "8095fc7f7336f8b0c45d9a2c220b49629eecf6e35f82996c79c0b5f9623daf45",
+          "locator": "Theorem 1 and Sections 5–8, rank-one specialization of the spectral equations, separating weights and the algebraic exception."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA",
+        "premises": [
+          "FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER",
+          "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+          "FACTORIAL-SFC-TRIANGULAR-GEOMETRIC-EXCLUSION",
+          "FACTORIAL-SFC-REMOVAL-TO-COLLINEAR-TRIPLE",
+          "FACTORIAL-SFC-SQUARE-ROOT-LOGARITHMIC-RANGE",
+          "FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES",
+          "FACTORIAL-SFC-SUCCESSIVE-ROW-SEPARATION"
+        ],
+        "conclusion": "FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "sha256": "8095fc7f7336f8b0c45d9a2c220b49629eecf6e35f82996c79c0b5f9623daf45",
+          "locator": "Theorem 2 and Sections 5–8, the two-pole estimate and restoration of separating rows."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER",
+        "premises": [
+          "FACTORIAL-SFC-STATIONARY-LINE-COEFFICIENT",
+          "FACTORIAL-SFC-CONSTRAINED-CUMULANT-TEST",
+          "FACTORIAL-SFC-QUANTITATIVE-INVERSE-WINDOWS",
+          "FACTORIAL-SFC-LOGARITHMIC-INVERSE-RIGIDITY",
+          "FACTORIAL-SFC-RATIONAL-EXPONENTIAL-WINDOWS",
+          "SRC-FACTORIAL-SFC-RATIONAL-LIMIT-CONTACT"
+        ],
+        "conclusion": "FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "sha256": "8095fc7f7336f8b0c45d9a2c220b49629eecf6e35f82996c79c0b5f9623daf45",
+          "locator": "Proposition 3, Sections 3–5, simultaneous cancellation and the numerator truncation in (4)."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-RESTORE-AFFINE-RANK",
+        "premises": [
+          "FACTORIAL-SFC-LEADING-CUMULANT-CRITERION",
+          "SRC-FACTORIAL-SFC-MACAULAY-MARGIN"
+        ],
+        "conclusion": "FACTORIAL-SFC-RESTORE-AFFINE-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "sha256": "8095fc7f7336f8b0c45d9a2c220b49629eecf6e35f82996c79c0b5f9623daf45",
+          "locator": "Proposition 4 and Section 9, Vandermonde system on squared gradient coordinates."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-FOUR-COLUMN-PROJECTIONS",
+        "premises": [
+          "FACTORIAL-SFC-PLANAR-FOUR-STATIONARY",
+          "FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR",
+          "FACTORIAL-SFC-LINE-TEST-ADJUNCTION",
+          "FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION",
+          "FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA",
+          "FACTORIAL-SFC-CONSTRAINED-CUMULANT-TEST",
+          "FACTORIAL-SFC-REMOVAL-TO-COLLINEAR-TRIPLE",
+          "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+          "FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES",
+          "FACTORIAL-SFC-SQUARE-ROOT-LOGARITHMIC-RANGE",
+          "FACTORIAL-SFC-TRANSLATION-GRID-WINDOWS"
+        ],
+        "conclusion": "FACTORIAL-SFC-FOUR-COLUMN-PROJECTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
+          "locator": "Theorem 1 and Sections 5–6, transfer by affine dimension and treatment of sublists."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-PLANAR-FOUR-STATIONARY",
+        "premises": [
+          "SRC-FACTORIAL-SFC-FOUR-STATIONARY-FORMS"
+        ],
+        "conclusion": "FACTORIAL-SFC-PLANAR-FOUR-STATIONARY",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
+          "locator": "Lemma 2 and Sections 2–3, formulas (2)–(4) including the two vanishing diagonal sums."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR",
+        "premises": [
+          "SRC-FACTORIAL-SFC-FOUR-STATIONARY-FORMS",
+          "FACTORIAL-SFC-PLANAR-FOUR-STATIONARY",
+          "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+          "FACTORIAL-SFC-RESTORE-AFFINE-RANK",
+          "FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES",
+          "SRC-FACTORIAL-SFC-MACAULAY-MARGIN"
+        ],
+        "conclusion": "FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
+          "locator": "Lemma 3 and Section 4, restoring a third coordinate and equation (6) at a degenerate projection."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-LINE-TEST-ADJUNCTION",
+        "premises": [
+          "FACTORIAL-SFC-STATIONARY-LINE-COEFFICIENT",
+          "FACTORIAL-SFC-CONSTRAINED-CUMULANT-TEST",
+          "FACTORIAL-SFC-TRIANGULAR-GEOMETRIC-EXCLUSION"
+        ],
+        "conclusion": "FACTORIAL-SFC-LINE-TEST-ADJUNCTION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
+          "locator": "Lemma 4 and Section 6, adjusted coefficient in (8) and the extra constrained row."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1003132,6 +1003460,63 @@
           "sha256": "8a2b6faa7996398d8c0474b34550a56cab6a771436a49fb2d3dff7a393e9c4dd"
         },
         {
+          "path": "factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md",
+          "sha256": "8095fc7f7336f8b0c45d9a2c220b49629eecf6e35f82996c79c0b5f9623daf45",
+          "role": "proof",
+          "claims": [
+            "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+            "FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION",
+            "FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA",
+            "FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER",
+            "FACTORIAL-SFC-RESTORE-AFFINE-RANK"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-RATIONAL-LIMIT-CONTACT",
+            "FACTORIAL-SFC-LOGARITHMIC-INVERSE-RIGIDITY",
+            "FACTORIAL-SFC-QUANTITATIVE-INVERSE-WINDOWS",
+            "FACTORIAL-SFC-LEADING-CUMULANT-CRITERION",
+            "FACTORIAL-SFC-SUCCESSIVE-ROW-SEPARATION",
+            "FACTORIAL-SFC-SQUARE-ROOT-LOGARITHMIC-RANGE",
+            "FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES",
+            "FACTORIAL-SFC-RATIONAL-EXPONENTIAL-WINDOWS",
+            "SRC-FACTORIAL-SFC-MACAULAY-MARGIN",
+            "FACTORIAL-SFC-TRIANGULAR-GEOMETRIC-EXCLUSION",
+            "FACTORIAL-SFC-ONE-POLE-QUANTITATIVE-INVERSE",
+            "FACTORIAL-SFC-TRANSLATION-GRID-WINDOWS",
+            "FACTORIAL-SFC-STATIONARY-LINE-COEFFICIENT",
+            "FACTORIAL-SFC-CONSTRAINED-CUMULANT-TEST",
+            "FACTORIAL-SFC-REMOVAL-TO-COLLINEAR-TRIPLE"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem 1 (adjoining columns to a circuit).** Assume (1),",
+              "nodes": [
+                "FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION"
+              ]
+            },
+            {
+              "locator": "Theorem 2 (one extra order for a planar circuit).** For \\(q=2\\)",
+              "nodes": [
+                "FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA"
+              ]
+            },
+            {
+              "locator": "Proposition 3 (transfer at fixed weights).** The three stationary",
+              "nodes": [
+                "FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER"
+              ]
+            },
+            {
+              "locator": "Proposition 4 (restoring a lost affine dimension).** Suppose",
+              "nodes": [
+                "FACTORIAL-SFC-RESTORE-AFFINE-RANK"
+              ]
+            }
+          ],
+          "explanation": "For a fixed homogeneous circuit of dimension q>=2 passing (1) with distinct eigenvalues and nontrivial trace polynomial, with r additional successively removable columns, the window of length s=q+r+2 holds at any fixed positive start on generic positive integral translation rays at sufficiently large heights. The algebraic exception can depend on the start. Sublists require the ordinary test on proper circuit sublists. The grid consequence holds through o(N^(1/(s+1))). For a fixed homogeneous planar circuit passing (1) with distinct eigenvalues, with r additional successively removable columns and s=4+r, length s+1 suffices on generic positive rays for log T >= D M^2, including identically zero trace. The algebraic exception is independent of the start. Sublists allow their own lengths plus one. At positive weights passing the three stationary conditions, regularity of (4) gives the length s factorial window for sufficiently large heights at the given start, uniformly on compact sets passing the tests. With two eigenvalues, length s+1 suffices under the three stationary conditions alone at log T >= D M^2. When q+2 affinely independent integral points project onto a circuit meeting the stationary test with distinct eigenvalues, the ordinary leading cumulant test passes generically in the original coordinates. The projection need not preserve equal degrees."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_ALGEBRAIC_UNIFORM_WINDOWS.md",
           "sha256": "5066e9fef20d387d80bf865cb07f19563bb5907ace2c8e5c0032b29028f3b2f4",
           "role": "proof",
@@ -1003935,6 +1004320,60 @@
             }
           ],
           "explanation": "Unbounded exponent profiles can be tested at prescribed orders and fixed p-adic precision using Presburger constraints on carry and unit paths. Raw determinant expansions can suffer arbitrarily deep cancellation even after initial linear elimination."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md",
+          "sha256": "34a0b0fbe8fa4baaa7c060c8cdc3db907de4465f08aee8a0b95611861a24ae80",
+          "role": "proof",
+          "claims": [
+            "SRC-FACTORIAL-SFC-FOUR-STATIONARY-FORMS",
+            "FACTORIAL-SFC-FOUR-COLUMN-PROJECTIONS",
+            "FACTORIAL-SFC-PLANAR-FOUR-STATIONARY",
+            "FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR",
+            "FACTORIAL-SFC-LINE-TEST-ADJUNCTION"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-ORDINARY-ROW-ADJUNCTION",
+            "FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION",
+            "FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA",
+            "FACTORIAL-SFC-RESTORE-AFFINE-RANK",
+            "FACTORIAL-SFC-ALL-TRANSLATED-TRIPLES",
+            "FACTORIAL-SFC-SQUARE-ROOT-LOGARITHMIC-RANGE",
+            "SRC-FACTORIAL-SFC-MACAULAY-MARGIN",
+            "FACTORIAL-SFC-CONSTRAINED-CUMULANT-TEST",
+            "FACTORIAL-SFC-REMOVAL-TO-COLLINEAR-TRIPLE",
+            "FACTORIAL-SFC-STATIONARY-LINE-COEFFICIENT",
+            "FACTORIAL-SFC-TRIANGULAR-GEOMETRIC-EXCLUSION",
+            "FACTORIAL-SFC-TRANSLATION-GRID-WINDOWS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem 1 (four columns).** Suppose the four offsets are not",
+              "nodes": [
+                "FACTORIAL-SFC-FOUR-COLUMN-PROJECTIONS"
+              ]
+            },
+            {
+              "locator": "Lemma 2 (planar calculation).** For four distinct integral",
+              "nodes": [
+                "FACTORIAL-SFC-PLANAR-FOUR-STATIONARY"
+              ]
+            },
+            {
+              "locator": "Lemma 3 (affine dimension three).** Four affinely independent",
+              "nodes": [
+                "FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR"
+              ]
+            },
+            {
+              "locator": "Lemma 4 (line test under adjunction).** Suppose the two tests",
+              "nodes": [
+                "FACTORIAL-SFC-LINE-TEST-ADJUNCTION"
+              ]
+            }
+          ],
+          "explanation": "For four fixed homogeneous offsets of affine dimension at least two, generic rays give length four for affine dimension three or a collinear triple and length five for a planar circuit at log T >= D M^2. A planar circuit with nonzero trace polynomial allows length four at every prescribed start for large heights outside a start-dependent algebraic exception. Includes sublists, additional removable columns with corresponding length increase, and the sharp cases on grids through o(N^(1/(s+1))). For any four distinct integral points spanning two coordinate dimensions, at generic positive weights the first four stationary equations force the gradient to vanish. The two eigenvalues at the relation are distinct. Includes projections with three collinear points and rectangles. Every four affinely independent integral columns pass the ordinary leading cumulant test for generic positive weights, without a row separation condition or a degree requirement on the projection. Given a collinear triple and r>=1 further points passing the two stationary tests at some positive weights, a new column separated by a row constant on all old columns preserves passage at some positive weights."
         },
         {
           "path": "factorial/image-rigidity/SFC_FOUR_PRIVATE_TERMS.md",

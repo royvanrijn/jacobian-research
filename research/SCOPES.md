@@ -57324,6 +57324,118 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal mathematical proof without numerical proof premises.
 
+### FACTORIAL-SFC-AFFINE-CIRCUIT-ADJUNCTION
+
+[Sharp windows by adjoining columns to one affine circuit](factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md)
+
+**Exact scope:** For a fixed homogeneous circuit of dimension q>=2 passing (1) with distinct eigenvalues and nontrivial trace polynomial, with r additional successively removable columns, the window of length s=q+r+2 holds at any fixed positive start on generic positive integral translation rays at sufficiently large heights. The algebraic exception can depend on the start. Sublists require the ordinary test on proper circuit sublists. The grid consequence holds through o(N^(1/(s+1))).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-PLANAR-CIRCUIT-ONE-EXTRA
+
+[One extra order on generic planar circuit rays](factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md)
+
+**Exact scope:** For a fixed homogeneous planar circuit passing (1) with distinct eigenvalues, with r additional successively removable columns and s=4+r, length s+1 suffices on generic positive rays for log T >= D M^2, including identically zero trace. The algebraic exception is independent of the start. Sublists allow their own lengths plus one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-SPECTRAL-CUMULANT-TRANSFER
+
+[A spectral cumulant test for translated factorial windows](factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md)
+
+**Exact scope:** At positive weights passing the three stationary conditions, regularity of (4) gives the length s factorial window for sufficiently large heights at the given start, uniformly on compact sets passing the tests. With two eigenvalues, length s+1 suffices under the three stationary conditions alone at log T >= D M^2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-RESTORE-AFFINE-RANK
+
+[Restoring one affine dimension from a circuit projection](factorial/image-rigidity/SFC_AFFINE_CIRCUIT_WINDOWS.md)
+
+**Exact scope:** When q+2 affinely independent integral points project onto a circuit meeting the stationary test with distinct eigenvalues, the ordinary leading cumulant test passes generically in the original coordinates. The projection need not preserve equal degrees.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-FOUR-COLUMN-PROJECTIONS
+
+[Translated windows for four columns spanning at least a plane](factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md)
+
+**Exact scope:** For four fixed homogeneous offsets of affine dimension at least two, generic rays give length four for affine dimension three or a collinear triple and length five for a planar circuit at log T >= D M^2. A planar circuit with nonzero trace polynomial allows length four at every prescribed start for large heights outside a start-dependent algebraic exception. Includes sublists, additional removable columns with corresponding length increase, and the sharp cases on grids through o(N^(1/(s+1))).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-PLANAR-FOUR-STATIONARY
+
+[First four stationary forms on four planar points](factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md)
+
+**Exact scope:** For any four distinct integral points spanning two coordinate dimensions, at generic positive weights the first four stationary equations force the gradient to vanish. The two eigenvalues at the relation are distinct. Includes projections with three collinear points and rectangles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-AFFINE-RANK-THREE-REGULAR
+
+[Generic leading cumulant regularity in affine dimension three](factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md)
+
+**Exact scope:** Every four affinely independent integral columns pass the ordinary leading cumulant test for generic positive weights, without a row separation condition or a degree requirement on the projection.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
+### FACTORIAL-SFC-LINE-TEST-ADJUNCTION
+
+[Adjoining a separating row to a passing collinear triple test](factorial/image-rigidity/SFC_FOUR_COLUMN_PROJECTIONS.md)
+
+**Exact scope:** Given a collinear triple and r>=1 further points passing the two stationary tests at some positive weights, a new column separated by a row constant on all old columns preserves passage at some positive weights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical proof without numerical proof premises.
+
 ### FACTORIAL-MULTIVARIATE-MIXED-CURVED-MODE-CANCELLATION
 
 [Two consecutive leading cancellations in a curved mixed-degree saddle block](factorial/image-rigidity/SFC_MIXED_CURVED_MODE_CANCELLATION.md)
