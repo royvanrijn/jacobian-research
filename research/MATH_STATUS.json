@@ -162446,6 +162446,61 @@
           ]
         },
         {
+          "canonical_source": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "state": "proved",
+          "id": "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+          "title": "Simultaneous modular visibility on every eligible twist of 431a in arbitrary rank",
+          "scope": "For E=[1,−1,1,−9,−8] and every odd fundamental d prime to 431, put r=rank E^(d)(Q), X=Sha(E^(d)/Q)[2^∞], n=dim X[2]. With the December finiteness input a single inclusion into a quotient of J₀(431d²∏q) kills X. If X≠0 the n signed new partners use r common primes and one further prime each, all transvections of arbitrarily large minimum plus depth outside any fixed finite set. For X=0 use the identity.",
+          "verification_note": "Internal proof via cofactor specialization, projected Kummer classes and the pairing at the full exponent. The whole signed new block supplies a characteristic-zero variety. No individual deep eigenform, primitive Jacobian inclusion or independent proof review is asserted. The strong BSD input for 9517 is separate.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+              "locator": "Theorem (One inclusion in arbitrary rank)."
+            }
+          ]
+        },
+        {
+          "canonical_source": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_arbitrary_rank_visibility.py",
+          "artifact_hash": "sha256:1f35ff7834cffe492a7c9760cc555e2db17d74f58c246d37dbc2dab65388df1d",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_arbitrary_rank_visibility.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "state": "proved",
+          "id": "ARITH-HECKE-VISIBILITY-9517",
+          "title": "Two pairs of raising primes on the rank-one twist by 9517, conditional on strong BSD",
+          "scope": "For the twist of 431a by 9517, assuming the December leading term, the rank is one and Sha has order 144 with two-primary part (Z/4)^2. The pairs (1049183,3537973) and (1049183,3542353) suffice at weak precision 16 and projected precision 15 for the simultaneous quotient with the partner finiteness input.",
+          "verification_note": "Internal replay using GP 2.15.4 and python-flint 0.8.0. The normalized derivative lies between 143.9 and 144.1. On the cover basis the rows are 001, 010, 100. Direct character sums agree with PARI. All 64 lifts per pair pass and a repeated row fails. No partner points computed.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+              "locator": "Proposition (Two simultaneous pairs at 9517, conditional on strong BSD)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_arbitrary_rank_visibility.py",
+              "sha256": "1f35ff7834cffe492a7c9760cc555e2db17d74f58c246d37dbc2dab65388df1d",
+              "locator": "descent_and_coefficients, count_trace, check_planes, height, period and derivative"
+            }
+          ]
+        },
+        {
           "canonical_source": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
           "checker": null,
           "artifact_hash": null,
@@ -168737,6 +168792,12 @@
           "kind": "verification",
           "question": "Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.",
           "source": "arithmetic/CM_K3_EQUATIONS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+          "kind": "verification",
+          "question": "Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.",
+          "source": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md"
         }
       ],
       "scope_notes": [
@@ -168974,7 +169035,8 @@
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
         "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.",
         "Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.",
-        "CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field."
+        "CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.",
+        "At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -169352,7 +169414,8 @@
         "VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ",
         "VERIFY-ARITH-LOMBARDO-VERZOBIO",
         "VERIFY-ARITH-CM-PERIOD-LIST",
-        "VERIFY-ARITH-CM-EQUATIONS"
+        "VERIFY-ARITH-CM-EQUATIONS",
+        "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -497498,6 +497561,80 @@
         ]
       },
       {
+        "id": "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+        "title": "A deep elliptic torsion projection from a signed new block",
+        "scope": "For a fixed odd fundamental twist prime to 431 with finite two-primary Sha and rank r, r+1 transvection primes of trivial twist and plus depth ≥a+1 yield a signed new order mapping to Z/2^a. Its rank-two lattice occurs as a direct summand after isogeny, specializes to the elliptic torsion and has positive rational Selmer dimension on every field component.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+            "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+            "locator": "Lemma (Signed quotient with a deep torsion projection)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-ORDINARY-RATIONAL-LOCAL-IMAGE",
+        "title": "Rational ordinary local image at two",
+        "scope": "Nekovář §§12.5.3–5 and Proposition 12.5.8 for an ordinary weight-two newform of odd level with trivial character over Q, at a dyadic completion with unramified quadratic twist. On the self-dual representation the quotient is unramified with Frobenius unit distinct from one, and the finite local subspace is the image from the plus line.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+            "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+            "locator": "Integral equations and one extra row, rational conditions at two"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-SELMER-COFACTOR",
+        "title": "A bounded cofactor on the common weak system",
+        "scope": "In the signed block for a chosen order 2^j column, suppose the point readings at r primes are invertible and the 2^j-Selmer localizations onto all r+1 lines are surjective. At a≥H with a>b from (3), a normalized compact Selmer cocycle specializes with content 2^t, t≤b. After division in the specialization it is primitive, and dropping c more digits gives Kummer conditions off the raising set when a−t>c.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+            "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+            "locator": "Integral equations and one extra row through The determinant bound"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+        "title": "Review the signed block visibility argument",
+        "scope": "Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+            "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+            "locator": "Inputs and scope and The twist by 9517"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Reconstruct the localized determinant bound (4) and the multiplication by 2^(a−t−j) after specialization before checking the numerical example."
+      },
+      {
         "id": "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
         "title": "The first difference restricted to the localization hyperplane",
         "scope": "With a ramified depth-two reference prime and a partner of depth j+1 satisfying the strict lemma, the partner form at j is b_j+L restricted to the localization hyperplane in F_j, with one common reference difference L at every depth.",
@@ -790826,6 +790963,93 @@
         }
       },
       {
+        "id": "RULE-HECKE-SIGNED-BLOCK-PROJECTION",
+        "premises": [
+          "ARITH-HECKE-MS-BRANCHES",
+          "ARITH-HECKE-MS-ADDED-SIGN-LATTICE",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS"
+        ],
+        "conclusion": "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+          "locator": "Lemma (Signed quotient with a deep torsion projection)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-COFACTOR",
+        "premises": [
+          "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+          "EXT-HECKE-ORDINARY-RATIONAL-LOCAL-IMAGE",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-SEMISTABLE-NEWFORMS",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "ARITH-HECKE-MS-SELMER-LINE"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-COFACTOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+          "locator": "Selecting the rows and Integral equations and one extra row through (4)"
+        }
+      },
+      {
+        "id": "RULE-HECKE-ARBITRARY-RANK-VISIBILITY",
+        "premises": [
+          "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+          "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+          "ARITH-HECKE-SELMER-COFACTOR",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+          "locator": "Selecting the rows, From the cofactor to a basis and The common quotient"
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-9517",
+        "premises": [
+          "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+          "ARITH-HECKE-SELMER-COFACTOR",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "EXT-HECKE-PARI-TWO-COVERS",
+          "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-9517",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+          "locator": "The two-prime test, shortened precision after (5), The common quotient and The twist by 9517"
+        }
+      },
+      {
         "id": "RULE-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
         "premises": [
           "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
@@ -842908,6 +843132,15 @@
                 "EXT-HECKE-431-TOWER-DUALITY",
                 "ARITH-HECKE-BT-RF",
                 "ARITH-HECKE-STRICT-RESIDUAL-SIX"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Integral equations and one extra row, I.2.3, I.2.8 and I.3.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-431-TOWER-DUALITY",
+                "ARITH-HECKE-SELMER-COFACTOR"
               ]
             }
           ],
@@ -897585,6 +897818,15 @@
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT",
                 "ARITH-HECKE-RADO-FAMILY-ORDINARY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "The twist by 9517, Tate algorithm §3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-TATE-CUBIC",
+                "ARITH-HECKE-VISIBILITY-9517"
+              ]
             }
           ]
         },
@@ -898225,6 +898467,16 @@
                 "ARITH-HECKE-RANK-ZERO-205",
                 "ARITH-HECKE-ELEMENTARY-VISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "The characteristic-zero partner and the weak map, Theorem 1.22, Remark 1.45 and Theorem 3.1(e)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-NEWFORMS",
+                "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+                "ARITH-HECKE-SELMER-COFACTOR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -898660,6 +898912,15 @@
               "nodes": [
                 "ARITH-HECKE-RANK-ZERO-VISIBILITY",
                 "ARITH-HECKE-RANK-ZERO-205"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Twisted conductor via §3.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-CONDUCTOR",
+                "ARITH-HECKE-SIGNED-BLOCK-PROJECTION"
               ]
             }
           ],
@@ -901505,6 +901766,15 @@
               "nodes": [
                 "ARITH-HECKE-RANK-ZERO-205",
                 "EXT-HECKE-PARI-TWO-COVERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "The twist by 9517, ell2cover",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PARI-TWO-COVERS",
+                "ARITH-HECKE-VISIBILITY-9517"
               ]
             }
           ],
@@ -925457,6 +925727,14 @@
                 "ARITH-HECKE-MS-NEW-QUOTIENT",
                 "ARITH-HECKE-MS-ALL-SIGNS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Inputs and scope, Corollary 7",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SIGNED-BLOCK-PROJECTION"
+              ]
             }
           ]
         },
@@ -927273,6 +927551,17 @@
                 "EXT-HECKE-431-TOWER-DUALITY",
                 "ARITH-HECKE-431-ORDINARY-TWO-PART"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Parity by Theorem 12.2.3(1), rational comparison (12.1.4.2), ordinary sequence and finite image by §§12.5.3–5 and Proposition 12.5.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+                "EXT-HECKE-ORDINARY-RATIONAL-LOCAL-IMAGE",
+                "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+                "ARITH-HECKE-SELMER-COFACTOR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -927882,6 +928171,15 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "EXT-HECKE-RADO-RELAXED-LIFT",
                 "ARITH-HECKE-SELMER-GROWING-DEPTH"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "From the cofactor to a basis, Theorem 1.3, Example 1.4, Definition 3.2 and proof of Proposition 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-RELAXED-LIFT",
+                "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
               ]
             }
           ],
@@ -931833,6 +932131,15 @@
                 "COMB-CODE-UNIT-BASES",
                 "COMB-CODE-PAIRS-VALUES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "The twist by 9517, Theorem 1.1 and (1.1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+                "ARITH-HECKE-VISIBILITY-9517"
+              ]
             }
           ]
         },
@@ -932041,6 +932348,16 @@
               "nodes": [
                 "ARITH-HECKE-RANK-ZERO-VISIBILITY",
                 "ARITH-HECKE-POINTWISE-RANK-ZERO-VISIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Inputs and scope and From the cofactor to a basis, Theorem 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-SHA-FINITENESS",
+                "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+                "ARITH-HECKE-VISIBILITY-9517"
               ]
             }
           ]
@@ -935884,6 +936201,14 @@
                 "ARITH-HECKE-ELEMENTARY-VISIBILITY",
                 "ARITH-HECKE-RANK-ZERO-VISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Inputs and scope, Conjecture 7.1.1 and Proposition 7.2.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+              ]
             }
           ]
         },
@@ -935912,6 +936237,15 @@
                 "EXT-HECKE-FISHER-PAIR-VISIBILITY",
                 "ARITH-HECKE-ELEMENTARY-VISIBILITY",
                 "ARITH-HECKE-RANK-ZERO-205"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "The twist by 9517, end of §2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+                "ARITH-HECKE-VISIBILITY-9517"
               ]
             }
           ]
@@ -935957,6 +936291,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-RANK-ZERO-VISIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+              "locator": "Inputs and scope, Theorem 1.3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
               ]
             }
           ]
@@ -1285046,6 +1285388,103 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Five raising primes, the descent and common value at 205, 63 ordered plane partitions, the L=0 short-line and four-row tests and 2,340 later histories with a negative control.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md",
+          "sha256": "cd15153b9f5482c1f35e5b27302a45ca887096d95455d997b1b8ac1bb782177f",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+            "ARITH-HECKE-VISIBILITY-9517",
+            "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
+            "ARITH-HECKE-SELMER-COFACTOR",
+            "EXT-HECKE-ORDINARY-RATIONAL-LOCAL-IMAGE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-INDIVIDUAL-PRECISION-LOCALIZATION",
+            "ARITH-HECKE-MS-ADDED-SIGN-LATTICE",
+            "ARITH-HECKE-MS-BRANCHES",
+            "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+            "ARITH-HECKE-MS-PAIR-DEGREES",
+            "ARITH-HECKE-MS-SELMER-LINE",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+            "EXT-HECKE-431-TOWER-DUALITY",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-FISHER-PAIR-VISIBILITY",
+            "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+            "EXT-HECKE-PARI-TWO-COVERS",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "EXT-HECKE-SEMISTABLE-NEWFORMS",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-TWIST-LOCAL-SIGNS",
+            "EXT-HECKE-VISIBILITY-CONDUCTOR",
+            "EXT-HECKE-VISIBILITY-NEWFORMS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+          ],
+          "explanation": "The r+1 prime construction, signed new order, integral cocycle equations, determinant bound, full-exponent pairing and a separate conditional test at 9517.",
+          "statements": [
+            {
+              "locator": "Theorem (One inclusion in arbitrary rank).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (One inclusion in arbitrary rank).",
+              "nodes": [
+                "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Signed quotient with a deep torsion projection).",
+              "kind": "lemma",
+              "line": 116,
+              "title": "Lemma (Signed quotient with a deep torsion projection).",
+              "nodes": [
+                "ARITH-HECKE-SIGNED-BLOCK-PROJECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (A cofactor visible at the old system).",
+              "kind": "lemma",
+              "line": 327,
+              "title": "Lemma (A cofactor visible at the old system).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-COFACTOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two simultaneous pairs at 9517, conditional on strong BSD).",
+              "kind": "proposition",
+              "line": 448,
+              "title": "Proposition (Two simultaneous pairs at 9517, conditional on strong BSD).",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-9517"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_arbitrary_rank_visibility.py",
+          "sha256": "1f35ff7834cffe492a7c9760cc555e2db17d74f58c246d37dbc2dab65388df1d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-VISIBILITY-9517"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+          ],
+          "explanation": "Exact descent and local rows, direct point counts, interval leading term, all mod-four lifts and repeated-row control at 9517.",
           "statements": []
         },
         {

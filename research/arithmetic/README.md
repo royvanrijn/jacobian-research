@@ -3117,6 +3117,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous visibility for every doubled two-group on rank-one twists of 431a | Internal result | proved | [Source](HECKE_SIMULTANEOUS_VISIBILITY.md) |
 | Simultaneous modular visibility on rank-zero twists of 431a for every finite two-primary type | Internal result | proved | [Source](HECKE_RANK_ZERO_VISIBILITY.md) |
 | Two independent visible classes on the rank-zero twist by 205 | Internal result | proved | [Source](HECKE_RANK_ZERO_VISIBILITY.md) |
+| Simultaneous modular visibility on every eligible twist of 431a in arbitrary rank | Internal result | proved | [Source](HECKE_ARBITRARY_RANK_VISIBILITY.md) |
+| Two pairs of raising primes on the rank-one twist by 9517, conditional on strong BSD | Internal result | conditional | [Source](HECKE_ARBITRARY_RANK_VISIBILITY.md) |
 | Modular degree, cotangent space and Wiles defect | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Selmer form of Watkins's conjecture at odd prime conductor, conditional | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
@@ -3290,7 +3292,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A finite covering list of CM K3 equations and recursive heights | Internal result | proved | [Source](CM_K3_EQUATIONS.md) |
 | Covering equations and recursive heights for four CM hyperkähler types | Internal result | proved | [Source](CM_K3_EQUATIONS.md) |
 
-**Computed obligations:** 274 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 275 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3530,6 +3532,7 @@ Scope limits:
 - At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
 - Lombardo and Verzobio proposed Conjecture 2.2, proved here for each fixed number field. The prime cutoff is uniform in the degree if some absolute ramification index above the prime is odd. Over all fields of any exact even degree one fixed simple quartic CM Jacobian rules out a common cutoff.
 - CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.
+- At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.
 
 Tracked obligations (computed states):
 
@@ -3732,5 +3735,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.](ABELIAN_SURFACE_LOCAL_GLOBAL.md) — VERIFY-ARITH-LOMBARDO-VERZOBIO
 - **verification / open:** [Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.](CM_K3_FINITENESS.md) — VERIFY-ARITH-CM-PERIOD-LIST
 - **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
+- **verification / open:** [Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.](HECKE_ARBITRARY_RANK_VISIBILITY.md) — VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
