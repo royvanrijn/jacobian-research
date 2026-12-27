@@ -163396,6 +163396,77 @@
               "locator": "Proposition (The 27 remaining classes)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+          "title": "Independent two-primary heights at λ = 4 and 6 on the conductor-431 curve",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], take D=61m and 11833m with the same positive squarefree three-cycle product m, square at two and both split primes. The classical real cyclotomic invariants at two are μ=0 and λ=4,6 respectively. In order of m the limiting proportion giving rank zero over Q and full Sha[2^∞]=(Z/2^h)^2 at both twists, with fixed heights h₄,h₆≥1, is 2^(−h₄−h₆). Each marginal is 2^(−h), also with just its own split square condition.",
+          "canonical_source": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/fixed_lambda_sha.gp",
+          "artifact_hash": "sha256:d5a385d1d16afc37b904d569bd32b13f2e2414ed961a3a11afc92e1a061a9f2f",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The cubic witnesses and local comparisons are exact. The two independent marked planes and Theorems G and H give the law. This proof does not use a moving-support estimate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+              "locator": "Theorem (Independent heights at four and six)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Joint limiting fraction with both exact heights",
+              "domain": "Common admissible three-cycle products for 61 and 11833 in (3), fixed h₄,h₆≥1, ordered by product",
+              "sense": "exact",
+              "expression": "2^(−h₄−h₆)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FIXED-LAMBDA-SHA",
+          "title": "Distribution of rank-zero two-primary Sha at fixed Iwasawa λ at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed k≥0 and positive odd fundamental D≤X prime to 431, the μ=0, λ=2+2k population is asymptotic to C X (log log X)^k / (2·3^k k! (log X)^(2/3)), C=C(U,1) for the three-cycle primes. The dimensions of the successive residual Selmer images at every fixed depth follow alternating nullity transitions from k+Binomial(k,1/4) in the limit. Rank zero with full Sha[2^∞]=B⊕B has limiting fraction (7), positive exactly for dim B[2]≤k. For B cyclic of order 2^h, h≥1 fixed, the fractions at 4 and 6 are 2^(−h)/8 and 323·2^(−h)/1024.",
+          "canonical_source": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof. Check the moving prime labels, off-block evaluations and conditional uniformity at each fixed height separately. No uniformity as k or height grows, and no assertion for even discriminants or multiples of 431.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+              "locator": "Theorem (Distribution at fixed cyclotomic degree)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Binary dimension of Sha[2]",
+              "domain": "E=[1,−1,1,−9,−8], odd fundamental twists of either sign prime to 431 with classical cyclotomic λ=2+2k at two, k≥0",
+              "sense": "upper",
+              "expression": "2k",
+              "units": "F₂-dimension"
+            },
+            {
+              "quantity": "Limiting proportion of rank zero with Sha[2^∞]=B⊕B",
+              "domain": "Positive odd fundamental twists prime to 431 at fixed λ=2+2k, ordered by discriminant, fixed finite abelian two-group B",
+              "sense": "exact",
+              "expression": "Alternating nullity mixture (7), positive iff dim B[2]≤k"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -164632,7 +164703,8 @@
         "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.",
         "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
-        "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed."
+        "At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.",
+        "At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -512086,6 +512158,42 @@
           }
         ],
         "next_action": "Compare the kernel of multiplication by the tuple of inertia entries with the image of U_p^2−1 modulo two after imposing the earlier cuts, starting with bases outside the known comparison."
+      },
+      {
+        "id": "CERT-HECKE-FIXED-LAMBDA-PLANES",
+        "title": "Two split-prime descent certificates and one negative control at 431",
+        "scope": "For 61 and 11833 the ordered cubic roots, norm-p generators, dyadic unit adjustments and four local squares per prime in the seed table pass. Traces are 2 and −22 with indices 1 and 2. At 109 all four proposed residue comparisons fail.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/fixed_lambda_sha.gp",
+            "sha256": "d5a385d1d16afc37b904d569bd32b13f2e2414ed961a3a11afc92e1a061a9f2f",
+            "locator": "seed, the three exact rows and division field checks"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "ARITH-HECKE-FIXED-LAMBDA-FORMS",
+        "title": "Uniform higher forms on varying regular supports at 431",
+        "scope": "For each fixed k,j≥1, on regular k-prime supports a in (8) after removing reciprocal mass o((log log X)^k), fix any label of the auxiliary three-cycle product, earlier history and nonzero test wedge for E_am. The j-th sign with both indicators sums to o(M(X/a)) uniformly over these choices. The proof includes all fixed comparison pairs and fixed positive multiples of the cutoff.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+            "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+            "locator": "Lemma (Uniform higher forms on regular supports)."
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -796662,6 +796770,80 @@
           "sha256": "b30b3385498e18b037b330dec73094928afc7e3cb0f400c7d1fdac545a34c290",
           "locator": "Proposition (The 27 remaining classes)."
         }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-LAMBDA-PLANES",
+        "premises": [
+          "ARITH-HECKE-CYCLOTOMIC-MAIN-TWO",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-BELLAICHE-SOUNDARARAJAN-COUNT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "CERT-HECKE-FIXED-LAMBDA-PLANES"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+          "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+          "locator": "Theorem (Independent heights at four and six)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-LAMBDA-FORMS",
+        "premises": [
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-BELLAICHE-SOUNDARARAJAN-COUNT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "SRC-HECKE-SEL-RELATIVE-ORTHOGONALITY"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-LAMBDA-FORMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+          "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+          "locator": "Lemma (Uniform higher forms on regular supports)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-LAMBDA-SHA",
+        "premises": [
+          "ARITH-HECKE-CYCLOTOMIC-MAIN-TWO",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-BELLAICHE-SOUNDARARAJAN-COUNT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "ARITH-HECKE-FIXED-LAMBDA-FORMS"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-LAMBDA-SHA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+          "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+          "locator": "Theorem (Distribution at fixed cyclotomic degree)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -868462,7 +868644,8 @@
           "urls": [
             "https://msp.org/ant/2019/13-5/ant-v13-n5-p02-s.pdf",
             "https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf#page=6",
-            "https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf"
+            "https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf",
+            "https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf#page=4"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -868626,6 +868809,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-UNIFORM-CHEBOTAREV"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Theorems 1.1, 1.4 and 3.1, moving evaluations and (10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-SHA",
+                "ARITH-HECKE-FIXED-LAMBDA-FORMS"
               ]
             }
           ],
@@ -887783,6 +887975,15 @@
                 "ARITH-HECKE-RADO-FAMILY-TYPES",
                 "ARITH-HECKE-RADO-FAMILY-SEMISTABLE",
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Lemmas 2.10–11 and 3.2, local contributions and the first matrix",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+                "ARITH-HECKE-FIXED-LAMBDA-SHA"
               ]
             }
           ],
@@ -912790,7 +912991,8 @@
             "https://doi.org/10.2140/ant.2015.9.1825",
             "https://arxiv.org/abs/1508.02095",
             "https://msp.org/ant/2015/9-8/ant-v9-n8-p03-s.pdf#page=8",
-            "https://arxiv.org/pdf/1508.02095#page=6"
+            "https://arxiv.org/pdf/1508.02095#page=6",
+            "https://arxiv.org/pdf/1508.02095#page=7"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -912937,6 +913139,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-BELLAICHE-SOUNDARARAJAN-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Definition 2 and Theorems 6–7, product and support counts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+                "ARITH-HECKE-FIXED-LAMBDA-SHA",
+                "ARITH-HECKE-FIXED-LAMBDA-FORMS"
               ]
             }
           ],
@@ -913871,7 +914083,8 @@
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=9",
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=17",
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=16",
-            "https://arxiv.org/pdf/1111.2321#page=7"
+            "https://arxiv.org/pdf/1111.2321#page=7",
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=14"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -914047,6 +914260,14 @@
               "nodes": [
                 "EXT-HECKE-LOCALISATION-LAGRANGIAN",
                 "EXT-HECKE-SPLIT-KUMMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Lemmas 5.2 and 5.4 and Proposition 5.8, transverse planes and the first matrix",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-SHA"
               ]
             }
           ],
@@ -914947,6 +915168,16 @@
               "nodes": [
                 "ARITH-HECKE-FIRST-DIFFERENCES-UNEQUAL-DEPTHS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Theorem 1.3 and Example 1.4, lifting rule and comparison of two twists",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-FORMS",
+                "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+                "ARITH-HECKE-FIXED-LAMBDA-SHA"
+              ]
             }
           ],
           "verification": "source_read",
@@ -915792,6 +916023,14 @@
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
                 "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Proposition 3.3 and proof (3.5)–(3.6), twist by the product with the reference prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-FORMS"
               ]
             }
           ],
@@ -924986,6 +925225,33 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-HECKE-HATLEY-RAY-PRESCRIBED-LAMBDA",
+          "title": "Iwasawa theory and ranks of elliptic curves in quadratic twist families",
+          "citation": "Jeffrey Hatley and Anwesh Ray, arXiv:2412.07308v2 (2024).",
+          "identifiers": {
+            "arxiv": "2412.07308v2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2412.07308#page=16"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "locator": "Theorem D and §4, Theorem 4.1 and proof",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+                "ARITH-HECKE-FIXED-LAMBDA-SHA"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the squarefree conductor, good ordinary, rational two-torsion and μ hypotheses, the prescribed λ lower bound and the fixed-prime construction on pp. 4 and 16. The comparison supplies no joint higher pairing law."
         }
       ],
       "internal_citations": [
@@ -934989,6 +935255,38 @@
               "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
               "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
               "locator": "Extracting a prescribed history"
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-HATLEY-RAY-FIXED-LAMBDA",
+          "title": "Fixed support and the count with prescribed λ",
+          "relation": "comparison_only",
+          "nodes": [
+            "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+            "ARITH-HECKE-FIXED-LAMBDA-SHA"
+          ],
+          "application": "At 431, fixing primes that increase λ and adjoining squarefree three-cycle products gives the logarithmic exponent 2/3.",
+          "novelty_limit": "Hatley and Ray already obtain the lower bound with prescribed λ. No priority claim is made for the simultaneous law.",
+          "remaining_obligation": "Review the new uniform passage to moving supports and all higher forms separately.",
+          "inspection_scope": "Inspected v2 pp. 4 and 16 and the comparison with the conductor-431 hypotheses, including the parameter ordering and fixed increasing primes.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-HATLEY-RAY-PRESCRIBED-LAMBDA",
+              "locator": "Theorem D and §4, Theorem 4.1 and proof",
+              "statement": "For good ordinary reduction at two, squarefree conductor, no rational two-torsion and μ=0, prescribed λ at least the base value and of its parity gives a positive squarefree twist lower bound of order X/(log X)^(2/3) in the S₃ case."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+              "locator": "Theorem (Independent heights at four and six)."
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+              "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+              "locator": "Theorem (Distribution at fixed cyclotomic degree)."
             }
           ]
         }
@@ -1278401,6 +1278699,72 @@
           "gaps": [],
           "explanation": "Internal PARI/GP 2.15.4 enumeration with certified class groups for the first two parts. Exact matrices for 29 rows and one control agree with ell2cover. Repeated keys checked by identical models. No numerical modular degrees used.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_FIXED_LAMBDA_SHA.md",
+          "sha256": "6a06ead4852305ec5142ee7741d287d6c813cbc82d1830576a42d3f8389d345a",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-FIXED-LAMBDA-PLANES",
+            "ARITH-HECKE-FIXED-LAMBDA-SHA",
+            "ARITH-HECKE-FIXED-LAMBDA-FORMS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CYCLOTOMIC-MAIN-TWO",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-BELLAICHE-SOUNDARARAJAN-COUNT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "CERT-HECKE-FIXED-LAMBDA-PLANES",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "SRC-HECKE-SEL-WEIL-PAIR",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-RELATIVE-ORTHOGONALITY",
+            "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-HECKE-ISOTROPIC-SWITCH"
+          ],
+          "gaps": [],
+          "explanation": "Independent fixed seeds, mixed local matrices, uniform higher forms and the fixed-λ distribution at 431.",
+          "statements": [
+            {
+              "locator": "Theorem (Independent heights at four and six).",
+              "kind": "theorem",
+              "line": 68,
+              "title": "Theorem (Independent heights at four and six).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-PLANES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Distribution at fixed cyclotomic degree).",
+              "kind": "theorem",
+              "line": 170,
+              "title": "Theorem (Distribution at fixed cyclotomic degree).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-SHA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Uniform higher forms on regular supports).",
+              "kind": "lemma",
+              "line": 357,
+              "title": "Lemma (Uniform higher forms on regular supports).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-LAMBDA-FORMS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

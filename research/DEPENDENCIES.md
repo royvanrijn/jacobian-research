@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22125 claim/source nodes, 17898 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 753; proved: 21118.
+The graph contains 22129 claim/source nodes, 17901 implication rules and 152 documented equivalence components. conditional: 205; falsified: 49; open: 753; proved: 21122.
 
 The complete endpoint inventory contains 951 records. Curated topic obligation lists omit 144 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9262,6 +9262,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
 
+**Authored scope assessment:** At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -12411,6 +12413,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-SPLIT-EXACT](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-BLOCKS](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-SURVEY](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FIXED-LAMBDA-PLANES](arithmetic/HECKE_FIXED_LAMBDA_SHA.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FIXED-LAMBDA-SHA](arithmetic/HECKE_FIXED_LAMBDA_SHA.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -13294,7 +13298,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7375 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7379 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

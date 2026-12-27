@@ -68639,6 +68639,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
 
+**Authored scope assessment:** At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -112775,6 +112777,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 enumeration with certified class groups for the first two parts. Exact matrices for 29 rows and one control agree with ell2cover. Repeated keys checked by identical models. No numerical modular degrees used. No independent review.
 
+### ARITH-HECKE-FIXED-LAMBDA-PLANES
+
+[Independent two-primary heights at λ = 4 and 6 on the conductor-431 curve](arithmetic/HECKE_FIXED_LAMBDA_SHA.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], take D=61m and 11833m with the same positive squarefree three-cycle product m, square at two and both split primes. The classical real cyclotomic invariants at two are μ=0 and λ=4,6 respectively. In order of m the limiting proportion giving rank zero over Q and full Sha[2^∞]=(Z/2^h)^2 at both twists, with fixed heights h₄,h₆≥1, is 2^(−h₄−h₆). Each marginal is 2^(−h), also with just its own split square condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The cubic witnesses and local comparisons are exact. The two independent marked planes and Theorems G and H give the law. This proof does not use a moving-support estimate.
+
+### ARITH-HECKE-FIXED-LAMBDA-SHA
+
+[Distribution of rank-zero two-primary Sha at fixed Iwasawa λ at 431](arithmetic/HECKE_FIXED_LAMBDA_SHA.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed k≥0 and positive odd fundamental D≤X prime to 431, the μ=0, λ=2+2k population is asymptotic to C X (log log X)^k / (2·3^k k! (log X)^(2/3)), C=C(U,1) for the three-cycle primes. The dimensions of the successive residual Selmer images at every fixed depth follow alternating nullity transitions from k+Binomial(k,1/4) in the limit. Rank zero with full Sha[2^∞]=B⊕B has limiting fraction (7), positive exactly for dim B[2]≤k. For B cyclic of order 2^h, h≥1 fixed, the fractions at 4 and 6 are 2^(−h)/8 and 323·2^(−h)/1024.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Check the moving prime labels, off-block evaluations and conditional uniformity at each fixed height separately. No uniformity as k or height grows, and no assertion for even discriminants or multiples of 431.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -115336,6 +115366,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-PRIME-READINGS | claim | proved / complete | Under Theorem B.1 the depths for patterns 135, 557 and 117 are respectively 2, 3 and at least 4. The depths at 431, 2351 and 10487 are 2, 3 and 5. The last uses a separate fourth-order computation in the normal closure. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex): cor:primereadings |
 | ARITH-HECKE-MS-PRIME-WILES-DEFECT | claim | proved / complete | Under Theorem B.1 of Volume I, paper 1, at every eigenpoint of the full refined prime-level order the normalised Wiles defect is twice the largest depth of dyadic triviality divided by the ramification index. It equals 2 min(1,v2(lambda(x))) for any complementary trace parameter and v2(2)=1. In particular it is two at depth two. The Fricke signs minus and plus have ranks r+1 and r-1 and a single divided element completes the trace order. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex): th:wiles |
 | ARITH-HECKE-MS-CLASS-MULTIPLICITY | claim | proved / complete | In the full minimal ordinary weight-two problem of P10 with residual restriction trivial at two and transvection inertia at each prime of odd squarefree conductor N, count m copies of ad^0/scalars in the head of the ordinary residual class group modulo two over the trace field. Put t=1 for a totally real residual field, zero otherwise. For nonsolvable image e(A)=m+omega(N)+3+t-epsilon, with transgression rank at most one, zero for A5 and tested on two upper unipotents in larger images. For odd rotation dihedral image the marked deformation dimension e(R/2) is m+omega(N)+2+t. In the negative cubic prime family m is the cubic class rank and m+1 <= e(A) <= m+3 without a comparison. Unboundedness at prime level in either the cubic or nonsolvable family is equivalent to unbounded m. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/icosahedral.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/icosahedral.tex): th:unified |
+| ARITH-HECKE-FIXED-LAMBDA-FORMS | claim | proved / partial | For each fixed k,j≥1, on regular k-prime supports a in (8) after removing reciprocal mass o((log log X)^k), fix any label of the auxiliary three-cycle product, earlier history and nonzero test wedge for E_am. The j-th sign with both indicators sums to o(M(X/a)) uniformly over these choices. The proof includes all fixed comparison pairs and fixed positive multiples of the cutoff. | [arithmetic/HECKE_FIXED_LAMBDA_SHA.md](arithmetic/HECKE_FIXED_LAMBDA_SHA.md): Lemma (Uniform higher forms on regular supports). |
 | ARITH-HURWITZ-RESIDUAL-PURE-DT-EXTRACTION | claim | proved / partial | For every odd N>=15 and every full-cycle polynomial tuple of (N-1)/2 double transpositions, its full braid orbit has minimum terminal mass zero. Some factor therefore has one exclusive leaf on each transposition. No monodromy hypothesis is required. Residual pure-DT connectivity additionally uses the complete degree-thirteen base and two-leaf absorption; exact marking removal is a separate proved implication. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Theorem 20. Every residual pure-DT orbit admits extraction |
 | ARITH-DEGREE26-AFFINE-CURVE-CHARZERO-SIMPLE-BRANCHES | claim | proved / partial | Each root of the squarefree F29 multiplicity-one part lies in a finite residue extension. Simple-root Hensel over the corresponding unramified Q29 extension yields distinct simple algebraic characteristic-zero discriminant roots, preserving unit leading coefficient. At each root discriminant valuation1 forces exactly transposition inertia in the degree12 root cover. | [arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md](arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md): Lemma1 and the subsequent local inertia argument |
 | ARITH-DEGREE26-POSITIVE-DENSITY-DENOMINATOR-RESTRICTION | claim | proved / partial | In the actual joint splitting field of A_12, B_56 and G, an unramified Frobenius class at 43 is fixed-point-free in each root action. Chebotarev gives a set of positive natural density outside finitely many exceptional primes. At every prime of that set the root-free leading data make ALL affine Q_p trace parameters integral. No independence of the fields or explicit density is assumed. | [arithmetic/Q26_UNIFORM_TRACE_PARAMETER_DENOMINATORS.md](arithmetic/Q26_UNIFORM_TRACE_PARAMETER_DENOMINATORS.md): Theorem 3, unit monic scaling and joint Frobenius class |

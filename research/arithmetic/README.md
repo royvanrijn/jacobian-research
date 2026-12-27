@@ -3155,6 +3155,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Full, new and signed congruence exponents at 17671 and 26291 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | The split-prime bound covers all 27 outstanding survey classes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
+| Independent two-primary heights at λ = 4 and 6 on the conductor-431 curve | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
+| Distribution of rank-zero two-primary Sha at fixed Iwasawa λ at 431 | Internal result | proved | [Source](HECKE_FIXED_LAMBDA_SHA.md) |
 
 **Computed obligations:** 246 unresolved; 96 resolved within their exact scope.
 
@@ -3367,6 +3369,7 @@ Scope limits:
 - The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
 - For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.
 - At depth D=r+1, r≥4, one raised form per prime gives simultaneous visibility in J₀(431d²) of all marked groups (Z/2^r)^(n−1) on a positive density of twists for every fixed odd n≥3. Three forms give conditional spanning probability 21/64 after survival. With two opposite signs at one prime, twists of 431a have their entire two-primary group (Z/2^s)^2 visible there for every fixed s≥2. These rational-line results use the December finiteness preprint. The prime 10687 works for s=2. No individual twist, general elliptic case or external review is claimed.
+- At conductor 431 the entire two-primary group at rank zero can have arbitrary exponent already at λ=4. The primes 61 and 11833 give independent heights at λ=4 and 6 on a common family. Among positive odd fundamental twists prime to 431 at each fixed λ=2+2k, doubled groups with binary dimension at most 2k have the limiting frequencies (7) in the fixed-λ distribution theorem. Both k and the prescribed group are fixed in the limit.
 
 Tracked obligations (computed states):
 
