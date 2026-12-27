@@ -72,8 +72,10 @@ of \(L\). The intermediate field is stable under \(J(r(x),-)\) for any
 \(E\) by extending the coordinate derivations of \(F\) through the
 separable extension and multiplying the resulting determinant by
 \(J(P,Q)\). The [polynomial replica theorem](../../hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md)
-requires a polynomial multiplier. The existence of a nonconstant
-polynomial in \(K\) does not follow from the construction.
+requires a polynomial multiplier. The [rational pencil theorem](PLANE_RATIONAL_PENCIL_DESCENT.md)
+supplies a polynomial generator for this coefficient field and gives
+a smaller plane Keller counterexample in the full-symmetry case at a
+pole of \(x\).
 
 ## The space of first corrections
 

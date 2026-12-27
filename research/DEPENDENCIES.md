@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 21736 claim/source nodes, 17612 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 740; proved: 20753.
+The graph contains 21756 claim/source nodes, 17622 implication rules and 152 documented equivalence components. conditional: 197; falsified: 46; open: 740; proved: 20773.
 
 The complete endpoint inventory contains 927 records. Curated topic obligation lists omit 139 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3847,6 +3847,16 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-LOCAL-RATIONAL-DESCENT](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SUBSTITUTION-PERIOD](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SUBSTITUTION-RESONANCE](jacobian/monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-PENCIL-TWO-DISKS](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-RATIONAL-PENCIL-GENERATOR](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-POLAR-PENCIL-DESCENT](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SYMMETRIC-CHART-REDUCTION](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-MINIMAL-IMMERSED-LOSS](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-RECIPROCAL-LIFT](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-MIXED-CYCLIC-PERIOD](jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-MIXED-FOLD-PERIOD](jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SHIFTED-POWER-PERIOD](jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4385,7 +4395,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1543 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1563 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -548,6 +548,16 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Local descent at all nonzero finite ramification points is global | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
 | Nonzero time periods for the substituted plane family in every power | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
 | A multiple-root example whose first separated period has order three quarters | Internal result | proved | [Source](monodromy-theory/PLANE_PERIODS_UNDER_SUBSTITUTION.md) |
+| Separated disks of boundedness occur over at most one point of a rational pencil | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| An intermediate field meeting a source coordinate field has a polynomial generator for the intersection | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| A polar valuation of full index on the intermediate field gives a smaller Keller counterexample | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| Full boundary symmetry at a pole descends to a smaller plane Keller counterexample | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| Every immersed ramified chart of a least degree plane counterexample loses transverse degree | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| Polar primes stay ramified below a source pencil in a minimal counterexample | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| Polynomial reciprocal lifts correspond to unramified primes at infinity | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md) |
+| Mixed cyclic time differentials admit an exact character by character test | Internal result | proved | [Source](monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) |
+| A mixed quadratic period vanishes exactly when the combined germ descends | Internal result | proved | [Source](monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) |
+| Time nonexactness for shifted powers in reciprocal plane charts | Internal result | proved | [Source](monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

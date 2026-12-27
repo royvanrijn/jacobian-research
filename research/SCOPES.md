@@ -41790,6 +41790,146 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-PENCIL-TWO-DISKS
+
+[Separated disks of boundedness occur over at most one point of a rational pencil](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** For a plane Jacobian-one pair polynomial in a conjugate variable over C(t), assume a bounded disk of exponent at least zero at every base point. Two bounded disks with equal exponent λ≥0 and centre separation of pole order κ>λ with κ+λ≥2 can occur over at most one point. Equality at two would force both components into one quadratic subalgebra.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-RATIONAL-PENCIL-GENERATOR
+
+[An intermediate field meeting a source coordinate field has a polynomial generator for the intersection](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** For a complex plane Keller pair and any intermediate E between the target and source fields, if E meets C(x) nontrivially in polynomial source coordinates then E∩C(x)=C(h(x)) with h polynomial. Its degree is the index of E in the source field. E is generated over this intersection by a rational conjugate coordinate affine in y.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-POLAR-PENCIL-DESCENT
+
+[A polar valuation of full index on the intermediate field gives a smaller Keller counterexample](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** For a complex plane Keller pair let E be a proper subfield of the source field containing the target field and meeting C(x) nontrivially. In a primitive affine-in-y chart with a pole of x, bounded outputs and chart Jacobian order m−1≥0, suppose all E-orders are multiples of m. Then x has a simple pole, the field index is m>1, and after affine normalization E has rational area coordinates starting with x^(−m) in which the map is polynomial Keller, noninvertible and of generic degree divided by m.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SYMMETRIC-CHART-REDUCTION
+
+[Full boundary symmetry at a pole descends to a smaller plane Keller counterexample](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** In a primitive chart x=X(u) with a pole, y=B(u)+C(u)v, chart Jacobian order m−1>0, nonconstant limiting image and output support in nonnegative multiples of m, the complex Keller map is a reciprocal pullback from a Keller counterexample of generic degree divided by m. The second coordinate is −x^(m+1)y/m+H(x) with H Laurent and no term x^m, up to affine normalization.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-MINIMAL-IMMERSED-LOSS
+
+[Every immersed ramified chart of a least degree plane counterexample loses transverse degree](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** For a complex plane Keller counterexample of least generic degree, in a primitive affine-in-y chart with Jacobian order m−1>0 and nonconstant immersed limiting parametrization, every component of positive limiting degree has strictly larger source y-degree. No immersion or chart coverage assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE
+
+[Polar primes stay ramified below a source pencil in a minimal counterexample](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** For a least generic degree complex plane Keller counterexample and any proper intermediate subfield E meeting C(x) nontrivially, each prime on the finite target normalization where x has a pole restricts to a prime in E ramified over the target.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-RECIPROCAL-LIFT
+
+[Polynomial reciprocal lifts correspond to unramified primes at infinity](jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md)
+
+**Exact scope:** A complex plane Keller map in t,s admits the displayed polynomial composite with t=x^(−m), m>1, precisely when its finite normalization has an unramified prime over the target with t of pole order m. The composite has the full symmetry and generic degree multiplied by m. Existence of such a prime is conditional.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-MIXED-CYCLIC-PERIOD
+
+[Mixed cyclic time differentials admit an exact character by character test](jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md)
+
+**Exact scope:** For t=Z+U^k over a fixed complex curve field K and area density H in K[U] against dU∧dZ, integration by parts combines each nontrivial character a into B_a. A polynomial-in-U primitive exists for that character exactly for B_a in C[Z]. Rational exactness adds precisely the specified polar terms at constants c with a root of c−Z of order k/gcd(k,a) in K. The invariant character reduces to base exactness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-MIXED-FOLD-PERIOD
+
+[A mixed quadratic period vanishes exactly when the combined germ descends](jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md)
+
+**Exact scope:** At t−Z₀=U²+z^N with N≥2 and mixed polynomial density H in U, assume the even coefficients times dZ are holomorphic at the centre. The adjacent branch loop has identically zero period precisely when the combined meromorphic germ descends through z^N. Failure gives nonvanishing throughout a sufficiently small punctured neighbourhood.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SHIFTED-POWER-PERIOD
+
+[Time nonexactness for shifted powers in reciprocal plane charts](jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md)
+
+**Exact scope:** For w=x^ℓy+R(x), ℓ≥2, R(0)=0, deg R<ℓ and k≥2, let P=A(w)(1/x−B(w))^k+Z(w) be a complex polynomial submersion with every fibre irreducible, where A,B,Z are rational and A is nonzero. Then P is affine linear in a source variable or the time form has no generic rational primitive. Every such Keller pair is invertible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

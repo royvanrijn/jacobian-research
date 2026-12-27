@@ -62053,6 +62053,176 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-PENCIL-TWO-DISKS",
+          "title": "Separated disks of boundedness occur over at most one point of a rational pencil",
+          "scope": "For a plane Jacobian-one pair polynomial in a conjugate variable over C(t), assume a bounded disk of exponent at least zero at every base point. Two bounded disks with equal exponent λ≥0 and centre separation of pole order κ>λ with κ+λ≥2 can occur over at most one point. Equality at two would force both components into one quadratic subalgebra.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+          "title": "An intermediate field meeting a source coordinate field has a polynomial generator for the intersection",
+          "scope": "For a complex plane Keller pair and any intermediate E between the target and source fields, if E meets C(x) nontrivially in polynomial source coordinates then E∩C(x)=C(h(x)) with h polynomial. Its degree is the index of E in the source field. E is generated over this intersection by a rational conjugate coordinate affine in y.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-POLAR-PENCIL-DESCENT",
+          "title": "A polar valuation of full index on the intermediate field gives a smaller Keller counterexample",
+          "scope": "For a complex plane Keller pair let E be a proper subfield of the source field containing the target field and meeting C(x) nontrivially. In a primitive affine-in-y chart with a pole of x, bounded outputs and chart Jacobian order m−1≥0, suppose all E-orders are multiples of m. Then x has a simple pole, the field index is m>1, and after affine normalization E has rational area coordinates starting with x^(−m) in which the map is polynomial Keller, noninvertible and of generic degree divided by m.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+          "title": "Full boundary symmetry at a pole descends to a smaller plane Keller counterexample",
+          "scope": "In a primitive chart x=X(u) with a pole, y=B(u)+C(u)v, chart Jacobian order m−1>0, nonconstant limiting image and output support in nonnegative multiples of m, the complex Keller map is a reciprocal pullback from a Keller counterexample of generic degree divided by m. The second coordinate is −x^(m+1)y/m+H(x) with H Laurent and no term x^m, up to affine normalization.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+          "title": "Every immersed ramified chart of a least degree plane counterexample loses transverse degree",
+          "scope": "For a complex plane Keller counterexample of least generic degree, in a primitive affine-in-y chart with Jacobian order m−1>0 and nonconstant immersed limiting parametrization, every component of positive limiting degree has strictly larger source y-degree. No immersion or chart coverage assertion.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+          "title": "Polar primes stay ramified below a source pencil in a minimal counterexample",
+          "scope": "For a least generic degree complex plane Keller counterexample and any proper intermediate subfield E meeting C(x) nontrivially, each prime on the finite target normalization where x has a pole restricts to a prime in E ramified over the target.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-RECIPROCAL-LIFT",
+          "title": "Polynomial reciprocal lifts correspond to unramified primes at infinity",
+          "scope": "A complex plane Keller map in t,s admits the displayed polynomial composite with t=x^(−m), m>1, precisely when its finite normalization has an unramified prime over the target with t of pole order m. The composite has the full symmetry and generic degree multiplied by m. Existence of such a prime is conditional.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+          "title": "Mixed cyclic time differentials admit an exact character by character test",
+          "scope": "For t=Z+U^k over a fixed complex curve field K and area density H in K[U] against dU∧dZ, integration by parts combines each nontrivial character a into B_a. A polynomial-in-U primitive exists for that character exactly for B_a in C[Z]. Rational exactness adds precisely the specified polar terms at constants c with a root of c−Z of order k/gcd(k,a) in K. The invariant character reduces to base exactness.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-MIXED-FOLD-PERIOD",
+          "title": "A mixed quadratic period vanishes exactly when the combined germ descends",
+          "scope": "At t−Z₀=U²+z^N with N≥2 and mixed polynomial density H in U, assume the even coefficients times dZ are holomorphic at the centre. The adjacent branch loop has identically zero period precisely when the combined meromorphic germ descends through z^N. Failure gives nonvanishing throughout a sufficiently small punctured neighbourhood.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SHIFTED-POWER-PERIOD",
+          "title": "Time nonexactness for shifted powers in reciprocal plane charts",
+          "scope": "For w=x^ℓy+R(x), ℓ≥2, R(0)=0, deg R<ℓ and k≥2, let P=A(w)(1/x−B(w))^k+Z(w) be a complex polynomial submersion with every fibre irreducible, where A,B,Z are rational and A is nonzero. Then P is affine linear in a source variable or the time form has no generic rational primitive. Every such Keller pair is invertible.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -500263,7 +500433,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
             "locator": "Theorem PlaneLineImageField."
           }
         ],
@@ -500282,7 +500452,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
             "locator": "Lemma PlaneBoundaryCorrectionSpace."
           }
         ],
@@ -500301,7 +500471,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
             "locator": "Corollary PlaneImmersedPrimitiveExclusion."
           }
         ],
@@ -500320,7 +500490,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-            "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+            "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
             "locator": "Theorem PlaneBoundaryCuspSymmetry."
           }
         ],
@@ -502612,6 +502782,196 @@
             "sha256": "48282f886bcc1372d336d77427f85142f2dc81641d4acf179775800c61d88d7b",
             "locator": "Equations (4)–(14) and final disk estimate"
           }
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PENCIL-TWO-DISKS",
+        "title": "Evidence for separated disks of boundedness occur over at most one point of a rational pencil",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a plane Jacobian-one pair polynomial in a conjugate variable over C(t), assume a bounded disk of exponent at least zero at every base point. Two bounded disks with equal exponent λ≥0 and centre separation of pole order κ>λ with κ+λ≥2 can occur over at most one point. Equality at two would force both components into one quadratic subalgebra.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Lemma PlanePencilTwoDisks."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+        "title": "Evidence for an intermediate field meeting a source coordinate field has a polynomial generator for the intersection",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair and any intermediate E between the target and source fields, if E meets C(x) nontrivially in polynomial source coordinates then E∩C(x)=C(h(x)) with h polynomial. Its degree is the index of E in the source field. E is generated over this intersection by a rational conjugate coordinate affine in y.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Theorem PlaneRationalPencilGenerator."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-POLAR-PENCIL-DESCENT",
+        "title": "Evidence for a polar valuation of full index on the intermediate field gives a smaller keller counterexample",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair let E be a proper subfield of the source field containing the target field and meeting C(x) nontrivially. In a primitive affine-in-y chart with a pole of x, bounded outputs and chart Jacobian order m−1≥0, suppose all E-orders are multiples of m. Then x has a simple pole, the field index is m>1, and after affine normalization E has rational area coordinates starting with x^(−m) in which the map is polynomial Keller, noninvertible and of generic degree divided by m.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Theorem PlanePolarPencilDescent."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+        "title": "Evidence for full boundary symmetry at a pole descends to a smaller plane keller counterexample",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In a primitive chart x=X(u) with a pole, y=B(u)+C(u)v, chart Jacobian order m−1>0, nonconstant limiting image and output support in nonnegative multiples of m, the complex Keller map is a reciprocal pullback from a Keller counterexample of generic degree divided by m. The second coordinate is −x^(m+1)y/m+H(x) with H Laurent and no term x^m, up to affine normalization.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Corollary PlaneSymmetricChartReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+        "title": "Evidence for every immersed ramified chart of a least degree plane counterexample loses transverse degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller counterexample of least generic degree, in a primitive affine-in-y chart with Jacobian order m−1>0 and nonconstant immersed limiting parametrization, every component of positive limiting degree has strictly larger source y-degree. No immersion or chart coverage assertion.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Corollary PlaneMinimalImmersedLoss."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+        "title": "Evidence for polar primes stay ramified below a source pencil in a minimal counterexample",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a least generic degree complex plane Keller counterexample and any proper intermediate subfield E meeting C(x) nontrivially, each prime on the finite target normalization where x has a pole restricts to a prime in E ramified over the target.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Corollary PlanePolarRamificationPersistence."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-RECIPROCAL-LIFT",
+        "title": "Evidence for polynomial reciprocal lifts correspond to unramified primes at infinity",
+        "kind": "source",
+        "status": "proved",
+        "scope": "A complex plane Keller map in t,s admits the displayed polynomial composite with t=x^(−m), m>1, precisely when its finite normalization has an unramified prime over the target with t of pole order m. The composite has the full symmetry and generic degree multiplied by m. Existence of such a prime is conditional.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+            "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+            "locator": "Corollary PlaneReciprocalLift."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-MIXED-CYCLIC-PERIOD",
+        "title": "Evidence for mixed cyclic time differentials admit an exact character by character test",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For t=Z+U^k over a fixed complex curve field K and area density H in K[U] against dU∧dZ, integration by parts combines each nontrivial character a into B_a. A polynomial-in-U primitive exists for that character exactly for B_a in C[Z]. Rational exactness adds precisely the specified polar terms at constants c with a root of c−Z of order k/gcd(k,a) in K. The invariant character reduces to base exactness.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+            "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+            "locator": "Theorem PlaneMixedCyclicPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-MIXED-FOLD-PERIOD",
+        "title": "Evidence for a mixed quadratic period vanishes exactly when the combined germ descends",
+        "kind": "source",
+        "status": "proved",
+        "scope": "At t−Z₀=U²+z^N with N≥2 and mixed polynomial density H in U, assume the even coefficients times dZ are holomorphic at the centre. The adjacent branch loop has identically zero period precisely when the combined meromorphic germ descends through z^N. Failure gives nonvanishing throughout a sufficiently small punctured neighbourhood.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+            "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+            "locator": "Proposition PlaneMixedFoldPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHIFTED-POWER-PERIOD",
+        "title": "Evidence for time nonexactness for shifted powers in reciprocal plane charts",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For w=x^ℓy+R(x), ℓ≥2, R(0)=0, deg R<ℓ and k≥2, let P=A(w)(1/x−B(w))^k+Z(w) be a complex polynomial submersion with every fibre irreducible, where A,B,Z are rational and A is nonzero. Then P is affine linear in a source variable or the time form has no generic rational primitive. Every such Keller pair is invertible.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+            "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+            "locator": "Theorem PlaneShiftedPowerPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
         ]
       }
     ],
@@ -780967,7 +781327,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
           "locator": "Theorem PlaneLineImageField."
         },
         "dependency_coverage": "complete"
@@ -780981,7 +781341,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
           "locator": "Lemma PlaneBoundaryCorrectionSpace."
         },
         "dependency_coverage": "complete"
@@ -780997,7 +781357,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
           "locator": "Corollary PlaneImmersedPrimitiveExclusion."
         },
         "dependency_coverage": "complete"
@@ -781013,7 +781373,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
           "locator": "Theorem PlaneBoundaryCuspSymmetry."
         },
         "dependency_coverage": "complete"
@@ -782648,6 +783008,163 @@
           "locator": "Consequence for distinct degrees (2), velocity approximation and explicit sufficient threshold before Section 1."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PENCIL-TWO-DISKS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PENCIL-TWO-DISKS"
+        ],
+        "conclusion": "JAC-PLANE-PENCIL-TWO-DISKS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Lemma PlanePencilTwoDisks."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+          "JAC-PLANE-PENCIL-TWO-DISKS",
+          "EXT-MILNE-LUROTH-RATIONAL-SUBFIELD"
+        ],
+        "conclusion": "JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Theorem PlaneRationalPencilGenerator."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-POLAR-PENCIL-DESCENT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-POLAR-PENCIL-DESCENT",
+          "JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+          "JAC-PLANE-PENCIL-TWO-DISKS"
+        ],
+        "conclusion": "JAC-PLANE-POLAR-PENCIL-DESCENT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Theorem PlanePolarPencilDescent."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+          "JAC-PLANE-POLAR-PENCIL-DESCENT",
+          "JAC-PLANE-LINE-IMAGE-FIELD"
+        ],
+        "conclusion": "JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Corollary PlaneSymmetricChartReduction."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+          "JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+          "JAC-PLANE-BOUNDARY-CORRECTION-SPACE"
+        ],
+        "conclusion": "JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Corollary PlaneMinimalImmersedLoss."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+          "JAC-PLANE-POLAR-PENCIL-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Corollary PlanePolarRamificationPersistence."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-RECIPROCAL-LIFT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-RECIPROCAL-LIFT",
+          "JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+          "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE"
+        ],
+        "conclusion": "JAC-PLANE-RECIPROCAL-LIFT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "locator": "Corollary PlaneReciprocalLift."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-MIXED-CYCLIC-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-MIXED-CYCLIC-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+          "locator": "Theorem PlaneMixedCyclicPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-MIXED-FOLD-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-MIXED-FOLD-PERIOD",
+          "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+          "JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+          "JAC-PLANE-SEPARATED-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-MIXED-FOLD-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+          "locator": "Proposition PlaneMixedFoldPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHIFTED-POWER-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHIFTED-POWER-PERIOD",
+          "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+          "JAC-PLANE-TIME-PRIMITIVE",
+          "JAC-PLANE-QUADRATIC-CHART-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-SHIFTED-POWER-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+          "locator": "Theorem PlaneShiftedPowerPeriod."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -828477,6 +828994,15 @@
               ],
               "role": "mathematical_input",
               "locator": "Theorem 9.19, rational generator of the common intermediate field over Q"
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+              "locator": "Rational coordinates and leading coefficients, Theorem 9.19",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MILNE-LUROTH-RATIONAL-SUBFIELD",
+                "JAC-PLANE-RATIONAL-PENCIL-GENERATOR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -908630,6 +909156,31 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-JC2-GRAU-MANOSAS-VILLADELPRAT-ABELIAN",
+          "title": "A Chebyshev criterion for Abelian integrals",
+          "citation": "Maite Grau, Francesc Mañosas and Jordi Villadelprat, arXiv:0805.1140.",
+          "identifiers": {
+            "arxiv": "0805.1140"
+          },
+          "urls": [
+            "https://arxiv.org/abs/0805.1140"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+              "locator": "Combining all terms of one character, comparison with Lemma 4.1",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-MIXED-CYCLIC-PERIOD"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Lemma 4.1 inspected for integration by parts on a real oval of a Hamiltonian quadratic in one variable. The mixed character exactness criterion is proved separately."
         }
       ],
       "internal_citations": [
@@ -1256500,7 +1257051,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_SYMMETRY_AND_INTERMEDIATE_FIELDS.md",
-          "sha256": "641d172e0a0bc8549c7705c8728544fa8171779bb5dbf7ace7e7cca41740eee6",
+          "sha256": "84fc30f7dd6e9171ba26493c957afac5b48881062bad8556933788cbc809527e",
           "role": "proof",
           "claims": [
             "JAC-PLANE-LINE-IMAGE-FIELD",
@@ -1257569,6 +1258120,125 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks of diagonal costs, mixed integrals, angular bounds and tail drift for AWC2–AWC4."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_PENCIL_DESCENT.md",
+          "sha256": "dcd103fea97996a47a530c25f6677b167f773c5889730f73bf13ddb2bf6175ef",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-PENCIL-TWO-DISKS",
+            "JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+            "JAC-PLANE-POLAR-PENCIL-DESCENT",
+            "JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+            "JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+            "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+            "JAC-PLANE-RECIPROCAL-LIFT"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-PENCIL-TWO-DISKS",
+            "EVIDENCE-JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+            "JAC-PLANE-PENCIL-TWO-DISKS",
+            "EXT-MILNE-LUROTH-RATIONAL-SUBFIELD",
+            "EVIDENCE-JAC-PLANE-POLAR-PENCIL-DESCENT",
+            "JAC-PLANE-RATIONAL-PENCIL-GENERATOR",
+            "EVIDENCE-JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+            "JAC-PLANE-POLAR-PENCIL-DESCENT",
+            "JAC-PLANE-LINE-IMAGE-FIELD",
+            "EVIDENCE-JAC-PLANE-MINIMAL-IMMERSED-LOSS",
+            "JAC-PLANE-SYMMETRIC-CHART-REDUCTION",
+            "JAC-PLANE-BOUNDARY-CORRECTION-SPACE",
+            "EVIDENCE-JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE",
+            "EVIDENCE-JAC-PLANE-RECIPROCAL-LIFT",
+            "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlanePencilTwoDisks.",
+              "nodes": [
+                "JAC-PLANE-PENCIL-TWO-DISKS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneRationalPencilGenerator.",
+              "nodes": [
+                "JAC-PLANE-RATIONAL-PENCIL-GENERATOR"
+              ]
+            },
+            {
+              "locator": "Theorem PlanePolarPencilDescent.",
+              "nodes": [
+                "JAC-PLANE-POLAR-PENCIL-DESCENT"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneSymmetricChartReduction.",
+              "nodes": [
+                "JAC-PLANE-SYMMETRIC-CHART-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneMinimalImmersedLoss.",
+              "nodes": [
+                "JAC-PLANE-MINIMAL-IMMERSED-LOSS"
+              ]
+            },
+            {
+              "locator": "Corollary PlanePolarRamificationPersistence.",
+              "nodes": [
+                "JAC-PLANE-POLAR-RAMIFICATION-PERSISTENCE"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneReciprocalLift.",
+              "nodes": [
+                "JAC-PLANE-RECIPROCAL-LIFT"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Polynomial generators from two separated disks, descent at a polar valuation, consequences for minimal degree and the converse lift from unramified primes."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_MIXED_CYCLIC_PERIODS.md",
+          "sha256": "3beada953d3ced5648321b6c36fccfa02b626d8171333cb9b5e49ee6f7642983",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+            "JAC-PLANE-MIXED-FOLD-PERIOD",
+            "JAC-PLANE-SHIFTED-POWER-PERIOD"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-MIXED-CYCLIC-PERIOD",
+            "EVIDENCE-JAC-PLANE-MIXED-FOLD-PERIOD",
+            "JAC-PLANE-MIXED-CYCLIC-PERIOD",
+            "JAC-PLANE-LOCAL-RATIONAL-DESCENT",
+            "JAC-PLANE-SEPARATED-PERIOD",
+            "EVIDENCE-JAC-PLANE-SHIFTED-POWER-PERIOD",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "JAC-PLANE-QUADRATIC-CHART-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneMixedCyclicPeriod.",
+              "nodes": [
+                "JAC-PLANE-MIXED-CYCLIC-PERIOD"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneMixedFoldPeriod.",
+              "nodes": [
+                "JAC-PLANE-MIXED-FOLD-PERIOD"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneShiftedPowerPeriod.",
+              "nodes": [
+                "JAC-PLANE-SHIFTED-POWER-PERIOD"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Exactness of mixed cyclic differentials, cancellation at quadratic degenerations and a plane submersion application in every exponent."
         }
       ]
     },
