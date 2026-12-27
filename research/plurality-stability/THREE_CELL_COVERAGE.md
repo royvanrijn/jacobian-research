@@ -11,13 +11,13 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le1867/2000=.9335\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) · [Reciprocal widths RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) · [Local rounding LR1–LR3](THREE_CELL_LOCAL_ROUNDING.md) · [Adaptive rounding AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) · [Refined widths RF1–RF4](THREE_CELL_REFINED_WIDTHS.md) |
-| \(1-2.42\cdot10^{-16}\le r<1\) | Same unrestricted scope and equality statement. | [Forward width FWI1–FWI4](THREE_CELL_FORWARD_WIDTH.md) · [Repeated circle selection RCS1–RCS4](THREE_CELL_REPEATED_CIRCLE_SEARCH.md) · [Two projections DPC1–DPC4](THREE_CELL_DOUBLE_PROJECTION.md) · [Angular cancellation ACA1–ACA4](THREE_CELL_ANGULAR_CANCELLATION.md) · [Two-sided increments TSA1–TSA4](THREE_CELL_TWO_SIDED_ANCHORS.md) · [Paired sector changes PSC1–PSC4](THREE_CELL_PAIRED_SECTOR_CHANGES.md) · [Sector anchors SAH1–SAH4](THREE_CELL_SECTOR_ANCHORS.md) · [Signed transfers STX1–STX4](THREE_CELL_SIGNED_TRANSFERS.md) · [Shared radial budget SRB1–SRB5](THREE_CELL_SHARED_RADIAL_BUDGET.md) · [Crossing strips CSX1–CSX4](THREE_CELL_CROSSING_STRIPS.md) · [Moment orientation MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) · [Radial sorting RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) · [Winner traces WT1–WT3](THREE_CELL_WINNER_TRACE.md) · [Radial traces RTR1–RTR4](THREE_CELL_RADIAL_TRACE.md) · [Strip transport STR1–STR4](THREE_CELL_STRIP_TRANSPORT.md) · [Integrated slice bounds IL1–IL3](THREE_CELL_INTEGRATED_LAGS.md) · [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
+| \(1-3.645\cdot10^{-16}\le r<1\) | Same unrestricted scope and equality statement. | [Paired orientation POI1–POI4](THREE_CELL_PAIRED_ORIENTATION.md) · [Forward width FWI1–FWI4](THREE_CELL_FORWARD_WIDTH.md) · [Repeated circle selection RCS1–RCS4](THREE_CELL_REPEATED_CIRCLE_SEARCH.md) · [Two projections DPC1–DPC4](THREE_CELL_DOUBLE_PROJECTION.md) · [Angular cancellation ACA1–ACA4](THREE_CELL_ANGULAR_CANCELLATION.md) · [Two-sided increments TSA1–TSA4](THREE_CELL_TWO_SIDED_ANCHORS.md) · [Paired sector changes PSC1–PSC4](THREE_CELL_PAIRED_SECTOR_CHANGES.md) · [Sector anchors SAH1–SAH4](THREE_CELL_SECTOR_ANCHORS.md) · [Signed transfers STX1–STX4](THREE_CELL_SIGNED_TRANSFERS.md) · [Shared radial budget SRB1–SRB5](THREE_CELL_SHARED_RADIAL_BUDGET.md) · [Crossing strips CSX1–CSX4](THREE_CELL_CROSSING_STRIPS.md) · [Moment orientation MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) · [Radial sorting RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) · [Winner traces WT1–WT3](THREE_CELL_WINNER_TRACE.md) · [Radial traces RTR1–RTR4](THREE_CELL_RADIAL_TRACE.md) · [Strip transport STR1–STR4](THREE_CELL_STRIP_TRANSPORT.md) · [Integrated slice bounds IL1–IL3](THREE_CELL_INTEGRATED_LAGS.md) · [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.9335,1-2.42\cdot10^{-16})\).
-[FWI1–FWI4](THREE_CELL_FORWARD_WIDTH.md) separate adjusted triple
+\((.9335,1-3.645\cdot10^{-16})\).
+[POI1–POI4](THREE_CELL_PAIRED_ORIENTATION.md) separate adjusted triple
 ties by more than \(17300e\) in \(B_{6.3}\) for
-\(0<e=\sqrt{2(1-r)}\le2.2\cdot10^{-8}\), without a junction or
+\(0<e=\sqrt{2(1-r)}\le2.7\cdot10^{-8}\), without a junction or
 network hypothesis. [Repeated circle selection](THREE_CELL_REPEATED_CIRCLE_SEARCH.md), the
 [signed comparison](THREE_CELL_SIGNED_SPLICE.md) and
 [binary windows](THREE_CELL_BINARY_WINDOWS.md) give the local fit.
@@ -970,6 +970,11 @@ partition. The integrated correction remains open.
    with one cut budget. The signed comparison works for
    changes of every size and gives \(e\le2.2\cdot10^{-8}\)
    with the revised search and contact tests.
+   [POI1–POI4](THREE_CELL_PAIRED_ORIENTATION.md) combine the
+   inversion costs for both labels on each normal. A relative
+   cut at most .026 suffices for orientation at probabilities
+   above .33. Charging the cost of a failed inner search and
+   weighting both projected lengths gives \(e\le2.7\cdot10^{-8}\).
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops
