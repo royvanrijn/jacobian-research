@@ -409678,7 +409678,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "88cb51501578051c609556a4967b40aabcd3ac0139095bc72ebf4b67a792b659",
+            "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -410910,11 +410910,16 @@
             "path": "plurality-stability/THREE_CELL_UNIFORM_QUADRATIC_STABILITY.md",
             "sha256": "6cbb49a05b5e7078ef870154d6b213104930c0205915aa3acf8d937f6c4200e7",
             "locator": "UQ1–UQ7 give quadratic stability in a fixed Gaussian distance neighborhood throughout the upper interval and globally for planar triples sufficiently near one. The constants are existential and distant middle competitors remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -416363,7 +416368,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "88cb51501578051c609556a4967b40aabcd3ac0139095bc72ebf4b67a792b659",
+            "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -417595,9 +417600,14 @@
             "path": "plurality-stability/THREE_CELL_UNIFORM_QUADRATIC_STABILITY.md",
             "sha256": "6cbb49a05b5e7078ef870154d6b213104930c0205915aa3acf8d937f6c4200e7",
             "locator": "UQ1–UQ7 give quadratic stability in a fixed Gaussian distance neighborhood throughout the upper interval and globally for planar triples sufficiently near one. The constants are existential and distant middle competitors remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
           }
         ],
-        "next_action": "Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -456480,7 +456490,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "88cb51501578051c609556a4967b40aabcd3ac0139095bc72ebf4b67a792b659",
+            "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -456762,10 +456772,15 @@
             "path": "plurality-stability/THREE_CELL_UNIFORM_QUADRATIC_STABILITY.md",
             "sha256": "6cbb49a05b5e7078ef870154d6b213104930c0205915aa3acf8d937f6c4200e7",
             "locator": "UQ1–UQ7 give quadratic stability in a fixed Gaussian distance neighborhood throughout the upper interval and globally for planar triples sufficiently near one. The constants are existential and distant middle competitors remain open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -505196,6 +505211,153 @@
             "path": "factorial/image-rigidity/SFC_TRANSLATION_GRID_WINDOWS.md",
             "sha256": "991ae2d9d94e3c660ded7be3ed528db241028de76bc8d86cc99a77aa9e9cbed4",
             "locator": "Section 1, direct factorial expansion (1)."
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+        "title": "Sharp agreement for a three-label angular box",
+        "kind": "claim",
+        "scope": "For arbitrary measurable three-colorings with all fractions at least twice the box radius and Euclidean width increment at most .45 times that radius, the minimum disagreement is three times the squared radius plus one third the squared increment.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB1–EAB2 (1)–(4) and opening rearrangement"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS",
+        "title": "A cyclic level-set inequality for three-label angular boxes",
+        "kind": "claim",
+        "scope": "For zero-sum prices of oscillation at most one with the stated width floors, (5) controls arbitrary increments. The positive correction (6) reaches 1.55 times the box radius for widths at least five radii.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB3 (5)–(6) and (2)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-FINITE-NOISE-ANGULAR-BALANCE",
+        "title": "A finite-noise balance inequality with sharp small-step limit",
+        "kind": "claim",
+        "scope": "For every balanced planar triple the angular price bound (8) yields (9) without an increment hypothesis. At large concentration the normalized quadratic coefficient tends to one third under the specified conditions.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB4 (7)–(9)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_UNIFORM_QUADRATIC_STABILITY.md",
+            "sha256": "6cbb49a05b5e7078ef870154d6b213104930c0205915aa3acf8d937f6c4200e7",
+            "locator": "UQ1 (2) polarization notation"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-BOX-WITNESSES",
+        "title": "Directed three-label angular box penalties on three fixed profiles",
+        "kind": "claim",
+        "scope": "Independent alignment losses exceed 8.575e-6, 5.347e-6 and 3.564e-5 on the stated 54, 140 and 158 annuli. This comparison alone excludes the first two and falls short on the third.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB5 directed comparisons"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
+            "sha256": "7f0a8da1c5062f6026b78980554510159090813531a96d545dd70bf99604401d",
+            "locator": "Directed aligned gains"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+            "sha256": "6ca9952fff01ceffda3fb1b2193a07f08f659b5899138d3a792c63d94fc138ed",
+            "locator": "ST15 aligned upper and separate exclusion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md",
+            "sha256": "347e4a0c2b6beca68eaae102b231bdc098b4c468818722bb990c77624f794e0a",
+            "locator": "OH5 aligned lower"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_exact_angular_box.py",
+            "sha256": "207136670c764195a32ec91e23d217f21ef370efb0f1df006ec20aa979d4e7ab",
+            "locator": "bands, panels and compare"
+          },
+          {
+            "path": "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
+            "sha256": "c039690d3e1268f79dfdf6ade6b3a0806c175bcd1cb512b89b618acaeaa3d9b3",
+            "locator": "rate, survival and single_label_mass"
+          },
+          {
+            "path": "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json",
+            "sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
+            "locator": "rate, survival and single_label_mass"
+          },
+          {
+            "path": "plurality-stability/three_cell_signed_two_mode_no_go_995.json",
+            "sha256": "5ebc0799cae804069afd35ef905181089c0d8234f241b4fd3acba62cd3480823",
+            "locator": "rate, survival and single_label_mass"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
+        "title": "Divergence matching and an exact common optimizer for angular graphs",
+        "kind": "claim",
+        "scope": "The graph inequality under (10)–(12) uses the same measurable coloring on every edge at a vertex. For equal-pair widths satisfying the stated flow and scale tests (13) is exact. The finite uniform triangle separates shared from independent optimization.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB6–EAB7 (10)–(13) and finite triangle"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES",
+        "title": "A strict shared-radius debit against the full independent angular envelope",
+        "kind": "claim",
+        "scope": "For a fixed profile with a positive interior smooth equal-pair interval and nonvanishing leading derivative, every planar realization loses at least a profile-dependent positive constant times sqrt(1-r^2) against the exact separate-pair envelope sufficiently near one. No comparison of this constant with the total excess over the tripod.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+            "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+            "locator": "EAB7–EAB8 (14)–(15)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FULL_ANGULAR_PAIR_LIMIT.md",
+            "sha256": "17ab933b27c93fca68204c21c2f617c60c4d3cef68782c8952702c485e229acd",
+            "locator": "AK1 rescaling and AK2–AK3 translated-core obstruction"
           }
         ]
       }
@@ -746784,7 +746946,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "88cb51501578051c609556a4967b40aabcd3ac0139095bc72ebf4b67a792b659",
+          "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -746799,7 +746961,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "88cb51501578051c609556a4967b40aabcd3ac0139095bc72ebf4b67a792b659",
+          "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -786617,6 +786779,96 @@
           "path": "factorial/image-rigidity/SFC_TRANSLATION_GRID_WINDOWS.md",
           "sha256": "991ae2d9d94e3c660ded7be3ed528db241028de76bc8d86cc99a77aa9e9cbed4",
           "locator": "Theorem 2 and Section 2, assigning orders and specializing distinct rows."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+        "premises": [
+          "EXT-PIS-CIRCULAR-REARRANGEMENT"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "locator": "EAB1–EAB2 (1)–(4) and opening rearrangement"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS",
+        "premises": [
+          "EXT-PIS-CIRCULAR-REARRANGEMENT"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "locator": "EAB3 (5)–(6) and (2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-FINITE-NOISE-ANGULAR-BALANCE",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+          "PIS-THREE-CELL-QUADRATIC-ANGULAR-COST"
+        ],
+        "conclusion": "PIS-THREE-CELL-FINITE-NOISE-ANGULAR-BALANCE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "locator": "EAB4 (7)–(9)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-BOX-WITNESSES",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS",
+          "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995",
+          "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+          "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+          "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-BOX-WITNESSES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "locator": "EAB5 directed comparisons"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-ANGULAR-BOX"
+        ],
+        "conclusion": "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "locator": "EAB6–EAB7 (10)–(13) and finite triangle"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT",
+          "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS"
+        ],
+        "conclusion": "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "locator": "EAB7–EAB8 (14)–(15)"
         },
         "dependency_coverage": "partial"
       }
@@ -1203337,7 +1203589,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "88cb51501578051c609556a4967b40aabcd3ac0139095bc72ebf4b67a792b659",
+          "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1203892,7 +1204144,13 @@
             "PIS-THREE-CELL-QUADRATIC-ANGULAR-COST",
             "PIS-THREE-CELL-QUADRATIC-EXTERIOR-FLUX",
             "PIS-THREE-CELL-UNIFORM-QUADRATIC-STABILITY",
-            "PIS-THREE-CELL-GLOBAL-QUADRATIC-STABILITY-NEAR-ONE"
+            "PIS-THREE-CELL-GLOBAL-QUADRATIC-STABILITY-NEAR-ONE",
+            "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+            "PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS",
+            "PIS-THREE-CELL-FINITE-NOISE-ANGULAR-BALANCE",
+            "PIS-THREE-CELL-ANGULAR-BOX-WITNESSES",
+            "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
+            "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1263101,6 +1263359,49 @@
           "statements": [],
           "gaps": [],
           "explanation": "Exact reduction, bounds and augmented ranks for two weights and a coordinate control under rational specialization."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
+          "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+            "PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS",
+            "PIS-THREE-CELL-FINITE-NOISE-ANGULAR-BALANCE",
+            "PIS-THREE-CELL-ANGULAR-BOX-WITNESSES",
+            "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
+            "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES"
+          ],
+          "dependencies": [
+            "EXT-PIS-CIRCULAR-REARRANGEMENT",
+            "PIS-THREE-CELL-QUADRATIC-ANGULAR-COST",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995",
+            "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995",
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_exact_angular_box.py",
+          "sha256": "207136670c764195a32ec91e23d217f21ef370efb0f1df006ec20aa979d4e7ab",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-BOX-WITNESSES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-ANGULAR-BOX",
+            "PIS-THREE-CELL-ANGULAR-BOX-LEVEL-SETS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Check the EAB3 price rows and integrate disjoint angular box bands on the three fixed EAB5 profiles with directed rounding."
         }
       ]
     },

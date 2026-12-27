@@ -746,6 +746,18 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## A conditional comparison across the upper gap
 
+[Sharp angular boxes and shared prices EAB1–EAB8](THREE_CELL_EXACT_ANGULAR_BOX.md)
+give the exact three-label box disagreement \(3\ell^2+v^2/3\)
+at the optimum for arbitrary slices with minimum width at least
+\(2\ell\) and Euclidean width increment \(v\le .45\ell\).
+A second estimate uses the cyclic order of low-cost points.
+The integrated balance inequality (9) holds at finite noise without
+any increment hypothesis. Sharing prices across three
+circles recovers a positive multiple of \(\sqrt{1-r^2}\) against
+the separate pair envelope on smooth varying equal-pair intervals
+near one, including the translated core of AK3. Paying the full
+excess over the tripod remains open.
+
 [Uniform quadratic stability UQ1–UQ7](THREE_CELL_UNIFORM_QUADRATIC_STABILITY.md)
 give absolute \(c,\delta>0\) such that at \(.9335\le r<1\)
 a balanced planar partition at Gaussian disagreement distance
