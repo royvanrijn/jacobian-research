@@ -39790,6 +39790,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS
+
+[Two scalar edges for planar partial degrees (18,27)](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** For a hypothetical noninvertible characteristic-zero planar Keller pair of partial degrees (18,27), the common leading factor has either one root of multiplicity 36 with primitive direction (9,-2) and a single quartic root in x^2 y^9, or roots of multiplicities 3, 6, 24 with at least one 24. Every root of multiplicity 24 gives the primitive base x(xy^3-c)^8 after translation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE
+
+[The trace forces just two roots with multiplicities 24 and 3](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** In the multiplicity-24 branch of the hypothetical noninvertible characteristic-zero (18,27) profile, low roots give no Q-poles. Each high root gives a double pole of the trace of Q squared on the generic P-level. The resulting degree inequality forces exactly the two multiplicities 24 and 3 and normalized total degrees 72,108.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION
+
+[The two-root equality case in (18,27) enters the degree-108 polynomial system](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** The multiplicities 24 and 3 in the normalized characteristic-zero (18,27) profile are impossible. The local bounds give the needed polynomial system directly. A centered Laurent expansion gives the contradiction in the case of GGHV Theorem 5.1 used here. No assumption on global degree coverage is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION
+
+[The single-root case in (18,27) enters the degree-135 finite system](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** The single leading root of multiplicity 36 in the normalized characteristic-zero (18,27) profile is impossible. The opposite chart and the scalar edge give Niedbala Giraudin's degree-135 system (S1) and (S2) without a minimality or successor hypothesis. Exact rational ideals check the leading orbit and all extensions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2.
+
+### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN
+
+[Planar inversion through common partial degree twenty-seven](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** Over any characteristic-zero field, a polynomial pair with nonzero constant Jacobian and degrees at most 27 in one common source variable generates the plane polynomial ring. There is no bound on the degrees in the other variable.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TWO-DEGREE-135-SHAPES
+
+[Two degree-135 exclusions follow from actual common partial degrees](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** Both degree-135 exclusions of Hexagon 2611.00733v2 and 2611.00944v1 follow under their respective Standing Data 1.1. In the complete-chain case Theorem 2.20(6) identifies the first point with the normalized endpoint of the original pair. This avoids reliance on enumerating possible subsequent chains. Numerical total degrees alone are insufficient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -39827,9 +39911,7 @@ Tracked obligations from the catalogue:
 | EXT-JC2-GIRAUDIN-2611-00714V1 | claim | open / partial | No (2,3) pair in L(7) has regular corner (18/7,4); with 00710 this excludes the remaining 4+1 root pattern under its other starting data. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00714v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00714v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00714v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00714v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | EXT-JC2-GIRAUDIN-2611-00717V1 | claim | open / partial | Standard (2,5), starting triple ((7,21),(1,0),(7,-2)), prescribed successor and cubic h; the single-root pattern is derived. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00717v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00717v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00717v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00717v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | EXT-JC2-GIRAUDIN-2611-00724V2 | claim | open / partial | Standard (2,3), starting triple ((11,33),(3,1),(4,-1)), prescribed successor and degree-eight edge polynomial; its root multiplicity eight is derived. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00724v2.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00724v2.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00724v2.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00724v2.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
-| EXT-JC2-GIRAUDIN-2611-00733V2 | claim | open / partial | Standard (3,2) or (2,3), starting triple ((9,36),(1,0),(9,-2)), prescribed successor and h=(t-c)^4; no such pair. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | EXT-JC2-GIRAUDIN-2611-00896V1 | claim | open / partial | Standard (2,7),(7,2),(3,7),(7,3), starting triple ((6,15),(1,0),(3,-1)); F7 has root partition 4+1 and F8 a root of multiplicity five. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00896v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
-| EXT-JC2-GIRAUDIN-2611-00944V1 | claim | open / partial | Minimal standard (2,3) complete chain (9,36),(9,24),(11/3,8); the k=4 branch relies on GGHV census completeness. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | EXT-JC2-GIRAUDIN-DZ147-EXCLUSION | claim | open / partial | The preprint excludes the normalized (147,98) and (98,147) shapes with starting triple ((7,42),(1,0),(7,−1)) and final corner (13/7,6). Its leading Davenport–Zannier polynomials have degrees 18 and 12 with degree-seven difference u_3^2−w_2^3. The remaining compatibility equations are treated by an exact unit-ideal calculation. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-dz147-2611.00897v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-dz147-2611.00897v1.pdf): Standing Data 1.1, Theorem 1.2, Lemmas 1.3 and 5.1, Proposition 5.2 and Section 6; [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Theorem 1.2 of the degree-147 preprint |
 | EXT-JC2-SANTIBANEZ-72-108-CERTIFICATES | claim | open / partial | The preprint reports separate emptiness certificates for the two Laurent bracket x^2 coefficient systems. Excluding (72,108)/(108,72) and concluding maximal degree >=125 additionally requires the exhaustive GGHV Proposition 4.3 list, correctness of its band encoding, and the scope of GGHV Theorem 2.1. | [jacobian/planar-degree-frontier/sources/santibanez-leal-planar-keller-v0.38.pdf](jacobian/planar-degree-frontier/sources/santibanez-leal-planar-keller-v0.38.pdf): Sections 4.4, 6.1–6.2, 6.6, 9; Theorems 6.2–6.3; EXP-137, EXP-146 and EXP-147; [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Santibáñez-Leal's coefficient-system exclusions |
 | EXT-KISTNER-SHASKA-ALTERNATING-SHEAR | claim | proved / partial | The same primary Section5.1, equations21-24 and Propositions5.2-5.3/Theorems5.4-5.5 supply the literal A12 member. All twelve coefficients, polynomial lift, master and actual expanded Jacobian are verified here; no Q-coefficient polynomial lift is inferred from its unpointed quotient arithmetic discussion. | [jacobian/monodromy-theory/sources/kistner-shaska-graded-keller-2608.02863v1.pdf](jacobian/monodromy-theory/sources/kistner-shaska-graded-keller-2608.02863v1.pdf): Section5.1 PDFpp15-17; [jacobian/monodromy-theory/uniform_alternating_shear_keller_source_ledger.json](jacobian/monodromy-theory/uniform_alternating_shear_keller_source_ledger.json): Primary model and exact coefficient field boundary |
@@ -40312,6 +40394,8 @@ Tracked obligations from the catalogue:
 | JAC-OREVKOV-FOURTEEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 14. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): Implications for maps |
 | JAC-OREVKOV-FIFTEEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 15. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): Implications for maps |
 | JAC-OREVKOV-EIGHTEEN-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 18. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The next two profiles |
+| EXT-JC2-GIRAUDIN-2611-00733V2 | claim | proved / partial | Standard (3,2) or (2,3), starting triple ((9,36),(1,0),(9,-2)), prescribed successor and h=(t-c)^4; no such pair. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00733v2.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
+| EXT-JC2-GIRAUDIN-2611-00944V1 | claim | proved / partial | Minimal standard (2,3) complete chain (9,36),(9,24),(11/3,8); the k=4 branch relies on GGHV census completeness. | [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.pdf): Standing Data 1.1 or Theorem 1.1, stated corollary and scope section; [jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip](jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00944v1.zip): Exact deposited source, ancillary checker and expected output; [jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md](jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md): Matching row in normalized shape table |
 | JAC-OREVKOV-TWENTY-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least twenty. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The eighteen-sheet question |
 | JAC-OREVKOV-TWENTY-ONE-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 21. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The partial-degree filter |
 | JAC-OREVKOV-TWENTY-TWO-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 22. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): At twenty-one sheets |
@@ -41518,6 +41602,20 @@ Tracked obligations from the catalogue:
 [Three directional derivative bounds through twenty-six give four-variable Hessian inversion](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
 
 **Exact scope:** Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^27 H is constant in three independent constant directions w.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN
+
+[Three directional derivative bounds through twenty-seven give four-variable Hessian inversion](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^28 H is constant in three independent constant directions w.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -61887,6 +61985,20 @@ Tracked obligations from the catalogue:
 [Common differential orders through twenty-six force first Weyl generation](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md)
 
 **Exact scope:** Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 26. The degrees of their polynomial coefficients are unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN
+
+[Common differential orders through twenty-seven force first Weyl generation](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md)
+
+**Exact scope:** Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 27, with unrestricted polynomial coefficient degrees.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

@@ -214,6 +214,7 @@ Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstru
 | Rational positions and finite orders in a bounded Long division image | Internal result | proved | [Source](dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) |
 | A localized involution fixing a Long lift would force index at least six | Internal result | proved | [Source](dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) |
 | Common differential orders through twenty-six force first Weyl generation | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| Common differential orders through twenty-seven force first Weyl generation | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
 
 **Computed obligations:** 22 unresolved; 10 resolved within their exact scope.
 

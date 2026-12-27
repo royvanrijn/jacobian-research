@@ -413,6 +413,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | A double root excludes the (5,20) edge for every coprime pair of powers | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
 | Planar inversion through common partial degree twenty-six | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
 | A quartic generic-fibre chart suffices for sextic inversion with unrestricted coefficients | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md) |
+| Two scalar edges for planar partial degrees (18,27) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| The trace forces just two roots with multiplicities 24 and 3 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| The two-root equality case in (18,27) enters the degree-108 polynomial system | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| The single-root case in (18,27) enters the degree-135 finite system | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| Planar inversion through common partial degree twenty-seven | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
+| Two degree-135 exclusions follow from actual common partial degrees | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

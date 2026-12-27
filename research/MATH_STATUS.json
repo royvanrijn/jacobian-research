@@ -59537,6 +59537,116 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+          "title": "Two scalar edges for planar partial degrees (18,27)",
+          "scope": "For a hypothetical noninvertible characteristic-zero planar Keller pair of partial degrees (18,27), the common leading factor has either one root of multiplicity 36 with primitive direction (9,-2) and a single quartic root in x^2 y^9, or roots of multiplicities 3, 6, 24 with at least one 24. Every root of multiplicity 24 gives the primitive base x(xy^3-c)^8 after translation.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+          "artifact_hash": "sha256:4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+          "title": "The trace forces just two roots with multiplicities 24 and 3",
+          "scope": "In the multiplicity-24 branch of the hypothetical noninvertible characteristic-zero (18,27) profile, low roots give no Q-poles. Each high root gives a double pole of the trace of Q squared on the generic P-level. The resulting degree inequality forces exactly the two multiplicities 24 and 3 and normalized total degrees 72,108.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+          "artifact_hash": "sha256:4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+          "title": "The two-root equality case in (18,27) enters the degree-108 polynomial system",
+          "scope": "The multiplicities 24 and 3 in the normalized characteristic-zero (18,27) profile are impossible. The local bounds give the needed polynomial system directly. A centered Laurent expansion gives the contradiction in the case of GGHV Theorem 5.1 used here. No assumption on global degree coverage is needed.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+          "artifact_hash": "sha256:4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+          "title": "The single-root case in (18,27) enters the degree-135 finite system",
+          "scope": "The single leading root of multiplicity 36 in the normalized characteristic-zero (18,27) profile is impossible. The opposite chart and the scalar edge give Niedbala Giraudin's degree-135 system (S1) and (S2) without a minimality or successor hypothesis. Exact rational ideals check the leading orbit and all extensions.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+          "artifact_hash": "sha256:4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic using Python 3.12.3 with SymPy 1.14.0 and Singular 4.3.2."
+        },
+        {
+          "id": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+          "title": "Planar inversion through common partial degree twenty-seven",
+          "scope": "Over any characteristic-zero field, a polynomial pair with nonzero constant Jacobian and degrees at most 27 in one common source variable generates the plane polynomial ring. There is no bound on the degrees in the other variable.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+          "title": "Two degree-135 exclusions follow from actual common partial degrees",
+          "scope": "Both degree-135 exclusions of Hexagon 2611.00733v2 and 2611.00944v1 follow under their respective Standing Data 1.1. In the complete-chain case Theorem 2.20(6) identifies the first point with the normalized endpoint of the original pair. This avoids reliance on enumerating possible subsequent chains. Numerical total degrees alone are insufficient.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -61356,6 +61466,23 @@
           "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^27 H is constant in three independent constant directions w.",
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+          "title": "Three directional derivative bounds through twenty-seven give four-variable Hessian inversion",
+          "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^28 H is constant in three independent constant directions w.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
           "checker": null,
           "artifact_hash": null,
           "evidence": [],
@@ -87290,6 +87417,23 @@
           "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 26. The degrees of their polynomial coefficients are unrestricted.",
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+          "title": "Common differential orders through twenty-seven force first Weyl generation",
+          "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 27, with unrestricted polynomial coefficient degrees.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
           "checker": null,
           "artifact_hash": null,
           "evidence": [],
@@ -368070,7 +368214,7 @@
         "origin": "external",
         "citation": "David Niedbala Giraudin, Two shapes of maximal degree 135 in the plane Jacobian problem: exclusion of the degree pairs (135,90) and (90,135) with corners (9,36) and (17/9,4), Hexagon 2611.00733v2.",
         "evidence_type": "external_theorem",
-        "audit_boundary": "Exact ancillary script internally replayed; normalization, proof dependencies and exhaustive census application not independently audited."
+        "audit_boundary": "The external theorem is not assumed as a leaf. There is an internal proof under its standing data via the partial-degree bound. Completeness of the census is a separate question."
       },
       {
         "id": "EXT-JC2-GIRAUDIN-2611-00944V1",
@@ -368100,7 +368244,7 @@
         "origin": "external",
         "citation": "David Niedbala Giraudin, A shape of maximal degree 135 in the plane Jacobian problem: exclusion of the complete chain (9,36), (9,24), (11/3,8), Hexagon 2611.00944v1.",
         "evidence_type": "external_theorem",
-        "audit_boundary": "Exact ancillary script internally replayed; normalization, proof dependencies and exhaustive census application not independently audited."
+        "audit_boundary": "The external theorem is not assumed as a leaf. There is an internal proof under its standing data via the partial-degree bound. Completeness of the census is a separate question."
       },
       {
         "id": "EXT-JC2-GIRAUDIN-2611-00717V1",
@@ -489444,6 +489588,181 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+        "title": "Evidence for two scalar edges for planar partial degrees (18,27)",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a hypothetical noninvertible characteristic-zero planar Keller pair of partial degrees (18,27), the common leading factor has either one root of multiplicity 36 with primitive direction (9,-2) and a single quartic root in x^2 y^9, or roots of multiplicities 3, 6, 24 with at least one 24. Every root of multiplicity 24 gives the primitive base x(xy^3-c)^8 after translation.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Proposition PlanarEighteenTwentySevenCorners."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+            "sha256": "4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+            "locator": "corners"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+        "title": "Evidence for the trace forces just two roots with multiplicities 24 and 3",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the multiplicity-24 branch of the hypothetical noninvertible characteristic-zero (18,27) profile, low roots give no Q-poles. Each high root gives a double pole of the trace of Q squared on the generic P-level. The resulting degree inequality forces exactly the two multiplicities 24 and 3 and normalized total degrees 72,108.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Proposition PlanarEighteenTwentySevenTrace."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+            "sha256": "4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+            "locator": "scalar_trace"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+        "title": "Evidence for the two-root equality case in (18,27) enters the degree-108 polynomial system",
+        "kind": "source",
+        "status": "proved",
+        "scope": "The multiplicities 24 and 3 in the normalized characteristic-zero (18,27) profile are impossible. The local bounds give the needed polynomial system directly. A centered Laurent expansion gives the contradiction in the case of GGHV Theorem 5.1 used here. No assumption on global degree coverage is needed.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Proposition PlanarEighteenTwentySevenEqualityExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+            "sha256": "4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+            "locator": "short_series"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+        "title": "Evidence for the single-root case in (18,27) enters the degree-135 finite system",
+        "kind": "source",
+        "status": "proved",
+        "scope": "The single leading root of multiplicity 36 in the normalized characteristic-zero (18,27) profile is impossible. The opposite chart and the scalar edge give Niedbala Giraudin's degree-135 system (S1) and (S2) without a minimality or successor hypothesis. Exact rational ideals check the leading orbit and all extensions.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Proposition PlanarEighteenTwentySevenSingleExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+            "sha256": "4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+            "locator": "system_135"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+        "title": "Evidence for planar inversion through common partial degree twenty-seven",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over any characteristic-zero field, a polynomial pair with nonzero constant Jacobian and degrees at most 27 in one common source variable generates the plane polynomial ring. There is no bound on the degrees in the other variable.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Theorem PlanarCommonPartialDegreeTwentySeven."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TWO-DEGREE-135-SHAPES",
+        "title": "Evidence for two degree-135 exclusions follow from actual common partial degrees",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Both degree-135 exclusions of Hexagon 2611.00733v2 and 2611.00944v1 follow under their respective Standing Data 1.1. In the complete-chain case Theorem 2.20(6) identifies the first point with the normalized endpoint of the original pair. This avoids reliance on enumerating possible subsequent chains. Numerical total degrees alone are insufficient.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Corollary PlanarTwoDegree135Shapes."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+        "title": "Evidence for common differential orders through twenty-seven force first weyl generation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a characteristic-zero field, two elements of the first Weyl algebra with nonzero scalar commutator generate if their differential orders are both at most 27, with unrestricted polynomial coefficient degrees.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Corollary WeylCommonDifferentialOrderTwentySeven."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "dixmier",
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+        "title": "Evidence for three directional derivative bounds through twenty-seven give four-variable hessian inversion",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Assume Tang's retained complex structural alternative. For a four-variable complex polynomial H with nonzero constant Hessian determinant, its gradient is invertible if D_w^28 H is constant in three independent constant directions w.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+            "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+            "locator": "Corollary HessianDirectionalDegreeTwentySeven."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "hessian",
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -762165,6 +762484,174 @@
           "sha256": "550777b251482621e49a1a7ed6afe3ab7b69c0717af427d9a14f869e4dc095ad",
           "locator": "Proposition (Large intermediate overlap with the prefix fixed)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+          "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+          "DIX-JAC-AXIS-LEADING-FACTOR-ROOT-TRANSLATION",
+          "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+          "EXT-JC2-DEGREE-100",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST"
+        ],
+        "conclusion": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Proposition PlanarEighteenTwentySevenCorners."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+          "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+        ],
+        "conclusion": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Proposition PlanarEighteenTwentySevenTrace."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE"
+        ],
+        "conclusion": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Proposition PlanarEighteenTwentySevenEqualityExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION"
+        ],
+        "conclusion": "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Proposition PlanarEighteenTwentySevenSingleExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+          "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Theorem PlanarCommonPartialDegreeTwentySeven."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TWO-DEGREE-135-SHAPES",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TWO-DEGREE-135-SHAPES",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+          "EXT-CHAU-JUNG-PLANE-COMPONENT-DEGREE-DIVISION"
+        ],
+        "conclusion": "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Corollary PlanarTwoDegree135Shapes."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+        "premises": [
+          "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+          "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX"
+        ],
+        "conclusion": "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Corollary WeylCommonDifferentialOrderTwentySeven."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+        "premises": [
+          "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+          "OWN-TANG-STRUCTURAL-AUDIT",
+          "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX"
+        ],
+        "conclusion": "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Corollary HessianDirectionalDegreeTwentySeven."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "VIA-PARTIAL-DEGREE-27-EXT-JC2-GIRAUDIN-2611-00733V2",
+        "premises": [
+          "JAC-PLANE-TWO-DEGREE-135-SHAPES"
+        ],
+        "conclusion": "EXT-JC2-GIRAUDIN-2611-00733V2",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Corollary PlanarTwoDegree135Shapes."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "VIA-PARTIAL-DEGREE-27-EXT-JC2-GIRAUDIN-2611-00944V1",
+        "premises": [
+          "JAC-PLANE-TWO-DEGREE-135-SHAPES"
+        ],
+        "conclusion": "EXT-JC2-GIRAUDIN-2611-00944V1",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "locator": "Corollary PlanarTwoDegree135Shapes."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -799673,12 +800160,20 @@
               "nodes": [
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+              "locator": "The equality case of the trace bound, Section 5 with corrected cubic centering",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "citation_aliases": [],
-          "verification_basis": "Statement and remaining degree pair read in the preprint. Its use remains an explicit assumption."
+          "verification_basis": "The total-degree reduction remains an explicit assumption. Section 5 inspected and the case of Theorem 5.1 needed at (18,27) proved with the corrected centering. Proposition 4.3 also compared with direct admission at (16,24)."
         },
         {
           "id": "EXT-PAPER-GIRAUDIN-TERNARY-TOP",
@@ -842159,11 +842654,21 @@
               "nodes": [
                 "EXT-JC2-GIRAUDIN-2611-00733V2"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+              "locator": "The single-root degree-135 system, Section 5 and Standing Data 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+                "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+                "EXT-JC2-GIRAUDIN-2611-00733V2"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Primary theorem and standing data inspected; exact ancillary script internally replayed, without independent proof audit."
+          "verification_basis": "Standing Data 1.1 and Section 5 inspected. The normalized ideal computation and leading dimension were reproduced from the coefficient equations. Admission and the standing-data consequence are proved in the partial-degree-27 argument."
         },
         {
           "id": "EXT-PAPER-JC2-GIRAUDIN-2611-00944V1",
@@ -842195,11 +842700,20 @@
               "nodes": [
                 "EXT-JC2-GIRAUDIN-2611-00944V1"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+              "locator": "Corollary PlanarTwoDegree135Shapes, Standing Data 1.1",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+                "EXT-JC2-GIRAUDIN-2611-00944V1"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Primary theorem and standing data inspected; exact ancillary script internally replayed, without independent proof audit."
+          "verification_basis": "Standing Data 1.1, the identification of the first endpoint and the enumeration dependency inspected. The partial-degree-27 proof supplies another route which does not use this enumeration."
         },
         {
           "id": "EXT-PAPER-JC2-GIRAUDIN-2611-00717V1",
@@ -843241,6 +843755,17 @@
                 "JAC-PLANE-FIVE-TWENTY-DOUBLE-ROOT-EXCLUSION",
                 "EXT-JC2-GIRAUDIN-F2-EXCLUSION",
                 "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+              "locator": "Standard corner table and both opposite charts, Definition 4.3, Proposition 6.4 and Section 7",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+                "JAC-PLANE-TWO-DEGREE-135-SHAPES"
               ]
             }
           ],
@@ -846950,6 +847475,14 @@
               "nodes": [
                 "EXT-CHAU-JUNG-PLANE-COMPONENT-DEGREE-DIVISION",
                 "JAC-QUINTIC-RANK-TWO-TANGENT-PURE-FIFTH-EXCEPTIONAL-PLANE"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+              "locator": "Corollary PlanarTwoDegree135Shapes, Division Lemma",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-TWO-DEGREE-135-SHAPES"
               ]
             }
           ],
@@ -886472,6 +887005,32 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the title page and Theorem 2.7(9) for independent discrete variables on an abelian group with a fractional covering. The collision version for identical increment laws follows independently from Parseval and Jensen."
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1708-07936",
+          "title": "Some algorithms related to the Jacobian Conjecture",
+          "citation": "J. A. Guccione, J. J. Guccione, R. Horruitiner and C. Valqui, arXiv:1708.07936v1 (2017).",
+          "identifiers": {
+            "arxiv": "1708.07936v1"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1708.07936v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+              "locator": "Corollary PlanarTwoDegree135Shapes, Theorem 2.20(6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+                "EXT-JC2-GIRAUDIN-2611-00944V1"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 2.20(6) and the start of the proof on page 13 identify the initial point of an actual chain. No completeness result for enumerated chains is used."
         }
       ],
       "internal_citations": [
@@ -1228363,6 +1228922,127 @@
             }
           ],
           "explanation": "Two-sided matched moment estimates and a lower bound on intermediate overlap for two short intervals, with the packet bound retained for a randomized earlier prefix."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_SEVEN.md",
+          "sha256": "52a6c5b926c0a00ec45cf9a3210a4d1eab7159a18d72061ff706feab4dc9f08f",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+            "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+            "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+            "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+            "EXT-JC2-GIRAUDIN-2611-00733V2",
+            "EXT-JC2-GIRAUDIN-2611-00944V1"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+            "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+            "DIX-JAC-AXIS-LEADING-FACTOR-ROOT-TRANSLATION",
+            "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+            "EXT-JC2-DEGREE-100",
+            "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-FIVE-TWENTY-SCALAR-TEST",
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+            "JAC-PLANE-GENERIC-FIBRE-TRACE-BOUND",
+            "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SIX",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-TWO-DEGREE-135-SHAPES",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
+            "EXT-CHAU-JUNG-PLANE-COMPONENT-DEGREE-DIVISION",
+            "EVIDENCE-DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+            "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SIX",
+            "EVIDENCE-HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN",
+            "OWN-TANG-STRUCTURAL-AUDIT",
+            "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SIX"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition PlanarEighteenTwentySevenCorners.",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarEighteenTwentySevenTrace.",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarEighteenTwentySevenEqualityExclusion.",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarEighteenTwentySevenSingleExclusion.",
+              "nodes": [
+                "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarCommonPartialDegreeTwentySeven.",
+              "nodes": [
+                "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarTwoDegree135Shapes.",
+              "nodes": [
+                "JAC-PLANE-TWO-DEGREE-135-SHAPES",
+                "EXT-JC2-GIRAUDIN-2611-00733V2",
+                "EXT-JC2-GIRAUDIN-2611-00944V1"
+              ]
+            },
+            {
+              "locator": "Corollary WeylCommonDifferentialOrderTwentySeven.",
+              "nodes": [
+                "DIX-WEYL-COMMON-DIFFERENTIAL-ORDER-TWENTY-SEVEN"
+              ]
+            },
+            {
+              "locator": "Corollary HessianDirectionalDegreeTwentySeven.",
+              "nodes": [
+                "HESS-HC4-DIRECTIONAL-DEGREE-TWENTY-SEVEN"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "The (18,27) corner test, fibre trace, two polynomial systems, full partial-degree theorem, two degree-135 consequences and transfers."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_partial_twenty_seven.py",
+          "sha256": "4bb23d39d4b6f7a4a5f426357960cbbdff0c43053c9a365b6f80ae489346330c",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+            "JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-CORNERS",
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-TRACE",
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-EQUALITY-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-EIGHTEEN-TWENTY-SEVEN-SINGLE-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Twelve primitive corner rows, scalar trace unit ideal, negative Laurent coefficients, squarefree quartic and two exact degree-135 ideals."
         }
       ]
     },
