@@ -58367,6 +58367,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. No numerical experiment or executed quantifier elimination is assumed.
 
+### FACTORIAL-SFC-EXCEPTIONAL-PAIR-DIRECTIONS
+
+[Exceptional correlations for arbitrary numbers of paired degrees](factorial/image-rigidity/SFC_DEGREE_GAPS_AND_PAIR_DIRECTIONS.md)
+
+**Exact scope:** Fix a start n and an ordered list of single and doubled total degrees. A compact countable union of proper algebraic zero sets in correlation space gives the exact failed Gaussian sublist tests over all gaps. On compact sets off it all sufficiently nearby ordinary columns have a nonzero factorial moment in the support-size window. For maximum pair distance at most r, possible failures have covering volume O(r^(1/(MD)) (1+log(1/r))^(b-1)) in the off-diagonal entries as in (1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No numerical experiment is assumed.
+
+### FACTORIAL-SFC-PAIR-TRANSLATION-DENSITY
+
+[Sharp factorial windows for a density-one set of independent translations](factorial/image-rigidity/SFC_DEGREE_GAPS_AND_PAIR_DIRECTIONS.md)
+
+**Exact scope:** For fixed dimension, start, ordered multiplicities one and two, and pair directions sharing a nonzero coordinate, outside the fraction (2) of integer minima in [A,2A]^q all supports in those directions of row spans at most A^(1/2-kappa) have a good window. Here 0<kappa<=1/2. For two degree pairs alone arbitrary fixed integral pair directions suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No numerical experiment is assumed.
+
+### FACTORIAL-SFC-TWO-PAIR-RATIONAL-ANGLES
+
+[Sharp factorial windows at rational squared angles for two degree pairs](factorial/image-rigidity/SFC_TWO_PAIR_RATIONAL_ANGLES.md)
+
+**Exact scope:** For two distinct total degrees each occurring twice, at each fixed positive start n the exceptional Gaussian squared cosines over all gaps form a computable finite set of irrational algebraic numbers. Sufficiently small maximum distance works off this set on compact subsets, with the explicit denominator exponent (1) for rational squared cosine. This gives the sharp four-term window eventually along every fixed positive integral common translation ray, including nonparallel and nonorthogonal differences. The threshold may depend on the start.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay with Python 3.12.3 standard library. The seven field tests and bracket bounds passed. All 2145 small-start gap and zero-pattern cases were excluded by the stated projective determinant tests. Other ranges use written arguments.
+
+### FACTORIAL-SFC-TWO-PAIR-GAUSSIAN-OBSTRUCTION
+
+[A realizable irrational Gaussian obstruction at four terms and start two](factorial/image-rigidity/SFC_TWO_PAIR_RATIONAL_ANGLES.md)
+
+**Exact scope:** The two-pair Gaussian system at orders 2 through 5 has a common projective zero for gap one and the irrational squared cosine in Section 5. This angle is approached by integer supports in three dimensions with distances tending to zero. No exact factorial failure is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal mathematical argument. No numerical experiment is assumed.
+
 ### FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND
 
 [Uniform high-order support-sized nonvanishing for powered factorial triangles](factorial/image-rigidity/SFC_POWERED_TRIANGLE_EVENTUAL_WINDOWS.md)
