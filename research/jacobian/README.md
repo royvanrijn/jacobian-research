@@ -573,6 +573,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Nonzero time periods for two negative powers in a plane chart | Internal result | proved | [Source](monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md) |
 | Fixed points can force a nonzero second kind class | Internal result | proved | [Source](monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md) |
 | Independent second kind time classes with one pole on every completed level | Internal result | proved | [Source](monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md) |
+| A rational twist witnesses every failure of generic time exactness | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
+| Two successive rank increases detect holomorphic and second kind classes on Briançon’s levels | Internal result | proved | [Source](monodromy-theory/PLANE_TWISTED_VOLUME.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

@@ -62478,6 +62478,42 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-RATIONAL-TWIST",
+          "title": "A rational twist witnesses every failure of generic time exactness",
+          "scope": "For a complex polynomial submersion with every fibre irreducible, monic of positive y-degree equal to the total degree, generic nonexactness of Gω is equivalent to failure of the polynomial time matrix at some nonzero rational parameter. In that case each open real interval contains a subinterval of failures. A single positive test does not imply exactness.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TWIST-RANK-CONTROL",
+          "title": "Two successive rank increases detect holomorphic and second kind classes on Briançon’s levels",
+          "scope": "For the stated Briançon polynomial in X,Y on general completed levels, ω is holomorphic and Xω has two double poles with zero residues. The classes are independent by direct calculation. At twist one, after X=x+y, Y=y, adjoining 1 and X gives ranks 24,25,26. The coordinate control has ranks 3,3.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "checker": "jacobian/monodromy-theory/verify_plane_twisted_volume.py",
+          "artifact_hash": "sha256:c5e22230342aae2ebb91ee3d708d82df1429dbe30c354888c602f7e822c554c2",
+          "evidence": [
+            "jacobian/monodromy-theory/verify_plane_twisted_volume.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification."
         }
       ],
       "open_questions": [
@@ -504779,7 +504815,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
             "locator": "Theorem PlaneTwistedVolume."
           }
         ],
@@ -504798,7 +504834,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
             "locator": "Theorem PlaneTimeMatrix."
           }
         ],
@@ -504817,7 +504853,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
             "locator": "Corollary PlaneTwistedReduction."
           }
         ],
@@ -504839,7 +504875,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-            "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+            "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
             "locator": "Corollary PlaneTwistedReduction and its open assertion"
           }
         ]
@@ -504950,6 +504986,49 @@
             "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
             "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
             "locator": "Theorem PlaneSecondKindFamily."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-RATIONAL-TWIST",
+        "title": "Evidence for a rational twist witnesses every failure of generic time exactness",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex polynomial submersion with every fibre irreducible, monic of positive y-degree equal to the total degree, generic nonexactness of Gω is equivalent to failure of the polynomial time matrix at some nonzero rational parameter. In that case each open real interval contains a subinterval of failures. A single positive test does not imply exactness.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+            "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
+            "locator": "Corollary PlaneRationalTwist."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TWIST-RANK-CONTROL",
+        "title": "Evidence for two successive rank increases detect holomorphic and second kind classes on briançon’s levels",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the stated Briançon polynomial in X,Y on general completed levels, ω is holomorphic and Xω has two double poles with zero residues. The classes are independent by direct calculation. At twist one, after X=x+y, Y=y, adjoining 1 and X gives ranks 24,25,26. The coordinate control has ranks 3,3.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+            "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
+            "locator": "Proposition PlaneTwistRankControl."
+          },
+          {
+            "path": "jacobian/monodromy-theory/verify_plane_twisted_volume.py",
+            "sha256": "c5e22230342aae2ebb91ee3d708d82df1429dbe30c354888c602f7e822c554c2",
+            "locator": "time_system, relation, degree_bound, certificate and verify"
           }
         ],
         "dependency_coverage": "complete",
@@ -786104,7 +786183,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
           "locator": "Theorem PlaneTwistedVolume."
         },
         "dependency_coverage": "complete"
@@ -786119,7 +786198,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
           "locator": "Theorem PlaneTimeMatrix."
         },
         "dependency_coverage": "complete"
@@ -786136,7 +786215,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
           "locator": "Corollary PlaneTwistedReduction."
         },
         "dependency_coverage": "complete"
@@ -786230,6 +786309,39 @@
           "path": "jacobian/monodromy-theory/PLANE_SECOND_KIND_FIXED_POINTS.md",
           "sha256": "a49fd42e18e46627ee3b75e07778feefa7ade8996eb86e84142bffcf647f5f43",
           "locator": "Theorem PlaneSecondKindFamily."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-RATIONAL-TWIST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-RATIONAL-TWIST",
+          "JAC-PLANE-TIME-MATRIX",
+          "JAC-PLANE-TWISTED-VOLUME"
+        ],
+        "conclusion": "JAC-PLANE-RATIONAL-TWIST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
+          "locator": "Corollary PlaneRationalTwist."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TWIST-RANK-CONTROL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TWIST-RANK-CONTROL",
+          "JAC-PLANE-RATIONAL-TWIST",
+          "JAC-PLANE-TIME-MATRIX",
+          "JAC-PLANE-QUADRATIC-CHART-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-TWIST-RANK-CONTROL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
+          "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
+          "locator": "Proposition PlaneTwistRankControl."
         },
         "dependency_coverage": "complete"
       }
@@ -786734,7 +786846,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-              "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+              "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
               "locator": "Corollary PlaneTwistedReduction."
             },
             "dependency_coverage": "complete"
@@ -786749,7 +786861,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-              "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+              "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
               "locator": "Corollary PlaneTwistedReduction."
             },
             "dependency_coverage": "complete"
@@ -1262462,12 +1262574,14 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md",
-          "sha256": "1b97f57772f4368e9e7311af198ac37405db4f790d1a33d84163e52607cebb76",
+          "sha256": "565dd8c3f8ce9b6ddccd13b6512c7cd14bd3ad30cc454b75d0b5716e89bfe33d",
           "role": "proof",
           "claims": [
             "JAC-PLANE-TWISTED-VOLUME",
             "JAC-PLANE-TIME-MATRIX",
-            "JAC-PLANE-TWISTED-REDUCTION"
+            "JAC-PLANE-TWISTED-REDUCTION",
+            "JAC-PLANE-RATIONAL-TWIST",
+            "JAC-PLANE-TWIST-RANK-CONTROL"
           ],
           "dependencies": [
             "EVIDENCE-JAC-PLANE-TWISTED-VOLUME",
@@ -1262480,7 +1262594,11 @@
             "JAC-PLANE-TWISTED-VOLUME",
             "EVIDENCE-JAC-PLANE-TWISTED-REDUCTION",
             "JAC-PLANE-TIME-MATRIX",
-            "JAC-PLANE-PERIOD-REDUCTION"
+            "JAC-PLANE-PERIOD-REDUCTION",
+            "EVIDENCE-JAC-PLANE-RATIONAL-TWIST",
+            "EVIDENCE-JAC-PLANE-TWIST-RANK-CONTROL",
+            "JAC-PLANE-RATIONAL-TWIST",
+            "JAC-PLANE-QUADRATIC-CHART-PERIOD"
           ],
           "statements": [
             {
@@ -1262500,12 +1262618,24 @@
               "nodes": [
                 "JAC-PLANE-TWISTED-REDUCTION"
               ]
+            },
+            {
+              "locator": "Corollary PlaneRationalTwist.",
+              "nodes": [
+                "JAC-PLANE-RATIONAL-TWIST"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneTwistRankControl.",
+              "nodes": [
+                "JAC-PLANE-TWIST-RANK-CONTROL"
+              ]
             }
           ],
           "gaps": [
             "JAC-PLANE-TWISTED-VOLUME-NONVANISHING"
           ],
-          "explanation": "A faithful twisted volume test for polynomial Jacobian equations, finite matrix reduction and the remaining uniform question."
+          "explanation": "Faithful twisted volume test for polynomial Jacobian equations, finite matrix reduction, rational specializations, a double-pole example and the open uniform question."
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_SEPARATED_TENSOR_PERIODS.md",
@@ -1262585,6 +1262715,20 @@
           ],
           "gaps": [],
           "explanation": "Eigenform obstruction and uniform independence on all completed fibres for a family with one pole of unbounded order."
+        },
+        {
+          "path": "jacobian/monodromy-theory/verify_plane_twisted_volume.py",
+          "sha256": "c5e22230342aae2ebb91ee3d708d82df1429dbe30c354888c602f7e822c554c2",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-TWIST-RANK-CONTROL"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-TWIST-RANK-CONTROL"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Exact reduction, bounds and augmented ranks for two weights and a coordinate control under rational specialization."
         }
       ]
     },

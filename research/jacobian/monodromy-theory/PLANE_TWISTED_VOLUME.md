@@ -162,6 +162,96 @@ existence without truncating the recurrence on faith.
 For example \(P=x+y^n\) gives \(B=-s\,\mathrm{Id}\) and
 \(h=-e_0/s\). Thus the volume vanishes for this coordinate as required.
 
+## Rational specializations suffice to witness nonvanishing
+
+**Corollary PlaneRationalTwist.**
+Use the hypotheses and coordinates of PlaneTimeMatrix.
+Generic nonexactness of \(G\omega\) is equivalent to failure of (1)
+for **some** nonzero rational value of \(s\), using the specialized
+reduction throughout. In the nonexact case, every nonempty real open
+interval contains a smaller open interval of such failures.
+Solvability at a single value is inconclusive.
+
+A polynomial companion gives
+\[
+             G=T_x(-Q P_y)+T_y(Q P_x)
+\]
+for every \(s\), so any one failure suffices. For the other direction
+suppose the system is insoluble over \(\mathbb C(s)\). Choose the
+scalar row relations in the degree bound and clear denominators.
+Avoid the finitely many parameter values at which entries have poles,
+a nonzero \(p_j\) drops degree, or the degree in the argument of a
+nonzero indicial polynomial drops. On a closed real subinterval of
+positive length avoiding these values and zero, all the indicial roots
+are uniformly bounded. Indeed the ratios to the leading coefficients
+are bounded, so the leading terms dominate outside a fixed disk.
+The degrees of the scalar right sides are bounded too. Thus there
+is a single finite degree bound on that subinterval. With this bound
+the coefficient matrix over \(\mathbb C(s)\) has rank strictly less
+than its augmentation. Both ranks persist outside a further finite
+set, by minors. This proves the assertion. For rational input one
+can therefore search simultaneously for an ordinary polynomial
+companion and for a failed rational specialization, using exact
+arithmetic in both searches.
+
+### A meromorphic control with double poles
+
+**Proposition PlaneTwistRankControl.**
+Take the [Briançon example](PLANE_PERIODS_AT_INFINITY.md#a-family-containing-the-briançon-polynomial)
+in original coordinates \(X,Y\). On a general completed level the
+classes of \(\omega,X\omega\) are independent. The former is
+holomorphic and the latter has two double poles with zero residues.
+At \(s=1\) the matrix test detects both classes with two successive
+rank increases.
+
+Indeed write \(S=XY+1,\ w=1+XS\) and
+\[
+ P=Yw^3+S(w^2-5w/3-1/3),\quad B=(-8w^2+4w+1)/3 .
+\]
+On \(P=t\) use the smooth quartic model from the linked calculation,
+with \(Z=2w^3 S+B\). Then
+\[
+ Z^2=\Delta=B^2+4t(w-1)w^3,\quad
+ X=(Z+B)/(2t),\quad
+ \omega=-dw/Z,\quad X\omega=-\frac{1+B/Z}{2t}\,dw .
+\]
+The two leading terms of \(\Delta\) are a common nonzero multiple
+of \(w^4-w^3\) for general \(t\). Hence \(Z\) and \(B\) both have
+relative correction \(-1/(2w)\) at each infinity. The ratio \(B/Z\)
+has no \(w^{-1}\) term, and its limit cannot be \(-1\) when
+\(t\ne0\). There are no finite poles. Modulo exact forms a combination
+is a multiple of \(dw/Z\) by a polynomial in the span of \(1,B\).
+If this form were exact, projecting a primitive to its odd part for
+\(Z\mapsto-Z\) gives \(a(w)Z\) with \(a\) polynomial by regularity
+on the smooth affine quartic. For \(a\ne0\) the numerator
+\(a'\Delta+a\Delta'/2\) has degree \(\deg a+3\), impossible.
+This proves independence directly on each such level.
+
+For the matrix calculation substitute \(X=x+y,\ Y=y\), so \(P\)
+is monic of degree ten in \(y\). With weights \(1,X\) the common
+bounds in (1) at \(s=1\) are
+\[
+                       (2,3,4,3,2,1,0,0,0).
+\]
+Here one row relation per component is used for both right sides,
+taking the larger bound. It therefore applies to every constant
+combination. The 24 unknown coefficients give rank 24, then 25
+and 26 on adjoining the two right sides in order. Thus neither
+weight nor any nonzero constant combination can give a polynomial
+companion. The direct proof also gives independence over the generic
+level field.
+
+The [exact checker](verify_plane_twisted_volume.py) constructs the
+reduction, checks each scalar row dependence, computes the bounds
+and ranks over the rationals, and checks the coordinate control
+\(P=y+(x+y^2)^2,\ Q=-(x+y^2)\), where the rank stays three.
+Run from the repository root with Python 3.12.3, SymPy 1.14.0
+and python-flint 0.9.0.
+
+~~~sh
+.venv/bin/python research/jacobian/monodromy-theory/verify_plane_twisted_volume.py
+~~~
+
 ## The universal question
 
 **Corollary PlaneTwistedReduction.**

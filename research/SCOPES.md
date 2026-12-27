@@ -42158,6 +42158,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-RATIONAL-TWIST
+
+[A rational twist witnesses every failure of generic time exactness](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md)
+
+**Exact scope:** For a complex polynomial submersion with every fibre irreducible, monic of positive y-degree equal to the total degree, generic nonexactness of Gω is equivalent to failure of the polynomial time matrix at some nonzero rational parameter. In that case each open real interval contains a subinterval of failures. A single positive test does not imply exactness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TWIST-RANK-CONTROL
+
+[Two successive rank increases detect holomorphic and second kind classes on Briançon’s levels](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md)
+
+**Exact scope:** For the stated Briançon polynomial in X,Y on general completed levels, ω is holomorphic and Xω has two double poles with zero residues. The classes are independent by direct calculation. At twist one, after X=x+y, Y=y, adjoining 1 and X gives ranks 24,25,26. The coordinate control has ranks 3,3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay using Python 3.12.3, SymPy 1.14.0 and python-flint 0.9.0. The direct class calculation is separate from the rank verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
