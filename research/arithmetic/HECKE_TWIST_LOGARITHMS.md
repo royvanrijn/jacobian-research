@@ -670,6 +670,69 @@ of the full product law over all the strata requires a failure of a
 single-form law. No separate mixed small-value estimate is necessary.
 
 
+## A single arithmetic test at 5603
+
+**Proposition (Product of the two BSD expressions).**
+Take the
+[abelian leading-term formula, Theorem 1.1](sources/openai-abelian-bsd-2026-12-25.pdf)
+as an external input. Use the actual twists \(A_i=A_{f_i}^{(d)}\)
+of dimensions \(g_0=108,g_1=87\). Put
+\[
+ B_i=\frac{\Omega_{\mathbf Q}(A_i)R_{\mathbf Q}(A_i)
+           \#\Sha(A_i)\prod_p c_p(A_i)}
+          {\#A_i(\mathbf Q)_{\rm tors}\#A_i^\vee(\mathbf Q)_{\rm tors}},
+ \quad
+ U=\frac{\log(B_0B_1)-\sum_i g_i(b_i-1/2)V}{\sqrt{195V}} .
+\]
+Use the entire real period with the local Néron differential factors
+and the absolute determinant of the pairing with the dual on full
+free lattices. In particular this expression uses the **whole** Sha
+of each twist. A single projected primary group does not suffice.
+
+For every fixed \(t\), \(\limsup\Pr(U>t)\le\bar\Phi(t)\).
+If the reverse lower bound holds for every rational \(t\) over all
+twists, the full marked Gaussian law follows for **all 195**
+embeddings simultaneously. Conversely the unconditioned joint
+product law for those embeddings implies that lower bound. This
+gives a sufficient test for the original two chosen coordinates.
+No converse from just two coordinates is asserted.
+
+**Proof.** The coefficient idempotents split the rational Tate
+module after scalar extension. Taking monodromy kernels and inertia
+invariants commutes with the direct sum, including at the bad primes,
+as in [the newform comparison, p. 50](sources/openai-equivariant-bsd-2026-12-25.pdf#page=50).
+Consequently the finite Euler product for each variety factors into
+the primitive conjugate functions. Their first nonzero Taylor
+coefficients multiply, even if orders differ. Taking absolute values
+and using positivity of the BSD expressions gives exactly
+\[
+ U=195^{-1/2}\sum_{i,\sigma}Z_{i,\sigma}.
+\]
+All embeddings use the same sign within an orbit by conjugacy of
+the Atkin–Lehner eigenvalues \(\pm1\) for the primitive twists.
+For the marked histories keep the original two dyadic places.
+The analytic coordinates range over the conjugates of these same
+forms. They are distinct since the Fourier coefficients generate
+the fields and the two orbits have different degrees.
+
+Put \(H=195^{-1/2}\sum G_{i,\sigma}\). By (1) it is asymptotically
+standard normal, also against the marked histories. By (4) every
+\((Z_{i,\sigma}-G_{i,\sigma})_+\) tends to zero in probability,
+hence so does \((U-H)_+\). This proves the upper bound. The lower
+bound on a dense set gives convergence of \(U\) to the same law.
+The diagonal argument above now gives \(U-H=o_{\Pr}(1)\).
+The sum of the negative parts of the coordinate differences equals
+the sum of their positive parts minus \(\sqrt{195}(U-H)\), so
+each difference tends to zero in probability. Restriction to any
+of the positive-mass marked events preserves this conclusion.
+Conversely summing independent standard normal limits gives the
+assertion about \(U\).
+
+This reduces a sufficient lower-tail estimate to one scalar
+arithmetic statistic without imposing a zero-spacing hypothesis.
+The lower bound itself remains open. In particular knowing the
+orders of all central zeros does not establish it.
+
 ## The remaining analytic question
 
 **Proposition (A necessary and sufficient spacing test under GRH).**

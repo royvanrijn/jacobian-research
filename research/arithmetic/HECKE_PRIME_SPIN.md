@@ -16,10 +16,11 @@ There are two ways to get rid of a field varying with \(r\).
   reverse edge. Under the short real character sum conjecture below,
   the bit is fair even after any fixed Frobenius test. This would
   rule out every finite governing field.
-* **Analytic.** A fixed ternary theta combination gives an exact
-  ratio of central values. Under the separately specified rank-zero
-  BSD input, its valuation reads every lifting stage. This does not
-  imply a prime distribution for the higher stages.
+* **Analytic.** A fixed ternary theta combination gives the exact
+  central value after division by the real period. With
+  the elliptic quotient theorem, the coefficient determines the entire
+  Sha order at rank zero via (12), and its valuation reads every
+  lifting stage. This leaves the distribution over primes open.
 
 The [fixed-divisor test](#a-fixed-divisor-test-for-prime-spins)
 isolates a weaker sufficient condition for the first of these laws.
@@ -1211,7 +1212,7 @@ one at 431. The shared-prime count is zero, the unit index is one
 and there is no ring conductor factor. Quadratic induction gives
 \(L(E,1)L(A_r,1)\), with the local factors included.
 
-For clarity, the class sum in that formula is \(C_r/2\).
+With the convention (9) the class sum in that formula is \(C_r\).
 The trace-zero vectors in (9) correspond to embeddings of the
 maximal quadratic order by sending \(\sqrt{D_r}\) to \(v\).
 Indeed \(v=2a-\operatorname{tr}(a)\) and its odd norm forces
@@ -1233,7 +1234,10 @@ therefore a copy of the quadratic class group, with local unit
 stabilisers. Precomposing by quadratic conjugation exchanges the
 two packets without changing the ideal class, since the nontrivial
 automorphism of the unramified quadratic extension is implemented
-by an odd-valuation element. The two class sums agree. Thus
+by an odd-valuation element. The two class sums agree. Hence
+\(\sum_i f_iR_i(n_r)/w_i\) counts the class sum twice. The factor
+\(1/2\) in (9) has already removed this duplication. This corrects
+the extra division by two in Volume IV §8 and leaves (10) unchanged. Thus
 \(\sqrt{n_r}L(E,1)L(A_r,1)\) is a fixed positive multiple of
 \(C_r^2\).
 
@@ -1309,6 +1313,116 @@ Thus the full twist discriminant class number does not even
 decide central vanishing on the first-zero set. Under the next
 hypothesis it too misses the second bit.
 
+## Absolute central values and full group orders
+
+**Theorem (Absolute calibration at 431).**
+Let \(D<0\) be any odd
+fundamental discriminant with \((D/431)=-1\). Put \(T=E^{(D)}\)
+and use the whole real Néron period. With exactly the function in (9),
+\[
+                 L(T,1)/\Omega_T=C(|D|)^2.                       \tag{11}
+\]
+The calibration uses only classical inputs and a small-conductor
+case of BSD. It is independent of the December preprints.
+
+**Proof.** In the packet calculation above write
+\(u=|\mathcal O_D^\times|/2\). The stabiliser now gives \(w_i/u\)
+vectors per orbit, so that \(C(|D|)=P^0_{\mathbf1}(f)/u\), where
+\(P^0_{\mathbf1}(f)\) is the class sum in Cai–Shu–Tian. This accounts
+for exactly the \(u^{-2}\) in their Theorem 1.2. The minimal twist
+argument above only uses \(D\equiv1\bmod4\) and \(431\nmid D\).
+Thus the same constant works even at \(D=-3\). Here the class
+number is one and \(u=3\). The two embeddings land in the order
+with \(w_i=3\) and \(f_i=3\), giving \(C(3)=1\). The direct norm
+count below also verifies this exceptional unit case.
+
+Write \(T_0=E^{(-3)}=[1,-1,0,-78,287]\). Its discriminant is
+\(-431\cdot3^6\). At 431 it has type \(I_1\). At 3 the ramified
+quadratic twist of a good curve has type \(I_0^*\) with conductor
+exponent two. The three nonidentity outer components are permuted
+as the roots of the reduced good cubic, by the cubic step of Tate's
+algorithm. Here \(a_3(E)=3\), hence \(\#E(\mathbf F_3)=1\) and
+the cubic has no rational root. Thus all Tamagawa numbers are one.
+In fact every \(T\) above has trivial rational torsion. Its two-torsion
+module is that of \(E\), with no fixed vector, and the odd torsion
+injects at 2 into a group of order 2 or 4 since \(a_2(E)=-1\).
+
+The nonzero packet implies \(L(T_0,1)\ne0\). Its conductor is
+\(3879<5000\), so [Creutz–Miller, Theorem 1.1, p. 2](sources/creutz-miller-second-descent-1105.4018v2.pdf#page=2)
+identifies \(L(T_0,1)/\Omega_{T_0}\) with the order of its finite
+Tate–Shafarevich group. This is a positive square by the perfect
+alternating Cassels–Tate pairing. To distinguish one from four,
+put \(g_0=x^3-3x^2/4-78x+287\). Completing the square and integrating
+both branches gives
+\[
+  \Omega_{T_0} \ge\int_4^\infty dx/\sqrt{g_0(x)}
+          >\int_4^\infty x^{-3/2}\,dx=1 .
+\]
+Indeed \(g_0\) has just one real root, negative, and \(g_0(x)<x^3\)
+for \(x\ge4\). The sign is positive by nonvanishing. Splitting
+the Mellin integral of the weight-two form at \(1/\sqrt{3879}\)
+and applying the Fricke involution to the lower half gives
+\(L(T_0,1)=2\sum_{n\ge1}a_n t^n/n\) with
+\(t=\exp(-2\pi/\sqrt{3879})\). The Euler recurrences and Hasse bound
+give \(|a_n|\le d(n)\sqrt n\le2n\), with \(d(n)\) the divisor count.
+For \(l=90/100<t<h=91/100\), exact point counts give
+\[
+  2\sum_{n=1}^{45}\frac{\max(a_n,0)h^n+\min(a_n,0)l^n}{n}
+       +\frac{4h^{46}}{1-h}<3.82 .
+\]
+Thus the square is one. This fixes the constant in (11).
+
+The [calibration checker](hecke-slice-profiles/replay/check_431_calibration.py)
+counts affine points directly, compares the coefficients with PARI
+and uses rational bounds for the exponential and tail. It reconstructs
+the Gram matrices from the minors and counts **both** signs by PARI,
+giving \(1,1,-1,-1,-2,0\) at \(3,15,23,55,119,17447\).
+It shares the Brandt line with the original replay. With Sage 10.9 run
+
+~~~sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_431_calibration.py
+~~~
+
+**Corollary (Full order from the elliptic quotient).**
+Use
+[OpenAI, Theorem 1.8, p. 7](sources/openai-strong-elliptic-bsd-2026-12-25.pdf#page=7)
+as an external input. If \(C(|D|)\ne0\), then
+\[
+   \#\Sha(T)=\frac{C(|D|)^2}{\prod_{p\mid D}(1+t_p)},\qquad
+   t_p=\#\{x\in\mathbf F_p:4x^3-3x^2-34x-31=0\}.               \tag{12}
+\]
+For \(D=-17447m\), with \(m\) any squarefree product of admissible
+primes, this is \(C(17447m)^2/4\). In particular the **whole** groups
+at 11497, 19417 and 60737 are respectively
+\((\mathbf Z/64)^2,(\mathbf Z/60)^2,(\mathbf Z/4)^2\).
+
+**Proof.** By (11) and Kato as above both \(T\) and \(T_0\) have
+rank zero and finite Sha. They are geometrically isomorphic. Apply
+the quotient theorem with exponents \(1,-1\). The ratio of their
+central values is the ratio of their BSD expressions. The reference
+has trivial Sha, both regulators are one and torsion is trivial.
+At each odd \(p\mid D\) the scaled completed cubic has distinct
+residual roots after undoing the uniformiser, since \(p\ne431\).
+The \(I_0^*\) component calculation above therefore gives \(1+t_p\),
+including at 3. This proves (12). The two transpositions at 73 and
+239 each contribute two, and every added three-cycle contributes
+one. The three sample coefficients are \(-128,120,-8\). The binary
+plane forces exactly two cyclic factors in the two-primary group,
+of equal order by alternation. At 19417 each of the odd parts at 3
+and 5 has order the square of its prime and is paired as well.
+There is no order formula from the central **value** when it is zero.
+
+In particular the quotient input suffices for the filtration below
+and for [the finite screen](HECKE_FIXED_MARKS.md#screening-the-first-ten-marks).
+On every indicated product with nonzero coefficient the first failure
+is at \(v_2(C(17447m))-1\) by the same plane and lifting radicals.
+For zero coefficient the argument below gives rank two on the same
+plane. This deduction uses neither the October exact-formula proof
+nor the short-sum hypothesis. The quotient input itself uses the
+harmonic comparison (1.2), Theorem 1.7 and the real sign argument
+on p. 7. Its upstream synthetic cohomology proof has not been
+independently verified here.
+
 ## Reading every stage under the rank-zero BSD input
 
 **Corollary (Vanishing and indefinite survival).**
@@ -1334,7 +1448,7 @@ the replay above. The previous
 [all-prime Selmer converse, Theorem 1.1](sources/openai-selmer-converse-every-prime-2026-10-07.pdf#page=3)
 also gives survival by contraposition, without deciding its source.
 
-Assume (BSD0) for these twists. When the full two-power Selmer
+An alternative proof uses (BSD0) for these twists. When the full two-power Selmer
 corank is zero, the central value is nonzero and the **two-part**
 of the rank-zero leading-term formula holds for the full real
 period and all finite Tamagawa factors. This is the specialisation

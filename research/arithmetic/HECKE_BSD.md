@@ -37,6 +37,19 @@ concern the exported formal statements. We have checked the statements
 and their application here, without independently replaying the proofs
 or formalising the deductions below.
 
+The [corrected finiteness text](sources/openai-sha-finiteness-2026-12-25.pdf#page=479)
+restricts the moderateness assertion in Proposition 18.3 to the
+station list. It bounds the logarithm of the generator count by
+a constant times the eighteenth power of the logarithm of the degree
+parameter and treats the operation arity at High. The statements of
+Theorem 1.1 and Corollary 1.10 used here are unchanged. The earlier
+PDF remains pinned for the original citations. The December 25
+papers and correction are taken from openai/math commit
+`0364b3e06d1c3b91010358658966a9ae79491f15`. The new
+comparisons below and in the linked applications are conditional on
+the specified December 25 statements. The external proof chains
+and the Lean developments have not been independently replayed.
+
 ## Passing from Selmer to rational and analytic ranks
 
 **Theorem (Ranks of individual twists).**
@@ -165,6 +178,43 @@ When the lines differ, the two rational generators give
 Their sixteenth multiples survive modulo the opposite rational line.
 The same argument gives order \(2^{D-1}\) at mutual depth \(D\).
 
+## Orders on every twist and every embedding
+
+**Theorem (All orders from the newform component).**
+Take the
+degree-one twist law above and the external component theorem in
+[OpenAI, Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture](sources/openai-equivariant-bsd-2026-12-25.pdf#page=32),
+Theorem 7.2 and Corollary 10.1 (pp. 32, 50). For every fundamental
+\(d\), including 1, every embedding \(\sigma\) has
+\[
+  \operatorname{ord}_{s=1}L(f^\sigma,\chi_d,s)
+   =\frac{\operatorname{rank} A_f^{(d)}(\mathbf Q)}{[L:\mathbf Q]}
+   =s_d .
+\]
+This covers the exceptional twists with corank at least two.
+
+**Proof.** For \(d\ne1\) use the quadratic extension and its sign
+character. Over that extension the twist isomorphism identifies the
+rational points of the twist with the anti-invariants of the original
+points, after tensoring with the rationals. The isomorphism respects
+the coefficient action because the twisting automorphism is central.
+Thus the Hom space in Corollary 10.1 is the scalar extension of this
+\(L\)-vector space at \(\sigma\). For \(d=1\) use the trivial extension.
+The Euler factors here are primitive, even when the twisting and
+level primes meet. The paper tensors before taking local invariants
+at ramified primes (p. 50). The second equality is the projected
+Kummer argument above. An order for the product of conjugates alone
+would give only the sum.
+
+Theorem 7.2 gives a zero-free global \(L\)-function in \(\Re s>1\). The functional equation for a primitive
+weight-two newform, with the dual also in the list of components,
+gives the critical line for the nontrivial zeros. Thus the GRH input
+in the [spacing test](HECKE_TWIST_LOGARITHMS.md#the-remaining-analytic-question)
+is available under this theorem. It gives no lower bound for
+noncentral ordinates. The proof on p. 46 uses the Euler logarithm
+and the central harmonic expansion (8.2). The application here
+does not independently verify those inputs.
+
 ## Controlling rare large orders
 
 **Theorem (A uniform analytic tail).**
@@ -287,8 +337,8 @@ uniform bound on the search.
   It removes the divisible ambiguity on the negative row of the
   [split raise](HECKE_PRIME_DEPTH.md) without computing any new depth.
 * The [Mordell leading term](MORDELL_RAY_CASSELS_TATE_PAIRING.md)
-  and the nonzero spin valuations still require the separate exact BSD
-  input. Neither rank equality nor finiteness alone gives the order of
+  and the [full spin orders](HECKE_PRIME_SPIN.md#absolute-central-values-and-full-group-orders)
+  admit an equal-rank quotient comparison with small-conductor curves. Neither rank equality nor finiteness alone gives the order of
   a finite group. No comparison of integral Hecke orders, Manin
   lattices or Jacquet–Langlands kernels follows from these imports.
 

@@ -65876,7 +65876,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 242 open; 89 proved / discharged.
+**Computed obligation progress:** 1 conditional; 1 falsified; 241 open; 89 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -66164,7 +66164,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Three complementary edge gcds force unit square congruences on actual continuation roots. This counts the singular T^2 sector at g_*>=B^(41/12), and at g_*>=B^(11/4+b/3) when the four-edge divisor product is at most B^b.
 
-**Authored scope assessment:** Mordell ray spaces have a complete tame-plus-wild basis, normalized pairwise variation and exact full local-symbol evaluation. MCT13 proves a terminating full-matrix algorithm for every admissible parameter, including the wild coordinate, without supplied norm witnesses. Practical quantitative bounds, a Frobenius-only rule with all reference constants evaluated and standard Weil-sign calibration remain open. MCT15-MCT16 independently realize every alternating block on 2r fixed tame coordinates by one moving inert prime; nonsingular targets give infinitely many curves with rank<=1 and dim Sha[3]>=2r. These are internal written proofs with finite exact arithmetic controls where specified, without independent replay, formal verification or external review. MCT18 gives a quadratic point sequence and four exact rank-one controls, all with Sha[3^infinity]=(Z/3)^2. At every nonsingular target MCT19 gives reduced three-primary Sha=(Z/3)^(2r), possible divisible Sha corank1-rank, full3-primary Selmer=Q3/Z3 plus (Z/3)^(2r), and Sel_(3^n)=Z/3^n plus (Z/3)^(2r) for all n>=1. MCT19 alone leaves one divisible Selmer direction unidentified; MCT20 now identifies it with rational rank one by the accepted converse. The OpenAI all-prime converse is accepted as an external theorem. MCT20 now gives analytic and rational rank1, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and full Selmer corank1 at every prime for every nonsingular target. The exact-rank-one existence gap is resolved. OA1--OA4 remain retrospective source-review tasks and do not block these consequences; Kriz repair is unnecessary. Quadratic prime values with the additional Frobenius condition are a separate sufficient alternative; finite controls do not establish that infinitude. MCT21 now sums all nonsingular fixed blocks to obtain delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational moving primes, tending to 5.3250381386... percent; r and R0 are fixed first. This is the exact density of the selected block subfamily, and a lower natural density for the established rank-one arithmetic outcome. MCT22 adds the full leading-term identity and normalized v3=2r only assuming the exact low-corank BSD theorem; its proof and companion inputs remain explicit source-audit obligations.
+**Authored scope assessment:** Mordell ray spaces have a complete tame-plus-wild basis, normalized pairwise variation and exact full local-symbol evaluation. MCT13 proves a terminating full-matrix algorithm for every admissible parameter, including the wild coordinate, without supplied norm witnesses. Practical quantitative bounds, a Frobenius-only rule with all reference constants evaluated and standard Weil-sign calibration remain open. MCT15-MCT16 independently realize every alternating block on 2r fixed tame coordinates by one moving inert prime; nonsingular targets give infinitely many curves with rank<=1 and dim Sha[3]>=2r. These are internal written proofs with finite exact arithmetic controls where specified, without independent replay, formal verification or external review. MCT18 gives a quadratic point sequence and four exact rank-one controls, all with Sha[3^infinity]=(Z/3)^2. At every nonsingular target MCT19 gives reduced three-primary Sha=(Z/3)^(2r), possible divisible Sha corank1-rank, full3-primary Selmer=Q3/Z3 plus (Z/3)^(2r), and Sel_(3^n)=Z/3^n plus (Z/3)^(2r) for all n>=1. MCT19 alone leaves one divisible Selmer direction unidentified; MCT20 now identifies it with rational rank one by the accepted converse. The OpenAI all-prime converse is accepted as an external theorem. MCT20 now gives analytic and rational rank1, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and full Selmer corank1 at every prime for every nonsingular target. The exact-rank-one existence gap is resolved. OA1--OA4 remain retrospective source-review tasks and do not block these consequences; Kriz repair is unnecessary. Quadratic prime values with the additional Frobenius condition are a separate sufficient alternative; finite controls do not establish that infinitude. MCT21 now sums all nonsingular fixed blocks to obtain delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational moving primes, tending to 5.3250381386... percent; r and R0 are fixed first. This is the exact density of the selected block subfamily, and a lower natural density for the established rank-one arithmetic outcome. MCT22–MCT23 give the exact derivative under the October input or the December comparisons. The normalized derivative after real scaling is a square with exact three-adic valuation 2r. The October proof audit remains separate.
 
 **Authored scope assessment:** Erdős #365: a coefficient-uniform cubic Thue application bounds the fixed (R_D,Q_D) fiber by O(d(R_D)d(Q_D)) without a unit or common-divisor height cap. It gives a summable critical logarithmic sector with a loglog saving and polynomial period counts on Q_D<=tau_D^B for each fixed B>0. The complementary weighted rate and unrestricted polynomial period count remain open.
 
@@ -66273,6 +66273,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.
 
 **Authored scope assessment:** For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses.
+
+**Authored scope assessment:** At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -95916,11 +95918,27 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** MCT21 combines its existing exact matrix-density calculation with MCT20, now established using the accepted external OpenAI converse. No new numerical computation is required. Existing finite matrix-count evidence retains its original limited scope; no independent replay, formal verification or external review is asserted.
 
+### ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE
+
+[A square with prescribed three-part in the rank-one Mordell family](arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md)
+
+**Exact scope:** On MCT21 with r and R0 fixed and R=R0 q, under either December comparison in MCT23, the real cube root of R times the derivative at one divided by the whole real period of E_1 and the full regulator of E_R equals (3^r b_R)^2 for a positive integer b_R prime to three.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open).
+
+**Conditional assumptions:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8.
+
+**Verification limits:** MS1 and MCT16 give the local and torsion simplifications. Internal replay of the finite MCT21 density controls only. Both December comparisons remain scoped inputs.
+
 ### ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD
 
 [Conditional positive-density rank-one Mordell families with elementary primary Sha and full BSD](arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md)
 
-**Exact scope:** Assuming HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD, for every fixed r>=1 and R0 as in MCT16, the selected nonsingular-block moving primes of MCT21 have exact natural density delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among all rational primes. Every E_(R0*q) has analytic and rational rank one, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and the full leading-term formula (54) with the imported minimal Neron period and full-lattice height conventions. The normalized rational leading term Q_E equals #Sha and has v3=2r. The full arithmetic outcome has lower natural density at least delta_r, without asserting its density exists. R0 is fixed before q varies and may depend on r. The external exact-formula and companion proof chains remain unaudited. The rank-one, entire-Sha finiteness and three-primary conclusions are already established separately by MCT20--MCT21 using the accepted converse; only the additional exact leading-term assertion retains this external hypothesis.
+**Exact scope:** Assuming either the October low-corank formula or the December elliptic formula or equal-rank quotient as detailed in MCT23, every selected MCT21 curve has rank one, finite Sha with three-primary part (Z/3)^(2r), and full leading-term identity (54) with normalized v3=2r. At fixed r and R0 the selected primes have density (1/12) product_(j=1)^r (1-3^(-(2j-1))). This gives only a lower density for the full outcome.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 
@@ -95930,7 +95948,7 @@ Tracked obligations from the catalogue:
 
 **Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
 
-**Verification limits:** MCT22 checks the exact interface of the 7 October 2026 Theorem 1.1 at hypothesis prime 3 against MCT19; it includes CM and additive reduction. Both rendered theorem pages, exact formula normalizations, companion inputs in Sections 2.1-2.2, and terminal CM assembly on pp.91-92 were inspected internally. PDFs were pinned to upstream commit and SHA-256. No complete source proof acceptance, external review, independent replay or formal verification is claimed. Acceptance of the converse is separate from acceptance of this stronger exact-formula theorem; the latter remains conditional.
+**Verification limits:** The October input remains unaudited. The December routes use the exact low-corank specialization or a quotient with E_1. Checked the normalizations and applications, without independent proof or Lean replay.
 
 ### ARITH-GENUS-THREE-PELL-NORM-EXACT-WILD-VIRTUALITY
 
@@ -106220,6 +106238,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Sage, PARI and C++ replay of the finite table and reduced forms. The analytic implication uses the written orientation and normalisation argument and Kato. No independent review.
 
+### ARITH-HECKE-431-ABSOLUTE-THETA
+
+[Absolute central values of odd negative twists at inert level 431](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** For every odd negative fundamental D with (D/431)=-1, L(E^D,1) divided by the full minimal real period equals C(|D|)^2. This includes D=-3, uses Creutz–Miller at conductor 3879, and needs no December input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sage 10.9 replay of six norm controls and the 45-term upper bound. Corrects the doubled packet explanation without changing any central ratio. Internal checks only.
+
 ### ARITH-HECKE-PRIME-ZERO-COEFFICIENT
 
 [Seven rank-two prime twists of the 431 curve](arithmetic/HECKE_PRIME_SPIN.md)
@@ -106234,11 +106266,27 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Replayed all 223 coefficient rows with check_prime_spin.py --jobs 4 --table. Rank uses the two December preprints and the residual plane. No independent replay.
 
+### ARITH-HECKE-431-FULL-SHA-ORDER
+
+[Full Sha orders for nonvanishing twists at 431](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** Under the December elliptic quotient theorem, for every D of the absolute formula with nonzero coefficient the full Sha order is C(|D|)^2 divided by the product of 1 plus the number of residual roots at p dividing D. At D=-17447m for products of distinct admissible primes this is C(17447m)^2/4. The full groups for 11497, 19417 and 60737 are pairs of orders 64, 60 and 4.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open).
+
+**Conditional assumptions:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8.
+
+**Verification limits:** The finite replay checks the coefficients. The full groups require the external quotient identity and the written pairing argument. No distribution or independent replay.
+
 ### ARITH-HECKE-PRIME-THETA-FILTRATION
 
 [Conditional higher filtration from one fixed theta coefficient](arithmetic/HECKE_PRIME_SPIN.md)
 
-**Exact scope:** Assuming only the rank-zero dyadic specialisation (BSD0) of the stated low-corank BSD formula, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.
+**Exact scope:** Assuming either (BSD0) or the December elliptic quotient theorem, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 
@@ -106248,7 +106296,7 @@ Tracked obligations from the catalogue:
 
 **Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
 
-**Verification limits:** The rank-zero specialisation at 2 uses the same universal input recorded in the Mordell application, with the two-primary leading-term comparison still an assumption. No higher limiting law. No independent review.
+**Verification limits:** Two alternative leading-term inputs. The December route uses the absolute calibration. Internal 223-row replay only, without any higher limiting law.
 
 ### ARITH-HECKE-SURVIVOR-SPIN
 
@@ -106369,6 +106417,22 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof using finiteness over Q and over the auxiliary quadratic field, positive-density companion selection and Sweeting at a split ordinary place. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-TWIST-ALL-ORDERS
+
+[Individual analytic orders at all coranks](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** Under the component theorem, every fundamental twist of each form of the degree-one law has central order at every embedding equal to coefficient rank and projected Selmer corank. Primitive twisted functions satisfy the critical-line hypothesis of the spacing test.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI equivariant BSD, 25 December 2026, Theorem 7.2 and Corollary 10.1 (open).
+
+**Conditional assumptions:** OpenAI equivariant BSD, 25 December 2026, Theorem 7.2 and Corollary 10.1.
+
+**Verification limits:** Application of Theorem 7.2 to the sign isotypic space, including ramified twists. No spacing conclusion or external proof replay.
 
 ### ARITH-HECKE-TWIST-TWO-PERIODS
 
@@ -107013,6 +107077,22 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The central conclusion is an implication only. Weak limits give no unnormalised covariance or moment convergence for logarithms. Written proof only. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-LOG-BSD-PRODUCT
+
+[One arithmetic lower bound for all 195 central logarithms](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+**Exact scope:** Under abelian BSD over Q the sign-centred log product of the full BSD expressions at 5603, scaled by sqrt(195 log log X), has a standard normal upper bound on increasing tails. Matching lower bounds at rational thresholds over all twists are equivalent to the full joint product law on all 195 coordinates, and suffice for the marked two-coordinate question.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI abelian BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI abelian BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** One-sided errors cannot cancel in a finite positive sum. The scalar lower bound and the central limit theorem remain open. No independent review.
 
 ### ARITH-HECKE-TWIST-LOG-SPACING
 
@@ -107806,7 +107886,7 @@ Tracked obligations from the catalogue:
 
 [Successive tests at the first ten fixed twisting primes](arithmetic/HECKE_FIXED_MARKS.md)
 
-**Exact scope:** Under the rank-zero BSD input only 6217 and 22993 retain their signed direction after both smallest-observation deletion and the next ten primes. Both reverse on the following ten. The unique perfect mixed pair 28537 and 51473 on the first ten has seven matches in the last ten. These are finite second-pairing tests at 431.
+**Exact scope:** Under the rank-zero BSD input or the December elliptic quotient, only 6217 and 22993 retain their signed direction after both smallest-observation deletion and the next ten primes. Both reverse on the following ten. The unique perfect mixed pair 28537 and 51473 on the first ten has seven matches in the last ten. These are finite second-pairing tests at 431.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 
@@ -112474,7 +112554,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT** (verification; open): Specialist proof review of MO1–MO2 and Corollary MO2a: three specialized virtual classes locally cubic at 3, unramified mirror descent, Stewart–Top fixed-congruence degree-eight squarefree-part count, and injective -3D discriminants. Compare the resulting imaginary-quadratic rank-three bound with Kulkarni–Levin Theorem 1.5 and later literature before any current-record or priority claim.
 - **VERIFY-ARITH-MORDELL-RAMIFIED-CM-CONVERSE-PROOF-CHAIN** (verification; open): Repair and validate the ramified-CM converse for MCT20 at 3. RC1–RC3 give action-preserving restriction and the base-character Kummer quotient. Under the literal v5 scalar map U=R^2 -> R/I, ker(delta_E) has rank two, contradicting the rank-one equalities (525)/(542); (545) cannot vanish if global units have rank one and are contained in that kernel. RC5 tracks the changed character and cyclotomic dual twist; RC6 retains the specialization Tor term. RC7–RC8 give an abstract exact module countermodel to the shifted-nonvanishing deduction, without an elliptic-curve realization. The requisite arithmetic interpolation and shifted control remain unproved, while the independent all-prime audit is recorded separately. This is no longer the selected route to MCT20; the printed scalar-kernel contradiction is not a refutation of the converse theorem.
 - **VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE** (verification; open): Specialist review of LY1–LY6: source transcription, bad-prime infinity inequalities, all good-prime valuations, four and five specialized character tests, leading cube normalization c=-2a, mirror Kummer descent, Stewart–Top in degrees10 and30, and abelianization-preserving tower cuts at the stated primes. Broader literature review is required before any priority or current-record claim.
-- **HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD** (mathematical; open): For a rational elliptic curve with full p-infinity-Selmer corank 0 or 1 at some prime, accept the ranks, finiteness of entire Sha and exact normalized leading-term formula stated in OpenAI, Exact Birch-Swinnerton-Dyer Formula from Low Selmer Corank, 7 October 2026, Theorem 1.1, p.3. The needed specialization is p=3 and corank one in MCT19, including CM and additive reduction. Exact theorem and normalization matching is inspected; the integral comparisons, two-primary and twist-density companion inputs have not been fully validated. This is an explicit mathematical hypothesis for MCT22, not a verified external theorem premise. The unrestricted converse is now an accepted input; the additional exact leading-term theorem has not been accepted by that decision.
+- **HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD** (mathematical; conditional): For every rational elliptic curve of full p-infinity-Selmer corank zero or one at any prime, the ranks equal that corank, the entire Sha is finite and the normalized leading-term formula holds, including CM and additive reduction. This is the mathematical statement of the October Theorem 1.1. MCT23 also deduces it conditionally from December strong BSD without validating the October proof.
 - **VERIFY-ARITH-MORDELL-LOW-CORANK-EXACT-BSD-PROOF-CHAIN** (verification; open): Audit the precise 7 October 2026 low-corank exact BSD Theorem 1.1 at additive CM prime 3, including Sections3-9 integral unit and specialization arguments, Proposition10.1, Corollary10.2, Lemma10.3 and Proposition10.4 and the final proof on pp91-92. Check the unrestricted converse, two-primary leading term and analytic twist-density companions imported in Theorems2.1,2.2,2.5. The theorem pages, definitions, companion statements and final assembly are inspected, not the complete proofs. Neither BSD title nor Selmer/Birch/Swinnerton/Goldfeld appears in formalization.yaml at inspected commit3344da59991ed94f9ba711217b29c1d760badfa6; this is a bounded catalogue observation, not a global nonexistence claim.
 - **GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR** (mathematical; proved / discharged): Infinitely many distinct LY2 fields have real class three-rank at least four with imaginary mirror rank at least four. LY9–LY10 give the stronger mirror rank five and ≫ X^(1/10)/log X distinct pairs. The full LY3 exponent and separation of the original unit line are separate.
 - **VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN** (verification; open): The OpenAI all-prime Theorem 1.1 is now accepted as an external theorem by explicit user direction. Its exact p=3 full-Selmer application is checked. The earlier targeted audit and primary-source checks do not constitute complete proof validation: OA1--OA4 remain open retrospective review tasks. This source-audit node is not an unresolved mathematical assumption or prerequisite of MCT20. No independent replay, formal verification or external review is asserted.

@@ -614,7 +614,7 @@ and on taking the next ten primes. **Neither** keeps that direction
 on the ten primes after those. In the reverse direction, among
 the 45 pairs from primes 11–20 there is exactly one perfect mixed
 score on primes 1–10. This statement about second pairings
-uses [the rank-zero input (BSD0)](HECKE_PRIME_SPIN.md#reading-every-stage-under-the-rank-zero-bsd-input).
+follows from [the elliptic quotient and full order formula](HECKE_PRIME_SPIN.md#absolute-central-values-and-full-group-orders) or from [the rank-zero input (BSD0)](HECKE_PRIME_SPIN.md#reading-every-stage-under-the-rank-zero-bsd-input).
 The coefficient computations below are independent of (BSD0) and
 of the short-sum assumption.
 

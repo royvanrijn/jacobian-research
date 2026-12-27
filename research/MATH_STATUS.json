@@ -134984,10 +134984,34 @@
           "graph_scope_note": "For each fixed r>=1 and admissible R0 of MCT16, the selected nonsingular-block moving primes q have exact natural density delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational primes and count delta_r*pi(X)+o_(r,R0)(pi(X)). Every E_(R0*q) has analytic and rational rank one, finite entire Sha and Sha[3^infinity]=(Z/3)^(2r), using the accepted external converse through MCT20. The set of all primes with this arithmetic outcome has lower natural density at least delta_r; its natural density need not be known to exist. This is a moving-prime density for fixed r,R0, not a density among all elliptic curves. The exact BSD leading-term formula is not included."
         },
         {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE",
+          "title": "A square with prescribed three-part in the rank-one Mordell family",
+          "scope": "On MCT21 with r and R0 fixed and R=R0 q, under either December comparison in MCT23, the real cube root of R times the derivative at one divided by the whole real period of E_1 and the full regulator of E_R equals (3^r b_R)^2 for a positive integer b_R prime to three.",
+          "proof_type": "written",
+          "verification_note": "MS1 and MCT16 give the local and torsion simplifications. Internal replay of the finite MCT21 density controls only. Both December comparisons remain scoped inputs.",
+          "sources": [
+            {
+              "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
+              "locator": "Corollary MCT23 (normalised derivative on the selected primes)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD",
           "title": "Conditional positive-density rank-one Mordell families with elementary primary Sha and full BSD",
           "state": "proved",
-          "scope": "Assuming HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD, for every fixed r>=1 and R0 as in MCT16, the selected nonsingular-block moving primes of MCT21 have exact natural density delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among all rational primes. Every E_(R0*q) has analytic and rational rank one, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and the full leading-term formula (54) with the imported minimal Neron period and full-lattice height conventions. The normalized rational leading term Q_E equals #Sha and has v3=2r. The full arithmetic outcome has lower natural density at least delta_r, without asserting its density exists. R0 is fixed before q varies and may depend on r. The external exact-formula and companion proof chains remain unaudited. The rank-one, entire-Sha finiteness and three-primary conclusions are already established separately by MCT20--MCT21 using the accepted converse; only the additional exact leading-term assertion retains this external hypothesis.",
+          "scope": "Assuming either the October low-corank formula or the December elliptic formula or equal-rank quotient as detailed in MCT23, every selected MCT21 curve has rank one, finite Sha with three-primary part (Z/3)^(2r), and full leading-term identity (54) with normalized v3=2r. At fixed r and R0 the selected primes have density (1/12) product_(j=1)^r (1-3^(-(2j-1))). This gives only a lower density for the full outcome.",
           "canonical_source": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
           "checker": null,
           "artifact_hash": null,
@@ -134998,8 +135022,8 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
-          "verification_note": "MCT22 checks the exact interface of the 7 October 2026 Theorem 1.1 at hypothesis prime 3 against MCT19; it includes CM and additive reduction. Both rendered theorem pages, exact formula normalizations, companion inputs in Sections 2.1-2.2, and terminal CM assembly on pp.91-92 were inspected internally. PDFs were pinned to upstream commit and SHA-256. No complete source proof acceptance, external review, independent replay or formal verification is claimed. Acceptance of the converse is separate from acceptance of this stronger exact-formula theorem; the latter remains conditional.",
-          "graph_scope_note": "Assuming HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD, for every fixed r>=1 and R0 as in MCT16, the selected nonsingular-block moving primes of MCT21 have exact natural density delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among all rational primes. Every E_(R0*q) has analytic and rational rank one, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and the full leading-term formula (54) with the imported minimal Neron period and full-lattice height conventions. The normalized rational leading term Q_E equals #Sha and has v3=2r. The full arithmetic outcome has lower natural density at least delta_r, without asserting its density exists. R0 is fixed before q varies and may depend on r. The external exact-formula and companion proof chains remain unaudited. The rank-one, entire-Sha finiteness and three-primary conclusions are already established separately by MCT20--MCT21 using the accepted converse; only the additional exact leading-term assertion retains this external hypothesis."
+          "verification_note": "The October input remains unaudited. The December routes use the exact low-corank specialization or a quotient with E_1. Checked the normalizations and applications, without independent proof or Lean replay.",
+          "graph_scope_note": "Assuming either the October low-corank formula or the December elliptic formula or equal-rank quotient as detailed in MCT23, every selected MCT21 curve has rank one, finite Sha with three-primary part (Z/3)^(2r), and full leading-term identity (54) with normalized v3=2r. At fixed r and R0 the selected primes have density (1/12) product_(j=1)^r (1-3^(-(2j-1))). This gives only a lower density for the full outcome."
         },
         {
           "id": "ARITH-GENUS-THREE-PELL-NORM-EXACT-WILD-VIRTUALITY",
@@ -152300,6 +152324,30 @@
           ]
         },
         {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_431_calibration.py",
+          "artifact_hash": "sha256:81c0a5a82d885575ad542cc1ab127540e2ae830264a25589c1a06ab61f9229c1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-431-ABSOLUTE-THETA",
+          "title": "Absolute central values of odd negative twists at inert level 431",
+          "scope": "For every odd negative fundamental D with (D/431)=-1, L(E^D,1) divided by the full minimal real period equals C(|D|)^2. This includes D=-3, uses Creutz–Miller at conductor 3879, and needs no December input.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Sage 10.9 replay of six norm controls and the 45-term upper bound. Corrects the doubled packet explanation without changing any central ratio. Internal checks only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+              "locator": "Theorem (Absolute calibration at 431)."
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -152334,11 +152382,35 @@
           "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
           "state": "proved",
           "evidence": [],
+          "id": "ARITH-HECKE-431-FULL-SHA-ORDER",
+          "title": "Full Sha orders for nonvanishing twists at 431",
+          "scope": "Under the December elliptic quotient theorem, for every D of the absolute formula with nonzero coefficient the full Sha order is C(|D|)^2 divided by the product of 1 plus the number of residual roots at p dividing D. At D=-17447m for products of distinct admissible primes this is C(17447m)^2/4. The full groups for 11497, 19417 and 60737 are pairs of orders 64, 60 and 4.",
+          "proof_type": "written",
+          "verification_note": "The finite replay checks the coefficients. The full groups require the external quotient identity and the written pairing argument. No distribution or independent replay.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+              "locator": "Corollary (Full order from the elliptic quotient)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
           "id": "ARITH-HECKE-PRIME-THETA-FILTRATION",
           "title": "Conditional higher filtration from one fixed theta coefficient",
-          "scope": "Assuming only the rank-zero dyadic specialisation (BSD0) of the stated low-corank BSD formula, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.",
+          "scope": "Assuming either (BSD0) or the December elliptic quotient theorem, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.",
           "proof_type": "written",
-          "verification_note": "The rank-zero specialisation at 2 uses the same universal input recorded in the Mordell application, with the two-primary leading-term comparison still an assumption. No higher limiting law. No independent review.",
+          "verification_note": "Two alternative leading-term inputs. The December route uses the absolute calibration. Internal 223-row replay only, without any higher limiting law.",
           "sources": [
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/spin.tex",
@@ -152534,13 +152606,37 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Theorem (Ranks of individual twists)."
             },
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex",
               "sha256": "993ca1de2346d532c0aa63403b455584bbc1b5508ea13bf817d5884c86f4157c",
               "locator": "th:individualrank"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_BSD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-ALL-ORDERS",
+          "title": "Individual analytic orders at all coranks",
+          "scope": "Under the component theorem, every fundamental twist of each form of the degree-one law has central order at every embedding equal to coefficient rank and projected Selmer corank. Primitive twisted functions satisfy the critical-line hypothesis of the spacing test.",
+          "proof_type": "written",
+          "verification_note": "Application of Theorem 7.2 to the sign isotypic space, including ramified twists. No spacing conclusion or external proof replay.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
+              "locator": "Theorem (All orders from the newform component)."
             }
           ]
         },
@@ -152563,7 +152659,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Corollary (Joint ranks and two periods)."
             },
             {
@@ -152592,7 +152688,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Corollary (Coincidence of rational lines)."
             },
             {
@@ -152725,7 +152821,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Theorem (A uniform analytic tail)."
             }
           ]
@@ -152754,7 +152850,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -152783,7 +152879,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -153770,7 +153866,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+              "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
               "locator": "Lemma (Independence of prime sums from finite histories)."
             },
             {
@@ -153799,7 +153895,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+              "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
               "locator": "Lemma (Approximation at a shrinking real shift)."
             },
             {
@@ -153828,7 +153924,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+              "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
               "locator": "Lemma (One-sided comparison at the centre)."
             },
             {
@@ -153857,13 +153953,37 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+              "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
               "locator": "Theorem (Transfer from individual laws to marked joint laws)."
             },
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
               "sha256": "091bcc55b98a857c407e7dc64e0df80c5ae77050d5e12d7f5b3a19af3a2d4757",
               "locator": "th:logtransfer"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT",
+          "title": "One arithmetic lower bound for all 195 central logarithms",
+          "scope": "Under abelian BSD over Q the sign-centred log product of the full BSD expressions at 5603, scaled by sqrt(195 log log X), has a standard normal upper bound on increasing tails. Matching lower bounds at rational thresholds over all twists are equivalent to the full joint product law on all 195 coordinates, and suffice for the marked two-coordinate question.",
+          "proof_type": "written",
+          "verification_note": "One-sided errors cannot cancel in a finite positive sum. The scalar lower bound and the central limit theorem remain open. No independent review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
+              "locator": "Proposition (Product of the two BSD expressions)."
             }
           ]
         },
@@ -153886,7 +154006,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+              "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
               "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
             },
             {
@@ -155410,7 +155530,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_MARKS.md",
-              "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+              "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
               "locator": "Theorem (Exact criterion for an exceptional mark)."
             }
           ]
@@ -155434,7 +155554,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_MARKS.md",
-              "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+              "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
               "locator": "Theorem (Prescribing the initial row)."
             },
             {
@@ -155463,7 +155583,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_MARKS.md",
-              "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+              "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
               "locator": "Corollary (A constant in the exceptional-prime bound)."
             }
           ]
@@ -155487,7 +155607,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_MARKS.md",
-              "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+              "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
               "locator": "Corollary (No exceptions under the short-sum hypothesis)."
             }
           ]
@@ -155507,13 +155627,13 @@
           ],
           "id": "ARITH-HECKE-FIXED-MARK-SCREEN",
           "title": "Successive tests at the first ten fixed twisting primes",
-          "scope": "Under the rank-zero BSD input only 6217 and 22993 retain their signed direction after both smallest-observation deletion and the next ten primes. Both reverse on the following ten. The unique perfect mixed pair 28537 and 51473 on the first ten has seven matches in the last ten. These are finite second-pairing tests at 431.",
+          "scope": "Under the rank-zero BSD input or the December elliptic quotient, only 6217 and 22993 retain their signed direction after both smallest-observation deletion and the next ten primes. Both reverse on the following ten. The unique perfect mixed pair 28537 and 51473 on the first ten has seven matches in the last ten. These are finite second-pairing tests at 431.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Computed 215 integral coefficients using PARI/GP orbit enumeration. Rechecked the 30 singletons by the existing C++ code. The BSD input is needed for the interpretation as second bits, not for the coefficients. No independent review or formal verification.",
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_MARKS.md",
-              "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+              "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
               "locator": "Corollary (Conditional finite screen)."
             }
           ]
@@ -156275,7 +156395,7 @@
             },
             {
               "path": "arithmetic/HECKE_FIXED_MARKS.md",
-              "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+              "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
               "locator": "Why the product constraint does not introduce another test, Proof of the criterion and How far to search"
             }
           ]
@@ -156304,7 +156424,7 @@
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "A fixed-divisor test for prime spins, especially (8a)"
             },
             {
@@ -156333,7 +156453,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Proposition (The exact loss in passing to rational points)."
             }
           ]
@@ -156357,7 +156477,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+              "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
               "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
             },
             {
@@ -156386,12 +156506,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "Theorem (Prime isolation with a summable divisor tail)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "The relation on embeddings, (6), and the unconditional bilinear estimate (8)"
             },
             {
@@ -158000,12 +158120,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "Theorem (Conductor range without short sums)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
             },
             {
@@ -158034,12 +158154,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "Theorem (Necessary large values for a prime bias)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
               "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
             },
             {
@@ -159759,7 +159879,7 @@
         "A coherent three-prime path lifts with free orientations exactly via the positive integral Heron defect and its incident-prime unit test. The squarefree part of that defect fixes the field.",
         "Singular balanced six-cycles have a coherent-gcd upper tail below the trivial bound for G above B^(13/4), with B=2T. The T^2 budget holds for G>=B^(43/12).",
         "Three complementary edge gcds force unit square congruences on actual continuation roots. This counts the singular T^2 sector at g_*>=B^(41/12), and at g_*>=B^(11/4+b/3) when the four-edge divisor product is at most B^b.",
-        "Mordell ray spaces have a complete tame-plus-wild basis, normalized pairwise variation and exact full local-symbol evaluation. MCT13 proves a terminating full-matrix algorithm for every admissible parameter, including the wild coordinate, without supplied norm witnesses. Practical quantitative bounds, a Frobenius-only rule with all reference constants evaluated and standard Weil-sign calibration remain open. MCT15-MCT16 independently realize every alternating block on 2r fixed tame coordinates by one moving inert prime; nonsingular targets give infinitely many curves with rank<=1 and dim Sha[3]>=2r. These are internal written proofs with finite exact arithmetic controls where specified, without independent replay, formal verification or external review. MCT18 gives a quadratic point sequence and four exact rank-one controls, all with Sha[3^infinity]=(Z/3)^2. At every nonsingular target MCT19 gives reduced three-primary Sha=(Z/3)^(2r), possible divisible Sha corank1-rank, full3-primary Selmer=Q3/Z3 plus (Z/3)^(2r), and Sel_(3^n)=Z/3^n plus (Z/3)^(2r) for all n>=1. MCT19 alone leaves one divisible Selmer direction unidentified; MCT20 now identifies it with rational rank one by the accepted converse. The OpenAI all-prime converse is accepted as an external theorem. MCT20 now gives analytic and rational rank1, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and full Selmer corank1 at every prime for every nonsingular target. The exact-rank-one existence gap is resolved. OA1--OA4 remain retrospective source-review tasks and do not block these consequences; Kriz repair is unnecessary. Quadratic prime values with the additional Frobenius condition are a separate sufficient alternative; finite controls do not establish that infinitude. MCT21 now sums all nonsingular fixed blocks to obtain delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational moving primes, tending to 5.3250381386... percent; r and R0 are fixed first. This is the exact density of the selected block subfamily, and a lower natural density for the established rank-one arithmetic outcome. MCT22 adds the full leading-term identity and normalized v3=2r only assuming the exact low-corank BSD theorem; its proof and companion inputs remain explicit source-audit obligations.",
+        "Mordell ray spaces have a complete tame-plus-wild basis, normalized pairwise variation and exact full local-symbol evaluation. MCT13 proves a terminating full-matrix algorithm for every admissible parameter, including the wild coordinate, without supplied norm witnesses. Practical quantitative bounds, a Frobenius-only rule with all reference constants evaluated and standard Weil-sign calibration remain open. MCT15-MCT16 independently realize every alternating block on 2r fixed tame coordinates by one moving inert prime; nonsingular targets give infinitely many curves with rank<=1 and dim Sha[3]>=2r. These are internal written proofs with finite exact arithmetic controls where specified, without independent replay, formal verification or external review. MCT18 gives a quadratic point sequence and four exact rank-one controls, all with Sha[3^infinity]=(Z/3)^2. At every nonsingular target MCT19 gives reduced three-primary Sha=(Z/3)^(2r), possible divisible Sha corank1-rank, full3-primary Selmer=Q3/Z3 plus (Z/3)^(2r), and Sel_(3^n)=Z/3^n plus (Z/3)^(2r) for all n>=1. MCT19 alone leaves one divisible Selmer direction unidentified; MCT20 now identifies it with rational rank one by the accepted converse. The OpenAI all-prime converse is accepted as an external theorem. MCT20 now gives analytic and rational rank1, finite entire Sha, Sha[3^infinity]=(Z/3)^(2r), and full Selmer corank1 at every prime for every nonsingular target. The exact-rank-one existence gap is resolved. OA1--OA4 remain retrospective source-review tasks and do not block these consequences; Kriz repair is unnecessary. Quadratic prime values with the additional Frobenius condition are a separate sufficient alternative; finite controls do not establish that infinitude. MCT21 now sums all nonsingular fixed blocks to obtain delta_r=(1/12)*product_(j=1)^r(1-3^(-(2j-1))) among rational moving primes, tending to 5.3250381386... percent; r and R0 are fixed first. This is the exact density of the selected block subfamily, and a lower natural density for the established rank-one arithmetic outcome. MCT22–MCT23 give the exact derivative under the October input or the December comparisons. The normalized derivative after real scaling is a square with exact three-adic valuation 2r. The October proof audit remains separate.",
         "Erdős #365: a coefficient-uniform cubic Thue application bounds the fixed (R_D,Q_D) fiber by O(d(R_D)d(Q_D)) without a unit or common-divisor height cap. It gives a summable critical logarithmic sector with a loglog saving and polynomial period counts on Q_D<=tau_D^B for each fixed B>0. The complementary weighted rate and unrestricted polynomial period count remain open.",
         "Erdős #675: compatible safe assignments of square witnesses at all negative sites have joint modulus at least exp((2+o(1))*sqrt(N)). Their least positive CRT representatives remain uncontrolled; the actual return 2376 through 49 has modulus 44100. No lower exponent beyond Ho's c<25/72 is obtained.",
         "MO3–MO4 simultaneously give real class 3-rank at least three, imaginary mirror rank at least four, at least forty complex cubic fields of fundamental discriminant -3D, three positive-rank twists of conductors 28D²,252D²,126D², and ≫ X^(1/12)/(log X)^2 distinct real discriminants. Real rank four is not proved. BS4 has the same class-rank and field-count lower bounds on slices where all elliptic bad primes split, with conductors 1540D²,13860D²,6930D². Those slices are disjoint from MO3 by splitting at 5 and 11; the field sets of the two inequivalent covers are not proved disjoint.",
@@ -159813,7 +159933,8 @@
         "The joint radical estimate gives O(Y) ordered primitive sums across all hyperbolic signatures and exceptional supports up to Y, with no height bound. This includes the full RR and JD3 counts. The RR6, twisted fifth and JD6 moments use the separate project 11 torsion theorem. The vanishing argument for JD6 requires the high-torsion dictionary and a fixed positive threshold exponent. Rational abc and Poonen give the fixed CP4 squarefree tail. These applications are internal written deductions.",
         "For every fixed odd abelian kernel of order n>1 and either resolvent sign, the degree-n and regular generalized dihedral exponents are 2/(n−1) and 1/n. With a fixed nontrivial positive squarefree twist between the two dihedral resolvents, the degree-ℓ² and regular exponents are 2/(ℓ²−1) and 1/(2ℓ²) for fixed odd primes ℓ. Lower bounds permit fixed relative ramification. Upper bounds cost an arbitrary epsilon, removable for the twisted cubic counts by the signed second moment.",
         "Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.",
-        "For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses."
+        "For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses.",
+        "At 431 the absolute formula for inert odd negative twists uses calibration at −3. The December elliptic quotient would give full Sha orders in the nonvanishing case. At 5603 the component theorem would give every analytic order. The abelian formula gives a sufficient one-variable lower-tail test for all 195 central logarithms. Neither the prime distribution nor the Gaussian lower bound follows from these statements."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -394260,7 +394381,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Coordinates and an exact norm solution; Explicit central symbol; The governing extension and its descent, equations (1)-(7)"
           }
         ],
@@ -394280,7 +394401,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Theorem MCT13, unrestricted effective full-matrix rule"
           }
         ],
@@ -394371,7 +394492,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Proposition MCT3, complete basis construction and norm/unit/local-three checks"
           }
         ],
@@ -394390,7 +394511,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Proposition MCT7, equations (18)-(21) and all local descent/degree factors"
           }
         ],
@@ -395270,7 +395391,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT12--MCT13 and Evidence, replay and remaining scope"
           }
         ]
@@ -395290,7 +395411,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT12--MCT13 and Evidence, replay and remaining scope"
           }
         ]
@@ -395307,7 +395428,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT10 exact local formulas and MCT13, equations (35)--(36) and the complete termination proof"
           }
         ]
@@ -395324,7 +395445,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Theorem MCT13, unrestricted effective full-matrix rule"
           }
         ]
@@ -395395,7 +395516,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT7 and MCT10 normalization; Evidence, replay and remaining scope"
           }
         ]
@@ -395579,7 +395700,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Normalizing the pairwise governing field and Proposition MCT4, tame formula(12) and its proof"
           }
         ]
@@ -395596,7 +395717,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Lemma MCT15, joint tame governing group, equation(40) and complete surjectivity/abelianization proof"
           }
         ]
@@ -396463,7 +396584,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Lemma MCT17, dual Kummer cube at3, complete mod9 obstruction, torsion and fixed-block radical argument"
           }
         ]
@@ -396545,7 +396666,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT17--MCT19: rational points, full primary and all finite3-power Selmer groups, and the remaining rank/divisible-Sha alternatives"
           }
         ],
@@ -396565,7 +396686,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT17--MCT19: rational points, full primary and all finite3-power Selmer groups, and the remaining rank/divisible-Sha alternatives"
           }
         ],
@@ -396585,7 +396706,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Selected all-prime route: exact MCT19-to-MCT20 application, irreducible E[2] companion branch, primary-source checks and remaining OA1--OA4"
           },
           {
@@ -396615,7 +396736,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Proposition MCT18, general point identities(43)--(44), CRT and congruences, before the finite controls"
           }
         ]
@@ -397188,7 +397309,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT19–MCT22; attempted repair RC1–RC8: base-character Kummer control, scalar-kernel rank contradiction, character/Tate twist and specialization Tor obstruction"
           },
           {
@@ -397617,11 +397738,11 @@
         "topic": "arithmetic",
         "origin": "literature",
         "dependency_coverage": "partial",
-        "scope": "For a rational elliptic curve with full p-infinity-Selmer corank 0 or 1 at some prime, accept the ranks, finiteness of entire Sha and exact normalized leading-term formula stated in OpenAI, Exact Birch-Swinnerton-Dyer Formula from Low Selmer Corank, 7 October 2026, Theorem 1.1, p.3. The needed specialization is p=3 and corank one in MCT19, including CM and additive reduction. Exact theorem and normalization matching is inspected; the integral comparisons, two-primary and twist-density companion inputs have not been fully validated. This is an explicit mathematical hypothesis for MCT22, not a verified external theorem premise. The unrestricted converse is now an accepted input; the additional exact leading-term theorem has not been accepted by that decision.",
+        "scope": "For every rational elliptic curve of full p-infinity-Selmer corank zero or one at any prime, the ranks equal that corank, the entire Sha is finite and the normalized leading-term formula holds, including CM and additive reduction. This is the mathematical statement of the October Theorem 1.1. MCT23 also deduces it conditionally from December strong BSD without validating the October proof.",
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT22, exact leading-term source interface and audit boundary"
           },
           {
@@ -397632,7 +397753,7 @@
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Complete VERIFY-ARITH-MORDELL-LOW-CORANK-EXACT-BSD-PROOF-CHAIN before accepting the imported theorem. It alone states all rank, finiteness and leading-term conclusions; the converse alone supplies no full BSD formula."
+        "next_action": "Check the December strong elliptic input or complete the separate October proof audit. MCT23 also bypasses this universal input for the selected families via a quotient of two rank-one curves."
       },
       {
         "id": "VERIFY-ARITH-MORDELL-LOW-CORANK-EXACT-BSD-PROOF-CHAIN",
@@ -397646,7 +397767,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "MCT22, exact leading-term source interface and audit boundary"
           },
           {
@@ -397735,7 +397856,7 @@
         "sources": [
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Selected all-prime route: exact MCT19-to-MCT20 application, irreducible E[2] companion branch, primary-source checks and remaining OA1--OA4"
           },
           {
@@ -398037,7 +398158,7 @@
           },
           {
             "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-            "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+            "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
             "locator": "Selected all-prime route: exact application; acceptance and audit disposition, 27 November 2026"
           }
         ]
@@ -480355,7 +480476,7 @@
           },
           {
             "path": "arithmetic/HECKE_BSD.md",
-            "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+            "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
             "locator": "Passing from Selmer to rational and analytic ranks"
           }
         ],
@@ -482235,7 +482356,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+            "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
             "locator": "A conditional distribution theorem, assumption (C)"
           }
         ],
@@ -482255,7 +482376,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+            "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
             "locator": "The octic residue formula, fixed-divisor test (8a)–(8e), and conditional higher filtration"
           },
           {
@@ -482264,7 +482385,7 @@
             "locator": "Two fixed multipliers, conditional law modulo simultaneous reversal"
           }
         ],
-        "next_action": "Improve (8e) to little-oh for each fixed divisor on the remaining lines of conductor above R^(2(n-1)/(3n-4)-eta). It would suffice to rule out either large-value count (8f) for each fixed field. The moving higher-pairing sign is separate."
+        "next_action": "Estimate the frequency of C_r=8 modulo 16 among first-bit survivors, or work on the spin sum. The quotient formula identifies the event, without proving cancellation."
       },
       {
         "id": "SRC-HECKE-SHORTER-TESTS",
@@ -482338,6 +482459,151 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+        "title": "Full BSD below conductor 5000 in analytic ranks zero and one",
+        "scope": "Every elliptic curve over Q of conductor strictly below 5000 and analytic rank at most one satisfies the full formula with the minimal differential on the entire real locus.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/creutz-miller-second-descent-1105.4018v2.pdf",
+            "sha256": "a453154035f4e415ffb997e369d0e5518c95835d31d095038b9b335ff5997c58",
+            "locator": "Theorem 1.1 p. 2 and §7.1 p. 27"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+        "title": "December elliptic leading term",
+        "scope": "For every elliptic curve over Q, finite Sha, analytic order equal to rational rank and the full leading coefficient with all finite Euler factors, full real minimal period and regulator for 2[0].",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-strong-elliptic-bsd-2026-12-25.pdf",
+            "sha256": "c63f7ec6b9640ba064c35c20f07a91d25abeb2c61378a792e7b7571e34164a30",
+            "locator": "Theorem 1.1 and (1.1), p. 1. Assembly on p. 7."
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+        "title": "Equal-rank elliptic quotient",
+        "scope": "For two geometrically isogenous products of rational elliptic curves of equal rational rank, the ratio of their finite L-functions at one after cancellation equals the ratio of the BSD expressions in (1.1).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-strong-elliptic-bsd-2026-12-25.pdf",
+            "sha256": "c63f7ec6b9640ba064c35c20f07a91d25abeb2c61378a792e7b7571e34164a30",
+            "locator": "Theorem 1.8, pp. 6–7, with the normalization on p. 1."
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "OpenAI elliptic quotient, 25 December 2026, Theorem 1.8"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-ABELIAN-BSD",
+        "title": "Abelian leading coefficient over Q",
+        "scope": "Use the finite L-function of an abelian variety over Q. Its first nonzero Taylor coefficient at one equals the full BSD expression with the dual torsion, Néron period and Poincaré regulator.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-abelian-bsd-2026-12-25.pdf",
+            "sha256": "b761ec6c8cb361117e186a701ca1816325b7d13f9411d490afa85f0268181311",
+            "locator": "Theorem 1.1, pp. 1–2. Proofs beginning pp. 3 and 5."
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "OpenAI abelian BSD, 25 December 2026, Theorem 1.1"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-NEWFORM-ORDERS",
+        "title": "Central orders of weight-two components and Artin twists",
+        "scope": "Use the primitive weight-two component and quadratic character over Q, taking local invariants after tensoring. Each order is the multiplicity in the projected Mordell–Weil representation. The global L-function is zero-free to the right of one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-equivariant-bsd-2026-12-25.pdf",
+            "sha256": "f0d6e32c0660d6b2723ce2e2db02dc5d00b71ce5018c33767a3fd34531c0ed97",
+            "locator": "Theorem 7.2 p. 32, conclusion p. 46, Corollary 10.1 p. 50."
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "OpenAI equivariant BSD, 25 December 2026, Theorem 7.2 and Corollary 10.1"
+        ]
+      },
+      {
+        "id": "SRC-HECKE-431-CALIBRATION",
+        "title": "Small conductor calibration of the 431 line",
+        "scope": "Rational upper bound below 3.82 on the Fricke series at conductor 3879, using direct point counts through 45. Six direct norm counts including C(3)=1 on the reconstructed Brandt line.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_431_calibration.py",
+            "sha256": "81c0a5a82d885575ad542cc1ab127540e2ae830264a25589c1a06ab61f9229c1",
+            "locator": "bound, traces, theta"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5",
+            "locator": "Complete checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+            "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+            "locator": "Exact enumeration"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+            "locator": "BASE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "gp"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+            "locator": "lattices, hom and ideals"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "EXT-ARITH-OPENAI-SHA-FINITENESS",
         "title": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
         "scope": "The Tate–Shafarevich group of every abelian variety over any number field is finite.",
@@ -482351,6 +482617,11 @@
             "path": "arithmetic/sources/openai-sha-finiteness-2026-12-19.pdf",
             "sha256": "37b8295c9791446bcef53fa201846a115a2c92cab465f51270330e49e1c9a8ee",
             "locator": "Theorem 1.1"
+          },
+          {
+            "path": "arithmetic/sources/openai-sha-finiteness-2026-12-25.pdf",
+            "sha256": "c974e7961c3599d06bff4dc3f678e13b8e0edfd7b1917304dd6587dad2268852",
+            "locator": "Theorem 1.1, corrected Proposition 18.3 proof p. 479"
           }
         ],
         "evidence_type": "external_theorem"
@@ -482369,6 +482640,11 @@
             "path": "arithmetic/sources/openai-sha-finiteness-2026-12-19.pdf",
             "sha256": "37b8295c9791446bcef53fa201846a115a2c92cab465f51270330e49e1c9a8ee",
             "locator": "Corollary 1.10"
+          },
+          {
+            "path": "arithmetic/sources/openai-sha-finiteness-2026-12-25.pdf",
+            "sha256": "c974e7961c3599d06bff4dc3f678e13b8e0edfd7b1917304dd6587dad2268852",
+            "locator": "Corollary 1.10, corrected Proposition 18.3 proof p. 479"
           }
         ],
         "evidence_type": "external_theorem"
@@ -482897,7 +483173,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+            "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
             "locator": "What happens to a pairing under one difference"
           }
         ],
@@ -482915,7 +483191,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+            "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
             "locator": "Why individual central laws suffice"
           }
         ],
@@ -482938,7 +483214,7 @@
           },
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+            "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
             "locator": "The vertices have independent Gaussian limits"
           }
         ],
@@ -482958,11 +483234,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+            "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
             "locator": "The remaining analytic question"
           }
         ],
-        "next_action": "Control the lower deviation from the short prime sum. Under quadratic-twist GRH this is exactly the single-coordinate noncentral spacing problem (7). Exact ranks do not bound this deviation."
+        "next_action": "Prove the lower tail comparison for the single BSD product statistic U of both full orbits, or control individual noncentral zeros in (7). The component theorem gives the critical line but no lower bound for their spacing."
       },
       {
         "id": "CERT-HECKE-SHA-PAIRED-PATHS",
@@ -484772,7 +485048,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+            "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
             "locator": "The unconditional range, complete moment inequality"
           }
         ],
@@ -484790,7 +485066,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+            "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
             "locator": "The unconditional range, application of Corollary 2"
           }
         ],
@@ -680234,7 +680510,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "The governing extension and its descent, equations (6)-(7)"
         },
         "dependency_coverage": "partial"
@@ -680253,7 +680529,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Propositions MCT1 and MCT4; Theorems MCT5-MCT6; exact matrices (9) and (22)"
         },
         "dependency_coverage": "partial"
@@ -680270,7 +680546,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Theorem MCT2, degree-324 Chebotarev count and Kummer rank/Sha bounds"
         },
         "dependency_coverage": "partial"
@@ -680455,7 +680731,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT3"
         },
         "dependency_coverage": "partial"
@@ -680471,7 +680747,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT7 and equations (18)-(21)"
         },
         "dependency_coverage": "partial"
@@ -680490,7 +680766,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT4, local-three transvection and auxiliary ramification normalization; Proposition MCT7"
         },
         "dependency_coverage": "partial"
@@ -680506,7 +680782,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Theorems MCT5 and MCT6; equations (14)-(17) and exact controls (22)"
         },
         "dependency_coverage": "partial"
@@ -680522,7 +680798,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Propositions MCT3-MCT4 and MCT7; equations (11)-(13), (18)-(21)"
         },
         "dependency_coverage": "partial"
@@ -680722,7 +680998,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT8, Lemma MCT9 and Direct local certificate replay, equations (23)-(26)"
         },
         "dependency_coverage": "partial"
@@ -681014,7 +681290,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Theorem MCT10: rational averaging(27), local3 classes(28), tame/auxiliary rules(29)-(30), exact Hensel bounds and certificate scope"
         },
         "dependency_coverage": "partial"
@@ -681029,7 +681305,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Corollary MCT11 and explicit plane cubics(31)"
         },
         "dependency_coverage": "partial"
@@ -681721,7 +681997,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Theorems MCT12-MCT13, prime-block norm proof, exhaustive norm identity(35), formal-group shifts(36) and adaptive precision termination"
         },
         "dependency_coverage": "partial"
@@ -681737,7 +682013,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Theorem MCT14, alternating full-matrix formula(37), compression(38), rank bounds(39)"
         },
         "dependency_coverage": "partial"
@@ -681830,7 +682106,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT13 settles unrestricted termination; practical bounds and Frobenius-only representation remain separate"
         }
       },
@@ -681978,7 +682254,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT13: norm existence from MCT7, exhaustive enumeration (35), finite good-point avoidance and increasing precision (36)"
         }
       },
@@ -682425,7 +682701,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT4: cup-product vanishing, uniform commutator, auxiliary/three ramification normalization and cochain proof of(12)"
         }
       },
@@ -682440,7 +682716,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Lemma MCT15: compatible pair cochains, quotient surjectivity, isolated coordinate commutators and maximal abelian subfield"
         }
       },
@@ -682457,7 +682733,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Corollary MCT16: fixed-prime congruences, affine variation(42), cyclotomic disjointness, density and rank/Sha bound(41)"
         }
       },
@@ -683047,7 +683323,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Lemma MCT17: 3-integral cube-root obstruction, torsion and fixed-block radical"
         }
       },
@@ -683063,7 +683339,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT19: orthogonal splitting, reduced finite quotient, primary Kummer splitting and finite-level local conditions; formulas(49)--(50)"
         }
       },
@@ -683081,7 +683357,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT18: points(43)--(44), exact governing norm(47), base355 and symbols(48); MCT19 point-to-group upgrade"
         }
       },
@@ -683097,7 +683373,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT18 construction(43)--(45) and MCT19 point route"
         }
       },
@@ -683113,7 +683389,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT20: MCT16 infinitude, MCT19 full Selmer corank one, and accepted OpenAI Theorem 1.1 at p=3; all-prime coranks follow by Kummer and finite Sha"
         }
       },
@@ -683128,7 +683404,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT16 and MCT20: the accepted converse identifies the rational-point direction at every nonsingular target, giving infinitely many exact-rank-one curves for every r"
         }
       },
@@ -683221,7 +683497,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Proposition MCT18, general point identities(43)--(44), CRT and congruences, before the finite controls"
         }
       },
@@ -684913,7 +685189,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Corollary MCT21: alternating-form recurrence, summing disjoint MCT16 targets, prime count and product-tail bounds (51)-(53)"
         }
       },
@@ -684928,7 +685204,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "Corollary MCT22: specialize the assumed exact BSD Theorem1.1 at 3, remove the divisible summand in (49), use MCT21, and derive (54)-(55)"
         },
         "assumptions": [
@@ -684945,7 +685221,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT22 implies the MCT20 rank/finiteness conclusion as a stronger alternative; MCT20 also has an independent accepted-converse route"
         }
       },
@@ -685658,7 +685934,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT20: specialize the accepted all-prime Theorem 1.1 to E_R/Q, p=3 and full Selmer corank one"
         }
       },
@@ -685673,7 +685949,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "locator": "MCT21 rank-one consequence and (51)--(52): use MCT20 on each selected nonsingular target; distinguish selected-family exact density from lower natural density of all arithmetic outcomes"
         }
       },
@@ -761759,7 +762035,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Lemma (One central evaluation)."
         }
       },
@@ -761775,7 +762051,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Theorem (Octic residue formula)."
         }
       },
@@ -761794,7 +762070,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Theorem (Individual second bits under short character sums)."
         },
         "assumptions": [
@@ -761817,7 +762093,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Theorem (Central ratios and the finite prime calculation)."
         }
       },
@@ -761834,8 +762110,200 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Corollary (Vanishing and indefinite survival)."
+        }
+      },
+      {
+        "id": "CALIBRATE-431-AT-MINUS-THREE",
+        "premises": [
+          "SRC-HECKE-PRIME-THETA",
+          "SRC-HECKE-431-CALIBRATION",
+          "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+          "EXT-HECKE-PRIME-WALDSPURGER",
+          "EXT-HECKE-431-BRANDT"
+        ],
+        "conclusion": "ARITH-HECKE-431-ABSOLUTE-THETA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+          "locator": "Theorem (Absolute calibration at 431)."
+        }
+      },
+      {
+        "id": "ELLIPTIC-QUOTIENT-TO-431-FULL-SHA",
+        "premises": [
+          "ARITH-HECKE-431-ABSOLUTE-THETA",
+          "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+          "EXT-HECKE-SHA-KATO",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-PRIME-THETA-RATIO"
+        ],
+        "conclusion": "ARITH-HECKE-431-FULL-SHA-ORDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+          "locator": "Corollary (Full order from the elliptic quotient)."
+        }
+      },
+      {
+        "id": "FULL-SHA-ORDER-TO-431-FILTRATION",
+        "premises": [
+          "ARITH-HECKE-431-FULL-SHA-ORDER",
+          "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-THETA-FILTRATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
+          "locator": "Corollary (Full order from the elliptic quotient). Lifting radicals and zero case."
+        }
+      },
+      {
+        "id": "FULL-SHA-ORDER-TO-431-FIXED-MARKS",
+        "premises": [
+          "ARITH-HECKE-431-FULL-SHA-ORDER",
+          "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
+          "SRC-HECKE-FIXED-MARKS",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-MARK-SCREEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
+          "locator": "Screening the first ten marks and Arithmetic and replay. Use (12) also on the products."
+        }
+      },
+      {
+        "id": "TWIST-ISOTYPIC-SPACE-TO-ALL-ORDERS",
+        "premises": [
+          "EXT-ARITH-OPENAI-NEWFORM-ORDERS",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "EXT-HECKE-TWIST-MODULE"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-ALL-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_BSD.md",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
+          "locator": "Theorem (All orders from the newform component)."
+        }
+      },
+      {
+        "id": "ABELIAN-BSD-TO-5603-LOG-TEST",
+        "premises": [
+          "EXT-ARITH-OPENAI-ABELIAN-BSD",
+          "ARITH-HECKE-TWIST-LOG-UPPER",
+          "ARITH-HECKE-TWIST-LOG-HISTORIES",
+          "ARITH-HECKE-TWIST-LOG-TRANSFER",
+          "EXT-HECKE-TWIST-MODULE"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
+          "locator": "Proposition (Product of the two BSD expressions)."
+        }
+      },
+      {
+        "id": "DECEMBER-FULL-BSD-TO-LOW-CORANK-STATEMENT",
+        "premises": [
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+        ],
+        "conclusion": "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
+          "locator": "Corollary MCT23 (normalised derivative on the selected primes). Full Kummer sequence for any prime."
+        }
+      },
+      {
+        "id": "DECEMBER-LOW-CORANK-TO-MCT22",
+        "premises": [
+          "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE",
+          "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ],
+        "conclusion": "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
+          "locator": "Corollary MCT23 (normalised derivative on the selected primes). First proof and MCT22 formulas (54)–(55)."
+        }
+      },
+      {
+        "id": "DECEMBER-EQUAL-RANK-QUOTIENT-TO-MCT22",
+        "premises": [
+          "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE",
+          "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RANK",
+          "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+          "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+          "ARITH-MORDELL-INERT-PRIME-EXACT-CUBIC-RAY-SELMER"
+        ],
+        "conclusion": "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
+          "locator": "Corollary MCT23 (normalised derivative on the selected primes). Comparison with the conductor 1728 curve."
+        }
+      },
+      {
+        "id": "MORDELL-ABSOLUTE-TO-DERIVATIVE-SQUARE",
+        "premises": [
+          "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE",
+          "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
+          "ARITH-MORDELL-INERT-PRIME-EXACT-CUBIC-RAY-SELMER",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+        ],
+        "conclusion": "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
+          "locator": "Corollary MCT23 (normalised derivative on the selected primes). Local types and real period, formula (56)."
+        }
+      },
+      {
+        "id": "MORDELL-QUOTIENT-TO-DERIVATIVE-SQUARE",
+        "premises": [
+          "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE",
+          "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
+          "ARITH-MORDELL-INERT-PRIME-EXACT-CUBIC-RAY-SELMER",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RANK",
+          "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+          "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+        ],
+        "conclusion": "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
+          "locator": "Corollary MCT23 (normalised derivative on the selected primes). Local types and real period, formula (56)."
         }
       },
       {
@@ -761850,7 +762318,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Corollary (Conditional higher filtration from one coefficient)."
         },
         "assumptions": [
@@ -762028,7 +762496,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Theorem (Ranks of individual twists)."
         }
       },
@@ -762045,7 +762513,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Corollary (Joint ranks and two periods)."
         }
       },
@@ -762062,7 +762530,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Corollary (Coincidence of rational lines)."
         }
       },
@@ -762084,7 +762552,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Corollary (A rank-one lower bound)."
         }
       },
@@ -762099,7 +762567,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Corollary (Stopping or two rational points)."
         }
       },
@@ -762180,7 +762648,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Ranks of individual twists, first paragraph and density on the negative sign"
         }
       },
@@ -762874,7 +763342,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
           "locator": "Lemma (Independence of prime sums from finite histories)."
         }
       },
@@ -762890,7 +763358,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
           "locator": "Lemma (Approximation at a shrinking real shift)."
         }
       },
@@ -762909,7 +763377,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
           "locator": "Lemma (One-sided comparison at the centre)."
         }
       },
@@ -762928,7 +763396,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
           "locator": "Theorem (Transfer from individual laws to marked joint laws)."
         }
       },
@@ -762945,7 +763413,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
           "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
         }
       },
@@ -763939,7 +764407,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_MARKS.md",
-          "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
           "locator": "Theorem (Exact criterion for an exceptional mark)."
         }
       },
@@ -763956,7 +764424,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_MARKS.md",
-          "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
           "locator": "Theorem (Prescribing the initial row)."
         }
       },
@@ -763972,7 +764440,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_MARKS.md",
-          "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
           "locator": "Corollary (A constant in the exceptional-prime bound)."
         }
       },
@@ -763989,7 +764457,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_MARKS.md",
-          "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
           "locator": "Corollary (No exceptions under the short-sum hypothesis)."
         },
         "assumptions": [
@@ -764010,7 +764478,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_MARKS.md",
-          "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
           "locator": "Corollary (Conditional finite screen)."
         },
         "assumptions": [
@@ -765723,7 +766191,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Proposition (The exact loss in passing to rational points)."
         }
       },
@@ -765743,7 +766211,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
         }
       },
@@ -765762,7 +766230,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Theorem (Prime isolation with a summable divisor tail)."
         }
       },
@@ -766911,7 +767379,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Theorem (Conductor range without short sums)."
         }
       },
@@ -766926,7 +767394,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "locator": "Theorem (Necessary large values for a prime bias)."
         }
       },
@@ -810382,7 +810850,7 @@
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT19: I Remark6.7, Remark6.10(b) and Theorem6.13(a) applied to the elliptic primary quotient",
               "role": "mathematical_input",
               "nodes": [
@@ -813025,7 +813493,7 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-MORDELL-RAY-PAIRING-INFINITE-GLOBAL-OBSTRUCTIONS"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             },
             {
               "path": "arithmetic/MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md",
@@ -867748,7 +868216,7 @@
                 "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES",
                 "ARITH-MORDELL-RAY-PAIRING-INFINITE-GLOBAL-OBSTRUCTIONS"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
@@ -867759,7 +868227,7 @@
                 "ARITH-MORDELL-GENERAL-RAY-PAIRING-VARIATION-AND-LOCAL-REDUCTION",
                 "ARITH-MORDELL-PAIRING-THREE-CORRECTION-AND-WILD-FIVE-BLOCK"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
@@ -867769,7 +868237,7 @@
                 "ARITH-MORDELL-RAY-FULL-MATRIX-CERTIFICATE-EVALUATOR",
                 "ARITH-MORDELL-RAY-RANK-ZERO-71-355"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
@@ -867779,7 +868247,7 @@
                 "EXT-ARITH-VAN-BEEK-FISHER-CUBIC-NORM-SWAPPING",
                 "ARITH-MORDELL-RAY-PRIME-BLOCK-NORMS-AND-TERMINATING-MATRIX-ALGORITHM"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             }
           ],
           "verification": "source_read",
@@ -868377,7 +868845,7 @@
                 "EXT-ARITH-KOYMANS-SMITH-CUBIC-TWIST-PAIRING-COMPARISON",
                 "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
@@ -868387,7 +868855,7 @@
                 "ARITH-MORDELL-GENERAL-RAY-PAIRING-VARIATION-AND-LOCAL-REDUCTION",
                 "ARITH-MORDELL-PAIRING-THREE-CORRECTION-AND-WILD-FIVE-BLOCK"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             }
           ],
           "verification": "source_read",
@@ -868421,11 +868889,11 @@
                 "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES",
                 "ARITH-MORDELL-RAY-PAIRING-INFINITE-GLOBAL-OBSTRUCTIONS"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT15-MCT16: adaptation of Lemma6.1 governing-group surjectivity and inert central classes",
               "role": "context",
               "nodes": [
@@ -868435,7 +868903,7 @@
             },
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT18: Lemma4.1 nondegenerate three-torsion argument excluding order nine",
               "role": "context",
               "nodes": [
@@ -868678,7 +869146,7 @@
                 "ARITH-MORDELL-RAY-FULL-MATRIX-CERTIFICATE-EVALUATOR",
                 "ARITH-MORDELL-RAY-RANK-ZERO-71-355"
               ],
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65"
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
             }
           ],
           "verification": "source_read",
@@ -869217,7 +869685,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Retained Kriz source diagnostic and partial repair RC1--RC8; no longer the selected MCT20 input",
               "role": "context",
               "nodes": [
@@ -869847,7 +870315,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT20 and MCT21 arithmetic consequence: accepted external Theorem 1.1 at p=3; exact application and separate proof-review record",
               "role": "mathematical_input",
               "nodes": [
@@ -869951,7 +870419,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT22 conditional full BSD, normalizations (54), valuation (55), source interface and proof-audit table",
               "role": "application_unverified",
               "nodes": [
@@ -869998,7 +870466,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Exact leading-term source interface and audit boundary: bounded catalogue search and mixed verification description",
               "role": "context",
               "nodes": [
@@ -870082,7 +870550,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Repair attempt RC1–RC8: actual Cartier-dual character and scope of local duality",
               "role": "mathematical_input",
               "nodes": [
@@ -870250,7 +870718,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: necessary companion irreducible E[2] branch and OA4",
               "role": "application_unverified",
               "nodes": [
@@ -870342,7 +870810,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: primary-source hypothesis checks",
               "role": "context",
               "nodes": [
@@ -870364,7 +870832,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: primary-source hypothesis checks",
               "role": "context",
               "nodes": [
@@ -870386,7 +870854,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: primary-source hypothesis checks",
               "role": "context",
               "nodes": [
@@ -870408,7 +870876,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: primary-source hypothesis checks",
               "role": "context",
               "nodes": [
@@ -870430,7 +870898,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: primary-source hypothesis checks",
               "role": "context",
               "nodes": [
@@ -870452,7 +870920,7 @@
           "uses": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: primary-source hypothesis checks",
               "role": "context",
               "nodes": [
@@ -897469,6 +897937,223 @@
           ]
         },
         {
+          "id": "REF-ARITH-CREUTZ-MILLER-SECOND-DESCENT",
+          "title": "Second isogeny descents and the Birch and Swinnerton-Dyer conjectural formula",
+          "citation": "Brendan Creutz and Robert L. Miller, arXiv:1105.4018v2, Theorem 1.1, p. 2 and §7.1, p. 27.",
+          "identifiers": {
+            "arxiv": "1105.4018v2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1105.4018v2"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/creutz-miller-second-descent-1105.4018v2.pdf",
+              "sha256": "a453154035f4e415ffb997e369d0e5518c95835d31d095038b9b335ff5997c58",
+              "locator": "Theorem 1.1, p. 2 and §7.1, p. 27."
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked conductor and analytic rank restrictions and real period, and inspected the reduction to eleven outstanding classes and its resolution. No rerun of the original descent tables.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Theorem (Absolute calibration at 431).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+                "ARITH-HECKE-431-ABSOLUTE-THETA"
+              ]
+            },
+            {
+              "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+              "locator": "Corollary MCT23 (normalised derivative on the selected primes).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+                "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+          "title": "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q",
+          "citation": "OpenAI, 25 December 2026, Theorems 1.1 and 1.8, pp. 1, 6–7.",
+          "identifiers": {
+            "git_commit": "0364b3e06d1c3b91010358658966a9ae79491f15"
+          },
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+            "https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/openai-strong-elliptic-bsd-2026-12-25.pdf",
+              "sha256": "c63f7ec6b9640ba064c35c20f07a91d25abeb2c61378a792e7b7571e34164a30",
+              "locator": "Theorems 1.1 and 1.8, pp. 1, 6–7."
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked normalizations, rank and geometric isogeny restrictions, the harmonic quotient deduction and absolute assembly. Both statements are explicit assumptions. No proof-chain or Lean replay.",
+          "uses": [
+            {
+              "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+              "locator": "Corollary MCT23 (normalised derivative on the selected primes).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+                "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+                "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+                "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD",
+                "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Corollary (Full order from the elliptic quotient).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+                "ARITH-HECKE-431-FULL-SHA-ORDER",
+                "ARITH-HECKE-PRIME-THETA-FILTRATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "locator": "Screening the first ten marks",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+                "ARITH-HECKE-FIXED-MARK-SCREEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-OPENAI-ABELIAN-BSD",
+          "title": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+          "citation": "OpenAI, 25 December 2026, Theorem 1.1, pp. 1–2.",
+          "identifiers": {
+            "git_commit": "0364b3e06d1c3b91010358658966a9ae79491f15"
+          },
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+            "https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/openai-abelian-bsd-2026-12-25.pdf",
+              "sha256": "b761ec6c8cb361117e186a701ca1816325b7d13f9411d490afa85f0268181311",
+              "locator": "Theorem 1.1, pp. 1–2."
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the full period, dual and regulator normalization and proof by geometric isogeny. Conditional use over Q. No independent proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Proposition (Product of the two BSD expressions).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ABELIAN-BSD",
+                "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-OPENAI-EQUIVARIANT-BSD",
+          "title": "Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture",
+          "citation": "OpenAI, 25 December 2026, Theorem 7.2 and Corollary 10.1.",
+          "identifiers": {
+            "git_commit": "0364b3e06d1c3b91010358658966a9ae79491f15"
+          },
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf",
+            "https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/openai-equivariant-bsd-2026-12-25.pdf",
+              "sha256": "f0d6e32c0660d6b2723ce2e2db02dc5d00b71ce5018c33767a3fd34531c0ed97",
+              "locator": "Theorem 7.2 and Corollary 10.1."
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the projected Euler convention, the end of the component proof and the newform specialization. Only the quadratic and trivial characters over Q enter. No upstream formal replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "locator": "Theorem (All orders from the newform component).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-NEWFORM-ORDERS",
+                "ARITH-HECKE-TWIST-ALL-ORDERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Proposition (Product of the two BSD expressions). Local comparison before Corollary 10.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-OPENAI-SHA-CORRECTION",
+          "title": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+          "citation": "OpenAI, 25 December 2026, Corrected proof of Proposition 18.3, p. 479.",
+          "identifiers": {
+            "git_commit": "0364b3e06d1c3b91010358658966a9ae79491f15"
+          },
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+            "https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/openai-sha-finiteness-2026-12-25.pdf",
+              "sha256": "c974e7961c3599d06bff4dc3f678e13b8e0edfd7b1917304dd6587dad2268852",
+              "locator": "Corrected proof of Proposition 18.3, p. 479."
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Compared the corrected generator count and High arity explanation. Checked unchanged scopes of Theorem 1.1 and Corollary 1.10. No new proof assurance.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "locator": "External inputs and their scope",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-SHA-FINITENESS",
+                "EXT-ARITH-OPENAI-BRAUER-PERIOD"
+              ]
+            },
+            {
+              "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
+              "locator": "Corollary MCT23 (normalised derivative on the selected primes).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-SHA-FINITENESS",
+                "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-ARITH-OPENAI-SHA-FINITENESS",
           "title": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
           "citation": "OpenAI, 19 December 2026, Theorem 1.1 and Corollary 1.10.",
@@ -909578,7 +910263,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Pairing, kernel and literature match; Proposition MCT1 and Theorem MCT2"
             }
           ],
@@ -909604,7 +910289,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Proposition MCT7, complete field/torsion/tangent identification and degree calculation"
             }
           ],
@@ -909631,7 +910316,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Proposition MCT4 and Theorems MCT5-MCT6"
             }
           ],
@@ -909763,7 +910448,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Theorems MCT10, MCT12-MCT14 and Corollary MCT11"
             }
           ],
@@ -909877,7 +910562,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT15-MCT16, joint governing group(40), one-prime realization(42) and rank/Sha bound(41)"
             },
             {
@@ -909970,7 +910655,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "Selected all-prime route: exact MCT19-to-MCT20 application, irreducible E[2] companion branch, primary-source checks and remaining OA1--OA4"
             },
             {
@@ -910225,7 +910910,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-              "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+              "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
               "locator": "MCT22: full3-primary corank interface from MCT19, exact normalizations, density via MCT21 and explicit proof audit"
             },
             {
@@ -1125073,7 +1125758,7 @@
         },
         {
           "path": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md",
-          "sha256": "1481bc770d7a74160493bf38a933ca89b4fdaeb9f9fd206c81ca84b84dea4d65",
+          "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868",
           "role": "proof",
           "claims": [
             "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES",
@@ -1125100,7 +1125785,8 @@
             "ARITH-MORDELL-QUADRATIC-NON-TORSION-POINT-CONSTRUCTION",
             "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
             "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD",
-            "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-FINITE-SHA"
+            "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-FINITE-SHA",
+            "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE"
           ],
           "dependencies": [
             "ARITH-MORDELL-INERT-PRIME-EXACT-CUBIC-RAY-SELMER",
@@ -1125115,7 +1125801,12 @@
             "EXT-ARITH-VAN-BEEK-FISHER-CUBIC-NORM-SWAPPING",
             "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
             "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES",
-            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "EXT-ARITH-OPENAI-ELLIPTIC-RANK"
           ],
           "gaps": [
             "GAP-ARITH-MORDELL-ARBITRARY-RAY-PAIRING-MATRIX",
@@ -1125134,7 +1125825,7 @@
             {
               "locator": "Proposition MCT1 (fixed-block formula).** Let \\(t\\) be a squarefree",
               "kind": "proposition",
-              "line": 176,
+              "line": 177,
               "title": "Proposition MCT1 (fixed-block formula).** Let \\(t\\) be a squarefree",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES"
@@ -1125144,7 +1125835,7 @@
             {
               "locator": "Theorem MCT2.** Among primes satisfying",
               "kind": "theorem",
-              "line": 316,
+              "line": 317,
               "title": "Theorem MCT2.** Among primes satisfying",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-INFINITE-GLOBAL-OBSTRUCTIONS"
@@ -1125154,7 +1125845,7 @@
             {
               "locator": "Proposition MCT3 (basis for every admissible parameter).** For each",
               "kind": "proposition",
-              "line": 439,
+              "line": 440,
               "title": "Proposition MCT3 (basis for every admissible parameter).** For each",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-GENERAL-LOCAL-REDUCTION"
@@ -1125164,7 +1125855,7 @@
             {
               "locator": "Proposition MCT4 (general pairwise variation).** In the common",
               "kind": "proposition",
-              "line": 537,
+              "line": 538,
               "title": "Proposition MCT4 (general pairwise variation).** In the common",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-GENERAL-LOCAL-REDUCTION",
@@ -1125175,7 +1125866,7 @@
             {
               "locator": "Theorem MCT5 (5–23 entry for every admissible multiple of 115).",
               "kind": "theorem",
-              "line": 580,
+              "line": 581,
               "title": "Theorem MCT5 (5–23 entry for every admissible multiple of 115).",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES"
@@ -1125185,7 +1125876,7 @@
             {
               "locator": "Theorem MCT6 (wild–5 entry).** For every admissible \\(R\\) divisible",
               "kind": "theorem",
-              "line": 630,
+              "line": 631,
               "title": "Theorem MCT6 (wild–5 entry).** For every admissible \\(R\\) divisible",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-FIXED-BLOCK-AND-EXACT-MATRICES"
@@ -1125195,7 +1125886,7 @@
             {
               "locator": "Proposition MCT7 (full local reduction).** Let \\(R>1\\), let",
               "kind": "proposition",
-              "line": 651,
+              "line": 652,
               "title": "Proposition MCT7 (full local reduction).** Let \\(R>1\\), let",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-GENERAL-LOCAL-REDUCTION"
@@ -1125205,7 +1125896,7 @@
             {
               "locator": "Proposition MCT8 (explicit local scalar descent).** In MCT7, fix a",
               "kind": "proposition",
-              "line": 740,
+              "line": 741,
               "title": "Proposition MCT8 (explicit local scalar descent).** In MCT7, fix a",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-EXPLICIT-LOCAL-DESCENT"
@@ -1125215,7 +1125906,7 @@
             {
               "locator": "Lemma MCT9 (finite cube test at three).** In",
               "kind": "lemma",
-              "line": 806,
+              "line": 807,
               "title": "Lemma MCT9 (finite cube test at three).** In",
               "nodes": [
                 "ARITH-MORDELL-RAY-PAIRING-EXPLICIT-LOCAL-DESCENT"
@@ -1125225,7 +1125916,7 @@
             {
               "locator": "Theorem MCT10 (full-matrix certificate rule).** Let \\(R>1\\) be",
               "kind": "theorem",
-              "line": 943,
+              "line": 941,
               "title": "Theorem MCT10 (full-matrix certificate rule).** Let \\(R>1\\) be",
               "nodes": [
                 "ARITH-MORDELL-RAY-FULL-MATRIX-CERTIFICATE-EVALUATOR"
@@ -1125235,7 +1125926,7 @@
             {
               "locator": "Corollary MCT11 (two rank-zero curves and explicit Hasse failures).",
               "kind": "corollary",
-              "line": 1148,
+              "line": 1137,
               "title": "Corollary MCT11 (two rank-zero curves and explicit Hasse failures).",
               "nodes": [
                 "ARITH-MORDELL-RAY-RANK-ZERO-71-355"
@@ -1125245,7 +1125936,7 @@
             {
               "locator": "Theorem MCT12 (prime-block assembly of every norm row).** Fix an",
               "kind": "theorem",
-              "line": 1189,
+              "line": 1178,
               "title": "Theorem MCT12 (prime-block assembly of every norm row).** Fix an",
               "nodes": [
                 "ARITH-MORDELL-RAY-PRIME-BLOCK-NORMS-AND-TERMINATING-MATRIX-ALGORITHM"
@@ -1125255,7 +1125946,7 @@
             {
               "locator": "Theorem MCT13 (unrestricted effective full-matrix rule).** For every",
               "kind": "theorem",
-              "line": 1253,
+              "line": 1242,
               "title": "Theorem MCT13 (unrestricted effective full-matrix rule).** For every",
               "nodes": [
                 "ARITH-MORDELL-RAY-PRIME-BLOCK-NORMS-AND-TERMINATING-MATRIX-ALGORITHM",
@@ -1125266,7 +1125957,7 @@
             {
               "locator": "Theorem MCT14 (alternating full-matrix formula and compression).",
               "kind": "theorem",
-              "line": 1329,
+              "line": 1318,
               "title": "Theorem MCT14 (alternating full-matrix formula and compression).",
               "nodes": [
                 "ARITH-MORDELL-RAY-ALTERNATING-FULL-MATRIX-FORMULA"
@@ -1125276,7 +1125967,7 @@
             {
               "locator": "Lemma MCT15 (joint tame governing group).** Fix \\(n\\ge2\\) distinct",
               "kind": "lemma",
-              "line": 1448,
+              "line": 1437,
               "title": "Lemma MCT15 (joint tame governing group).** Fix \\(n\\ge2\\) distinct",
               "nodes": [
                 "ARITH-MORDELL-RAY-JOINT-TAME-GOVERNING-GROUP"
@@ -1125286,7 +1125977,7 @@
             {
               "locator": "Corollary MCT16 (one moving prime realizes every fixed block).",
               "kind": "corollary",
-              "line": 1500,
+              "line": 1489,
               "title": "Corollary MCT16 (one moving prime realizes every fixed block).",
               "nodes": [
                 "ARITH-MORDELL-RAY-ONE-MOVING-PRIME-ARBITRARY-BLOCK"
@@ -1125296,7 +1125987,7 @@
             {
               "locator": "Lemma MCT17 (rational-point constraints).** In the family of MCT16,",
               "kind": "lemma",
-              "line": 1603,
+              "line": 1592,
               "title": "Lemma MCT17 (rational-point constraints).** In the family of MCT16,",
               "nodes": [
                 "ARITH-MORDELL-ONE-PRIME-RATIONAL-POINT-CONSTRAINTS"
@@ -1125306,7 +1125997,7 @@
             {
               "locator": "Proposition MCT18 (quadratic point construction and exact controls).",
               "kind": "proposition",
-              "line": 1644,
+              "line": 1633,
               "title": "Proposition MCT18 (quadratic point construction and exact controls).",
               "nodes": [
                 "ARITH-MORDELL-ONE-PRIME-QUADRATIC-POINT-FAMILY-AND-RANK-ONE-CONTROLS",
@@ -1125317,7 +1126008,7 @@
             {
               "locator": "Proposition MCT19 (3-primary dichotomy at a nonsingular target).",
               "kind": "proposition",
-              "line": 1754,
+              "line": 1743,
               "title": "Proposition MCT19 (3-primary dichotomy at a nonsingular target).",
               "nodes": [
                 "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE",
@@ -1125328,7 +1126019,7 @@
             {
               "locator": "Corollary MCT20 (exact rank-one families).** For every \\(r\\ge1\\) there",
               "kind": "corollary",
-              "line": 1872,
+              "line": 1861,
               "title": "Corollary MCT20 (exact rank-one families).** For every \\(r\\ge1\\) there",
               "nodes": [
                 "ARITH-MORDELL-NONSINGULAR-TARGET-RANK-ONE-UNDER-RAMIFIED-CM-CONVERSE"
@@ -1125338,7 +1126029,7 @@
             {
               "locator": "Corollary MCT21 (density of nonsingular fixed blocks).** Fix",
               "kind": "corollary",
-              "line": 2287,
+              "line": 2275,
               "title": "Corollary MCT21 (density of nonsingular fixed blocks).** Fix",
               "nodes": [
                 "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
@@ -1125349,15 +1126040,27 @@
             {
               "locator": "Corollary MCT22 (conditional positive-density exact BSD families).",
               "kind": "corollary",
-              "line": 2359,
+              "line": 2347,
               "title": "Corollary MCT22 (conditional positive-density exact BSD families).",
               "nodes": [
                 "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MCT23 (normalised derivative on the selected primes).",
+              "kind": "corollary",
+              "line": 2401,
+              "title": "Corollary MCT23 (normalised derivative on the selected primes).",
+              "nodes": [
+                "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD",
+                "ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE",
+                "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Canonical full ray pairing: exact basis and local formulas, norm and full evaluators, seven matrix certificates, unrestricted termination, alternating wedge/rank compression, and rank-zero/Hasse-failure controls. MCT15--MCT16 realize arbitrary fixed tame alternating blocks with one moving prime. MCT17--MCT19 supply point constraints, the quadratic point construction, finite controls, reduced/full primary structure and all finite three-power Selmer groups. MCT20 applies the accepted OpenAI all-prime converse to prove rank one, finite entire Sha, elementary three-primary Sha and all-prime Selmer corank one for every nonsingular target, resolving the former rank-one existence gap. MCT21 supplies exact selected-prime density and the rank-one arithmetic consequence. MCT22 retains a separate hypothesis for the exact BSD leading term. OA1--OA4 are retrospective source-review tasks; acceptance does not complete them or upgrade assurance flags. Kriz diagnostics and RC1--RC8 remain a separate incomplete repair; the point-polynomial prime/Frobenius gate, practical scaling, Frobenius-only constants and sign/review tasks remain open in their own scopes."
+          "explanation": "Canonical full ray pairing: exact basis and local formulas, norm and full evaluators, seven matrix certificates, unrestricted termination, alternating wedge/rank compression, and rank-zero/Hasse-failure controls. MCT15--MCT16 realize arbitrary fixed tame alternating blocks with one moving prime. MCT17--MCT19 supply point constraints, the quadratic point construction, finite controls, reduced/full primary structure and all finite three-power Selmer groups. MCT20 applies the accepted OpenAI all-prime converse to prove rank one, finite entire Sha, elementary three-primary Sha and all-prime Selmer corank one for every nonsingular target, resolving the former rank-one existence gap. MCT21 supplies exact selected-prime density and the rank-one arithmetic consequence. MCT22 retains a separate hypothesis for the exact BSD leading term. OA1--OA4 are retrospective source-review tasks; acceptance does not complete them or upgrade assurance flags. Kriz diagnostics and RC1--RC8 remain a separate incomplete repair; the point-polynomial prime/Frobenius gate, practical scaling, Frobenius-only constants and sign/review tasks remain open in their own scopes. MCT23 gives two December routes, the period cancellation and square."
         },
         {
           "path": "arithmetic/sources/koymans-smith-cubic-twist-pairing-2405.09311v1.pdf",
@@ -1225872,7 +1226575,7 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "sha256": "7562ef60ded86f624b0dc3e0a40200a28668126d6332eeff5c7cd54c918ab3d9",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PRIME-CENTRAL-LIFT",
@@ -1225883,7 +1226586,9 @@
             "ARITH-HECKE-PRIME-THETA-FILTRATION",
             "ARITH-HECKE-SPIN-DIVISOR-TAIL",
             "ARITH-HECKE-SPIN-CONDUCTOR-RANGE",
-            "ARITH-HECKE-SPIN-LARGE-VALUES"
+            "ARITH-HECKE-SPIN-LARGE-VALUES",
+            "ARITH-HECKE-431-ABSOLUTE-THETA",
+            "ARITH-HECKE-431-FULL-SHA-ORDER"
           ],
           "dependencies": [
             "ARITH-HECKE-PAIRING-SUBPRODUCTS",
@@ -1225907,19 +1226612,22 @@
             "EXT-ARITH-OPENAI-ELLIPTIC-RANK",
             "SRC-HECKE-SPIN-DIVISOR-CHECK",
             "EXT-HECKE-SPIN-COMPLETE-MOMENT",
-            "EXT-HECKE-SPIN-SMOOTH-MODULI"
+            "EXT-HECKE-SPIN-SMOOTH-MODULI",
+            "SRC-HECKE-431-CALIBRATION",
+            "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
             "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
             "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
           ],
-          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration. The fixed-divisor sieve gives an unconditional logarithmic bound and isolates the qualitative gain still needed. The conductor and shift counts give unconditional cancellation below a cutoff and necessary large values above it. The individual law remains conditional.",
+          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration. The fixed-divisor sieve gives an unconditional logarithmic bound and isolates the qualitative gain still needed. The conductor and shift counts give unconditional cancellation below a cutoff and necessary large values above it. The individual law remains conditional. The absolute formula uses the exceptional unit case at −3. The relative formula gives full orders conditionally.",
           "statements": [
             {
               "locator": "Lemma (One central evaluation).",
               "kind": "lemma",
-              "line": 94,
+              "line": 95,
               "title": "Lemma (One central evaluation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-CENTRAL-LIFT"
@@ -1225929,7 +1226637,7 @@
             {
               "locator": "Theorem (Octic residue formula).",
               "kind": "theorem",
-              "line": 196,
+              "line": 197,
               "title": "Theorem (Octic residue formula).",
               "nodes": [
                 "ARITH-HECKE-PRIME-OCTIC-SPIN"
@@ -1225939,7 +1226647,7 @@
             {
               "locator": "Theorem (Individual second bits under short character sums).",
               "kind": "theorem",
-              "line": 253,
+              "line": 254,
               "title": "Theorem (Individual second bits under short character sums).",
               "nodes": [
                 "ARITH-HECKE-PRIME-SPIN-LAW"
@@ -1225949,7 +1226657,7 @@
             {
               "locator": "Theorem (Prime isolation with a summable divisor tail).",
               "kind": "theorem",
-              "line": 582,
+              "line": 583,
               "title": "Theorem (Prime isolation with a summable divisor tail).",
               "nodes": [
                 "ARITH-HECKE-SPIN-DIVISOR-TAIL"
@@ -1225959,7 +1226667,7 @@
             {
               "locator": "Theorem (Conductor range without short sums).",
               "kind": "theorem",
-              "line": 882,
+              "line": 883,
               "title": "Theorem (Conductor range without short sums).",
               "nodes": [
                 "ARITH-HECKE-SPIN-CONDUCTOR-RANGE"
@@ -1225969,7 +1226677,7 @@
             {
               "locator": "Theorem (Necessary large values for a prime bias).",
               "kind": "theorem",
-              "line": 894,
+              "line": 895,
               "title": "Theorem (Necessary large values for a prime bias).",
               "nodes": [
                 "ARITH-HECKE-SPIN-LARGE-VALUES"
@@ -1225979,7 +1226687,7 @@
             {
               "locator": "Theorem (Central ratios and the finite prime calculation).",
               "kind": "theorem",
-              "line": 1185,
+              "line": 1186,
               "title": "Theorem (Central ratios and the finite prime calculation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-RATIO"
@@ -1225987,9 +1226695,30 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Absolute calibration at 431).",
+              "kind": "theorem",
+              "line": 1317,
+              "title": "Theorem (Absolute calibration at 431).",
+              "nodes": [
+                "ARITH-HECKE-431-ABSOLUTE-THETA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Full order from the elliptic quotient).",
+              "kind": "corollary",
+              "line": 1385,
+              "title": "Corollary (Full order from the elliptic quotient).",
+              "nodes": [
+                "ARITH-HECKE-431-FULL-SHA-ORDER",
+                "ARITH-HECKE-PRIME-THETA-FILTRATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Corollary (Vanishing and indefinite survival).",
               "kind": "corollary",
-              "line": 1313,
+              "line": 1427,
               "title": "Corollary (Vanishing and indefinite survival).",
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
@@ -1225999,7 +1226728,7 @@
             {
               "locator": "Corollary (Conditional higher filtration from one coefficient).",
               "kind": "corollary",
-              "line": 1347,
+              "line": 1461,
               "title": "Corollary (Conditional higher filtration from one coefficient).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-FILTRATION"
@@ -1226218,6 +1226947,82 @@
           ]
         },
         {
+          "path": "arithmetic/sources/creutz-miller-second-descent-1105.4018v2.pdf",
+          "sha256": "a453154035f4e415ffb997e369d0e5518c95835d31d095038b9b335ff5997c58",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Small-conductor calibration for the quadratic twist by −3 and Mordell curve with R=1.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/openai-strong-elliptic-bsd-2026-12-25.pdf",
+          "sha256": "c63f7ec6b9640ba064c35c20f07a91d25abeb2c61378a792e7b7571e34164a30",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Two separate conditional inputs for the exact leading term and the relative argument.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/openai-abelian-bsd-2026-12-25.pdf",
+          "sha256": "b761ec6c8cb361117e186a701ca1816325b7d13f9411d490afa85f0268181311",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-OPENAI-ABELIAN-BSD"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Conditional formula for the product over both coefficient fields at level 5603.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/openai-equivariant-bsd-2026-12-25.pdf",
+          "sha256": "f0d6e32c0660d6b2723ce2e2db02dc5d00b71ce5018c33767a3fd34531c0ed97",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-OPENAI-NEWFORM-ORDERS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Componentwise ranks and nonvanishing. The local comparison includes ramified twists.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_431_calibration.py",
+          "sha256": "81c0a5a82d885575ad542cc1ab127540e2ae830264a25589c1a06ab61f9229c1",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-431-CALIBRATION"
+          ],
+          "dependencies": [
+            "SRC-HECKE-PRIME-THETA"
+          ],
+          "gaps": [],
+          "explanation": "Direct affine point counts, series bound and norm controls using the existing Brandt line.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/openai-sha-finiteness-2026-12-25.pdf",
+          "sha256": "c974e7961c3599d06bff4dc3f678e13b8e0edfd7b1917304dd6587dad2268852",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "EXT-ARITH-OPENAI-BRAUER-PERIOD"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "December 25 correction of the logarithmic generator budget on p. 479. Theorem 1.1 and Corollary 1.10 are unchanged.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/sources/openai-sha-finiteness-2026-12-19.pdf",
           "sha256": "37b8295c9791446bcef53fa201846a115a2c92cab465f51270330e49e1c9a8ee",
           "role": "imported-source",
@@ -1226256,7 +1227061,7 @@
         },
         {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ea4b200b73e279e32a4c643908b02fe2e09a48e53bd0b6af417c0209b9010956",
+          "sha256": "3db31fa7d1ee3199adfb95e4c5c280c2ee0600e4a2f7629b008a1e73d050403c",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-RANK-TRANSFER",
@@ -1226268,7 +1227073,8 @@
             "ARITH-HECKE-JOINT-TWIST-MOMENTS",
             "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR",
             "ARITH-HECKE-TWIST-KUMMER-LOSS",
-            "ARITH-HECKE-TWIST-STRICT-PLACE"
+            "ARITH-HECKE-TWIST-STRICT-PLACE",
+            "ARITH-HECKE-TWIST-ALL-ORDERS"
           ],
           "dependencies": [
             "ARITH-HECKE-TWIST-RANK-LAW",
@@ -1226298,15 +1227104,16 @@
             "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
             "EXT-HECKE-MARTIN-STRICT",
             "EXT-HECKE-CHARACTER-POINT-HEIGHT",
-            "EXT-HECKE-KUMMER-DUALITY"
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-ARITH-OPENAI-NEWFORM-ORDERS"
           ],
           "gaps": [],
-          "explanation": "Application of the December OpenAI preprints and the split ordinary Sweeting converse. Rank transfer, rational Kummer lines, two periods, negative-sign levels and squarefree stopping. Independent review outstanding. The analytic tail and two moment laws are proved in Volume III, Chapter 9.",
+          "explanation": "Application of the December OpenAI preprints and the split ordinary Sweeting converse. Rank transfer, rational Kummer lines, two periods, negative-sign levels and squarefree stopping. Independent review outstanding. The analytic tail and two moment laws are proved in Volume III, Chapter 9. The component theorem gives an alternative comparison for individual twists of arbitrary corank.",
           "statements": [
             {
               "locator": "Theorem (Ranks of individual twists).",
               "kind": "theorem",
-              "line": 41,
+              "line": 54,
               "title": "Theorem (Ranks of individual twists).",
               "nodes": [
                 "ARITH-HECKE-TWIST-RANK-TRANSFER"
@@ -1226316,7 +1227123,7 @@
             {
               "locator": "Corollary (Joint ranks and two periods).",
               "kind": "corollary",
-              "line": 103,
+              "line": 116,
               "title": "Corollary (Joint ranks and two periods).",
               "nodes": [
                 "ARITH-HECKE-TWIST-TWO-PERIODS"
@@ -1226326,7 +1227133,7 @@
             {
               "locator": "Corollary (Coincidence of rational lines).",
               "kind": "corollary",
-              "line": 131,
+              "line": 144,
               "title": "Corollary (Coincidence of rational lines).",
               "nodes": [
                 "ARITH-HECKE-RATIONAL-LINES"
@@ -1226334,9 +1227141,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (All orders from the newform component).",
+              "kind": "theorem",
+              "line": 182,
+              "title": "Theorem (All orders from the newform component).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-ALL-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (A uniform analytic tail).",
               "kind": "theorem",
-              "line": 169,
+              "line": 219,
               "title": "Theorem (A uniform analytic tail).",
               "nodes": [
                 "ARITH-HECKE-TWIST-ANALYTIC-TAIL"
@@ -1226346,7 +1227163,7 @@
             {
               "locator": "Corollary (Moments and the choice of height).",
               "kind": "corollary",
-              "line": 198,
+              "line": 248,
               "title": "Corollary (Moments and the choice of height).",
               "nodes": [
                 "ARITH-HECKE-JOINT-TWIST-MOMENTS",
@@ -1226357,7 +1227174,7 @@
             {
               "locator": "Corollary (A rank-one lower bound).",
               "kind": "corollary",
-              "line": 215,
+              "line": 265,
               "title": "Corollary (A rank-one lower bound).",
               "nodes": [
                 "ARITH-HECKE-CONDUCTOR-RANK-ONE"
@@ -1226367,7 +1227184,7 @@
             {
               "locator": "Corollary (Stopping or two rational points).",
               "kind": "corollary",
-              "line": 252,
+              "line": 302,
               "title": "Corollary (Stopping or two rational points).",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-DECISION"
@@ -1226377,7 +1227194,7 @@
             {
               "locator": "Proposition (The exact loss in passing to rational points).",
               "kind": "proposition",
-              "line": 331,
+              "line": 381,
               "title": "Proposition (The exact loss in passing to rational points).",
               "nodes": [
                 "ARITH-HECKE-TWIST-KUMMER-LOSS"
@@ -1226387,7 +1227204,7 @@
             {
               "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs).",
               "kind": "theorem",
-              "line": 383,
+              "line": 433,
               "title": "Theorem (Transfer at a single strict place, subject to the two preprint inputs).",
               "nodes": [
                 "ARITH-HECKE-TWIST-STRICT-PLACE"
@@ -1230472,12 +1231289,12 @@
         },
         {
           "path": "../results/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "cf8a292b7a88f44301bde48c6f9b10fbb324232f2435a2cac5b3ef83b3591ac6",
+          "sha256": "508919181143a4db604a14d3aa0140b0e33c03576afb3dd1abe8360422d22c87",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Working series, typesetting and reproducibility information. The mathematical evidence remains with the corresponding Hecke research results.",
+          "explanation": "Working series, typesetting and reproducibility information. The mathematical evidence remains with the corresponding Hecke research results. Correction notice for the class sum in Volume IV §8.",
           "statements": []
         },
         {
@@ -1233696,14 +1234513,15 @@
         },
         {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "12c561d9dad7630f4182c1ba9e15af42c0453922e054d580d5c733131044de9e",
+          "sha256": "b2d93444ea620c0c99d35c8be7d20d80024ef3013a48949836640d96e47af713",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-LOG-TRANSFER",
             "ARITH-HECKE-TWIST-LOG-HISTORIES",
             "ARITH-HECKE-TWIST-LOG-SHIFT",
             "ARITH-HECKE-TWIST-LOG-UPPER",
-            "ARITH-HECKE-TWIST-LOG-SPACING"
+            "ARITH-HECKE-TWIST-LOG-SPACING",
+            "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT"
           ],
           "dependencies": [
             "EXT-HECKE-LOG-BAER-SUM",
@@ -1233719,12 +1234537,13 @@
             "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
             "EXT-HECKE-LOG-POSITIVITY",
             "ARITH-HECKE-JOINT-PRIMARY-5603",
-            "ARITH-HECKE-RATIONAL-LINES"
+            "ARITH-HECKE-RATIONAL-LINES",
+            "EXT-ARITH-OPENAI-ABELIAN-BSD"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-TWIST-LOG-CENTRE"
           ],
-          "explanation": "Gaussian fluctuations of shifted values with finite arithmetic conditions, central upper tails and a reduction to individual marginal laws. The full central limit remains open.",
+          "explanation": "Gaussian fluctuations of shifted values with finite arithmetic conditions, central upper tails and a reduction to individual marginal laws. The full central limit remains open. A single arithmetic lower bound suffices for all conjugates.",
           "statements": [
             {
               "locator": "Theorem (Transfer from individual laws to marked joint laws).",
@@ -1233767,9 +1234586,19 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "locator": "Proposition (Product of the two BSD expressions).",
               "kind": "proposition",
               "line": 674,
+              "title": "Proposition (Product of the two BSD expressions).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-BSD-PRODUCT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "kind": "proposition",
+              "line": 737,
               "title": "Proposition (A necessary and sufficient spacing test under GRH).",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
@@ -1236316,7 +1237145,7 @@
         },
         {
           "path": "arithmetic/HECKE_FIXED_MARKS.md",
-          "sha256": "5ff4e9c256162071bd6b5a52263f45adc474bac4a4b20755eddd15790eaa1953",
+          "sha256": "e179eae803587f1030782aecda64a10966a24fba95d69e361a4050bbce914cdb",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-FIXED-MARK-TEST",
@@ -1236343,10 +1237172,11 @@
             "ARITH-HECKE-PRIME-THETA-FILTRATION",
             "ARITH-HECKE-PRIME-PAIRING",
             "SRC-HECKE-PRIME-THETA",
-            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+            "ARITH-HECKE-431-FULL-SHA-ORDER"
           ],
           "gaps": [],
-          "explanation": "A singleton count and a scan of correlations detect exceptions to the marked table law. Includes a smaller search range, a bound with constant, conditional convergence and a finite screen on successive prime ranges.",
+          "explanation": "A singleton count and a scan of correlations detect exceptions to the marked table law. Includes a smaller search range, a bound with constant, conditional convergence and a finite screen on successive prime ranges. The relative comparison also applies to the 185 products.",
           "statements": [
             {
               "locator": "Theorem (Exact criterion for an exceptional mark).",

@@ -34,8 +34,10 @@ rank one, finite entire \(\Sha\), and
 \(\Sha[3^\infty]\cong(\mathbf Z/3)^{2r}\).
 MCT21 sums the matrix densities: the nonsingular fixed blocks have
 prime density \(\delta_r=\frac1{12}\prod_{j=1}^r(1-3^{-(2j-1)})\).
-MCT22 adds the full BSD formula conditionally on the exact low-corank
-theorem of OpenAI. These are densities in the moving prime for fixed
+MCT22 gives the leading term assuming the October low-corank formula.
+[MCT23](#two-december-routes-and-the-exact-square) gives a separate
+December route and isolates a square after scaling the derivative.
+These are densities in the moving prime for fixed
 \(r,R_0\). The converse is an accepted external theorem input;
 its remaining proof review is separate from that acceptance. The
 exact leading-term theorem remains a conditional input.
@@ -2185,7 +2187,7 @@ the Tor/cokernel obstruction at the shifted character.
 No such result has been proved here. The literal-kernel
 contradiction (RC4) prevents accepting the printed terminal
 chain unchanged. MCT20 instead uses the separate accepted all-prime
-converse; MCT22's exact leading-term formula remains conditional.
+converse; the extra leading-term comparison is addressed in MCT22–MCT23.
 
 ### Selected all-prime route: application and proof audit
 
@@ -2277,8 +2279,7 @@ status using that cited input. The former converse hypothesis and
 rank-one infinitude gap are resolved by this route. OA1--OA4 remain
 open proof-review tasks; acceptance does not assert their completion,
 independent replay, formal verification or external review. Kriz
-repair is not required. MCT22 remains conditional only on the separate
-exact leading-term input. Formula (50) still shows why finite descent
+repair is not required. MCT22 still needs a leading-term input. MCT23 gives another route. Formula (50) still shows why finite descent
 group types alone could not have distinguished the two alternatives;
 the accepted converse supplies the additional arithmetic conclusion.
 
@@ -2408,6 +2409,71 @@ asserted by (54), not of the unnormalized real derivative. Full Selmer
 corank one at every prime already follows from MCT20, independently
 of this additional leading-term assumption.
 
+### Two December routes and the exact square
+
+**Corollary MCT23 (normalised derivative on the selected primes).**
+Using the [December elliptic formula, Theorem 1.1](sources/openai-strong-elliptic-bsd-2026-12-25.pdf),
+MCT22 holds and for every selected \(R=R_0q\),
+\[
+   \frac{\sqrt[3]{R} L'(E_R,1)}
+        {\Omega_{E_1}\operatorname{Reg}_{E_R}}
+      = (3^r b_R)^2,\qquad b_R\in\mathbf Z_{>0},\quad 3\nmid b_R.       \tag{56}
+\]
+The weaker equal-rank quotient comparison of Theorem 1.8 in the same
+paper also suffices given the December 19 finiteness and rank inputs.
+Neither argument requires accepting the proof in the October paper.
+
+**Proof.** For any rational elliptic curve, finiteness in Theorem 1.1
+kills the divisible part of every primary Sha group. In the full
+Kummer sequence the Selmer corank at any prime is therefore the
+rational rank. The order and formula in that theorem give exactly
+the mathematical low-corank assertion in MCT22 at corank zero or
+one, including the additive CM case. The height for \(2[0]\)
+is the limit in (54) since \(x\) has pole divisor \(2[0]\).
+In particular MCT19 gives rank one, the finite residual group in
+(50) is all of three-primary Sha and MCT21 counts the primes. No
+point of known index is required.
+
+Here is a second route that only needs the quotient in
+[Theorem 1.8, p. 7](sources/openai-strong-elliptic-bsd-2026-12-25.pdf#page=7).
+Use [finiteness](sources/openai-sha-finiteness-2026-12-25.pdf)
+and [rank equality](sources/openai-elliptic-bsd-rank-2026-12-19.pdf),
+both Theorem 1.1, with MCT19. Compare with \(E_1:y^2=x^3-2\).
+By [MS1 and (4)](MORDELL_INERT_PRIME_SELMER_MOMENTS.md) this
+curve has three-Selmer dimension one and conductor 1728.
+For both \(E_1\) and \(E_R\) there is no rational torsion. Indeed
+11 and 17 are good by MCT16 (17 splits in the quadratic field).
+Cubing permutes both residue fields, so the two group orders are
+12 and 18. Prime-to-residue-characteristic injection leaves only
+2 and 3. Neither \(2\) nor \(2R^2\) is a cube, and both kernel
+lines of the three-isogeny sequence have nontrivial quadratic
+characters by MS1. Thus \((3,5)\) on \(E_1\) gives rank one,
+and the analytic rank is also one. Now
+[Creutz–Miller, Theorem 1.1](sources/creutz-miller-second-descent-1105.4018v2.pdf#page=2)
+gives the exact formula for \(E_1\). Their regulator uses the
+standard canonical height pairing on the free lattice, with
+diagonal the canonical \(x\)-height. The curves are geometrically
+isomorphic by scaling \(x,y\) by \(R^{2/3},R\). For the quotient
+the rational ranks agree and the analytic zeros are simple.
+Its value is the ratio of derivatives, so cancellation of the
+known formula for \(E_1\) gives (54).
+
+Finally \(R\equiv5\bmod9\) by MCT16. The minimal models and
+local calculations in MS1 and (4) give type II at 2 and 3,
+and type IV with Tamagawa number one at each prime dividing \(R\).
+The positive real scaling just used pulls the minimal differential
+back to \(R^{-1/3}\) times that of \(E_1\). The left hand side of
+(56) thus equals \(\#\Sha(E_R)\). This order is a square by
+the perfect alternating pairing on finite elliptic Sha, and its
+three-part is exactly \(3^{2r}\) by (50). This proves (56).
+
+The two routes use distinct statements of the same preprint. The
+quotient proof on pp. 6–7 uses Theorem 1.7 and the harmonic comparison
+(1.2). The absolute proof on p. 7 also calibrates ranks zero and one.
+The statement and application checks here do not verify the synthetic
+cohomology construction, the higher sample comparisons or any Lean
+proof. The proof audit for the October route remains separate.
+
 ### Exact leading-term source interface and audit boundary
 
 The retained [exact BSD preprint](sources/openai-exact-bsd-low-selmer-corank-2026-10-07.pdf)
@@ -2442,8 +2508,7 @@ describes mixed verification stages and possible issues in unformalized
 results. No formal verification or external review of these inputs is
 claimed. The outstanding source reviews are retained explicitly.
 MCT20 and MCT21's arithmetic consequence use the accepted external
-converse; MCT21's matrix count does not need it. MCT22's exact BSD
-formula remains conditional on its separate, unaccepted input.
+converse; MCT21's matrix count does not need it. MCT22’s October route still requires its own separate input.
 
 The [density verifier](verify_mordell_prime_density.py) exhaustively
 enumerates the alternating matrices in dimensions 2 and 4, compares

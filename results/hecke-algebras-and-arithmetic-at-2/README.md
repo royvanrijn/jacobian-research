@@ -56,6 +56,13 @@ For the embedding-dimension question, [I.1 §2.5](volume-i/01-method/fricke.tex)
 
 Volume V keeps the paired surfaces and the distribution theorem together. The test for Brauer obstructions on the locally soluble surfaces for [all signed parameters](../../research/arithmetic/HECKE_KUMMER_SIGNS.md) and the [octic refinements](../../research/arithmetic/HECKE_KUMMER_OCTICS.md) remain in the research notes.
 
+**Correction to Volume IV §8.** In the proof of the central ratios,
+the class sum equals \(C_r\). The two embedding packets already
+cancel the factor \(1/2\) in the definition of the coefficient.
+The extra division by two in the text cancels in every ratio.
+See the [packet count and absolute calibration](../../research/arithmetic/HECKE_PRIME_SPIN.md#absolute-central-values-and-full-group-orders).
+The deposited editions are unchanged.
+
 ## Where the proofs live
 
 [Volume I](volume-i/) contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III, IV or V identifies a volume. The twelve supplementary proofs retain their original numbers P1–P6 and P9–P14. The [deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) contains the [proofs of P7 and P8](../../research/arithmetic/hecke-comparison/proofs.tex) on the ordinary unit in odd characteristic and on two chains at Hilbert prime level. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
