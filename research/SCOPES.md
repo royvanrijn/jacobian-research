@@ -115614,6 +115614,8 @@ On squarefree supports the first possible bit counts perfect matchings in the 43
 
 A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
 
+Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md)
@@ -116079,6 +116081,62 @@ A fixed four-prime test modulo eight reads independent uniform cuts. The resulti
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Expand the edge factors and count one free colour per component. All eight subsets of the triangle checked against direct four-colour counts. No uniform error term or efficiency claim.
+
+### COMB-THETA-WORD-CLASSES
+
+[One Frobenius class per codeword with the same abelian restriction](combinatorics/THETA_PATTERNS.md)
+
+**Exact scope:** For the rank b theta reading on q=3 mod 4 with (q/431)=−1, the b data primes give a fixed field of degree 12 times 4^b, with maximal abelian subfield Q(sqrt(−431),i) of conductor 1724. Each word has a single class of size 3 times 2^b. Within each eligible unit residue modulo any multiple of 1724 its prime density among all primes is 1/(2^b phi(L)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The transposition coinvariants classify conjugacy above the two signs. Checked abstract orbits for b=0 through 4.
+
+### COMB-THETA-PRIME-PATTERNS
+
+[Independent codewords on finite-complexity prime constellations](combinatorics/THETA_PATTERNS.md)
+
+**Exact scope:** For fixed code, field, modulus and pairwise nonproportional nonzero linear parts, with O(N) intercepts and convex boxes or bodies, each ordered list contributes the same factor |C|^(−t) to the prime-pattern main term. A positive-volume region of order N^s and the joint unit and sign test at the finite modulus plus no outside fixed prime divisor give the product law. Ordinary prime admissibility alone need not suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Applied the unconditional Artin symbol theorem of Frei and Tinková, equations (1.10) and (1.15), with the same field everywhere. Removed higher powers, collisions and logarithmic weights. No uniform assertion for growing pattern length.
+
+### COMB-THETA-WORD-PROGRESSIONS
+
+[Arbitrary ordered lists of codewords on prime progressions](combinatorics/THETA_PATTERNS.md)
+
+**Exact scope:** One fixed theta reading per code realizes every finite ordered word list, with repetitions, along infinitely many increasing prime arithmetic progressions in any single eligible residue modulo 1724. For fixed length t the relative frequency among those progressions tends to |C|^(−t). Both start and difference vary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit local factors and exact lattice counts in Sage 10.9 on a progression of difference 5172 and an additive parallelogram, compared to cubic readings at 24 indices.
+
+### COMB-THETA-WORD-SUMS
+
+[Three prescribed codewords at every large admissible prime sum](combinatorics/THETA_PATTERNS.md)
+
+**Exact scope:** For each fixed binary code every sufficiently large N=1 modulo four is a sum of three distinct primes q=3 modulo four with (q/431)=−1 carrying any ordered triple of codewords. Each triple has limiting share |C|^(−3) among eligible ordered representations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uniform O(N) intercept application, quadratic character count and finite control of all 431 target residues. No numerical onset.
 
 ### COMB-CDC-431
 

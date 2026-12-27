@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22028 claim/source nodes, 17828 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 21035.
+The graph contains 22032 claim/source nodes, 17832 implication rules and 152 documented equivalence components. conditional: 199; falsified: 49; open: 745; proved: 21039.
 
 The complete endpoint inventory contains 940 records. Curated topic obligation lists omit 142 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -13258,6 +13258,8 @@ On squarefree supports the first possible bit counts perfect matchings in the 43
 
 A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
 
+Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [COMB-PETERSEN-52](combinatorics/PETERSEN_52.md) | proved | complete | none in declared routes |
@@ -13293,6 +13295,10 @@ A fixed four-prime test modulo eight reads independent uniform cuts. The resulti
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-POTTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-WORD-CLASSES](combinatorics/THETA_PATTERNS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-PRIME-PATTERNS](combinatorics/THETA_PATTERNS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-WORD-PROGRESSIONS](combinatorics/THETA_PATTERNS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-WORD-SUMS](combinatorics/THETA_PATTERNS.md) | proved | partial | none in declared routes |
 | [COMB-CDC-431](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-BF-COUNTS](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
 | [COMB-BF-SPLIT](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
@@ -13918,7 +13924,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 85 routes (115 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 85 routes (119 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

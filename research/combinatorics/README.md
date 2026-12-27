@@ -41,6 +41,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
 | Potts partition functions and chromatic polynomials from prime densities | Internal result | proved | [Source](THETA_CUTS.md) |
+| One Frobenius class per codeword with the same abelian restriction | Internal result | proved | [Source](THETA_PATTERNS.md) |
+| Independent codewords on finite-complexity prime constellations | Internal result | proved | [Source](THETA_PATTERNS.md) |
+| Arbitrary ordered lists of codewords on prime progressions | Internal result | proved | [Source](THETA_PATTERNS.md) |
+| Three prescribed codewords at every large admissible prime sum | Internal result | proved | [Source](THETA_PATTERNS.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
 | One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
@@ -102,6 +106,7 @@ Scope limits:
 - For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
 - On squarefree supports the first possible bit counts perfect matchings in the 431 graph. With one varying prime, the resulting joint laws are exactly the uniform laws on binary linear codes. Densities keep the old primes fixed.
 - A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities, without a uniform bound on the prime cutoff.
+- Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
 
 Tracked obligations (computed states):
 
