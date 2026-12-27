@@ -159703,7 +159703,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Theorem (Two-Selmer near-companionship)."
             },
             {
@@ -159732,7 +159732,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Theorem (Exact simultaneous dimensions)."
             }
           ]
@@ -159759,8 +159759,56 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Proposition (A common twist at 431)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+          "title": "Rank zero and exact two-primary Tate–Shafarevich groups with restricted ramification",
+          "state": "proved",
+          "scope": "Over any number field K let E[2] have full S3 image and dim Sel₂(E/K)=2a. For every finite abelian two-group B of two-rank b and exponent 2^h, infinitely many twists have rank zero and Sha[2^∞] isomorphic to B ⊕ B. They are square on a prescribed finite set covering infinity, two and bad reduction. Nonempty pairwise coprime squarefree principal ideals use exactly |b−a| split primes and at most h+1 three-cycle primes. The split count is minimal among twists with only these two types and the fixed local squares.",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by local changes of dimension two, a ray prime and simultaneous prescription. Termination excludes divisible elements. Smith II already implies the single-curve existence without the support restriction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "locator": "Theorem (Exact two-primary groups with restricted ramification)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
+          "title": "Exact two-primary groups for a common multiplier over a number field",
+          "state": "proved",
+          "scope": "For twists of a full S3 elliptic curve over K with labels distinct modulo the sign squareclass, fix local values as in (3) giving even parities. Any list of doubled finite abelian two-groups occurs as the full two-primary Sha with rank zero for infinitely many common multipliers. The binary spaces can be made independent with sum disjoint from any fixed finite-dimensional subspace of H¹(K,V).",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The direct sum supplied by the dimension theorem gives injective exterior squares throughout the prescribed histories. The bounded-support assertion for a single curve is not imposed simultaneously.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "locator": "Theorem (Simultaneous exact two-primary groups)."
             }
           ]
         },
@@ -159771,25 +159819,20 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "dependency_coverage": "complete",
+          "dependency_coverage": "partial",
           "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
           "state": "proved",
           "evidence": [],
           "id": "ARITH-HECKE-SPECTRUM-TOWER",
-          "title": "Prescribing two-primary groups on every nonempty finite product",
-          "scope": "For any full S3 elliptic curve over Q of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent positive coprime squareclasses give rank zero and B_I plus B_I for primary Sha on every nonempty finite product indexed by I. Binary spaces form a direct sum together with the original. The 431 seed also gives rank zero over every finite subfield.",
+          "title": "Independent two-primary groups on every nonempty finite product over a number field",
+          "scope": "Over any number field, for a full S3 elliptic curve of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent squareclasses give rank zero and Sha[2^∞] isomorphic to B_I ⊕ B_I for each nonempty finite product. The generators are square at prescribed places and have pairwise coprime squarefree principal ideals. Binary spaces form a direct sum including the original. Rank stays constant over finite intermediate fields, hence is zero for the 431 seed.",
           "proof_type": "written",
-          "verification_note": "Uses the algebraic comparisons of IV G and H in successive prime limits. Extra pairwise local squares preserve the trivial local character at all previously differenced places. No use of conductor-ordered uniformity. Internal argument only.",
+          "verification_note": "Apply the finite-list prescription once at each largest index, protecting all earlier supports. This uses finite averages, with no bound uniform in the index. Internal proof only.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Corollary (Independent prescription on all finite products)."
-            },
-            {
-              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
-              "locator": "Which part of the simultaneous pairing argument is needed?"
             }
           ]
         },
@@ -159962,7 +160005,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Proposition (Character relations at arbitrary degree)."
             },
             {
@@ -159979,19 +160022,19 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "dependency_coverage": "complete",
+          "dependency_coverage": "partial",
           "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
           "state": "proved",
           "evidence": [],
           "id": "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
-          "title": "All prescribed character groups above the degree in one tower",
-          "scope": "For any full S3 elliptic curve over Q of rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. A totally real tower realises every assignment simultaneously. For every finite subfield of degree n the curve has rank zero and nX is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.",
+          "title": "Prescribing all character groups above the degree in a tower over a number field",
+          "scope": "For any elliptic curve over a number field K with full S3 image at two, rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. The generators can be square at any fixed finite set. Every finite intermediate field F of degree n has rank zero and nX(E/F) is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.",
           "proof_type": "written",
-          "verification_note": "Written construction with private split inertia coordinates, distinct squareclasses modulo sign and independent wedges. Uses successive limits only. The groups killed by the field degree are not reconstructed. Internal review only.",
+          "verification_note": "The general argument uses independent binary spaces, disjointness from the residual field and signed restrictions. Volume V states the rational case. The factors killed by the degree are not recovered.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Theorem (Simultaneous prescription above the degree)."
             },
             {
@@ -160549,7 +160592,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Theorem (Keeping the old Selmer classes)."
             },
             {
@@ -160578,7 +160621,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Corollary (Simultaneous rational Kummer images)."
             }
           ]
@@ -160602,12 +160645,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Theorem (Common ratios of a binary quartic)."
             },
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Checks and comparison"
             },
             {
@@ -160636,7 +160679,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
               "locator": "Theorem (A first pairing test for rational lines)."
             },
             {
@@ -162983,7 +163026,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
               "locator": "Proposition (Difference on common lower lifts)."
             }
           ]
@@ -163007,8 +163050,32 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
               "locator": "Corollary (Four-Selmer detection over number fields)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
+          "title": "Prescribing successive alternating forms over number fields",
+          "state": "proved",
+          "scope": "For a finite list of elliptic curves with a common marked full S3 module at two, assume the sum map from the exterior squares of the binary Selmer spaces into the exterior square of H¹(K,V) is injective. For each h≥1 prescribe any h alternating forms per curve on successive radicals. Infinitely many common twists square at a given finite set covering bad, infinite and dyadic places and ramified at exactly h fresh three-cycle primes realise the marked histories.",
+          "canonical_source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal finite averaging proof. Each test includes its exact preceding history. No density statement or assertion for cancelling wedges. The comparison on Weil restrictions and the simultaneous error choice await independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
+              "locator": "Theorem (Simultaneous prescription of higher pairings)."
             }
           ]
         },
@@ -163026,12 +163093,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal proof via Morgan Proposition 3.3, the comparison of Theorem H and finite averages. Nonzero projected total wedge is required throughout. No asymptotic in conductor order.",
+          "verification_note": "The single-curve zero history of the simultaneous prescription. The direct Morgan argument at height one does not require the prime count.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
               "locator": "Lemma (Prescribing zero forms)."
             }
           ]
@@ -163055,7 +163122,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
               "locator": "Theorem (Unbounded separation at the first differing level)."
             }
           ]
@@ -163079,7 +163146,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-              "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
               "locator": "Theorem (Two-power near-companions)."
             }
           ]
@@ -164249,7 +164316,7 @@
         {
           "node": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
           "kind": "verification",
-          "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.",
+          "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.",
           "source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md"
         },
         {
@@ -164469,7 +164536,8 @@
         "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.",
         "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.",
         "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.",
-        "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families."
+        "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
+        "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -488819,7 +488887,7 @@
           },
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
             "locator": "Character relations at arbitrary degree, Corollary 4.9 on signed restriction and trace"
           }
         ],
@@ -490876,7 +490944,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
             "locator": "The two local choices, KMR"
           }
         ],
@@ -491990,7 +492058,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
             "locator": "Theorem (A first pairing test for rational lines)."
           }
         ],
@@ -492008,7 +492076,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+            "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
             "locator": "An exact point predicate under the parity hypothesis"
           }
         ],
@@ -511676,7 +511744,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
             "locator": "Theorem (Two-power near-companions)."
           }
         ]
@@ -511694,7 +511762,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
             "locator": "The direct argument at height one"
           }
         ]
@@ -511712,7 +511780,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
             "locator": "Theorem (Unbounded separation at the first differing level)."
           }
         ]
@@ -511731,7 +511799,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
             "locator": "Theorem (Unbounded separation at the first differing level)."
           }
         ]
@@ -511739,7 +511807,7 @@
       {
         "id": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
         "title": "Review the two-power near-companion proof over number fields",
-        "scope": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.",
+        "scope": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -511750,11 +511818,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-            "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+            "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
             "locator": "Scope and review"
           }
         ],
-        "next_action": "Check the isogeny comparison on the paired Weil restrictions and the common distribution for all off-diagonal terms, then reconstruct the local Kummer comparison and the uniform dimension bound."
+        "next_action": "Check the comparison on the paired Weil restrictions and the common distribution for all off-diagonal terms. Audit the signed Fourier inversion on successive radicals, then check the local comparison and the uniform dimension bound."
       },
       {
         "id": "SRC-HECKE-WATKINS-SPLIT",
@@ -778953,7 +779021,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Theorem (Two-Selmer near-companionship)."
         }
       },
@@ -778974,7 +779042,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Theorem (Exact simultaneous dimensions)."
         }
       },
@@ -778990,28 +779058,59 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Proposition (A common twist at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-RESTRICTED-RAMIFICATION",
+        "premises": [
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "locator": "Theorem (Exact two-primary groups with restricted ramification)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-COMMON-MULTIPLIER",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+          "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "locator": "Theorem (Simultaneous exact two-primary groups)."
         }
       },
       {
         "id": "RULE-HECKE-SPECTRUM-TOWER",
         "premises": [
+          "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
           "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
-          "ARITH-HECKE-SPECTRUM-431",
-          "EXT-HECKE-MORGAN-PRIME-TWIST",
-          "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
-          "SRC-HECKE-SEL-WEIL-PAIR",
-          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
-          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          "ARITH-HECKE-SPECTRUM-431"
         ],
         "conclusion": "ARITH-HECKE-SPECTRUM-TOWER",
         "status": "proved",
-        "dependency_coverage": "complete",
+        "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Corollary (Independent prescription on all finite products)."
         }
       },
@@ -779978,15 +780077,16 @@
         "id": "RULE-HECKE-SHA-PRESCRIBED-TOWER",
         "premises": [
           "ARITH-HECKE-SPECTRUM-TOWER",
-          "ARITH-HECKE-SHA-DEGREE-IMAGE"
+          "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION"
         ],
         "conclusion": "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
         "status": "proved",
-        "dependency_coverage": "complete",
+        "dependency_coverage": "partial",
         "proof": {
-          "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
-          "sha256": "ef8d4c2c12c2a3362adf5625cc805e35defc81c3ee70897a1dae8a2476a40a97",
-          "locator": "th:prescribetower"
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+          "locator": "Theorem (Simultaneous prescription above the degree)."
         }
       },
       {
@@ -780392,7 +780492,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Theorem (Keeping the old Selmer classes)."
         }
       },
@@ -780416,7 +780516,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Corollary (Simultaneous rational Kummer images)."
         }
       },
@@ -780434,7 +780534,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Theorem (Common ratios of a binary quartic)."
         }
       },
@@ -780457,7 +780557,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "locator": "Theorem (A first pairing test for rational lines)."
         }
       },
@@ -796063,7 +796163,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "locator": "Proposition (Difference on common lower lifts)."
         }
       },
@@ -796086,24 +796186,39 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "locator": "Corollary (Four-Selmer detection over number fields)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-NUMBER-FIELD-PAIRINGS",
+        "premises": [
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
+          "locator": "Theorem (Simultaneous prescription of higher pairings)."
         }
       },
       {
         "id": "RULE-HECKE-ONE-CURVE-HIGHER-LIFTS",
         "premises": [
-          "EXT-HECKE-MORGAN-PRIME-TWIST",
-          "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+          "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
         ],
         "conclusion": "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "locator": "Lemma (Prescribing zero forms)."
         }
       },
@@ -796123,7 +796238,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "locator": "Theorem (Unbounded separation at the first differing level)."
         }
       },
@@ -796140,7 +796255,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "locator": "Theorem (Two-power near-companions)."
         }
       },
@@ -796154,7 +796269,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "locator": "Deduction for near-companions"
         }
       },
@@ -829537,7 +829652,8 @@
                 "ARITH-HECKE-SPECTRUM-NEAR",
                 "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
-                "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+                "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION"
               ]
             },
             {
@@ -832728,7 +832844,8 @@
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR",
                 "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
-                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION"
               ]
             },
             {
@@ -887260,7 +887377,8 @@
               "nodes": [
                 "EXT-HECKE-TRANSPOSE-EVALUATIONS",
                 "ARITH-HECKE-SPECTRUM-NEAR",
-                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS"
+                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION"
               ]
             },
             {
@@ -913552,7 +913670,8 @@
                 "EXT-HECKE-ISOTROPIC-SWITCH",
                 "ARITH-HECKE-SPECTRUM-NEAR",
                 "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
-                "ARITH-HECKE-SPECTRUM-431"
+                "ARITH-HECKE-SPECTRUM-431",
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION"
               ]
             },
             {
@@ -913626,7 +913745,8 @@
             "https://arxiv.org/pdf/2207.05674#page=33",
             "https://arxiv.org/pdf/2207.05674v2#page=65",
             "https://arxiv.org/pdf/2207.05674v2",
-            "https://arxiv.org/pdf/2207.05674v2#page=33"
+            "https://arxiv.org/pdf/2207.05674v2#page=33",
+            "https://arxiv.org/pdf/2207.05674#page=23"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -913826,7 +913946,17 @@
               "locator": "A finite averaging argument for all heights",
               "role": "context",
               "nodes": [
-                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS"
+                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+                "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Comparison with the distribution theorem, Definition 4.3 and Example 4.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+                "ARITH-HECKE-SHA-COMMON-MULTIPLIER"
               ]
             }
           ],
@@ -914379,7 +914509,7 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
-                "ARITH-HECKE-SPECTRUM-TOWER"
+                "ARITH-HECKE-KUMMER-POINTS"
               ]
             },
             {
@@ -914475,7 +914605,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
-                "EXT-HECKE-RADO-RELAXED-LIFT"
+                "EXT-HECKE-RADO-RELAXED-LIFT",
+                "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
               ]
             }
           ],
@@ -915217,7 +915348,7 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
-                "ARITH-HECKE-SPECTRUM-TOWER"
+                "ARITH-HECKE-KUMMER-POINTS"
               ]
             },
             {
@@ -915320,7 +915451,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
-                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS"
+                "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
+                "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
               ]
             }
           ],
@@ -916176,7 +916308,7 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read Definitions 2.2–2.4, Theorem 2.6, Definitions 2.7–2.10, Case 2.13, Theorem 2.14 and the parity discussion in §10.1. Uses the abstract module with local twists fixed. All ratio and universal-class checks specific to the summand are in P11.1. Checked the moments in Propositions 10.3 and 10.4 and their use on p. 61. Volume III, P11 supplies the signed interpolation estimate used there and counts the finite alternating transition by its radical. It uses the random-matrix definition of Smith I, Definition 4.17, throughout. Checked (5.2)–(5.3), Propositions 6.6, 6.8 and 6.11, Definition 7.2, Assumption 7.6 and Proposition 7.7, with the grid bounds of §§8–10. Full ramification and absence of cancellable maps on the original powers justify taking subsets. On mixed signs the extra test at 13 is a prescribed vector in one residual local line. Its use to condition on the larger factor is in the joint proof, not a quoted distribution theorem.",
+          "verification_basis": "Read Definitions 2.2–2.4, Theorem 2.6, Definitions 2.7–2.10, Case 2.13, Theorem 2.14 and the parity discussion in §10.1. Uses the abstract module with local twists fixed. All ratio and universal-class checks specific to the summand are in P11.1. Checked the moments in Propositions 10.3 and 10.4 and their use on p. 61. Volume III, P11 supplies the signed interpolation estimate used there and counts the finite alternating transition by its radical. It uses the random-matrix definition of Smith I, Definition 4.17, throughout. Checked (5.2)–(5.3), Propositions 6.6, 6.8 and 6.11, Definition 7.2, Assumption 7.6 and Proposition 7.7, with the grid bounds of §§8–10. Full ramification and absence of cancellable maps on the original powers justify taking subsets. On mixed signs the extra test at 13 is a prescribed vector in one residual local line. Its use to condition on the larger factor is in the joint proof, not a quoted distribution theorem. Checked the full S3 example on p. 12 and the rank definition on p. 6. The positive mass of an even path ending at zero uses the random alternating matrix definition in Case 2.13.",
           "uses": [
             {
               "path": "arithmetic/HECKE_PRIME_DEPTH.md",
@@ -916297,6 +916429,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Comparison with the distribution theorem, Case 2.13, Theorem 2.14 and Example 3.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+                "ARITH-HECKE-SHA-COMMON-MULTIPLIER"
               ]
             }
           ]
@@ -920751,7 +920892,7 @@
           "id": "REF-HECKE-KIM-YU-SHA-GROWTH",
           "title": "Growth of Tate–Shafarevich groups under quadratic twists",
           "title_status": "source_title",
-          "citation": "Minseok Kim and Myungjun Yu, arXiv:2612.30264, Theorem 2.",
+          "citation": "Minseok Kim and Myungjun Yu, arXiv:2612.30264v1, Theorem 2, Corollary 4 and Remark 5.",
           "identifiers": {
             "arxiv": "2612.30264"
           },
@@ -920763,15 +920904,17 @@
           "uses": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "locator": "Exact primary groups on an infinite character group",
+              "locator": "Comparison with the distribution theorem",
               "role": "context",
               "nodes": [
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+                "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
                 "ARITH-HECKE-SPECTRUM-TOWER"
               ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the definition of the first pairing rank and Theorem 2 for a single elliptic curve over a number field. Comparison only."
+          "verification_basis": "Read the first pairing rank definition, dimension and rank increments for arbitrary elliptic curves, elementary direct summand, rank bound and comparison with Smith on pp. 2–5."
         },
         {
           "id": "REF-COMB-SNARK-ODDNESS",
@@ -934425,6 +934568,49 @@
               "path": "arithmetic/HECKE_431_ORDINARY.md",
               "sha256": "94e16cc8b2f7b83342fae0b1da5de739b92b039baef1d226fb0355eac93facca",
               "locator": "Comparison with the ordinary Selmer group, (12)–(14)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-SHA-NUMBER-FIELDS",
+          "title": "Exact two-primary groups on individual twists over a number field",
+          "nodes": [
+            "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+            "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
+            "ARITH-HECKE-SPECTRUM-TOWER"
+          ],
+          "relation": "classical_corollary",
+          "application": "Ignoring support and simultaneity, the rank-zero twist with Sha[2^∞] equal to B ⊕ B follows from Smith. Take the trivial local tuple and the even nullity path twice the successive column lengths of B, ending at zero. There is no rational two-torsion, and termination excludes divisible classes.",
+          "inspection_scope": "Checked the rank convention, admissibility and favoured twists, the alternating transition definition, fixed parity, the full S3 example and the single-curve comparison in Kim and Yu.",
+          "novelty_limit": "This deduction concerns the single-curve conclusion without the prime count. The cited distributions do not prescribe marked histories for a common multiplier or establish the independent finite-product construction.",
+          "remaining_obligation": "No priority claim for the simultaneous or support assertions. Independent review of the finite averages remains open.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Definition 4.3 and Example 4.4",
+              "statement": "The twistable module with Kummer conditions gives the usual higher Selmer ranks."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Case 2.13, Theorem 2.14, Example 3.3 and §10.1",
+              "statement": "For full S3 the alternating nullity chain gives the joint rank distribution with fixed local twists."
+            },
+            {
+              "paper_id": "REF-HECKE-KIM-YU-SHA-GROWTH",
+              "locator": "v1, Theorem 2, Corollary 4 and Remark 5",
+              "statement": "For every elliptic curve, growth of the first pairing rank gives elementary summands with uniformly bounded ranks."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
+              "locator": "Comparison with the distribution theorem"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
+              "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
+              "locator": "Extracting a prescribed history"
             }
           ]
         }
@@ -1262954,12 +1263140,14 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "1878a908b9b29de53042d82c5e4a416853a34550a0a6a1025e9481799ffae3f8",
+          "sha256": "9c1411ba773deef0c327636abfc258ecc8a15ad2bca623f2ca90a9008b39c48b",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SPECTRUM-NEAR",
             "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
             "ARITH-HECKE-SPECTRUM-431",
+            "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION",
+            "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
             "ARITH-HECKE-SPECTRUM-TOWER",
             "ARITH-HECKE-SHA-DEGREE-IMAGE",
             "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
@@ -1262992,15 +1263180,16 @@
             "SRC-HECKE-SELMER-CYCLE",
             "SRC-HECKE-SEL-WEDGE-RELATIONS",
             "EXT-HECKE-CT-SUM-INTERSECTION",
-            "EXT-HECKE-POONEN-LOCAL-SQUARES"
+            "EXT-HECKE-POONEN-LOCAL-SQUARES",
+            "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
           ],
           "gaps": [],
-          "explanation": "Four-torsion from bounded two-Selmer gaps and the exact joint dimension range for twists of one full S3 curve. The primary-group application uses the separate higher lifting theorem. The first pairing obstruction gives a criterion even when other old classes must remain in binary Selmer. The marked construction keeps old classes, uses a low-corank converse for rational points and gives a polynomial support test.",
+          "explanation": "Four-torsion from bounded two-Selmer gaps and the exact joint dimension range for twists of one full S3 curve. The finite averaging theorem supplies marked forms on successive radicals, giving the split-prime bound, common multipliers and independent prescriptions throughout the number-field tower. The first pairing obstruction gives a criterion even when other old classes must remain in binary Selmer. The marked construction keeps old classes, uses a low-corank converse for rational points and gives a polynomial support test.",
           "statements": [
             {
               "locator": "Theorem (Two-Selmer near-companionship).",
               "kind": "theorem",
-              "line": 22,
+              "line": 24,
               "title": "Theorem (Two-Selmer near-companionship).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
@@ -1263010,7 +1263199,7 @@
             {
               "locator": "Theorem (Exact simultaneous dimensions).",
               "kind": "theorem",
-              "line": 247,
+              "line": 249,
               "title": "Theorem (Exact simultaneous dimensions).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-SIMULTANEOUS"
@@ -1263020,7 +1263209,7 @@
             {
               "locator": "Proposition (A common twist at 431).",
               "kind": "proposition",
-              "line": 391,
+              "line": 393,
               "title": "Proposition (A common twist at 431).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-431"
@@ -1263028,9 +1263217,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Exact two-primary groups with restricted ramification).",
+              "kind": "theorem",
+              "line": 460,
+              "title": "Theorem (Exact two-primary groups with restricted ramification).",
+              "nodes": [
+                "ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous exact two-primary groups).",
+              "kind": "theorem",
+              "line": 571,
+              "title": "Theorem (Simultaneous exact two-primary groups).",
+              "nodes": [
+                "ARITH-HECKE-SHA-COMMON-MULTIPLIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Corollary (Independent prescription on all finite products).",
               "kind": "corollary",
-              "line": 454,
+              "line": 598,
               "title": "Corollary (Independent prescription on all finite products).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-TOWER"
@@ -1263040,7 +1263249,7 @@
             {
               "locator": "Proposition (Character relations at arbitrary degree).",
               "kind": "proposition",
-              "line": 532,
+              "line": 646,
               "title": "Proposition (Character relations at arbitrary degree).",
               "nodes": [
                 "ARITH-HECKE-SHA-DEGREE-IMAGE"
@@ -1263050,7 +1263259,7 @@
             {
               "locator": "Theorem (Simultaneous prescription above the degree).",
               "kind": "theorem",
-              "line": 552,
+              "line": 666,
               "title": "Theorem (Simultaneous prescription above the degree).",
               "nodes": [
                 "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
@@ -1263060,7 +1263269,7 @@
             {
               "locator": "Theorem (Keeping the old Selmer classes).",
               "kind": "theorem",
-              "line": 620,
+              "line": 745,
               "title": "Theorem (Keeping the old Selmer classes).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-MARKS"
@@ -1263070,7 +1263279,7 @@
             {
               "locator": "Corollary (Simultaneous rational Kummer images).",
               "kind": "corollary",
-              "line": 678,
+              "line": 803,
               "title": "Corollary (Simultaneous rational Kummer images).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-POINTS"
@@ -1263080,7 +1263289,7 @@
             {
               "locator": "Theorem (Common ratios of a binary quartic).",
               "kind": "theorem",
-              "line": 769,
+              "line": 894,
               "title": "Theorem (Common ratios of a binary quartic).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-QUARTIC"
@@ -1263090,7 +1263299,7 @@
             {
               "locator": "Theorem (A first pairing test for rational lines).",
               "kind": "theorem",
-              "line": 950,
+              "line": 1075,
               "title": "Theorem (A first pairing test for rational lines).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-OBSTRUCTION"
@@ -1264394,7 +1264603,7 @@
               "nodes": [
                 "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
               ],
-              "mapping_kind": "exact-statement"
+              "mapping_kind": "restricted-statement"
             },
             {
               "locator": "cor:brauerfour",
@@ -1277462,11 +1277671,12 @@
         },
         {
           "path": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md",
-          "sha256": "2c97714b0c641038528920a32a1381c153049791074a4f0b4f63c4c3d16b68be",
+          "sha256": "2027e411506734621d5755e95bc1c2a48c853d8a7a90310d831af0ff0a0da416",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
             "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+            "ARITH-HECKE-NUMBER-FIELD-PAIRINGS",
             "ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS",
             "ARITH-HECKE-TWO-POWER-SEPARATION",
             "ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER",
@@ -1277483,13 +1277693,14 @@
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
             "EXT-HECKE-LOCALISATION-LAGRANGIAN",
-            "EXT-HECKE-SPLIT-KUMMER"
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
             "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
           ],
-          "explanation": "The common-lift calculation and single-curve prescription give two-power detection over number fields. The height-one route via Morgan is separate from the finite averaging argument.",
+          "explanation": "Finite averages for marked lists with injective exterior squares prescribe all successive forms. The single-curve zero case and the common-lift calculation give two-power detection. The height-one argument via Morgan is separate.",
           "statements": [
             {
               "locator": "Theorem (Two-power near-companions).",
@@ -1277522,9 +1277733,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Simultaneous prescription of higher pairings).",
+              "kind": "theorem",
+              "line": 219,
+              "title": "Theorem (Simultaneous prescription of higher pairings).",
+              "nodes": [
+                "ARITH-HECKE-NUMBER-FIELD-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Unbounded separation at the first differing level).",
               "kind": "theorem",
-              "line": 432,
+              "line": 483,
               "title": "Theorem (Unbounded separation at the first differing level).",
               "nodes": [
                 "ARITH-HECKE-TWO-POWER-SEPARATION"
@@ -1277534,7 +1277755,7 @@
             {
               "locator": "Corollary (Four-Selmer detection over number fields).",
               "kind": "corollary",
-              "line": 564,
+              "line": 615,
               "title": "Corollary (Four-Selmer detection over number fields).",
               "nodes": [
                 "ARITH-HECKE-NUMBER-FIELD-FOUR-SELMER"

@@ -11,8 +11,10 @@ plane it selects depends on Frobenius on the **four**-torsion. We
 first use many such primes to separate two curves. We then let the
 unit parts of old twists switch the planes at fresh primes. This
 gives the exact range of the dimensions on any finite list of twists
-of one curve. We combine this with successive lifting to prescribe rational primary
-groups and all cyclic factors above the field degree in one tower.
+of one curve. Over any number field we combine this with finite averaging
+to prescribe [exact two-primary groups](#exact-primary-groups-on-an-infinite-character-group)
+on every nonempty finite product and all cyclic factors above the
+field degree in one tower.
 Finally we keep [specified global classes](#prescribing-classes-on-twists-with-fixed-ratios)
 and use the resulting rational points to [test ratios of quartic values](#a-polynomial-test-at-431).
 For overlapping spaces the [first pairing test](#the-obstruction-when-other-old-classes-must-stay)
@@ -452,80 +454,192 @@ the proof. Neither general theorem needs the example.
 
 ## Exact primary groups on an infinite character group
 
-**Corollary (Independent prescription on all finite products).**
-Let \(E/\mathbb Q\) have full \(S_3\) image and even \(s_E(1)\).
-For **each** nonempty finite subset \(I\) of the positive integers
-assign any finite abelian two-group \(B_I\), including zero.
-There are independent positive squareclasses \(d_1,d_2,\ldots\)
-with pairwise coprime squarefree representatives, square at two and all
-original bad places, such that for every such \(I\)
+Write \(X(A/K)=\Sha(A/K)[2^\infty]\). We first change the binary
+Selmer dimension at split primes. We can then change all the higher
+pairings at three-cycle primes while keeping the binary classes fixed.
+
+**Theorem (Exact two-primary groups with restricted ramification).**
+
+Let \(E/K\) be an elliptic curve over a number field with full \(S_3\)
+image on \(V=E[2]\) and \(s_E(1)=2a\). Fix a finite set \(S\) containing
+infinity, two and the bad places. For every finite abelian two-group
+\(B\), including zero, infinitely many squareclasses \(d\), square on
+\(S\), give
 \[
- \operatorname{rank} E^{d_I}(\mathbb Q)=0,\qquad
- \Sha(E^{d_I}/\mathbb Q)[2^\infty]\simeq B_I\oplus B_I,\qquad
-                  d_I=\prod_{i\in I}d_i .
+  \operatorname{rank}E^d(K)=0,\qquad X(E^d/K)\simeq B\oplus B .
 \]
-There is no uniform bound required on the ranks or exponents of the
-\(B_I\). The binary Selmer spaces of these twists and the original
-one are in direct sum in \(H^1(\mathbb Q,V)\). For the curve of
-conductor 431 above, the empty product has trivial two-Selmer and
-the curve has rank zero over every finite subfield of the resulting
-totally real multiquadratic extension.
+Put \(b=\dim_{\mathbb F_2}B[2]\) and \(\exp B=2^h\), with \(h=0\)
+for \(B=0\). One may take integral representatives with squarefree
+principal ideals supported on exactly \(|b-a|\) primes split in
+\(K(V)\) and at most \(h+1\) three-cycle primes. The supports can be
+nonempty and pairwise disjoint. Within these two Frobenius types,
+\(|b-a|\) is the minimum possible number of split primes.
 
-This application uses the project's simultaneous lifting theorems
-[G](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
-and [H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
-Only their [successive prime-selection argument](#which-part-of-the-simultaneous-pairing-argument-is-needed) is needed. The dimension
-results (1) and (3) are independent of these inputs. For comparison,
-[Kim and Yu, Theorem 2](https://arxiv.org/pdf/2612.30264#page=3)
-give growth of the first pairing rank for twists of a single elliptic
-curve over an arbitrary number field. Here we prescribe entire groups
-subject to multiplicative identities among the twists.
+### How the forms determine the group
 
-Suppose the first \(j-1\) squareclasses have been fixed. The old products,
-including one, are distinct modulo the sign squareclass, because each
-generator has a private good ramified prime unramified in the
-sign field. Every old dimension is even. Apply (3) with \(d_0=1\)
-to the old list, requiring local squareness at all previous supports
-and avoiding the sum of all earlier Selmer spaces. For each \(I\)
-with maximum \(j\) request dimension \(2\dim B_I[2]\) on the
-corresponding new twist. We obtain a provisional common multiplier.
-Its new ramification ensures independence even when every target is zero.
+Use the [lifting rule](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md#lifts-and-pairings)
+and the [simultaneous prescription of higher pairings](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md#a-finite-averaging-argument-for-all-heights).
+Suppose the binary dimension is \(2b\). Write
+\(B=\bigoplus_{j=1}^b\mathbb Z/2^{e_j}\) with \(e_j\ge1\). Choose a
+decomposition of the binary space into planes \(P_j\). At step \(i\)
+on \(\bigoplus_{e_j\ge i}P_j\) put the exchange form on each plane
+with \(e_j=i\) and zero on the others, with no cross terms. Thus
+\[
+      \dim F_i=2\#\{j:e_j\ge i\},\qquad F_{h+1}=0 .
+\]
+For \(B=\mathbb Z/2\oplus\mathbb Z/8\) the dimensions are
+\(4,2,2,0\). The first form has rank two. On its radical the second
+form vanishes and the third is perfect.
 
-All curves in this finite new list have the same marked \(V\) and
-Weil pairing. Their Selmer spaces \(S_I\) are in direct sum.
-Thus \(\bigoplus_I\bigwedge^2 S_I\) embeds in the exterior square
-of their sum, and this remains true on every list of subspaces.
-For each cyclic summand of order \(2^h\) in \(B_I\), allocate
-a plane in \(S_I\). Prescribe the successive alternating forms
-to be zero on that plane until step \(h\) and perfect there at step
-\(h\), with zero cross terms. The next space is the radical, so
-the plane then disappears. G and H give these forms simultaneously
-on a common further twist supported on three-cycle primes. Indeed
-at each step every nonzero character of the prescribed entries has
-nonzero total wedge, even after imposing the earlier forms. A finite
-set of extra local square requirements is allowed by including it
-in the fixed square labels in the proofs. One can take as many
-individually admissible primes as the greatest height in this batch,
-using distinct successive ranges. With no planes the adjustment can
-be omitted. At the old places the adjustment is square, at its own
-primes the local cohomology vanishes, and at the remaining good odd
-primes the conditions are unramified. Hence the marked spaces are
-unchanged.
+Here is why termination determines the **whole** primary group. For
+the final twist write \(X\) for its two-primary group. There is no
+\(K\)-rational two-torsion. Positive rank would give a nonzero Kummer
+class modulo two lifting from points at every level. Thus the rank is
+zero and \(D_i=\operatorname{Sel}_{2^i}=X[2^i]\) by Kummer. An element
+of order \(2^{h+1}\) would survive in \(F_{h+1}\) after multiplication
+by \(2^h\). Hence \(X\) has exponent dividing \(2^h\), so is finite
+by finite descent. The number of factors of exact order \(2^i\) is
+\(\dim F_i-\dim F_{i+1}\), giving the asserted double. This also works
+when \(F_1=0\). No finiteness of any other part of \(\Sha\) is needed.
 
-By the [lifting rule](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex),
-termination excludes positive rank and counts two factors of order
-\(2^h\) for each plane removed at \(h\). Multiply only the provisional
-generator by the adjustment to form \(d_j\). This finishes a finite
-step with no change to earlier products. Every finite subset is
-settled at one step. The rank assertion over subfields follows by
-decomposing rationalised points under the finite character group.
-No uniform density in \(j\) or assertion about the full primary group
-over those subfields follows from this induction.
+### Controlling the ramified primes
+
+*Proof of the theorem.* Start with the local conditions of \(E\).
+Change them one prime at a time, keeping the previous choices. At a
+fresh split prime \(p\), write \(U_p\) for the unramified plane and
+\(R_p\) for the local image after relaxing the condition at \(p\).
+It is a Lagrangian by the [reduction in the proof of (1)](#proof-of-1).
+The current Selmer space localises onto \(R_p\cap U_p\). With a new
+condition \(L_p\) it localises onto \(R_p\cap L_p\), with the very
+same strict kernel.
+
+* To increase the dimension by two, choose \(p\) where every current
+  class evaluates to zero. Then \(R_p\) is transverse to \(U_p\).
+  Select the ramified squareclass giving \(L_p=R_p\).
+* To decrease it by two, the current dimension is at least two.
+  Choose two independent classes and prescribe their evaluations
+  to be a basis of \(V\). Then \(R_p=U_p\), and either ramified choice works.
+
+These evaluations are available by [Mazur–Rubin and Chebotarev](#two-ways-to-choose-primes)
+also for the intermediate Selmer structures, since we only prescribe
+a linear map on a finite subspace of \(H^1(K,V)\). After \(|b-a|\)
+steps realise all the choices by the ray class construction there,
+with one extra three-cycle prime. This gives a provisional twist
+of dimension \(2b\), since that prime has zero local cohomology.
+When \(h>0\), realise the forms above by a further twist at exactly
+\(h\) three-cycle primes, protecting \(S\) and the entire provisional
+support. For one curve the exterior-square map is always injective.
+When \(h=0\) the provisional twist already works. The ray prime gives
+nonempty support even if \(a=b=0\). Both constructions give generators
+of the indicated squarefree ideals. Repeat with all used primes added
+to \(S\). Finally any twist of the claimed rank and group has binary
+dimension \(2b\). Each split change costs at most two dimensions and
+each three-cycle change costs zero, proving minimality. \(\square\)
+
+### Comparison with the distribution theorem
+
+The unrestricted single-curve existence statement already follows
+from [Smith II, Case 2.13, Theorem 2.14 and Example 3.3](https://arxiv.org/pdf/2207.05143v2#page=9).
+Take the trivial local tuple on a sufficiently large starting set
+containing \(S\). For \(E[2^\infty]\) all quadratic characters are
+admissible and favoured. Indeed \(V\) has only the zero and full
+submodules, and quotienting by the latter is multiplication by two,
+so both Tamagawa ratios are one. The parity character is the sign
+on \(S_3\), hence the tuple has the even parity of the trivial twist.
+By [Smith I, Definition 4.3 and Example 4.4](https://arxiv.org/pdf/2207.05674#page=23)
+the ranks here are exactly \(\dim F_i\), with no torsion correction.
+The initial mass at \(2b\) is positive by the even alternating-matrix
+limit. Use the definition by random matrices in Case 2.13, with
+the [finite count and interpolation details for v2](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex).
+Every prescribed transition above has positive probability because
+we exhibited a form with that nullity, and zero is absorbing.
+This gives positive limiting proportion in Smith's family. The
+termination argument removes the possibility of a divisible part.
+
+[Kim and Yu, Theorem 2, Corollary 4 and Remark 5](https://arxiv.org/pdf/2612.30264#page=3)
+work for **every** elliptic curve over a number field. They raise the
+two-Selmer dimension by \(2n+2\) and the first pairing rank by at least
+\(2n\), giving an elementary direct summand and bounded ranks. Under
+the extra image and parity assumptions the construction here controls
+the support and every elementary divisor. The finite averages give
+existence only. Neither quoted single-curve result supplies the common
+multiplier in the following argument. The simultaneous construction
+and its ramification bounds are internal proofs awaiting independent
+review. This comparison makes no claim of priority.
+
+### One multiplier for a finite list
+
+**Theorem (Simultaneous exact two-primary groups).**
+
+In (3) suppose the \(t_i\) are distinct modulo \(\langle\Delta\rangle\)
+and every \(p_i\) is even. For arbitrary finite abelian two-groups
+\(B_i\) there are infinitely many common \(d\) with the specified
+local values such that
+\[
+ \operatorname{rank}E^{t_i d}(K)=0,\qquad
+ X(E^{t_i d}/K)\simeq B_i\oplus B_i\quad\text{for all }i.
+\]
+The binary spaces can be made independent in \(H^1(K,V)\), with
+their sum disjoint from any fixed finite-dimensional subspace there.
+
+*Proof.* Apply (3) with \(n_i=2\dim B_i[2]\) and the indicated
+avoidance condition. For the resulting twists the spaces \(S_i\)
+are in direct sum, so \(\bigoplus_i\bigwedge^2 S_i\) injects into
+the exterior square of their sum, by taking a basis adapted to the
+summands. Prescribe the plane forms above simultaneously, using the
+largest \(h\) among the targets and the zero form on zero spaces
+after termination. Protect all the specified places, all bad places
+of the list and the provisional supports. The common adjustment
+preserves the marked \(S_i\). If all targets vanish, omit it and
+use infinitude in (3). The termination argument applies separately
+to every member of this one list. \(\square\)
+
+### Independent prescription on all finite products
+
+**Corollary (Independent prescription on all finite products).**
+
+Let \(E/K,S\) be as in the restricted ramification theorem. For
+**each** nonempty finite subset \(I\) of the positive integers assign
+any finite abelian two-group \(B_I\), including zero. There are
+independent squareclasses \(d_1,d_2,\ldots\), square on \(S\), with
+integral representatives generating pairwise coprime squarefree ideals,
+such that for every such \(I\)
+\[
+ \operatorname{rank} E^{d_I}(K)=0,\qquad
+ X(E^{d_I}/K)\simeq B_I\oplus B_I,\qquad d_I=\prod_{i\in I}d_i .
+\]
+The binary Selmer spaces of these twists and the original one are in
+direct sum in \(H^1(K,V)\). There is no uniform bound required on the
+sizes or exponents of the \(B_I\).
+
+*Proof.* At step \(j\) use all products \(t_J=d_J\) for
+\(J\subseteq\{1,\ldots,j-1\}\), including \(d_\varnothing=1\).
+Every nonempty product ramifies at a good odd prime used by just one
+generator, where \(K(V)\) is unramified. Thus the labels are distinct
+even modulo the sign squareclass. The old dimensions are even by
+induction, including the original one by assumption.
+
+Apply the finite-list theorem with \(d_0=1\) in (3), enlarging \(S\)
+by every previous support. Avoid the sum of all earlier binary spaces
+and request \(B_{J\cup\{j\}}\) at \(t_J\). Take the resulting common
+multiplier as \(d_j\). The construction in (3) gives a squarefree
+principal ideal with a fresh ray prime even when all targets vanish.
+The pairing adjustment uses further fresh prime ideals only. Thus
+\(d_j\) has nonempty support disjoint from all earlier supports. No
+earlier product changes. Each finite subset is settled at its largest
+index, and every linear relation would already occur at a finite
+step. \(\square\)
+
+In particular \(\operatorname{rank}E(F)=\operatorname{rank}E(K)\)
+for every finite intermediate field in this multiquadratic tower,
+by decomposing rationalised points into characters. For the curve of
+conductor 431 above, the empty product has trivial two-Selmer, so
+the rank is zero over every finite subfield of the resulting totally
+real extension of \(\mathbb Q\).
 
 ## What survives multiplication by the field degree
 
-For an elliptic curve over a number field \(K\), let
-\(X(B/K)=\Sha(B/K)[2^\infty]\). Take a multiquadratic \(F/K\) of
+For an elliptic curve \(B/K\) take a multiquadratic \(F/K\) of
 degree \(n\), \(G=\operatorname{Gal}(F/K)\), and let
 \(Y=\bigoplus_{\chi\in G^\vee} X(B^\chi/K)(\chi)\) be finite.
 For the sum \(i\) of signed restrictions write \(D=\ker i\).
@@ -551,15 +665,16 @@ In general \(D\) need not be a binary space. Even when it is zero
 the formula does not recover the factors killed by \(n\).
 
 **Theorem (Simultaneous prescription above the degree).**
-Let \(E/\mathbb Q\) have full residual \(S_3\) image at two, rank
-zero and finite \(Y_0=X(E/\mathbb Q)\). Give each nonzero vector
+Let \(E\) over a number field \(K\) have full residual \(S_3\)
+image at two, rank zero and finite \(Y_0=X(E/K)\). Give each nonzero vector
 \(w\) in \(W=\bigoplus_{j\ge1}\mathbb F_2\) a group
 \(Y_w=B_w\oplus B_w\) for any finite abelian two-group \(B_w\).
-One can embed \(W\) into the positive squareclasses, with independent
-generators of disjoint support, so that \(X(E^{d_w}/\mathbb Q)\simeq
+One can embed \(W\) into the squareclasses of \(K\), with independent
+generators of disjoint support, square at any fixed finite set
+including all infinite places, so that \(X(E^{d_w}/K)\simeq
 Y_w\) and for **every** finite subspace \(U\le W\),
 \[
- F=\mathbb Q(\sqrt{d_w}:w\in U),\quad n=|U|,\quad
+ F=K(\sqrt{d_w}:w\in U),\quad n=|U|,\quad
  \operatorname{rank} E(F)=0,\qquad
  n X(E/F)\simeq\bigoplus_{w\in U}Y_w(\chi_w).
 \]
@@ -568,21 +683,31 @@ the natural inclusions on these groups by restriction. Trace kills
 the new summands and multiplies the old ones by the relative degree.
 No choice of coordinate basis for the subfield is needed.
 
-Indeed the hypotheses give even initial Selmer dimension. The private
-inertia coordinates in the preceding prescription give independence
-including the empty product. The negative of a twist isomorphism
-acts identically on the residual module. Thus \(D[2]\) is precisely
-the relation space on the common binary Selmer classes by Kummer
-and inflation–restriction. The sign field cannot lie in the tower
-by private ramification, so the latter restriction is injective.
-Hence \(D=0\). The trace assertion follows by summing the signs.
-The [full tower construction in V](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
+Indeed Kummer and perfect alternating duality on \(Y_0\) give even
+initial Selmer dimension. Apply the preceding corollary, including
+its rank statement. Each nonempty product ramifies outside the
+ramification of \(K(V)\), so the sign field cannot lie in the tower.
+Since \(F/K\) is abelian, \(F\cap K(V)=K\), so \(E(F)[2]=0\).
+Kummer now identifies the two-torsion of each primary group with
+binary Selmer. Twist signs disappear on \(V\) and residual restriction
+is injective by inflation–restriction. Thus \(D[2]\) is precisely the
+space of relations among the binary spaces, zero by the corollary.
+Hence \(D=0\) and the proposition applies. Use compatible twist
+isomorphisms throughout the tower. Restriction is transitive, and
+after restriction back up the trace assertion follows by summing
+the signs. Restriction back up is injective on the primary group
+by inflation–restriction at each torsion level and Kummer, since
+all point groups are finite of odd order.
+
+The [rational special case in V](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
 uses [simultaneous retention in III](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex) with zero retained space
 and [successive primes in V](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/kummer.tex). It specialises to \(E=[1,-1,1,-9,-8]\) with \(Y_0=0\).
 
 ### Which part of the simultaneous pairing argument is needed?
 
-Use only successive prime limits for a finite batch. In particular
+The number-field results above use finite averages. We record here
+the successive prime argument over \(\mathbb Q\) for the later
+applications with retained classes and overlapping spaces. In particular
 one can impose pairwise quadratic residuosity on the moving primes.
 All are positive, \(1\bmod8\), individually square at the fixed
 finite places of the batch and of three-cycle Frobenius. Conditional

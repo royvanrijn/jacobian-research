@@ -68635,6 +68635,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
 
+**Authored scope assessment:** For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -110887,19 +110889,47 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Python 3.12.3 and PARI/GP 2.15.4 cubic certificate and finite binary checks. No analytic input. No independent review or formal verification.
 
-### ARITH-HECKE-SPECTRUM-TOWER
+### ARITH-HECKE-SHA-RESTRICTED-RAMIFICATION
 
-[Prescribing two-primary groups on every nonempty finite product](arithmetic/HECKE_SELMER_SPECTRUM.md)
+[Rank zero and exact two-primary Tate–Shafarevich groups with restricted ramification](arithmetic/HECKE_SELMER_SPECTRUM.md)
 
-**Exact scope:** For any full S3 elliptic curve over Q of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent positive coprime squareclasses give rank zero and B_I plus B_I for primary Sha on every nonempty finite product indexed by I. Binary spaces form a direct sum together with the original. The 431 seed also gives rank zero over every finite subfield.
+**Exact scope:** Over any number field K let E[2] have full S3 image and dim Sel₂(E/K)=2a. For every finite abelian two-group B of two-rank b and exponent 2^h, infinitely many twists have rank zero and Sha[2^∞] isomorphic to B ⊕ B. They are square on a prescribed finite set covering infinity, two and bad reduction. Nonempty pairwise coprime squarefree principal ideals use exactly |b−a| split primes and at most h+1 three-cycle primes. The split count is minimal among twists with only these two types and the fixed local squares.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the algebraic comparisons of IV G and H in successive prime limits. Extra pairwise local squares preserve the trivial local character at all previously differenced places. No use of conductor-ordered uniformity. Internal argument only.
+**Verification limits:** Internal proof by local changes of dimension two, a ray prime and simultaneous prescription. Termination excludes divisible elements. Smith II already implies the single-curve existence without the support restriction.
+
+### ARITH-HECKE-SHA-COMMON-MULTIPLIER
+
+[Exact two-primary groups for a common multiplier over a number field](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For twists of a full S3 elliptic curve over K with labels distinct modulo the sign squareclass, fix local values as in (3) giving even parities. Any list of doubled finite abelian two-groups occurs as the full two-primary Sha with rank zero for infinitely many common multipliers. The binary spaces can be made independent with sum disjoint from any fixed finite-dimensional subspace of H¹(K,V).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The direct sum supplied by the dimension theorem gives injective exterior squares throughout the prescribed histories. The bounded-support assertion for a single curve is not imposed simultaneously.
+
+### ARITH-HECKE-SPECTRUM-TOWER
+
+[Independent two-primary groups on every nonempty finite product over a number field](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** Over any number field, for a full S3 elliptic curve of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent squareclasses give rank zero and Sha[2^∞] isomorphic to B_I ⊕ B_I for each nonempty finite product. The generators are square at prescribed places and have pairwise coprime squarefree principal ideals. Binary spaces form a direct sum including the original. Rank stays constant over finite intermediate fields, hence is zero for the 431 seed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply the finite-list prescription once at each largest index, protecting all earlier supports. This uses finite averages, with no bound uniform in the index. Internal proof only.
 
 ### ARITH-HECKE-ORIGIN-DISTANCE
 
@@ -110987,17 +111017,17 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-SHA-PRESCRIBED-TOWER
 
-[All prescribed character groups above the degree in one tower](arithmetic/HECKE_SELMER_SPECTRUM.md)
+[Prescribing all character groups above the degree in a tower over a number field](arithmetic/HECKE_SELMER_SPECTRUM.md)
 
-**Exact scope:** For any full S3 elliptic curve over Q of rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. A totally real tower realises every assignment simultaneously. For every finite subfield of degree n the curve has rank zero and nX is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.
+**Exact scope:** For any elliptic curve over a number field K with full S3 image at two, rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. The generators can be square at any fixed finite set. Every finite intermediate field F of degree n has rank zero and nX(E/F) is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written construction with private split inertia coordinates, distinct squareclasses modulo sign and independent wedges. Uses successive limits only. The groups killed by the field degree are not reconstructed. Internal review only.
+**Verification limits:** The general argument uses independent binary spaces, disjointness from the residual field and signed restrictions. Volume V states the rational case. The factors killed by the degree are not recovered.
 
 ### ARITH-HECKE-BRAUER-MULTIPLIERS
 
@@ -112561,6 +112591,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Short internal route using the support in the proof of Morgan Theorem 5.8. The finite averaging induction is unnecessary here.
 
+### ARITH-HECKE-NUMBER-FIELD-PAIRINGS
+
+[Prescribing successive alternating forms over number fields](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+
+**Exact scope:** For a finite list of elliptic curves with a common marked full S3 module at two, assume the sum map from the exterior squares of the binary Selmer spaces into the exterior square of H¹(K,V) is injective. For each h≥1 prescribe any h alternating forms per curve on successive radicals. Infinitely many common twists square at a given finite set covering bad, infinite and dyadic places and ramified at exactly h fresh three-cycle primes realise the marked histories.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal finite averaging proof. Each test includes its exact preceding history. No density statement or assertion for cancelling wedges. The comparison on Weil restrictions and the simultaneous error choice await independent review.
+
 ### ARITH-HECKE-ONE-CURVE-HIGHER-LIFTS
 
 [Full lifting on one curve by twists at three-cycle primes](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
@@ -112573,7 +112617,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof via Morgan Proposition 3.3, the comparison of Theorem H and finite averages. Nonzero projected total wedge is required throughout. No asymptotic in conductor order.
+**Verification limits:** The single-curve zero history of the simultaneous prescription. The direct Morgan argument at height one does not require the prime count.
 
 ### ARITH-HECKE-TWO-POWER-SEPARATION
 
@@ -115910,7 +115954,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
-- **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.
+- **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; open): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation? Here p is in R and any subset of the other primes of Q and R may already be required new. The sign bound and all 27 outstanding survey cases are independent of this question.
 
@@ -116085,7 +116129,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
-- **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
+- **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR — mathematical; open.** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md)
 

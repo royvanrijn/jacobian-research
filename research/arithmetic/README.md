@@ -3021,14 +3021,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Bounded two-Selmer differences detect four-torsion for full S3 image | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | Exact simultaneous two-Selmer spectrum on a quadratic twist family | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | One common twist at 431 gives a six-dimensional range on eight curves | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
-| Prescribing two-primary groups on every nonempty finite product | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Rank zero and exact two-primary Tate–Shafarevich groups with restricted ramification | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Exact two-primary groups for a common multiplier over a number field | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Independent two-primary groups on every nonempty finite product over a number field | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | The full pairing table at the original origin | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
 | Small divisors in the original-origin test | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
 | Kummer transfer and its exceptional event | Internal result | proved | [Source](HECKE_BSD.md) |
 | One strict place suffices for the distributional transfer under Martin v2 | Internal result | proved | [Source](HECKE_BSD.md) |
 | Prime spin isolation with a summable divisor tail | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | What signed restriction determines above the field degree | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
-| All prescribed character groups above the degree in one tower | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Prescribing all character groups above the degree in a tower over a number field | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | Every two-power Brauer multiplier in the same tower | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
 | A trace basis computes a difference of second pairings | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | Two biquadratic fields sharing the root of 145 with different primary exponents | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
@@ -3140,6 +3142,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional positive lower density by height for the central-value graph | Internal result | conditional | [Source](HECKE_RADO_FAMILY.md) |
 | Difference of higher Cassels–Tate forms on reductions of common lifts | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Four-Selmer near-companions detect eight-torsion over every number field | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Prescribing successive alternating forms over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Full lifting on one curve by twists at three-cycle primes | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Unbounded difference in the number of cyclic factors of maximal order | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Two-power Selmer near-companionship detects one extra division level over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
@@ -3358,6 +3361,7 @@ Scope limits:
 - At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 - At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 - The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
+- For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.
 
 Tracked obligations (computed states):
 
@@ -3530,7 +3534,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
-- **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
+- **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
 - **mathematical / open:** [Does the inertia ideal on each mixed Hecke order still have annihilator (U_p^2−1) modulo two without the minimal parameter presentation?](HECKE_WATKINS_SPLIT_PRIMES.md) — GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR
 

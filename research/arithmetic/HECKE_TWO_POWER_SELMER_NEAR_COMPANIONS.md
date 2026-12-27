@@ -214,8 +214,36 @@ any joint distribution theorem.
 
 ### A finite averaging argument for all heights
 
-We prove the lemma including its prime count. This uses the isogeny
-and commutators of Theorem H. Instead of a conductor asymptotic we
+The zero forms are one choice in a more general statement. Use the
+[notation for lifts and pairings](#lifts-and-pairings) above.
+
+**Theorem (Simultaneous prescription of higher pairings).**
+
+Let \(B_1,\ldots,B_l/K\) be elliptic curves with their two-torsion
+identified with one full \(S_3\)-module \(V\). Let \(T\) contain all
+infinite and dyadic places and all bad places of these curves, with
+\(T\) finite. Put \(S_c=D_1(B_c)\subset H^1(K,V)\). Suppose that addition
+induces an injection
+\[
+  \bigoplus_{c=1}^l\bigwedge^2 S_c\ \longrightarrow
+       \bigwedge^2 H^1(K,V).
+\]
+Fix \(h\ge1\). Starting at \(H_{c,1}=S_c\), prescribe any alternating
+form \(A_{c,i}\) on \(H_{c,i}\) and put
+\(H_{c,i+1}=\operatorname{rad} A_{c,i}\), for \(1\le i\le h\).
+Infinitely many common twists \(n\), square on \(T\) and ramified at
+exactly \(h\) fresh three-cycle primes and nowhere else, satisfy
+\[
+  F_i(B_c^n)=H_{c,i}\quad(1\le i\le h+1),\qquad
+  b_{B_c^n,i}=A_{c,i}\quad(1\le i\le h).
+\]
+These are equalities in the original markings. In particular this
+allows any prescribed flag whose successive drops are even, by
+pulling back perfect alternating forms from the quotients. The
+injection is sufficient. No independence is asserted for arbitrary
+overlapping spaces.
+
+*Proof.* We use the isogeny and commutators of Theorem H. We
 construct a probability distribution of finite support for each
 desired accuracy. All auxiliary places can then be protected at the
 next step. In particular we need no estimate uniform in moving fields.
@@ -241,11 +269,14 @@ Fix \(d\) disjoint pairs of such parameters \((p_r,q_r)\), labelled by
 with \(\pi_J\) the coordinate sum. Distinct prime supports give
 independence. Consider finite lists of varieties
 \[
- C=\operatorname{Res}_{K_J/K}(B^a)_{K_J}
+ C=\operatorname{Res}_{K_J/K}(B_c^a)_{K_J}
 \]
-for various subsets and fixed products \(a\) of previously chosen
-parameters, including the empty product. The common base \(B\) stays
-fixed. The two-torsion is \(W_J\) with Galois acting on \(V\) and
+for various \(c,J\) and fixed products \(a\) of previously chosen
+parameters, including the empty product. No comparison changes the
+base curve within a factor. Across factors only the common \(V\) and
+its Weil pairing are used, and the marking preserves this pairing by
+uniqueness of the nonzero alternating form in dimension two. The
+two-torsion is \(W_J\) with Galois acting on \(V\) and
 permuting coordinates by translation. The product polarisation and
 sum of origin divisors descend. The pairing on \(W_J\) is the
 orthogonal sum of copies of \(e\). The augmentation filtration of
@@ -418,15 +449,35 @@ including all history parts. For each higher test,
 \]
 This proves the claim without any interchange of limits.
 
-Finally take a single curve, no pairs, \(s=h\), and at each step use
-all nonzero wedges conditional on all earlier forms being zero. Write
-\(a=2^{-\binom{\dim D_1}2}\). On that history the next domain is
-\(D_1\). Fourier inversion gives
-\(|P_i-aP_{i-1}|\le\epsilon\) for the probabilities of zero forms
-through step \(i\), with \(P_0=1\). Hence \(P_h\ge a^h-h\epsilon>0\)
-for sufficiently small error, including when \(\dim D_1\le1\).
-Exclude all primes used in a previous success and repeat. This proves
-the lemma. \(\square\)
+**Extracting a prescribed history.** Apply the claim with \(s=h\),
+no pairs and the list \(B_1,\ldots,B_l\) itself. Write
+\[
+ \mathcal A_i=\prod_c \operatorname{Alt}(H_{c,i}),\qquad
+ N_i=|\mathcal A_i|=2^{\sum_c\binom{\dim H_{c,i}}2},\qquad
+ A_i=(A_{c,i})_c.
+\]
+Let \(P_i\) be the probability that the first \(i\) tuples equal
+their targets, with \(P_0=1\). On the preceding event the domains
+are exactly \(H_{c,i}\) by the radical rule. Each nonzero character
+\(t\in\mathcal A_i^\vee=\bigoplus_c\bigwedge^2 H_{c,i}\) has
+nonzero total wedge by the injection in the statement, since exterior
+squares preserve inclusions of vector spaces. With that event as its
+indicator, the character of the actual forms is thus a test \(f_{i,t}\)
+of (2). Take **all** these tests at all steps in one distribution.
+
+Fourier inversion of the singleton \(\{A_i\}\) gives
+\[
+ P_i=N_i^{-1}\left(P_{i-1}
+      +\sum_{0\ne t\in\mathcal A_i^\vee}(-1)^{A_i(t)}
+              \mathbb E f_{i,t}\right),\qquad
+ \left|P_h-\prod_{i=1}^h N_i^{-1}\right|\le h\epsilon .
+\]
+Thus changing the target inserts signs and changes the dimensions of
+later domains. There is no division by a possibly small history
+probability. When \(N_i=1\) the sum is empty. Choose
+\(\epsilon<h^{-1}\prod_i N_i^{-1}\), then exclude the primes of each
+success before repeating. The lemma follows by taking one curve and
+all forms zero. \(\square\)
 
 ## Producing the discrepancy
 
@@ -590,6 +641,7 @@ second form. Thus \(8\)-Selmer near-companionship detects sixteen-torsion.
 The result concerns each fixed height and the full residual image.
 It leaves other residual images and odd-primary detection untreated.
 The finite averages give no assertion of density in conductor order.
+For applications see the [exact primary-group prescriptions](HECKE_SELMER_SPECTRUM.md#exact-primary-groups-on-an-infinite-character-group).
 The main points for specialist review are the common cocycle lifts
 in (1), the change of index sets and orthogonality in (3), and the
 simultaneous choice of a single remaining distribution in the induction.
