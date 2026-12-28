@@ -170143,6 +170143,114 @@
               "locator": "ZM3 and Compatible representatives"
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-INTERSECTION",
+          "title": "A degree-339 Kummer incidence and single rational crossings on a Chebotarev class",
+          "state": "proved",
+          "scope": "On the 431 and 228442499 surface the open affine incidence of T(D) with ([2],1)T(D) in squared direction parameters is finite étale of degree 339 near 19. One positive-density Frobenius class gives a single intersection on the sign quotient and a single crossing with D itself, with irreducible cubics and smooth nonzero pencil members.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+          "artifact_hash": "sha256:b823247049004c860153ab918eadf8b6ab39faf338a17d0a00cfc6717205ab29",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+            "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "locator": "Theorem (Single intersections)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "title": "Independent alternating actions on large Kummer orbits at positive density",
+          "state": "proved",
+          "scope": "For each of two positive natural density prime sets the direction orbit on the sign quotient has (1−o(1))p²/2 points. The joint actions restricted to these orbits contain independent alternating permutations and even sign flips on every finite selection from either set. Smaller orbits are not excluded.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+          "artifact_hash": "sha256:b823247049004c860153ab918eadf8b6ab39faf338a17d0a00cfc6717205ab29",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+            "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "locator": "Theorem (Uniform direction orbit)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "title": "Simultaneous approximation on a proportion tending to one of the Kummer disks",
+          "state": "proved",
+          "scope": "On separate positive-density prime sets for the nonzero and the indicated zero Brauer regions, any finite list admits arbitrary precision on all direction-orbit disks and all both-formal charts, including both ramified twists. The real factor and infinitely many common twists of positive rank on both sides are included. Full factors on a positive-density set remain open.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+          "artifact_hash": "sha256:b823247049004c860153ab918eadf8b6ab39faf338a17d0a00cfc6717205ab29",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+            "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "locator": "Theorem (Simultaneous local regions)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+          "title": "Graph pencils for mixed ramified Kummer targets",
+          "state": "proved",
+          "scope": "At 61 and 8689 the simultaneous ramified regions include every pair of types except possibly the two opposite finite–origin and origin–close combinations. Neither graph orientation admits a common last even multiplication there at minimal parameters. At large good primes with rational finite two-torsion, ordinary affine disks with unit ordinates on both unit twists suffice locally for the two mixed ramified types. This does not supply the ordinary disks.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+          "artifact_hash": "sha256:b823247049004c860153ab918eadf8b6ab39faf338a17d0a00cfc6717205ab29",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+            "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "locator": "Proposition (Mixed ramified targets)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -171248,7 +171356,7 @@
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
           "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?",
-          "source": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md"
+          "source": "arithmetic/HECKE_KUMMER_UNIFORM.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -171489,6 +171597,12 @@
           "kind": "verification",
           "question": "Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.",
           "source": "arithmetic/ZHENG_MIXED.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM",
+          "kind": "verification",
+          "question": "Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.",
+          "source": "arithmetic/HECKE_KUMMER_UNIFORM.md"
         }
       ],
       "scope_notes": [
@@ -171713,7 +171827,7 @@
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
         "For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. Full zero-diagonal, positive-density and adelic results remain open.",
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. On separate positive-density sets for the two diagonals, the direction orbit covers a proportion tending to one of the disks with simultaneous approximation, including all ramified charts at the new primes. Full factors at positive density and full Brauer–Manin density remain open.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
@@ -172147,7 +172261,8 @@
         "VERIFY-ARITH-ZHENG-INTEGRAL",
         "VERIFY-ARITH-ABELIAN-TORSION-GROWTH",
         "VERIFY-ARITH-SERRE-FROBENIUS",
-        "VERIFY-ARITH-ZHENG-MIXED"
+        "VERIFY-ARITH-ZHENG-MIXED",
+        "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -522736,9 +522851,14 @@
             "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
             "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
             "locator": "Evidence and limits"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "locator": "Comparison and open questions"
           }
         ],
-        "next_action": "At valuation one treat first reductions such as 2G+T, and handle opposite mixed ramified targets. Seek a uniform connectivity argument on the sign quotient with control of boundary conflicts and rational two-torsion."
+        "next_action": "Reach leftover small-order points from the large direction orbit and control one-origin targets with shared surviving orders. At split primes supply the ordinary disks. At 61 and 8689 treat the opposite ramified types and remaining unit products including 2G+T at valuation one."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -526808,6 +526928,72 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Compare the cubic data with another trace method. Check the gamma interpolation and purity arguments and audit the Dwork determinant input to Theorem B separately."
+      },
+      {
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "id": "SRC-HECKE-KUMMER-431-UNIFORM",
+        "title": "Kummer intersections, the direction orbit and two graph pencils",
+        "scope": "Exact parameter elimination and two Frobenius templates, size and local return arguments, and the graph-pencil inverse and parity calculations.",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "locator": "Replay"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
+            "sha256": "b823247049004c860153ab918eadf8b6ab39faf338a17d0a00cfc6717205ab29",
+            "locator": "Incidence, templates and local tests"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp",
+            "sha256": "0910a06e54b8e84878cdf355259a4640c6b2e3038e1edde7854bf4ef1e50fcb4",
+            "locator": "Matched translation row and elliptic models"
+          }
+        ],
+        "evidence_type": "written+exact_certificate"
+      },
+      {
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "id": "EXT-HECKE-KUMMER-431-FORD",
+        "title": "Ford's bounds for divisors of shifted primes",
+        "scope": "Ford, Annals of Mathematics 168 (2008), Theorems 6 and 1(v), shift −1. For 100<y≤√X, 2y≤z≤min(y²,X) with u=log(z/y)/log y tending to zero, the number of p−1≤X with a divisor in (y,z] is o(X/log X).",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "locator": "The component and its size, application of Ford's Theorems 6 and 1(v)"
+          }
+        ]
+      },
+      {
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM",
+        "title": "Review positive-density Kummer regions and graph pencils",
+        "scope": "Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "locator": "Replay"
+          }
+        ],
+        "next_action": "Verify the elimination separately from the prime estimates and check all local preimages on the resolved surface."
       }
     ],
     "implications": [
@@ -817145,6 +817331,77 @@
         "assumptions": [
           "EXT-ZHENG-MIXED-CHOW"
         ]
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-INTERSECTION",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-INFINITE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-INTERSECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "locator": "Theorem (Single intersections)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-LARGE-ORBIT",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-INTERSECTION",
+          "EXT-HECKE-KUMMER-431-FORD",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "locator": "Theorem (Uniform direction orbit)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-LARGE-REGIONS",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "SRC-HECKE-KUMMER-431-19",
+          "SRC-HECKE-KUMMER-431-SWITCH"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "locator": "Theorem (Simultaneous local regions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "SRC-HECKE-KUMMER-431-ZERO"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "locator": "Proposition (Mixed ramified targets)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -853895,6 +854152,16 @@
                 "ARITH-SERRE-SQUARE-CLASSES-359"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "locator": "Fact 2.1 and Theorem 3.1, pp. 3–4, fixed conjugacy classes in finite Galois extensions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-KUMMER-431-INTERSECTION",
+                "ARITH-HECKE-KUMMER-431-LARGE-ORBIT"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -948928,6 +949195,15 @@
                 "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
                 "ARITH-HECKE-KUMMER-431-SHARED-ORDERS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "locator": "Main theorem and §§2, 4–9, comparisons with transitivity for the CM square",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+                "ARITH-HECKE-KUMMER-431-LARGE-REGIONS"
+              ]
             }
           ]
         },
@@ -953034,6 +953310,27 @@
               "role": "context",
               "nodes": [
                 "ARITH-ZHENG-MIXED-INDIVIDUAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-KUMMER-FORD",
+          "title": "The distribution of integers with a divisor in a given interval",
+          "citation": "K. Ford, Annals of Mathematics 168 (2008), 367–433.",
+          "urls": [
+            "https://ford126.web.illinois.edu/wwwpapers/hxyz.pdf#page=12"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+              "locator": "Theorems 6 and 1(v), pp. 378 and 371, with shift −1 and 2y ≤ z ≤ y²",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-FORD",
+                "ARITH-HECKE-KUMMER-431-LARGE-ORBIT"
               ]
             }
           ]
@@ -1313952,6 +1314249,77 @@
           ],
           "explanation": "Gross–Koblitz interval calculation including all coordinate and interval boundary corrections, finite field counts, power tests and inertia spectra.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
+          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-INTERSECTION",
+            "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+            "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+            "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "EXT-HECKE-KUMMER-431-FORD"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+            "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-KUMMER-431-19",
+            "SRC-HECKE-KUMMER-431-INFINITE",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "SRC-HECKE-KUMMER-431-SWITCH",
+            "SRC-HECKE-KUMMER-431-ZERO"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM"
+          ],
+          "explanation": "Incidence, uniform large orbits, local regions and graph pencils for the 431 surface.",
+          "statements": [
+            {
+              "locator": "Theorem (Single intersections).",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (Single intersections).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-INTERSECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform direction orbit).",
+              "kind": "theorem",
+              "line": 22,
+              "title": "Theorem (Uniform direction orbit).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-LARGE-ORBIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous local regions).",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem (Simultaneous local regions).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-LARGE-REGIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Mixed ramified targets).",
+              "kind": "proposition",
+              "line": 441,
+              "title": "Proposition (Mixed ramified targets).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

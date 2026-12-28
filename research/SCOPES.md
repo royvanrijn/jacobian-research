@@ -68445,7 +68445,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 297 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 298 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68889,7 +68889,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.
 
-**Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. Full zero-diagonal, positive-density and adelic results remain open.
+**Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. On separate positive-density sets for the two diagonals, the direction orbit covers a proportion tending to one of the disks with simultaneous approximation, including all ramified charts at the new primes. Full factors at positive density and full Brauer–Manin density remain open.
 
 **Authored scope assessment:** The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.
 
@@ -116017,6 +116017,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Checked the full group, no-link and split determinant hypotheses of Zheng v1 §§6–7. The underlying Chow construction remains assumed.
 
+### ARITH-HECKE-KUMMER-431-INTERSECTION
+
+[A degree-339 Kummer incidence and single rational crossings on a Chebotarev class](arithmetic/HECKE_KUMMER_UNIFORM.md)
+
+**Exact scope:** On the 431 and 228442499 surface the open affine incidence of T(D) with ([2],1)T(D) in squared direction parameters is finite étale of degree 339 near 19. One positive-density Frobenius class gives a single intersection on the sign quotient and a single crossing with D itself, with irreducible cubics and smooth nonzero pencil members.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.
+
+### ARITH-HECKE-KUMMER-431-LARGE-ORBIT
+
+[Independent alternating actions on large Kummer orbits at positive density](arithmetic/HECKE_KUMMER_UNIFORM.md)
+
+**Exact scope:** For each of two positive natural density prime sets the direction orbit on the sign quotient has (1−o(1))p²/2 points. The joint actions restricted to these orbits contain independent alternating permutations and even sign flips on every finite selection from either set. Smaller orbits are not excluded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.
+
+### ARITH-HECKE-KUMMER-431-LARGE-REGIONS
+
+[Simultaneous approximation on a proportion tending to one of the Kummer disks](arithmetic/HECKE_KUMMER_UNIFORM.md)
+
+**Exact scope:** On separate positive-density prime sets for the nonzero and the indicated zero Brauer regions, any finite list admits arbitrary precision on all direction-orbit disks and all both-formal charts, including both ramified twists. The real factor and infinitely many common twists of positive rank on both sides are included. Full factors on a positive-density set remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.
+
+### ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION
+
+[Graph pencils for mixed ramified Kummer targets](arithmetic/HECKE_KUMMER_UNIFORM.md)
+
+**Exact scope:** At 61 and 8689 the simultaneous ramified regions include every pair of types except possibly the two opposite finite–origin and origin–close combinations. Neither graph orientation admits a common last even multiplication there at minimal parameters. At large good primes with rational finite two-torsion, ordinary affine disks with unit ordinates on both unit twists suffice locally for the two mixed ramified types. This does not supply the ordinary disks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -119427,6 +119483,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.
 - **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
+- **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
 
 Tracked obligations from the catalogue:
 
@@ -119613,7 +119670,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER — verification; open.** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](arithmetic/UNIFORM_K3_BRAUER.md)
 - **VERIFY-ARITH-K3-BRAUER-GROWTH — verification; open.** [Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.](arithmetic/K3_BRAUER_GROWTH.md)
 - **VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER — verification; open.** [Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md)
-- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?](arithmetic/HECKE_KUMMER_PERMUTATIONS.md)
+- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?](arithmetic/HECKE_KUMMER_UNIFORM.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL — verification; open.** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-19 — verification; open.** [Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.](arithmetic/HECKE_KUMMER_19.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-INFINITE — verification; open.** [Independently verify the three connected kernels, the two uses of translation, the fixed-coordinate double covers and subgroup counts, and the shifted-prime sieve. Replay the direction tables and prime witnesses.](arithmetic/HECKE_KUMMER_INFINITE.md)
@@ -119654,6 +119711,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](arithmetic/ABELIAN_TORSION_GROWTH.md)
 - **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
 - **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM — verification; open.** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md)
 
 ## Combinatorics
 
