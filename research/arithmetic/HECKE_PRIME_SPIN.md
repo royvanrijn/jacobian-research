@@ -29,7 +29,18 @@ fixed squarefree ideal. The power saving in (7) would be more than
 is needed for that purpose. The [conductor and shift counts](#how-many-large-character-sums-would-a-prime-bias-require)
 below give a power saving on lines with primitive conductor up to
 \(R^{2(n-1)/(3n-4)-\eta}\) for every fixed \(\eta>0\). Any surviving prime bias must involve at
-least \(R^{1/2-o(1)}\) distinct larger conductors on some scales.
+least \(B^{n/2+\rho-o(1)}\) distinct larger conductors on some scales,
+by [counting bases of rows](#a-stronger-count-of-distinct-conductors).
+
+[Averaging directions](#averaging-generator-directions) gives a separate
+test with two generator inputs. At direction size \(B^{1/2-o(1)}\)
+a bias requires \(R^{3/2-o(1)}\) large conductor–shift pairs. A
+[discrepancy estimate](#a-sufficient-condition-using-only-the-incidence-counts)
+for the directions would suffice instead of short sums.
+On the [theta side](#isolating-primes-in-the-ternary-coefficient-problem),
+the contribution with two large prime factors has a power saving
+in the smaller prime cutoff. This leaves a signed squarefree sum
+at prime scale. Both routes still lack the final cancellation.
 
 The spin identity, the bilinear estimate, and the central-value ratio
 do not assume either conjectural input. In particular the conditional
@@ -1161,6 +1172,381 @@ number of large shifts above the cutoff. Neither infinitude of both
 individual outcomes nor exclusion of a finite governing field is
 deduced unconditionally here.
 
+## Averaging generator directions
+
+In [Hao, Proposition 5 and §§6.1–6.3](https://hexagonmath.org/pdf/2612.07041v1#page=12)
+the linear estimate uses a scalar shift. The nearly tangent directions
+enter the **bilinear** estimate. For fixed short factors the ideal
+modulus stays fixed, and Lemma 7 counts coincidences from all sectors
+together. Here (8) already handles bilinear sums. In the linear problem
+we can pool directions, but the modulus moves. The invariant of a line
+with direction \(u\) through \(x\) is the family of determinants
+\[
+             W_{ij}(x,u)=x_j u_i-x_i u_j .
+\]
+They lead to a common counting argument even for unrelated directions.
+
+### Which directions preserve the differences?
+
+In (6) the degree is that of \(J\), even without an extra Frobenius
+test. The row at the distinguished point of the octic set does **not**
+descend to an invariant relation on those eight points. Indeed a
+stabiliser element with \(x(g)=0,\gamma(g)=0,y(g)\ne0\) changes that
+row, by (1) and the joint evaluation and central flip. More precisely,
+an embedding of \(J\) labelled by \(h\) projects to
+\((X,Y,C)=(x(h),y(h),\gamma(h))\). These labels are well defined on
+cosets of the normalised cyclic subgroup. Each of the 32 triples
+occurs \(n/32\) times by (1), joint surjectivity over the residual
+field and the central flip. From a triple to a primed triple the
+edge indicator is
+\[
+             C+C'+e(Y,X+X').
+\]
+Thus the row size is \(n/2\), and the underlying asymmetric pairs
+are exactly those with \(e(Y+Y',X+X')=1\). There are six possible
+differences of the two vector labels and both choices of the last
+bit. In particular \(k=3n^2/16\) in the conductor bound.
+
+The resulting undirected graph is connected. For each nonzero \(v\),
+adding the two allowed differences \((v,w)\) with \(e(v,w)=1\)
+gives \((0,v)\), and interchanging coordinates gives \((v,0)\).
+Adjacent fibres are joined completely. Hence a translation preserving
+every asymmetric difference has all conjugates equal and is rational.
+Even preserving the polynomial product of those differences for all
+translations along a line through a point with distinct conjugates
+forces this, since a product of nonzero linear polynomials has degree
+the number of nonconstant factors. Also
+\(dN_x(u)=N(x)\operatorname{Tr}(u/x)\), so a nonzero such direction
+is tangent only on \(\operatorname{Tr}(1/x)=0\), a proper hypersurface.
+For example, the trace at \(x=1\) is \(n\).
+This obstructs a common **difference polynomial**. It does not assert
+that two numerical conductors cannot coincide.
+
+### A bound with a moving modulus
+
+Use the generator summand \(f(x)\) of (8e) with \(\xi=1\), including
+all its cutoffs and local weights, extended by zero to \(\mathcal O_J\).
+The fixed divisor, class and endpoint are understood. Fix \(0<a<1\)
+and put
+\[
+ H=\lfloor B^{1-a}\rfloor,\quad L=H\lceil(\log B)^{40}\rceil,\quad
+ U=B/L,\quad A=(BU)^n=R^{1+a+o(1)} .
+\]
+For each principal prime ideal of rational prime norm in
+\([U^n,2U^n]\) take one balanced generator \(u\), so
+\(|u_i|\asymp U\) at every embedding. Denote the set by \(\mathcal U\).
+It has size \(\gg U^n/\log B\) by Chebotarev, already using rational
+primes splitting completely in a normal closure of the Hilbert class
+field of \(J\). The norm prime \(p_u\) is outside the fixed support for
+large \(B\). For any coefficients of modulus at most one,
+\[
+ \sum_y f(y)\frac1{|\mathcal U|}\sum_u b(y,u)
+ =\frac1{L|\mathcal U|}\sum_{x,u}\sum_{h=1}^L
+                       b(x+hu,u)f(x+hu).                         \tag{8l}
+\]
+Here and below sum over \(\mathcal U\) and a sufficiently large
+integral box \(|x|\ll B\) containing all inverse translates. This
+identity keeps the signs across directions. The original norm
+interval is imposed inside \(f\), including when it is very short.
+
+Write \(D_u(x)=\prod_{i\to j}W_{ij}(x,u)\). Ignore the fixed primes,
+including those under the divisor. Call a record \((x,u)\) regular if
+all determinants are nonzero and none vanishes modulo a chosen place
+over \(p_u\). Away from this prime use the previous good and bad
+definitions for collisions of \(x_i/u_i\), and let \(q\) be the product
+of good primes of odd valuation in \(D_u(x)\). Write \(z\bmod q\)
+for the common ratios at these collisions. All these conditions
+except the value of \(z\) are invariant under \(x\mapsto x+hu\).
+A good collision of odd valuation has a unique orientation and hence
+both indices fixed by Frobenius. The oriented product over asymmetric
+pairs is an integer as before,
+so \(q\ll(BU)^k\).
+
+**Theorem (Averaging directions in the fixed-divisor sum).**
+Fix sufficiently small \(\epsilon>0\). Call a regular record eligible if
+\[
+ q\le A^{2/3}B^{-\epsilon}
+ \quad\text{or}\quad
+ P_2(q)\le H^{1-\epsilon},\quad P_1(q)\le H^{2(1-\epsilon)}          \tag{8m}
+\]
+where the two prime-factor conditions go together. Take **any** bounded
+weights \(|b|\le1\) supported on eligible records and constant along
+each direction line. Then (8l) is \(O(R B^{-\delta})\) for some
+\(\delta>0\), uniformly in \(t\). Even the sum on the right with
+absolute values around each inner sum has this bound after normalisation.
+
+Failure of half-density on a specified stratum forces, for one sequence
+and fixed divisor as in (8f), on arbitrarily large scales in one dyadic
+range **outside** (8m), at least
+\[
+ B^{n(1+a)-\epsilon}\quad\text{distinct pairs }(q,z')
+ \quad\text{with}\quad
+ \left|\sum_{h=1}^H\chi_q(z'+h)\right|>c H/\log H.               \tag{8n}
+\]
+Here \(c>0\) can depend on \(a\) and the bias, and \(z'=(z+b_0)/m\)
+modulo \(q\), with \(1\le b_0\le L,\ m\ll(\log B)^{20}\) prime
+to \(q\). At \(a=1/2\) the range begins at \(R^{1-o(1)}B^{-\epsilon}\)
+and at least \(B^{n/2+n/(n+2)-\epsilon}\) distinct conductors are
+necessary. The enlarged cutoff concerns determinants with **two**
+inputs. It does not enlarge the cutoff for the original \(q_\beta\).
+
+### Reduction along the moving lines
+
+**Proof.** Fix \(u\). For \(y=x+hu\) the identity
+\(u_i y_j-y_i u_j=W_{ij}\) gives
+\[
+             u^{n/2}P(y)\equiv\prod_{i_0\to j}W_{i_0j}
+                           \pmod{(y)} .
+\]
+The right hand side is integral in \(J\) by row invariance. Regularity
+implies \((u,y)=1\), since a common prime would kill a whole row of
+determinants. The exponent \(n/2\) is even. Reciprocity therefore
+works just as in (7). At a good prime the common ratio is in the
+prime field. The unit factors from \(u\) are independent of \(h\),
+and the variable part is a quadratic symbol of \(h+z\) or just an
+exclusion. The bad factors depend on \(h\) modulo the bad primes.
+At the fixed support all required local square classes of contributing
+\(y\)'s are fixed by a bounded modulus and signs, since their valuations
+are fixed there. The archimedean tests give boundedly many intervals
+in \(h\) by the same polynomial comparisons as in (7).
+
+Here are uniform details for the exceptional sets. Repeated ratios
+over the field cost \(O(B^{n-1})\) choices of \(x\). Modulo \(p_u\)
+exactly one \(u_i\) vanishes, by its prime norm and unramifiedness.
+Every determinant is still a nonzero linear form in the independent
+conjugate coordinates over the residue field extension. A nonzero
+coefficient in the integral basis gives \(O(B^n/p_u+B^{n-1})\)
+exceptions by fixing all other coordinates.
+
+For \(T=B^\nu\) with \(\nu\) small, or \(T=(\log B)^{10}\), the
+bad-prime product exceeds \(T\) on \(O(B^n T^{-1/2}+B^{n-1})\)
+remaining records per direction. Indeed at primes other than \(p_u\)
+outside the fixed set, division by the \(u_i\) is an invertible linear
+change over the splitting residue field. Two distinct pair equations
+have rank two, giving at most \(O(\ell^{n-2})\) residues. The small
+prime and divisor argument of (7) applies up to \(B\). For larger
+primes use the index polynomial
+\(\prod_{i<j}W_{ij}/\sqrt{\operatorname{disc}J}\), integral up to
+sign by taking the determinant of the columns
+\(x^j u^{n-1-j}\), \(0\le j<n\), in the integral basis.
+Choose from a **fixed finite** list of primitive last directions so
+that its leading coefficient is a unit at the prime in question.
+Indeed the polynomial is nonzero modulo the prime and has fixed
+degree, so a grid of side one more than its degree suffices by
+interpolation, followed by division by the coordinate gcd. Complete
+each direction once to a unimodular basis. For every usable direction
+the resultant with the last derivative is nonzero over \(\mathbb Q\)
+by distinctness of the linear factors. Its nonzero specialised values
+are polynomially bounded in \(B\), hence have boundedly many prime
+divisors above \(B\). The zero values and last coordinates cost
+\(O(B^{n-1})\) in all, as in (7).
+
+On the retained records \(q=1\) costs a power saving by the square
+sieve of (7) in the full \(x\)-box. The squarefree part is \(O(T)\)
+in absolute value and at split sieve primes other than \(p_u\) the
+change \(x_i\mapsto x_i/u_i\) gives the same complete mean bound.
+We may majorise logarithmic \(T\) by a small fixed power here.
+
+For the product of good even exclusions use (8g) with \(x\) in place
+of \(\beta\) and \(B^n\) in place of \(B^{n-1}\). The same count
+modulo \(e\le B\) works because \(e\) avoids \(p_u\). Truncating at
+\(e\le T\) costs, per direction,
+\[
+                  O(B^n L T^{-1/2}+B^{n+o(1)}).
+\]
+Indeed each cost is \(O(L/e+1)\), and for \(e>B\) use the divisor
+bound. This bound also proves that the total retained weight
+\(\sum_x\sum_{e\le T}1/e\), restricted to these divisors, is
+\(O(B^n)\). The steps \(m\ll T^2\) are the products of \(e\), the
+bad-prime product and a fixed modulus, coprime to \(q\). As in (8h),
+apart from the preceding costs and \(O(\Delta B^n L)\) per direction,
+it suffices to count records having some progression sum greater
+than \(\Delta L/m\) in modulus. Use the original trivial bound \(O(L)\)
+on each such record.
+
+### Coincidences across directions
+
+For fixed \(q,z\), specify the colliding pair at each prime, at
+\(B^{o(1)}\) cost. Two records with this data satisfy
+\[
+                  q^2\mid N(xu'-x'u).
+\]
+Both conjugates at each specified pair vanish there. Fractions \(x/u\)
+are distinct, since their reduced denominator ideals are precisely
+\((u)\) and we chose one generator per ideal. In the archimedean
+box of radius \(O(B/U)\) their spacing is \(\gg q^{2/n}/U^2\).
+Consequently the multiplicity across **all** directions is
+\[
+                   \ll B^{o(1)}(1+A/q^2).                       \tag{8o}
+\]
+In particular, for \(q\) above a sufficiently large multiple of
+\(\sqrt A\), a coincidence with fixed pair data is an equality
+of fractions. This is the analogue of Hao's norm comparison.
+
+First take \(T=B^\nu,\ \Delta=B^{-\nu}\). Write \(L_0=\lfloor
+B^{(1-a)/2}\rfloor\) and choose \(\nu\) small enough that
+\(T^2 L_0=o(\Delta L)\). Translating an offending progression
+by \(m h\) for \(1\le h\le L_0\) loses at most \(2L_0\) terms
+per translate. After factoring out \(\chi_q(m)\), at least
+\(\gg\Delta L/m\) starting positions \(b_0\) give the bound in
+(8n) with length \(L_0\) and threshold \(c_0\Delta L_0\).
+For a given \(m,b_0\) the resulting shift determines \(z\).
+The [complete moment](#the-unconditional-range), with fixed order
+\(2l\) large enough for \(L_0^l\ge\sqrt q\), thus bounds the
+fraction of offending records for \(q\asymp Q\) by
+\[
+ B^{(2l+5)\nu+o(1)}
+                \left(Q^{3/2}/A+Q^{-1/2}\right).               \tag{8p}
+\]
+Indeed sum over at most \(L\) positions and \(O(T^2)\) steps,
+apply (8o) and divide by \(\gg\Delta L/T^2\) and by
+\(B^n|\mathcal U|\gg A/\log B\).
+For \(1<q<B^{(1-a)/2}\) use periodicity directly. Above that
+point up to the first cutoff in (8m), take \(\nu\) sufficiently
+small in terms of \(l,a,\epsilon\). This gives a power saving.
+For the remaining eligible moduli apply the smooth-modulus
+argument following (8k) with scale \(H\) and loss \(\epsilon\).
+Here \(\log q/\log H\) lies in a fixed compact subinterval of
+\((1,\infty)\), so the same finite mesh works. The bounded removed
+factor costs only a constant. Lengths below \(H^{1-\epsilon/4}\)
+are trivial, and above it the saving absorbs \(T^2/\Delta\)
+after decreasing \(\nu\). This proves the estimate for (8l).
+
+For a persistent bias take \(T=(\log B)^{10}\), \(\Delta=c_1/\log B\).
+By (8e) and (8l) with \(b=1\), after removing (8m) and the irregular
+records, at least \(\gg B^n|\mathcal U|/\log B\) records offend for
+small fixed \(c_1>0\). Now \(T^2H=o(\Delta L)\). The same translation
+gives \(\gg\Delta L/m\) positions with the actual length \(H\) and
+the threshold in (8n). In one dyadic range the number of records
+is \(A B^{-o(1)}\). Since \(q>\sqrt A\), divide by \(L\) possible
+positions, the polylogarithmic number of steps and (8o) to get
+(8n). The polylogarithmic loss in choosing \(U\) is immaterial here.
+
+### A stronger count of distinct conductors
+
+There is a useful improvement to (8i) for both the original and the
+moving lines. Fix \(u\) (use \(u=1\) on the original lines), \(q\)
+and a pair specification. Use the lattice given by \(W_{ij}(x,u)=0\)
+modulo the specified places. Its box span contains \(u\) and, for
+a contributing record, an \(x\) with all ratios distinct. Thus **any
+two rows are independent** in the matrix of conjugates in (8i).
+Among bases of rows containing \(i\) but missing \(j\), one can
+insert \(j\) in place of some row other than \(i\). Otherwise \(j\)
+would be proportional to \(i\). A resulting basis has at most \(n-r\)
+preimages. Since the fraction containing \(i\) is \(r/n\), the
+fraction containing both is at least \(r/[n(n-r+1)]\).
+Modulo the specified place those two rows are proportional, as
+both \(u_i,u_j\) are units. The same product of minors proves
+\[
+           V\gg q^{\max(2r/n-1,\ r/[n(n-r+1)])}.              \tag{8q}
+\]
+For \(q\ge B^{v}\), \(v>n/2\), the number of \(x\)'s for fixed \(u,q\)
+is consequently at most
+\[
+ B^{n/2-\min(1,\ v/(n+2),\ 2v/n-1)+o(1)} .
+\]
+Indeed use the dimension alone below \(n/2\), the new exponent at
+equality, and the old one above. At \(a=1/2\), take
+\(v=n-\epsilon-o(1)\) from (8m) and sum over \(u\). This gives the
+asserted conductor count in (8n). On the original lines take
+\(v=\theta-\epsilon\) and divide by the \(\gg B\) points per line
+as in (8j). Thus in (8f) one may strengthen the number of distinct
+conductors to **\(B^{n/2+\rho-\epsilon}\)**, since
+\(2\theta/n-1=\rho<\theta/(n+2)\). \(\square\)
+
+### Tangent restrictions and mixed sums
+
+The restriction to weights constant on lines can be relaxed.
+On each line allow a bounded number of intervals with separate
+constant weights of modulus at most one, still supported on (8m).
+This only subdivides the archimedean intervals above. On the first
+range \(q\le A^{2/3}B^{-\epsilon}\) one can also multiply each
+interval weight by
+\[
+           \exp(2\pi i F(h)),\qquad \deg F\le n ,
+\]
+uniformly in real coefficients, even separately for each inner
+sum in (8l). This includes any real frequency times \(N(x+hu)\).
+For a phase depending on the record the estimate concerns the right
+side of (8l). The identity with the left side still requires a
+weight defined at \((y,u)\).
+
+Indeed remove \(q\le B^\zeta\) for a sufficiently small fixed
+\(\zeta>0\), say \(1/32\), by the same square sieve as for \(q=1\).
+The squarefree part of \(D_u\) now has size \(O(T B^\zeta)\),
+so summing the fixed squareclass estimates still saves a power.
+For the rest replace \(L_0\) in the proof of (8p) by
+\(\lfloor B^\sigma\rfloor\) with \(0<\sigma<(1-a)/2\).
+After translation by \(mh\) the phase becomes a real polynomial
+in \(h\) of degree at most \(n\), depending on the starting position.
+Drop the constant term inside absolute values. Round its \(i\)-th
+coefficient modulo one to a grid of spacing at most
+\(c_n\Delta/L_0^i\), small enough to preserve half the threshold
+by the triangle inequality. This costs
+\(O_n(\Delta^{-n}L_0^{n(n+1)/2})\) grid points.
+
+For each grid point the complete moment bound used in (8p) still
+holds. In the proof of [Hasanalizade et al., Theorem 1.3, p. 6](https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf#page=3)
+the sum over \(z\) for each tuple is bounded in absolute value
+before the estimates for good and bad tuples are combined. The added
+weights have modulus one and do not depend on \(z\). Thus the new
+bound in (8p) has just the extra grid factor. Choose \(\sigma\)
+so that \(\sigma n(n+1)/2<\min(\zeta/4,\epsilon/2)\), then fix
+\(l\) with \(L_0^l\ge\sqrt q\) throughout, then take \(\nu\)
+sufficiently small. Both terms save a power. The use of the square
+sieve for small \(q\) matters because periodicity alone need not
+save against a real phase. We make no mixed assertion in the
+additional smooth range.
+
+For the geometry, keep \(H,L\) and replace \(U\) throughout the
+estimate by \(\lambda B/L\), with \(B^{-\gamma}\le\lambda\le1\)
+and a sufficiently small fixed \(\gamma>0\). Use this new \(U\)
+also in \(A\) and (8m). The power saving is uniform here. In fact
+one can first allow \(\gamma\le a/2\), using \(U\ge B^{a/2-o(1)}\)
+at the norm prime and \(A\ge B^n\) for large \(B\). All degree,
+mesh, grid and exponent choices above are then uniform. Take
+\(y=x+hu\) in the original norm band and impose
+\[
+              |dN_y(u)|\le \lambda B^{n-1} U.
+\]
+Use the signed field norm here, and split by sign if necessary.
+This is a polynomial inequality in \(h\) of bounded degree,
+so the interval argument applies. The inverse translates satisfy
+\[
+           |x-y|\ll\lambda B,\qquad
+           |N(x)-N(y)|\ll \lambda^2 R .
+\]
+The linear term is bounded by \(L\lambda B^{n-1}U\) and all
+higher terms together by \(O(B^{n-2}(LU)^2)\).
+Thus for an original band of length \(\lambda^2 R\) all directions
+fit in one enlarged band of that order. The normalised absolute
+bound \(O(R B^{-\delta})\) even saves a power against
+\(\lambda^3 R\) after taking \(3\gamma<\delta\).
+This last scale allows for the band and a further factor \(\lambda\)
+in the directional average. There is no lower bound here for the
+number of eligible tangent directions at each point.
+
+### A sufficient condition using only the incidence counts
+
+One need not control a single large shifted sum if the eligible
+directions cover the box sufficiently evenly. For example take
+\(a=1/2\), fix the loss in (8m) and let \(d(y)\) be the proportion
+of directions eligible at \(y\). If for some \(d_*=B^{-o(1)}>0\)
+\[
+       \sum_{|y|\ll B}|d(y)-d_*|=o(d_* B^n/\log B)               \tag{8r}
+\]
+on the generator box of each required sequence and fixed divisor,
+then half-density follows without (C). Indeed take the eligibility
+indicator in (8l), subtract \(d_*\sum f\), use (8r), and divide by
+\(d_*\) in (8e). One may also take bounded nonnegative weights
+constant along each line, or sum the discrepancy only on the support
+of \(f\). One may include the preceding tangent restriction, with
+\(d(y)\) then counting only eligible tangent directions. The tests
+in (8m) use only conductor sizes and prime factors. The discrepancy in (8r) is **unproved**. In particular
+a positive global proportion of eligible records would not suffice
+for this argument. Beyond (8m), (8p) loses at \(Q^{3/2}\) compared
+with \(A\). Neither the extra directions nor tangency remove that loss.
+
 ## An independent coefficient test
 
 Return to **all** admissible primes, before imposing the first bit.
@@ -1501,3 +1887,229 @@ table and the half-density for the second bit under (C) cannot
 establish successive independent halvings. In particular a fixed
 half-integral-weight coefficient formula does not by itself give
 a finite Frobenius rule at squarefree indices.
+
+## Isolating primes in the ternary coefficient problem
+
+The exceptional set \(O(X/\log\log X)\) in
+[Martin, Theorem 1.1 and §1.2](https://hexagonmath.org/pdf/2612.05682v2#page=3)
+can include this entire prime family. Even nonvanishing throughout
+would leave the classes zero and eight modulo sixteen to distinguish.
+Instead of estimating central values in absolute value, we can isolate
+the required **signed** prime sum inside a sum over squarefree integers.
+The error below saves a power of the lower prime cutoff, uniformly in
+the number of prime factors.
+
+Let \(\mathcal S\) consist of squarefree products of primes in
+\(\mathcal P\), and put \(s_2(m)=(-1)^{B_2(m)}\), with \(s_2(1)=1\).
+Write \(P_2(m)\) for the second largest prime factor, padded with 1,
+and \(P^-(m)\) for the smallest prime factor of \(m>1\).
+For a function \(w\) on primes put \(w(m)=\prod_{p\mid m}w(p)\)
+on \(\mathcal S\).
+
+**Theorem (Cancellation with two large prime factors).**
+There is a \(\delta>0\) such that, for every fixed \(K\ge1\),
+uniformly in \(|w(p)|\le K\), \(Y\ge2\) and \(X\ge3\),
+\[
+ \left|\sum_{\substack{m\le X,\ m\in\mathcal S\\ P_2(m)\ge Y}}
+                      s_2(m)w(m)\right|
+           \ll_K \frac{X}{\log X}Y^{-\delta}.                   \tag{13}
+\]
+There is no short-sum or leading-term assumption in (13). In
+particular, by setting \(w\) to zero below \(Y\) we obtain
+\[
+ \sum_{\substack{1<m\le X,\ m\in\mathcal S\\ P^-(m)\ge Y}}
+                  s_2(m) w(m)
+   = \sum_{\substack{Y\le p\le X\\p\in\mathcal P}}s_2(p) w(p)
+                    + O_K(XY^{-\delta}/\log X).                \tag{14}
+\]
+Even though the right side has prime scale, the left side allows
+arbitrarily many factors. Cancellations in (13) use the actual pair
+signs. They work with arbitrary individual prime signs absorbed into
+the weights.
+
+### A power estimate on one pair
+
+**Proof.** For dyadic \(P\le Q\) take \(p\asymp P,\ q\asymp Q\)
+in \(\mathcal P\), with \(p<q\), separate weights of modulus at most
+one, and any interval of allowed \(p\)'s depending on \(q\). We claim
+\[
+ \left|\sum_{p,q} u_p v_q s_2(pq)\right|
+            \ll P^{1-\delta_0}\frac{Q}{\log(2Q)}                 \tag{15}
+\]
+for fixed \(\delta_0>0\). The [growing graph estimate (5)](HECKE_GROWING_PAIRINGS.md#the-saving-in-a-box)
+gives a stretched exponential in \(\log P\). To get a power, we
+use the [quadratic ray character of the difference](HECKE_SHUFFLED_GRAPH.md#the-variable-characters)
+on a **fixed** field. We give details because a second moment over
+all long generators alone can lose the logarithm when \(P\) is small.
+
+Use the finitely many fields \(J\) and Frobenius pieces there.
+For each \(q\) in a piece choose one allowed degree-one prime
+\(\mathfrak q\) of \(J\). Then
+\[
+               s_2(pq)= s_2(q)c_{p,g}\xi_{p,g}(\mathfrak q).
+\]
+For \(p\) outside the fixed support, \(\xi_{p,g}\) has conductor
+dividing a fixed modulus times \(p\mathcal O_J\), and it **ramifies**
+somewhere above \(p\). Indeed if it did not, the normal closure of
+its class field together with the fixed data would be unramified
+at \(p\). On this piece the right hand factor
+\(c_{p,g}\xi_{p,g}(\mathfrak q)\) would be determined by rational
+Frobenius in that closure. To see the determination, the Frobenius
+class gives the multiset of readings at the eligible degree-one
+primes by taking cosets, and all their readings agree. But the
+[double commutator with inertia at \(p\)](HECKE_PRIME_PAIRING.md#what-the-difference-law-implies-for-one-moving-prime)
+fixes that closure and reverses the difference on this very piece.
+Chebotarev gives a contradiction. Bounded \(P\) may throughout be
+handled by the trivial prime bound.
+
+Split the long primes by ideal class, take balanced generators
+\((\beta_q)=\mathfrak c\mathfrak q\) with a fixed multiplier, and
+partition by signs and fixed residue classes away from the support
+of \(\mathfrak c\), using fixed local unit parts there. For each
+\(p\) the remaining dependence is a nontrivial multiplicative
+character \(K_p(\beta_q)\) modulo \(p\mathcal O_J\), extended by
+zero off units. Indeed take ratios of generators to cancel the
+multiplier and apply the ray character to the principal quotient.
+Its fixed local parts cancel, and the tame local characters at
+\(p\) give \(K_p\). A reference generator in the part with
+\(q\ne p\) suffices for each \(p\). All constants enter \(u_p\)
+and \(s_2(q)\) enters \(v_q\). The periodic functions \(K_p\)
+have mean zero, as do \(K_p\overline{K_{p'}}\) for distinct
+primes by the Chinese remainder theorem.
+
+Write \(n=[J:\mathbb Q]\). For \(P\le Q^{1/(200n)}\), use the
+[Selberg square in (8c)](#keeping-the-logarithm-on-prime-ideals)
+with short scale \(P\), long scale \(Q\), norm scale \(PQ\).
+The proof uses only the box, period \(pp'\), complete mean zero
+off the diagonal and the exclusion of primes up to \(2P\) from
+the sieve support. The maximal interval second moment there is
+\(\ll QP(\log(2P))^C/\log(2Q)\). Cauchy over the selected
+\(O(Q/\log(2Q))\) long primes proves (15) in this range.
+
+For \(P>Q^{1/(200n)}\) take an integer \(j>4n\). First use a
+rectangle of \(D\le 2P\) short primes and \(E\) long primes.
+Raise the long sum to power \(j\) after Hölder in \(p\).
+For clarity, bound the sum of absolute \(j\)-th powers using a
+phase for each \(p\). In the products \(z=\prod_{i=1}^j\beta_{q_i}\)
+each coefficient has multiplicity at most \(j!\), since the ideal
+after cancelling \(\mathfrak c^j\) recovers the unordered primes.
+Its squared coefficient norm summed over \(z\) is at most \(j! E^j\).
+Cauchy and enlargement to the whole box of side \(O(Q^{j/n})\)
+now give for the rectangle sum \(T\)
+\[
+ |T|^{2j}\ll_j D^{2j-2} E^j
+          \left(DQ^j+D^2 Q^{j-j/n}P^2\right).
+\]
+Indeed the second term is the boundary from tiling by periods
+\(pp'\), and is absorbed by the first. Thus
+\(|T|\ll_j D^{1-1/(2j)}(EQ)^{1/2}\).
+Decompose each interval of \(p\)'s into binary blocks as in (8c).
+At each depth each long prime occurs at most twice and the distinct
+short blocks are disjoint. Cauchy over blocks and
+\(\sum D^{2-1/j}\ll P^{2-1/j}\) cost in total
+\(O_j(P^{1-1/(2j)}Q\log(2P))\) over all depths. Since
+\(\log Q\ll_n\log P\), this proves (15) with, for example,
+\(\delta_0=1/(4j)\), minimised over the finite list of fields.
+
+### Summing all smaller factors
+
+Write \(m=dpq\) with \(p<q\) the largest two primes.
+By the [quadratic law (Q)](HECKE_PRIME_PAIRING.md#reciprocity-on-all-subproducts)
+the sign \(s_2(dpq)/s_2(pq)\) separates into a constant depending
+on \(d\) times a function of \(p\) times a function of \(q\), all
+of modulus one. In fact the exponent of this quotient is
+\[
+ B_2(d)+\sum_{\ell\mid d}\big(B_2(\ell p)+B_2(\ell q)\big)
+                   +(\omega(d)\bmod2)(B_2(p)+B_2(q)).
+\]
+For \(p\in[P,2P)\) fix \(d\) with all prime factors below \(2P\).
+The restrictions \(p>P^+(d)\), \(p\ge Y\), \(p<q\) and \(dpq\le X\)
+are an interval in \(p\), taking \(P^+(1)=1\). Sum (15) over dyadic
+\(Q\) from \(P\) to \(Z=X/(dP)\), skipping \(Z<P\).
+This gives
+\[
+      \ll_K \frac{X P^{-\delta_0} K^{\omega(d)}}{d\log(2Z)} .
+\]
+Since \(Z\ge P\), \(\log X/\log(2Z)\le 2+\log d/\log(2P)\).
+Over all such squarefree \(d\) the sum of
+\(K^{\omega(d)}(2+\log d/\log(2P))/d\) is
+\(\ll_K(\log(2P))^{O_K(1)}\). Expand the Euler product of
+\(1+K/\ell\) and use the rational Mertens bound, with
+\(\sum_{\ell<2P}(\log\ell)/\ell\ll\log(2P)\) for the log weight
+over primes. The dyadic tail \(P>Y/2\) proves (13), say with
+\(\delta=\delta_0/2\). \(\square\)
+
+### What remains for the theta series
+
+**Corollary (A squarefree theta test).**
+Assume the elliptic quotient input of (12), with the rank and
+finiteness inputs above for the zero case. Put
+\[
+           F(m)=\cos\!\left(\pi C(17447m)/8\right).
+\]
+Then (13) and (14) hold with \(F\) in place of \(s_2\). For any
+fixed prime stratum \(\mathcal T\subseteq\mathcal P\) defined by a
+Frobenius refinement of positive density, half-density there is
+equivalent to
+\[
+ \lim_{Y\to\infty}\limsup_{X\to\infty}\frac{\log X}{X}
+ \left|\sum_{\substack{1<m\le X,\ m\ {\rm squarefree}\\
+                 p\mid m\ \Rightarrow\ p\in\mathcal T,\ p\ge Y}}
+                     F(m)\right|=0.                              \tag{16}
+\]
+One alternative sufficient test, with **no** lower prime cutoff, is
+\[
+ \sum_{\substack{1<m\le X,\ m\ {\rm squarefree}\\
+                      p\mid m\ \Rightarrow\ p\in\mathcal T}}
+            z^{\omega(m)} F(m)=o_z(X/\log X)                      \tag{17}
+\]
+for each fixed \(z\) in any set with a finite accumulation point,
+for instance \(1+1/j,\ j\ge1\).
+For the simultaneous law on **all** fixed refinements there is a
+simpler equivalence. It suffices and is necessary that (17) hold
+at \(z=1\) on every such refinement, allowing deletion of any
+fixed finite set of primes.
+
+**Proof.** All these products have the same residual plane and zero
+first bit. For nonzero \(C\), (12) and the lifting radicals give
+\(v_2(C)\ge3\), with equality exactly for \(B_2(m)=1\). For zero
+\(C\), (11), rank equality, finiteness and the plane give rank two
+and indefinite survival just as for one prime. Hence \(F(m)=s_2(m)\)
+including the zero case. Apply (14) with the stratum indicator and
+take the limits in order. The finitely many omitted primes for
+each fixed \(Y\) do not affect the normalised limsup. For (17),
+multiply the polynomial on the left by \((\log X)/X\). These
+polynomials are locally uniformly bounded on the complex plane by
+(13) at \(Y=2\) and the prime bound. Every sequence with \(X\to\infty\)
+has a locally uniformly convergent subsequence, by Cauchy's
+coefficient bounds on successively larger discs and diagonal
+extraction. Under (17) its entire limit is zero by the identity
+theorem. The linear coefficients therefore tend to zero, proving
+the prime assertion.
+
+Finally, the simultaneous test at \(z=1\) implies (16) by deleting
+the primes below \(Y\) for each fixed \(Y\). Conversely assume the
+simultaneous prime law. Split the sum in (17) at \(P_2(m)\ge Y\)
+and use (13) on this part. The other products either come from a
+fixed finite set or have the form \(d q\) with \(q\ge Y\) prime
+and all factors of \(d\) below \(Y\). For each of the finitely many
+\(d\), (Q) gives
+\[
+ s_2(dq)=s_2(d)s_2(q)
+     \prod_{\ell\mid d}(-1)^{D_\ell(q)+B_2(\ell)} .
+\]
+Each \(D_\ell(q)=B_2(\ell q)+B_2(q)\) is a fixed Frobenius test
+in \(q\). Thus the prime law on the joint refinements gives
+\(o_Y(X/\log X)\) for these terms. Let \(Y\) tend to infinity.
+The argument in this direction even permits every fixed \(z\).
+\(\square\)
+
+Neither (16) nor (17) is proved here. The missing gain is from
+\(O(X/\log X)\) to little-oh for a **nonlinear** function of the
+coefficient. To see why the arithmetic of the individual values
+matters, replace every vertex sign by \(+1\) and keep the pair signs
+in (Q). The proof of (13) still works because the change at the two free
+vertices is absorbed into the separate weights for each fixed \(d\).
+The new prime sum has full bias. This is a counterexample to inferring
+(16) from the pair estimate alone, with no assertion that the changed
+signs come from a theta series.

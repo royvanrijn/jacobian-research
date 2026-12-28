@@ -3097,6 +3097,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A single further Frobenius bit suffices for the Kummer point test | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
 | A conductor range for individual spins without short-sum assumptions | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Large shifted quadratic sums required by an individual prime bias | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Averaging generator directions for individual spins | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| A power saving from the second largest twisting prime | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Prime balance from squarefree ternary coefficient sums | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
 | A representation with the good traces on the full effective Bianchi image | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | Three exceptional local tests and the largest marked quotient | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | Tight ideals of the mod 2 Hecke table at level 3431 over every extension | Internal result | proved | [Source](HECKE_TIGHT_IDEALS_3431.md) |

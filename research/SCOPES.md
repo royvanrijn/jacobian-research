@@ -112061,6 +112061,50 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof via nonzero conjugate minors, progressions with summable exclusion weights and the fixed-divisor sieve. The exceptional counts are necessary for failure, with no unconditional upper bound of the required strength.
 
+### ARITH-HECKE-SPIN-DIRECTIONS
+
+[Averaging generator directions for individual spins](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** In the auxiliary fields J of (6), shifts by balanced principal prime generators of size U=B^a/(log B)^(40+o(1)), 0<a<1, give a power saving for the part of (8l) selected by (8m), including determinant conductors up to (BU)^(2n/3) B^(-epsilon). The size range also permits real polynomial phases of degree at most n. The tangent restriction with U scaled by lambda keeps shifts inside a band of order lambda^2 R. Bias requires B^(n(1+a)-epsilon) distinct large pairs at length floor(B^(1-a)). At a=1/2 at least B^(n/2+n/(n+2)-epsilon) conductors are necessary. On the original lines (8q) raises the necessary conductor count in (8f) to B^(n/2+rho-epsilon). The sufficient incidence discrepancy (8r) remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the 32 labels, exceptional sets uniform in the direction, packing and basis exchange. The larger cutoff is for determinants with two inputs. The complete moment, smooth-modulus theorem, reciprocity and splitting of principal primes are imported. No independent review.
+
+### ARITH-HECKE-SECOND-FACTOR-TAIL
+
+[A power saving from the second largest twisting prime](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** Over all squarefree products of first-zero primes on the 431 plane, with arbitrary multiplicative weights bounded by fixed K on primes, the signed second-bit sum up to X with second largest factor at least Y>=2 is O_K(X Y^(-delta)/log X) for a fixed delta>0. This isolates primes in the rough sum (14) with no bound on the number of factors. No short-sum conjecture or leading-term formula.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof of (15) using the difference ray character, inertia, complete periods and the upper-bound sieve of (8c). The product law then separates the two largest primes. The estimate alone permits arbitrary individual signs.
+
+### ARITH-HECKE-SQUAREFREE-THETA-TEST
+
+[Prime balance from squarefree ternary coefficient sums](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** Under the elliptic quotient input and the rank and finiteness inputs for vanishing coefficients, the power tail (13) applies to cos(pi C(17447m)/8). For each fixed positive-density Frobenius refinement of the first-zero primes, (16) is equivalent to prime half-density and (17) on a set with a finite accumulation point suffices. The joint law is equivalent to (17) at z=1 over all fixed refinements with finite prime deletions. Neither cancellation condition is established.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open).
+
+**Conditional assumptions:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8.
+
+**Verification limits:** Written reduction using (12), the residual plane on all products and local uniform bounds for the generating polynomials. Conditional theta interpretation only.
+
 ### ARITH-HECKE-BIANCHI-FULL
 
 [A representation with the good traces on the full effective Bianchi image](arithmetic/HECKE_BIANCHI_MARKS.md)
