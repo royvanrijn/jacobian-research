@@ -34211,7 +34211,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 30 open; 17 proved / discharged.
+**Computed obligation progress:** 1 conditional; 31 open; 17 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -34285,7 +34285,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
-**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q.
+**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. The free boundary transport gives the conditional degree class 80 mod 96 under (51). At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 
 ### JACOBIAN-MONODROMY
 
@@ -42435,6 +42435,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of (38), a higher odd row, a missing leading coefficient and (39). The slope, multiplicity and propagation arguments are written proofs.
 
+### JAC-PLANE-GGV-FREE-BOUNDARY-TRANSPORT
+
+[A necessary boundary ratio at three and dyadic transport with a free discrepancy](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
+
+**Exact scope:** For (40)–(41) in characteristic zero with free b and d=j+1 at least two, k nonzero requires ab nonzero and |b−2a|₃ at most |3|₃^(1/2)|a|₃ if 3 divides j or if j is 1 mod 3 and n=0. At 2, (47) suffices for the outer forms and (48) gives the odd norm. If full degree occurs at a radius with ε=1/2, 0<ν≤ε, εo<ν and σ<min(ε³,ν²) in the scaled variables of (51), then d is 80 mod 96, the odd reduction at balance is monomial and (52) holds afterwards. No unconditional sheet exclusion follows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 expansion of the free jets, index-two pair, parity, fourth coefficient and both balance equations. The all-degree assertions use written proofs.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -43020,6 +43034,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE** (mathematical; proved / discharged): Exclude the full labeled profile at N=22 with n=6, dH=5, n2=3, d2=5 and dQ=24.
 - **GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE** (mathematical; open): Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.
 - **GAP-JAC-PLANE-GGV-REMAINING-INDICES** (mathematical; open): Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.
+- **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING** (mathematical; open): In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.
 
 Tracked obligations from the catalogue:
 
@@ -43040,6 +43055,7 @@ Tracked obligations from the catalogue:
 - **GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23 — mathematical; open.** [For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md)
 - **GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE — mathematical; open.** [Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md)
 - **GAP-JAC-PLANE-GGV-REMAINING-INDICES — mathematical; open.** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md)
+- **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING — mathematical; open.** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
 
 ## Hessian and Schur reductions
 

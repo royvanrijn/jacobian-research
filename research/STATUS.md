@@ -2244,7 +2244,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 [Topic guide](jacobian/README.md)
 
-**Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
+**Computed obligations:** 32 unresolved; 17 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -2830,6 +2830,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [One boundary discrepancy, triple components and a four-offset residue criterion](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) | proved | proved | In the relaxed characteristic-zero cubic and quadratic chart with j >= 1, the discrepancies are b−a and 2(b−a). With k nonzero a component of multiplicity at least three occurs exactly for n=ℓ=0. At j=2 there is one such pair over the algebraic closure up to the stated scalings, target translations and shear. For fixed Q of the required degrees with deg h=2j+2, (S) through 4j+1 is necessary and sufficient for polynomial P. The rows of Q remain variables in the test. |
 | [Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve](jacobian/monodromy-theory/GGV_DYADIC.md) | proved | proved | For (5) over the dyadic algebraic closure with a=0, nr nonzero and degrees 2d,d, full degree at the inner endpoint of (12) forces d congruent to 32 mod 48 and a cubic relation on the reduced odd part. At d=12 no solution has largest index four at first contact (11) and next dominant index twelve, for either leading branch or any intermediate rows. Other paths and nonzero a remain open. |
 | [Dyadic jump bounds, propagation of the cubic and full degree before balance](jacobian/monodromy-theory/GGV_DYADIC.md) | proved | proved | For (5) over the dyadic algebraic closure, d >= 2, degrees 2d,d and nr nonzero, take a=0 and n=r=1. From the inner endpoint of (12) to the balance \|N\|=\|2\|\|O\| in scaled coordinates, max(1,\|O\|^3/\|N\|) is nondecreasing. Above one the odd jump covers the whole width. On intervals of equality the cubic propagates through interior ties. Reaching full degree strictly before balance forces d congruent to 80 mod 96. Beyond balance (36) bounds jumps where the odd part is large. The terminal discs selected by all poles are disjoint and odd in number per odd cluster. For nonzero a the three endpoint regimes give (23) or (39). No global exclusion follows. |
+| [A necessary boundary ratio at three and dyadic transport with a free discrepancy](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md) | proved | proved | For (40)–(41) in characteristic zero with free b and d=j+1 at least two, k nonzero requires ab nonzero and \|b−2a\|₃ at most \|3\|₃^(1/2)\|a\|₃ if 3 divides j or if j is 1 mod 3 and n=0. At 2, (47) suffices for the outer forms and (48) gives the odd norm. If full degree occurs at a radius with ε=1/2, 0<ν≤ε, εo<ν and σ<min(ε³,ν²) in the scaled variables of (51), then d is 80 mod 96, the odd reduction at balance is monomial and (52) holds afterwards. No unconditional sheet exclusion follows. |
 
 Tracked obligations (computed states):
 
@@ -2850,6 +2851,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md) — GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23
 - **mathematical / open:** [Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md) — GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE
 - **mathematical / open:** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) — GAP-JAC-PLANE-GGV-REMAINING-INDICES
+- **mathematical / open:** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md) — GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING
 
 ## Hessian and Schur reductions
 

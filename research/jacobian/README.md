@@ -590,8 +590,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | One boundary discrepancy, triple components and a four-offset residue criterion | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 | Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 | Dyadic jump bounds, propagation of the cubic and full degree before balance | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
+| A necessary boundary ratio at three and dyadic transport with a free discrepancy | Internal result | proved | [Source](monodromy-theory/GGV_FREE_BOUNDARY.md) |
 
-**Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
+**Computed obligations:** 32 unresolved; 17 resolved within their exact scope.
 
 
 Scope limits:
@@ -632,7 +633,7 @@ Scope limits:
 - The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.
 - In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.
 - The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
-- In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q.
+- In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. The free boundary transport gives the conditional degree class 80 mod 96 under (51). At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 
 Tracked obligations (computed states):
 
@@ -653,5 +654,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.](planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md) — GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23
 - **mathematical / open:** [Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.](monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md) — GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE
 - **mathematical / open:** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](monodromy-theory/GGV_DIFFERENTIAL.md) — GAP-JAC-PLANE-GGV-REMAINING-INDICES
+- **mathematical / open:** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](monodromy-theory/GGV_FREE_BOUNDARY.md) — GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
