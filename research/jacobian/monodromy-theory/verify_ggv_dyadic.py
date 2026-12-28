@@ -132,7 +132,41 @@ def transition_checks():
     zero(x**4+x**12-x**4*(1+x)**8, "even jump", True)
 
 
+def direct_jump_checks():
+    # Build the two equations from (5), without using the expression for G.
+    Y, Z, DY, DZ = symbols("Y Z DY DZ")
+    B = E**2-O**2+2*(Y+R*x**2)
+    C = Y-O**2+R*x**2
+    DB = 2*E*DE-2*O*DO+2*DY+4*R*x**2
+    A = B+2*(N*x+Z)
+    G = expand(residual(A, E+O, DB+2*(N*x+DZ)).subs(a, 0)/4)
+    other = G.xreplace({v: -v for v in (x, O, DO, Z, DZ)})
+    odd = B*DZ+Z*(DB-6*C)+N*x*(DB-3*(Y-O**2)-4*R*x**2)+6*E*O*C
+    zero((G-other)/2-odd, "28")
+    even = (E**3*DE-3*Y**2-E*O**2*DE+(E**2-O**2)*DY
+            + O**3*(DO-3*O)-E**2*O*(DO+3*O)
+            + 2*(Y+R*x**2)*(E*DE-O*DO+DY)+2*(N*x+Z)*DZ
+            + 6*Y*O**2-2*R*x**2*Y-3*Z**2+6*Z*E*O-3*N*x*Z
+            + R**2*x**4+2*R*x**2*(E**2+2*O**2)+3*N*x*E*O)
+    zero((G+other)/2-even, "32 even expansion")
+    # Keep the linear terms at first contact and separate the R^2 contribution.
+    z = symbols("z")
+    first = G.xreplace({DE: z*DE, DO: z*O, O: z*O, Y: z*Y, Z: z*Z,
+                    DZ: z*Z, DY: 0, R: z*R})
+    zero(expand(first).coeff(z, 1)-(E**3*DE+3*N*x*E*O-3*N*x*Z+E**2*Z-3*N*x*Y),
+         "30 linearization", True)
+    zero(expand(G).coeff(R, 2)-x**4, "30 quadratic parameter")
+    # The odd reduction at equality in (33) fails even if the scaled
+    # reduction of Y-O^2 is a multiple of V^2.
+    V = x**4+x**12
+    J = x**9+x**11
+    zero(expand((x+V*J)*V**2).coeff(x, 9)-1, "33 order one after division")
+    if Poly(J**3, x, modulus=2).rem(Poly(V, x, modulus=2)).is_zero:
+        raise ArithmeticError("34 accepted a two-term odd correction")
+
+
 if __name__ == "__main__":
     identities()
     transition_checks()
+    direct_jump_checks()
     print("Dyadic identities, transitions, translated differential and controls passed.")

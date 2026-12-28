@@ -34285,7 +34285,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
-**Authored scope assessment:** In the degree-gcd 16 normal form, exactness recovers polynomiality with the prescribed data. Reduction at three excludes all j divisible by three, and exact computation excludes j through seven. The dyadic restrictions control outer transitions and odd clusters. A ruled example at j=2 disproves automatic recovery of the two boundary equalities from a nonzero constant.
+**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q.
 
 ### JACOBIAN-MONODROMY
 
@@ -42392,6 +42392,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 check of the determinant, endpoint degrees, resultant and segment. The obstruction to normalization uses (4) and the triple component.
+
+### JAC-PLANE-GGV-RELAXED-RESIDUES
+
+[One boundary discrepancy, triple components and a four-offset residue criterion](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md)
+
+**Exact scope:** In the relaxed characteristic-zero cubic and quadratic chart with j >= 1, the discrepancies are b−a and 2(b−a). With k nonzero a component of multiplicity at least three occurs exactly for n=ℓ=0. At j=2 there is one such pair over the algebraic closure up to the stated scalings, target translations and shear. For fixed Q of the required degrees with deg h=2j+2, (S) through 4j+1 is necessary and sufficient for polynomial P. The rows of Q remain variables in the test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SymPy 1.14.0 checks of the relaxed jets, both rational branches for j=2 and the scalar tests on the ruled pair and a changed constant. The reconstruction and arbitrary-degree assertions are written proofs.
+
+### JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP
+
+[Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve](jacobian/monodromy-theory/GGV_DYADIC.md)
+
+**Exact scope:** For (5) over the dyadic algebraic closure with a=0, nr nonzero and degrees 2d,d, full degree at the inner endpoint of (12) forces d congruent to 32 mod 48 and a cubic relation on the reduced odd part. At d=12 no solution has largest index four at first contact (11) and next dominant index twelve, for either leading branch or any intermediate rows. Other paths and nonzero a remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of the parity equations, linearization and controls. The inequalities, reduction arguments and conclusions are written proofs.
 
 ### Supporting statements and targets
 

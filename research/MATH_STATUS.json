@@ -62730,7 +62730,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/GGV_DYADIC.md",
           "checker": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-          "artifact_hash": "sha256:1718e119ba3bf199b0412b0690d154f425862dc12e5ef821cab7218a3e2617fe",
+          "artifact_hash": "sha256:31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
           "evidence": [
             "jacobian/monodromy-theory/verify_ggv_dyadic.py"
           ],
@@ -62749,7 +62749,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
           "checker": "jacobian/monodromy-theory/verify_ggv_differential.py",
-          "artifact_hash": "sha256:cbad50766e627cda5fa432afa41166ea4b098d30a03bed1d57f412e830f8a857",
+          "artifact_hash": "sha256:277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
           "evidence": [
             "jacobian/monodromy-theory/verify_ggv_differential.py"
           ],
@@ -62768,7 +62768,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
           "checker": "jacobian/monodromy-theory/verify_ggv_differential.py",
-          "artifact_hash": "sha256:cbad50766e627cda5fa432afa41166ea4b098d30a03bed1d57f412e830f8a857",
+          "artifact_hash": "sha256:277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
           "evidence": [
             "jacobian/monodromy-theory/verify_ggv_differential.py"
           ],
@@ -62779,6 +62779,44 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal Python 3.12.3 and SymPy 1.14.0 check of the determinant, endpoint degrees, resultant and segment. The obstruction to normalization uses (4) and the triple component."
+        },
+        {
+          "id": "JAC-PLANE-GGV-RELAXED-RESIDUES",
+          "title": "One boundary discrepancy, triple components and a four-offset residue criterion",
+          "scope": "In the relaxed characteristic-zero cubic and quadratic chart with j >= 1, the discrepancies are b−a and 2(b−a). With k nonzero a component of multiplicity at least three occurs exactly for n=ℓ=0. At j=2 there is one such pair over the algebraic closure up to the stated scalings, target translations and shear. For fixed Q of the required degrees with deg h=2j+2, (S) through 4j+1 is necessary and sufficient for polynomial P. The rows of Q remain variables in the test.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "checker": "jacobian/monodromy-theory/verify_ggv_differential.py",
+          "artifact_hash": "sha256:277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
+          "evidence": [
+            "jacobian/monodromy-theory/verify_ggv_differential.py"
+          ],
+          "proof_type": "Fibre differential, finite Laurent residue argument and exact elimination at j=2",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SymPy 1.14.0 checks of the relaxed jets, both rational branches for j=2 and the scalar tests on the ruled pair and a changed constant. The reconstruction and arbitrary-degree assertions are written proofs."
+        },
+        {
+          "id": "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP",
+          "title": "Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve",
+          "scope": "For (5) over the dyadic algebraic closure with a=0, nr nonzero and degrees 2d,d, full degree at the inner endpoint of (12) forces d congruent to 32 mod 48 and a cubic relation on the reduced odd part. At d=12 no solution has largest index four at first contact (11) and next dominant index twelve, for either leading branch or any intermediate rows. Other paths and nonzero a remain open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "checker": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
+          "artifact_hash": "sha256:31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
+          "evidence": [
+            "jacobian/monodromy-theory/verify_ggv_dyadic.py"
+          ],
+          "proof_type": "Written dyadic proof using the even and odd equations at several radii",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 and SymPy 1.14.0 checks of the parity equations, linearization and controls. The inequalities, reduction arguments and conclusions are written proofs."
         }
       ],
       "open_questions": [
@@ -62922,7 +62960,7 @@
         "The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.",
         "In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.",
         "The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.",
-        "In the degree-gcd 16 normal form, exactness recovers polynomiality with the prescribed data. Reduction at three excludes all j divisible by three, and exact computation excludes j through seven. The dyadic restrictions control outer transitions and odd clusters. A ruled example at j=2 disproves automatic recovery of the two boundary equalities from a nonzero constant."
+        "In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -523887,7 +523925,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "Splitting the fibre differential and Exactness and variation of the parameter"
           }
         ]
@@ -523904,13 +523942,35 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "The boundary conditions in a ruled chart, explicit pair and determinant"
           },
           {
             "path": "jacobian/monodromy-theory/verify_ggv_differential.py",
-            "sha256": "cbad50766e627cda5fa432afa41166ea4b098d30a03bed1d57f412e830f8a857",
+            "sha256": "277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
             "locator": "ruled_control"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GGV-RELAXED-ROWS",
+        "title": "The unconstrained boundary rows and the two cubic branches",
+        "scope": "In the relaxed cubic and quadratic chart (R) is the jet compatibility and (S) tests every weight. With n=ℓ=0, j=2 and k nonzero the exact pivots and residual rows force 3a=11b and v=0.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "locator": "Free boundary values and the triple component, and A finite scalar test at all four offsets"
+          },
+          {
+            "path": "jacobian/monodromy-theory/verify_ggv_differential.py",
+            "sha256": "277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
+            "locator": "relaxed_rows and scalar_controls"
           }
         ]
       },
@@ -523926,7 +523986,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "A uniform obstruction at 3, equations (8) through (10)"
           }
         ]
@@ -523943,12 +524003,12 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "Finite calculation, including transfer argument and table"
           },
           {
             "path": "jacobian/monodromy-theory/verify_ggv_differential.py",
-            "sha256": "cbad50766e627cda5fa432afa41166ea4b098d30a03bed1d57f412e830f8a857",
+            "sha256": "277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
             "locator": "residual, controls, test and parameter list"
           }
         ],
@@ -523966,7 +524026,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "Restricted exclusion, equations (4) and (5) and the uniform lemma"
           }
         ]
@@ -523983,7 +524043,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "Restricted exclusion, equations (4) and (5) and the finite lemma"
           }
         ]
@@ -524000,17 +524060,17 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-            "sha256": "fe0e45b8f0c09e5df8f3c906742255927983d23a3a6c6a5fbd3995e0f4ed135f",
+            "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
             "locator": "Theorem (dyadic restrictions), equations (11)–(27) and degree-twelve test"
           },
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "Equation (5) and boundary conditions"
           },
           {
             "path": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-            "sha256": "1718e119ba3bf199b0412b0690d154f425862dc12e5ef821cab7218a3e2617fe",
+            "sha256": "31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
             "locator": "residual, identities and transition_checks"
           }
         ]
@@ -524027,19 +524087,19 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
             "locator": "Open question (remaining indices)"
           },
           {
             "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-            "sha256": "fe0e45b8f0c09e5df8f3c906742255927983d23a3a6c6a5fbd3995e0f4ed135f",
+            "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
             "locator": "What remains"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Relate the first-contact correction to the outer degree class, including the endpoint with f nonzero. Control even jumps beyond (18) and decide whether the two terminal disc types in part 6 lift when a=0."
+        "next_action": "Use (S) to control the remaining Q rows or extend (28) to nonzero a. At d=12 with a=0 handle other contact degrees and paths with intermediate dominant indices. For full endpoint degree test the remaining d congruent to 32 mod 48."
       },
       {
         "id": "SRC-HECKE-WATKINS-LOCAL-DEFECT",
@@ -815098,7 +815158,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
           "locator": "(4), (5) and the lemma for indices divisible by three"
         },
         "dependency_coverage": "partial"
@@ -815113,7 +815173,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
           "locator": "(4), (5) and the lemma for indices one through seven"
         },
         "dependency_coverage": "partial"
@@ -815127,7 +815187,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-          "sha256": "fe0e45b8f0c09e5df8f3c906742255927983d23a3a6c6a5fbd3995e0f4ed135f",
+          "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
           "locator": "Theorem (dyadic restrictions), six assertions and the test in What remains"
         },
         "dependency_coverage": "partial"
@@ -815142,7 +815202,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
           "locator": "Theorem (restricted exclusion) and conclusion after the finite lemma"
         },
         "dependency_coverage": "partial"
@@ -815157,8 +815217,38 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
           "locator": "The boundary conditions in a ruled chart, triple component obstruction and (4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-RELAXED-RESIDUES",
+        "premises": [
+          "SRC-GGV-FIBRE-EXACTNESS",
+          "SRC-GGV-RULED-EXAMPLE",
+          "SRC-GGV-RELAXED-ROWS"
+        ],
+        "conclusion": "JAC-PLANE-GGV-RELAXED-RESIDUES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
+          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "locator": "The relaxed chart, the multiplicity corollary and the residue criterion (S)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP",
+        "premises": [
+          "JAC-PLANE-GGV-DYADIC-RESTRICTIONS"
+        ],
+        "conclusion": "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
+          "locator": "Full degree at the inner endpoint and Excluding the direct jump from four to twelve, (28)–(34)"
         },
         "dependency_coverage": "partial"
       },
@@ -1311807,11 +1311897,12 @@
         },
         {
           "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-          "sha256": "fe0e45b8f0c09e5df8f3c906742255927983d23a3a6c6a5fbd3995e0f4ed135f",
+          "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
           "role": "proof",
           "claims": [
             "SRC-GGV-DYADIC-FORMS",
-            "JAC-PLANE-GGV-DYADIC-RESTRICTIONS"
+            "JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
+            "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
           ],
           "dependencies": [
             "SRC-GGV-FIBRE-EXACTNESS"
@@ -1311830,25 +1311921,46 @@
                 "SRC-GGV-DYADIC-FORMS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (full degree forces a congruence).",
+              "kind": "theorem",
+              "line": 686,
+              "title": "Theorem (full degree forces a congruence).",
+              "nodes": [
+                "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (no lift of the direct transition).",
+              "kind": "theorem",
+              "line": 750,
+              "title": "Theorem (no lift of the direct transition).",
+              "nodes": [
+                "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Dyadic norm bounds, degree loss, classification of outer transitions and descent on translated discs for (5)."
+          "explanation": "Dyadic norm bounds, degree loss, transition classes, translated discs, the full endpoint congruence and exclusion of the direct jump from four to twelve."
         },
         {
           "path": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-          "sha256": "1718e119ba3bf199b0412b0690d154f425862dc12e5ef821cab7218a3e2617fe",
+          "sha256": "31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
           "role": "evidence",
           "claims": [
-            "SRC-GGV-DYADIC-FORMS"
+            "SRC-GGV-DYADIC-FORMS",
+            "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Checks for the dyadic identities, shifted differential and degree-twelve control."
+          "explanation": "Algebra checks for the dyadic forms, translated differential, parity equations and degree-twelve controls."
         },
         {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "1ed1b59f042d511bedc627e01af90236cfd495f60ad062089a1777a6153b5f2a",
+          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
           "role": "proof",
           "claims": [
             "SRC-GGV-FIBRE-EXACTNESS",
@@ -1311858,7 +1311970,9 @@
             "JAC-PLANE-GGV-THROUGH-SEVEN",
             "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
             "SRC-GGV-RULED-EXAMPLE",
-            "JAC-PLANE-GGV-RULED-COUNTEREXAMPLE"
+            "JAC-PLANE-GGV-RULED-COUNTEREXAMPLE",
+            "SRC-GGV-RELAXED-ROWS",
+            "JAC-PLANE-GGV-RELAXED-RESIDUES"
           ],
           "dependencies": [],
           "gaps": [
@@ -1311897,9 +1312011,42 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (the relaxed chart).",
+              "kind": "proposition",
+              "line": 252,
+              "title": "Proposition (the relaxed chart).",
+              "nodes": [
+                "SRC-GGV-RELAXED-ROWS",
+                "JAC-PLANE-GGV-RELAXED-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (multiplicity and the index-two example).",
+              "kind": "corollary",
+              "line": 299,
+              "title": "Corollary (multiplicity and the index-two example).",
+              "nodes": [
+                "SRC-GGV-RELAXED-ROWS",
+                "JAC-PLANE-GGV-RELAXED-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (residue criterion for fixed \\(Q\\)).",
+              "kind": "proposition",
+              "line": 340,
+              "title": "Proposition (residue criterion for fixed \\(Q\\)).",
+              "nodes": [
+                "SRC-GGV-RELAXED-ROWS",
+                "JAC-PLANE-GGV-RELAXED-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (indices divisible by three).",
               "kind": "lemma",
-              "line": 252,
+              "line": 416,
               "title": "Lemma (indices divisible by three).",
               "nodes": [
                 "SRC-GGV-THREE-ADIC-OBSTRUCTION",
@@ -1311910,7 +1312057,7 @@
             {
               "locator": "Lemma (indices one through seven).",
               "kind": "lemma",
-              "line": 341,
+              "line": 505,
               "title": "Lemma (indices one through seven).",
               "nodes": [
                 "SRC-GGV-WEIGHTED-IDEALS",
@@ -1311921,7 +1312068,7 @@
             {
               "locator": "Open question (remaining indices).",
               "kind": "open question",
-              "line": 414,
+              "line": 580,
               "title": "Open question (remaining indices).",
               "nodes": [
                 "GAP-JAC-PLANE-GGV-REMAINING-INDICES"
@@ -1311929,20 +1312076,21 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Fibre exactness, reconstruction, ruled counterexample, reduction at three and finite exclusions for the GGV polynomial normal form."
+          "explanation": "Fibre exactness, boundary discrepancy, triple case, four-offset scalar test, reduction at three and finite exclusions for the GGV normal form."
         },
         {
           "path": "jacobian/monodromy-theory/verify_ggv_differential.py",
-          "sha256": "cbad50766e627cda5fa432afa41166ea4b098d30a03bed1d57f412e830f8a857",
+          "sha256": "277e1fdbfbc567e12a11fe38f23b8b26dfd00bf5da281c4e3d1037de453dc5cf",
           "role": "evidence",
           "claims": [
             "SRC-GGV-WEIGHTED-IDEALS",
-            "SRC-GGV-RULED-EXAMPLE"
+            "SRC-GGV-RULED-EXAMPLE",
+            "SRC-GGV-RELAXED-ROWS"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Checks the ruled pair and the split identity and computes the exact weighted ideal certificates at indices one through seven."
+          "explanation": "Checks for the split equations, relaxed jets, two triple branches, scalar example and exact weighted ideal certificates at indices one through seven."
         },
         {
           "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",

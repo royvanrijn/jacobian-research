@@ -9,7 +9,7 @@ from math import isqrt
 from pathlib import Path
 import sys
 
-from sympy import Poly, Rational, diff, expand, isprime, resultant, symbols
+from sympy import Poly, Rational, binomial, diff, expand, groebner, isprime, resultant, symbols
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from singular_runner import run_singular  # noqa: E402
@@ -79,6 +79,73 @@ def ruled_control():
     require(expand(J+1152+y**3*(x*y+22)) == 0, "triple component")
 
 
+def relaxed_rows():
+    b, v, w, t, l, k = symbols("b v w t l k")
+    u = b+v*x**2+w*x**3
+    A = b*(b-2*a)+n*x+r*x**2+t*x**3
+    D = a-2*b+2*v*x**2+w*x**3
+    K = expand(A-(2*x*diff(A, x)+n*x)/3-2*u**2+2*a*u)
+    invariant = expand(4*u**3-6*a*u**2+2*n*x*u-l*x**2-2*D*K)
+    product = expand(A*K+u**4-2*a*u**3+n*x*u**2-l*x**2*u+k*x**3)
+    ell = 4*a*(b-a)*v+2*(a-2*b)*r/3
+    const = n*r/3+2*(a-b)*(b*(2*a*w-t)-n*v)
+    require(expand(invariant.coeff(x, 2)-ell+l) == 0, "relaxed invariant")
+    require(expand(product.subs(l, ell)).as_poly(x).nth(3).expand() == expand(k-const),
+            "relaxed product")
+    require(expand(product.subs(l, ell)).as_poly(x).nth(2) == 0, "quadratic compatibility")
+    # Triple (or higher) at j=2. No division by a, b or a-2b.
+    h, i = symbols("h i")
+    for alpha in (-1, Rational(1, 3)):
+        for value in (0, 1):
+            jet = A.subs(n, 0)+h*x**4+i*x**5+alpha*x**6
+            f = u.subs({w: 1, v: value})
+            poly = Poly(2*x*jet*diff(jet, x)-3*(jet-f**2)*(jet-f**2+2*a*f), x)
+            require(poly.degree() <= 11, "top")
+            sub = {}
+            for row, var in zip(range(11, 7, -1), (i, h, t, r)):
+                p = Poly(poly.nth(row).subs(sub), var)
+                require(p.degree() == 1 and p.LC().is_Rational and p.LC() != 0, "pivot")
+                sub[var] = -p.nth(0)/p.LC()
+            rows = [expand(poly.nth(j).subs(sub)) for j in (7, 6, 5, 4)]
+            if value:
+                require(list(groebner(rows, a, b, domain="QQ")) == [1], "nonzero quadratic")
+            else:
+                target = b*(b-a) if alpha == -1 else (3*a-b)*(3*a-11*b)
+                require(Poly(rows[1], a, b).monic() == Poly(target, a, b, domain="QQ").monic(),
+                        "sixth coefficient")
+                third = poly.nth(3).subs(sub)
+                require(expand(third).as_poly(a, b).rem(Poly(target if alpha == -1 else 3*a-b,
+                                                              a, b, domain="QQ")).is_zero,
+                        "zero constant branches")
+                if alpha != -1:
+                    require(third.subs({a: 11, b: 3}) == 3*1152, "triple branch")
+
+
+def scalar_controls():
+    # Compute (S) directly on the relaxed example. At nonintegral weights
+    # reduce the numerator over the common denominator q0^(alpha+i).
+    s, Y = symbols("s Y")
+    q0 = Y**2+2*Y+Rational(8, 5)
+    R = Y**4+22*s**3*Y**3+1152*s**9
+    for i in range(10):
+        alpha = 1+Rational(7-i, 5)
+        num = expand(sum(binomial(-alpha, h)*(6*Y)**h*q0**(i-h)*R.coeff(s, i-3*h)
+                         for h in range(i//3+1)))
+        if alpha.is_integer:
+            require(i in (2, 7) and num == 0, "integral weights")
+            continue
+        def scalar(f):
+            p = Poly(f, Y)
+            while p.degree() > 0:
+                h = p.degree()-1
+                term = Y**h*p.LC()/(h+2-2*(alpha+i))
+                p -= Poly(q0*diff(term, Y)+(1-alpha-i)*diff(q0, Y)*term, Y)
+            return p.nth(0)
+        require(scalar(num) == 0, "vanishing period")
+        if i == 9:
+            require(scalar(num+q0**i) != 0, "changed constant")
+
+
 def test(j, prime, alpha, length):
     """For an irreducible leading equation one prime of its quadratic field suffices."""
     d = j + 1
@@ -122,6 +189,8 @@ def test(j, prime, alpha, length):
 if __name__ == "__main__":
     controls()
     ruled_control()
+    relaxed_rows()
+    scalar_controls()
     for case in [(1, 31991, 14430, 2), (2, 0, -1, 1), (2, 0, Rational(1, 3), 0), (3, 32003, 9769, 66),
                  (4, 31991, 11150, 338), (5, 31991, 11872, 1709), (6, 32003, 14569, 8621),
                  (7, 31991, 20396, 43133)]:

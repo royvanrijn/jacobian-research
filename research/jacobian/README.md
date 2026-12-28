@@ -587,6 +587,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Dominant degrees and recentered dyadic discs in the gcd-16 equation | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 | Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 | A nonzero Jacobian constant does not force the two GGV boundary equalities | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
+| One boundary discrepancy, triple components and a four-offset residue criterion | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
+| Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 
 **Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
 
@@ -629,7 +631,7 @@ Scope limits:
 - The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.
 - In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.
 - The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
-- In the degree-gcd 16 normal form, exactness recovers polynomiality with the prescribed data. Reduction at three excludes all j divisible by three, and exact computation excludes j through seven. The dyadic restrictions control outer transitions and odd clusters. A ruled example at j=2 disproves automatic recovery of the two boundary equalities from a nonzero constant.
+- In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q.
 
 Tracked obligations (computed states):
 

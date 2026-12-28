@@ -248,6 +248,170 @@ the displayed one. Merely differentiating exactness supplies no
 further condition once (2) and (3) hold. This leaves open the use of
 other constraints on the family.
 
+## Free boundary values and the triple component
+
+**Proposition (the relaxed chart).**
+Keep the support, endpoints and prescribed determinant of (1). Leave
+\(p_2(0)\) and \(2u(0)\) free. Write \(b=u(0)\). The two discrepancies
+from \(2a\) are necessarily
+\[
+             p_2(0)-2a=b-a,\qquad 2u(0)-2a=2(b-a).
+\]
+Thus one can introduce two parameters, but only one is independent
+even before using the constant term. Modulo adding a multiple of \(Q\)
+and a constant to \(P\), the equations are (3) with
+\[
+ u=b+v x^2+w_3 x^3+\cdots,\qquad
+ A=b(b-2a)+nx+rx^2+t_3x^3+\cdots ,
+\]
+and the invariant residue and the cubic coefficient give
+\[
+ \begin{split}
+ \ell&=4a(b-a)v+\tfrac23(a-2b)r,\\
+ k&=nr/3+2(a-b)\{b(2aw_3-t_3)-nv\}.
+ \end{split}                                                     \tag{R}
+\]
+As before, \(K=xh'-h,\ h=u^2-xc\). One may instead solve just
+\(AK+F=0\) with \(K\) given by the first equation of (3), the displayed
+jets and (R), and degrees \(d,2d\) for \(u,A\). In this description
+\(Q\) is determined up to translation.
+
+*Proof.* The split (2)–(3) did not use the boundary values.
+The first equation of (2) gives \(u_1=0,\ D_0=a-2b\), hence the
+discrepancies. With \(D_1=0\), polynomiality and (3) give the stated
+constant and linear terms of \(A\). Now
+\(D_2=2v,\ K_2=2(a-2b)v-r/3,\ K_3=2(a-2b)w_3-t_3\).
+Taking degree two in the equation for \(E\) and degree three in
+\(AK+F=0\) gives (R), without dividing by any boundary parameter.
+
+Conversely \(K_0=-b^2,\ K_1=0\) allow \(h\) and then \(c\) to be
+recovered. Equations (2) are soluble coefficient by coefficient
+because their only resonances are removed. They give
+\(E_0=ab^2,\ E_1=-bn\). Thus \(3u^2+2Du+A\) vanishes at zero and
+\(u^3+Du^2+Au+E\) vanishes to order at least two. These are precisely
+the divisions needed for polynomiality. The degree and endpoint
+arguments following (5) and (7) are unchanged. The rational exactness
+proof above also applies with \(b\) replacing the initial value
+of \(u\), keeping \(a\) in the determinant. At zero its pole tests
+use \(g(0)=b^2\), and in the exceptional finite-parameter pole case
+\(b=0\) still gives \(F=O(x^3)\). The constant equation for \(A\)
+then gives \(b(b-2a)\). \(\square\)
+
+**Corollary (multiplicity and the index-two example).**
+For all \(j\) and \(k\ne0\), a component of multiplicity at least
+three in any determinant fibre is equivalent to
+\[
+ n=0,\qquad 6a(b-a)v+(a-2b)r=0.
+\]
+It occurs only in \(J+k\), along \(y=0\), with multiplicity three
+for \(a\ne0\) and four for \(a=0\). In particular
+\(k=2b(a-b)(2aw_3-t_3)\ne0\). At \(j=2\) the triple case consists
+of just the example above up to scaling, translations of the target
+and adding a multiple of \(Q\) to \(P\).
+
+*Proof.* Any repeated component divides \(J_x=-y^4\), so the test
+is exactly \(n=\ell=0\). Apply (R). For the classification at \(d=3\),
+work over the algebraic closure and scale \(u\) to be monic. The
+scalings \(u(x)\mapsto u(sx)/v_0,\ A(x)\mapsto A(sx)/v_0^2\)
+come from substituting \((sx,v_0 y/s)\) and dividing \(P,Q\)
+by \(v_0^3/s^2,v_0^2/s\), respectively. In
+\[
+ 2xAA'-3(A-u^2)(A-u^2+2au)=3kx^3                            \tag{T}
+\]
+use \(u=b+vx^2+x^3\) and \(A=b(b-2a)+rx^2+t_3x^3+A_4x^4+
+A_5x^5+\alpha x^6\). Equation (6) gives \(\alpha=-1,1/3\).
+Rows 11 through 8 solve successively for \(A_5,A_4,t_3,r\), with
+nonzero constant pivots. If \(v\ne0\), the scaling
+\(u(x)\mapsto u(sx)/s^3,\ A(x)\mapsto A(sx)/s^6\) sets \(v=1\).
+In both branches rows 7, 6, 5, 4 then generate the unit ideal in
+\(\mathbb Q[a,b]\), as checked by [exact elimination](verify_ggv_differential.py).
+For \(v=0\), row 6 requires \(b(b-a)=0\) on the first branch and
+\((3a-b)(3a-11b)=0\) on the second. The first branch and \(3a=b\)
+give \(k=0\). Hence \(3a=11b\), and scaling sets \(b=3\).
+The four pivots and reconstruction give uniqueness, and the preceding
+pair verifies existence. \(\square\)
+
+This classifies the multiplicity condition on solutions for every
+degree. Existence of relaxed triple pairs in general degrees is a
+separate problem. In particular the multiple component can never
+occur with the GGV data and \(k\ne0\).
+
+## A finite scalar test at all four offsets
+
+**Proposition (residue criterion for fixed \(Q\)).**
+Work over the algebraic closure in characteristic zero. Take \(Q\)
+as in the relaxed chart with \(\deg c=2j+1,\ \deg h=2j+2\). Put
+\(m=3j+1,\ l=2j+1,\ L=4j+1,\ s=1/x,\ Y=y/x^j\), and write
+\[
+ q(s,Y)=x^{-l}Q(x,x^jY),\quad q_0=q(0,Y),\qquad
+ R=Y^4+2as^{j+1}Y^3+ns^{2j+1}Y^2+\ell s^{3j+1}Y+ks^{4j+1}.
+\]
+Thus \(J=-x^L R\) and \(q_0\) has distinct roots. For each
+\(0\le i\le L\) set
+\[
+ \alpha_i=1+(m-i)/l,\qquad \omega_i=[s^i]R q^{-\alpha_i}\,dY.       \tag{S}
+\]
+A polynomial \(P\) of the stated support and leading coefficient
+exists **if and only if** the following tests all vanish.
+
+* At \(i=j,m\) take the two ordinary residues of \(\omega_i\)
+  at the roots of \(q_0\).
+* At every other index take one scalar. Write
+  \(\omega_i=q_0^{-\alpha_i}F\,dY\), with
+  \(F\in K[Y,1/q_0]\). Reduce \(F\) modulo the image of
+  \(f\mapsto q_0 f'+(1-\alpha_i)q_0'f\) to a constant and take
+  that constant.
+
+For (1) impose \(b=a\) as well. This eliminates every coefficient
+row of \(P\), leaving equations in \(Q\) and the four determinant
+coefficients. The scalar at the last offset has coefficient one on
+\(k\). No independence of the intervening \(Q\) rows is assumed.
+
+*Proof.* This uses the Laurent residue from the
+[Orevkov series argument](OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md#necessary-conditions-from-a-differential).
+Apply \(d(PQ^{-\alpha_i}dQ)=JQ^{-\alpha_i}dx\wedge dy\)
+formally at \(x=\infty\). The powers of \(x\) are integral and
+\(L+j-l\alpha_i=i-1\). The \(x^{-1}\) coefficient is a
+\(Y\)-derivative since an \(x\)-derivative contributes zero.
+The primitive has the form \(q_0^{1-\alpha_i}f\) with the indicated
+localization. For nonintegral \(\alpha_i\), a pole of order \(r>0\)
+in \(f\) gives the same order in the image with multiplier
+\((1-\alpha_i-r)q_0'(\beta)\ne0\) at either root \(\beta\).
+Remove these poles successively. On a polynomial of degree \(h'\)
+the leading multiplier is \(h'+2-2\alpha_i\) in degree \(h'+1\).
+It never vanishes since \(l\) is odd. This proves existence and
+uniqueness of the scalar. The integral indices are exactly \(j,m\)
+with exponents two and one. Partial fractions give the two-residue
+criterion there. In either integral case a polynomial numerator
+after factoring out \(q_0^{-\alpha_i}\) requires only polynomial
+\(f\), by the same pole multiplier.
+
+For sufficiency, construct \(P=\sum_i x^{m-i}p_i(Y)\) in increasing
+order of \(i\). Subtract from the requested determinant the Jacobian
+of the rows already constructed. All their scalar tests vanish by
+necessity and linearity. With the earlier residual rows zero, test
+\(i\) sees only the present residual \(B_i(Y)\) times
+\(q_0^{-\alpha_i}\), up to sign. It therefore supplies a polynomial
+solution of
+\[
+ (m-i)p_i q_0'-l p_i' q_0=B_i .
+\]
+Indeed this operator is \(-l\) times the one above. The residual
+has degree at most \(\lfloor(L-i)/j\rfloor\) by polynomial support.
+Except for a leading resonance, \(p_i\) has degree at most
+\(\lfloor(m-i)/j\rfloor\), so gives a polynomial row, or zero for
+\(i>m\). At a resonance subtract the matching multiple of
+\(q_0^{(m-i)/l}\) from the solution, a kernel element. These are
+exactly the two integral cases. At zero the cubic coefficient is
+one by \(2m-3l=-1\) and the prescribed \(-Y^4\). At \(i=1\)
+a cubic term could still fit the support, but the
+quartic residual vanishes there because \(q-q_0\) has \(Y\)-degree
+at most one. This proves the claimed leading coefficient \(x\).
+All possible weights have now been exhausted. The leading face
+argument following (7) gives the endpoint of \(P\), and any common
+face root would have to be zero, impossible since \(q_0(0)\ne0\).
+\(\square\)
+
 ## A uniform obstruction at 3
 
 **Lemma (indices divisible by three).**
@@ -406,8 +570,10 @@ Singular 4.3.2 on the path.
 ~~~
 
 The checker verifies the ruled example and its resultant, expands the
-split differential, tests the low coefficients,
-a known zero-constant solution and a failed jet, then generates each
+split differential, tests the low coefficients in both charts, classifies the triple case
+at index two and checks the scalar tests on the example and a changed
+constant. It tests a known zero-constant solution and a failed jet,
+then generates each
 ideal and checks the outcomes above. It uses a 900 second timeout per
 case. The computations are local internal checks. No independent replay,
 formal verification or external review is claimed.
@@ -422,5 +588,7 @@ denominators after normalizing both parameters to one. It classifies
 the first reductions, forces a degree drop for \(d\equiv2\bmod4\)
 and fixes one binary digit of all dominant degrees on the outer
 interval. The recentered test there bounds the parameters at an odd
-cluster. The connection to the first contact remains open. There is
-no conclusion here that \(B>20\).
+cluster. For zero cubic coefficient, full degree at the inner endpoint
+requires \(d\equiv32\bmod48\). The direct transition from four at first
+contact to twelve is excluded for
+\(a=0\). Other paths remain open. There is no conclusion here that \(B>20\).

@@ -76,7 +76,10 @@ Thus for \(j\equiv1\bmod4\) at least one intermediate term of
 \(u\) must strictly dominate its leading monomial at (11). The theorem
 does not exclude candidates with such coefficients. In particular it leaves the
 [remaining indices](GGV_DIFFERENTIAL.md#exact-differentials-in-the-degree-gcd-16-normal-form)
-open.
+open. The [endpoint congruence](#full-degree-at-the-inner-endpoint)
+restricts full degree for \(a=0\). The [direct transition theorem](#excluding-the-direct-jump-from-four-to-twelve)
+below excludes the degree-twelve pattern in the final example by
+retaining further compatibility conditions.
 
 ## Normalization and the first reduction
 
@@ -658,10 +661,266 @@ The endpoint argument above gives \(J=0\), hence \(W=0\), impossible.
 Thus \(\rho_1<1\), which gives \(U_1^2>4\) and (12) throughout
 \(\rho\ge1\) by monotonicity. This completes the proof. \(\square\)
 
+## Full degree at the inner endpoint
+
+For the rest of the proof take \(a=0\). Write \(Y=T_{\rm e}\),
+\(Z=T_{\rm o}\), and use
+\[
+ B=E^2-O^2+2(Y+Rx^2),\qquad C=Y-O^2+Rx^2 .
+\]
+Thus \(A=B+2(Nx+Z)\). The odd part of (13) is exactly
+\[
+ B DZ+Z(DB-6C)+Nx\{DB-3(Y-O^2)-4Rx^2\}+6EO C=0.            \tag{28}
+\]
+In particular \(DB-4Rx^2=2EDE-2O DO+2DY\).
+For reference the even part is
+\[
+\begin{aligned}
+0={}& E^3DE-3Y^2-EO^2DE+(E^2-O^2)DY
+ +O^3(DO-3O)-E^2O(DO+3O) \\
+ &+2(Y+Rx^2)(EDE-O DO+DY)+2(Nx+Z)DZ \\
+ &+6YO^2-2Rx^2Y-3Z^2+6ZEO-3NxZ \\
+ &+R^2x^4+2Rx^2(E^2+2O^2)+3NxEO .
+\end{aligned}
+\]
+
+**Theorem (full degree forces a congruence).**
+At the inner endpoint of (12) with \(a=0\), if \(V\) has degree
+\(d\), then \(d\equiv32\bmod48\). More precisely \(o=|O|=\epsilon^{1/3}\),
+and for \(J_*\) the reduction of \(O\) at its own norm, \(xV\) is
+a nonzero scalar multiple of \(J_*^3\).
+
+*Proof.* The endpoint results above give \(|N|=\epsilon\),
+\(|R|<\epsilon,\ |Y|\le\sqrt\epsilon,\ |Z|\le\epsilon,\ o<1\).
+Here \(V=\bar E\) is supported on one even class modulo four, so
+\(d\) is even. Put \(D_0=\max(|DE|,o^2)>0\) and \(L=|Y-O^2|\).
+The first two terms of (28) together have norm \(|Z|\), with
+reduction from \(B DZ\) alone, since \(|B|=1,\ |DB-6C|<1\)
+and \(Z\) is odd. We claim
+\[
+ L\le P_*=\max(\epsilon D_0,o|R|),\qquad |Z|\le\epsilon P_* .
+\]
+Otherwise, if \(L>P_*\), the term \(-3Nx(Y-O^2)\) dominates
+the other terms outside the first two, since
+\(|DY|\le\epsilon\max(o^2,L)\). At scale \(\epsilon L\) the
+first two terms would have degree at least \(2d+3\) by full
+degree of \(V\) and order three or more of \(Z\). This contradicts
+the degree bound \(2d+1\) for the term they must cancel. This
+proves the bound on \(L\), and (28) gives the bound on \(Z\).
+Now \(R^2=-3N Z_3\) gives \(|R|^2\le\epsilon^2 P_*\).
+If the second term defines \(P_*\), this implies
+\(|R|\le\epsilon^2 o\), so in all cases \(P_*=\epsilon D_0\).
+
+Reduce the even equation at scale
+\[
+              M=\max(|DE|,\epsilon |R|,\epsilon o,o^4).
+\]
+The only terms to retain are
+\[
+           E^3DE-3O^4+2Rx^2E^2+3NxEO .
+\]
+Indeed \(L\le\epsilon D_0,\ |Z|\le\epsilon^2D_0\) and
+\(|Y|\le\max(o^2,\epsilon|DE|)\), so replacing \(Y^2\) by
+\(O^4\) costs strictly less than \(M\). Likewise
+\(\epsilon D_0<M,\ |DY|\le\epsilon|Y|\) and
+\(|DO\pm3O|\le\epsilon o\). The displayed even expansion gives
+the assertion, including \(|R|^2<\epsilon |R|\) for \(R\ne0\).
+
+If \(o^4<\epsilon o\), or \(o=0\), the surviving terms have
+distinct degrees. The derivative term has degree at least
+\(3d+2\), the \(R\) term has degree \(2d+2\), and the last term
+has degree at most \(2d\). At least one survives, impossible.
+If \(o^4\ge\epsilon o>0\), then \(M\ge\epsilon^{4/3}>\epsilon^2\),
+so the \(R\) term disappears. Any surviving \(DE\) has exponents
+two modulo four. If \(d\equiv2\bmod4\) we have
+\(|DE|=\epsilon\) and \(L\ge\sqrt\epsilon\) from the degree
+\(2d\) coefficient of \(Y\) by (6), contradicting
+\(L\le\epsilon D_0\). Hence \(V\) is supported on multiples of
+four. The derivative term is then in class two, so cannot cancel
+a fourth power, and its degree is too high for the last term.
+This leaves exactly \(o^4=\epsilon o\) and \(J_*^3\) proportional
+to \(xV\). In particular \(d\equiv2\bmod3\). Finally
+\(|DE|\le\epsilon^{4/3}\), so
+\[
+       |d|^{1/2}=|Y_{2d}|\le L\le\epsilon^{5/3}.
+\]
+Thus \(16\mid d\), giving the asserted congruence. \(\square\)
+
+## Excluding the direct jump from four to twelve
+
+**Theorem (no lift of the direct transition).**
+Take \(a=0,\ d=12\) in (5), \(nr\ne0\). Suppose the largest
+maximizing index at (11) is four, and the next open interval of
+dominance after four has index twelve. This is impossible. The tie radius, the two
+leading branches, all intermediate coefficients and the reduction
+at the tie are free subject to these hypotheses.
+
+The idea is to bound the low odd coefficients at first contact.
+At a later radius the even equation forces a large odd coefficient.
+Only degrees nine and eleven can supply it. Their difference is too
+small for the multiplicities required by the odd equation at the tie.
+
+*Proof.* Use (13) in coordinates at first contact, then vary the radius by
+\(2^t\) from that contact. Denote the tie parameter by \(\tau\).
+At contact \(|N|=1,\ |R|<1\) and the table gives \(J=S=0\),
+since \(3\deg J-1\) cannot be four. Until and including the tie
+the norm of \(u\) is \(2^{4t}\). At each radius normalize again
+as in (13). A coefficient of degree \(i\) of \(u\) changes in norm
+by \(2^{(i-4)t}\), one of \(T\) by \(2^{(i-8)t}\), and
+\[
+            |N|=\epsilon^{7t},\qquad |R|=|R(0)|\epsilon^{6t}.
+\]
+Here \(R(0)\) means the parameter at first contact. The inner endpoint
+must precede the tie by the full-degree theorem, since twelve
+is not \(32\bmod48\). It is therefore at \(t=1/7\).
+
+At the tie \(V\) has order four and degree twelve. It is supported
+on multiples of four. Indeed (21) permits only the partition \(3+5\) of
+the eight nonzero roots counted with multiplicity if there is any
+odd multiplicity. But the root \(\beta\) of multiplicity three would
+require \(1+\beta/(\beta-\gamma)=0\), impossible for the other
+nonzero root \(\gamma\). Use (19) with \(J=0\).
+Thus at the tie and throughout \(1/7\le t\le\tau\),
+\[
+ \bar E=V,\quad |O|<1,\quad |Y|<\sqrt\epsilon,\quad |Z|<\epsilon,
+ \qquad |R|<\epsilon,\quad |N|\le\epsilon.                         \tag{29}
+\]
+Indeed (18) gives \(H=W=0\), including at the endpoint.
+
+### Low coefficients from first contact
+
+Work now at \(t=0\) and put
+\(m_0=\max(|DE|,|O|,|R|^2,|2R|)<1\).
+The first-row linearization (15) with \(p\ne0,c=0\) gives
+\(|T|\le m_0\). This estimate uses no full-degree assumption.
+If \(m_0>\epsilon\), the right side of the linearized equation is
+\(b_*x^4+pxVJ_*\ne0\). The two terms cannot cancel by order.
+Consequently \(W_{\rm o}\ne0\) and
+\(pxW_{\rm e}=V^2 W_{\rm o}\), so \(\deg W_{\rm e}\ge10\).
+Transport this coefficient to the tie and use (29). We obtain
+\[
+          m_0<\epsilon^{11/14},
+\]
+since \(1/2+2\tau\ge11/14\). The same strict bound holds if
+\(m_0\le\epsilon\).
+
+In the next calculation write \(\simeq\) for an error of norm
+strictly below \(\epsilon^{8/7}\) at contact. By parity in (13),
+\[
+ 3NxZ\simeq E^3DE+3NxEO+R^2x^4,\qquad
+ 3NxY\simeq E^2 Z .
+\]
+Indeed \(DZ-Z\) and \(DY\) have norms at most \(\epsilon m_0\).
+After retaining the displayed terms, errors are bounded by
+\(\max(m_0^2,\epsilon m_0,\epsilon|R|)\), and
+\(|R|\le\sqrt{m_0}\). Hence
+\[
+ Y\simeq \frac{E^3}{3Nx}\Theta+
+           \frac{R^2 x^2 E^2}{9N^2},\qquad
+ \Theta=O+\frac{E^2DE}{3Nx}.                                      \tag{30}
+\]
+In degrees at least fourteen the left side has norm strictly below
+\(\epsilon^{8/7}\) by (29), since \(1/2+6\tau>8/7\).
+The second term does too, since the tail of \(E^2\) from degree
+twelve has norm at most \(\epsilon^{4\tau}\) at contact.
+If \(|\Theta|\ge\epsilon^{8/7}\), the largest maximizing degree
+of \(E^3\Theta/x\) is at least \(12+3-1=14\) by multiplication of
+reductions. This contradicts (30). Therefore
+\[
+ |O_3|,|O_5|\le\epsilon,\qquad |O_7|<\epsilon^{8/7},
+ \qquad |Y_8|<\epsilon.                                            \tag{31}
+\]
+Here subscripts are coefficients. In degree eight of \(E^2DE\)
+a diagonal square can only multiply \(4E_4\), and cross terms gain
+a factor two. In degree six of \(E^2\) there is no diagonal square.
+These facts give the last two estimates.
+
+### Two estimates at later radii
+
+At any radius of (29) put \(o=|O|\) and
+\(M=\max(\epsilon^2,\epsilon o^2,|N|o)\). Then
+\[
+                        |DE|,\ |Y|^2\le M.                        \tag{32}
+\]
+In fact the even part of (13) is \(E^3DE-3Y^2\) up to terms of
+norm at most
+\(\max(M,o^2|DE|,\epsilon |Y|)\). To check this, combine
+\(O^3DO-3O^4\) and \(-E^2O(DO+3O)\) using that \(DO\pm3O\)
+has norm at most \(\epsilon o\). The other derivative terms come
+from \(-EO^2DE,\ (E^2-O^2)DY,\ 2(Y+Rx^2)(M_{\rm old}+DY)\)
+and \(2(Nx+Z)DZ\), where \(M_{\rm old}=EDE-O DO\).
+The remaining products satisfy the same bound directly by (29).
+If \(\max(|DE|,|Y|^2)>M\), the errors are strictly smaller.
+At this scale \(DE\) is supported on degrees two modulo four,
+whereas \(Y^2\) reduces on multiples of four. Since \(V\) is supported
+on multiples of four there is no cancellation. This proves (32).
+
+At the tie the leading coefficient of \(Y\) in degree 24 has norm
+\(\epsilon\) by (6), because \(|12|^{1/2}=\epsilon\).
+Thus \(L=|Y-O^2|\ge\epsilon\), since \(\deg O\le11\).
+Also \(|C|=L,\ |DB|<\epsilon\) by (29). In (28) the first two
+terms together have norm \(|Z|\), with leading reduction from
+\(B DZ\) alone if \(Z\ne0\). This follows from \(|B|=1\),
+\(|DZ|=|Z|\) and \(|DB-6C|<1\).
+If \(|N|>\epsilon o\), divide (28) at scale \(|N|L\).
+The left contribution \(V^2\) times the scaled reduction of \(Z\)
+must equal a nonzero scalar times \(x\) times the scaled reduction
+of \(Y-O^2\). The former, if nonzero, has degree at least 27,
+the latter at most 25. Therefore
+\[
+                          |N|\le\epsilon o.                        \tag{33}
+\]
+At equality the same calculation at scale \(|N|L\) gives
+\[
+ V^2 W_*=(p_*x+c_*VJ_*)L_* ,
+\]
+where \(L_*,J_*\) denote reductions of \(Y-O^2,O\) at their own
+norms, and both scalars are nonzero. Here and below \(W_*\) may
+vanish if \(Z\) is smaller than the chosen scale. The factor in
+parentheses has order one and is coprime to \(V\) away from zero.
+So \(V^2/x\) divides \(L_*\). Since \(L_*\) is even of order at
+least four, the quotient is odd of order at least one, and degree
+at most one. In particular \(L_*\) would be a multiple of \(V^2\).
+But \(Z\) has order at least three, so the displayed equation then
+fails in order one. Equality in (33) is impossible.
+
+When \(o>\sqrt\epsilon\) at the tie, (32) gives
+\(|Y|\le\sqrt\epsilon\,o<o^2\). Thus \(L_*=J_*^2\) up to scale.
+Now (28) at scale \(\epsilon o^3\) gives
+\[
+                         V\mid J_*^3 .                             \tag{34}
+\]
+Indeed the \(N\) term is strictly smaller, leaving \(V^2 W_*\)
+equal to a nonzero multiple of \(VJ_*^3\).
+
+### The intervening radius
+
+Set \(t_*=3/14\), so \(|N|=\epsilon^{3/2}\) there if the tie
+has not yet occurred. By (31), for \(0\le t\le t_*\) up to the
+tie, the normalized coefficients of \(O\) in degrees three, five
+and seven are strictly smaller than \(\sqrt\epsilon\)
+(\(8/7-3t_*=1/2\)). If \(\tau\le t_*\), strict (33) forces
+\(o>\sqrt\epsilon\) at the tie. Only degrees nine and eleven
+can occur in \(J_*\). Its cube has at most six nonzero roots
+counted with multiplicity, contradicting (34).
+
+Suppose \(\tau>t_*\). At \(t_*\) we have \(V\) a monomial of
+degree four. If \(o<\sqrt\epsilon\), (32) gives
+\(|DE|\le\epsilon^2,\ |Y|\le\epsilon\). In degree sixteen of
+the even equation at scale \(\epsilon^2\), the only contribution
+is \(4E_4^4\), a contradiction. Indeed in the estimate for (32)
+the terms involving \(O\) or \(Z\) are now strictly smaller, as
+are the terms involving \(R\). Of the remaining terms \(E^3DE\)
+gives the indicated coefficient, \(E^2DY\) would require \(8Y_8\),
+and \(Y^2\) contributes nothing since \(|Y_8|<\epsilon\) by (31)
+and this coefficient has unchanged norm. Thus \(o\ge\sqrt\epsilon\).
+Only degrees nine and eleven can attain this norm. Both grow faster
+than every lower odd degree until the tie. At the tie \(o>\sqrt\epsilon\), and again (34) is impossible. \(\square\)
+
 ## What remains
 
-The restrictions allow even jumps. Here is a polynomial test of
-their joint scope, including the first linear correction. Use the
+The earlier tests through (27) allow even jumps. Here is a polynomial
+test of their joint scope, including the first linear correction. Use the
 coordinates **after** scaling to the contact (11), take \(a=0\),
 \(N=1,\ R=2\), and choose \(\lambda,\eta\) of norms
 \(2^{-7/4},2^{-4/3}\). Take \(d=12\), either root \(\alpha\) of (6)
@@ -690,11 +949,15 @@ Thus \(H=W=0\) in (18), as required for these class-zero forms.
 The bounds at original radius one also hold by the degree-twelve
 term. Yet (13) fails, for example in degree five where
 \(4R[x^3]T=-32/3\) is the entire coefficient.
-This is a test of the necessary conditions only.
+The theorem above rules out **all** repairs retaining this direct
+transition, even if the contact parameters, the tie radius and the
+coefficients of every intermediate row are allowed to vary.
 
 A uniform exclusion still needs control of the intervening
-coefficients, even jumps such as this one, and clusters where
+coefficients, other jumps and clusters where
 (24) fails. The endpoint with \(f\ne0\) also retains extra terms.
+Even at degree twelve the theorem leaves other contact degrees,
+intermediate dominant degrees and nonzero \(a\).
 No conclusion \(B>20\) follows.
 
 ## Algebra checks
@@ -710,5 +973,7 @@ the degree-four jet, the reductions and shifts in (16), (17)–(20)
 and the mixed example with and without its odd correction. It also
 checks the quotient formulas, the simple-root calculation in (23),
 the translated residuals and the leading and failed coefficients of
-the degree-twelve example. These are local symbolic checks. The Gauss
+the degree-twelve example. It also checks (28), the linear terms in
+(30), the even expansion used in (32) and controls for (33)–(34).
+These are local symbolic checks. The Gauss
 bounds, transitions and descents are written arguments.
