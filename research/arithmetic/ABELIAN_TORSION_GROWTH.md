@@ -1,4 +1,4 @@
-# Second-order torsion growth for a fixed abelian variety
+# Frobenius and torsion growth for a fixed abelian variety
 
 Let \(A/K\) be a nonzero abelian variety over a number field. Write
 \[
@@ -8,7 +8,10 @@ Extensions need not be Galois. Logs are natural, \(D\to\infty\), and
 constants may depend on \(A/K\). The first term measures dimensions.
 At a prime where a subgroup attains the best dimension ratio, a finite
 component group can lower its field degree. This saving occurs once
-per prime, even for arbitrarily deep torsion.
+per prime, even for arbitrarily deep torsion. Its best rate gives
+the second term. The supply of primes attaining that rate first
+appears in the third term. Together these data determine every
+coefficient in powers of \(1/\log x\).
 
 ## The CM example
 
@@ -18,22 +21,39 @@ Let \(E=E_0 k\) with \(E_0\) totally real of degree \(g\ge3\) and \(k\)
 imaginary quadratic. Label the embeddings above one embedding of \(k\)
 by \(\tau_1,\ldots,\tau_g\). Take any number-field model \(B/K\) of
 the CM isogeny class of type \(\{\tau_1,\bar\tau_2,\ldots,\bar\tau_g\}\).
+Put \(m=g-2\), \(\beta=2g/(g+1)\), \(\lambda=\log m/(g+1)\)
+and \(L=\log x\). For \(m\ge2\) put
+\[
+ W=\frac{g+1}{\varphi(m)}
+ \begin{cases}
+  2 & k\subseteq\mathbb Q(\zeta_m),\\
+  1 & \text{otherwise}.
+ \end{cases}
+\]
 Then
 \[
- \log T_B(D)=\frac{2g}{g+1}x+
-   \frac{2g\log(g-2)}{(g+1)^2}\frac{x}{\log x}
-      +O\!\left(\frac{x}{(\log x)^2}\right).                       \tag{1}
+ \log T_B(D)=\beta x+\beta\lambda\frac{x}{L}
+    +\beta\lambda(1+\lambda+\log W)\frac{x}{L^2}
+    +O(x/L^3).                                                       \tag{1}
 \]
-In particular for \(g=4\),
+For \(m=1\) omit both correction terms. For \(g=5\) we get
+\(\beta=5/3,\ \lambda=(\log 3)/6\), and
 \[
- \boxed{\log T_B(D)=\frac85 x+\frac{8\log 2}{25}\frac{x}{\log x}
-                  +O\!\left(\frac{x}{(\log x)^2}\right).}
+ W=\begin{cases}
+ 6 & k=\mathbb Q(\sqrt{-3}),\\
+ 3 & \text{every other imaginary quadratic }k .
+ \end{cases}
 \]
-The two factors in the coefficient have different origins. A full
-new prime costs about \(5\log p\) in log degree, so one can use
-about \(x/(5\log x)\) primes. Each saves \(\log 2\) in log degree,
-which buys \((8/5)\log 2\) in log order. The upper bound must also
-rule out a better choice of partial torsion.
+Thus for any fixed models \(B_*,B'\) in the first and second rows,
+even with different totally real fields,
+\[
+ \log\frac{T_{B_*}(D)}{T_{B'}(D)}
+ =\frac{5\log 3\log 2}{18}\frac{x}{L^2}+O(x/L^3).
+\]
+
+For \(g=4\), \(W=5\). A full new prime costs about \(5\log p\)
+in log degree and saves \(\log 2\) once, giving \(8\log 2/25\)
+as the coefficient of \(x/L\).
 
 For this fourfold let \(p_j\) be the successive rational primes and set
 \[
@@ -47,7 +67,7 @@ These statements are unconditional. The prime count in (2) uses all
 rational primes. Replacing it by a first-order asymptotic would lose
 the precision needed for the last factor.
 
-### The two components and the common field
+### The kernel points and the common field
 
 Use [Cadoret–Moonen, Example 5.6](sources/cadoret-moonen-integral-adelic-mt.pdf#page=13).
 For \(g\ge3\) the type is simple. In the torus \(T\) given by
@@ -74,8 +94,31 @@ the source by \((\ker R)^\circ\). The resulting torus \(\widetilde T\)
 has cocharacter lattice the **image** of the columns inside \(X_*(T)\).
 Smith reduction shows that the isogeny \(\widetilde T\to T\) has
 geometric kernel of order \(g-2\), the component count of \(\ker R\).
-For \(g=4\) this kernel is \(\mu_2\), also over the ground field since
-its automorphism group is trivial.
+
+To count rational kernel points we need the Galois action. Write
+\(C=X_*(T)/X_*(\widetilde T)\). Permutations of the real embeddings
+fix the generator \(t\) of \(C\). Conjugation on \(k\) sends it to
+\(t+\sum f_i=(1-g)t=-t\) in \(C\). Thus \(C\) has action by the
+quadratic character \(\chi_k\). The geometric **points** of the
+kernel have action on \(C\otimes\mu_m\). Indeed, writing the lattice
+inclusion as \(M'\subset M\), send
+\(\bar v\otimes\zeta\) to the evaluation of \(mv\in M'\) at
+\(\zeta\in\mu_m\). This is equivariant, independent of the lift
+and an isomorphism by Smith form with one nontrivial divisor \(m\)
+when \(m>1\).
+
+Consequently at good unramified \(p\nmid m\) the point count is
+\(\gcd(m,p\chi_k(p)-1)\). For \(m\ge2\) all points are rational
+precisely when \(p\chi_k(p)=1\bmod m\). If \(k\) is disjoint from
+\(\mathbb Q(\zeta_m)\) the product character has image of order
+\(\varphi(m)\) since either sign occurs with each cyclotomic value.
+Otherwise it is \(a\mapsto a\chi_k(a)\) on the cyclotomic group,
+with kernel \(\{1,-1\}\) since \(k\) is imaginary (here \(m>2\)).
+The reciprocal image order is the density by
+[Chebotarev, Theorem 3.1](sources/lenstra-chebotarev-density-notes.pdf#page=3).
+In dimension five the cyclotomic character modulo three is itself
+the quadratic character of \(\mathbb Q(\sqrt{-3})\). This accounts
+for the two densities \(1\) and \(1/2\).
 
 Here is why one can use this index repeatedly. After a fixed finite
 extension we can assume all endomorphisms are defined over the
@@ -101,11 +144,14 @@ over \(\mathbb Q_\ell\) gives open image. We have the independent
 projected groups up to bounded index. The index divisibility in
 Lombardo's Theorem 1.3 alone would not give this assertion.
 
-At every sufficiently large prime for \(g=4\), the projected group
-modulo \(\ell\) has order \(|T(\mathbb F_\ell)|/2\). Indeed isogenous
-tori have the same finite-field order by the Frobenius determinant,
-and both kernel points are rational. The isogeny is étale, so it
-costs \(\ell^5\) to add another full level. This calculation concerns
+At every sufficiently large prime the projected group modulo \(\ell\)
+has order
+\[
+ |T(\mathbb F_\ell)|/\gcd(m,\ell\chi_k(\ell)-1).
+\]
+Indeed isogenous tori have the same finite-field order by the
+Frobenius determinant. The isogeny is étale, so it costs
+\(\ell^{g+1}\) to add another full level. This calculation concerns
 the independent subgroup. The original image can have extra cosets
 whose **total** effect on log degree is bounded.
 
@@ -116,10 +162,11 @@ rank unchanged, since annihilating the subspace means vanishing on
 every weight in the support. A selection of \(s\) singletons and
 \(b\) complete pairs has rank \(s\) if \(b=0\), otherwise \(s+b+1\).
 Thus the largest dimension per rank is \(2g/(g+1)\), uniquely at the
-full space. The [degree argument](#from-local-costs-to-growth) below
-now proves (1), with the preceding idèle comparison as its only
-Galois input. The [sharp comparison](#a-sharp-comparison-for-the-fourfold)
-proves (2).
+full space. For \(m>1\) the average dimension
+available at the best rate equals \(g+1\) times the density just
+computed, giving \(W\) in (1). The [degree argument](#from-local-costs-to-growth)
+proves (1) and the [fourfold specialization](#a-sharp-comparison-for-the-fourfold)
+gives (2), using the idèle comparison directly.
 
 ## The general law
 
@@ -147,15 +194,48 @@ All counts are geometric. The scalar torus ensures \(d_U>0\). Write
  \lambda=\max_{U\in\mathcal O}\frac{\log h_U}{d_U}.
 \]
 
+Choose a finite Galois extension of \(\mathbb Q\) with group
+\(\Delta\) through which Galois acts on these sums, the associated
+geometric component sets and the character lattices of the images.
+Use the action on the entire collection, transporting data from
+\(U\) to \(\sigma U\). For \(\sigma U=U\) define
+\[
+ a_U(\sigma)=\log |(\pi_0 N_U)(\overline{\mathbb Q})^\sigma|,
+ \qquad t_U(\sigma)={\rm tr}(\sigma\mid X^*(G_U)_{\mathbb Q}).
+\]
+Here \(\sigma\) acts on component **points**, including any
+cyclotomic action. For \(\lambda>0\) put
+\[
+ w(\sigma)=\max\big(\{0\}\cup
+  \{d_U: U\in\mathcal O,\ \sigma U=U,\ a_U(\sigma)=\lambda d_U\}\big),
+ \qquad W=\frac1{|\Delta|}\sum_{\sigma\in\Delta}w(\sigma).
+\]
+The condition requires both a geometric maximizer and all its
+components fixed. The function is constant on conjugacy classes.
+The identity gives \(W>0\), and enlarging the field preserves the mean.
+
 **Theorem (Torsion growth under Mumford–Tate).**
 
 Assume the connected rational \(\ell\)-adic monodromy group of \(A\)
-is \(G_{\mathbb Q_\ell}\) at one prime. Then
+is \(G_{\mathbb Q_\ell}\) at one prime. For \(\lambda>0\), \(L=\log x\),
 \[
- \boxed{\log T_A(D)=\beta x+\beta\lambda\frac{x}{\log x}
-                       +O\!\left(\frac{x}{(\log x)^2}\right).}       \tag{3}
+ \boxed{\log T_A(D)=\beta x+\beta\lambda\frac{x}{L}
+   +\beta\lambda(1+\lambda+\log W)\frac{x}{L^2}+O(x/L^3).}           \tag{3}
 \]
-In particular the coefficient is positive exactly when, for some
+More precisely, write \({\rm Li}(y)=\int_2^y dt/\log t\) and let \(y\)
+be the large solution of \(W(y-\lambda{\rm Li}(y))=x\). For some
+\(c>0\),
+\[
+ \log T_A(D)=\beta\big(x+\lambda W{\rm Li}(y)\big)
+                   +O(x\exp(-c\sqrt L)).                            \tag{3a}
+\]
+The [expansion below](#all-inverse-logarithmic-orders) gives every
+fixed order. A [prime sum](#a-bounded-error-formula) retains even
+the smaller contributions up to bounded error in the logarithm.
+The [fivefold](#the-fivefold-at-smaller-scales) illustrates why the
+actual prime sums and traces are useful at that precision.
+
+The coefficient of \(x/L\) is positive exactly when, for some
 \(U\in\mathcal O\), the image of \(\mathcal L\) in \(\pi_1(G_U)\)
 is proper. Its index is \(h_U\). For \(A_{\bar K}\) isogenous to a
 power of a simple abelian variety, the coefficient is
@@ -395,7 +475,7 @@ optimizer is optimal, so \(V\) is optimal. If \(\nu\in E(U)\),
 the same holds for every Galois conjugate, since \(\nu\) is rational.
 By (6) their intersection is nonzero and hence all of \(V\). The
 only possible proper stable optimizers are therefore the characters
-just treated. This proves the reduction of (3) to (4).
+just treated. This proves (4).
 
 ## From local costs to growth
 
@@ -491,19 +571,26 @@ reciprocal of the denominator of \(\alpha\). The extra power of
 \(\ell\) absorbs the constant, giving \(I_\ell\ge |H_\ell|^\alpha\)
 after finitely many exclusions.
 
-For a stable optimal first layer \(U\), its denominator counts
-\(N_U(\mathbb F_q)\), with at most \(h_U\) translates of the
-identity component contributing, and all contributing at completely
-split primes. Therefore
+For a stable optimal first layer \(U\), put \(\sigma=F_q\).
+The spread of the projectors and components respects the finite
+Galois action, after excluding ramified primes and clearing
+denominators in the finitely many descent identities. Thus a sum
+fixed by \(\sigma\) gives a rational subspace by finite-field descent.
+Each fixed component of \(N_U\) is a torsor under \(N_U^\circ\)
+and has a rational point by Lang. The first-layer index is exactly
 \[
- \begin{aligned}
- \log I_\ell&\ge\alpha\log |H_\ell|-\log h_U-O(1/\ell),\\
- \log I_\ell&\ge d_U\log\ell-\log h_U-O(1/\ell).
- \end{aligned}                                                       \tag{10}
+ \frac{|(\widetilde G/N_U^\circ)(\mathbb F_q)|}{\exp a_U(\sigma)} .
 \]
-On \(U\) alone at level one these hold with equality to this
-precision at split primes. If \(h_U=1\), the first-layer index at
-every prime fixing \(U\) is exactly \(|G_U(\mathbb F_q)|\).
+Indeed the connected kernel gives surjectivity on finite points.
+The quotient is isogenous to \(G_U\), hence has the same rational
+character representation by pullback. By (8)–(9), with
+\(s_q=\alpha\log |H_q|-\log I_q\),
+\[
+ s_q\le a_U(\sigma)+t_U(\sigma)/q+O(q^{-2}),\qquad
+ \alpha\log |H_q|\ge d_U\log q .                                    \tag{10}
+\]
+Both bounds are attained to the indicated precision on the first
+layer alone. In particular these assertions apply at nonsplit primes.
 A full first layer on \(U\) is the corresponding subgroup of
 \(A[\ell]\) via the comparison lattice. At a fixed completely
 split good prime we may increase its depth on the lifted summand
@@ -549,44 +636,148 @@ give the assertion.
 
 ### Spending the degree budget
 
-Sum (10) over good primes with stable optimal first layer, labelled
-\(U_\ell\). Every such prime costs \(\gg\log\ell\) in log degree.
-There are \(O(x/\log x)\) by separating primes below \(\sqrt x\),
-and their reciprocal sum is \(O(1+\log\log x)\) by partial summation
-up to \(x\) and the count for the tail. We use the elementary
-[Chebyshev estimates](K3_SIMULTANEOUS_BRAUER_GROWTH.md#a-bounded-factor-estimate-for-rank-one)
-\(\pi(y)\asymp y/\log y\) and \(\sum_{p\le y}\log(y/p)=O(y/\log y)\).
-Consequently
+Write \(L=\log x\) and assume \(\lambda>0\). For each \(\sigma\), form the finite list
 \[
- \alpha\log|H|\le x+\sum_\ell\log h_{U_\ell}+O(1+\log\log x),\qquad
- (\log x)\sum_\ell d_{U_\ell}\le x+O(x/\log x).
+  (d,a,t)=(d_U,a_U(\sigma),t_U(\sigma)),\quad
+       U\in\mathcal O,\quad \sigma U=U,
 \]
-For the second inequality first sum the second bound of (10), then
-replace \(\log\ell\) by \(\log x\), bounding the shortfall by
-\(\dim G\sum_{p\le x}\log(x/p)\). This proves the upper bound in
-(3) since \(\log h_U\le\lambda d_U\).
+including \((0,0,0)\) for taking nothing. A first layer of this type
+has log cost \(d\log p-a-t/p+O(p^{-2})\) and normalized log order
+\(\alpha\log |H_p|=d\log p\). Higher layers cannot improve its
+saving in (10). The number of good primes used at model log cost
+\(\le x+O(1)\) is \(O(x/L)\), since each costs \(\gg\log p\)
+and we can separate off those below \(\sqrt x\). Over the support
+the reciprocal sum is \(O(1+\log\log x)\), and for those above
+\(x^\delta\) it is \(O_\delta(1)\) for each fixed \(0<\delta<1\).
+Indeed apply (12) with the constant function through \(x\), then
+use the count for the tail.
 
-Fix a maximizing \(U\) in \(\mathcal O\). By [Chebotarev, natural
-density, Theorem 3.1](sources/lenstra-chebotarev-density-notes.pdf#page=3)
-there are enough completely split good primes below \(C x\), for
-large fixed \(C\), to choose
+To enforce a common budget we put a price on normalized log order.
+Compare [Ramanujan, *Highly Composite Numbers*, §§32–33](https://ramanujan.sirinudi.org/Volumes/published/ram15.html)
+for the corresponding prime cutoffs when maximizing the divisor
+function with a power penalty. Here the local choices depend on
+Frobenius. For large \(Y\) put \(\eta=\lambda/\log Y<1\) and
 \[
- \left\lfloor\frac{x-C_2}{d_U\log x+C_1}\right\rfloor
- =\frac{x}{d_U\log x}+O(x/(\log x)^2)
+ P_\sigma(u)=\max_{(d,a,t)}(a-du).
 \]
-of them including one fixed prime. Here \(C_1\) bounds the extra
-log cost of a full first layer and \(C_2\) covers the adelic comparison.
-Take these layers and raise the depth at the fixed prime until
-only bounded log budget remains. Each chosen prime saved
-\(\log h_U+O(1/\ell)\) exactly once. This proves (3) and completes
-the proof of (1). In particular no density multiplier occurs in
-the coefficient.
+At \(p\) use \(\sigma=F_p,\ u=\eta\log p\) and choose a maximizer,
+breaking ties by **largest** \(d\). Denote its pair by
+\((d_p,a_p)\). Take sums over good primes only and define
+\[
+ C(Y)=\sum_p(d_p\log p-a_p),\qquad S(Y)=\sum_p a_p .
+\]
+They vanish termwise for \(p>Y\). The choice may change as \(Y\)
+increases. At a switch the dimension increases by \(\Delta d>0\)
+and the saving by \(\Delta a=u\Delta d\). Thus \(C\) is a
+right-continuous nondecreasing step function, since the cost jump
+at that prime is \((1-\eta)\Delta d\log p>0\).
+Every jump is \(O(\log Y)\), since the finitely many positive
+breakpoints \(u\) each determine at most one prime \(Y^{u/\lambda}\)
+at that jump.
+
+Choose \(0<\rho<1\) strictly above every ratio \(a/(\lambda d)<1\)
+with \(d>0\) in the lists. For \(Y^\rho<p\le Y\) only the origin
+and the points with \(a=\lambda d\) can compete. The latter all
+give \(d(\lambda-u)\), so
+\[
+ (d_p,a_p)=(w(F_p),\lambda w(F_p)).
+\]
+In particular a single dimension, the largest one available at the
+best rate, counts at each such prime. The sum of two candidate
+spaces, if optimal and available at that rate, is itself on the list.
+
+For any fixed class function \(f\) with mean \(\bar f\), we have
+\[
+ \sum_{p\le Y} f(F_p)=\bar f\,{\rm Li}(Y)+O(E(Y)),\quad
+ \sum_{p\le Y} f(F_p)\log p=\bar f\,Y+O(E(Y)),\quad
+ E(Y)=Y\exp(-c\sqrt{\log Y}).                                       \tag{10a}
+\]
+Apply [Thorner–Zaman, Theorem 1.4 and §5B](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-s.pdf#page=5)
+to our fixed Galois field over \(\mathbb Q\), class by class with
+the cyclic subgroup generated by a representative. We may enlarge
+the field to contain a biquadratic field so all cyclic fixed fields
+have degree at least two. The discriminants, degrees and conductors
+are fixed, the size threshold is eventually met, and any exceptional
+term \({\rm Li}(Y^{\beta_1})\) has fixed \(\beta_1<1\).
+Both errors in that theorem fit (10a). Partial summation gives the
+second assertion, reducing \(c>0\) as needed here and below.
+
+The primes through \(Y^\rho\) change either sum by at most
+\(O(Y^\rho\log Y)\). Thus
+\[
+  C(Y)=W(Y-\lambda{\rm Li}(Y))+O(E(Y)),\qquad
+  S(Y)=\lambda W{\rm Li}(Y)+O(E(Y)).                                 \tag{10b}
+\]
+Take \(Y=Y(x)\) at the first jump reaching \(C(Y)\ge x\). Then
+\(Y\sim x/W\) and \(C(Y)=x+O(L)\).
+
+For an upper bound, (10) gives
+\[
+ (1-\eta)\alpha\log |H_p|-\log I_p
+ \le a-\eta d\log p+t/p+O(p^{-2})                                   \tag{10c}
+\]
+at a stable optimal first layer. At every other good prime use the
+zero triple, by the nonoptimal and line bounds. Sum over the support
+and bound the main terms by the nonnegative \(P_{F_p}(\eta\log p)\)
+summed over all good primes. Exceptional primes and the adelic
+comparison cost \(O(1)\). Hence
+\[
+ (1-\eta)\alpha\log |H|
+ \le x+(1-\eta)S(Y)-\eta C(Y)+O(1+\log\log x).
+\]
+Since \(\eta=O(1/L)\), this gives \(\alpha\log T_A(D)\le
+x+S(Y)+O(1+\log\log x)\).
+
+Conversely take the chosen first layers, reserving a fixed good
+completely split prime for filling the budget. The model log cost
+is \(x+O(L)\), with total saving \(S(Y)+O(1+\log\log x)\).
+Drop a bounded number of chosen primes in \((Y/2,Y]\) if necessary
+to allow the fixed adelic margin. There are \(\gg Y/\log Y\) such
+primes by (10a) and \(W>0\), each costing \(\gg L\) and saving \(O(1)\).
+Fill to bounded log error by increasing depth on a fixed optimal
+sum at the reserved prime. This has bounded total saving at all
+depths, by (10) and the lifting calculation. Consequently
+\[
+ \alpha\log T_A(D)=x+S(Y)+O(1+\log\log x).                           \tag{10d}
+\]
+This construction uses actual subgroups at every prime and tolerates
+a bounded index in the adelic comparison.
+
+### All inverse-logarithmic orders
+
+For large arguments the derivative of \(W(y-\lambda{\rm Li}(y))\)
+tends to \(W>0\). Thus \(y\) in (3a) exists uniquely on the final
+increasing interval, and (10b) gives \(Y-y=O(E(x))\).
+Substitution in (10d) proves (3a).
+
+For an explicit recursion let \(z=1/L,\ b=\log W\) and
+\(R=W{\rm Li}(y)/x\). We have \(Wy=x(1+\lambda R)\) and
+\(\log y=L-b+\log(1+\lambda R)\). With the asymptotic series
+\(F(v)=\sum_{j\ge1}(j-1)!\,v^j\), the formal relation at zero is
+\[
+ R\sim(1+\lambda R)\,
+ F\!\left(\frac{z}{1-bz+z\log(1+\lambda R)}\right).                 \tag{10e}
+\]
+Indeed integration by parts through any fixed \(n\) gives
+\({\rm Li}(y)/y=\sum_{j=1}^n(j-1)!/(\log y)^j+O((\log y)^{-n-1})\).
+Here \(R=O(z)\) and the truncated right side has derivative
+\(O(z)\) in \(R\), so starting at zero each substitution gains
+one order up to the truncation error. In particular
+\[
+ R=z+(1+\lambda+b)z^2+
+ \big((b+\lambda)^2+2b+\lambda+2\big)z^3+O(z^4).
+\]
+Multiplying by \(\beta\lambda x\) and adding \(\beta x\) gives (3)
+and the next coefficient. The term \(b\) comes from scaling the
+prime cutoff by \(1/W\), while \(\lambda\) inside the second
+coefficient of \(R\) comes from reinvesting the degree savings.
+No convergence of the formal series is required.
 
 ## When the component correction vanishes
 
 **Corollary (The remaining logarithmic factor).**
 
-Under the hypothesis of (3), suppose \(\lambda=0\). Use a finite
+Under the monodromy hypothesis of (3), suppose \(\lambda=0\). Use a finite
 Galois group \(\Delta\) through which the actions on the optimal
 sums and their character lattices factor. Set
 \[
@@ -670,58 +861,111 @@ are full. Hence \(\lambda=0\) despite the full index two. In (11)
 the maximum trace is two at split primes of the quadratic field
 and zero at inert primes, giving \(\kappa=1\).
 
-## A sharp comparison for the fourfold
+## A bounded-error formula
 
-Here only a full first layer is optimal. At good primes write
-\(a_p=5\log p-\log 2\) and \(t_p={\rm tr}(F_p\mid X^*(T)_{\mathbb Q})\).
-Its log cost is
-\[
-                         a_p-t_p/p+O(p^{-2}).
-\]
-The mean trace is one. On cocharacters over \(\mathbb Q\) there is
-the common weight line plus the span of the \(f_i\), on which
-complex conjugation acts by minus one. Dualizing preserves the
-mean. Thus \(\sum_{p\le y}t_p/p=\log\log y+O(1)\) by (12).
+Suppose \(\lambda>0\). The smooth approximation (3a) loses information
+about smaller prime cutoffs. Keeping the actual primes in \(S(Y)\)
+allows a sharper result with just two more optimizations per class.
 
-Put \(n=n(D)\). The elementary prime estimates above show that
-the cost sum through \(y\) is comparable to \(y\) and the next prime
-is \(O(y)\). Thus \(p_n\asymp x\) and the unused nominal cost is
-\(O(\log x)\). Replacing each \(\log p\) by \(\log x\) in the prefix
-costs \(O(x/\log x)\) in total, so \(n=x/(5\log x)+O(x/(\log x)^2)\).
-Take full first layers on the first \(n\) primes
-except the fixed exclusions. Their actual model log cost is at most
-\(x-\log\log x+O(1)\), allowing the fixed comparison loss. Fill
-the budget to bounded log error at one fixed prime of this prefix.
-This gives
+In the same list, including the origin, first maximize the **amount**
+\(a\) without dividing by \(d\). Among those attaining it let
+\(b_0(\sigma)\) be the largest \(t\). If we first restrict these
+maximizers to their smallest \(d\), let \(b_1(\sigma)\) be the
+largest remaining \(t\). Write \(\kappa_i\) for the respective
+means. With exactly the cutoff \(Y(x)\) of (10d),
 \[
-              \alpha\log T_B(D)\ge x+n\log 2+\log\log x-O(1),
-                   \qquad \alpha=5/8 .
+ \boxed{\alpha\log T_A(D)=x+S(Y)
+       +\kappa_1\log\log x
+       +(\kappa_0-\kappa_1)\log\log\log x+O(1).}                     \tag{13}
 \]
+The two functions obey (12), since changing generators of a cyclic
+subgroup preserves the fixed components as well as the fixed sums
+and traces.
 
-For the upper bound let \(P\) consist of the good primes with full
-first layer and \(r=|P|\). The cost and saving bounds give
+To prove this, fix \(0<\delta<1\) small. By finiteness of the lists
+and \(\eta\sim\lambda/L\), for \(p\le x^\delta\) the maximizers
+of \(a-\eta d\log p\) are exactly the maximal \(a\) choices of
+least \(d\). Indeed take \(\delta\) so that
+\(2\lambda\delta\dim G\) is less than half the smallest positive
+gap between distinct \(a\)'s. A smaller \(a\) still loses after
+adding \(t/p\), outside a fixed finite set which contributes \(O(1)\).
+
+In the upper bound (10c), for \(p\le L\) allow \(b_0(F_p)/p\)
+in addition to \(P_{F_p}(\eta\log p)\). For \(L<p\le x^\delta\),
+each extra dimension costs at least \(\eta\log p\), which exceeds
+any trace difference divided by \(p\), since \(\eta L\log L\to\infty\).
+Here allow \(b_1(F_p)/p\). Include unused primes in both ranges,
+using the zero triple, so the estimate also works for negative
+traces. Above \(x^\delta\) the total trace error on the support
+is bounded. Hence the error in the summed upper bound before
+division by \(1-\eta\) can be replaced by
 \[
-  \sum_{p\in P} a_p\le x+O(1+\log\log x),\qquad
-  \alpha\log |H|\le x+r\log 2+\sum_{p\in P}t_p/p+O(1).
+  \sum_{p\le L}\frac{b_0(F_p)}p+
+  \sum_{L<p\le x^\delta}\frac{b_1(F_p)}p+O(1).
 \]
-If \(r<n/2\) the claim follows from the absolute reciprocal sum
-bound. Otherwise \(p_r\gg x\) and \(p_r\ll x\) by the cost bound.
-The first inequality compared to the cheapest prefix implies
-\(r\le n+O(1)\). Let \(m\) count primes up to \(\sqrt x\) absent
-from \(P\). Relative to the cheapest \(r\) primes each omission
-costs at least \(c\log x\) for fixed \(c>0\), by pairing omitted
-primes with replacements above \(p_r\). Hence
+Equation (12) gives the two logarithms of (13). Division changes
+these terms by \(O(1)\), and \(\eta(C(Y)-x)=O(1)\).
+
+For the matching lower bound choose the triples giving \(b_0\)
+through \(L\) and \(b_1\) from there to \(x^\delta\).
+The nominal saving \(S(Y)\) is unchanged. The only possible change
+in nominal cost comes from the first range and is
+\(O(\sum_{p\le L}\log p)=O(L)\) by (10a). The trace in the rest
+of the construction contributes \(O(1)\). The same bounded number
+of deletions and the fixed-prime filling argument as in (10d)
+therefore suffice, proving (13). This is a bounded-factor comparison
+for \(T_A(D)\). The prime sums retain the fluctuations that were
+absorbed in the error of (3a).
+
+### A sharp comparison for the fourfold
+
+Here only the full space is optimal and both kernel points are
+rational at all good primes. Thus every selected prime contributes
+\(\log 2\), at nominal cost \(5\log p-\log 2\). The first jump
+reaching \(x\) selects \(n(D)+O(1)\) primes since adding back the
+fixed exclusions changes the cost by a constant and crossing the
+budget changes the count by at most one. Both \(b_i\) are the
+trace on \(X^*(T)_{\mathbb Q}\) and have mean one. Indeed on rational
+cocharacters there is the common weight line plus the span of the
+\(f_i\), on which complex conjugation acts by minus one. Dualizing
+preserves the mean. This gives (2) from (13).
+
+### The fivefold at smaller scales
+
+Let \(\chi=\chi_k\), \(\psi=\chi_{\mathbb Q(\sqrt{-3})}\) and
+let \(f\) count fixed embeddings of \(E_0\). Take a common finite
+Galois group for these functions and set \(J=\{\chi\psi=1\}\).
+Let \(n_k(D)\) be the length of the longest initial segment of the
+increasing unramified primes with \(F_p\in J\) for which the product
+of \(p^6/3\) is at most \(D\). As in the fourfold case,
+\(S(Y)=n_k(D)\log 3+O(1)\). Indeed the only nonempty choice is the
+full space and its component saving off \(J\) is zero.
+
+The trace is \(t=1+\chi f\) by the same cocharacter decomposition.
+On \(J\) both \(b_i=t\). Off \(J\) the empty choice ties for
+maximal amount, so \(b_1=0\) and \(b_0=\max(0,t)\).
+Multiplication by complex conjugation preserves \(J\) and \(f\)
+and reverses \(\chi\). Thus \(\kappa_1=\Pr(J)\). Put
+\(\gamma=\mathbb E[\mathbf 1_{J^c}\max(0,1+\chi f)]\), using
+uniform measure on the group. By (13),
 \[
- c m\log x\le x-\sum_{j\le r}a_{p_j}+O(1+\log\log x)
-             \le O((1+\max(n-r,0))\log x).
+ T_B(D)\asymp
+ \left(D\,3^{n_k(D)}(\log x)^{\Pr(J)}(\log\log x)^\gamma
+ \right)^{5/3}.                                                      \tag{14}
 \]
-In particular \(r\le n-c' m+O(1)\) for some \(c'>0\).
-The trace sum over \(P\) is at most
-\(\log\log x+O(1)+\epsilon m\) for any fixed \(\epsilon>0\).
-Indeed the reciprocal sum from \(\sqrt x\) to \(x\) is bounded,
-the selected tail is bounded, and each omitted prime except finitely
-many changes the sum by at most \(\epsilon\). Choose
-\(\epsilon<c'\log 2\). This proves the matching upper bound and (2).
+For \(k=\mathbb Q(\sqrt{-3})\) the exponents inside the parentheses
+are \(1,0\). Otherwise they are \(1/2,\gamma\) with \(\gamma\ge1/2\),
+by averaging \(1+\chi f\) on \(J^c\) before taking the positive part.
+
+For example, take \(E_0=\mathbb Q(\zeta_{11})^+\) and any \(k\)
+in the second case. The real cyclic quintic is disjoint from the
+biquadratic compositum by degree. Thus \(f=5\) with probability
+\(1/5\) and \(f=0\) otherwise, independently of the two signs.
+On \(J^c\) the sign pairs \((+,-)\) and \((-,+)\) each have
+unconditional probability \(1/4\). The respective conditional
+means of the positive part are \(2\) and \(4/5\), giving
+\(\gamma=7/10\). The smaller logarithmic factor in (14) is
+invisible at every fixed order of (10e).
 
 ## Scope and review
 
@@ -737,4 +981,6 @@ not assert limiting constants.
 Internal written argument. Independent review should check the
 simultaneous unit restriction, the maximal tower lift, the stable
 core and independent-column arguments, descent of the exceptional
-line families, the fixed-prime estimates and the omitted-prime bound.
+line families, the fixed-prime estimates, the cyclotomic twist on
+kernel points, the cutoff jumps, the expansion and both trace choices
+in (13)–(14).
