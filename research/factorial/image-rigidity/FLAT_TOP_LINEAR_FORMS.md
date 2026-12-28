@@ -34,8 +34,8 @@ Here are the distinctions that matter for longer runs.
   this range triples are eventually excluded.
 * For the binary cubic the maximum is two at [almost every start](#the-sharp-cubic-window-at-almost-every-start),
   through start 10000 and whenever any of \(m+1,m+2,m+3\) is prime.
-  A [single large prime factor](#a-large-prime-factor-in-any-of-the-three-degrees)
-  \(p>\sqrt{3j}\) of \(j=m+1\) or \(m+2\) also suffices, and
+  A [prime factor](BINARY_CUBIC_TWO_LEVELS.md) \(p\ge173\)
+  with \(p^3>3j\) in \(j=m+1\) or \(m+2\) also suffices, and
   the same holds at \(j=m+3\) for all sufficiently large starts.
   With \(N=m+1\), [effective abc and the local rows](#effective-degree-bounds-from-three-consecutive-degrees)
   force \([\mathbb Q(a,b):\mathbb Q]\ge(2-o(1))\log N\)
@@ -2316,17 +2316,19 @@ test in Theorem 2 depends on the start and the multiplicities.
 For the binary cubic, the remaining starts form a set of density zero.
 They exceed 10000, have \(m+1,m+2,m+3\) all composite and admit no
 certificate from Proposition 12. Apply (28) to both \(N,N+1\)
-whenever a degree bound is available. Theorem 14 excludes a prime
-factor above \(\sqrt{3j}\) in either of those degrees. At \(j=N+2\)
-such a prime forces \(d\le8\) and must divide (R), so this
-case lies strictly below (37). Along a growing sequence all prime
-factors are eventually at most \(\sqrt{3j}\), while (43) requires
-\(d\ge(2-o(1))\log N\). Proposition 18 excludes the stated short
-offsets even at primes dividing the earlier resultants. It remains
-to address starts without a qualifying offset, for example by
-controlling smaller positive valuations than those excluded by
-Lemma 16 when \(3k\ge p\) in \(j=kp\). Extra multiples of \(p^2\)
-can then change (31). The coarse norm conditions alone admit the
+whenever a degree bound is available. In addition to Theorem 14,
+[Theorem 19](BINARY_CUBIC_TWO_LEVELS.md) excludes a prime factor
+\(p\ge173\) with \(p^3>3j\) in either of those degrees. At
+\(j=N+2\) such a prime forces \(d\le8\) and must divide (R),
+so this case lies strictly below (37). Along a growing sequence
+all prime factors of each degree are eventually at most
+\((3j)^{1/3}\), while (43) requires \(d\ge(2-o(1))\log N\).
+Proposition 18 excludes the stated short offsets even at primes
+dividing the earlier resultants. It remains to address starts without
+a qualifying offset and with all three factorizations this smooth.
+At primes with \(p^3\le3j\) the two-level argument would have to
+allow a third factorial floor and further simultaneous cancellations.
+The coarse norm conditions alone admit the
 integer examples preceding Theorem 13. Analytically, (15)
 leaves the region near the scaled Laguerre zeros. The next analytic
 step is to compare both columns of the transfer matrix there, retaining

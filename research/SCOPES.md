@@ -44740,7 +44740,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
-**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. At every sufficiently large surviving cubic start each j=N,N+1,N+2 has all prime factors at most (3j)^(1/3). For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -60685,6 +60685,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written comparison of the same extra prime power in the three short coefficient ranges. Opposite residues in the last placement lead to r=4,T=5, then a discrepancy of -167/225 at the next even order. No abc input to the local comparison.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-CUBE-ROOT
+
+[Cube-root smoothness of all three degrees of a surviving binary cubic triple](factorial/image-rigidity/BINARY_CUBIC_TWO_LEVELS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) over C, let three consecutive factorial moments vanish starting at m>=1, N=m+1. If a prime p>=173 divides j in {N,N+1,N+2} with 3j<p^3, no place above p has two nonunit nodes. This excludes j=N,N+1 and forces d=[Q(a,b):Q]<=8 and (R) of Theorem 14 for j=N+2. From threshold (37) onward each degree j has largest prime divisor at most (3j)^(1/3).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written two-level valuation and lifting argument with the finite coefficient elimination at (51) run in PARI/GP 2.15.4. The Python 3.12.3 checker only tests the block formulas at small primes (2680 digit pairs, 2980440 coefficients). The unit alternative uses Theorem 14. The global threshold uses Theorem 15.
 
 ### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE
 

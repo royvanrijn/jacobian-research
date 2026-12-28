@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23050 claim/source nodes, 18427 implication rules and 153 documented equivalence components. conditional: 245; falsified: 50; open: 852; proved: 21903.
+The graph contains 23051 claim/source nodes, 18428 implication rules and 153 documented equivalence components. conditional: 245; falsified: 50; open: 852; proved: 21904.
 
 The complete endpoint inventory contains 1053 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -5392,7 +5392,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
-**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. At every sufficiently large surviving cubic start each j=N,N+1,N+2 has all prime factors at most (3j)^(1/3). For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -6670,6 +6670,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-BINARY-CUBIC-CUBE-ROOT](factorial/image-rigidity/BINARY_CUBIC_TWO_LEVELS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
@@ -7336,7 +7337,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4291 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4292 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
