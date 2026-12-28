@@ -35,6 +35,15 @@ If \(C_{DG}\) has a degree-two map to a genus-one curve with deck
 involution defined over \(\mathbb Q\), rank five again forces Long's
 family and sign.
 
+For disjoint even quartics, [LT4](#even-quartics-disjoint-from-the-octic)
+forces both quotient curves to lack rational elliptic involutions
+in any rank-six example with rational parameters.
+[LT5](#the-sign-before-finding-the-last-quotient) proves negative
+sign on the entire octic and gives a local test elsewhere.
+[LT6](#how-many-of-the-remaining-maps-can-have-low-degree)
+forces at least two of the three single contributions in the
+four-sextic pattern to require degree at least five.
+
 These are restrictions on generic constructions for one isogeny class.
 They do not bound ranks of individual specializations. The rank-five
 cutoff in [Park–Poonen–Voight–Wood, §8.3](https://arxiv.org/pdf/1602.01431#page=22)
@@ -459,25 +468,483 @@ Adjoining \(\sqrt{x}\) and this second square root gives precisely
 the \(2,1,2,1\) situation of LT1, after choosing the sextic character
 as initial twist. This proves LT2.
 
+## Even quartics disjoint from the octic
+
+**Theorem LT4 (the two quotients).** Put
+\[
+ d(u)=-2(3u+1)(5u+3)(16u^2+7u+1),\qquad G(t)=g(t^2)
+\]
+where \(g\) is a squarefree rational quadratic prime to \(u d(u)\).
+Let \(m_2,m_3\) denote the multiplicities of \(E\) in the Jacobians of
+\(C_2=C_{dg}\) and \(C_3=C_{udg}\). Then the generic rank over
+\(\mathbb Q(C_G)\) is \(3+m_2+m_3\).
+
+* Always \(m_3\le2\). If \(C_G\) has a real point then \(m_2\le1\).
+* A rational elliptic involution on \(C_3\) gives \(m_3\le1\).
+  A rational elliptic involution on \(C_2\) with \(m_2>0\) gives \(m_3=0\).
+
+Thus with rational parameters, rank six requires exactly \(1+2\)
+and **neither** quotient can have a rational elliptic involution.
+Here an elliptic involution means a degree-two deck transformation
+with genus-one quotient. The original genus-five curve always has
+the specified involutions.
+
+Indeed the two signs on \(t,y\) for \(y^2=d(t^2)g(t^2)\) give
+quotients by \((t,y)\mapsto(-t,\pm y)\) with coordinates
+\((u,y)\) and \((u,ty)\). Their differentials account for all five
+dimensions. The quadratic character decomposition over \(C_G\)
+now gives the rank formula. The branch at zero on \(C_3\) rules out
+\(E^3\) by LT2 since \(D\) has no rational branch.
+
+For \(m_2=2\), match the roots of \(d\) with the four remaining roots
+after deleting a stable pair from each of the 38 models. The four
+projectivities give just two classes for \(g\), including the scalar
+from pulling back the binary sextic and dividing by \(d\):
+\[
+ u,\qquad -3927(u+7/33)(u+33/119).
+\]
+The first has the wrong branch data. The second makes \(G\) strictly
+negative on the real projective line, also at infinity.
+
+### Involutions on the eight branches
+
+Write \(S=\{0,\infty\}\cup Z(d)\). A rational elliptic involution
+induces a projectivity free on the eight branches, as in LT2. At
+least four points of \(S\) pair internally. If all six pair internally,
+a stable four-subset exists since only one pair of points is nonrational.
+In the coordinate \(1/(u-2)\) all six points are finite. For each
+stable pair removed from \(S\), test all trace-zero projectivities
+of the other four without fixed branches. If the removed pair moves,
+its image gives both new roots. The complete moving list is
+
+| Projectivity on \(u\) | \(g\) up to nonzero scalar |
+|---|---|
+| \(-(5u+3)/(15u+5)\), \(1/(5u)\) | \(25u^2+35u+16\) |
+| \(-(4u+1)/(12u+4)\) | \((4u+1)(16u+7)\) |
+| \(-(33u+7)/(119u+33)\) | \((33u+7)(119u+33)\) |
+| \(1/(16u)\) | \((48u+5)(16u+3)\) |
+| \((5u+3)/(13u-5)\) | \((13u-5)(7u+1)\) |
+
+All five have \(m_3=0\) by the point counts below. The unique free
+involution preserving \(S\) is \(u\mapsto-(3u+1)/(5u+3)\).
+In \(x=(1+5u)/(1+u)\) this is negation and \(ud(u)\) becomes
+\(16H(x)/(5-x)^6\). The extra pair has equation \(x^2=z\)
+with \(z\ne0\) rational. With \(F(v)=(v-1)(v-25)(5v+3)\), the two
+quotients now have equations, up to a common constant,
+\[
+ y^2=F(v)(v-z),\qquad y^2=vF(v)(v-z).
+\]
+For the second to supply two copies, its five fixed points
+\(0,1,25,-3/5,\infty\) must match one of the 52 marked configurations
+of five. There is no match, using \(1/(v-2)\) on that fixed set.
+For the first to supply one copy its \(j\) must be in the table.
+Solving the eight polynomial equations over \(\mathbb Q\) leaves
+16 distinct nonzero values. At each the second curve fails the
+genus-two point-count test for either sign at some prime from 7 to 59.
+This handles the entire family without bounding the height of \(z\).
+
+### Involutions on the six branches
+
+If \(C_2\) has an elliptic involution and \(m_2>0\), one of the
+two elliptic quotients must be isogenous to \(E\). Choose the ordering
+of the two rational fixed points downstairs so this quotient uses
+\(X^2,y\) in coordinates where the involution negates \(X\) and
+the sextic is even. At least one pair of roots of \(d\) must be
+exchanged internally.
+
+If all four are paired, the unique free rational involution on them is
+\(-(33u+7)/(119u+33)\) with fixed points \(-1/7,-7/17\).
+For both orders \(p,s\) put \(X=(u-p)/(u-s)\). The two known
+orbits of branches give two known squared coordinates. Use a variable
+third one and solve the cubic's \(j\) equations. Pulling back that
+third root and retaining squarefree quadratics prime to \(ud\)
+gives 34 distinct monic possibilities.
+
+Otherwise choose the internally exchanged pair, a rationally stable
+pair. Use the two charts \(v=1/(u-i)\), \(i=0,1\), so the fixed
+point going to zero is finite in at least one chart. Write it as \(w\)
+and the pair's monic equation as \(q(v)=v^2-Uv+V\). Then take
+\[
+ X=\frac{v-w}{mv-n},\qquad m=2w-U,\quad n=Uw-2V .
+\]
+Indeed \(X\) takes opposite values on the pair, of square
+\(1/(U^2-4V)\). With the zero prescribed this determines the pole,
+including \(m=0\). The determinant is \(2q(w)\ne0\).
+If the remaining two old points have transformed binary equation
+\(aX^2+bX+c=0\), their squares satisfy
+\(a^2 Z^2+(2ac-b^2)Z+c^2=0\). Multiply by
+\(Z-1/(U^2-4V)\) and solve the eight \(j\) equations for \(w\).
+An infinite squared root would be a fixed branch and is inadmissible.
+Negating the two transformed points and undoing the substitution
+gives 14 further monic possibilities. The checker uses homogeneous
+degree two throughout the inverse change, including drops of degree.
+
+For each of these 48 pairs and the five in the moving list, a good
+prime between 11 and 37 excludes even one copy on \(C_3\) for
+both signs. In addition to \(T_1,S\) from LT1, count \(T_3\) over
+\(\mathbb F_p[w]/(w^3-w-n)\) with the first \(n\) giving no root.
+Set \(e_3=(T_3-T_1^3+3T_1S)/3\). Newton's identities and duality give
+\[
+ X^6-T_1 X^5+S X^4-e_3 X^3+p S X^2-p^2T_1 X+p^3.
+\]
+Neither \(X^2\pm a_p(E)X+p\) divides it at the witness prime.
+The same inertia argument as in LT1 permits arbitrary rational
+multipliers. This proves LT4.
+
+## The sign before finding the last quotient
+
+**Theorem LT5 (local test and octic sign).** For \(h\in\mathbb Q^\times\)
+put \(s=-2h\), \(k_p=v_p(s)\), \(s_p=s p^{-k_p}\). Then
+\[
+ W(E^{(h)})=-\operatorname{sgn}(s)\,\eta_3(s)\eta_5(s),\qquad
+ \eta_p(s)=
+ \begin{cases}
+  1&k_p\text{ odd},\
+  \epsilon_p(s_p/p)&k_p\text{ even},
+ \end{cases}
+ \quad \epsilon_3=1,\quad\epsilon_5=-1 ,
+\]
+where \((s_p/p)\) denotes the Legendre symbol. In particular
+\(W(E^{(D(t))})=-1\) **on all of** \(\mathbb P^1(\mathbb Q)\),
+using the binary value at infinity. This holds after arbitrary
+rational base change at every rational point of the new base.
+
+Use Long's model \(E^{(-2)}:y^2=x(x-1)(x+15)\) with integral
+model \(V^2+UV=U^3+4U^2+U\) of discriminant \(225\). It is good
+outside 3 and 5, nonsplit multiplicative at 3 and split multiplicative
+at 5 by the node tangents of the first model. Twist by \(s\).
+For the local calculation see [T. Dokchitser, §§3.3–3.4, Theorem
+3.12, Proposition 3.17 and Examples 3.20–3.22](sources/dokchitser-parity-notes-1009.5389v2.pdf).
+At a good prime the underlying representation is unramified with
+positive determinant on Frobenius. After twisting by the quadratic
+character \(\chi_p\), its root number is \(w(\chi_p)^2=\chi_p(-1)\)
+by the unramified twist and duality formulas. This includes 2.
+At a multiplicative prime the semisimplification is again unramified
+with positive determinant. A ramified twist has no inertia invariants
+on either representation, so the determinant correction is trivial,
+giving the same formula. An unramified twist there has local sign
+\(\epsilon_p\chi_p(\mathrm{Frob}_p)\), and \(\chi_p(-1)=1\).
+Ramification at these odd primes is exactly odd \(k_p\). Multiplying,
+the finite product of \(\chi_p(-1)\) is \(\operatorname{sgn}(s)\)
+by quadratic reciprocity (the global character is trivial on \(-1\)).
+The archimedean root number is \(-1\).
+
+For coprime \(m,n\) the class of \(s\) at \(t=m/n\) is represented by
+\[
+ (3m^2+n^2)(5m^2+3n^2)(4m^2-mn+n^2)(4m^2+mn+n^2)>0 .
+\]
+At 3 exactly one factor vanishes, according as \(3\mid n\),
+\(3\mid m\), or \(m/n\equiv\pm1\). Its valuation is one. At 5 the
+valuation is one if \(5\mid n\) or \(m/n\equiv\pm2\). For the
+last two factors use \(4(4m^2\pm mn+n^2)=(2n\pm m)^2+15m^2\)
+at either prime. Otherwise the product is \(3n^8\bmod5\) for
+\(m/n\equiv0,\pm1\), a nonsquare. Both corrections are always \(+1\).
+In particular no sign change is available on the nonbielliptic
+second octics of LT2 either.
+
+### Using the test on four sextics
+
+Choose the full character \(h\) first. On \(T\) use the sign of
+\(h(x)\), unchanged by either square toggle. At a proposed rational
+point \(x_0\) off the branches the two multipliers for exchanges
+\(r\to u,\ s\to v\) are forced, modulo squares, by
+\((x_0-r)(x_0-u)\) and \((x_0-s)(x_0-v)\). Use binary forms for
+infinity. Thus the sign and a rational lift can both be imposed
+before solving the last quotient equations.
+
+One positive unbranched lift suffices for the sign condition if
+\(T(\mathbb Q)\) is infinite. The sign is locally constant in the
+real, 3-adic and 5-adic neighborhoods in LT5. Translate the lift
+by multiples of a nontorsion rational point tending simultaneously
+to zero in the three compact groups, obtained by differences in
+a convergent subsequence. Each squareclass occurs only finitely often
+by [Faltings, Satz 7, p. 365](sources/faltings-1983-endlichkeitssaetze.pdf)
+on its fixed smooth genus-two twist of \(C_h\) and finiteness of the
+map from \(T\) to the line.
+
+For clarity, generic independence persists outside a finite set here.
+As in [Long, Proposition 4](sources/long-quadratic-twists-2612.01930v1.pdf),
+untwist on the connected double cover of \(T\) by \(\sqrt h\).
+The degrees of the resulting maps to \(E\) give the squared norms
+of pullbacks of an invariant differential with the area norm normalized
+on \(E\). The Gram matrix has rational entries by polarization and
+is positive definite since a rational null vector would give a constant
+combination, necessarily two-torsion by oddness. For each map and each
+pair sum the canonical height divided by \(h_{\rm abs}(x)/8\) tends
+to its degree. Indeed the height differs by a bounded term from half
+the height of the elliptic \(X\)-coordinate, and the difference of the
+corresponding divisors after degree normalization has degree zero.
+Its height is \(o(h_{\rm abs}(x))\) by adding either sign to an
+arbitrarily small positive rational multiple of the pole divisor of
+\(x\), then using boundedness below for ample heights. Thus the
+normalized height matrices tend to the positive definite one, and
+bounded rational \(x\)-height costs only finitely many parameters.
+Five sections under these conditions would give infinitely many
+rank-at-least-six twists **assuming Mordell–Weil parity**.
+
+For a positive-sign example with fewer sections take
+\[
+ h=H,\quad A=-(x-1)(9x+19),\quad B=15x(x+1),\qquad
+ (x,a,b)=(3/17,70/17,30/17).
+\]
+The class is \(1799490\) with positive sign. The quotient \(y^2=AB\)
+via \(w=1/(x-1)\) has cubic \(w^4 A(1+1/w)B(1+1/w)\).
+Multiplying the two coordinates \(w,w^2y\) by its leading coefficient
+gives the monic model and point \((1020,-9000)\). Its orders at good
+primes 11 and 17 are 6 and 10. The differing 5-parts imply nontorsion
+by prime-to-residue-characteristic injectivity. Hence \(T\) has
+positive rank, since the nonconstant map of pointed genus-one curves
+induces an isogeny on their Jacobians. The contributions are exactly
+\(2,1,0,0\) in order \(h,hA,hB,hAB\) by the projections below, the
+five-point test and the two genus-two exclusions. This example only
+demonstrates the local and parameter requirements.
+
+## How many of the remaining maps can have low degree?
+
+**Theorem LT6 (four sextics).** Assume all four characters in LT1
+have genus two and one, denoted \(h\), contributes two. Call a map
+small here if it is a rational morphism of degree at most four to
+an elliptic curve in the rational isogeny class of \(E\).
+
+* In the \(2,1,1,1\) pattern at most one of the last three curves
+  has a small map, even without imposing rational solubility.
+* If \(T(\mathbb Q)\) is infinite then at most one of the other
+  three has a small map, regardless of their contributions.
+
+Each sextic has at least two rational branch points from the two
+exchanges. Thus any elliptic factor gives a map by Abel–Jacobi
+based at a rational branch point. The degree restriction concerns
+maps to **all eight** targets. No bound on the degree follows from
+multiplicity one alone.
+
+### Completing five fixed branches
+
+A neighbor of \(h\) keeps five fixed branches and adds one rational
+branch, possibly infinity. We give the finite procedure for any
+of the five-sets used below. Translate the image of a rational
+Weierstrass point to the origin. The hyperelliptic involution then
+acts by negation on the map since a hyperelliptic fibre is linearly
+equivalent to twice the base point. The induced map of lines \(R\)
+has the same degree. Above the four elliptic branch values, the points
+of odd multiplicity are exactly the six sextic branches. This follows
+by pulling back the quadratic extension, which is nontrivial because
+the map does not factor through the rational line. Compare
+[Shaska, §3, Theorems 1–2](https://arxiv.org/pdf/1209.3187#page=5)
+for ramification types. We use the parity rule directly, allowing
+higher ramification.
+
+In degree two the involution must pair four fixed branches with
+each other and the fifth with the unknown point. Omit each rational
+singleton, find the free involutions of the four-set and take the
+image of the singleton. This is a necessary test only.
+
+In degree three the odd counts are \(3,1,1,1\). The three-point fibre
+is rational as a set. By translation by its rational target two-torsion
+point we may use the three roots of a listed cubic as the singleton
+values. Two fixed singleton points \(p,t\) can be chosen as a stable
+pair. Indeed if the new point is a singleton the remaining two are
+stable, and otherwise three fixed singletons include a rational one
+since the five-set splits into linear and quadratic factors. Use
+\(K=\mathbb Q(p,t)\). The corresponding target roots \(e_1,e_2\)
+must have the same splitting field and \(e_3\) is rational.
+Range over all assignments, making the target coordinate
+\((Y-e_1)/(Y-e_2)\). The triple now maps to 1 and the last singleton
+to \(\lambda=(e_3-e_1)/(e_3-e_2)\).
+
+If the new branch is a singleton put \(X=(x-p)/(x-t)\).
+The map has form \(X(X-a)^2/[k(X-b)^2]\) over \(K\), since zero
+and infinity have odd multiplicity and the map has degree three.
+For the monic fixed triple \(P=X^3+P_2X^2+P_1X+P_0\) we require
+\[
+ X(X-a)^2-k(X-b)^2=P,\quad
+ k=-P_2-2a,\quad 2kb=P_1-a^2,\quad (P_1-a^2)^2+4kP_0=0 .
+\]
+Solve the last quartic over \(K\), removing \(k=0\) and common
+factors. The fibre at \(\lambda\) needs a repeated root. Its unique
+odd root gives the new branch even if all three coalesce.
+
+If the new branch belongs to the triple, scale \(X\) to place the
+remaining fixed singleton at 1 and divide the target by \(\lambda\).
+Write the fibre identity
+\[
+ X(X-a)^2-(wX-c)^2=(X-1)(X-c)^2 .
+\]
+Indeed the constant term fixes the denominator up to the displayed
+choice of sign, with \(c\ne0\). Comparing coefficients gives
+\(a=c+(1-w^2)/2\) and \((w-1)^2((w+1)^2-4c)=0\).
+The first factor forces cancellation. Substitute \(c=(w+1)^2/4\)
+and require the known pair in the triple to divide
+\(X(X-a)^2-\lambda^{-1}(wX-c)^2\). Take the gcd of both remainder
+coefficients as polynomials in \(w\). Every gcd is nonzero.
+For its roots in \(K\), recover the third branch by division and
+undo the scaled coordinate. Neither calculation discards a new
+branch at infinity in the original coordinate.
+
+In degree four the odd counts are \(4,2,0,0\) or \(2,2,2,0\).
+In the former case, over the algebraic closure, sending the two
+even values to zero and infinity makes \(R\) a scalar times the
+square of a degree-two function. Its deck involution on the source
+line is rational since the two values are stable as a pair and
+another ordering merely replaces the function by a scaled reciprocal.
+It lifts to the sextic by fixing the elliptic function field in the
+pullback. The lifted involution has genus-one quotient since the
+quotient maps nontrivially to the target and Riemann–Hurwitz bounds
+its genus by one. This case is covered by the degree-two test.
+
+In the latter case translate the unique even target to infinity.
+The partner \(s\) of the unknown branch is rational. Set \(X=1/(x-s)\)
+and partition the other four fixed points into two pairs with monic
+quadratics \(F,G\) in \(X\). Include pairs exchanged by Galois.
+Those require two quadratic orbits over the same field since a
+rational point would fix its pair, and either quadratic orbit then
+identifies the character interchanging the pairs. Use their field of
+definition \(K\) and the target assignments as above, with \(e_3\)
+the value at infinity on the source. Put
+\[
+ P=F(X)(X-a)^2,\quad Q=G(X)(X-b)^2,\quad m=(e_3-e_1)/(e_2-e_1).
+\]
+Writing \(R=N/L\) with \(L\) monic gives
+\(N-e_1L=(e_3-e_1)P\) and \(N-e_2L=(e_3-e_2)Q\). Hence
+\[
+ mP+(1-m)Q=(X^2+vX+t)^2,\qquad
+ \operatorname{disc}_{3}(P-Q)=0 .
+\]
+The binary cubic in the second equation is the fibre of \(e_3\)
+after removing one infinity. A degree drop retains an infinity
+root. Determine \(v,t\) successively from the cubic and quadratic
+coefficients of the first equation. Use a lexicographic Gröbner
+basis of the two remaining coefficients together with the cubic
+discriminant in \(K[a,b]\). The unit ideal excludes a solution and
+the basis \(a-b\) forces cancellation. In every other case the
+quotient algebra has dimension two with two distinct solutions
+in \(K\), so no roots are missing. Recover the odd root as before.
+
+### Results and the parameter obstruction
+
+Run this procedure on all 52 single marks. For each distinct change
+require the genus-two Frobenius test of LT1 for a possible \(E\)
+factor up to constant twist. The check allows either sign at each
+good prime through 59, so a rejection excludes every multiplier.
+A survivor still needs an actual map. Up to reflection, the six
+surviving marked changes give exactly the following rows, with
+\(J=-7(x^2-1)(x^2-225)(x^2+125)\) obtained from the second model
+in LT1 by \(z=7x/2\) and renaming \(z\) as \(x\).
+
+| Full character | Replacement | Toggle, including multiplier | Degree |
+|---|---|---|---|
+| \(H\) | \(1\to-19/9\) | \(a=-(x-1)(9x+19)\) | 2 |
+| \(J\) | \(1\to-55\) | \(b=5(x-1)(x+55)\) | 2 |
+| \(J\) | \(15\to65/79\) | \(c=-(x-15)(79x-65)\) | 3 |
+
+For the first two, putting the two fixed points of the elliptic
+involution at zero and infinity gives a cubic isomorphic to \(E_0\).
+The multipliers are forced by LT1. For the third put
+\(f=Jc/(x-15)^2\) and
+\[
+ U=\frac{-3600(x+1)(2x+5)^2}{(79x-65)(x^2+125)},\qquad
+ V=\frac{7200(x-35)(11x-25)(2x+5)}
+ {(79x-65)^2(x^2+125)^2}.
+\]
+Then \(U(U^2+272U+14400)=f V^2\), giving the degree-three map to
+\(E_1\). The only further twist surviving the signed test in LT1
+is the trivial one, using the primes of the discriminant and
+denominators of \(f\) together with \(2,3,5\) for the support.
+Each row contributes exactly one by the five-point test.
+
+If **both neighbors** have small maps, combine the corresponding
+rows and reflections with distinct removed points. The opposite
+sextic always fails the Frobenius test. If a **neighbor and the
+opposite** have small maps, repeat the five-set procedure starting at
+each displayed neighbor and removing in turn one of the other three
+old rational roots. Require disjoint exchanges. On all eight surviving
+marked outputs (counting map degrees separately) the other neighbor
+fails the same Frobenius test. These two alternatives prove the first
+assertion of LT6. Here are intermediate counts for checking the
+finite reduction. The cubic columns count choices of fixed singletons
+before solving over the eligible fields. Quartic systems include the
+target assignment.
+
+| Marks | New singleton | New in triple | Quartic systems | Basis \(a-b\) | Finite nonempty |
+|---|---:|---:|---:|---:|---:|
+| 52 | 168 | 232 | 2104 | 140 | 4 |
+| 9 | 36 | 54 | 486 | 10 | 0 |
+
+For the second assertion, in the neighbor-and-opposite case four
+of the eight outputs are the two full opposite corners of LT1
+(each appears at degrees two and three). Their multipliers are
+forced and \(T(\mathbb Q)\) is empty by the two descents there.
+For the other four outputs the putative opposite degree-two maps
+fail the \(j\) test on both elliptic quotients of every free
+involution. In the two-neighbor case the pairs
+\[
+ (a,a(-x)),\quad(b,b(-x)),\quad(c,c(-x)),\quad(b,c(-x))
+\]
+have no simultaneous squares even allowing zero on
+\(\mathbb P^1(\mathbb F_7)\). The remaining choice \((b,c)\)
+has a positive-sign point \(x=25/11\) with square roots
+\(210/11,420/11\) and class \(J(x)=190\bmod\mathbb Q^{\times2}\).
+Here the generic rank is four. The parameter condition is essential.
+
+In fact the quotient \(y^2=bc\), in \(w=1/(x-1)\), has cubic
+\(54880(w-1/14)(w+1/56)(w+79/14)\). Set
+\(X=(54880w+980)/4900,\ Y=54880 w^2 y/70^3\). This gives
+\[
+ L:\quad Y^2=X(X-1)(X+63).
+\]
+We give the descent to show \(L(\mathbb Q)\) is finite. If it
+were infinite, by [Mordell–Weil, Milne I.16.7](../foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf)
+each coset modulo doubling would have infinitely many representatives.
+Choose one in each with finite, distinct \(X\)-coordinates, avoiding
+two-torsion and pairwise differences in two-torsion. The squareclasses
+\((X,X-1)\) distinguish the chosen representatives. Indeed if two
+pairs agree, the line through one point and the negative of the other
+shows by evaluating at each cubic root that all three differences
+between the abscissa of the difference point and the roots are
+squares. Such a point \((X_0,Y_0)\) is twice a rational point.
+Choose \(r_i^2=X_0-e_i\) for roots \(e_i\) with
+\(\prod r_i=-Y_0\). Put \(S=\sum_{i<j}r_i r_j\). Direct substitution
+shows the line of slope \(-\sum r_i\) through \((X_0,-Y_0)\)
+meets the curve twice at abscissa \(X_0+S\), proving the claim.
+
+Write \(X=iR^2/T^2,\ X-1=jU^2/T^2,\ X+63=ijV^2/T^2\).
+Here \(i,j\) are signed squarefree, \(i\mid63,\ j\mid2,\ ij>0\).
+Indeed the reduced denominator is square by the cubic, and a prime
+of odd numerator valuation must divide a root difference. The real
+intervals force the signs, and \(ij\) is squarefree since the supports
+are disjoint. Reducing
+\[
+ iR^2-T^2=jU^2,\qquad iR^2+63T^2=ijV^2
+\]
+modulo 32, with \(R,T\) not both even, leaves just
+\((1,1),(1,2),(-7,-1),(-7,-2)\). But full rational two-torsion
+and positive rank would give at least eight cosets. This proves
+finiteness, hence also finiteness on \(T\), and completes LT6.
+
 ## Replay and remaining work
 
 Run from the repository root with SageMath 10.9.
 
 ~~~sh
 sage -python research/arithmetic/verify_long_twist_obstructions.py
+sage -python research/arithmetic/verify_long_even_and_sextics.py
 ~~~
 
-The [checker](verify_long_twist_obstructions.py) uses exact arithmetic,
-no random searches and no numerical isogeny recognition. Internal replay
-gave the counts above. The lattice deductions, descent and application
-of the imported results require mathematical review. No independent
-replay or formal verification is asserted.
+The [original checker](verify_long_twist_obstructions.py) supplies
+the models and the earlier exclusions. The [second checker](verify_long_even_and_sextics.py)
+replays LT4–LT6 using exact arithmetic. Its finite sign comparisons
+against elliptic root numbers are controls on the formula. The proof
+of that formula uses local representations. Both runs are internal.
+The enumerations, descent, specialization argument and applications
+of imported results still need independent mathematical review.
+No independent replay or formal verification is asserted.
 
-A concrete next case is the disjoint four-point cover of \(C_D\).
-Here \(C_{DG}\) has genus five and only three copies of \(E\) are
-needed there. LT3 concerns a whole Jacobian, so it does not apply
-to that factor alone. For two common branches, a second octic with
-two copies and no rational elliptic involution is still relevant to
-parity. A positive root number with five specialized independent points
-would force rank at least six under Mordell–Weil parity. The argument
-here produces no such infinite set.
+For an even disjoint quartic, the remaining rank-six problem is
+\(m_2=1,m_3=2\) without rational elliptic involutions and with an
+infinite rational parameter curve. LT3 cannot force an involution
+from either of these partial multiplicities. General disjoint
+quartics need not have this splitting. For a positive sign, leave the
+octic entirely. In the four-sextic pattern seek at least two maps of
+degree five or greater whose curves have no lower-degree map to the
+isogeny class, testing LT5 at a rational lift and proving positive
+rank of the parameter curve. Neither infinitely many twists of rank
+at least six nor finiteness has been established.

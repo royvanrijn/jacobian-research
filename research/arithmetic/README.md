@@ -3429,6 +3429,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Uniform detection of odd-degree isogeny by Selmer near-companionship | Internal result | proved | [Source](HECKE_ODD_ISOGENY_SELMER.md) |
 | Last pairing variation after fixing the earlier Selmer layers | Internal result | proved | [Source](HECKE_ODD_ISOGENY_SELMER.md) |
 | One two-power Selmer size detects the next division level without image restrictions | Internal result | proved | [Source](HECKE_ODD_ISOGENY_SELMER.md) |
+| Disjoint even quartics require two quotients without rational elliptic involutions to reach six | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
+| Root number −1 on the entire octic of Long’s curve | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
+| Degree restrictions on the four genus-two characters of Long’s twist | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 
 **Computed obligations:** 310 unresolved; 103 resolved within their exact scope.
 
@@ -3692,7 +3695,7 @@ Scope limits:
 - With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
 - At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 - Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
-- For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations.
+- For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.
 
 Tracked obligations (computed states):
 

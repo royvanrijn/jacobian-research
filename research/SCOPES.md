@@ -69047,7 +69047,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
 
-**Authored scope assessment:** For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations.
+**Authored scope assessment:** For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -117042,6 +117042,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof. Internal CPython 3.12.3 controls on 46 pair algebras with matching invertibility and on the last rank change supplement the argument. Independent review of the simultaneous constructions, the two radicals and scalar continuation is open.
+
+### ARITH-LONG-DISJOINT-EVEN-QUARTICS
+
+[Disjoint even quartics require two quotients without rational elliptic involutions to reach six](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For Long’s E and squarefree quadratic g in Q[u] prime to ud, D(t)=d(t²) and G(t)=g(t²), the generic rank over Q(C_G) is 3+m₂+m₃. Here m₂,m₃ are the E-multiplicities for dg,udg. With a real parameter m₂≤1 and m₃≤2. Rank six then requires 1+2 and neither quotient has a rational elliptic involution.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification.
+
+### ARITH-LONG-OCTIC-SIGN
+
+[Root number −1 on the entire octic of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For every nonzero rational h, the global sign of E^(h) is determined by the sign and local classes of −2h at 3 and 5 as in LT5. Every rational binary value of D gives sign −1, also after any rational base change. On an infinite four-sextic parameter curve one unbranched positive lift yields infinitely many positive twist classes. No five-section positive family is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification.
+
+### ARITH-LONG-FOUR-SEXTIC-MAPS
+
+[Degree restrictions on the four genus-two characters of Long’s twist](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For four genus-two characters as in LT1 with contributions 2,1,1,1 at most one single contribution admits a rational map of degree at most four to any elliptic curve Q-isogenous to E. With infinitely many rational parameters and one full contribution, at most one other character admits such a map, regardless of the other multiplicities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification.
 
 ### Supporting statements and targets
 

@@ -172144,6 +172144,60 @@
               "locator": "Theorem (One size without an image restriction)."
             }
           ]
+        },
+        {
+          "id": "ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+          "title": "Disjoint even quartics require two quotients without rational elliptic involutions to reach six",
+          "state": "proved",
+          "scope": "For Long’s E and squarefree quadratic g in Q[u] prime to ud, D(t)=d(t²) and G(t)=g(t²), the generic rank over Q(C_G) is 3+m₂+m₃. Here m₂,m₃ are the E-multiplicities for dg,udg. With a real parameter m₂≤1 and m₃≤2. Rank six then requires 1+2 and neither quotient has a rational elliptic involution.",
+          "canonical_source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_long_even_and_sextics.py",
+          "artifact_hash": "sha256:44d5fd905faee8c2d83d980c1786bef9c171d877573f4e412e9b8ab8344d1551",
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For Long’s E and squarefree quadratic g in Q[u] prime to ud, D(t)=d(t²) and G(t)=g(t²), the generic rank over Q(C_G) is 3+m₂+m₃. Here m₂,m₃ are the E-multiplicities for dg,udg. With a real parameter m₂≤1 and m₃≤2. Rank six then requires 1+2 and neither quotient has a rational elliptic involution.",
+          "verification_note": "Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-LONG-OCTIC-SIGN",
+          "title": "Root number −1 on the entire octic of Long’s curve",
+          "state": "proved",
+          "scope": "For every nonzero rational h, the global sign of E^(h) is determined by the sign and local classes of −2h at 3 and 5 as in LT5. Every rational binary value of D gives sign −1, also after any rational base change. On an infinite four-sextic parameter curve one unbranched positive lift yields infinitely many positive twist classes. No five-section positive family is asserted.",
+          "canonical_source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_long_even_and_sextics.py",
+          "artifact_hash": "sha256:44d5fd905faee8c2d83d980c1786bef9c171d877573f4e412e9b8ab8344d1551",
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every nonzero rational h, the global sign of E^(h) is determined by the sign and local classes of −2h at 3 and 5 as in LT5. Every rational binary value of D gives sign −1, also after any rational base change. On an infinite four-sextic parameter curve one unbranched positive lift yields infinitely many positive twist classes. No five-section positive family is asserted.",
+          "verification_note": "Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-LONG-FOUR-SEXTIC-MAPS",
+          "title": "Degree restrictions on the four genus-two characters of Long’s twist",
+          "state": "proved",
+          "scope": "For four genus-two characters as in LT1 with contributions 2,1,1,1 at most one single contribution admits a rational map of degree at most four to any elliptic curve Q-isogenous to E. With infinitely many rational parameters and one full contribution, at most one other character admits such a map, regardless of the other multiplicities.",
+          "canonical_source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_long_even_and_sextics.py",
+          "artifact_hash": "sha256:44d5fd905faee8c2d83d980c1786bef9c171d877573f4e412e9b8ab8344d1551",
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For four genus-two characters as in LT1 with contributions 2,1,1,1 at most one single contribution admits a rational map of degree at most four to any elliptic curve Q-isogenous to E. With infinitely many rational parameters and one full contribution, at most one other character admits such a map, regardless of the other multiplicities.",
+          "verification_note": "Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification."
         }
       ],
       "open_questions": [
@@ -173804,7 +173858,7 @@
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.",
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
         "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.",
-        "For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations."
+        "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -530098,7 +530152,7 @@
           },
           {
             "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
-            "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+            "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
             "locator": "Finite lattice calculation, full list, character square and octic tests"
           }
         ]
@@ -530114,11 +530168,11 @@
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "For G with four branch points disjoint from D, test for an E³ factor of the genus-five Jacobian of C_DG and a positive-rank cover. For parity also examine nonbielliptic second octics.",
+        "next_action": "For disjoint even G seek exactly one and two copies without rational elliptic involutions and with infinitely many rational parameters. For positive sign leave the octic and impose LT5 at a lift. In the 2,1,1,1 case at least two of the three single contributions require elliptic maps of degree at least five.",
         "sources": [
           {
             "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
-            "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+            "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
             "locator": "Replay and remaining work"
           }
         ]
@@ -530572,6 +530626,65 @@
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
             "sha256": "95e5a684edeabc74e1bc261ebe6260e8e4cdd2cc95b5a9bf4c90b6715f0e3c80",
             "locator": "Theorem 15, Corollary 16 and Open question"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-DOKCHITSER-LOCAL-SIGNS",
+        "title": "Local epsilon factors for semistable quadratic twists",
+        "scope": "Local root numbers multiply on direct sums. The duality, unramified twist and inertia determinant formulas apply to the two-dimensional elliptic representation. Multiplicative reduction gives sign −1 for split and +1 for nonsplit.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf",
+            "sha256": "5ec91c0f1af99cd091455c0ffd5044a8ff91a639ecbc8ab354fa085501adb48e",
+            "locator": "§§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-MILNE-MORDELL-WEIL",
+        "title": "Mordell–Weil finite generation over the rationals",
+        "scope": "For an elliptic curve over Q its group of rational points is finitely generated.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "I, Theorem 16.7, p. 69, for elliptic curves over Q"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+        "title": "Finite branch, projection and parameter tests for Long’s isogeny class",
+        "scope": "Rational involutions on the two disjoint even quotients, signed Frobenius exclusions, degree-two through degree-four completions at 52 and nine marks, local signs, cubic identity and parameter descent checks.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/verify_long_even_and_sextics.py",
+            "sha256": "44d5fd905faee8c2d83d980c1786bef9c171d877573f4e412e9b8ab8344d1551",
+            "locator": "All assertions and deterministic inputs for LT4–LT6"
+          },
+          {
+            "path": "arithmetic/verify_long_twist_obstructions.py",
+            "sha256": "27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+            "locator": "Imported sextics, projectivities, quartic invariants and point counts"
           }
         ]
       }
@@ -821940,7 +822053,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
-          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
           "locator": "Lemma LT3, isogeny data and polarization lattice"
         }
       },
@@ -821959,7 +822072,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
-          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
           "locator": "Theorem LT1, the full list and the character square"
         }
       },
@@ -821977,7 +822090,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
-          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
           "locator": "Theorem LT2, the genus-three curve and quadratic base changes"
         }
       },
@@ -822604,6 +822717,63 @@
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
           "sha256": "95e5a684edeabc74e1bc261ebe6260e8e4cdd2cc95b5a9bf4c90b6715f0e3c80",
           "locator": "Corollary 16, normality and common stems in Lemma 12"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+        "premises": [
+          "ARITH-LONG-OCTIC-RIGIDITY",
+          "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES"
+        ],
+        "conclusion": "ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
+          "locator": "LT4, the eight and six branch involution tests"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-OCTIC-SIGN",
+        "premises": [
+          "EXT-ARITH-DOKCHITSER-LOCAL-SIGNS",
+          "EXT-ARITH-LONG-FIVE-TWISTS",
+          "EXT-FALTINGS-SATZ7",
+          "EXT-ARITH-MILNE-MORDELL-WEIL",
+          "ARITH-LONG-FOUR-CHARACTER-CEILING",
+          "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS"
+        ],
+        "conclusion": "ARITH-LONG-OCTIC-SIGN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
+          "locator": "LT5, local signs, rational returns, specialization and the positive example"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-FOUR-SEXTIC-MAPS",
+        "premises": [
+          "ARITH-LONG-FOUR-CHARACTER-CEILING",
+          "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-MORDELL-WEIL",
+          "ARITH-LONG-OCTIC-SIGN"
+        ],
+        "conclusion": "ARITH-LONG-FOUR-SEXTIC-MAPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
+          "locator": "LT6, completing five fixed branches and excluding the resulting parameter curves"
         }
       }
     ],
@@ -851289,6 +851459,14 @@
               "nodes": [
                 "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
                 "ARITH-ZHENG-PERIOD-SEPARATION"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "Satz 7, p. 365 for each fixed genus-two twist in LT5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-SATZ7"
               ]
             }
           ],
@@ -884424,6 +884602,15 @@
               "nodes": [
                 "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
                 "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "I.16.7 and III.11.1 for LT4–LT6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-MORDELL-WEIL",
+                "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES"
               ]
             }
           ],
@@ -959697,6 +959884,14 @@
               "nodes": [
                 "EXT-ARITH-LONG-FIVE-TWISTS"
               ]
+            },
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "§6 integral model and §7 Proposition 4, height argument adapted in LT5",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LONG-OCTIC-SIGN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960032,6 +960227,58 @@
             }
           ],
           "verification_basis": "Read the integer game, analytic boundedness of the strategy columns and the construction of the club from closure points. AD holds under the stated inputs in N. Inspected PDF SHA-256 fc8a08e699cdc35242c65304a880936fe09f9c07b3f085f88d003adc7c10353d.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-DOKCHITSER-PARITY-NOTES",
+          "title": "Notes on the parity conjecture",
+          "citation": "Tim Dokchitser, arXiv:1009.5389v2, 17 January 2012.",
+          "urls": [
+            "https://arxiv.org/pdf/1009.5389"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "§§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-DOKCHITSER-LOCAL-SIGNS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected §§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf",
+              "sha256": "5ec91c0f1af99cd091455c0ffd5044a8ff91a639ecbc8ab354fa085501adb48e",
+              "locator": "§§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SHASKA-GENUS-TWO",
+          "title": "Genus two curves covering elliptic curves: a computational approach",
+          "citation": "T. Shaska, arXiv:1209.3187v1, 14 September 2012.",
+          "urls": [
+            "https://arxiv.org/pdf/1209.3187#page=5"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "§3, Theorems 1 and 2, comparison with the odd fibre counts derived directly in LT6",
+              "role": "context",
+              "nodes": [
+                "ARITH-LONG-FOUR-SEXTIC-MAPS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected §3, Theorems 1 and 2, comparison with the odd fibre counts derived directly in LT6.",
           "local_sources": []
         }
       ],
@@ -1097703,7 +1097950,8 @@
           "role": "imported-source",
           "claims": [
             "EXT-ED0-MILNE-COMPLEX-HOM-AND-RIGIDITY",
-            "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY"
+            "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+            "EXT-ARITH-MILNE-MORDELL-WEIL"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1322279,12 +1322527,15 @@
         },
         {
           "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
-          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
           "role": "proof",
           "claims": [
             "ARITH-LONG-FOUR-CHARACTER-CEILING",
             "ARITH-LONG-OCTIC-RIGIDITY",
-            "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT"
+            "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+            "ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+            "ARITH-LONG-OCTIC-SIGN",
+            "ARITH-LONG-FOUR-SEXTIC-MAPS"
           ],
           "dependencies": [
             "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
@@ -1322292,7 +1322543,11 @@
             "EXT-ARITH-LONG-FIVE-TWISTS",
             "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
             "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
-            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS",
+            "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+            "EXT-ARITH-DOKCHITSER-LOCAL-SIGNS",
+            "EXT-ARITH-MILNE-MORDELL-WEIL",
+            "EXT-FALTINGS-SATZ7"
           ],
           "gaps": [
             "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
@@ -1322321,15 +1322576,45 @@
             {
               "locator": "Lemma LT3 (small elliptic quotient).** If \\(g=2,3\\) and a smooth",
               "kind": "lemma",
-              "line": 83,
+              "line": 92,
               "title": "Lemma LT3 (small elliptic quotient).** If \\(g=2,3\\) and a smooth",
               "nodes": [
                 "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LT4 (the two quotients).** Put",
+              "kind": "theorem",
+              "line": 472,
+              "title": "Theorem LT4 (the two quotients).** Put",
+              "nodes": [
+                "ARITH-LONG-DISJOINT-EVEN-QUARTICS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LT5 (local test and octic sign).** For \\(h\\in\\mathbb Q^\\times\\)",
+              "kind": "theorem",
+              "line": 595,
+              "title": "Theorem LT5 (local test and octic sign).** For \\(h\\in\\mathbb Q^\\times\\)",
+              "nodes": [
+                "ARITH-LONG-OCTIC-SIGN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LT6 (four sextics).** Assume all four characters in LT1",
+              "kind": "theorem",
+              "line": 703,
+              "title": "Theorem LT6 (four sextics).** Assume all four characters in LT1",
+              "nodes": [
+                "ARITH-LONG-FOUR-SEXTIC-MAPS"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Written quotient and rigidity arguments, finite reductions, parity scope and open specialization problem."
+          "explanation": "Small elliptic quotient, character and octic obstructions, disjoint involution enumeration, global sign, degree restrictions and the open rank-six question."
         },
         {
           "path": "arithmetic/verify_long_twist_obstructions.py",
@@ -1322784,6 +1323069,35 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/verify_long_even_and_sextics.py",
+          "sha256": "44d5fd905faee8c2d83d980c1786bef9c171d877573f4e412e9b8ab8344d1551",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+            "ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+            "ARITH-LONG-OCTIC-SIGN",
+            "ARITH-LONG-FOUR-SEXTIC-MAPS"
+          ],
+          "dependencies": [
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Involution and low-degree completion searches, exact trace tests and local parameter checks."
+        },
+        {
+          "path": "arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf",
+          "sha256": "5ec91c0f1af99cd091455c0ffd5044a8ff91a639ecbc8ab354fa085501adb48e",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-DOKCHITSER-LOCAL-SIGNS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Root number identities and semistable representations in LT5."
         }
       ]
     },
