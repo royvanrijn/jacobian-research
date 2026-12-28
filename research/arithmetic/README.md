@@ -3548,6 +3548,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cancellation and matched local data for the mixed pairing | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Scalar Selmer reduction at every positive even Tate twist | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
+| A shift by three in the short character sum tests exponent nine | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | An exponent-nine example and the failure of every compatible scalar test at 81 | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface | Internal result | proved | [Source](HECKE_KUMMER_TRACE.md) |
 

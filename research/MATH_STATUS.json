@@ -175758,7 +175758,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-              "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+              "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
               "locator": "Scalar characters and their Selmer groups, (2)–(3)"
             }
           ]
@@ -175782,7 +175782,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-              "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+              "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
               "locator": "Theorem (Exact exponent nine), comparisons (4)–(6), proof of (1) and the cyclic K₂₆ criterion"
             },
             {
@@ -175793,13 +175793,37 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-TATE-SHIFTED-SUM",
+          "title": "A shift by three in the short character sum tests exponent nine",
+          "state": "proved",
+          "scope": "Negative squarefree t=−n ≡ 5 mod 12, d=3n. Modulo 27, L(−13,χ_d) ≡ 4L(−1,χ_d) − 6h(t), where h(t) is the class number of Q(√t). For r(t)=1 the rank-zero C₉² outcome holds exactly when the sum of (n−3−6b)(b/n) for 1≤b<n/3 is ±9 modulo 27.",
+          "canonical_source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction by finite sums and Poisson summation. The three numerical controls are separate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
+              "locator": "A short sum for the exponent, Bernoulli expansion and ideal class normalization in (7)–(8)"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-TATE-BREAK-81",
           "title": "An exponent-nine example and the failure of every compatible scalar test at 81",
           "state": "proved",
           "scope": "Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. At −3559 the group is C₉² in rank zero. Both −31 and −1399 have rank two. At −1399 all positive even h ≡ 14 mod 18 give v₃(L(1−h,χ_d))=3 despite full lifting to 81. No fixed positive even h gives a uniform full-image test at 81 by valuation ≥4 when r(t)=1.",
           "canonical_source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/tate_fourteen_twists.gp",
-          "artifact_hash": "sha256:b79107848f1208e65ef93f48f7f03b938a6a730ee2cf67d7e024146e8ce391c9",
+          "artifact_hash": "sha256:36d3f695279f3851bfc1a10cb91c4e438593fd43feb038955a5b8eb0dc76ec3e",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/tate_fourteen_twists.gp"
           ],
@@ -175813,7 +175837,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-              "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+              "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
               "locator": "The break at 81 and Exact replay, including the example at −3559"
             }
           ]
@@ -536991,7 +537015,7 @@
       {
         "id": "CERT-ARITH-HECKE-TATE-TWISTS",
         "title": "Three class groups and special-value tables with two pairs of rational points",
-        "scope": "For −31, −1399 and −3559 certify the imaginary class group and the Bernoulli evaluations at the listed weights. Check the first two pairs of rational points and the reductions at 7 and 79.",
+        "scope": "For −31, −1399 and −3559 certify the imaginary class group and the Bernoulli evaluations at the listed weights. Check the first two pairs of rational points and the reductions at 7 and 79. Check (7) and the shifted sums −54, −10854, −44082.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "internal",
@@ -537001,7 +537025,7 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/tate_fourteen_twists.gp",
-            "sha256": "b79107848f1208e65ef93f48f7f03b938a6a730ee2cf67d7e024146e8ce391c9",
+            "sha256": "36d3f695279f3851bfc1a10cb91c4e438593fd43feb038955a5b8eb0dc76ec3e",
             "locator": "special, check_values, check_points and literal inputs in run"
           }
         ]
@@ -537018,8 +537042,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-            "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
-            "locator": "Equations (1)–(6), The break at 81 and Exact replay"
+            "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
+            "locator": "Equations (1)–(8), The break at 81 and Exact replay"
           }
         ],
         "gap_kind": "verification"
@@ -831888,7 +831912,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
           "locator": "Scalar characters and their Selmer groups, (2)–(3)"
         }
       },
@@ -831905,8 +831929,22 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
           "locator": "Theorem (Exact exponent nine), comparisons (4)–(6), proof of (1) and the cyclic K₂₆ criterion"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TATE-SHIFTED-SUM",
+        "premises": [
+          "ARITH-HECKE-TATE-EXPONENT-NINE"
+        ],
+        "conclusion": "ARITH-HECKE-TATE-SHIFTED-SUM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
+          "locator": "A short sum for the exponent, Bernoulli expansion and ideal class normalization in (7)–(8)"
         }
       },
       {
@@ -831916,14 +831954,15 @@
           "ARITH-HECKE-TATE-EXPONENT-NINE",
           "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
           "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
-          "CERT-ARITH-HECKE-TATE-TWISTS"
+          "CERT-ARITH-HECKE-TATE-TWISTS",
+          "ARITH-HECKE-TATE-SHIFTED-SUM"
         ],
         "conclusion": "ARITH-HECKE-TATE-BREAK-81",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
           "locator": "The break at 81 and Exact replay, including the example at −3559"
         }
       },
@@ -1337851,11 +1337890,12 @@
         },
         {
           "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
-          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-TATE-SCALAR-REDUCTION",
             "ARITH-HECKE-TATE-EXPONENT-NINE",
+            "ARITH-HECKE-TATE-SHIFTED-SUM",
             "ARITH-HECKE-TATE-BREAK-81"
           ],
           "dependencies": [
@@ -1337869,7 +1337909,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-TATE-TWISTS"
           ],
-          "explanation": "Scalar reduction, two Selmer images, exponent nine and failure at 81 with rational-point witnesses.",
+          "explanation": "Scalar reduction, two Selmer images, exponent nine, short signed sum and failure at 81 with rational-point witnesses.",
           "statements": [
             {
               "locator": "Theorem (Exact exponent nine).** If \\(r(t)=1\\), then",
@@ -1337884,7 +1337924,7 @@
             {
               "locator": "Lemma (Scalar reduction).** For every such \\(h,m\\) there are compatible identifications",
               "kind": "lemma",
-              "line": 80,
+              "line": 83,
               "title": "Lemma (Scalar reduction).** For every such \\(h,m\\) there are compatible identifications",
               "nodes": [
                 "ARITH-HECKE-TATE-SCALAR-REDUCTION"
@@ -1337892,9 +1337932,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Corollary (A shift by three).** On the whole progression",
+              "kind": "corollary",
+              "line": 264,
+              "title": "Corollary (A shift by three).** On the whole progression",
+              "nodes": [
+                "ARITH-HECKE-TATE-SHIFTED-SUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Failure of scalar continuation).** At \\(t=-1399\\)",
               "kind": "proposition",
-              "line": 256,
+              "line": 340,
               "title": "Proposition (Failure of scalar continuation).** At \\(t=-1399\\)",
               "nodes": [
                 "ARITH-HECKE-TATE-BREAK-81"

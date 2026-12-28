@@ -118904,6 +118904,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses naturality on the strict pullback and quotient. No rank converse, finiteness assumption or numerical Gu–Li input.
 
+### ARITH-HECKE-TATE-SHIFTED-SUM
+
+[A shift by three in the short character sum tests exponent nine](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
+
+**Exact scope:** Negative squarefree t=−n ≡ 5 mod 12, d=3n. Modulo 27, L(−13,χ_d) ≡ 4L(−1,χ_d) − 6h(t), where h(t) is the class number of Q(√t). For r(t)=1 the rank-zero C₉² outcome holds exactly when the sum of (n−3−6b)(b/n) for 1≤b<n/3 is ±9 modulo 27.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction by finite sums and Poisson summation. The three numerical controls are separate.
+
 ### ARITH-HECKE-TATE-BREAK-81
 
 [An exponent-nine example and the failure of every compatible scalar test at 81](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)

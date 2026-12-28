@@ -7,16 +7,20 @@ special(d,h) = {
   -sum(a=1,d,kronecker(d,a)*subst(f,x,a))/h
 };
 
-check_values(n,cyc,B,residue,pairs) = {
+check_values(n,cyc,B,shifted,residue,pairs) = {
   my(K=bnfinit(x^2+n,1),d=3*n);
   require(n%12==7 && issquarefree(n) && K.disc==-n && isfundamental(d),"discriminants");
   require(bnfcertify(K)==1 && K.cyc==[cyc] && cyc%3==0,"class group");
   require(special(d,2)==B && B==sum(j=1,n\3,(n-6*j)*kronecker(j,n)),"first value");
-  print("t=",-n," Cl=",K.cyc," L(-1)=",B);
+  require(sum(j=1,n\3,(n-3-6*j)*kronecker(j,n))==shifted && shifted==B-6*K.no,"shifted sum");
+  print("t=",-n," Cl=",K.cyc," L(-1)=",B," shifted=",shifted);
   for(i=1,#pairs,
     my([h,v]=pairs[i],z=special(d,h));
     require(valuation(z,3)==v,"valuation");
-    if(h==14,require(lift(Mod(z,81))==residue,"residue at weight 14"));
+    if(h==14,
+      require(lift(Mod(z,81))==residue,"residue at weight 14");
+      require(Mod(z-4*B+6*K.no,27)==0 && (v==2)==(valuation(shifted,3)==2),"congruences")
+    );
     print("  h=",h," v3=",v," L(1-h) mod 81=",lift(Mod(z,81)))
   )
 };
@@ -33,9 +37,9 @@ check_points(n,P,Q,p,m,U,V) = {
 };
 
 run() = {
-  check_values(31,3,-36,27,[[2,2],[4,1],[6,1],[8,2],[14,3],[32,6],[50,3]]);
-  check_values(1399,27,-10692,54,[[2,5],[14,3],[32,3],[50,3]]);
-  check_values(3559,45,-43812,9,[[2,2],[14,2],[32,2],[50,2]]);
+  check_values(31,3,-36,-54,27,[[2,2],[4,1],[6,1],[8,2],[14,3],[32,6],[50,3]]);
+  check_values(1399,27,-10692,-10854,54,[[2,5],[14,3],[32,3],[50,3]]);
+  check_values(3559,45,-43812,-44082,9,[[2,2],[14,2],[32,2],[50,2]]);
   check_points(31,[248,3844],[3472/9,203732/27],7,1,[3,1],[0,3]);
   check_points(1399,[2070520/441,2262524356/9261],[150687689/2500,1849580388613/125000],79,7,[0,4],[75,30]);
   print("passed: three class groups, special values and two bases modulo three")

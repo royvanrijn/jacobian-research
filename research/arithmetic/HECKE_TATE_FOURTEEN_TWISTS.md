@@ -40,6 +40,9 @@ the other axis. The crucial point is that the **right kernel** of this
 test uses reduction from 27 directly to three. Its size follows from
 \(K_{26}\). At 81 the scalar test fails for every compatible Tate twist.
 
+For a finite test, [equation (8)](#a-short-sum-for-the-exponent)
+uses a single sum of Jacobi symbols with a linear weight.
+
 ## Scalar characters and their Selmer groups
 
 Let \(\chi=\chi_t,\ \omega=\chi_{-3}\) and write \(\nu\) for the
@@ -252,6 +255,87 @@ Equivalently, on the whole progression the left side of (1) holds
 exactly when \(K_{26}(\mathcal O_L)[3^\infty]\simeq C_9\). Either
 side forces \(r(t)=1\), by Kummer or (3), respectively.
 
+## A short sum for the exponent
+
+The weight fourteen calculation needs only one change to the
+[weight two sum](HECKE_THREE_PRIMARY_TWISTS.md).
+Put \(n=-t\), \(\psi(b)=(b/n)\) (Jacobi symbol),
+\(H=|\mathrm{Cl}(K)|\) and \(B=L(-1,\chi_d)\).
+
+**Corollary (A shift by three).** On the whole progression
+\[
+ L(-13,\chi_d)\equiv4B-6H\pmod{27}.                              \tag{7}
+\]
+When \(r(t)=1\), the rank and group in (1) are therefore equivalent to
+\[
+ \boxed{\quad\sum_{1\le b<n/3}(n-3-6b)\psi(b)
+              \equiv 9\ \text{or}\ -9\pmod{27}.\quad}            \tag{8}
+\]
+
+*Proof.* Write \(a=1+3k,\ 0\le k<n\). The two terms indexed by
+\(a,d-a\) in the Bernoulli formula below are equal, and
+\(\chi_d(a)=\psi(a)\) by reciprocity. Also \(\sum_k\psi(a)=0\).
+Thus the coefficient of \(\psi(a)\) in \(nL(-13,\chi_d)\), after
+subtracting a constant, is
+\[
+ -\frac{d^{14}}{21}\bigl(B_{14}(a/d)-B_{14}(1/d)\bigr)
+ \equiv-\frac{(a^{14}-1)-7d(a^{13}-1)+
+                  (91/6)d^2(a^{12}-1)}{21}\pmod{27}.
+\]
+Indeed the \(d^4\) term before division is
+\(-1001d^4(a^{10}-1)/30\), divisible by 81. In degrees
+\(6,8,10,12,14\) the Bernoulli numbers have denominators
+\(42,30,66,2730,6\), so those terms also vanish. The remaining
+odd Bernoulli numbers beyond the first are zero. Expanding the
+right side at \(a=1+3k\) gives
+\[
+ (-2+39n-234n^2)k-39k^2-468k^3
+ \equiv (3n+7)k-12k^2\pmod{27}
+\]
+using \(k^3\equiv k\bmod3\) and \(n\equiv1\bmod3\).
+For \(nB\) the corresponding coefficient is exactly
+\((3n-2)k-3k^2\). Subtracting four times this leaves \(6k\bmod27\).
+
+Set \(T=\sum_{i=1}^{n}i\psi(i)\), \(S=\sum_{1\le i<n/3}\psi(i)\).
+Here \(\psi(3)=-1\), \(\psi(-1)=-1\). Permuting the residues in
+\(T\) by tripling gives \(T=-3T-2nS\), since the middle third
+sums to zero and the last third to \(-S\). With \(m=(n-1)/3\),
+\(\psi(1+3k)=-\psi(k-m)\), so replacing \(k\) by \(i+m\bmod n\)
+gives
+\[
+ \sum_k k\psi(1+3k)=-T+n\sum_{i=n-m}^{n-1}\psi(i)=-T-nS=T .
+\]
+Finally \(-T/n=L(0,\chi_t)=H\). To check the normalization,
+\(\chi_t=\psi\) and the first equality follows from \(B_1(x)=x-1/2\).
+Each ideal class contributes \(-1/2\) to \(\zeta_K(0)\). Indeed for
+an integral ideal \(\mathfrak a\) in the inverse class its partial zeta
+is \(N(\mathfrak a)^s\sum_{0\ne z\in\mathfrak a}|z|^{-2s}/2\) since
+there are just two units. The lattice sum has value \(-1\) at zero.
+After multiplication by \(\pi^{-s}\Gamma(s)\) its Mellin integrand
+with measure \(u^{s-1}du\) is
+\(\sum_{z\in\mathfrak a}e^{-\pi u|z|^2}-1\), exponentially small at
+infinity and \(c/u-1+O(e^{-\eta/u})\) at zero by Poisson summation
+for some \(c,\eta>0\). The residue at zero is \(-1\). Dividing
+\(\zeta_K(0)\) by \(\zeta(0)=-1/2\) gives the assertion.
+
+This proves (7) and \(S=2H\). To recover the short formula for
+\(B\), put \(U=\sum_{1\le i<n/3}i\psi(i)\). In the same replacement
+of \(k\) by \(i+m\bmod n\), the quadratic moment becomes
+\[
+ \sum_k k^2\psi(1+3k)
+ =-(n+2m)T+2nU-n(n+2m)S=(n+2m)T+2nU .
+\]
+Indeed \(\sum_i i^2\psi(i)=nT\) by reflection, and the wrap at
+\(i=n-m\) contributes the terms in \(U,S\) by writing \(i=n-b\).
+Substitution in the coefficient formula for \(nB\) gives
+\(B=-2T-6U=nS-6U\). Thus the sum in (8) equals \(B-6H\).
+When \(r(t)=1\), \(3\mid H\), so divisibility by nine
+of either \(B-6H\) or \(4B-6H\) forces \(9\mid B\). Then the
+two agree modulo 27, proving (8). \(\square\)
+
+For \(n=31,1399,3559\) the shifted sums are respectively
+\(-54,-10854,-44082\). Only the last has valuation two.
+
 ## The break at 81
 
 **Proposition (Failure of scalar continuation).** At \(t=-1399\)
@@ -345,7 +429,8 @@ and finite group calculations, and evaluates in rational arithmetic
 Here \(B_h(x)\) is the Bernoulli polynomial. Grouping by residue
 classes gives the Hurwitz zeta formula, equivalently obtained by
 expanding \(e^{-az}/(1-e^{-dz})\) at zero in the Mellin integral.
-For \(h=2\) it also uses the
+It checks (7) and both finite sums for the three displayed inputs.
+For \(h=2\) it uses the
 [short sum](HECKE_THREE_PRIMARY_TWISTS.md). It requires no analytic
 rank or conjectural order of \(\Sha\). This is an internal check of
 the examples. The uniform conclusions use the written proof above.
