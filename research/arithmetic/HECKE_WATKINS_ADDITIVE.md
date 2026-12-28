@@ -31,7 +31,10 @@ At dyadic defect 24 with split two-division the
 gives at least this bound for \(S_3\) and
 [the invariant functional](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image)
 gives \(s(E)+u-1\) for cyclic cubic image, with \(u\) all odd
-additive primes.
+additive primes. The [quaternionic comparison](HECKE_WATKINS_QUATERNIONIC.md)
+gives this last bound also at split defect eight. Together these
+results give \(s(E)+\ell-1\) for every cyclic cubic image with
+the stated inputs, including geometric Breuil–Mézard.
 
 This is an internal argument. It uses the preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
@@ -871,10 +874,9 @@ are obtained.
   nontrivial quadratic local image, including exponent seven.
   The two-sign comparison covers the one-power losses at conductor
   88 and at split \(t=2,\ n=6\).
-* For cyclic image the [invariant argument](HECKE_WATKINS_CYCLIC.md),
-  its [inert extension](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
-  and the [split exceptional argument](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image)
-  leave only split 2 at \((8,5),(8,6)\) beyond (7a).
+* For cyclic image audit the [quaternionic proof](HECKE_WATKINS_QUATERNIONIC.md),
+  particularly the cycle multiplicities, the self-twist quotient,
+  the scalar trace congruence and the degree-five cocycle.
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
   argument and the cusp calculation. For the extensions also

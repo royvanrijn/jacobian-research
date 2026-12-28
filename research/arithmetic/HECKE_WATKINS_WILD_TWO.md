@@ -2152,10 +2152,12 @@ points have infinite order since rational torsion has odd order.
 
 ## What is still missing
 
-For cyclic cubic image only split 2 with \(e=8,\ n=5,6\) remains
-beyond [(7a)](HECKE_WATKINS_ADDITIVE.md#cyclic-image-with-additive-two-of-any-type).
-The fourth direction, full cost and integral family at \(e=8\)
-are still missing.
+The [quaternionic comparison](HECKE_WATKINS_QUATERNIONIC.md)
+gives the cyclic bound at split 2 with \(e=8,\ n=5,6\) using
+geometric Breuil–Mézard and the stated comparison inputs.
+It uses both possible plane ranks of the fourth direction.
+The exact unmarked family order and projected Kummer cost at
+defect eight are separate local questions.
 
 For global \(S_3\) the remaining wild cases are quadratic local
 image at \(e=24,\ n=3,4,6\), the order-eight types at five and
