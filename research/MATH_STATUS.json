@@ -165169,6 +165169,102 @@
           "bounds": []
         },
         {
+          "id": "ARITH-HECKE-TILTED-PRIMES",
+          "title": "Local Tamagawa law under exponential tilts on exact cyclotomic degrees",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). Uniformly on compact θ-intervals in (−∞,θ_c], the normalizing mass has the relative Poisson degree factor in (5), and the tilted T has the step-one local normal law of mean LΛ′(θ) and variance LΛ″(θ) on that scale. Here θ_c=(log 2)/2.",
+          "canonical_source": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The two marks at each jump give lattice smoothing after imposing the exact dyadic sum. The prime count retains the Euler and size corrections. No relative tail estimate follows from a central Gaussian alone.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+              "locator": "Proposition (Tilted prime law on exact degrees)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Variance per L of the Gaussian in the tilted Tamagawa local law",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). At θ=(log 2)/2 in (5).",
+              "sense": "exact",
+              "expression": "√2/2+4/3"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TILTED-PATHS",
+          "title": "Relative Selmer path laws at 431 through the critical Tamagawa tilt",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). Uniformly for −1/2≤θ≤(log 2)/2, the joint law of T and the whole Selmer dimension path under exp(θT) weighting differs in summed masses by O(exp(−0.128L)) from drawing T and applying its parity chain. A positive exponent holds on every compact interval below this upper endpoint. Thus in a bounded tilted Gaussian window for T the relative even order law holds through j≤0.18L in the explicit range.",
+          "canonical_source": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_valuation_transition.py",
+          "artifact_hash": "sha256:bc800227ba5f1adaf8bb28f1137af472b753b0cba571aa924284ff70f9b7cacf",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by the base-zero alternating matrix, the double-coset pairing calculation and adaptive depth (17)–(19). Finite controls cover residual maps, shallow norms, schedules and saving margins. They do not check the global cohomology argument or the asymptotics.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+              "locator": "Theorem (Tilted Selmer comparison with an explicit saving)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Summed discrepancy of the tilted joint Tamagawa and Selmer path law",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). For −1/2≤θ≤(log 2)/2.",
+              "sense": "upper",
+              "expression": "O(exp(−0.128L))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-VALUATION-TRANSITION",
+          "title": "A phase transition and a half-normal law for central valuations at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). At even v with v/L→x>0, the nonvanishing point rate (1)–(2) holds for 0<x≤x_c=√2/2+2/3 and above x_c while θ_c x−Λ(θ_c)<0.128, θ_c=(log 2)/2. The group is exponentially reweighted below x_c. Given V=v, for (v−x_c L)/σ_c→z finite, 2H/σ_c tends to z−Z given Z≤z for standard normal Z, σ_c²=(√2/2+4/3)L. Above x_c the Tamagawa sum is asymptotically Gaussian around x_c L. Equations (8)–(9) give the sharp masses. For x>x_c with θ_c(x−x_c)<0.128 the lower bound from T≥x_c L−Mσ_c holds even beyond the proved equivalent.",
+          "canonical_source": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Above the central mean the arithmetic error is charged before tilting to control the entire order tail. The full far upper branch remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+              "locator": "Theorem (Transition at a finite central valuation)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Negative logarithmic point rate for a finite central valuation",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). Condition on nonvanishing and take even v/L→x>0 in the stated range of (2).",
+              "sense": "exact",
+              "expression": "lim −log P(V=v | N,F)/L = sup_{θ≤(log 2)/2}(θx−Λ(θ))"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-CUP-RESIDUES",
           "title": "Exceptional residues of the twisted Kummer cup product",
           "state": "proved",
@@ -168959,6 +169055,12 @@
           "source": "arithmetic/HECKE_PRIME_DEPTH.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH",
+          "kind": "mathematical",
+          "question": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). For fixed x with θ_c x−Λ(θ_c)≥0.128, decide the local rate (2) and the supercritical normal law of the Tamagawa sum given V=v, v even and v/L→x. Here θ_c=(log 2)/2.",
+          "source": "arithmetic/HECKE_VALUATION_TRANSITION.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
           "kind": "mathematical",
           "question": "Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?",
@@ -169494,6 +169596,7 @@
         "At 431 and the other five quartic-layer models the normal order is (2/3)L log₂ L for L=log log X. The St Petersburg densities govern each central λ value and reappear after translation by one large prime contribution 2^h in the range (12). Each such fibre has the usual limiting rank and two-primary group law. Corank one uses the low-corank converse.",
         "At 431, for λ=2+2k and log(2+k)=o(√L), the rank and two-primary group law is universal exactly when k→∞. The prime counts change separately. At k/√t→c with t=2L/3, the count of contributions of four tends to Poisson(c²).",
         "At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even. The pointwise Gaussian law with centre 5L/6 and scale √(7L/6) holds after summing over all groups, also on each central λ fibre and the stated translates. At each central V the conditional two-primary group law tends to the even chain law. The proof controls O(log L) lifting layers. Rational rank zero uses the low-corank converse.",
+        "At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.",
         "For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
@@ -169843,6 +169946,7 @@
         "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
         "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL",
         "GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH",
+        "GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH",
         "GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED",
         "GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION",
         "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
@@ -491877,6 +491981,26 @@
         "next_action": "Prove infinitude for j at least eight. At q=30253 the exact depth is ten. The fixed cubic relation computes the next bit in a varying finite group. Simultaneous raw slope additivity needs relative degrees at least two through seven and four through eight. Control the evaluated word as q varies, or force the degree-24 tests in pattern 117."
       },
       {
+        "id": "GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH",
+        "title": "Far upper branch of central valuations at 431",
+        "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). For fixed x with θ_c x−Λ(θ_c)≥0.128, decide the local rate (2) and the supercritical normal law of the Tamagawa sum given V=v, v even and v/L→x. Here θ_c=(log 2)/2.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+            "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+            "locator": "Open question (Far upper branch)."
+          }
+        ],
+        "next_action": "For θ_c(x−x_c)<0.128, bound the part of V=v with T below x_c L−Mσ_c by o(Z_F(θ_c)exp(−θ_c v)) as M grows after L. Farther out also extend the relative comparison at the critical tilt."
+      },
+      {
         "id": "ARITH-HECKE-MS-DETERMINANT-BAR",
         "title": "The determinant and the central involution",
         "scope": "For the odd-class-number split-at-two cubic prime family over W(F4), use the specified transverse framed slice, discrete finite local conditions and real determinant homotopy. The derived ring with local determinant conditions splits over the even everywhere unramified character ring as the compatible globally trivialised problem times the bar of C2. Both classical rings are the Hecke order after base change. On localised group homology the divided powers pair with the transpose of the central shift, and the derived dual recovers the integral Bockstein. It does not descend to the globally trivialised ring, which still has at least three independent residue-field functionals on first homotopy. The stricter determinant fibre before gluing also has nonzero first homotopy. Graded freeness on bottom generators fails.",
@@ -807908,6 +808032,62 @@
         }
       },
       {
+        "id": "RULE-HECKE-TILTED-PRIMES",
+        "premises": [
+          "ARITH-HECKE-LAMBDA-TRANSITION",
+          "ARITH-HECKE-ST-PETERSBURG",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-TILTED-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+          "locator": "Proposition (Tilted prime law on exact degrees)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TILTED-PATHS",
+        "premises": [
+          "ARITH-HECKE-TILTED-PRIMES",
+          "ARITH-HECKE-FIXED-LAMBDA-SHA",
+          "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+          "ARITH-HECKE-SELMER-GROWING-DEPTH",
+          "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+          "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-RADO-RELAXED-LIFT"
+        ],
+        "conclusion": "ARITH-HECKE-TILTED-PATHS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+          "locator": "Theorem (Tilted Selmer comparison with an explicit saving)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-VALUATION-TRANSITION",
+        "premises": [
+          "ARITH-HECKE-TILTED-PRIMES",
+          "ARITH-HECKE-TILTED-PATHS",
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+          "ARITH-HECKE-GROWING-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-VALUATION-TRANSITION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+          "locator": "Theorem (Transition at a finite central valuation)."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-CUP-RESIDUES",
         "premises": [
           "EXT-HECKE-KUMMER-SZ-RESIDUES"
@@ -929045,6 +929225,14 @@
                 "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
                 "ARITH-HECKE-SELMER-LOG-SAVING"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "locator": "v2, Notation 3.8, Proposition 3.12 and proof, Propositions 3.16–17, 3.22 and Theorem 5.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TILTED-PATHS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -929771,6 +929959,14 @@
               "nodes": [
                 "EXT-HECKE-RADO-RELAXED-LIFT",
                 "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "locator": "v3, Definition 3.2 and proof of Proposition 3.5 including (3.6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TILTED-PATHS"
               ]
             }
           ],
@@ -931731,6 +931927,14 @@
                 "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
                 "ARITH-HECKE-SELMER-LOG-SAVING"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "locator": "v2, Assumption 7.6, Proposition 7.7, Theorem 8.6 and Proposition 8.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TILTED-PATHS"
+              ]
             }
           ]
         },
@@ -933228,6 +933432,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "locator": "§8.2, (8.2)–(8.4) and the equality after (8.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TILTED-PATHS"
               ]
             }
           ]
@@ -954889,6 +955101,53 @@
               "path": "arithmetic/HECKE_GROWING_SHA.md",
               "sha256": "20d623c405d5781a031c9cf14c598aaa318b53c1158ce3c88076581361463cee",
               "locator": "Corollary (Including the rank-one term)."
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-VALUATION-TRANSITION",
+          "title": "Bilinear symbol and field-change inputs to the tilted path estimate",
+          "nodes": [
+            "ARITH-HECKE-TILTED-PATHS",
+            "ARITH-HECKE-VALUATION-TRANSITION"
+          ],
+          "relation": "classical_method",
+          "application": "Use the bilinear theorem with a growing multiquadratic field. The residual decomposition groups can have order two, so test the map from invariants to coinvariants. Account for the cost of each diagonal when that variable is duplicated.",
+          "inspection_scope": "Checked the unpacking construction, double-coset formula and reciprocity, degree and height dependence of the symbol estimate, prime theorem and exceptional field conditions, induced binary sequence and local discrepancy calculation.",
+          "novelty_limit": "The imported estimates do not by themselves establish the tilted law or a transition for central valuations. No priority claim.",
+          "remaining_obligation": "Review the binary comparison at transpositions and the two partition counts independently. The far upper branch has a separate mathematical gap.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Notation 3.8, Proposition 3.12 and proof, Propositions 3.16–17, 3.22 and Theorem 5.2",
+              "statement": "One binary entry per double coset acts by the corresponding group map in coinvariants. The bilinear power and prefactor apply on separate subsets in fixed classes. Unpacking uses generators modulo two."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Assumption 7.6, Proposition 7.7, Theorem 8.6 and Proposition 8.7",
+              "statement": "The effective prime theorem has degree and discriminant restrictions with one possible exceptional quadratic field. The first-moment frequency conditions are avoided by the base-zero matrix."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHAPIRO-FIELD",
+              "locator": "§8.2, (8.2)–(8.4) and the equality after (8.4)",
+              "statement": "The sum of first pairings uses the induced binary sequence on the common local conditions."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-MS",
+              "locator": "v3, Definition 3.2 and proof of Proposition 3.5 including (3.6)",
+              "statement": "The kernel of localization in degree two is dual to the locally trivial dual classes. Global cocycle lifts give a sum of local discrepancies."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+              "locator": "Theorem (Tilted Selmer comparison with an explicit saving)."
+            },
+            {
+              "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+              "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+              "locator": "Theorem (Transition at a finite central valuation)."
             }
           ]
         },
@@ -982191,6 +982450,78 @@
           ]
         },
         {
+          "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
+          "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-VALUATION-TRANSITION",
+            "ARITH-HECKE-TILTED-PRIMES",
+            "ARITH-HECKE-TILTED-PATHS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CENTRAL-VALUATIONS",
+            "ARITH-HECKE-CENTRAL-VALUATIONS-EXCESS",
+            "ARITH-HECKE-GROWING-SHA",
+            "ARITH-HECKE-LAMBDA-TRANSITION",
+            "ARITH-HECKE-ST-PETERSBURG",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "ARITH-HECKE-FIXED-LAMBDA-SHA",
+            "ARITH-HECKE-LAMBDA-TRANSITION-SELMER",
+            "ARITH-HECKE-SELMER-GROWING-DEPTH",
+            "EXT-HECKE-SMITH-EFFECTIVE-CHEBOTAREV",
+            "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-RADO-RELAXED-LIFT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH"
+          ],
+          "explanation": "Tilted local prime law, explicit path comparison, two branches of the central valuation rate near the transition, conditional group laws and the remaining far-tail question.",
+          "statements": [
+            {
+              "locator": "Theorem (Transition at a finite central valuation).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem (Transition at a finite central valuation).",
+              "nodes": [
+                "ARITH-HECKE-VALUATION-TRANSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Tilted prime law on exact degrees).",
+              "kind": "proposition",
+              "line": 102,
+              "title": "Proposition (Tilted prime law on exact degrees).",
+              "nodes": [
+                "ARITH-HECKE-TILTED-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Tilted Selmer comparison with an explicit saving).",
+              "kind": "theorem",
+              "line": 120,
+              "title": "Theorem (Tilted Selmer comparison with an explicit saving).",
+              "nodes": [
+                "ARITH-HECKE-TILTED-PATHS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Far upper branch).",
+              "kind": "open question",
+              "line": 973,
+              "title": "Open question (Far upper branch).",
+              "nodes": [
+                "GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "arithmetic/hecke-slice-profiles/replay/check_10487_field.py",
           "sha256": "5d749ba02d239f50d11a1dfad2a9262c4408a272fde0837d11e0ea04cec1da65",
           "role": "evidence",
@@ -982239,6 +982570,18 @@
           ],
           "gaps": [],
           "explanation": "Sage upper bound from relative Manin symbols modulo conjugation for P5.5 at level 918461.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_valuation_transition.py",
+          "sha256": "bc800227ba5f1adaf8bb28f1137af472b753b0cba571aa924284ff70f9b7cacf",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-TILTED-PATHS"
+          ],
+          "gaps": [],
+          "explanation": "Exact small checks of double cosets, norm actions, early position shortages and the bounds in (19).",
           "statements": []
         },
         {
