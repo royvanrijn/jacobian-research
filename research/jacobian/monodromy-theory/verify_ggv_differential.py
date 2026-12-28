@@ -9,7 +9,7 @@ from math import isqrt
 from pathlib import Path
 import sys
 
-from sympy import Poly, Rational, diff, expand, isprime, symbols
+from sympy import Poly, Rational, diff, expand, isprime, resultant, symbols
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from singular_runner import run_singular  # noqa: E402
@@ -57,6 +57,28 @@ def controls():
     require(residual(-a**2+n*x+r*x**2, a).coeff(x, 4) == r**2, "failed jet")
 
 
+def ruled_control():
+    """Relax the two boundary equalities at j=2, keeping the full segment."""
+    y, Y, s = symbols("y Y s")
+    P = (x*y**3 + (4*x**3+14)*y**2 + (16*x**5/3+32*x**2)*y
+         + 64*x**7/21 + 16*x**4 - 192*x)
+    Q = x*y**2 + (2*x**3+6)*y + 8*x**5/5
+    J = expand(diff(P, x)*diff(Q, y)-diff(P, y)*diff(Q, x))
+    require(J == -x*y**4-22*y**3-1152, "relaxed determinant")
+    require((P.coeff(y, 2).subs(x, 0), Q.coeff(y).subs(x, 0)) == (14, 6),
+            "boundary coefficients")
+    faces = []
+    for F, degree, height in ((P, 7, 3), (Q, 5, 2)):
+        poly = Poly(F.subs(y, Y*x**2), x)
+        require(poly.degree() == degree and Poly(F, y).degree() == height
+                and F.coeff(y, height) == x, "ruled support")
+        faces.append(poly.LC())
+    require(resultant(*faces, Y) == Rational(1024, 18375), "coprime faces")
+    local = expand(s**9 * J.subs({x: 1/s, y: Y/s**2}))
+    require(local == -Y**4-22*s**3*Y**3-1152*s**9, "Newton segment")
+    require(expand(J+1152+y**3*(x*y+22)) == 0, "triple component")
+
+
 def test(j, prime, alpha, length):
     """For an irreducible leading equation one prime of its quadratic field suffices."""
     d = j + 1
@@ -99,6 +121,7 @@ def test(j, prime, alpha, length):
 
 if __name__ == "__main__":
     controls()
+    ruled_control()
     for case in [(1, 31991, 14430, 2), (2, 0, -1, 1), (2, 0, Rational(1, 3), 0), (3, 32003, 9769, 66),
                  (4, 31991, 11150, 338), (5, 31991, 11872, 1709), (6, 32003, 14569, 8621),
                  (7, 31991, 20396, 43133)]:

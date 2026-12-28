@@ -42,6 +42,36 @@ Normalize \(n=r=1\). Put
    maximizing indices requires their difference to be divisible
    by four. For \(a=0\) this covers every \(\rho\ge1\).
 
+4. On the whole outer interval (12), **every dominant index on
+   an open subinterval** belongs to the same pair of residues
+   \(\{0,1\}\) or \(\{2,3\}\) modulo four as \(d\). At each tie this
+   holds for both extreme indices. A jump between parities is at
+   least three from odd to even and at least five from even to odd.
+   Equations (21)–(22) below classify the initial forms in (18)
+   on this interval. At its inner endpoint, if the inequality on
+   \(a\) remains strict, the reduction is supported on just one
+   **even** residue class modulo four.
+5. For a nonzero root of odd multiplicity \(m\) under (12), at
+   least one of the following holds, with \(\epsilon=1/2\):
+   \[
+   |a|\ge\epsilon^m U_\rho,\quad
+   \rho\ge\epsilon^{2m}U_\rho^2,\quad
+   |a|\rho^2\ge\epsilon^{3m}U_\rho^3,\quad
+   \rho^3\ge\epsilon^{4m}U_\rho^4 .
+   \]
+   In particular the inequalities with \(m=d\) all failing rule
+   out any further change of parity, since the four ratios on
+   the left to the respective powers of \(U_\rho\) decrease.
+6. If \(a=0\), every such odd cluster must contain a closed disc
+   on which the reduction of \(A\) has degree **exactly two**.
+   In the original coordinates the possible (radius, Gauss norm
+   of \(A\)) pairs are
+   \[
+     (\epsilon\rho,\max(\rho,\sqrt\epsilon\,\rho^{3/2}))
+     \quad\text{or}\quad (1,2)\quad(1<\rho<2).
+   \]
+   The parenthetical restriction applies only to the second pair.
+
 Thus for \(j\equiv1\bmod4\) at least one intermediate term of
 \(u\) must strictly dominate its leading monomial at (11). The theorem
 does not exclude candidates with such coefficients. In particular it leaves the
@@ -316,30 +346,287 @@ reduces to the left side of (19). Thus (20) is equivalent to (19).
 In particular \(L\) is a rational function in \(x^4\), by the
 even-odd decomposition in \(t\).
 
-Let \(\beta\ne0\) be a root of \(V\) of multiplicity \(m\).
-If \(m\) is odd, \(J=DV\) and \(I=V+J\) both have order \(m-1\).
-The divisibility \(V^2\mid I J^3\) in (18) gives
-\(2m\le4(m-1)\), excluding \(m=1\).
-If \(m=2s\) is even then \(I,J\) have orders at least \(2s\).
-Write
+### All transitions on the outer interval
+
+The key point is that \(L\) is **constant**. Write
+\(V^{[2]}=[z^2]V(x+z)\) and put \(C=x^2 V^{[2]}/V\).
+The numerator is \(I_2+J_3\) by the binomial theorem in
+characteristic two. Taking the even part of \(C\) by multiplying
+numerator and denominator by \(V\) gives
 \[
- I=(t-\beta^2)^s i(t),\qquad J=x(t-\beta^2)^s j(t).
+ L=1+C+x C'.
 \]
-Here \(i(\beta^2)+\beta j(\beta^2)\ne0\). If \(s\) is odd then
-\(I_0=I+\delta I,\ J_1=x(j_0+\delta j_0)\), with \(j_0=J/x\).
-Consequently the coefficient of \((t-\beta^2)^{2s-1}\) in
-\(I_0 I+J_1 J\) is
-\(\beta^2(i(\beta^2)+\beta j(\beta^2))^2\ne0\), with no lower terms.
-This would give \(L\) a simple pole in \(t\), impossible by (20).
-Thus \(4\mid m\). In a binomial the multiplicity at each nonzero
-root is the largest power of two dividing the exponent difference,
-giving the claimed restriction.
+At a nonzero root of \(V\), \(C\) has at most a double pole.
+Differentiation kills its double-pole term, so \(L\) still has
+pole order at most two. Both functions are regular at zero and
+bounded at infinity. Now (20) forces all pole orders of \(L\) to
+be multiples of four, proving constancy.
+
+More precisely, factor \(V=x^s c_*\prod_\beta(x-\beta)^{m_\beta}\)
+over the residue field, with \(c_*\ne0\) and \(\beta\ne0\). Put
+\(F_\beta=V/(x-\beta)^{m_\beta}\). The double-pole coefficient
+of \(L\) at \(\beta\) is
+\[
+ \beta^2\left(\binom{m_\beta}{2}
+        +m_\beta\,\beta\,\frac{F_\beta'(\beta)}{F_\beta(\beta)}\right).
+\]
+Indeed the two terms come from the double and simple poles of \(C\)
+by the product rule for the coefficient of \(z^2\). There is no
+simple pole of \(L\), which is a rational function of \(x^2\).
+Consequently (18) for \(f=b=g=0\) is solvable in even \(H\), odd
+\(W\) if and only if at each such root
+\[
+ \begin{cases}
+ 4\mid m_\beta & (m_\beta\text{ even}),\\
+ m_\beta\ge3,\quad
+ \displaystyle\binom{m_\beta}{2}+s+
+   \sum_{\gamma\ne\beta,\ m_\gamma\ {\rm odd}}
+       \frac{\beta}{\beta-\gamma}=0 \text{ in }k
+     &(m_\beta\text{ odd}).
+ \end{cases}                                                       \tag{21}
+\]
+In fact the pole test is equivalent to constancy. The other test
+is \(V^2\mid I J^3\). For odd multiplicity \(m\), both \(J=xV'\)
+and \(I=V+J\) have order \(m-1\), requiring \(4(m-1)\ge2m\).
+For even multiplicity both orders are at least \(m\), and at
+zero they are at least \(s\). Conversely, with these conditions,
+the two equations are satisfied by
+\[
+ W=I J^3/V^2,\qquad H=J^2+(1+L)V^2 .                               \tag{22}
+\]
+Here \(L(0)=1+\binom{s}{2}\) and \(L(\infty)=1+\binom{e}{2}\),
+where \(e=\deg V\), so the constant belongs to \(\{0,1\}\).
+The second formula follows on squaring, using
+\(II_2+JJ_3=(1+L)V^2\). For \(s\ge2\) the orders of both
+polynomials are at least \(2s\). This is sufficiency for (18)
+only.
+
+Under (12), \(s\ge2\) since the constant and linear terms are
+absent from \(V\). The inequalities persist outwards, since
+\(U_\rho\) grows at least quadratically there. At a transition the
+incoming and outgoing degrees are \(s,e\). Equality of the two
+values of \(L\) gives \(\lfloor s/2\rfloor\equiv\lfloor e/2\rfloor
+\bmod 2\). Propagate through the finitely many transitions to the
+last degree \(d\). A parity change needs an odd root, so
+\(e-s\ge3\), and an even-to-odd change also requires
+\(e-s\equiv1\bmod4\). For a binomial each nonzero root has
+multiplicity the largest power of two dividing \(e-s\), hence
+\(4\mid e-s\).
+
+The terminal value agrees with (6). In characteristic zero
+\(3(\alpha-1)^2=4d\alpha^2\), so \(|\alpha|=1\) and
+\(|\alpha-1|=\epsilon |d|^{1/2}\). At a monomial of degree \(d\)
+the top coefficient of \(T\) is
+\((\alpha-(-1)^d)u_d^2/2\). For even \(d\) it survives division by
+\(\pi\) and reduction exactly when \(d\equiv2\bmod4\).
+For odd \(d\), writing \(z=(\alpha+1)/2\) in (6) gives
+\((4d-3)z^2+(6-4d)z+d-3=0\) after division by four
+and collecting terms. Thus the same survival occurs exactly when
+\(d\equiv1\bmod4\). In both cases the nonzero normalized ratio
+reduces to one, as in (22).
 
 The mixed case genuinely allows more initial forms. For example
 \(V=x^4(1+x^3)^3\) has terms in all four classes. With
 \(H=x^8(x^6+x^{18})\) and \(W=x^{17}(1+x^3)^2\) it satisfies
 both equations (18) for \(f=b=g=0\).
 This example is only a solution of the reduced equations.
+
+### The inner endpoint of (12)
+
+Take the limit from larger radii. All three inequalities are weak,
+with equality in at least one, and \(s\ge2\). Equation (18) applies.
+The coefficient of \(x^4\) in its even equation forces \(b=0\),
+since \(H\) is even of order at least four, and \(J\) has order
+at least three. In particular the endpoint cannot come from the
+third inequality. Suppose \(f=0\), so \(g\ne0\).
+
+There is no nonzero root of \(V\) of odd multiplicity \(m>1\).
+Otherwise \(IJ+gx\) is a unit there and \(J^2(IJ+gx)\) has
+order \(2m-2\), contradicting the odd equation. To deal with a
+simple root, the projection used in (19) now reads
+\[
+ V^4\delta L=g\delta(xIJ).                                        \tag{23}
+\]
+Indeed \(V^4(1+L)+J^4\) is the right side of the even equation.
+At a simple root write \(V=c_1(x-\beta)+c_2(x-\beta)^2+\cdots\).
+The odd equation gives \(g=\beta c_1^2\). The double-pole coefficient
+above is \(\beta^3c_2/c_1\) for \(L\), so the left side of (23)
+evaluates to \(\beta^5 c_1^3 c_2\), using
+\((x-\beta)^2=t-\beta^2\). On the right
+\[
+ \delta(xIJ)=x(IJ+J I_2+I J_3).
+\]
+Since \(I(\beta)=J(\beta)=\beta c_1\) and
+\((I_2+J_3)(\beta)=\beta^2c_2\), the right side has the additional
+nonzero term \(\beta^4c_1^4\). This excludes a simple root too.
+
+Thus \(V\) is a monomial times a square. If it is odd the odd
+equation forces \(W=gx\), contrary to its order. It is therefore
+even and (23) gives \(\delta L=0\). Constancy of \(L=I_0/I\)
+leaves a single even class. In particular the outgoing degree is
+congruent to \(2\lfloor d/2\rfloor\) modulo four by
+propagation on the open interval.
+
+### Recentring at a nonzero root
+
+Work at one radius of (12) in the scaled variables of (13), so
+\(|u|=1\) and \(n,r\) here denote the **scaled** parameters. Let
+\(\beta\ne0\) have odd multiplicity \(m\) in \(V\). Suppose
+\[
+ |a|<\epsilon^m,\quad |n|<\epsilon^{2m},\quad
+ |ar|<\epsilon^{3m},\quad |nr|<\epsilon^{4m}.                       \tag{24}
+\]
+We will descend from radius one to radius \(\epsilon\), changing
+centre at splits of the roots of \(u\). Put \(B=A-u^2\) in this
+section. At radius one \(\overline{B/2}=VJ\), by the definition
+of \(T\), (12) and the bounds preceding (18). Its order at
+\(\beta\) is \(2m-1\). About a lift of \(\beta\), the norms of
+\(u,B\) at radius \(h<1\) sufficiently close to one are therefore
+\(h^m,\epsilon h^{2m-1}\), respectively.
+
+On any descendant disc of radius \(h\in[\epsilon,1)\) with centre
+\(\xi\) reducing to \(\beta\), put \(U=|u|_{\xi,h}\) and
+\(q=\epsilon/h\). Norms here are taken after writing \(x=\xi+c z\)
+with \(|c|=h\). We have \(U\ge h^m\) by the unit coefficient of
+degree \(m\) in the Taylor expansion of \(u\). Thus (24) implies
+\[
+ |a|<qU,\quad |n|<qU^2,\quad |ar|<q^2U^3,\quad |nr|<q^2U^4 .
+\]
+For \(h<1\) and \(|B|_{\xi,h}=qU^2\), choose \(|v|=U\) and set
+\[
+ F=u/v,\qquad C=B/((2/c)v^2),\qquad H=A/v^2=F^2+(2/c)C .
+\]
+Dividing the residual
+\[
+ 2xAA'-3B(B+2au)+nx(B-2u^2)-2arx^2u-nrx^3
+\]
+by \((2/c)^2v^4\) gives on reduction
+\[
+ \beta\,\bar H\,\bar C'=\bar C^2,                                 \tag{25}
+\]
+where the prime is now in \(z\). Indeed the differentiated term
+before reduction becomes \(xH(cFF'+C')\), and \(|c|<1\).
+For \(h=\epsilon\), \(\bar H'\) is a nonzero scalar times
+\(\bar C'\). Then \(\bar H\,\bar H'\) is a nonzero square up to
+a scalar. This is impossible since \(\bar H'\) is a square in
+characteristic two, forcing \(\bar H\) to be a square and its
+derivative to vanish.
+
+It remains to justify reaching that terminal disc. Just below one
+we have the equality \(|B|_{\xi,h}=qU^2\). Follow the same centre
+downwards while this equality persists. If it first stops above
+\(\epsilon\), it holds at the stopping radius by continuity. There,
+write \(l=\deg\bar F\). The largest maximizing indices are the
+slopes of the log norms immediately to the right, so
+\(\deg\bar C=2l-1\), in particular \(l>0\). All stopping radii are
+in the value group by piecewise monomiality. As \(q<1\),
+\(\bar H=\bar F^2\) and (25) shows that the proper rational function
+\[
+ Z=\bar C/\bar F^2\ne0 \quad\text{satisfies}\quad \beta Z'=Z^2 .
+\]
+It has a finite pole. Every such pole is simple, since at a pole
+of order \(k\) the derivative has order of pole at most \(k+1\).
+At that residue, if \(\bar F\) has multiplicity \(l'\), then
+\(\bar C\) has multiplicity \(2l'-1\). Move the centre to a lift
+of this residue in the current disc. For radii just below \(h\)
+the norms are multiplied by \((h'/h)^{l'}\) and
+\((h'/h)^{2l'-1}\), respectively, restoring the equality.
+If \(l'=l\), both reduced polynomials have only this root and
+one can take its lift as centre immediately. To see directly that
+there is no infinite sequence of such choices, always take the new
+centre to be an actual root of \(u\) in the selected residue class,
+also at the initial step. Such roots exist by factoring \(u\) over
+the algebraic closure and reducing the normalized linear factors.
+There are finitely many centres and finitely many breakpoints for
+their two norms. The descent therefore reaches \(\epsilon\), the
+contradiction above. This proves part 5 in the original coordinates.
+
+### The terminal disc for \(a=0\)
+
+We can follow the same descent even when (24) fails. The point
+is to use the norm of \(A\) and to remove a constant from \(B\)
+before testing slopes. Continue with the scaled parameters and
+write \(p=|n|,\ t_*=|nr|\). At each centre \(\xi\) choose a root
+\(b_\xi\) of
+\[
+ 3b_\xi^2-n\xi b_\xi+nr\xi^3=0 .
+\]
+Then \(|b_\xi|\le K=\max(p,\sqrt{t_*})<\epsilon\) by (12).
+Let \(M=|A|_{\xi,h}\). Start just below one with
+\[
+ |B-b_\xi|_{\xi,h}=qM,\qquad
+ p<qM,\qquad t_*h<q^2 M^2,\qquad q=\epsilon/h<1 .                 \tag{26}
+\]
+Indeed \(\bar A=V^2\) and \(\overline{(B-b_\xi)/2}=VJ\), of
+respective orders \(2m,2m-1\) at \(\beta\).
+
+At a stopping radius use the weak inequalities in (26), retaining
+the norm equality. Choose \(|v|^2=M\), set \(H=A/v^2\),
+\(F=u/v,\ C=(B-b_\xi)/((2/c)v^2)\), and let \(X=\xi+cz\).
+Now \(F\) need not be integral. We have
+\[
+ K\le qM/\sqrt h,\qquad |F|^2\le\max(1,K/M),\qquad
+ h|F|^2\le\max(h,\epsilon/\sqrt h)<1 .
+\]
+In particular \(\bar H'=\overline{2/c}\,\bar C'\), by differentiating
+\(H=F^2+b_\xi/v^2+(2/c)C\). In the residual divided by
+\((2/c)^2v^4\), the derivative contributes \(XH(cFF'+C')\) as
+before. The terms involving \(6b_\xi C\) and \(2nX u^2\), with
+their scaling factors, vanish on reduction since
+\(\epsilon K/(qM)\le\epsilon/\sqrt h<1\) and
+\(\epsilon p|F|^2/(q^2M)\le h|F|^2<1\).
+The remaining constant expression from the shift is
+\[
+ n(X-\xi)b_\xi-nr(X^3-\xi^3).
+\]
+Its first term has norm strictly below \(q^2M^2\) because
+\(h K/(qM)\le\sqrt h\). Only the linear term in \(X^3-\xi^3\)
+can survive. The resulting equation is
+\[
+ \beta\bar H\bar C'=\bar C^2+P\bar C+T_* z,\qquad
+ P=\overline{n\xi/((2/c)v^2)},\quad
+ T_*=\overline{3nr\xi^2 c/((2/c)^2v^4)} .                          \tag{27}
+\]
+Thus \(P,T_*\) detect equality in the two parameter bounds.
+
+While all inequalities are strict, \(\bar H'=0\). The slope
+relation gives \(\deg\bar C=\deg\bar H-1\). Hence
+\(Z=\bar C/\bar H\) is proper and satisfies \(\beta Z'=Z^2\).
+A simple pole gives the next centre as before, now an actual
+root of \(A\). Changing the shift at this step does not affect
+the reduction. For \(|\xi'-\xi|\le h\), the polynomial defining
+\(b_{\xi'}\) evaluated at \(b_\xi\) has norm less than \(q^2 M^2\)
+by the same estimates with strict parameter bounds. The linear
+coefficient after translation by \(b_\xi\) has norm below \(qM\).
+Both roots are therefore within distance strictly less than \(qM\)
+of \(b_\xi\). The finite-breakpoint argument applies to the finitely
+many roots and shifts. We must reach equality in at least one of
+the three inequalities of (26).
+
+At that terminal disc the incoming slopes still give
+\(\deg\bar H=\deg\bar C+1\ge2\). The lower bound follows because
+the preceding segment has positive even degree for \(A\):
+immediately below the initial radius it is \(2m\), and at
+every subsequent split \(\bar H\) has only even multiplicities.
+Differentiate (27) to obtain
+\[
+ \beta\,\overline{2/c}\,(\bar C')^2=P\bar C'+T_* .
+\]
+This polynomial relation is nontrivial at the terminal disc, so
+\(\bar C'\) is constant. It cannot be zero since \(\deg\bar C\ge1\)
+and \(\bar C^2\) would dominate. Comparing degrees in (27) now
+forces \(\deg\bar H=2,\ \deg\bar C=1\).
+
+If \(h=\epsilon\), some parameter must reach equality too, giving
+\(M=\max(p,\sqrt{\epsilon t_*})\). Otherwise the differentiated
+equation forces both parameters to reach equality, hence
+\(h=p^2/t_*=1/\rho,\ M=p/q\). Undoing the scaling multiplies \(h\)
+by \(\rho\) and \(M\) by \(U_\rho^2\), giving exactly part 6.
+On this disc \(A\) has two roots with multiplicity by factorization.
+In addition \(M\ge h^{2m}\) by the Taylor coefficient of degree
+\(2m\) at any lift of \(\beta\). Thus the first case requires
+\(\epsilon^{2m}U_\rho^2\le\max(\rho,\sqrt\epsilon\,\rho^{3/2})\)
+and the second requires \(U_\rho^2\le2\rho^{2m}\).
 
 ### The sharper bound when \(a=0\)
 
@@ -367,25 +654,48 @@ respectively. The term \(A DT\) contributes \(6N[x^3]T\).
 Hence \(|R|\le\epsilon\) and \(\rho_1=|R/N|\le1\).
 
 At equality, (18) applies with \(f=b=0,\ g\ne0,\ [x^3]W\ne0\).
-The first equation forces \(J\ne0\). Write \(s=\operatorname{ord}_0 V\)
-and \(h=\operatorname{ord}_0 J\). Since \(gx+IJ\) has order one,
-\(2s+3=1+2h\), so \(h=s+1\) and \(I\) has even order \(s\ge2\).
-In the second equation \(gxIJ\) has order \(2s+2<4s\).
-The right side has order at least \(4s\), and \(H^2\) has only
-exponents divisible by four. This is impossible since
-\(2s+2\equiv2\bmod4\). Thus \(\rho_1<1\), which gives \(U_1^2>4\)
-and (12) throughout \(\rho\ge1\) by monotonicity. This completes
-the proof. \(\square\)
+The endpoint argument above gives \(J=0\), hence \(W=0\), impossible.
+Thus \(\rho_1<1\), which gives \(U_1^2>4\) and (12) throughout
+\(\rho\ge1\) by monotonicity. This completes the proof. \(\square\)
 
 ## What remains
 
-The next step would be to control a change of dominant degree
-between (11) and the outer radii. Equation (18) exhibits the extra
-terms at the boundary of (12). The multiplicity restriction permits
-repeated factors and (15) loses its degree obstruction when high
-coefficients reappear. Neither argument yields an integral
-Artin–Schreier equation with nonzero right side. No conclusion
-\(B>20\) follows.
+The restrictions allow even jumps. Here is a polynomial test of
+their joint scope, including the first linear correction. Use the
+coordinates **after** scaling to the contact (11), take \(a=0\),
+\(N=1,\ R=2\), and choose \(\lambda,\eta\) of norms
+\(2^{-7/4},2^{-4/3}\). Take \(d=12\), either root \(\alpha\) of (6)
+and
+\[
+ \begin{split}
+ u&=\lambda x^3+x^4+\eta x^{12},\\
+ T&=-4x^3/3+\lambda(x^7+x^{14})+
+                  (\alpha-1)\eta^2x^{24}/2 .
+ \end{split}
+\]
+Define \(A\) from \(T\) as in (13). This is the scaling \(x\mapsto
+2x\) from \(n=r=1\). The jets, degree-four relation and leading
+identity hold. At radius one \(V=x^4\) and \(S=0\). In the
+first-row calculation at (15) the maximum is \(|\lambda|\),
+\(J_*=x^3\), and \(W=x^7+x^{14}\) indeed gives \(L(W)=x^8\).
+The incoming degree on (12) is four. In these coordinates
+\(|N|=\epsilon\) first occurs outwards at radius \(2^{1/7}\).
+The only further transition is \(4\to12\) at \(2^{1/6}\), with
+one nonzero root of multiplicity eight. From \(2^{1/7}\) onwards
+the norms of \(T_{\rm e},T_{\rm o}\) divided by the squared
+norm of \(u\) are strictly below \(\sqrt\epsilon,\epsilon\):
+the degree-fourteen term peaks at \(2^{-3/4}\), the degree-twenty-four
+term is at most \(1/2\), and the odd ratios decrease from radius one.
+Thus \(H=W=0\) in (18), as required for these class-zero forms.
+The bounds at original radius one also hold by the degree-twelve
+term. Yet (13) fails, for example in degree five where
+\(4R[x^3]T=-32/3\) is the entire coefficient.
+This is a test of the necessary conditions only.
+
+A uniform exclusion still needs control of the intervening
+coefficients, even jumps such as this one, and clusters where
+(24) fails. The endpoint with \(f\ne0\) also retains extra terms.
+No conclusion \(B>20\) follows.
 
 ## Algebra checks
 
@@ -397,6 +707,8 @@ From the repository root with Python 3.12.3 and SymPy 1.14.0 run
 
 The [checker](verify_ggv_dyadic.py) expands (13) from (5), checks
 the degree-four jet, the reductions and shifts in (16), (17)–(20)
-and the mixed example with and without its odd correction. These
-are local symbolic checks. The Gauss bounds, degree arguments and
-multiplicity proof are written arguments.
+and the mixed example with and without its odd correction. It also
+checks the quotient formulas, the simple-root calculation in (23),
+the translated residuals and the leading and failed coefficients of
+the degree-twelve example. These are local symbolic checks. The Gauss
+bounds, transitions and descents are written arguments.

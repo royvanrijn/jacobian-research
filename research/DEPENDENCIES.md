@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22589 claim/source nodes, 18163 implication rules and 152 documented equivalence components. conditional: 209; falsified: 50; open: 796; proved: 21534.
+The graph contains 22591 claim/source nodes, 18164 implication rules and 152 documented equivalence components. conditional: 209; falsified: 50; open: 796; proved: 21536.
 
 The complete endpoint inventory contains 999 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3314,7 +3314,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
-**Authored scope assessment:** In the degree-gcd 16 normal form, rational exactness on the generic quadratic fibre recovers polynomiality with the prescribed data. The 3-adic obstruction treats all j divisible by three. The finite computation covers j through seven. The relaxed ruled charts need separate arguments.
+**Authored scope assessment:** In the degree-gcd 16 normal form, exactness recovers polynomiality with the prescribed data. Reduction at three excludes all j divisible by three, and exact computation excludes j through seven. The dyadic restrictions control outer transitions and odd clusters. A ruled example at j=2 disproves automatic recovery of the two boundary equalities from a nonzero constant.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -3896,6 +3896,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-FORMAL-TIME-CONTROLS](jacobian/monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-GGV-DYADIC-RESTRICTIONS](jacobian/monodromy-theory/GGV_DYADIC.md) | proved | partial | none in declared routes |
 | [JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-GGV-RULED-COUNTEREXAMPLE](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4437,7 +4438,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1626 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1628 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

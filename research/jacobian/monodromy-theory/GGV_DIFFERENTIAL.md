@@ -32,9 +32,9 @@ The degrees in \(x\) of \(p_2,p_1,p_0,u,c\) are bounded by
 These follow from the two leading forms and face endpoints of Theorem
 8.12. The minus sign comes from exchanging variables. The two
 equalities at zero are essential to this formulation. The
-[ruled chart for G](OREVKOV_TWENTY_ONE_RULINGS.md#relation-to-the-literature)
-alone does not supply them. No assumption on Orevkov maps or number
-of sheets occurs in the proof.
+[ruled polynomial conditions](#the-boundary-conditions-in-a-ruled-chart)
+alone do not supply them, even with nonzero constant. No assumption on
+Orevkov maps or number of sheets occurs in the proof.
 
 ## Splitting the fibre differential
 
@@ -100,6 +100,48 @@ of \(AK=-F\) have full degree. In particular with
 \[
  (4d-3)\alpha^2+6\alpha-3=0 .                                      \tag{6}
 \]
+
+### The boundary conditions in a ruled chart
+
+**Proposition (a nonzero constant does not force the GGV boundary data).**
+In the index-three polynomial chart with weights \((1,j)\), even
+allowing polynomial automorphisms of the source and target, the two
+equalities at zero do not follow from the support, coprime faces and
+prescribed determinant with nonzero constant. The counterexample has
+\(j=2\), the \(6j+3=15\) member of the numerical family.
+
+*Proof.* Take
+\[
+\begin{aligned}
+ P&=xy^3+(4x^3+14)y^2+(16x^5/3+32x^2)y+64x^7/21+16x^4-192x,\\
+ Q&=xy^2+(2x^3+6)y+8x^5/5 .
+\end{aligned}
+\]
+The two pure endpoints give weights seven and five. Substitution of
+\(y=x^2Y\) gives the leading polynomials
+\(Y^3+4Y^2+16Y/3+64/21,\ Y^2+2Y+8/5\), with resultant
+\(1024/18375\). Direct differentiation gives
+\[
+ J=-xy^4-22y^3-1152,\qquad
+ s^9 J(1/s,Y/s^2)=-Y^4-22s^3Y^3-1152s^9 .
+\]
+This satisfies the [Newton segment condition](OREVKOV_TWENTY_ONE_RULINGS.md#the-branch-at-infinity)
+since \(4\cdot3+9\cdot3>36\). The coefficients \(14,6\) would both
+have to equal \(22\) in (1).
+
+In fact \(J+1152=-y^3(xy+22)\) has a triple component. Composing
+the pair with polynomial automorphisms changes the determinant by a
+nonzero scalar and an automorphism of the source, preserving the
+existence of such a fibre. In (1) with \(k\ne0\), (4) forces
+\(n\ne0\). A repeated factor of any \(J-\lambda\) must divide
+\(J_x=-y^4\), and the \(y^2\) coefficient is nonzero. Thus no
+fibre has a triple component. This also covers the rescalings, changes
+of section and target shears used in the polynomial chart. \(\square\)
+
+The example is a polynomial pair only. It neither realizes the
+geometric label nor decides the implication restricted to \(j\ge8\).
+The reduction of a minimal pair in Theorem 8.12 already supplies the
+two equalities separately.
 
 ### Comparison with the Abel equation
 
@@ -363,7 +405,8 @@ Singular 4.3.2 on the path.
 .venv/bin/python research/jacobian/monodromy-theory/verify_ggv_differential.py
 ~~~
 
-The checker expands the split differential, tests the low coefficients,
+The checker verifies the ruled example and its resultant, expands the
+split differential, tests the low coefficients,
 a known zero-constant solution and a failed jet, then generates each
 ideal and checks the outcomes above. It uses a 900 second timeout per
 case. The computations are local internal checks. No independent replay,
@@ -377,6 +420,7 @@ the degree \(2e+1\) term used in (10) would no longer survive the
 projection for \(e\equiv2\bmod3\). The [dyadic argument](GGV_DYADIC.md) forces
 denominators after normalizing both parameters to one. It classifies
 the first reductions, forces a degree drop for \(d\equiv2\bmod4\)
-and restricts the multiplicities at larger radii. Controlling the
-intervening changes of degree remains open. There is no conclusion
-here that \(B>20\).
+and fixes one binary digit of all dominant degrees on the outer
+interval. The recentered test there bounds the parameters at an odd
+cluster. The connection to the first contact remains open. There is
+no conclusion here that \(B>20\).

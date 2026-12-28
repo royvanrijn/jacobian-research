@@ -584,8 +584,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Uniform degree detects algebraization of a formal time primitive | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 | Sharp linear growth of formal primitive degrees despite vanishing derivative periods | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
 | Direct tests of both degree growth extremes and a terminating coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_FORMAL_TIME_GROWTH.md) |
-| Dyadic denominators, degree loss and root multiplicities in the gcd-16 equation | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
+| Dominant degrees and recentered dyadic discs in the gcd-16 equation | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 | Exact differentials exclude the gcd-16 normal form through seven and at all multiples of three | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
+| A nonzero Jacobian constant does not force the two GGV boundary equalities | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 
 **Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
 
@@ -628,7 +629,7 @@ Scope limits:
 - The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.
 - In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.
 - The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
-- In the degree-gcd 16 normal form, rational exactness on the generic quadratic fibre recovers polynomiality with the prescribed data. The 3-adic obstruction treats all j divisible by three. The finite computation covers j through seven. The relaxed ruled charts need separate arguments.
+- In the degree-gcd 16 normal form, exactness recovers polynomiality with the prescribed data. Reduction at three excludes all j divisible by three, and exact computation excludes j through seven. The dyadic restrictions control outer transitions and odd clusters. A ruled example at j=2 disproves automatic recovery of the two boundary equalities from a nonzero constant.
 
 Tracked obligations (computed states):
 

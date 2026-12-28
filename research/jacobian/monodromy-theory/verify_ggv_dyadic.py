@@ -77,6 +77,62 @@ def identities():
         raise ArithmeticError("missing odd correction accepted")
 
 
+def transition_checks():
+    # Project the Hasse derivative quotient to even powers, clearing V^2.
+    i0, i2, j1, j3 = symbols("i0 i2 j1 j3")
+    I, J = i0+i2, j1+j3
+    V = I+J
+    numerator = i0*I+j1*J
+    zero(V**2 + (i2+j3)*V + (j3*V+(i2+j3)*J) - numerator, "even quotient", True)
+    zero(V**2*(I*i2+J*j1)+I**2*J**2 - (J**4+V**2*(V**2+numerator)),
+         "22 squared", True)
+    # At a simple root, use a local Taylor polynomial with arbitrary coefficients.
+    b, c1, c2, c3, z = symbols("b c1 c2 c3 z")
+    v = c1*z+c2*z**2+c3*z**3
+    odd = (b+z)*diff(v, z)
+    rhs = expand(b*c1**2*(b+z)*(v+odd)*odd).coeff(z, 2)*b**2
+    zero(rhs - b**5*c1**3*c2 - b**4*c1**4, "23 simple pole", True)
+    # Check the degree-dependent top correction before and after the shift.
+    d = symbols("d")
+    zero((4*d-3)*(2*z-1)**2+6*(2*z-1)-3
+         - 4*((4*d-3)*z**2+(6-4*d)*z+d-3), "odd leading correction")
+
+    # The translated equation divided by (2/c)^2 v0^4.
+    c, v0, F, C, X, Fp, Cp = symbols("c v0 F C X Fp Cp")
+    H = F**2+2*C/c
+    scaled = residual(v0**2*H, v0*F, X*v0**2*(2*F*Fp+2*Cp/c)/c).subs(x, X)
+    expected = (X*H*(c*F*Fp+Cp)-3*C*(C+c*a*F/v0)
+                +c*N*X*(C-c*F**2)/v0**2 - c**2*R*X**2*(a*F/v0**3+N*X/v0**4))
+    zero(scaled*c**2/(4*v0**4)-expected, "translated differential")
+
+    # Shift B by a root of 3*b^2-n*xi*b+nr*xi^3 before reducing (27).
+    xi, shift = symbols("xi shift")
+    q = 2/c
+    H += shift/v0**2
+    shifted = residual(v0**2*H, v0*F, X*v0**2*(2*F*Fp+q*Cp)/c).subs({a: 0, x: X})
+    at_center = -3*shift**2+2*N*xi*shift-4*N*R*xi**3
+    target = (X*H*(c*F*Fp+Cp)-3*C**2+(2*N*X-6*shift)*C/(q*v0**2)
+              - 4*N*X*F**2/(q**2*v0**2)
+              + (at_center+2*N*(X-xi)*shift-4*N*R*(X**3-xi**3))/(q**2*v0**4))
+    zero(shifted/(q**2*v0**4)-target, "shifted differential")
+
+    # The d=12 test is deliberately not a solution of (5).
+    lam, eta, alpha = symbols("lam eta alpha")
+    u = lam*x**3+x**4+eta*x**12
+    even = u-lam*x**3
+    t = -4*x**3/3+lam*(x**7+x**14)+(alpha-1)*eta**2*x**24/2
+    A = u*(even-lam*x**3)+2*(x+2*x**2+t)
+    r = residual(A, u, x*diff(A, x)).subs({a: 0, N: 1, R: 2})
+    poly = Poly(r, x)
+    for k in range(5):
+        zero(poly.nth(k), "test jet")
+    zero(3*poly.nth(5)+128, "failed fifth coefficient")
+    zero(poly.nth(48)-eta**4*(45*alpha**2+6*alpha-3), "terminal coefficient")
+    zero(x**8*x**7+x*(x**7+x**14)-x**8, "first correction", True)
+    zero(x**4+x**12-x**4*(1+x)**8, "even jump", True)
+
+
 if __name__ == "__main__":
     identities()
-    print("Dyadic identities, low jet, projections and mixed controls passed.")
+    transition_checks()
+    print("Dyadic identities, transitions, translated differential and controls passed.")
