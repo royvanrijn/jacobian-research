@@ -169549,7 +169549,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Theorem (Odd additive primes and twists)."
             }
           ]
@@ -169573,7 +169573,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Proposition (Full Hecke quotient with odd additive places)."
             }
           ]
@@ -169597,7 +169597,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Lemma (Twisted tangent estimate)."
             }
           ]
@@ -169621,7 +169621,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Lemma (Primewise degree comparison)."
             }
           ]
@@ -169645,7 +169645,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Proposition (Full Atkin–Lehner factor for real two-division)."
             }
           ]
@@ -169669,7 +169669,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Theorem (Cyclic cubic class criterion)."
             }
           ]
@@ -169693,7 +169693,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Proposition (Congruences with fixed dyadic representation)."
             }
           ]
@@ -169717,7 +169717,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+              "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
               "locator": "Proposition (Conditional dyadic test)."
             }
           ]
@@ -170249,6 +170249,54 @@
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
               "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
               "locator": "Proposition (Mixed ramified targets)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-TAME-TWO",
+          "title": "Watkins for S3 image at dyadic defects three and six",
+          "scope": "For E/Q with S3 two-division image and potentially good dyadic inertia of order 3 or 6, v2(m_E)≥s(E)+β−1 with β from (9) on E. At order three the four residual cases all have c−γ=2 and ε=0.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "proof_type": "written",
+          "verification_note": "Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+              "locator": "Theorem (Tame cubic inertia and its twists)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE",
+          "title": "Cyclic cubic image at semistable two or cubic inertia and their twists",
+          "scope": "For E/Q with cyclic cubic K=Q(E[2]) and a twist at 2 that is semistable or has inertia of order three, v2(m_E)≥s(E)+ℓ−1 for ℓ ramified primes of K. No class-rank or unit-signature hypothesis. Includes ℓ=1, σ=1, h_K=2.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+          "proof_type": "written",
+          "verification_note": "Internal written proof using a weight-zero complex and evaluation at the elliptic projector. The argument uses marked FM propagation at distinct residual characters and strict negative-twist vanishing. Uses chart (T) at inert 2 with order-three inertia.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+              "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+              "locator": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists)."
             }
           ]
         }
@@ -171553,19 +171601,19 @@
         {
           "node": "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
           "kind": "mathematical",
-          "question": "Can the dyadic test be met for all remaining S3 curves?",
+          "question": "Can the dyadic test be met for S3 inertia of orders 4, 8 and 24?",
           "source": "arithmetic/HECKE_WATKINS_ADDITIVE.md"
         },
         {
           "node": "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
           "kind": "mathematical",
-          "question": "How can the remaining cyclic cubic class directions be controlled?",
+          "question": "How can one treat cyclic cubic image at the remaining wild types beyond (7a)?",
           "source": "arithmetic/HECKE_WATKINS_ADDITIVE.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
           "kind": "verification",
-          "question": "Independently review the Watkins extensions and exact scope of their inputs.",
+          "question": "Independently review the Watkins extensions, including the dyadic sign chart and the invariant functional on the elliptic projector.",
           "source": "arithmetic/HECKE_WATKINS_ADDITIVE.md"
         },
         {
@@ -171853,7 +171901,7 @@
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "At every odd good supersingular prime the same semistable family and twists have one quotient killing the full primary Sha with r+n auxiliary primes when nonzero, under the same finiteness input. A finite-flat equation over the signed order commutes with all finite coefficient quotients. The primes can vary with the requested elliptic depth.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
-        "With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.",
+        "With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Other wild dyadic cases remain open. The new proofs await independent review.",
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
         "The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
@@ -526134,37 +526182,37 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "The equation count"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Finiteness and generic comparison"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Selmer classes of a different twist"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Degree change and proof of the theorem"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Cyclic cubic image"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Additive reduction at two"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "A sufficient local inequality"
           }
         ]
@@ -526182,7 +526230,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Theorem (Odd additive primes and twists)."
           }
         ]
@@ -526200,7 +526248,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Degree change and proof of the theorem"
           }
         ]
@@ -526218,7 +526266,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Cyclic cubic image"
           }
         ]
@@ -526236,7 +526284,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Additive reduction at two"
           }
         ]
@@ -526254,7 +526302,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Additive reduction at two"
           }
         ]
@@ -526262,7 +526310,7 @@
       {
         "id": "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
         "title": "Watkins for S3 image at the remaining dyadic types",
-        "scope": "Treat potentially good dyadic inertia of orders 3, 4, 6, 8 and 24 beyond the quadratic untwisting argument.",
+        "scope": "Treat the remaining potentially good dyadic inertia orders 4, 8 and 24. Orders 3 and 6 have a separate internal argument.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -526272,17 +526320,17 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Remaining obligations"
           }
         ],
-        "next_action": "Construct integral charts and prove special-fibre finiteness, the Hecke comparison and c−γ+ε≤1+β in (9), or replace the fixed-representation step for varying parameters.",
+        "next_action": "Construct the wild charts and compare cusp lattices, checking CM and any varying Weil extension separately.",
         "evidence_type": "mathematical_obligation"
       },
       {
         "id": "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
-        "title": "Watkins beyond the cyclic cubic class criterion",
-        "scope": "Cyclic cubic two-division fields outside the class bounds (7) and (7a), including possible even class number with one odd additive prime.",
+        "title": "Cyclic cubic image at the remaining wild dyadic types",
+        "scope": "Cyclic cubic image outside (7a) at dyadic types with neither a semistable nor an order-three twist. Bound (C) has no class restriction in the treated types.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -526292,17 +526340,17 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Remaining obligations"
           }
         ],
-        "next_action": "Control class directions invisible to first-order traces at the split representation over F4 or replace the class-group estimate.",
+        "next_action": "Replace the ordinary, signed or order-three chart by the appropriate wild chart and test the invariant residue, binary kernel and modular-degree comparison.",
         "evidence_type": "mathematical_obligation"
       },
       {
         "id": "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
         "title": "Independent review of Watkins at odd additive levels and twists",
-        "scope": "Audit the preprint imports, integral and infinitesimal comparison, twisted tangent, degree formula, cyclic descent and conditional dyadic test.",
+        "scope": "Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -526312,11 +526360,21 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+            "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
             "locator": "Remaining obligations"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "Theorem (Tame cubic inertia and its twists)."
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists)."
           }
         ],
-        "next_action": "Check the FM seed and propagation, the tangent counts in each chart, real fibre stabilizers and common cusp factors independently."
+        "next_action": "Independently check the sign coinvariant calculation and integral lattices, FM marked propagation, reducible-point homotopy, residue normalization, Kummer tests and twist costs."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
@@ -526994,6 +527052,151 @@
           }
         ],
         "next_action": "Verify the elimination separately from the prime estimates and check all local preimages on the resolved surface."
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-TAME-TWO",
+        "title": "Proof of Watkins for S3 image at dyadic defects three and six",
+        "scope": "Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "The two compact types"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "Spherical calculation"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "Varying the framed lattice"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "Saturation and Kummer conditions"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "Global comparison and twisting"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT",
+        "title": "Oddness for optimal elliptic parametrizations",
+        "scope": "Tang v1 Proposition 2.6 for the optimal quotient at every conductor. A preprint input for the order-six transfer.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+            "locator": "Global comparison and twisting"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-CYCLIC",
+        "title": "Proof of Cyclic cubic image at semistable two or cubic inertia and their twists",
+        "scope": "Internal written proof using a weight-zero complex and evaluation at the elliptic projector. The argument uses marked FM propagation at distinct residual characters and strict negative-twist vanishing. Uses chart (T) at inert 2 with order-three inertia.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Which class directions and which products"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "The weighted presentation"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Finiteness and characteristic zero"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "The integral functional"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Why reducible points contribute zero"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Evaluation at the elliptic point"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Binary nullity and the degree"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Cyclic image with cubic inertia and its twists"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
+        "title": "Marked propagation at distinct residual characters",
+        "scope": "FM October 2026 Proposition 6.1(3),(5), §§7.2–4 and Lemmas 7.4–5 for the transverse charts with trivial local ratio. Uses the modular seed, Theorem 1.1 at regular irreducible points and Propositions 4.1–2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Finiteness and characteristic zero"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-STRICT-MINUS-ONE",
+        "title": "Strict vanishing for the inverse cyclotomic twist",
+        "scope": "Rognes–Weibel Theorems 4.9(a) and 4.10 at twist 2 on 2-integers give zero strict H¹ with Z₂(−1) coefficients.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+            "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+            "locator": "Why reducible points contribute zero"
+          }
+        ]
       }
     ],
     "implications": [
@@ -816746,7 +816949,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Theorem (Odd additive primes and twists)."
         }
       },
@@ -816769,7 +816972,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Proposition (Full Hecke quotient with odd additive places)."
         }
       },
@@ -816789,7 +816992,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Lemma (Twisted tangent estimate)."
         }
       },
@@ -816804,7 +817007,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Lemma (Primewise degree comparison)."
         }
       },
@@ -816819,7 +817022,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Proposition (Full Atkin–Lehner factor for real two-division)."
         }
       },
@@ -816836,7 +817039,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Theorem (Cyclic cubic class criterion)."
         }
       },
@@ -816851,7 +817054,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Proposition (Congruences with fixed dyadic representation)."
         }
       },
@@ -816870,7 +817073,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "locator": "Proposition (Conditional dyadic test)."
         }
       },
@@ -817401,6 +817604,57 @@
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
           "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
           "locator": "Proposition (Mixed ramified targets)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-TAME-TWO",
+        "premises": [
+          "ARITH-HECKE-WATKINS-DYADIC-TEST",
+          "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+          "ARITH-HECKE-WATKINS-TWIST-DEGREE",
+          "EXT-HECKE-WATKINS-INERTIAL-TYPES",
+          "EXT-HECKE-WATKINS-PT-BLOCK",
+          "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+          "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
+          "EXT-HECKE-WATKINS-FM-PROPAGATION",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "SRC-HECKE-WATKINS-TAME-TWO",
+          "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-TAME-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+          "locator": "Theorem (Tame cubic inertia and its twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-CYCLIC-EIGENLINE",
+        "premises": [
+          "ARITH-HECKE-WATKINS-TAME-TWO",
+          "ARITH-HECKE-WATKINS-CYCLIC-CLASS",
+          "ARITH-HECKE-WATKINS-TWIST-DEGREE",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "EXT-HECKE-WATKINS-PT-BLOCK",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "EXT-HECKE-SAITO-COMPATIBILITY",
+          "SRC-HECKE-WATKINS-ADDITIVE",
+          "SRC-HECKE-WATKINS-LOCAL-DEFECT",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "SRC-HECKE-WATKINS-CYCLIC",
+          "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
+          "EXT-HECKE-WATKINS-STRICT-MINUS-ONE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+          "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+          "locator": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists)."
         }
       }
     ],
@@ -903542,6 +903796,14 @@
               "nodes": [
                 "EXT-HECKE-GENERIC-ADJOINT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "Global comparison and twisting",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -905434,6 +905696,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-WATKINS-FIXED-DYADIC"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+              "locator": "Evaluation at the elliptic point",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE"
               ]
             }
           ]
@@ -930140,7 +930410,8 @@
           },
           "urls": [
             "https://arxiv.org/abs/1804.06400v3",
-            "https://arxiv.org/pdf/1804.06400v3"
+            "https://arxiv.org/pdf/1804.06400v3",
+            "https://arxiv.org/pdf/1804.06400#page=18"
           ],
           "uses": [
             {
@@ -930173,6 +930444,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-ADJOINT-RELATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+              "locator": "Which class directions and which products",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE"
               ]
             }
           ],
@@ -932618,6 +932897,14 @@
                 "ARITH-SERRE-MODULAR-FACTOR"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "The two compact types",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
+              ]
             }
           ],
           "local_sources": [
@@ -950820,6 +951107,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-FM-PROPAGATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+              "locator": "Finiteness and characteristic zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-MARKED-CUBIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -950850,6 +951145,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-PT-BLOCK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "The two compact types",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
               ]
             }
           ],
@@ -950910,6 +951213,14 @@
                 "EXT-K3-FRAMED-HODGE-TYPE",
                 "ARITH-K3-LOCAL-DERIVED-DEPTH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "From the compact modules to trace disks",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -950921,7 +951232,8 @@
           "title": "Représentations de GL2(Qp) et (φ, Γ)-modules",
           "citation": "Pierre Colmez, Astérisque 330, 2010, Theorem 0.20.",
           "urls": [
-            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=17"
+            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=17",
+            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=85"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -950932,6 +951244,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "Spherical calculation",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
               ]
             }
           ],
@@ -950956,6 +951276,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "The two compact types",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -950970,7 +951298,8 @@
             "https://hexagonmath.org/pdf/2611.00285v1#page=20",
             "https://hexagonmath.org/pdf/2611.00285v1#page=1",
             "https://hexagonmath.org/pdf/2611.00285v1#page=3",
-            "https://hexagonmath.org/pdf/2611.00285v1#page=25"
+            "https://hexagonmath.org/pdf/2611.00285v1#page=25",
+            "https://hexagonmath.org/pdf/2611.00285v1#page=10"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -951005,6 +951334,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-REAL-ATKIN-LEHNER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "Global comparison and twisting",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT"
               ]
             }
           ],
@@ -952877,6 +953214,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-INERTIAL-TYPES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "Local models and the Weil extension",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -953334,6 +953679,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-HECKE-ZHOU-TAME-KERNELS",
+          "title": "Tame kernels of cubic cyclic fields",
+          "citation": "Haiyan Zhou, Acta Arithmetica 124 (2006), Lemma 2.1 and Theorem 2.5.",
+          "urls": [
+            "https://www.impan.pl/shop/en/publication/transaction/download/product/82552#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+              "locator": "Which class directions and which products",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the split and inert formulas and the use of the class group after inverting 2.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-ROGNES-WEIBEL",
+          "title": "Two-primary algebraic K-theory of rings of integers in number fields",
+          "citation": "John Rognes and Charles Weibel, Theorems 4.9 and 4.10.",
+          "urls": [
+            "https://sites.math.rutgers.edu/~weibel/archive/papers-dir/RognesWeibel.pdf#page=22"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+              "locator": "Why reducible points contribute zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-STRICT-MINUS-ONE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the pairing of strict groups and vanishing for W(2) over rings of 2-integers.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1313651,7 +1314042,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
+          "sha256": "69a36b151bc50dd86feffb25233101ac7448b1cfee06ae5dbb75525e5e3b67d9",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-ADDITIVE",
@@ -1313706,7 +1314097,7 @@
             {
               "locator": "Proposition (Full Hecke quotient with odd additive places).",
               "kind": "proposition",
-              "line": 70,
+              "line": 74,
               "title": "Proposition (Full Hecke quotient with odd additive places).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-ODD-ADDITIVE-COMPARISON"
@@ -1313716,7 +1314107,7 @@
             {
               "locator": "Lemma (Twisted tangent estimate).",
               "kind": "lemma",
-              "line": 275,
+              "line": 279,
               "title": "Lemma (Twisted tangent estimate).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TWIST-TANGENT"
@@ -1313726,7 +1314117,7 @@
             {
               "locator": "Lemma (Primewise degree comparison).",
               "kind": "lemma",
-              "line": 378,
+              "line": 382,
               "title": "Lemma (Primewise degree comparison).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TWIST-DEGREE"
@@ -1313736,7 +1314127,7 @@
             {
               "locator": "Proposition (Full Atkin–Lehner factor for real two-division).",
               "kind": "proposition",
-              "line": 478,
+              "line": 482,
               "title": "Proposition (Full Atkin–Lehner factor for real two-division).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-REAL-ATKIN-LEHNER"
@@ -1313746,7 +1314137,7 @@
             {
               "locator": "Theorem (Cyclic cubic class criterion).",
               "kind": "theorem",
-              "line": 526,
+              "line": 530,
               "title": "Theorem (Cyclic cubic class criterion).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CYCLIC-CLASS"
@@ -1313756,7 +1314147,7 @@
             {
               "locator": "Proposition (Congruences with fixed dyadic representation).",
               "kind": "proposition",
-              "line": 692,
+              "line": 696,
               "title": "Proposition (Congruences with fixed dyadic representation).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-FIXED-DYADIC"
@@ -1313766,7 +1314157,7 @@
             {
               "locator": "Proposition (Conditional dyadic test).",
               "kind": "proposition",
-              "line": 808,
+              "line": 812,
               "title": "Proposition (Conditional dyadic test).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-DYADIC-TEST"
@@ -1314316,6 +1314707,85 @@
               "title": "Proposition (Mixed ramified targets).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "sha256": "135d9d7cbfd1046624332e09a8a0e60164947003f2752997e7b8c855373a48ce",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-TAME-TWO",
+            "SRC-HECKE-WATKINS-TAME-TWO",
+            "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-WATKINS-DYADIC-TEST",
+            "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+            "ARITH-HECKE-WATKINS-TWIST-DEGREE",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-INERTIAL-TYPES",
+            "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
+            "EXT-HECKE-WATKINS-PT-BLOCK"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests.",
+          "statements": [
+            {
+              "locator": "Theorem (Tame cubic inertia and its twists).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Tame cubic inertia and its twists).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TAME-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_CYCLIC.md",
+          "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE",
+            "SRC-HECKE-WATKINS-CYCLIC",
+            "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
+            "EXT-HECKE-WATKINS-STRICT-MINUS-ONE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-WATKINS-CYCLIC-CLASS",
+            "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+            "ARITH-HECKE-WATKINS-SIGNED-TWO",
+            "ARITH-HECKE-WATKINS-TAME-TWO",
+            "ARITH-HECKE-WATKINS-TWIST-DEGREE",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-SAITO-COMPATIBILITY",
+            "EXT-HECKE-WATKINS-PT-BLOCK",
+            "SRC-HECKE-WATKINS-ADDITIVE",
+            "SRC-HECKE-WATKINS-LOCAL-DEFECT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Internal written proof using a weight-zero complex and evaluation at the elliptic projector. The argument uses marked FM propagation at distinct residual characters and strict negative-twist vanishing. Uses chart (T) at inert 2 with order-three inertia.",
+          "statements": [
+            {
+              "locator": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE"
               ],
               "mapping_kind": "exact-statement"
             }

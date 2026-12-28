@@ -68941,7 +68941,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.
+**Authored scope assessment:** With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Other wild dyadic cases remain open. The new proofs await independent review.
 
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
@@ -116073,6 +116073,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 run for incidence and templates with local valuation examples. Analytic estimates, group arguments and local lifting are written proofs. Independent audit remains open.
 
+### ARITH-HECKE-WATKINS-TAME-TWO
+
+[Watkins for S3 image at dyadic defects three and six](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** For E/Q with S3 two-division image and potentially good dyadic inertia of order 3 or 6, v2(m_E)≥s(E)+β−1 with β from (9) on E. At order three the four residual cases all have c−γ=2 and ε=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests.
+
+### ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE
+
+[Cyclic cubic image at semistable two or cubic inertia and their twists](arithmetic/HECKE_WATKINS_CYCLIC.md)
+
+**Exact scope:** For E/Q with cyclic cubic K=Q(E[2]) and a twist at 2 that is semistable or has inertia of order three, v2(m_E)≥s(E)+ℓ−1 for ℓ ramified primes of K. No class-rank or unit-signature hypothesis. Includes ℓ=1, σ=1, h_K=2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using a weight-zero complex and evaluation at the elliptic projector. The argument uses marked FM propagation at distinct residual characters and strict negative-twist vanishing. Uses chart (T) at inert 2 with order-three inertia.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -119475,9 +119503,9 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
 - **GAP-ARITH-SERRE-ONE-ADDITIVE** (mathematical; open): Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS** (verification; open): Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.
-- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO** (mathematical; open): Treat potentially good dyadic inertia of orders 3, 4, 6, 8 and 24 beyond the quadratic untwisting argument.
-- **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE** (mathematical; open): Cyclic cubic two-division fields outside the class bounds (7) and (7a), including possible even class number with one odd additive prime.
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, integral and infinitesimal comparison, twisted tangent, degree formula, cyclic descent and conditional dyadic test.
+- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO** (mathematical; open): Treat the remaining potentially good dyadic inertia orders 4, 8 and 24. Orders 3 and 6 have a separate internal argument.
+- **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE** (mathematical; open): Cyclic cubic image outside (7a) at dyadic types with neither a semistable nor an order-three twist. Bound (C) has no class restriction in the treated types.
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image.
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.
@@ -119703,9 +119731,9 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI — verification; open.** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md)
 - **GAP-ARITH-SERRE-ONE-ADDITIVE — mathematical; open.** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS — verification; open.** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO — mathematical; open.** [Can the dyadic test be met for all remaining S3 curves?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
-- **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE — mathematical; open.** [How can the remaining cyclic cubic class directions be controlled?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the Watkins extensions and exact scope of their inputs.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO — mathematical; open.** [Can the dyadic test be met for S3 inertia of orders 4, 8 and 24?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE — mathematical; open.** [How can one treat cyclic cubic image at the remaining wild types beyond (7a)?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the Watkins extensions, including the dyadic sign chart and the invariant functional on the elliptic projector.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
 - **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](arithmetic/ABELIAN_TORSION_GROWTH.md)

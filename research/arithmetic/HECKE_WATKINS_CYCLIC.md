@@ -1,0 +1,628 @@
+# Cyclic cubic two-division and the elliptic congruence exponent
+
+**Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists).**
+
+Let \(E/\mathbf Q\) have cyclic cubic two-division field \(K\) and be
+semistable up to quadratic twist at 2 or have potentially good
+reduction there with inertia of order 3 or 6. Let \(\ell\) count the primes
+ramifying in \(K\). With the Fontaine–Mazur preprint input (FM) and
+the local and modular inputs of the
+[additive comparison](HECKE_WATKINS_ADDITIVE.md), and for orders
+3 and 6 the inputs of the [tame chart](HECKE_WATKINS_TAME_TWO.md),
+one has
+\[
+                        v_2(m_E)\ge s(E)+\ell-1.                       \tag{C}
+\]
+There is no class number or signature hypothesis. This includes
+\(\ell=1,\ \sigma=1,\ h_K=2\). The argument is internal. It needs
+independent review, especially of the invariant complex, its
+normalization at the elliptic point and the use of FM at reducible
+residue. The other genuinely additive dyadic types remain separate.
+
+The residual characters become distinct over \(\mathbf F_4\). Keep
+both off-diagonal spaces until **after** forming the complex of the
+global equations. Taking weight zero then retains their products.
+A functional on the top term gives an integral linear functional on
+the invariant ring. We compute its denominator on the specific
+elliptic projector. Two powers of two are spent passing from the
+framed tangent count to that denominator. The dyadic factor supplies
+a functional vanishing on the reducible packets without any further
+division by two.
+
+## Which class directions and which products
+
+First suppose there is a semistable twist at 2. The
+[last section](#cyclic-image-with-cubic-inertia-and-its-twists)
+gives the changes for cubic inertia. Here \(s(E)\) is the binary
+dimension of the 2-Selmer group and \(m_E\) is the least modular
+degree. Write \(h_K=\dim_{\mathbf F_2}\mathrm{Cl}(K)[2]\).
+Use the [untwisting in (7)](HECKE_WATKINS_ADDITIVE.md#cyclic-cubic-image).
+Thus \(E=F^{(D)}\), where \(F\) is semistable at 2, the odd
+additive set \(U\) consists of the \(\ell\ge1\) ramified primes,
+and \(R\) consists of \(r\) odd multiplicative primes. Put
+\(\delta=1\) at multiplicative 2 and 0 at good 2. The residual
+module \(V\) is trivial locally at 2 and at \(R\), and good 2 is
+ordinary. Use \(S=\{2,\infty\}\cup R\cup U\).
+
+Let \(P\subset H^1(G_{\mathbf Q,S},V)\) impose just these conditions
+at 2. At good 2 both coordinates must be unit Kummer characters.
+At multiplicative 2 the pairing with the toric point must be a unit
+character. Write \(d=\dim_{\mathbf F_2} P\). There is **no** condition
+at infinity or at \(R\). In particular all square-norm virtual units
+(classes of elements with even valuations everywhere finite) occur.
+Their dimension is \(2+h_K\), by the divisor sequence and Dirichlet,
+since one can correct the rational norm by a sign and rational units
+of square norm are squares. More explicitly the norm of a virtual
+unit is a signed square, and \(-1\) has negative norm. All classes
+in \(\mathrm{Cl}(K)[2]\) lift by squaring an ideal. The two
+norm-positive unit dimensions remain in the kernel.
+
+This differs from [Zhou, Lemma 2.1 and Theorem 2.5](https://www.impan.pl/shop/en/publication/transaction/download/product/82552#page=2).
+At split 2 the tame kernel has binary rank
+\(5+\operatorname{rk}_2\mathrm{Cl}(\mathcal O_K[1/2])\).
+For \(h_K=2\) localization can remove the whole class plane. In
+fact the classes above 2 span either zero or all of
+\(\mathrm{Cl}(K)/2\), by cyclic symmetry and the norm relation.
+The two possible ranks in that formula are 7 and 5. We use the
+full virtual units before localization.
+
+There is always a nonzero real test on \(P\), even without a
+mixed-signature unit. Lift the order-three representation of \(V\)
+to the unramified quadratic integer ring acting on a free
+lattice of rank two over \(\mathbf Z_2\), by Teichmüller units.
+Take its difference from \(T_2F\) modulo four, i.e.
+\((\rho_F\widetilde\rho^{-1}-1)/2\bmod2\). Project this matrix
+cocycle along the centralizer \(\mathbf F_4\) onto the plane
+\(V\), using the identification
+\[
+ \operatorname{End}(V)/\mathbf F_4
+      \simeq\operatorname{ad}^0(V)/\mathbf F_2 I\simeq V
+\]
+of the [plane construction](HECKE_WATKINS_ADDITIVE.md#selmer-classes-of-a-different-twist).
+At good 2 each column is the Kummer class of a rational two-torsion
+point, hence has unit coordinates by the split finite flat
+sequence. At multiplicative 2 any nonunit part comes only from the
+upper entry in a Tate basis (the diagonal bits are unramified or
+from \(-1\)). Its projection is in the toric line. Thus the class
+belongs to \(P\).
+
+At the real place conjugation is diagonal \(1,-1\) in an integral
+basis, since its two rational projectors \((1\pm\rho(c))/2\) are
+integral. In the reduced basis \(v_+,v_-\) the difference is
+\(\operatorname{diag}(0,1)\). Subtracting a matrix of order three
+gives plane class \(v_++v_-\) (the two choices differ by a scalar).
+The real Kummer line is \(v_-\), by halving in the complex
+uniformization with rectangular period lattice. For the other real
+twist it is \(v_+\). This proves the claimed nonzero test for either
+twist. With \(G,H,h\) as in (4), killing the additional valuation
+bits gives
+\[
+ s(E)\le d-1+\sum_{p\in G}d_p+|H|+(2-\delta)\mathbf1_{h>0}.           \tag{C1}
+\]
+Indeed use zero valuation at \(G\), allow all at \(H\subset R\)
+(the displayed \(|H|\) can even be dropped), and impose the
+conditions defining \(P\) at 2. Elsewhere use the valuation tests
+of (7). The remaining subspace must satisfy the real test.
+
+In the eigenbasis of a lift of a residual three-cycle the two
+off-diagonal entries of \(\rho_F(c)\) each have valuation one.
+Indeed they are conjugate up to units, and the rank-one projector
+above does not reduce into the field \(\mathbf F_4\). Every
+off-diagonal entry is even. Thus the ideal generated on this
+elliptic lattice by opposite products is **exactly \((4)\)**.
+This is the reducibility-ideal mechanism of
+[Wake–Wang-Erickson, §3.1.4](https://arxiv.org/pdf/1804.06400#page=18)
+in this matrix image. The two projectors are supplied by the
+distinct roots of the chosen element, so opposite products vanish
+precisely when the diagonal entries are characters, equivalently
+the pseudo splits lifting the ordered characters. For the converse
+recover the diagonal entries from the two traces with and without
+the chosen element. Their squarefree-level Eisenstein comparison
+does not apply at 2 here. The ideal calculation alone would give
+the same answer for all \(h_K\).
+
+## The weighted presentation
+
+Extend coefficients to \(O=W(\mathbf F_4)\), enlarging unramifiedly
+if needed. Work with fixed cyclotomic determinant. Diagonalize one
+fixed element \(g_*\) with residual eigenvalues of order three
+in the chosen order, by setting its two off-diagonal entries to
+zero. Retain the diagonal conjugation action modulo scalars,
+parameterized by \(\operatorname{diag}(t,1)\), of weights \(+1,-1\)
+on the upper and lower coordinates. This is a slice for two frame
+coordinates, even over Artin rings, by the unit eigenvalue difference.
+Choose \(g_*\) in an odd inertia group with residual image of order
+three. The two eigenlines at the elliptic point are conjugate over
+\(\mathbf Z_2\). Write \(A\) for the resulting deformation ring.
+Its conditions are as follows.
+
+* At \(U\) impose nothing. At infinity use trace zero and determinant
+  \(-1\), one hypersurface in three variables near the identity.
+* At \(R\) use the signed **new** quotient of the
+  [scalar factor](HECKE_SCALAR_RAISES.md#the-local-factor-with-the-frobenius-root)
+  keeping both signs. The matrices \(P_p,M_p\) give a two-by-four
+  cone of rank at most one with the two prescribed traces and a
+  separate sign square.
+* At 2 take the [scalar ordinary chart](HECKE_WATKINS_LOCAL_DEFECT.md#the-two-dyadic-charts)
+  for good reduction or the [scalar sign chart](HECKE_WATKINS_SEMISTABLE.md#the-signed-dyadic-condition)
+  for multiplicative reduction. This is one two-by-\(l\) cone,
+  \(l=4+2\delta\), with prescribed traces and one mark, with the
+  sign square in the multiplicative case.
+
+All these equations are homogeneous for the torus. Restore all
+cone entries to independent variables, including both diagonal
+entries in each matrix. Denote the ambient power series ring by
+\(L=O[[z,b,c]]\) with weights \(0,+1,-1\), respectively.
+Here \(b,c\) denote lists and \(c\) no longer denotes conjugation.
+Write \(n\) for the total number of variables. The two lists have
+the same length \(m\ge2\). Besides the cone ideals there are
+homogeneous equations \(f\) including traces, signs, real, slice
+and global equations, with
+\[
+                   \# f+\sum_{\rm cones}(l-1)=n-1.                    \tag{C2}
+\]
+Their total weight is zero. In this formula \(l\) is the individual
+column count.
+
+Here are the presentation details. Use the
+[one-frame count](HECKE_WATKINS_ADDITIVE.md#the-equation-count)
+before removing any frame, with \(T=S\setminus U\). Surjectivity
+on \(H^2\) follows from any place of \(U\), independently of
+absolute irreducibility. The multiplication defect and matching
+discrepancy bound the number of global equations over the local
+product by \(g+3(|T|-1)\), with \(g\) relative generators, the
+kernel dimension on \(Z^1\). This is equivariant. On each of the
+three weight summands of \(\operatorname{ad}^0\) the Euler difference
+is zero (the same real term occurs on both sides and the omitted
+odd Euler terms vanish). Thus on weight \(i\) use \(g_i\)
+generators and at most \(g_i+|T|-1\) equations, by the same
+pushout, with coordinates transforming as matrix entries. The
+opposite counts agree by coefficient conjugation. One takes
+homogeneous lifts by projection in finite jets and passage to the
+limit. Pad with zero equations if necessary. The local relative
+dimension is \(3|T|\). Two slice equations now give (C2).
+All prescribed traces and sign squares have weight zero.
+This count makes no assertion that the equations are regular
+on the entire framed space.
+
+Let \(A_0\) denote the weight-zero ring. Invariants are exact by
+coefficient projection, including on finite equivariant modules
+by passage through the homogeneous jets. Thus \(A_0\) is a quotient
+of \(L_0\), the completed ring in \(z\) and the entries
+\(u_{ij}=b_i c_j\) with all two-by-two minors of \(u\). This description
+follows by pairing factors in each monomial and interchanging
+pairs. It also shows every fixed-weight module of \(L\) is finite
+over \(L_0\). Intrinsically \(A_0\) is generated topologically by
+traces and the local marks. Indeed one can first present by
+matrix entries and marks using tangent generation, then take
+invariants. The two projectors from \(g_*\) express individual
+diagonal entries and opposite products as traces of products with
+projectors. The projectors are polynomials in \(g_*\) over the
+trace ring by Hensel. This also applies to the diagonalizing slice
+over coefficient fields.
+
+## Finiteness and characteristic zero
+
+We need finiteness of **invariants** over \(O\). If a special-fibre
+curve exists, normalize after finite extension. Its traces vary
+since the marks are roots of monic polynomials over the trace
+ring (at ordinary 2 use the local Frobenius trace and determinant).
+It lifts after ramification to a matrix curve. Indeed factor a
+nonzero rank-one matrix \(u\) over the DVR using an entry of least
+valuation, and after ramification distribute that valuation so
+both vectors vanish residually. If \(u=0\) use zero vectors. All
+homogeneous relations hold, since one can multiply a relation
+by opposite monomials to reach weight zero, or set both vectors
+zero when \(u=0\). The same argument applies to coefficient points.
+The varying trace must be absolutely irreducible generically.
+Otherwise both characters have trivial inertia at 2 by the local
+charts, and bounded inertia at the finitely many odd primes by
+local class field theory (the wild parts have odd order and the
+tame abelian inertia quotient is finite). By Kronecker–Weber
+they would be constant.
+
+For clarity, use [FM, Proposition 6.1 and §§7.2–4](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
+with the modular seed \(F\), in the **marked** case. As in the
+[additive comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+use the seed side of §7.4, imposing also the constant local pseudo
+at the distinguished place of the first field, as in FM. This
+costs a bounded number of equations. The seed curve enters a
+transverse chart and Lemmas 7.4–5 give potential pro-modularity
+on every component through every transverse residual point.
+Our curve enters such a chart directly. It stays absolutely
+irreducible on the first abelian two-extension. Otherwise an
+invariant line and its translates give a global line, an invariant
+pair permuted transitively, or scalar restriction. The last is
+excluded by distinct residual characters there, the pair by
+trace zero on a quadratic coset, incompatible with the cubic
+residual trace. At the distinguished dyadic place take the
+invariant line supplied by the local rank-one condition (when
+all matrices vanish choose any line). Generate a stable lattice
+by the global orbit over that first field of a vector on the
+line. The orbit spans the ambient vector space by irreducibility,
+and compactness bounds it in a lattice. In the lattice generated
+by this orbit the vector is primitive, since otherwise the whole
+orbit would reduce to zero. Its reduction generates the residual
+representation, so the marked line misses every globally invariant
+residual line. By Proposition 6.1(3),(5) this persists
+under restriction, and transporting the line gives all marked
+lines as in §7.4. This uses no assertion of FM Theorem 7.1 for a
+vertical component. After the further base change the trace
+still varies by the monic trace-of-powers identity. The dyadic
+pseudo is unramified in characteristic two. The
+[scalar-block exclusion](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
+using FM Propositions 4.1–2 now rules it out. Thus \(A_0\) is
+finite by complete Nakayama.
+
+At irreducible characteristic-zero points, FM Theorem 1.1 and
+the [generic argument with unrestricted odd places](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+give weight-two packets. CM is impossible by the same quadratic
+coset test. At \(R\) and at multiplicative 2 the prescribed
+eigenvalues exclude zero monodromy by purity. At \(U\) use the
+same Swan bound and depletion. Newton–Thorne and the local
+infinitesimal arguments there and in the
+[signed comparison](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order)
+give only conjugations. All marks are simple. In the slice this
+leaves exactly the one-dimensional torus orbit, free at these
+points, since opposite nonzero entries occur. On inverting a
+nonzero product the weight spaces are trivialized by a unit of
+weight one, so the invariant points are simple. In detail the
+entries on a fixed-weight component are polynomials in a chosen
+weight-one unit and its inverse over localized invariants.
+Infinitesimal invariant lifts therefore lift to matrices, fixing
+that unit at its given value. Matrix identities and continuity
+can also be checked by the convergent expansions in \(z,u\) times
+finitely many fixed-weight monomials. Thus on the product of
+these field factors the integral image of \(A_0\) is a quotient
+of the full Hecke order. Send good traces to their values by
+Chebotarev, odd signs and \(U_2\) at multiplicative 2 to the
+marks and \(U_p\) at \(U\) to zero. At good 2 the unramified
+unit root is recovered by Hensel from \(T_2\). The traces and
+marks generate as above.
+
+
+## The integral functional
+
+Form the tensor complex \(D_\bullet\) over \(L\) of the Koszul
+complex on \(f\) and one Eagon–Northcott resolution per generic
+two-by-\(l\) cone. Take **weight zero term by term** to obtain
+\(C_\bullet\) over \(L_0\). Its length is \(N=n-1\) and
+\(H_0=A_0\). All homologies are finite over \(O\). Indeed before
+taking invariants they are finite modules killed by the equations
+and the cone ideals, since these act null homotopically on the
+corresponding resolutions. Fixed weights are finite over \(A_0\).
+No vanishing of the higher homologies is needed.
+
+For clarity the cone resolution has term in degree \(j\ge1\)
+given by the exterior power of \(j+1\) columns, the divided power
+of degree \(j-1\) on the dual rows and the dual row determinant.
+The differential deletes a column and contracts by it, with
+alternating signs, ending in the minors. This is the maximal-minor
+resolution (Eagon–Northcott, *Ideals defined by matrices and a
+certain complex associated with them*, exactness criterion).
+Here is a direct exactness check. Away from the vertex reduce a
+unit pivot to a single 1 in its row and column by invertible
+operations. The differential deleting the pivot column pairs
+every wedge without that column with the wedge including it and
+one additional first dual row, by a unit. Cancel these pairs
+(filter by the number of nonpivot columns). The remaining wedges
+contain the pivot and only second dual rows, giving the Koszul
+resolution on the remaining second-row variables. Thus positive
+homology is supported at the vertex. At a minimal prime of the
+union of its supports, positive homology has finite length and
+the regular local ring has depth at least \(2l\). Starting at
+the top, the kernel of the first map must vanish since a free
+module has no finite-length submodule. Its cokernel has depth
+at least \(2l-1\). Repeat down the complex by the depth lemma,
+always with positive depth, proving exactness. The tensor
+of the cone resolutions is exact off degree zero as the variables
+are disjoint and the cones flat. Use row weights \(1,0\) and
+column offsets \(-1,0\) for each pair, so the entries have the
+conjugation weights. In each top term select the divided-power
+basis vector with equal row multiplicities \((l-2)/2,(l-2)/2\).
+It has weight zero (column offsets sum to \(-l/2\), the two
+row contributions total \(1+(l-2)/2\) in the entry convention).
+Select the tensor of these components and the top Koszul basis.
+Projection defines an \(L_0\)-linear map \(C_N\to L_0\).
+
+Here are details on the normalization that converts this map
+into an integral residue. Write
+\(B=O[[z,(u_{ij})]]\) with independent entries, of relative
+dimension \(a\), and \(q=a-N=(m-1)^2\). The Segre quotient
+\(L_0\) has an integral canonical class in
+\(\operatorname{Ext}^q_B(L_0,\Omega_B^a)\), with continuous
+relative differentials, given off the vertex by
+\[
+  \omega=\iota_{\mathcal E}\Omega,\qquad
+  \mathcal E=\sum b_i\partial_{b_i}-\sum c_i\partial_{c_i},
+  \qquad\Omega=dz\,db\,dc .                                          \tag{C3}
+\]
+Indeed start over the polynomial ring. On any \(u_{ij}\ne0\)
+one has a free multiplicative coordinate \(b_i\) and quotient
+coordinates \(z,b_k/b_i\ (k\ne i), b_i c_j\) (all columns).
+The equal list sizes give \(\Omega=\pm d\log b_i\wedge\omega\)
+with \(\omega\) the ordinary coordinate volume there. This is
+the adjunction identification of Ext by the Koszul resolution on
+the solved minor equations. To check extension across the vertex,
+the square Segre ring is Cohen–Macaulay. Over a field its degree
+\(d\) piece for \(d\ge0\) is the space of sections of
+\(\mathcal O(d,d)\) on the product of two projective
+\((m-1)\)-spaces. The Čech complex of the \(u_{ij}\) away from
+its initial term in each degree computes the cohomology of that
+bundle. Negative degrees have no sections, and intermediate
+cohomology vanishes by the projective space formula and Künneth
+(the two equal twists cannot give one top and one degree-zero
+factor). This gives full depth at the vertex. Flatness by the
+monomial basis gives the assertion over \(O\). The canonical
+module has full depth there too, by dualizing a length-\(q\)
+free resolution over the regular ambient ring and dualizing back.
+Since \(2m-1\ge3\), the section extends by depth. Complete the
+resulting Ext class. The same pivot formulas hold in continuous
+differentials on the completed ring.
+
+Place chain degree \(i\) in cohomological degree \(-i\). Projection
+on top followed by this class gives
+\[
+ C_\bullet\longrightarrow L_0[N]\longrightarrow \Omega_B^a[a].
+\]
+The composite corresponds to an integral \(O\)-linear functional
+\(\Lambda:A_0\to O\). Here is an explicit justification of the
+duality used in this assertion. For a finite \(O\)-module \(M\)
+with continuous local \(B\)-action the Ext groups into \(\Omega_B^a\)
+vanish below \(a\) and in degree \(a\) give
+\(\operatorname{Hom}_O(M,O)\). For free \(M\) use the Koszul
+resolution on \(X_i\otimes1-1\otimes X_i|_M\) on \(B\otimes_O M\),
+where \(X_i\) are the variables of \(B\). Evaluation in each
+variable is exact by power series division since the actions are
+topologically nilpotent. Dualize and evaluate the transpose matrices
+in the same way, pairing with the coordinate volume. For torsion
+use a composition series and the regular local Koszul resolution
+of the residue field, then separate free quotient from torsion.
+Truncation by homology now gives the assertion, since contributions
+of \(H_i\) for \(i>0\) in total degree \(a\) or \(a-1\) involve
+Ext below \(a\). This construction commutes with localization at a
+generic section. On a simple section it pairs the Koszul complex
+on translated coordinates with their volume with value one.
+Replacing the equations by a different regular system thus divides
+the numerator by the corresponding Jacobian determinant. These
+statements follow also by comparing top exterior powers in the
+two Koszul resolutions.
+
+### Why reducible points contribute zero
+
+We show the composite above is zero locally over every reducible
+characteristic-zero point, including possible thickening. Choose
+the diagonal representative, with lines ordered for this paragraph
+so the cyclotomic line at 2 is first. Both characters are globally
+finite order times powers 1 and 0 of the cyclotomic character.
+Indeed their restrictions on dyadic inertia have this form by
+the chart. Removing the powers leaves characters of bounded
+conductor by abelian class field theory. The ratio for the lower
+entry is consequently \(\theta\chi_{\rm cyc}^{-1}\) with \(\theta\)
+finite order.
+
+There is no lower off-diagonal tangent in the slice at this
+diagonal point. Locally at 2 such a deformation is a coboundary,
+since the distinguished image line lifts by the nonzero trace
+of a cone matrix and projecting away its shear kills the lower
+entry. Globally, after restriction to a number field splitting
+\(\theta\), we have a class in \(H^1(-,\mathbf Q_2(-1))\) trivial
+at 2. At every odd place the local group is zero by local duality
+and Euler characteristic. Thus it is unramified outside 2 and
+strict there. This strict group vanishes by
+[Rognes–Weibel, Theorems 4.9(a) and 4.10](https://sites.math.rutgers.edu/~weibel/archive/papers-dir/RognesWeibel.pdf#page=22)
+with \(i=2,\ \ell_{\rm coeff}=2\) over the ring of 2-integers.
+Indeed the dual strict group for \(\mathbf Q_2/\mathbf Z_2(2)\)
+is zero. Pass to rational coefficients by clearing denominators
+and killing any local torsion, and descend by corestriction.
+The slice kills the remaining coboundary by the eigenvalue
+difference at \(g_*\). There is no independent lower mark. The strict vanishing used
+here is \(\ker\beta^1(R;\mathbf Z_2(-1))=0\) in the notation of
+Rognes–Weibel, dual to \(\ker\beta^2(R;\mathbf Q_2/\mathbf Z_2(2))\).
+The integral local class at each real place is also killed by
+multiplication by two.
+
+For the scheme-theoretic consequence, localize the weight modules
+at the corresponding prime of \(L_0[1/2]\), which has \(u=0\).
+Each lower-weight equation of weight \(-1\) is a linear combination
+of the \(c_j\) with invariant coefficients, using here the ordering
+just chosen. Their coefficient matrix at the diagonal point has
+full column rank by the tangent vanishing, including the minors
+among the equations. Hence **all** \(c_j\) belong to the localized
+equation ideal, with homogeneous expressions. This argument only
+inverts invariant units at that point.
+
+In the dyadic cone choose the first entry in the first column
+of a matrix of nonzero trace at the diagonal point as pivot.
+It is an invariant unit there. With pivot invertible the resolution
+reduces to the Koszul resolution on the \(l-1\) pivot minors.
+The top comparison to the divided-power basis has coefficients
+up to signs
+\[
+                       x^{l-2-j}y^j,\qquad 0\le j\le l-2,             \tag{C4}
+\]
+where \((x,y)\) is the pivot column. Indeed subtract multiples of
+the pivot column to clear its row and use the shear sending its
+line to the first axis. In this basis the Koszul comparison in
+degree \(i\) sends the wedge on the other \(i\) columns to the
+wedge including the pivot times \(x^{i-1}\) and the repeated
+second dual row, by the contraction differential. Undoing the
+shear gives (C4), possibly reversing the order. The divided
+powers give no binomial multipliers. This comparison is a homotopy
+equivalence of the two resolutions, equivariantly with a homogeneous
+pivot (one can lift homogeneous bases through the exact complexes).
+
+Thus the selected middle coefficient is in the lower-entry ideal.
+It makes the top projection null homotopic after localization.
+Indeed express that coefficient in the full equation ideal as
+above. Multiplication by any generator is homotopic to zero on
+the tensor complex, by Koszul contraction or lifting the zero
+map on the resolved cone quotient. Composing with the other top
+projections gives the desired homotopy, taking the weight-zero
+part of each map with its source and target shifts. All these
+operations use only fixed-weight modules over localized invariants.
+The same reasoning works if the two lines were exchanged, since
+the middle coefficient is symmetric. This proves vanishing without
+assuming reducedness at Eisenstein points.
+
+### Evaluation at the elliptic point
+
+At the elliptic section every cone has a pivot of valuation \(a_p\)
+at \(p\in R\) as in (9), and of valuation 1 at 2. In each case
+the two entries of a least-valuation column have the **same**
+valuation. Indeed the common image line is defined over
+\(\mathbf Q_2\) in the original binary lattice, and its primitive
+vector has both coordinates units in the conjugate eigenbasis.
+Take a pivot in that column. Form a matrix \(J\) of \(n-1\) rows
+in the \(n\) ambient coordinates by differentiating \(f\) and
+the pivot minors on each cone, dividing each of the \(l-1\)
+minor rows by \(2^{a_p}\), with \(a_2=1\). These rows are integral.
+In characteristic zero the kernel is the orbit line by the
+infinitesimal comparison, hence all rows are independent by (C2).
+The orbit vector has entry ideal \((2)\). All nonzero weights
+vanish residually, and the conjugation calculation with \(F[4]\)
+(or the real cone coordinates themselves) gives an entry of
+valuation one.
+
+Let \(j_0\) be the minimum valuation of maximal minors of \(J\).
+On the product-inverted chart the complexes reduce to the Koszul
+complex on the transverse equations. The selected top component
+evaluates by (C4) with valuation \((l-2)a_p\) per cone. Before
+row division the cofactor vector of the equations is a multiple
+of \(\mathcal E\) with multiplier of valuation
+\(j_0+\sum(l-1)a_p-1\), by primitivity of \(\mathcal E/2\).
+Equivalently wedge the undivided rows and compare with (C3).
+This multiplier is the Jacobian on the quotient in the chosen
+volume. For weighted equations this computation can be made by
+dividing each by a weight-one coordinate to its weight on that
+open set. Their differentials at the zero acquire only the
+corresponding powers, cancelled by the top basis transformation
+in (C4) and the weight-zero choice. Hence for the elliptic
+projector \(e_F\) in the generic invariant algebra we obtain
+\[
+             -v_2\Lambda(e_F)=j_0+\sum_{\rm cones}a_p-1.              \tag{C5}
+\]
+In particular the orbit contributes a **loss** of one.
+No primitivity of a projected linear form on the entire Hecke
+block is presumed.
+
+Since the reducible factors contribute zero, \(\Lambda\) descends
+integrally to the image on irreducible packets. Indeed an element
+in the kernel has value zero after inverting two and the target
+is torsion free. The normalized projector at the exact-level
+elliptic form maps to \(e_F\) by trace separation and the chosen
+marks. Its denominator in the full Hecke order is at least (C5).
+Apply [Agashe–Ribet–Stein, Theorem 2.1 and Remark 5.3](sources/agashe-ribet-stein-modular-degree-congruences.pdf)
+as in (2), since \(4\nmid N_F\), and factor through the optimal
+curve. This bounds \(v_2(m_F)\) from below by (C5).
+
+## Binary nullity and the degree
+
+Before imposing the divided rows we obtain the following dimension
+of binary solutions to the differentials of \(f\), at least
+\[
+                        d+(r+\ell+1+\delta)+(r+1).
+\]
+In fact lift \(P\) by the trace-zero plane section, add scalar
+characters supported on \(-1,R,U\) and also 2 if \(\delta=1\),
+and vary the \(r+1\) marks independently. At scalar ordinary 2
+the unit-entry test follows from the
+[ordinary equations](HECKE_WATKINS_LOCAL_DEFECT.md#the-two-dyadic-charts).
+At scalar multiplicative 2 and the odd scalar places all binary
+matrix characters are allowed with these marks. At infinity
+trace zero follows from the determinant. Adjust representatives
+uniquely by the two off-diagonal coboundaries at \(g_*\). There
+is no further loss from a trace-one conjugation since the global
+centralizer contains a trace-one matrix. Thus these are independent
+actual dual-number solutions.
+
+Charge three rows at each odd cone and three at good 2. At
+multiplicative 2 charge at most four of the five. In a Tate basis
+the divided rows are \(w_1dY_i-w_i dY_1\) for \(2\le i\le6\)
+as in [the five-row computation](HECKE_WATKINS_SEMISTABLE.md#the-five-dyadic-rows).
+Here \(dY_5=0\) on our subspace because the lower left entry on
+the generator dual to 2 is the valuation bit of the pairing with
+the toric point. Also \(w_5=0\bmod2\), since that generator fixes
+\(i=\sqrt{-1}\) and its cyclotomic difference is divisible by four.
+These ranks are basis independent. The span of the divided pivot
+rows is the span of all minor differentials divided by the common
+entry depth, by elimination with a minimum-depth pivot.
+
+It follows that the binary kernel of \(J\) has dimension at least
+\(d+\ell-r-1\). Each maximal minor therefore has valuation at
+least \(d+\ell-r-2\), losing one for the rectangular matrix.
+Since \(\sum a_p\ge r+1\), (C5) gives
+\[
+                            v_2(m_F)\ge d+\ell-r-2+r+1-1
+                                         =d+\ell-2 .
+\]
+Finally [the twist increments (4)–(5)](HECKE_WATKINS_ADDITIVE.md#degree-change-and-proof-of-the-theorem)
+cover every localization cost of (C1). This proves (C).
+\(\square\)
+
+For the case \(\ell=1,\ \sigma=1,\ h_K=2\), \(d\ge4\) already from
+virtual units, so the argument gives at least three powers of
+two on the base eigenline even before any extra allowed
+valuation directions.
+
+## Cyclic image with cubic inertia and its twists
+
+Untwist the odd additive primes unramified in \(K\) as before
+and take the dyadic order-three base by DFV. Use \(F\) for this
+base. By the [local classification](HECKE_WATKINS_TAME_TWO.md#local-models-and-the-weil-extension)
+the local image on \(V\) is unramified \(C_3\), since neither
+a transvection nor local \(S_3\) can occur. Now let \(P\) impose
+**no** test at 2 and \(d=\dim P\). The mod-four real class
+still belongs to \(P\). Thus (C1) holds without any dyadic loss.
+
+In the weighted presentation replace the dyadic cone and mark
+by [chart (T)](HECKE_WATKINS_TAME_TWO.md#varying-the-framed-lattice)
+in the actual global frame. Its two matrices have conjugation
+weights and its scalar parameter and five equations have weight
+zero. It has relative dimension four as required. Use the same
+two global slice equations. The equation count (C2) is unchanged.
+There are no FM marks since the local character ratio is nontrivial.
+The [unmarked propagation and distinct-character exclusion](HECKE_WATKINS_TAME_TWO.md#global-comparison-and-twisting)
+apply directly, using the connected split residual fibre of FM
+Lemma 7.5 for distinct characters. Reducible special-fibre curves
+are constant by the unramified dyadic pseudo as before.
+
+There are **no reducible characteristic-zero points**, by the
+irreducible dyadic Weil representation. Use the same generic
+infinitesimal argument with this chart. All packets have the same
+dyadic representation with \(U_2=0\). Thus use (8) with
+\(\epsilon=0\) in place of Agashe–Ribet–Stein. The integral Hecke
+image is generated by traces and the remaining marks. If working
+over \(O\), the same projector comparison follows by taking the
+image of the original integral Hecke order on these packets and
+all their coefficient conjugates. Its integral projector maps
+to the one tested by the \(O\)-linear functional.
+
+Use (C3)–(C5) with only the odd cones, allowing their tensor
+product to be empty. Include the five dyadic equations among
+\(f\). At the elliptic point four differential rows are primitive
+after elimination and one has common factor 2 by the gradient
+calculation for \(bc=4v(S)\). Divide the latter by 2, adding
+one to the right of (C5) for this division. The five rows
+thereafter impose exactly the saturated dyadic tangent. Before
+requiring saturation we can start with the entire unrestricted
+local representation problem at 2. On cocycles the cost of
+requiring the saturated subspace is at most \(7-4=3\), by the
+dimension in (9) with \(d_2=0\). For any surviving cocycle the
+dyadic coordinates exist uniquely because the chart is a framed
+quotient. Equivalently first select the global binary deformations
+meeting this local subspace, then use their images in the
+presentation. The \(d\) plane dimensions, \(r+\ell+2\) scalars
+and \(r\) odd marks consequently leave nullity at least
+\(d+r+\ell+2+r-3-3r=d+\ell-r-1\).
+Thus the degree exponent at \(F\) is at least
+\[
+               d+\ell-r-2+\sum_R a_p+1-1\ge d+\ell-2 .
+\]
+The odd twist factors are those of (4), while the dyadic factor
+is nonnegative by the [order-six transfer](HECKE_WATKINS_TAME_TWO.md#global-comparison-and-twisting)
+using Tang v1 Proposition 2.6. For clarity, if the twist at 2
+is unramified the factor is zero, and otherwise both squared
+coefficient series there are 1. The odd isogeny argument at the
+base uses only transitivity. Combining with the real test proves
+(C) in these cases also. \(\square\)

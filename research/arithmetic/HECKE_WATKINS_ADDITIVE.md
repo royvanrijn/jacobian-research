@@ -19,9 +19,13 @@ There are no restrictions at odd primes. In particular every quadratic
 twist of every semistable elliptic curve over \(\mathbf Q\) satisfies
 Watkins's rank divisibility, using Tang in the rational two-torsion case.
 For a curve with just one additive prime \(p\ge5\), (1) covers the entire
-absolutely irreducible case. A separate [cyclic bound](#cyclic-cubic-image)
-covers, in particular, the case of odd class number of the cyclic
-two-division field.
+absolutely irreducible case. The [cyclic invariant calculation](HECKE_WATKINS_CYCLIC.md)
+gives \(v_2(m_E)\ge s(E)+\ell-1\) for cyclic cubic image with
+the same dyadic hypothesis or dyadic defect 3 or 6, without a
+class-number restriction.
+It strengthens the elementary [class criterion](#cyclic-cubic-image).
+For \(S_3\) the [order-three chart and its twists](HECKE_WATKINS_TAME_TWO.md)
+give \(v_2(m_E)\ge s(E)+\beta-1\) at dyadic defects 3 and 6.
 
 This is an internal argument. It uses the preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
@@ -674,7 +678,7 @@ at 3. No new inequality per odd type is needed for \(S_3\).
 |---|---|---|
 | Special twist | 4, 6 | Untwist to multiplicative, covered by (1) |
 | \(e=2\) | 4, 6 | Untwist to good, covered by (1) |
-| \(e=3,6\) | 2, 4, 6 | \(\tau_{\rm sc,2}(5,1,3)\) and its quadratic twists |
+| \(e=3,6\) | 2, 4, 6 | [\(\tau_{\rm sc,2}(5,1,3)\) and its quadratic twists](HECKE_WATKINS_TAME_TWO.md) |
 | \(e=4\) | 8 | \(\tau_{\rm ps,2}(1,4,4)\) or \(\tau_{\rm sc,2}(5,4,4)\), each with or without \(\varepsilon_{-4}\) |
 | \(e=8\) | 5, 6 | \(\tau_{\rm sc,2}(d,3,4)\), \(d=-4,-20\), with \(\varepsilon_8\) at 6 |
 | \(e=8\) | 8 | \(\tau_{\rm sc,2}(-4,6,4)\) with or without \(\varepsilon_{-4}\) |
@@ -856,25 +860,20 @@ are obtained.
 
 ## Remaining obligations
 
-* For \(S_3\) and the remaining dyadic rows prove the chart,
-  special-fibre finiteness, generic comparison and the inequality
-  in (9). A supercuspidal inertial type can require a choice of
-  extension to the Weil group. In principal series the unramified
-  parameter may vary. A proof with varying local representations
-  needs integral control of the corresponding cusp factors in the
-  order. The CM exception in Newton–Thorne 5.4 also needs checking
-  at additive 2. A finite list of inertial types alone does not
-  provide these comparisons.
-* For cyclic image beyond (7), even the single odd additive prime
-  case can leave a class-group term. Over \(\mathbf F_4\) the
-  residual representation splits into two different characters.
-  Its centralizer over \(\mathbf F_2\) has dimension two. Off-diagonal
-  extension directions have zero trace to first order at the split
-  representation. Thus neither the strict three-equation slice nor
-  trace generation in the \(S_3\) proof carries over. One needs a
-  global argument for those directions or a different class-group
-  bound. This is a separate obstacle to a purely local reduction.
+* For \(S_3\) the remaining dyadic inertia orders are 4, 8 and
+  24. Prove the chart, special-fibre finiteness, generic comparison
+  and numerical inequality in (9) for these rows. Varying local
+  parameters require integral control of the corresponding cusp
+  factors. Check the CM alternative of Newton–Thorne 5.4 per type.
+* For cyclic image outside these dyadic results, (7a) remains a
+  sufficient test. The [invariant argument](HECKE_WATKINS_CYCLIC.md)
+  uses an ordinary or signed cone or the order-three chart. Further
+  extension requires an
+  integral top functional and a tangent estimate for the actual
+  dyadic chart, with a compatible modular-degree comparison.
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
-  argument and the cusp calculation. No formal verification or
-  independent replay is claimed.
+  argument and the cusp calculation. For the two extensions also
+  audit the compact sign module, lattice variation, saturated lines,
+  marked propagation and integral residue on the elliptic projector.
+  No formal verification or independent replay is claimed.
