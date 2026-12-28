@@ -175,9 +175,9 @@ function field. Nilpotents and changes of lattice do not enter.
 Generic global representations are absolutely irreducible by
 residual absolute irreducibility, including for principal series.
 Use [FM Theorem 1.1 and the generic comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
-with Saito's local compatibility and purity. The dyadic conductor
+with [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf). The dyadic conductor
 is exactly \(n\), \(U_2=0\), and each odd new condition forces
-nonzero monodromy by purity. At \(U\) the Swan bound gives level
+nonzero monodromy by the excluded pair test in that comparison. At \(U\) the Swan bound gives level
 dividing the target and the depleted vector realizes \(U_p=0\).
 Infinitesimal differences lie in adjoint \(H^1_f\), by the odd
 place calculation there and by restriction to a crystalline

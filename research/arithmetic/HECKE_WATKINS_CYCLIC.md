@@ -201,6 +201,134 @@ projectors. The projectors are polynomials in \(g_*\) over the
 trace ring by Hensel. This also applies to the diagonalizing slice
 over coefficient fields.
 
+## Fields for the strict Selmer bound
+
+**Lemma (Cubic strict Selmer bound).**
+Fix \(k=\mathbf F_4\), a character \(\alpha\) of order three over
+\(\mathbf Q\) with field \(K\), and a finite odd set \(\Sigma\)
+containing all its ramified primes. The character is even and
+unramified at two. There exist totally real abelian two-extensions
+\(A\subseteq B\) of the rationals, split completely at two, with
+\(d_A=[A:\mathbf Q]\) arbitrarily large. Allow the real and dyadic
+places and all primes over a common enlarged rational odd set
+in both fields, keeping the odd counts \(u_A,u_B\) bounded. Put
+\(d=[B:\mathbf Q]\) and \(u=u_B\).
+
+If \(\alpha_2\ne1\) take \(A=B\) without marks. Otherwise mark
+all \(m=[B:A]\) places over one dyadic place of \(A\), with \(m\)
+also arbitrarily large. For either \(\beta=\alpha^{\pm1}\), classes
+in \(H^1(G_{B,S_B},k(\beta))\) vanishing on the marks have
+dimension at most \(d+u\) without marks and \(2d-3m+u\) with them.
+Here \(S_B\) consists of the allowed places.
+
+**Proof.** This is the order-three case needed from (26) of
+[FM §6](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf).
+Adapt the change of local conditions there. Squaring coefficients
+interchanges the two problems. Pair opposite characters by cup
+product, multiplication and local invariant. The binary cyclotomic
+twist is trivial, and applying field trace after arbitrary scaling
+recovers perfection and global reciprocity over \(k\). Use
+[Milne, Arithmetic Duality Theorems, I.2.3, I.2.8, I.4.10 and I.5.1](https://www.jmilne.org/math/Books/ADTnot.pdf)
+for duality and Euler characteristics.
+
+Take \(n>a>0\). For any odd prime \(p\) split completely in
+\(E_n=\mathbf Q(\zeta_{2^{n+1}},2^{1/2^n})\), a surjective
+cyclotomic quotient \(\gamma_p\) of conductor \(p\) and order
+\(2^n\) kills complex conjugation and decomposition at two.
+Modulo two it cuts out \(\mathbf Q(\sqrt p)\). Take a new
+such prime \(\ell\) inert in \(K\) with each element of
+\(\Sigma\) a nonsquare modulo \(\ell\). Chebotarev applies by
+odd ramification of every nontrivial product of the square
+roots, and coprimality with \([K:\mathbf Q]\). Initially take
+\(D=\mathbf Q\). In the marked case use \(D=\mathbf Q(\sqrt{q_0})\)
+for a further prime \(q_0\equiv1\bmod8\) inert in \(K\). At
+\(\ell,q_0\) the local \(H^1\) downstairs vanishes by duality
+and the odd Euler formula.
+
+Let \(X\) consist of classes for \(\alpha\) over the rationals
+unramified at every odd prime and zero at two and infinity.
+Take \(t=\dim X\) new primes \(T\) splitting completely in
+\(K E_n D(\sqrt p:p\in\Sigma)\) whose Frobenius evaluations
+identify \(X\) with \(k^T\). Indeed restriction to this field is
+injective by inflation–restriction and averaging over the cubic
+factor, which has no invariants. This works over \(D\) too and
+after adjoining further Galois two-extensions. On restriction
+the classes are homomorphisms, so evaluations separate them.
+Choose a basis of evaluations and apply Chebotarev to the finite
+quotient recording the cocycles and fields.
+
+Put \(\gamma=\gamma_\ell+\sum_{p\in T}\gamma_p\) and reduce
+it to \(\delta\) modulo two. Change the unramified condition at
+every prime of \(T\) to \(k\delta\). Both lines are self-orthogonal,
+by unramified cohomology and by \((b,b)=(b,-1)=1\) at these primes.
+They are distinct and pair perfectly. Pairing a changed class
+with every coefficient conjugate of a class in \(X\) forces it
+to vanish at \(T\). It lies in \(X\) and is zero by evaluation.
+
+In the marked case the changed group over \(D\) with zero
+conditions at both dyadic places is also zero. Any nonzero
+group would have a nonzero fixed class under the involution
+\(\sigma\), descending by inflation–restriction. The real,
+dyadic and changed places split, and inertia is unchanged
+elsewhere except at \(q_0\), where local \(H^1\) downstairs
+is zero. Now allow arbitrary restriction at one dyadic place
+\(w_1\) alone. The resulting \(W\) embeds into the three-dimensional
+local \(H^1\). Its pairing with the coefficient conjugate can
+contribute only at \(w_1\), hence vanishes. Thus \(2\dim W\le3\).
+
+If \(W=kc\ne0\), take one new prime \(r\) inert in \(D\),
+split in \(J=K E_n(\sqrt p:p\in\Sigma\cup T)\), with nonzero
+evaluation of \(c\) over \(D\). Indeed choose \(g\) fixing \(J\)
+inducing \(\sigma\), possible by ramification at \(q_0\).
+On \(G_{JD}\) one has
+\[
+ c((gh)^2)=c(g^2)+(c+\sigma c)(h)
+\]
+since \(\alpha(g)=1\). The sum is nonzero by the complementary
+dyadic supports and restriction is injective. Choose \(h\) giving
+a nonzero value and apply Chebotarev with representative \(gh\).
+The inert Frobenius over \(D\) is the square. Add \(\gamma_r\)
+to \(\gamma\), update \(\delta\), and add \(r\) to \(T\). Quadratic
+reciprocity preserves every old changed line. Pair a new class
+with \(\sigma\bar c\). The dyadic supports are disjoint, and the
+nonzero unramified evaluation at the inert place forces the
+new class to vanish there. It belongs to the old \(W\) with zero
+evaluation, hence vanishes. Conjugate for the other character.
+
+Let \(L\) be cut out by \(\gamma\). It is totally ramified at
+\(\ell\) and every prime of \(T\), with generating Frobenius at
+each prime of \(\Sigma\). Take \(B=DL\) and in the marked case
+\(A=DL_a\) using the degree \(2^a\) subfield, marking over one place
+of \(A\) above \(w_1\). Allow \(\Sigma\cup T\) in both layers.
+The odd counts are at most \(2(|\Sigma|+t+1)\).
+
+A class unramified outside \(S_B\) and zero at every allowed
+place except the marks must vanish. Even free every place above
+\(w_1\) in the marked case to get a stable group. A nonzero
+fixed class for the cyclic two-group would descend to \(D\).
+Over \(T\) the local kernel is exactly \(k\delta\) by total
+ramification and cyclicity. Over \(\ell\) the local \(H^1\)
+over \(D\) is zero, since the residue degree divides two.
+Every other condition descends by unchanged inertia or complete
+splitting. This contradicts the preceding vanishing.
+
+By Poitou–Tate the degree-two localization kernel vanishes
+and localization in degree one onto the marks is surjective.
+Indeed an annihilating dual tuple extended by zero would be
+the localization of a global class just ruled out. Globally
+\(h^0=\chi=0\) by nontriviality and trivial real action.
+Thus \(h^1=h^2\le\sum_{S_B} h_v^2\), with one per real place,
+at most one per odd place and one per dyadic place only in
+the marked case. Subtract three per mark as required.
+
+The [article, Lemma 11.2](../../unpublished/watkins/main.tex)
+illustrates the extra prime with curve 1849.c1. The
+[integer checks](../../unpublished/watkins/verification/fields.py)
+use the stored equation and test the Kummer element at both
+dyadic places and at the inert prime. The general argument does
+not depend on the example.
+
+
 ## Finiteness and characteristic zero
 
 We need finiteness of **invariants** over \(O\). If a special-fibre
@@ -221,14 +349,25 @@ local class field theory (the wild parts have odd order and the
 tame abelian inertia quotient is finite). By Kronecker–Weber
 they would be constant.
 
-For clarity, use [FM, Theorem 5.1 and Proposition 6.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
+For clarity, use [FM, Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
 with the modular seed \(F\), in the **marked** case. As in the
 [additive comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 use the seed side of §7.4, imposing also the constant local pseudo
 at the distinguished place of the first field, as in FM. This
-costs a bounded number of equations. In both layers allow
-all places over the initial odd set and the auxiliary conductors
-of FM §6.4. The seed cuts therefore give finite images at
+costs at most six equations. Indeed modulo each power of the
+maximal ideal divide the finite group through which the trace
+factors by its translation stabilizer. Every element has two-power
+order in this quotient since
+\(T(g^{2^j}h)=T(g)^{2^{j-1}}T(g^{2^{j-1}}h)+T(h)\) and
+\(T(g)\) is residually zero. The trace thus factors through the
+maximal pro-two quotient. Kummer theory gives three generators.
+Kill their traces and the three pairwise product traces. The
+identity at \(j=1\) makes the generators and their pairwise
+products square to one modulo the trace stabilizer. They commute,
+so every element squares to one there. Hence \(T(g)^2=T(1)=0\)
+for every \(g\) and the reduced pseudo is constant.
+Take \(d_A>u_A+6\). In both layers allow all places over
+\(\Sigma\cup T\) from the [field construction](#fields-for-the-strict-selmer-bound). The seed cuts therefore give finite images at
 every allowed odd place upstairs. The seed curve enters a
 transverse chart. Our curve enters such a chart directly. It stays absolutely
 irreducible on the first abelian two-extension. Otherwise an
@@ -269,7 +408,7 @@ the intersections needed have dimension at least \(2d-m+1\).
 In the reducible locus, fix the diagonal characters and the
 global line. A moving transverse line at a mark forces the
 upper extension to vanish locally in the relative tangent.
-The strict Selmer bound (26) of FM Proposition 6.1, one
+The [strict Selmer bound](#fields-for-the-strict-selmer-bound), one
 coboundary, the character dimension at most one by abelian
 Leopoldt and \(1+m\) line parameters give at most
 \(2d-2m+u+3<2d-m+1\). Without marks use \(d+u+3<2d+1\).
@@ -294,7 +433,7 @@ At irreducible characteristic-zero points, FM Theorem 1.1 and
 the [generic argument with unrestricted odd places](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 give weight-two packets. CM is impossible by the same quadratic
 coset test. At \(R\) and at multiplicative 2 the prescribed
-eigenvalues exclude zero monodromy by purity. At \(U\) use the
+eigenvalues exclude zero monodromy by the same Whittaker test. At \(U\) use the
 same Swan bound and depletion. Newton–Thorne and the local
 infinitesimal arguments there and in the
 [signed comparison](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order)

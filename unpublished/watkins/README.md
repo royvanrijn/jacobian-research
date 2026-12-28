@@ -40,6 +40,7 @@ The argument uses the covariant Tate module \(V\) with determinant \(\chi\) cycl
 | Lemma 9.1, determinant | [Emerton–Gee, (8.3.2) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218) use weights \((1,0)\) for \(V\otimes\chi^{-1}\). The five-cycle formula still uses [Tung](https://arxiv.org/abs/1908.06174v3) for the numerical cases. On the finite free cover the determinant equation becomes \(z^2\) modulo the uniformizer. Its regularity justifies cutting the original cycle. |
 | Section 10, (Q2)–(Q5) | At the two generic points check equality of the residue fields before halving the lengths. For (Q3) check integrality at the two vertical DVRs, formal conjugation on the nilpotent cone and the three-dimensional fixed-trace tangent in the smooth four-dimensional space. In (Q4) specialize the squared half-trace at the cone vertex and at the elliptic point. Both maps reduce the same finite local algebra. |
 | Section 11, support | The completed forms have continuous central character \(\chi^2\). The compact dual gets the inverse of the twist on functions. Proposition 6.6 of Paškūnas–Tung compares the trace action on the chosen summand after reduction. The right fibre over the local base surjects onto the Hecke fibre. In (K) each spherical module over the corner is the regular module modulo a square-zero ideal. On the tensor product the sum of those ideals is nilpotent, so it cannot kill the right fibre by passage to the quotient. |
+| Sections 12–13, local parameters | Use [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf) over \(\mathbf Q\) and [Emerton, §§1.3, 2.1–2.3 and 2.5](https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf). Dualizing interchanges the arithmetic quotient with the geometric monodromy kernel. Normalized induction multiplies each Weil character by \(|\cdot|^{1/2}\). With zero monodromy a pair differing by the norm would yield a determinant character, impossible by the first Fourier coefficient. This single test gives the special conductor and the finite-inertia adjoint vanishing. |
 
 The converse in the signed disk calculation now follows from density. Use a single elliptic germ for each residual semisimplification and sign to produce infinitely many traces. Apply the equations for the type at the reduction of the disk representation itself. The lattices can differ. This removes the use of Paškūnas–Tung Corollaries 6.7 and 6.10 in the signed disk argument.
 
@@ -47,7 +48,7 @@ The argument in Section 10 needs only the residue of the invariant function \((\
 
 The seed and target in Lemma 11.1 play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) preserves two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Theorem 7.1 of the Fontaine–Mazur preprint needs a characteristic-zero point. Theorem 5.1 is the propagation input. It applies to a whole irreducible closed trace image once that image contains a suitable supported curve.
 
-For \(S_3\) one totally real cyclic field suffices before propagation. For \(C_3\) the proof uses the fields and strict Selmer bound (26) of FM Proposition 6.1. In both layers it imposes the same set of allowed rational odd primes, including the auxiliary conductors. In particular every required odd place upstairs lies over one of the seed cuts.
+For \(S_3\) one totally real cyclic field suffices before propagation. For \(C_3\), [Lemma 11.2](../../research/arithmetic/HECKE_WATKINS_CYCLIC.md#fields-for-the-strict-selmer-bound) proves the needed specialization of (26) in FM Proposition 6.1. The character ratios are conjugate over \(\mathbf F_4\). Reciprocal pairings first remove the rational classes and then leave at most one dimension when we free a dyadic place. One prime inert in an auxiliary quadratic field removes that dimension. The two layers allow precisely the same rational odd set. Every required odd place upstairs lies over a seed cut. At the distinguished dyadic place the seed needs only the traces of three generators and their three pairwise products.
 
 Section 11 derives the component argument directly. Write \(d\) for the field degree, \(m\) for the number of auxiliary dyadic lines and \(u\) for the number of allowed odd places. The local upper triangular deformation problem has six tangent coordinates, at most two obstruction equations and one moving line. This gives five per mark, including the unreduced diagonal equations. Reusing the global count from Section 2 gives at least \(2d-m+2\) more variables than equations. [Connectedness](https://stacks.math.columbia.edu/tag/0ECR) gives successive intersections of dimension at least \(2d-m+1\). Forgetting the frame, forgetting the lines and cutting the odd traces leave dimension at least \(2d-2m-2-u>d\). This is where the proof finds the next supported curve. At distinct residual characters, scaling an extension cocycle and varying the complementary lines joins both orientations through one split point. The proof uses the strategy of FM §7 and avoids invoking its Lemmas 7.3–7.5.
 
@@ -67,7 +68,17 @@ The [Section 6 table](verification/disks.tex) gives a curve and its twist by 5 i
 python3 -B verification/disks.py
 ~~~
 
-This command works offline. Add `--live` to repeat the twelve-label query, or `--ecdata CACHE` to check the union of 638 labels against the nine pinned input files. The latter downloads missing files.
+This command works offline. Add `--live` to repeat the twelve-label query, or `--ecdata CACHE` to check the union of 639 labels against the nine pinned input files. The latter downloads missing files.
+
+## The last auxiliary prime in Section 11
+
+For [1849.c1](https://www.lmfdb.org/EllipticCurve/Q/1849/c/1) the remaining dimension is one with the chosen local conditions. The [checker](verification/fields.py) starts from the [stored record](verification/fields.json). It verifies the cubic identities, Hensel precision, [six dyadic square classes](verification/fields.tex), signs over the inert prime 274817, and degree and place counts. The argument for the dimension uses reciprocity and the Kummer class in the article. The finite calculation tests its explicit arithmetic.
+
+~~~sh
+python3 -B verification/fields.py
+~~~
+
+Add `--live` to repeat the single-label query. The default compares the table offline. The Section 6 checker with `--ecdata CACHE` includes this record in the union.
 
 ## Reproduce the tables in Section 15
 
@@ -111,7 +122,7 @@ On 200 of Allen's 15,672 curves the Selmer dimension exceeds rank. Of these, 42 
 - [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the first and third tables in Section 15.
 - [Examples](verification/examples.csv) gives the 39 selected records including all examples in the family and wild tables. Selection favors positive rank, then smaller slack, conductor and label. The code includes additional labeled tests.
 - [Extrapolation failures](verification/extrapolation.csv) gives all 456 labels, the recorded degree and both predicted exponents. Every entry lies outside Allen's hypotheses.
-- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The twelve Section 6 models overlap at 88.a1, 92.a1 and 472.a1. The six fields for all 638 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The Section 6 checker with `--ecdata` checks the union against the pinned source.
+- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The twelve Section 6 models overlap at 88.a1, 92.a1 and 472.a1. The Section 11 example adds 1849.c1. The six fields for all 639 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The Section 6 checker with `--ecdata` checks the union against the pinned source.
 - Use `--live-batch 1` through `--live-batch 10` to repeat individual queries, in order of selected examples, six extrapolation batches, twist pairs and two batches of degree differences. The optional `--live` runs them all, waiting 90 seconds between calls. A server challenge can interrupt a live refresh. The frozen replay needs no access to the API.
 - The [GP worker](verification/curve.gp) computes local data and descents. The separate [PARI ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) check compares numerical values of \(m/c^2\) with recorded degrees. On 509 of the first 510 curves the values agree. On [11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) the quotient is \(1/5\) and the degree is 5.
 
@@ -161,7 +172,7 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [twenty-three Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, two steps for (P), four steps of (Q3)–(Q4), six matrix calculations for (Q5) and (Q7), three steps in Section 11, two projector identities and the two final counts given their numerical premises.
+The [twenty-four Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, two steps for (P), four steps of (Q3)–(Q4), six matrix calculations for (Q5) and (Q7), four steps in Section 11, two projector identities and the two final counts given their numerical premises.
 
 For (P) Lean proves the compressed trace identity in a possibly noncommutative algebra and the vanishing of opposite off-diagonal products given the diagonal character identities. The representation theory and the construction of the projectors are outside those proofs.
 
@@ -169,7 +180,7 @@ For (Q3)–(Q4) Lean checks the action of scaling on homogeneous degrees, conver
 
 For (Q5) the proofs give the square and centrality formulas modulo four and the full trace implication from the matrix relation \(B^2FC=CF\), the two inertia traces, determinant and unit hypotheses. The Galois argument establishing the relation remains a written proof. For (Q7) the three coordinate tests distinguish all conjugations modulo scalars under the stated unit hypotheses. Two further lemmas prove the projector identity and its exact denominator criterion from the integral maps, image, adjoint and primitivity hypotheses. They do not construct modular homology.
 
-In Section 11 the formal checks identify the fixed matrix classes modulo scalars in the eigenbasis and compute the exact condition on a moving complementary line. The inequality check takes the cohomology, connectedness and dimension bounds as hypotheses.
+In Section 11 the formal checks identify the fixed matrix classes modulo scalars in the eigenbasis and compute the exact condition on a moving complementary line. The six-trace lemma proves that each trace squares to zero given the three generators of the quotient by the trace stabilizer, the trace identity and the six equations. The inequality check takes the cohomology, connectedness and dimension bounds as hypotheses.
 
 The proofs use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
 
@@ -180,7 +191,7 @@ LEAN_PATH=$(printf '%s:' "$pkgs"/*/.lake/build/lib/lean) lean +leanprover/lean4:
 
 ## Review priorities
 
-1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially (26) in the cyclic case, the application of Theorem 5.1 to closed trace images and survival of the spherical coinvariant fibre.
+1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially Theorem 5.1 on closed trace images and survival of the spherical coinvariant fibre. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
 2. Review the compact type and cycle arguments in Sections 6–10, the second integral division in Section 10, and the canonical class at the elliptic projector in Section 3.
 3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review Tang's input separately and arrange an independent replay of the finite comparison.
 

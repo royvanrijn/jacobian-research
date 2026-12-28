@@ -202,10 +202,26 @@ the finite special fibre. The same equations therefore work.
 
 At every characteristic-zero point FM Theorem 1.1 gives a weight-two
 newform with trivial character by the determinant and dyadic weights.
-Use [Saito, Theorems 0–2](sources/saito-hilbert-0612077.pdf) for local
-compatibility and purity. At 2 the good chart gives exponent zero.
-The signed chart forces exponent one since a crystalline point there
-would have eigenvalue \(\pm3\). At \(P\cup A\) the exponent is one
+Use [Saito, Luminy Theorem 1, pp. 1–2](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf) at
+all finite places. It includes weight two over the rationals,
+since the additional discrete series hypothesis applies only in
+even degree. Frobenius semisimplification retains monodromy.
+In [Emerton, §§1.3, 2.1–2.3, (4), Theorem 2.3.1 and §2.5](https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf)
+geometric Frobenius has the polynomial of arithmetic Frobenius
+on our Tate module. Thus by Chebotarev the representation
+there is our dual. The line killed by special monodromy in the
+dual is dual to our unramified quotient and geometric Frobenius
+there gives its arithmetic eigenvalue.
+
+With zero monodromy a pair of characters differing by the norm
+or its inverse would give a determinant character by the classical
+correspondence in Emerton §2.1.1. This is impossible. The first
+Fourier coefficient of the normalized cusp form is nonzero, giving
+a nonzero Whittaker functional at each place by fixing the other
+factors. At 2 the good chart gives exponent zero. A crystalline
+point of the signed multiplicative chart would have roots
+\(\alpha,2\alpha\), exactly the excluded pair. Thus this chart
+forces exponent one. At \(P\cup A\) the exponent is one
 or zero as prescribed by the nilpotent. At each \(p\in U\) the Swan
 conductor is the same as for \(F\). Indeed wild inertia is pro-\(p\)
 and the reduction kernel is pro-two. The ranks of invariants of all
@@ -218,12 +234,15 @@ at 3. Thus every point has level dividing \(N_F\). At \(U\) send
 \(f-a_pf(pz)\) or \(f-a_pf(pz)+p f(p^2z)\), possible because
 \(p^2\mid N_F\). These choices commute for distinct primes.
 
-We must also handle infinitesimal points. For a characteristic-zero
+We must also handle infinitesimal points. For such a modular
 representation \(W\) at an odd place every adjoint class is unramified.
 Indeed local duality and the Euler formula give dimension
 \(h^0(\operatorname{ad}W)+h^0(\operatorname{ad}W(1))\), of which
 the first term is the unramified dimension. The second vanishes.
-With finite inertia this follows from equal Frobenius absolute values.
+With finite inertia a nonzero map \(W\to W(1)\) has rank
+one by determinants. Its image is a quotient of \(W\) and the
+cyclotomic twist of a subline of \(W\). This forces the excluded
+pair as composition factors with zero monodromy.
 For special type, untwist to a nonsplit extension of \(1\) by \(\chi\)
 with nonzero monodromy. A map to its cyclotomic twist must kill the
 subline (the twisted quotient cannot split off), then vanish on the

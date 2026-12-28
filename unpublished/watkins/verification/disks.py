@@ -42,11 +42,15 @@ def read_rows(live, cache):
     require(len(all_rows) == 629, "original sample")
     for row in rows:
         require(all_rows.setdefault(label(row), row) == row, label(row))
-    require(len(all_rows) == 638, "union of LMFDB records")
+    require(len(all_rows) == 638, "union with disk examples")
+    extra = json.loads((HERE / "fields.json").read_text())
+    row, = batch_records(extra, 1, 1, False, None)
+    all_rows[label(row)] = row
+    require(len(all_rows) == 639, "union with marked cubic example")
     if cache is not None:
         cache.mkdir(exist_ok=True, parents=True)
         pinned = {label(r): r for r in records(cache) if label(r) in all_rows}
-        require(pinned == all_rows, "comparison of 638 labels with Cremona data")
+        require(pinned == all_rows, "comparison of 639 labels with Cremona data")
     return {tuple(row["ainvs"]): row for row in rows}
 
 

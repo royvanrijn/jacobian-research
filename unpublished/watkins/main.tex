@@ -117,7 +117,10 @@ requires a characteristic-zero point. For our characteristic-two
 curve we derive the support statement in Lemma~\ref{vertical}
 from FM Theorem 5.1. The count of Section~\ref{global} will
 show that successive components meet in large enough dimension
-to apply that theorem. We give an auxiliary elliptic curve with the same
+to apply that theorem. For cyclic cubic image one must also
+bound the reducible locus. Lemma~\ref{fields} proves the
+required Selmer bound by exploiting the conjugacy of the
+two character ratios. We give an auxiliary elliptic curve with the same
 two-division and multiplicative reduction to meet the hypothesis
 on the target in FM \S2.2, including when our curve has CM.
 This distinction matters even for modular elliptic curves. The
@@ -4348,18 +4351,14 @@ disjoint from the residual field by total ramification at \(\ell\).
 There is no need to allow ramification at \(\ell\) for the restricted
 representations.
 
-For \(C_3\) use FM Proposition 6.1 for the two distinct
-characters of the residue. Their ratio \(\alpha\) has order
-three. In both fields take \emph{all} places over
-\(\Sigma\) and over the auxiliary conductor primes
-\(r_1,\dots,r_t\) of FM \S6.4, pp.~48--49. These are the
-sets counted in FM \S6.5. Thus the allowed odd places of
-\(B\) are exactly those over the allowed odd places of \(A\). If \(\alpha\) is trivial
-at two, mark the \(m=[B:A]\) places over the distinguished
-dyadic place \(v_0\) of \(A\). In all other cases, including
-\(S_3\), take \(m=0\). Choose
+For \(C_3\) let \(\alpha\) be the ratio of the two residual
+characters. It has order three. Use Lemma~\ref{fields} below,
+allowing all places over the same enlarged rational odd set
+in both fields. If \(\alpha_2=1\), mark the \(m=[B:A]\)
+places over one distinguished dyadic place \(v_0\) of \(A\).
+In all other cases, including \(S_3\), take \(m=0\). Choose
 \[
-           d>2m+u+2,\qquad m>u+2\quad\text{if marked}.
+  d_A>u_A+6,\qquad d>2m+u+2,\qquad m>u+2\quad\text{if marked}.
 \]
 This is possible since \(m/d=1/d_A\) when marked.
 
@@ -4411,15 +4410,35 @@ dimension at least \(1+2d_A\) by FM Proposition 4.4.
 Impose characteristic two and the residual Frobenius trace
 at every allowed odd place of \(A\), including those over
 the auxiliary conductors. When marked, impose the constant
-residual pseudo at \(v_0\) as well. This last condition costs
-at most \(r_0\) equations, the number of generators of the
-fixed local pseudo-ring for \(\Q_2\) over the coefficient ring.
-Take \(r_0=0\) without marks. All equations vanish at the
-closed point. The remaining dimension is at least
+residual pseudo at \(v_0\) as well. For this it suffices to
+kill six traces set-theoretically. Indeed the local trace
+in characteristic two factors through the maximal pro-two
+quotient. Modulo each power of the maximal ideal it factors
+through a finite group by continuity. In this group divide
+out by the normal subgroup of translations preserving the
+trace function. Every element then has two-power order,
+since for \(j\ge1\)
 \[
-                    2d_A-u_A-r_0>d_A
+ T(g^{2^j}h)=T(g)^{2^{j-1}}T(g^{2^{j-1}}h)+T(h)
 \]
-by our free choice of \(d_A\). Since \(A\) is abelian, FM
+by Cayley--Hamilton and \(T(g)\) is residually zero.
+Pass to the limit. The pro-two quotient has three generators
+by Kummer theory and the Frattini quotient. Kill their traces
+and those of the three pairwise products. In each finite quotient
+by the trace stabilizer just used, the same identity with
+\(j=1\) now makes each generator and each pairwise product
+square to one. Thus the generators commute and every word
+squares to one in the quotient. Consequently
+\(T(g)^2=T(g^2)=T(1)=0\) modulo every power of the
+maximal ideal for every \(g\). This gives constant pseudo
+on the reduced locus, since the determinant is fixed.
+
+Put \(r_0=6\) with marks and zero otherwise. All equations
+vanish at the closed point. The remaining dimension is at least
+\[
+                    2d_A-u_A-r_0>d_A .
+\]
+Since \(A\) is abelian, FM
 Lemma 3.8 bounds the reducible locus by one and the dihedral
 locus by \(d_A\). Finite projective image gives constant trace.
 These tests exhaust virtually solvable images. Indeed over the
@@ -4538,7 +4557,7 @@ moving line \([s:1]\) exactly when \(b=(d'-a)s\). Both
 diagonal entries are fixed at one in this test. Thus its class lies in the group
 with zero local conditions at the marks and full conditions
 at the other allowed places. Add one coboundary and \(m\)
-line parameters. By FM Proposition 6.1, (26), we obtain
+line parameters. By Lemma~\ref{fields} we obtain
 \[
  \begin{array}{ll}
  d+u+3<h & (m=0),\\
@@ -4624,6 +4643,263 @@ so FM Lemma 4.6 permits a common Galois extension and one
 deeper tame level.
 \end{proof}
 
+\subsection{The fields for cyclic cubic image}
+We owe the proof of the strict bound used in the reducible
+count. We adapt the change of local conditions in FM
+\S\S6.2--6.5. For order three the two dual problems are
+conjugate over \(\F_4\). This lets us choose the first primes
+all at once. Allowing one dyadic place then leaves at most
+one dimension, which a single inert prime will remove.
+
+\begin{lemma}\label{fields}
+Let \(\alpha:G_\Q\to k^\times\) have order three, \(k=\F_4\),
+and let \(\Sigma\) be a finite set of odd primes containing all its ramified primes.
+There are totally real abelian two-extensions
+\(\Q\subseteq A\subseteq B\) split completely at two.
+Allow the real and dyadic places and all places over the same
+finite set of odd primes containing \(\Sigma\) in both fields.
+One can keep both odd counts \(u_A,u_B\) bounded as
+\(d_A\) grows arbitrarily large.
+
+If \(\alpha_2\ne1\), take \(A=B\) and \(M=\varnothing\).
+Otherwise take \(M\) to be all places over one dyadic place
+of \(A\), with \([B:A]\) also arbitrarily large.
+Write \(S_B\) for the allowed places, \(d=[B:\Q]\),
+\(u=u_B\) and \(m=|M|\). For \(\beta=\alpha^{\pm1}\)
+one can arrange
+\[
+ \dim_k\ker\left(H^1(G_{B,S_B},k(\beta))\longrightarrow
+               \bigoplus_{v\in M}H^1(B_v,k(\beta))\right)
+ \le
+ \begin{cases}
+ d+u & M=\varnothing,\\
+ 2d-3m+u & M\ne\varnothing .
+ \end{cases}
+\]
+\end{lemma}
+\begin{proof}
+Write \(K\) for the cyclic cubic field of \(\alpha\).
+It is real by odd degree and unramified at two since \(\Z_2^\times\) is
+pro-two. A bar on a class squares the coefficients and
+interchanges \(\alpha\) and \(\alpha^{-1}\). Pair opposite
+characters by multiplication and the local invariant. The
+cyclotomic twist modulo two is trivial. These \(k\)-valued
+pairings are perfect and sum to zero on global classes, by
+local and global duality \cite[I.2.3, I.4.10]{r387}.
+Indeed composition with the field trace gives the binary
+pairings. Scaling one argument recovers the \(k\)-valued
+assertion.
+
+\paragraph{First work over the rationals.}
+Choose \(n>a>0\). Put \(E_n=\Q(\zeta_{2^{n+1}},2^{1/2^n})\).
+For a prime \(p\) split completely in \(E_n\) let
+\(\gamma_p:G_\Q\to\Z/2^n\) be a surjective cyclotomic
+quotient of conductor \(p\). It kills complex conjugation
+and the decomposition group at two. Its reduction modulo
+two cuts out \(\Q(\sqrt p)\). Choose \(\ell\) as in the
+\(S_3\) construction above, now also inert in \(K\).
+The extra condition is independent by coprimality of degrees.
+In the marked case choose a further prime \(q_0\equiv1\bmod8\)
+inert in \(K\), outside \(\Sigma\cup\{\ell\}\), and put
+\(D=\Q(\sqrt{q_0})\). Otherwise put \(D=\Q\).
+At \(\ell\) and, when present, \(q_0\), local \(H^1\)
+over \(\Q\) vanishes by duality and the Euler formula.
+The character is unramified and nontrivial there.
+
+Let \(X\) consist of classes in \(H^1(\Q,k(\alpha))\)
+unramified at every odd prime and zero at two and infinity.
+Write \(t=\dim_k X\), finite by the usual finiteness of
+cohomology with restricted ramification. Choose \(t\) new
+primes \(T\) split completely in
+\[
+                  K E_n D(\sqrt p:p\in\Sigma)
+\]
+so that evaluation on their Frobenii identifies \(X\)
+with \(k^T\). Indeed restriction to the subgroup fixing the
+compositum of \(K\) with any finite Galois two-extension is
+injective. The quotient is \(C_3\times P\) for a two-group
+\(P\), and averaging over \(C_3\) leaves no invariants and
+no higher cohomology. The restricted classes are homomorphisms,
+so evaluations separate them and span the dual. Choose a basis
+of evaluations and apply Chebotarev to the finite quotient
+recording the fields and cocycles, choosing a place at each
+prime. We use the same injectivity over \(D\).
+
+Set \(\gamma=\gamma_\ell+\sum_{p\in T}\gamma_p\)
+and \(\delta=\gamma\bmod2\). At each prime of \(T\)
+replace the unramified condition by the line \(k\delta\).
+The local \(\alpha\) is trivial and the line is ramified.
+Both the old and new lines pair to zero with themselves,
+the former by unramified cohomology and the latter since
+\(-1\) is a square there, by the Hilbert symbol identity
+\((b,b)=(b,-1)\). They pair perfectly with each other.
+The changed group is zero. Indeed pair any new class with
+\(\bar y\) for every \(y\in X\). Only \(T\) contributes,
+and the old evaluations are arbitrary. Thus the new class
+vanishes on \(T\), belongs to \(X\), and is zero by the
+evaluation isomorphism.
+
+\paragraph{Allowing one dyadic place.}
+In the marked case the same changed group over \(D\) is
+still zero, with the new lines at both places over each
+prime of \(T\). A nonzero group would have a nonzero class
+fixed by the involution \(\sigma\), since the characteristic
+is two. It descends by inflation--restriction as
+\(\alpha|_{G_D}\ne1\). The real, dyadic and changed places
+split, and unramified conditions descend elsewhere since
+inertia is unchanged except at \(q_0\), where local \(H^1\)
+downstairs is zero.
+
+Write \(w_1,w_2\) for the places over two. Now allow arbitrary
+restriction at \(w_1\) alone, obtaining \(W\). Localization
+embeds \(W\) in \(H^1(\Q_2,k)\), of dimension three by
+Kummer theory. For \(x,y\in W\) the pairing of \(x\) with
+\(\bar y\) can contribute only at \(w_1\), hence vanishes
+there too. Thus \(W\) and \(\overline W\) have orthogonal
+images of equal dimension. In particular \(2\dim W\le3\).
+
+Suppose \(W=kc\ne0\). Choose a prime \(r\) inert in \(D\)
+but split completely in
+\[
+                    J=K E_n(\sqrt p:p\in\Sigma\cup T)
+\]
+at whose unique place in \(D\) the evaluation of \(c\)
+is nonzero. To see existence, \(D\) is disjoint from \(J\)
+by ramification at \(q_0\). Choose \(g\) fixing \(J\)
+and inducing \(\sigma\). On \(N=G_{JD}\) we have
+\[
+            c((gh)^2)=c(g^2)+(c+\sigma c)(h)
+                        \qquad(h\in N).
+\]
+Indeed \(\alpha(g)=1\) and \(g^2\in G_D\) acts trivially
+on these restricted homomorphisms. The class \(c+\sigma c\)
+is nonzero by its restriction at \(w_1\), hence remains
+nonzero on \(N\). Choose \(h\) making the displayed value
+nonzero and apply Chebotarev with representative \(gh\),
+using the finite quotient recording also the conjugate
+cocycle. Frobenius over \(D\) is the square. The evaluation
+of \(\sigma\bar c\) is likewise nonzero since the place
+is fixed by \(\sigma\).
+
+Add \(\gamma_r\) to \(\gamma\), update \(\delta\) and
+adjoin \(r\) to \(T\). At the old changed primes the lines
+stay the same by quadratic reciprocity. At the new place
+the line remains ramified over the unramified quadratic
+extension. Pair any new class with \(\sigma\bar c\).
+The dyadic supports are disjoint, so only the new place
+can contribute. There the nonzero unramified evaluation
+forces the new class to vanish locally. It therefore
+belongs to the old \(W\) and has zero evaluation, so is
+zero. This finishes the marked case. Conjugating coefficients
+gives every vanishing for the opposite character too.
+
+\paragraph{Passing up the tower.}
+Let \(L\) be cut out by the final \(\gamma\).
+It is cyclic of degree \(2^n\), totally ramified at
+\(\ell\) and each prime of \(T\). Every prime in \(\Sigma\)
+has generating Frobenius, by the nonsquare at \(\ell\)
+and the squares at all the other conductors. Take \(B=DL\).
+When marked take \(A=DL_a\), where \(L_a\subset L\)
+has degree \(2^a\), and mark above any place of \(A\)
+over \(w_1\). Otherwise take \(A=B\). The fields \(D,L\)
+are disjoint by ramification. Use \(\Sigma\cup T\) in
+both layers. Each odd count is at most \(2(|\Sigma|+t+1)\).
+
+For either character, a class unramified outside \(S_B\)
+and zero at \(S_B\setminus M\) must vanish. Even allow
+all places over \(w_1\) in place of \(M\) when marked.
+This enlarged group is stable under the cyclic two-group
+\(\operatorname{Gal}(B/D)\), so if nonzero admits a nonzero
+fixed class. It descends to \(D\) by inflation--restriction.
+Over \(T\) its local restrictions lie in the kernel of
+restriction to \(B\), exactly the ramified line \(k\delta\)
+by total ramification and cyclicity. Over \(\ell\) the local
+\(H^1\) over \(D\) is zero since the residue degree divides
+two. Elsewhere unramified conditions descend, and real and
+dyadic places split. This contradicts the vanishing just proved.
+
+Finally use Poitou--Tate and the Euler formulas
+\cite[I.2.8, I.4.10, I.5.1]{r387}. Globally \(h^0=0\)
+and \(\chi=0\) since all real actions are trivial.
+The kernel of localization in degree two vanishes by
+duality with the opposite everywhere locally zero group.
+Thus \(h^1=h^2\le\sum_{S_B}h^2_v\). Each real place
+contributes one, each allowed odd place at most one, and
+each dyadic place zero or one according as \(\alpha_2\)
+is nontrivial or trivial. Localization onto the marked
+\(H^1\)'s is surjective. Indeed an annihilating dual tuple
+extended by zero is the localization of a global dual class
+vanishing off the marks in \(S_B\), hence is zero. Subtract
+three per mark. Extension of the finite coefficient field
+preserves the bounds.
+\end{proof}
+
+
+\paragraph{A choice with a nonzero last class.}
+Consider \(1849.\mathrm c1\) with coefficients
+\([1,0,1,-39,-27]\) \cite{data}. Take
+\(P(X)=X^3-X^2-14X-8\) and \(P(x)=0\).
+The two-division cubic \(4Z^3+Z^2-154Z-107\)
+has root \(7+x/2-3x^2/4\). The polynomial \(P\) is
+irreducible modulo three with discriminant \(4\cdot43^2\),
+so \(K=\Q(x)\) is cyclic. For the auxiliary curve use
+\(y^2=Z^3+57Z^2+782Z+968\), whose cubic has root
+\(x-2x^2\) and discriminant \(4\cdot11^4\cdot43^2\).
+Here \(c_4=14448\) is a unit at 11. Take \(\Sigma=\{11,43\}\).
+
+Two splits as seen in the table below. The element
+\((x^2+5x+6)/2\) satisfies \(Y^3-26Y^2+39Y+2=0\),
+so the index of \(\Z[x]\) is even and the primes above
+two are principal by conjugation. The Minkowski bound is
+at most \(2\cdot43/9<10\), and \(3,5,7\) are inert.
+Thus the class number is one. Restricting \(X\) to \(K\)
+gives everywhere unramified characters split at infinity,
+so \(X=0\) by class field theory.
+
+Take \(D=\Q(\sqrt{89})\), \(n=6,\ a=3\),
+\(\ell=65537\) and \(r=274817\). Both 89 and \(\ell\)
+are inert in \(K\). At \(p=\ell,r\) we have
+\(p\equiv1\bmod128\) and \(2^{(p-1)/64}\equiv1\bmod p\).
+Both 11 and 43 are nonsquares at \(\ell\) and squares at
+\(r\). To see the remaining class take
+\[
+             z=x^2+3+(1+x)(1-\sqrt{89})/2\ \in KD .
+\]
+It is integral with trace \(2x^2+x+7\) and norm
+\((x-2)(x-3)\) over \(K\), hence totally positive
+(two roots are negative and the third exceeds three).
+Its absolute norm is 1024. The rows correspond to \(w_1,w_2\)
+and the columns to the three roots, all modulo 1024.
+Entries give the valuation of \(z\) and its odd part modulo
+eight. Hensel's inequality \(v(f(b))\ge10+v(f'(b))\),
+with \(v(f'(b))<10\), certifies the displayed residues
+for \(P\) and \(X^2-89\).
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+\input verification/fields.tex
+\bottomrule\end{tabular}
+\end{center}
+Thus \(z\) is a square everywhere over \(w_2\).
+At \(r\), inert in \(D\), the roots of \(P\) are
+\(134717,189659,225259\). The quadratic signs of
+\((x-2)(x-3)\) there are \(-,+,-\), hence these are
+also the signs of \(z\) over the quadratic residue extension.
+
+Indeed the Kummer class of \(z\) over \(KD\) is unramified
+at all odd places and zero at the real places and over
+\(w_2\). Its evaluations at \(r\) form a nonconstant binary
+triple. The two nontrivial \(C_3\)-projections over \(\F_4\)
+are conjugate, so both have nonzero evaluations. After the
+opposite character twist each projection descends by
+inflation--restriction to \(D\). This gives \(\dim W=1\)
+for this choice of \(D\) and local conditions before adjoining
+\(r\), and \(r\) removes it. In \(D\),
+11 splits and 43 is inert. Thus \(u_A=u=4\) and
+\((d_A,d,m)=(16,128,8)\), satisfying all three inequalities.
+
+
+\subsection{A single compact-open test}
+Return to the curve of Lemma~\ref{vertical}.
 Restriction keeps a varying trace nonconstant since the trace
 of a fixed positive power is a monic polynomial in the trace
 with constant coefficients. All local dyadic pseudos are the
@@ -4633,7 +4909,6 @@ constant local pseudo, FM Proposition 4.2 (finiteness over the
 local central bases) now gives a contradiction. It remains
 to exclude a varying dyadic pseudo.
 
-\subsection{A single compact-open test}
 Here is the change of convention in FM Proposition 4.2.
 Our global determinant is \(\chi\), the cyclotomic character.
 The completed forms have continuous central character
@@ -4802,11 +5077,54 @@ is odd, finitely ramified, de Rham of weights \(0,1\).
 
 At every irreducible characteristic-zero point FM Theorem 1.1 gives a weight-two
 newform with trivial character by the determinant and dyadic weights.
-Use Saito, Theorems 0--2~\cite{r2420} for local
-compatibility and purity. At 2 the good chart gives exponent zero.
-The multiplicative chart forces exponent one since a crystalline point there
-would have Frobenius trace \(\pm3\), violating purity. At \(P\cup A\) the exponent is one
-since a zero nilpotent would give trace \(\pm(p+1)\), excluded by purity. At each \(p\in U\) the Swan
+Use local compatibility over \(\Q\) at every finite place,
+including 2, in Saito, Theorem 1~\cite{r2420}. The extra
+discrete series hypothesis applies only in even degree.
+Frobenius semisimplification retains the monodromy operator.
+
+\paragraph{Which Frobenius?}
+Use the classical correspondence in Emerton
+\cite[\S\S1.3, 2.1--2.3, (4), Theorem 2.3.1 and \S2.5]{EmClass}.
+There geometric Frobenius at a good prime \(p\ne2\)
+has polynomial \(X^2-a_p X+p\). Our arithmetic Frobenius
+has this polynomial on the covariant representation, so the
+representation there is our dual by Chebotarev. This is the
+dual convention of Section~\ref{weiltraces}. In particular
+at a special prime the line killed by monodromy in the dual
+is dual to our unramified quotient. Geometric Frobenius on
+that line has precisely the arithmetic quotient eigenvalue,
+giving \(U_p\) for the unramified twist of Steinberg.
+For a principal series with Weil characters \(\xi_1,\xi_2\),
+Emerton \cite[pp.~286, 289]{EmClass} uses ordinary induction
+from the \emph{lower} Borel \(\overline P\) of
+\((\xi_1,\xi_2|\cdot|)\) in diagonal order. Conjugating by
+the permutation matrix gives the upper Borel pair
+\((\xi_2|\cdot|,\xi_1)\). Dividing by the square root
+of the upper modulus \(|a/d|\) on \(\operatorname{diag}(a,d)\)
+gives the normalized pair
+\((\xi_2|\cdot|^{1/2},\xi_1|\cdot|^{1/2})\).
+At a uniformizer we recover the
+Weil values by multiplying by \(\sqrt p\), as used in
+Section~\ref{diff}.
+
+\paragraph{One excluded pair.}
+With zero monodromy the two Weil characters cannot differ
+by \(|\cdot|^{\pm1}\), even after a common ramified twist.
+Indeed the classical correspondence then gives a character
+through the determinant \cite[\S2.1.1]{EmClass}. But the
+normalized newform has nonzero first Fourier coefficient.
+Its adelic Whittaker functional, with the other factors fixed,
+is therefore nonzero and transforms under the upper unipotent
+by a nontrivial local character. This excludes a determinant
+character. The test is unchanged by taking duals.
+
+At 2 the good chart gives exponent zero. In the multiplicative
+chart a crystalline point would have Frobenius roots
+\(\alpha,2\alpha\) with \(\alpha=\pm1\), exactly the excluded
+pair. Likewise at \(p\in P\cup A\), zero monodromy would give
+roots \(\alpha,p\alpha\) for the chosen sign. Thus all these
+multiplicative conditions force exponent one.
+At each \(p\in U\) the Swan
 conductor is the same as for \(F\). Indeed wild inertia is pro-\(p\)
 and the reduction kernel is pro-two. The ranks of invariants of all
 positive ramification groups are preserved by averaging over their
@@ -4819,12 +5137,17 @@ at 3. Thus every point has level dividing \(N_F\). At \(U\) send
 \(p^2\mid N_F\). These choices commute for distinct primes.
 
 We must also handle infinitesimal points. For the restriction \(W\) of
-one of these pure modular representations to an odd finite place,
+one of these modular representations to an odd finite place,
 every adjoint class is unramified.
 Indeed local duality and the Euler formula give dimension
 \(h^0(\operatorname{ad}W)+h^0(\operatorname{ad}W(1))\), of which
 the first term is the unramified dimension. The second vanishes.
-With finite inertia this follows from equal Frobenius absolute values.
+With finite inertia a nonzero map \(W\to W(1)\) would have
+rank one since the determinants differ. Its image is a twisted
+subline of \(W\) and a quotient of \(W\). The corresponding
+two composition factors would differ by the cyclotomic character
+(the same factor cannot equal its own twist). This gives the
+excluded pair with zero monodromy.
 For special type, untwist to a nonsplit extension of \(1\) by \(\chi\)
 with nonzero monodromy. A map to its cyclotomic twist must kill the
 subline (the twisted quotient cannot split off), then vanish on the
@@ -4876,11 +5199,22 @@ and Kato (13.13.1) at good primes).
 Use Kato, \S\S14.1, 15.10--15.11 and Theorem 14.2(1)~\cite{r2468}
 over \(\mathbf Q\), \(k=3,r=1\), at a place above 2. The theorem
 asserts finiteness for any finite place at this noncentral twist,
-including CM (\S15, in particular \S\S15.14--17, 15.23). Rational
-\(H^1_f\) modulo the image of integral cohomology maps injectively
-into that finite Selmer group by the lattice exact sequence and
-the local conditions. It is divisible, hence zero, and a vector
-space equal to a finitely generated lattice image is zero.
+including CM (\S15, in particular \S\S15.14--17, 15.23). Put
+\(V=V_\lambda(f)(1)\), choose a stable lattice \(T\),
+and fix a finite set \(S\) containing two, infinity and all
+ramified primes. Write \(H=H^1_f(\Q,V)\subset H^1(G_{\Q,S},V)\).
+By the lattice exact sequence and the local conditions,
+\[
+ H\big/\bigl(H\cap\operatorname{im}H^1(G_{\Q,S},T)\bigr)
+             \ \hookrightarrow\ H^1_f(\Q,V/T).
+\]
+The left side is divisible and the right side finite. Thus
+each class of \(H\) admits an integral representative, as
+does each of its \(2^{-n}\)-multiples. A cocycle representing
+the original class therefore differs from a coboundary by a
+cocycle valued in \(2^nT\) for every \(n\). Coboundaries form
+a closed subspace for the uniform norm, being the image of
+the finite-dimensional space \(V\). Hence \(H=0\).
 
 \subsection{The Hecke action}
 In the strict case no tangent survives. On the cyclic slice
@@ -5750,12 +6084,13 @@ all curves in each isogeny class, with labels in the LMFDB convention
 \cite{data}. We join minimal equations, ranks, torsion orders,
 labels and modular degrees, checking equality of the keys and
 repeated equations. The source files are the data supplied for
-the LMFDB. We compared six fields directly with the LMFDB for 638
+the LMFDB. We compared six fields directly with the LMFDB for 639
 distinct curves. The 39 selected examples and the 456 exceptions to
 the extrapolation below overlap in three labels. Nine twist pairs
 add 18 curves. A check of all 120 numerical differences below
 adds another 119. The twelve curves in Section~\ref{compact}
-add nine more.
+add nine more. The example following Lemma~\ref{fields}
+adds one.
 
 For each curve in the full range we recompute conductor and
 torsion in PARI/GP. For every odd torsion order we perform a
@@ -5965,7 +6300,9 @@ centrality formulas and deduce the trace implication from (Q4),
 For (Q7) they verify the three coordinate tests modulo scalars.
 In Section~\ref{finite} they check the fixed class calculation
 in an eigenbasis, the moving line test and the inequalities
-from (C) under the stated dimension bounds.
+from (C) under the stated dimension bounds. They also deduce
+square-zero trace from the six tests given the trace identity
+on the three-generator quotient by the trace stabilizer.
 For Section~\ref{examples} they give \(m_E B=D\,i p\) and the
 denominator criterion under the stated lattice hypotheses.
 The Galois relation, construction of modular homology, deformation
@@ -6006,8 +6343,10 @@ Lemma 52.14.1, Tag 0ECR.
 \href{https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf}{\emph{Moduli stacks of étale \((\varphi,\Gamma)\)-modules and the existence of crystalline lifts}}.
 \bibitem{r2419} Shen-Ning Tung, arXiv 1908.06174v3,
 \href{https://arxiv.org/abs/1908.06174v3}{\emph{On the modularity of 2-adic potentially semi-stable deformation rings}}.
-\bibitem{r2420} Takeshi Saito,
-\href{https://arxiv.org/abs/math/0612077v2}{\emph{Hilbert modular forms and p-adic Hodge theory}}.
+\bibitem{r2420} Takeshi Saito, Luminy notes, Theorem 1, pp.~1--2,
+\href{https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf}{\emph{Automorphic forms and \(\ell\)-adic representations 4}}.
+\bibitem{EmClass} Matthew Emerton, Pure Appl. Math. Q. 2 (2006), 279--393,
+\href{https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf}{\emph{A local-global compatibility conjecture in the \(p\)-adic Langlands programme for \(\mathrm{GL}_2/\Q\)}}.
 \bibitem{r2468} Kazuya Kato, Astérisque 295 (2004),
 \href{https://www.numdam.org/item/AST_2004__295__117_0/}{\emph{p-adic Hodge theory and values of zeta functions of modular forms}}.
 \bibitem{r2487} Patrick B. Allen, manuscript, Theorems 1.2 and 4.3,

@@ -117382,6 +117382,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests.
 
+### ARITH-HECKE-WATKINS-CUBIC-FIELDS
+
+[Strict Selmer bounds for the conjugate cubic characters](arithmetic/HECKE_WATKINS_CYCLIC.md)
+
+**Exact scope:** For either order-three ratio in characteristic two, construct totally real abelian two-extensions A ⊆ B split at two of arbitrarily large degree with bounded odd counts. With strict conditions at all m dyadic places over one place of A for trivial local ratio, the dimension over B is at most 2d−3m+u. With nontrivial local ratio use no marks and d+u. The enlarged rational odd set is common to both layers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by changing the conditions over the rationals, pairing the conjugate characters and using at most one further prime inert in the auxiliary quadratic field. The integer example at 1849.c1 tests only the explicit arithmetic.
+
 ### ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE
 
 [Cyclic cubic image at semistable two or cubic inertia and their twists](arithmetic/HECKE_WATKINS_CYCLIC.md)

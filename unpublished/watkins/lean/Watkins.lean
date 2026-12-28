@@ -385,6 +385,53 @@ theorem markedLine (a b d s l : R)
   simp [mulVec, dotProduct, Fin.sum_univ_two] at ht hb
   linear_combination ht - s * hb
 
+/-- The six-trace test on the quotient by translations preserving T.
+The separated quotient and its three generators are hypotheses. -/
+theorem sixTraces {G : Type*} [Group G] (T : G → R) (s : Fin 3 → G)
+    (generate : Subgroup.closure (Set.range s) = ⊤)
+    (sep : ∀ a, (∀ h, T (a*h) = T h) → a = 1)
+    (ch : ∀ g h, T (g*g*h) = T g * T (g*h) + T h)
+    (single : ∀ i, T (s i) = 0)
+    (pair : ∀ i j, i < j → T (s i * s j) = 0) (g : G) :
+    T g ^ 2 = 0 := by
+  have inv (a : G) (ha : T a = 0) : a⁻¹ = a := by
+    apply inv_eq_of_mul_eq_one_right
+    apply sep
+    intro h
+    rw [ch, ha, zero_mul, zero_add]
+  have ordered (i j : Fin 3) (ij : i < j) : Commute (s i) (s j) := by
+    have e := inv _ (pair i j ij)
+    rw [_root_.mul_inv_rev, inv _ (single i), inv _ (single j)] at e
+    exact e.symm
+  have gen (x : G) : x ∈ Subgroup.closure (Set.range s) := by simp [generate]
+  have central (i : Fin 3) (x : G) : Commute (s i) x := by
+    induction gen x using Subgroup.closure_induction with
+    | mem y hy =>
+      obtain ⟨j, rfl⟩ := hy
+      rcases lt_trichotomy i j with h | rfl | h
+      · exact ordered i j h
+      · exact Commute.refl _
+      · exact (ordered j i h).symm
+    | one => exact Commute.one_right _
+    | mul _ _ _ _ hx hy => exact hx.mul_right hy
+    | inv _ _ hx => exact hx.inv_right
+  have all (x : G) : x⁻¹ = x ∧ ∀ y, Commute x y := by
+    induction gen x using Subgroup.closure_induction with
+    | mem z hz =>
+      obtain ⟨i, rfl⟩ := hz
+      exact ⟨inv _ (single i), central i⟩
+    | one => exact ⟨inv_one, Commute.one_left⟩
+    | mul x y _ _ hx hy =>
+      refine ⟨?_, fun z => (hx.2 z).mul_left (hy.2 z)⟩
+      rw [_root_.mul_inv_rev, hx.1, hy.1, (hy.2 x).eq]
+    | inv _ _ hx => exact ⟨congrArg Inv.inv hx.1, fun z => (hx.2 z).inv_left⟩
+  have h := ch g 1
+  have sq : g*g = 1 := by exact (congrArg (g * ·) (all g).1.symm).trans (mul_inv_cancel g)
+  rw [sq, mul_one, mul_one] at h
+  rw [pow_two]
+  exact add_right_cancel (h.symm.trans (zero_add (T 1)).symm)
+
+
 /-- Count (C) and the two strict margins for crossing an intersection.
 The cohomological, connectedness and dimension bounds are hypotheses. -/
 theorem crossingCount (d m u inv rel n h red tr : ℤ)
@@ -440,6 +487,7 @@ end Homology
 
 #print axioms fixedClass
 #print axioms markedLine
+#print axioms sixTraces
 #print axioms crossingCount
 #print axioms cornerTrace
 #print axioms offDiagonalZero

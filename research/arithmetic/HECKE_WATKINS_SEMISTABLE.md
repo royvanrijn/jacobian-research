@@ -342,10 +342,12 @@ is exactly the unit Kummer line
 ([Brinon–Conrad, Lemma 8.3.9 and Examples 9.2.8–9](https://math.stanford.edu/~conrad/papers/notes#page=125)).
 FM Theorem 1.1 gives a weight-two newform of trivial character,
 since the weights fix the twist and the determinant fixes the
-character. By [Saito, Theorems 0–1](sources/saito-hilbert-0612077.pdf)
+character. By [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf)
 the local Weil–Deligne representations agree including monodromy
-(the ground field has odd degree). A crystalline point at 2 would
-give good eigenvalue \(3\alpha=\pm3\), excluded by the Weil bound.
+over the rationals. A crystalline point at 2 would have roots
+\(\alpha,2\alpha\), giving the [excluded pair](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+with zero monodromy. The line killed by monodromy in the dual
+has geometric eigenvalue equal to our arithmetic quotient sign.
 Thus 2 occurs exactly once with eigenvalue \(\alpha\). At odd
 primes nonzero tame nilpotent gives exponent one with eigenvalue
 \(U_p\), and zero gives an unramified factor. At \(P\) the nilpotent

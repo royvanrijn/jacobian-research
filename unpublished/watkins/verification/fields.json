@@ -1,0 +1,21 @@
+{
+  "source": "LMFDB ec_curvedata",
+  "url": "https://www.lmfdb.org/api/ec_curvedata/?lmfdb_label=py%7B%27%24in%27%3A+%5B%271849.c1%27%5D%7D&_fields=lmfdb_label%2Cainvs%2Crank%2Cdegree%2Ctorsion%2Cconductor&_format=json",
+  "timestamp": "2026-12-28T21:15:25.595293",
+  "data": [
+    {
+      "lmfdb_label": "1849.c1",
+      "ainvs": [
+        1,
+        0,
+        1,
+        -39,
+        -27
+      ],
+      "rank": 1,
+      "degree": 210,
+      "torsion": 1,
+      "conductor": 1849
+    }
+  ]
+}

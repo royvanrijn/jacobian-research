@@ -3441,6 +3441,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous approximation on a proportion tending to one of the Kummer disks | Internal result | proved | [Source](HECKE_KUMMER_UNIFORM.md) |
 | Graph pencils for mixed ramified Kummer targets | Internal result | proved | [Source](HECKE_KUMMER_UNIFORM.md) |
 | Watkins for S3 image at dyadic defects three and six | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
+| Strict Selmer bounds for the conjugate cubic characters | Internal result | proved | [Source](HECKE_WATKINS_CYCLIC.md) |
 | Cyclic cubic image at semistable two or cubic inertia and their twists | Internal result | proved | [Source](HECKE_WATKINS_CYCLIC.md) |
 | Joint periods of the mixed Zheng family with the conductor-431 curve under the orbit bound | Internal result | conditional | [Source](ZHENG_PERIODS.md) |
 | Normalized hypergeometric comparison matrices for both Zheng pencils | Internal result | proved | [Source](ZHENG_PERIODS.md) |
