@@ -1,4 +1,4 @@
-# Simultaneous modular visibility at a good supersingular prime
+# Modular visibility at supersingular primes and ramified quadratic twists
 
 **Theorem (One quotient at a good supersingular prime).**
 Let \(E/\mathbb Q\) be semistable of conductor \(N\), let \(p\) be a
@@ -23,8 +23,10 @@ ramification hypothesis is needed. This includes \(p=2,3\).
 
 Together with the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md)
 this covers every good prime with full residual image in this family.
-The [conclusion for several primes](#all-good-primes-with-full-residual-image)
-uses one copy of \(D\).
+The [ramified twist theorem](#ramification-at-the-coefficient-prime)
+also allows \(p\ge5\) dividing \(d\) when another prime divides
+\(d\). The [conclusion for several primes](#one-quotient-for-several-primes)
+combines both ranges using one copy of \(D\).
 
 The key point is an integral equation for the finite local condition.
 Over the signed Hecke order the two local cohomology coordinates can
@@ -553,13 +555,268 @@ The newform decomposition gives a surjection to the product up to
 isogeny at this common level. Clearing denominators and composing
 with the graph quotient gives the asserted surjection. ∎
 
-## All good primes with full residual image
+## Ramification at the coefficient prime
 
-**Corollary (One quotient for a finite set of good primes).**
+**Theorem (Visibility for a ramified quadratic twist).**
+Let \(E/\mathbb Q\) be semistable of conductor \(N\), and let \(d\)
+be an odd fundamental discriminant prime to \(N\). Suppose
+\[
+  p\ge5,\qquad p\mid d,\qquad
+  \ell_0\mid d\text{ for some prime }\ell_0\ne p,\qquad
+  \operatorname{im}\bar\rho_{E,p}=\mathrm{GL}_2(\mathbb F_p).
+\]
+Put \(D=E^{(d)},\ r=\operatorname{rank}D(\mathbb Q)\),
+\(X=\Sha(D/\mathbb Q)[p^\infty]\) and \(n=\dim_{\mathbb F_p}X[p]\).
+Assume \(X\) finite and, when \(X\ne0\), the same
+[finiteness input](#inputs-and-comparison) at \(p\) for the selected
+twisted newform varieties. There is a single inclusion over \(\mathbb Q\)
+\[
+ D\hookrightarrow C,\qquad J_0\left(Nd^2\prod_{q\in Q}q\right)
+ \twoheadrightarrow C
+\]
+killing \(X\) in \(H^1(\mathbb Q,C)\).
+If \(X\ne0\), use \(r\) common primes and \(n\) further primes, one
+per partner, with finite avoidance and arbitrarily large minimum
+\(v_p(q+1-a_q(E))\). If \(X=0\) use \(C=D,\ Q=\varnothing\).
+Both ordinary and supersingular reduction of \(E\) are allowed.
+In the latter case
+[full image is automatic](#residual-image-and-the-signed-lattice).
+
+The level of \(D\) contains \(p^2\). Theorem 4.1.1 of Tamiozzo
+[above](#inputs-and-comparison) requires the coefficient prime to
+divide neither the original level nor the quadratic discriminant.
+[Shiga, Theorem 4.12(a,b)](https://arxiv.org/pdf/2602.19861v3#page=13)
+allows bad reduction. For elliptic curves \(A,B\) with isomorphic
+Galois modules \(A[p],B[p]\), Tamagawa numbers prime to \(p\),
+\(A(\mathbb Q_p)[p]=0\) and
+\(\operatorname{rank} B(\mathbb Q)\ge\operatorname{rank} A(\mathbb Q)+2\),
+the rank version gives nonzero visible \(p\)-torsion on \(A\),
+including for twists satisfying the conditions. Here the aim is
+to kill the entire primary group of the given curve.
+
+For the local step there is a direct precedent.
+[Mazur–Rubin, proof of Theorem 6.1, Case 5](https://arxiv.org/pdf/1203.0620#page=13)
+compare the \(p^k\)-Kummer images of quadratic twists for odd \(p\)
+when the untwisted curves have good reduction and the torsion
+isomorphism extends over the integers. They take the minus part
+after base change. Here we need a single equation over \(R\) before
+choosing any elliptic specialization. The untwisted representation
+over the quadratic field can have invariants, even for full global
+image. We take the minus part **before** the length argument.
+
+### The local condition over the quadratic field
+
+Write \(K=\mathbb Q_p,\ F=K(\sqrt d),\ \operatorname{Gal}(F/K)=
+\langle\sigma\rangle\) and \(e^-=(1-\sigma)/2\). Use the signed
+order \(R\) at the **untwisted** raised level \(N\prod_{q\in W}q\),
+with \(W\) as in the [raising lemma](HECKE_ORDINARY_VISIBILITY.md#simultaneous-raising-on-tate-lattices).
+Write \(T^0\) for its rank-two lattice and \(T=T^0\otimes\chi_d\).
+As [in the partner construction](HECKE_ORDINARY_VISIBILITY.md#the-partner),
+\(T\) is a direct summand of \(T_pB_W\) and specializes to \(D[p^a]\).
+Thus \(T^0\) is a summand for \(B^0=B_W^{(d)}\).
+
+The variety \(B^0\) has good reduction over \(K\). Indeed, at an
+auxiliary prime \(\ell\ne p\) its rational Tate representation is
+the sum for the original untwisted forms, including all their
+conjugates. The good traces agree after untwisting, so this follows
+by Chebotarev and equality of characters of semisimple representations
+([Darmon–Diamond–Taylor, Theorems 1.50 and 3.1(a,c)](sources/darmon-diamond-taylor-fermat.pdf)).
+These representations are unramified at \(p\) since the untwisted
+level misses \(p\). Apply [Serre–Tate, Theorem 1](sources/serre-tate-good-reduction-1968.pdf#page=3).
+In particular \(B_W\) has good reduction over \(F\).
+
+For every finite length \(R\)-module \(L\) put \(T_L^0=T^0\otimes_R L\).
+Use the finite flat model \(\mathcal T_L^0\) over \(\mathbb Z_p\).
+Indeed, take the closure of \(T^0/p^sT^0\) in the good model's
+\(p^s\)-torsion and take subquotients of finite sums as in the
+[proof of (1)](#one-equation-over-the-order). Raynaud's §2.1,
+Theorem 3.3.3 and Corollary 3.3.6 apply over \(\mathbb Z_p\) to
+all these groups, without any simplicity requirement. Thus the
+models and coefficient maps are unique and exact. Base change to
+\(\mathcal O_F\) preserves the exact sequences and supplies the
+action of \(\operatorname{Gal}(F/K)\) on cohomology. One could
+also use uniqueness there since \(e(F)=2<p-1\).
+
+Restriction and untwisting give
+\[
+ H^1(K,T_L)\simeq H^1(F,T_L^0)^-,\qquad
+ F_d(L):=\operatorname{im}\left(
+ H^1_{\rm fppf}(\mathcal O_F,\mathcal T_L^0)
+ \longrightarrow H^1(F,T_L^0)\right)^-.                         \tag{6}
+\]
+View \(F_d(L)\) inside the left-hand group. Indeed restriction for
+the twisted module gives invariants by inflation–restriction, since
+positive cohomology of the order-two group on \(p\)-primary modules
+vanishes by averaging. Untwisting changes the action of \(\sigma\)
+by a minus sign. For \(L=R\) use the preimage \(F_d(R)\) of the
+rational Bloch–Kato finite subspace over \(K\).
+
+**Lemma (Anti-invariant finite-flat base change).**
+There are \(x,y\in H^1(K,T)\) with
+\[
+        H^1(K,T_L)=Lx\oplus Ly,\qquad F_d(L)=Lx                 \tag{7}
+\]
+functorially for all finite length \(L\) and for \(R\). The second
+coordinate has the scalar evaluation description of (1). At every
+elliptic specialization of depth \(k\le a\) its kernel is precisely
+the Kummer image of \(D(K)/p^kD(K)\). The equation survives division
+of specialized cocycles with no loss beyond the division itself.
+
+**Proof.**
+At an elliptic specialization the untwisted model is
+\(\mathcal E[p^k]\) by uniqueness over \(\mathbb Z_p\). Thus the
+good-reduction Kummer comparison of Česnavičius, Proposition 2.5(d),
+over \(\mathcal O_F\) identifies \(F_d(\mathbb Z/p^k)\) with
+\[
+                (E(F)/p^kE(F))^-=D(K)/p^kD(K).
+\]
+For the points, identify \(D(K)\) with the actual anti-invariants
+in \(E(F)\). An anti-invariant residue class of \(P\) is represented
+by \(b(P-\sigma P)\) for \(2b\equiv1\bmod p^k\). If an actual
+anti-invariant \(P=p^k Q\), then \(2P=p^k(Q-\sigma Q)\), proving
+injectivity modulo \(p^k\) as well. Kummer maps commute with
+restriction and the chosen twist isomorphism.
+
+We claim that \(U=D[p]\) has \(H^0(K,U)=0\). Indeed a point of
+\(E(F)[p]^-\) reduces to its own negative since \(F/K\) is totally
+ramified. It therefore reduces to zero. In a formal parameter
+defined over \(\mathbb Z_p\) the series \([p](z)\) has linear
+term \(pz\), and the coefficients of
+degrees \(2,\ldots,p-1\) are divisible by \(p\) since modulo \(p\)
+multiplication by \(p\) factors through Frobenius. Normalize \(v_F(p)=2\). For
+\(0\ne z\in\mathfrak m_F\) the linear term has valuation
+\(2+v_F(z)<p v_F(z)\), strictly smaller than every other term.
+This excludes a nonzero such point. Hence \(F_d(\kappa)\) has
+dimension one by the local rank of \(D(K)\).
+
+Local duality over **\(K\)** gives \(H^2(K,U)=0\) by the Weil
+pairing, and the Euler characteristic gives \(\dim H^1(K,U)=2\).
+Consequently the full cohomology argument of (1) applies verbatim
+to \(T_L\) by filtration. For a short exact coefficient sequence
+\(0\to L'\to L\to L''\to0\) we also have exactness of
+\[
+               0\to F_d(L')\to F_d(L)\to F_d(L'').               \tag{8}
+\]
+Injectivity on the left follows downstairs from \(H^0(K,T_{L''})=0\).
+For exactness in the middle, a flat class mapping to zero generically
+in the last term maps to zero integrally by properness of the torsor.
+Lift by flat cohomology over \(\mathcal O_F\) and apply \(e^-\) to
+the lift. This proves \(\ell_R F_d(L)\le\ell_R L\) without requiring
+\(H^0(F,E[p])=0\).
+
+As in (1), \(F_d(R)\) is saturated of \(\mathbb Z_p\)-rank
+\(d_R=\operatorname{rank}_{\mathbb Z_p} R\) by Bloch–Kato duality
+over \(K\). The summand is de Rham and the quadratic twist preserves
+its cyclotomic determinant on each factor. Its finite classes map
+to completed Kummer classes for \(B_W(K)\) by rational comparison
+and saturation. Restrict to \(F\) and identify with \(B^0(F)\).
+Reduction modulo \(p^s\) is now flat by good reduction. Projection
+to \(T^0/p^sT^0\) extends on the untwisted models by Raynaud over
+\(\mathbb Z_p\), hence over \(\mathcal O_F\). The projected class
+is anti-invariant by (6). Thus \(F_d(R)\) reduces into
+\(F_d(R/p^s R)\) for every \(s\).
+
+In particular \(F_d(R)/pF_d(R)\) injects into \(F_d(R/pR)\)
+and has length \(d_R\), forcing equality. By (8) the kernel of
+reduction from the latter to \(F_d(\kappa)\) has length at most
+\(d_R-1\). Choose \(x\) in \(F_d(R)\) lifting a generator and \(y\)
+lifting a complement. The full cohomology bases follow by exactness
+and inverse limit as in (1). Functoriality gives \(Lx\subseteq F_d(L)\),
+so the length bound gives equality, and reduction at every depth
+gives it for \(R\). Select four scalar evaluations on
+\(G_K\) for the twisted cocycles as in (1). The last row of the
+inverse evaluation matrix computes the second coordinate. If
+\(z=p^t w\) at depth \(a\) and this row vanishes on \(z\), it
+vanishes on \(w\) at depth \(a-t\), since multiplication by \(p^t\)
+embeds \(\mathbb Z/p^{a-t}\) in \(\mathbb Z/p^a\). ∎
+
+**An ordinary example with invariants upstairs.**
+Take \(E:y^2+y=x^3-x^2+25,\ p=5,\ d=65\).
+Here \(c_4=16,\ \Delta=-101\cdot2711\), so \(E\) is semistable
+and \(65\) is prime to its conductor. At three only \(x=2\) gives
+an affine point and it gives just one. Thus \(a_3=2\) and
+\(a_3^2-12\) is nonsquare modulo five. The residual image is
+irreducible and contains a transvection by multiplicative inertia
+at 101, where the discriminant valuation is one. Two conjugates
+with distinct fixed lines generate \(\mathrm{SL}_2(\mathbb F_5)\)
+by elementary matrices, and the determinant is onto.
+
+Modulo five there are two points each at \(x=0,1\) and no other
+affine points, so \(a_5=1\). Modulo 25 the point \((0,0)\) has
+order five, since on \(y^2+y=x^3-x^2\) it doubles to \((1,-1)\)
+and triples to \((1,0)\). Lift it by smoothness to \(P\in E(\mathbb Q_5)\).
+Then \(5P\in E_2=5E_1\), where \(E_j\) is the kernel of reduction
+modulo \(5^j\). Indeed the same formal series gives isomorphisms
+\(E_j/E_{j+1}\to E_{j+1}/E_{j+2}\) under multiplication by five
+for \(j\ge1\), and successive lifting converges. Subtracting a
+point of \(E_1\) gives nonzero rational local five-torsion.
+Thus \(E(F)[5]\ne0\) while \(E(F)[5]^-=0\). This checks the
+distinction in (8) without assuming a value of \(X\).
+
+### Passing to the modular quotient
+
+**Proof of the ramified theorem.**
+The following changes suffice in the [simultaneous visibility
+proof](#simultaneous-visibility).
+
+* At every depth \(A\), the field \(\mathbb Q(E[p^A])\) is unramified
+  at \(\ell_0\) by good reduction and \(\ell_0\ne p\), whereas
+  \(\mathbb Q(\sqrt d)\) ramifies there. Thus they are disjoint.
+  In the [division-field proof](HECKE_ORDINARY_VISIBILITY.md#restriction-to-division-fields)
+  the central lift \((-I,1)\) still kills the restriction kernel
+  by the cocycle identity and invertibility of two. Full image on
+  \(U\) still gives joint surjectivity on \(G_{L_A}\) by residual
+  simplicity and lifting. We may prescribe complex conjugation
+  on the division field and identity on the twist field even for
+  negative \(d\). Chebotarev gives the same independent readings,
+  with \(q\equiv-1\bmod p^A\) and \(\chi_d(q)=1\).
+* Apply signed weak specialization to **\(E\) with trivial twist**
+  at these primes. Every original level prime is different from \(p\).
+  Twist the lattice and the newforms only after raising. The
+  [conductor calculation](HECKE_RECIPROCAL_VISIBILITY.md#the-primitive-twisted-level)
+  gives exponent two also at \(p\), since both original characters
+  there are unramified and the twist has conductor exponent one.
+  Thus the elliptic and partner levels are \(Nd^2\) and
+  \(Nd^2\prod_{q\in W}q\). This also gives the zero case by modularity.
+  The local twist sign at \(p\) is the same \(\chi_{d,p}(-1)\)
+  for all these forms. The \(r+1\) added split Steinberg primes
+  still give partner sign \(-1\). Nekovář's Theorem 1.4(a)
+  [as used above](#parity-and-the-matrix) allows the odd coefficient
+  prime to divide the twisted level. Under the same finiteness
+  input every selected factor therefore contains a point line.
+* For \(X\ne0\) in (3) take
+  \[
+       f=\sum_{\substack{v\mid Nd\\v\ne p}}
+            \log_p|D(\mathbb Q_v)[p^\infty]|,\qquad
+       u=\sum_{\ell\mid N} v_p\big(v_\ell(\Delta_{\min}(E))\big),\qquad
+       a=s_X+2f+H,\quad A\ge a+u .
+  \]
+  The terms at \(v\mid d,\ v\ne p\) even vanish, since some inertia
+  element acts by \(-1\) on the twisted torsion. There is no real
+  loss. At \(p\) use the row of (7) in (4). It cuts out the rational
+  finite condition and gives exactly the Kummer condition at
+  every specialized depth, including after cofactor division.
+  In particular the local order bound away from \(p\) is never
+  applied to the positive-rank group \(D(\mathbb Q_p)\).
+
+With these choices the strict Selmer bound is still \(p^{s_X-j}\)
+and the augmented kernel length is at most \(b=s_X-j+f\) by (5).
+Thus the cofactor divides at cost \(t\le b\), leaving
+\(a-t\ge j+H+f\). The [pairing and graph argument](#precision-and-one-common-quotient)
+uses only these bounds, the independent readings, the point lines
+on the generic factors and the local Kummer conditions. It gives
+generators of all of \(X\) killed in one quotient at the stated
+level. ∎
+
+## One quotient for several primes
+
+**Corollary (One quotient for good and twist-ramified primes).**
 Keep the semistable curve \(E\) and the coprime odd fundamental twist
-\(D=E^{(d)}\). Let \(S\) be a finite set of primes \(p\nmid Nd\)
-with full image on \(E[p]\). Equivalently one can require this on
-\(D[p]\). Assume the finiteness inputs of the two theorems.
+\(D=E^{(d)}\). Let \(S\) be a finite set of primes \(p\nmid N\)
+with full image on \(E[p]\). For each \(p\in S\) require either
+\(p\nmid d\) or \(p\ge5,\ p\mid d\) with another prime dividing \(d\).
+Equivalently the full-image condition can be imposed on \(D[p]\).
+Assume the respective finiteness inputs.
 Put \(X_p=\Sha(D/\mathbb Q)[p^\infty]\) and
 \(n_p=\dim_{\mathbb F_p}X_p[p]\). A single inclusion of \(D\)
 into a quotient of \(J_0(Nd^2\prod_{p\in S}\prod_{q\in Q_p}q)\)
@@ -570,7 +827,8 @@ with the same finite avoidance and prescribed minimum depths.
 **Proof.**
 The full-image conditions agree trivially for \(d=1\).
 For \(d\ne1\) the twist field is disjoint from
-\(\mathbb Q(E[p])\) by ramification at any prime dividing \(d\).
+\(\mathbb Q(E[p])\) by ramification at a prime of \(d\)
+different from \(p\), which exists by hypothesis.
 The twisted image is generated by the original image and \(-I\).
 If adjoining this scalar enlarged a proper image to the whole
 group, the original image would have index two and omit the scalar.
@@ -580,25 +838,27 @@ matrices of odd order, and so contains \(-I\). At two the twist is
 trivial on \(E[2]\).
 
 Use the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md) or the
-supersingular theorem at each \(p\), avoiding \(S\) and all previously
-chosen primes. Take the sum of all the torsion projections in
-one graph with a single copy of \(D\). Each partner has a different
-level, so the same newform decomposition and graph argument applies.
+supersingular theorem for \(p\nmid d\), and the ramified theorem
+for \(p\mid d\), avoiding \(S\) and all previously chosen primes.
+Take the sum of all the torsion projections in one graph with a
+single copy of \(D\). Each partner has a different level, so the
+same newform decomposition and graph argument applies.
 For \(S=\varnothing\) use \(D\) itself. ∎
 
 For a fixed eligible \(D\) with finite Sha one may take the whole
 support if it satisfies these hypotheses. This proves the indicated
 cases of modular visibility in a quotient. The argument does not
-cover arbitrary residual images, coefficient primes of bad reduction
-or general modular abelian varieties. It gives no inclusion into
-the primitive Jacobian.
+cover arbitrary residual images or general modular abelian varieties.
+It gives no inclusion into the primitive Jacobian.
 
-For the elliptic cases still outside this argument, two uses of
-the hypotheses are worth distinguishing. A reducible \(E[p]\)
-loses both simplicity in the joint restriction argument and the
-four matrices spanning the residual matrix algebra in the raising
-step. At \(p\mid N\) the original inertia calculation for primes
-away from the coefficient prime no longer applies at \(p\).
-At \(p\mid Nd\) good reduction of the twisted partners is no
-longer available for the flat Kummer comparison. The auxiliary
-parity argument by itself addresses none of these issues.
+A reducible \(E[p]\) loses both simplicity in the joint restriction
+argument and the four matrices spanning the residual matrix algebra
+in the raising step. At \(p\mid N\) the original inertia calculation
+away from the coefficient prime no longer applies at \(p\), and
+untwisting does not restore good reduction. At \(p=3\) with \(3\mid d\)
+the formal valuation inequality used for (7) can be an equality. When
+\(p\) is the only prime of \(d\), the quadratic field already lies
+in \(\mathbb Q(\mu_p)\) by the quadratic Gauss sum and hence in the
+division field by the Weil pairing. The local argument for \(p\ge5\)
+still applies, but the independent prescription of the twist in the
+global proof is unavailable.

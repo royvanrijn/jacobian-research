@@ -163077,7 +163077,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+              "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
               "locator": "Theorem (One quotient at a good supersingular prime)."
             },
             {
@@ -163099,15 +163099,44 @@
           "review_status": "internal_only",
           "dependency_coverage": "partial",
           "state": "proved",
-          "id": "ARITH-HECKE-GOOD-PRIME-VISIBILITY",
-          "title": "One modular quotient for the primary groups at any finite set of good primes with full residual image",
-          "scope": "For semistable E/Q of conductor N, odd fundamental d coprime to N including 1, D=E^(d), take a finite set S of primes p∤Nd with full image on E[p], equivalently on D[p]. Under the stated finiteness inputs a single inclusion of D into a quotient of J₀(Nd²∏q) kills the sum of X_p=Sha(D/Q)[p^∞] over S. Use disjoint sets of rank D(Q)+dim X_p[p] auxiliary primes per nonzero group and none for zero groups, with finite avoidance and prescribed minimum depths.",
-          "verification_note": "Internal deduction using a common graph with one copy of D. The two visibility proofs and their finiteness input have no independent audit here. General images, bad reduction and general modular abelian varieties remain outside this result.",
+          "id": "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY",
+          "title": "Modular visibility when the twisting character ramifies at the coefficient prime",
+          "scope": "For semistable E/Q of conductor N, odd fundamental d coprime to N and p≥5 dividing d with another prime dividing d, assume full image on E[p] (automatic for supersingular E at p). Put D=E^(d) and X=Sha(D/Q)[p^∞]. With X finite and the stated partner finiteness input for nonzero X, one inclusion into a quotient of J₀(Nd²∏q) kills X. Use rank D(Q)+dim X[p] auxiliary primes for X≠0, with finite avoidance and arbitrarily large minimum plus depth. There is no precision loss at p.",
+          "verification_note": "Internal written proof. Ordinary and supersingular reduction of E are both allowed. The extra ramified prime gives global disjointness. The example at five tests the need to distinguish local invariants before and after descent. No independent review of the proof or of the December finiteness input. No primitive Jacobian inclusion.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
-              "locator": "Corollary (One quotient for a finite set of good primes)."
+              "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+              "locator": "Theorem (Visibility for a ramified quadratic twist). The local condition over the quadratic field and Passing to the modular quotient, using (1)–(8)."
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "sha256": "490f8b122100090f162dc05b438d2d11bfb90b03c787508fe3b2a271927a81f4",
+              "locator": "Odd-prime restriction argument with disjointness supplied separately, signed weak specialization for E before twisting, The partner and the global cofactor and graph proofs"
+            }
+          ]
+        },
+        {
+          "canonical_source": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "state": "proved",
+          "id": "ARITH-HECKE-GOOD-PRIME-VISIBILITY",
+          "title": "One modular quotient for a finite set of good and twist-ramified primes",
+          "scope": "For semistable E/Q of conductor N and odd fundamental d coprime to N including 1, set D=E^(d). Take any finite set S of primes p∤N with full image on E[p], equivalently on D[p], subject for each p|d in S to p≥5 and a second prime dividing d. Under the respective finiteness inputs one inclusion of D into a quotient of J₀(Nd²∏q) kills the sum of X_p=Sha(D/Q)[p^∞] over S. Use disjoint sets of rank D(Q)+dim X_p[p] auxiliary primes per nonzero group and none for zero groups, with finite avoidance and prescribed minimum depths.",
+          "verification_note": "Internal deduction using a common graph with one copy of D. The proofs and finiteness input have no independent audit here. The argument leaves p|N, p=3 dividing d, single-prime ramification at p and general residual images outside its scope.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+              "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+              "locator": "Corollary (One quotient for good and twist-ramified primes)."
             },
             {
               "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
@@ -173004,7 +173033,7 @@
         {
           "node": "VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
           "kind": "verification",
-          "question": "Independently audit the supersingular image, dyadic resolvent, biconnected exactness, torsor descent, length argument and division over the signed order, odd-place rank transfer, cofactor and graph argument at unequal exponents and for multiple primes.",
+          "question": "Independently audit the supersingular image, dyadic resolvent, biconnected exactness, torsor descent, length argument and division over the signed order, odd-place rank transfer, cofactor and graph argument at unequal exponents and for multiple primes. Check anti-invariant exactness despite untwisted local torsion, the untwisted partner model and the global precision bound at ramified primes.",
           "source": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md"
         },
         {
@@ -173375,7 +173404,7 @@
         "Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.",
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
-        "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. With the stated finiteness inputs one modular quotient kills the primary groups at any finite set of good full-image primes in this family, with r+n_p auxiliary primes per nonzero group.",
+        "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring another prime of d and p≥5 whenever p|d. Use r+n_p auxiliary primes per nonzero group.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
         "With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 the first exceptional family with local three-cycle is treated except for the small budget in (K). At conductor 88 the fixed-extension test fails by one. Independent review remains open.",
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
@@ -502505,7 +502534,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-            "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+            "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
             "locator": "Parity and the matrix, Theorem 1.4(a), geometric Frobenius convention and application to the twisted forms"
           }
         ]
@@ -502523,7 +502552,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-            "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+            "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
             "locator": "Residual image and the signed lattice"
           }
         ]
@@ -502541,15 +502570,33 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-            "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+            "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
             "locator": "One equation over the order and Interpretation as an extension and reduction at every depth"
           }
         ]
       },
       {
+        "id": "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+        "title": "One anti-invariant finite-flat equation for ramified quadratic twists",
+        "scope": "At p≥5 of good reduction for E, for the signed order R and a ramified quadratic twist T of its rank-two Tate summand, H¹(Q_p,T) is free of rank two. The finite direct summand of rank one base changes on all finite length R-modules to the minus part of the untwisted flat image over Q_p(√d). The second coordinate on cocycles cuts out Kummer classes at every available elliptic specialization depth and is compatible with division. No second ramified prime is needed locally.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+            "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+            "locator": "Lemma (Anti-invariant finite-flat base change). Equations (6)–(8) and the ordinary example with invariants upstairs."
+          }
+        ]
+      },
+      {
         "id": "VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
-        "title": "Review finite-flat specialization and supersingular visibility",
-        "scope": "Independently audit the supersingular image, dyadic resolvent, biconnected exactness, torsor descent, length argument and division over the signed order, odd-place rank transfer, cofactor and graph argument at unequal exponents and for multiple primes.",
+        "title": "Review finite-flat specialization, supersingular primes and ramified twists",
+        "scope": "Independently audit the supersingular image, dyadic resolvent, biconnected exactness, torsor descent, length argument and division over the signed order, odd-place rank transfer, cofactor and graph argument at unequal exponents and for multiple primes. Check anti-invariant exactness despite untwisted local torsion, the untwisted partner model and the global precision bound at ramified primes.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -502559,8 +502606,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-            "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
-            "locator": "Residual image and the signed lattice through All good primes with full residual image"
+            "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+            "locator": "Residual image and the signed lattice through One quotient for several primes"
           },
           {
             "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
@@ -502569,7 +502616,7 @@
           }
         ],
         "gap_kind": "verification",
-        "next_action": "Check the closure and quotient argument at two without extending an arbitrary projector. Reconstruct the evaluation row, the real and sign losses in (3)–(5), the point line on the support of the cofactor and the common quotient."
+        "next_action": "Check the closure and quotient argument at two without extending an arbitrary projector. Reconstruct the evaluation row, the real and sign losses in (3)–(5), the point line on the support of the cofactor and the common quotient. Test (6)–(8) on the ordinary example at five and recheck disjointness at every division depth."
       },
       {
         "id": "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
@@ -800105,7 +800152,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-          "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
           "locator": "Residual image and the signed lattice"
         }
       },
@@ -800128,8 +800175,29 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-          "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
           "locator": "Residual image and the signed lattice through One equation over the order and Interpretation as an extension and reduction at every depth"
+        }
+      },
+      {
+        "id": "RULE-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+        "premises": [
+          "EXT-HECKE-RAYNAUD-LOW-RAMIFICATION",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-HECKE-BLOCH-KATO-FINITE-DUALITY",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-NEWFORM-GOOD-REDUCTION",
+          "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+          "locator": "The local condition over the quadratic field, from good reduction after untwisting to the evaluation row (6)–(8)"
         }
       },
       {
@@ -800152,8 +800220,33 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-          "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
           "locator": "Simultaneous visibility, (3)–(5), odd-place parity, point rank on each factor, cofactor, pairing and common quotient"
+        }
+      },
+      {
+        "id": "RULE-HECKE-RAMIFIED-TWIST-VISIBILITY",
+        "premises": [
+          "ARITH-HECKE-SUPERSINGULAR-IMAGE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+          "ARITH-HECKE-TATE-LATTICE-RAISING",
+          "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+          "EXT-HECKE-NEKOVAR-WEIGHT-TWO-ODD-PARITY",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+          "locator": "Ramification at the coefficient prime and Passing to the modular quotient. Apply signed raising before twisting, use (7) in (4), and omit p in the loss sum of (3)."
         }
       },
       {
@@ -800161,6 +800254,7 @@
         "premises": [
           "ARITH-HECKE-ORDINARY-VISIBILITY",
           "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+          "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY",
           "EXT-HECKE-VISIBILITY-NEWFORMS"
         ],
         "conclusion": "ARITH-HECKE-GOOD-PRIME-VISIBILITY",
@@ -800168,8 +800262,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-          "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
-          "locator": "All good primes with full residual image"
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+          "locator": "One quotient for several primes, disjointness away from the coefficient prime and the single graph"
         }
       },
       {
@@ -855711,11 +855805,13 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "One equation over the order, I.2.3 and I.2.8, and Precision and one common quotient",
+              "locator": "One equation over the order, I.2.3 and I.2.8, and Precision and one common quotient, local duality in (7) and the loss away from p",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
-                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
+                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ],
@@ -896995,10 +897091,12 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Residual image and the signed lattice, Corollary 2 to Theorem 1",
+              "locator": "Residual image and the signed lattice, Corollary 2 to Theorem 1, Theorem 1(a,c) for the untwisted partner and disjointness at the second ramified prime",
               "role": "mathematical_input",
               "nodes": [
-                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE"
+                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             },
             {
@@ -910639,12 +910737,13 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "One equation over the order, §§2.1–2.2, Theorem 3.3.3, Remark 3.3.5 and Corollary 3.3.6",
+              "locator": "One equation over the order, §§2.1–2.2, Theorem 3.3.3, Remark 3.3.5 and Corollary 3.3.6, Theorem 3.3.3 and Corollary 3.3.6 over the untwisted base for (6)–(8)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-RAYNAUD-LOW-RAMIFICATION",
                 "EXT-HECKE-RAYNAUD-BICONNECTED",
-                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE"
+                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE"
               ]
             }
           ]
@@ -910925,11 +911024,12 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "One equation over the order, Proposition 3.8 and Example 3.11",
+              "locator": "One equation over the order, Proposition 3.8 and Example 3.11, finite rank and Kummer comparison in (7)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-BLOCH-KATO-FINITE-DUALITY",
-                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE"
+                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE"
               ]
             }
           ],
@@ -911435,12 +911535,14 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Residual image and the signed lattice, One equation over the order and Parity and the matrix, Definition 1.44, Lemma 1.48, (3.1.1), Theorems 1.50 and 3.1(b,e)",
+              "locator": "Residual image and the signed lattice, One equation over the order and Parity and the matrix, Definition 1.44, Lemma 1.48, (3.1.1), Theorems 1.50 and 3.1(b,e), Theorems 1.50 and 3.1(a,c) after untwisting",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-NEWFORM-GOOD-REDUCTION",
                 "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
-                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
+                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ],
@@ -914446,11 +914548,12 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "One equation over the order, Proposition 2.5(d) for [p^s]",
+              "locator": "One equation over the order, Proposition 2.5(d) for [p^s], Proposition 2.5(d) after base change to the quadratic integers in (6)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-GOOD-REDUCTION-KUMMER",
-                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE"
+                "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE"
               ]
             }
           ],
@@ -941508,10 +941611,11 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Precision and one common quotient, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "locator": "Precision and one common quotient, Theorem 1.3, Example 1.4 and Definition 3.2, full exponent pairing after (7)",
               "role": "mathematical_input",
               "nodes": [
-                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
+                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             },
             {
@@ -944399,13 +944503,14 @@
             "https://doi.org/10.1090/S0002-9947-2014-06114-X",
             "https://arxiv.org/pdf/1203.0620#page=17",
             "https://arxiv.org/pdf/1203.0620#page=6",
-            "https://arxiv.org/pdf/1203.0620#page=3"
+            "https://arxiv.org/pdf/1203.0620#page=3",
+            "https://arxiv.org/pdf/1203.0620#page=13"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1. Question 4.2 concerns all moduli and a degree-only cutoff. The size argument uses Theorem 7.12 at every fixed two-power height. Checked Proposition 2.2 and the proof of Lemma 2.5. Use the positive valuation convention of the proof for q.",
+          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1. Question 4.2 concerns all moduli and a degree-only cutoff. The size argument uses Theorem 7.12 at every fixed two-power height. Checked Proposition 2.2 and the proof of Lemma 2.5. Use the positive valuation convention of the proof for q. Checked Theorem 6.1(iv) and Case 5 of its proof in the arXiv text for the anti-invariant Kummer comparison over a quadratic extension.",
           "uses": [
             {
               "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
@@ -944562,6 +944667,15 @@
               "nodes": [
                 "ARITH-HECKE-THREE-NEAR-COMPANIONS",
                 "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+              "locator": "Ramification at the coefficient prime, arXiv Theorem 6.1, Case 5",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ]
@@ -945992,10 +946106,11 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Inputs and comparison, December 25 Theorem 1.1",
+              "locator": "Inputs and comparison, December 25 Theorem 1.1, same input for the ramified twist theorem",
               "role": "mathematical_input",
               "nodes": [
-                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
+                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ]
@@ -949955,11 +950070,12 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Inputs and comparison, Conjecture 7.1.1 for h=0 and Proposition 7.2.1",
+              "locator": "Inputs and comparison, Conjecture 7.1.1 for h=0 and Proposition 7.2.1, ramified twist case of h=0",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
-                "ARITH-HECKE-GOOD-PRIME-VISIBILITY"
+                "ARITH-HECKE-GOOD-PRIME-VISIBILITY",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ]
@@ -950064,10 +950180,37 @@
             },
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Inputs and comparison, Theorem 4.1.1 and Corollary 4.1.2",
+              "locator": "Inputs and comparison, Theorem 4.1.1 and Corollary 4.1.2, exclusion of ramification at p in Theorem 4.1.1",
               "role": "context",
               "nodes": [
-                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
+                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-SHIGA-VISIBILITY-TWISTS",
+          "title": "Nontrivial torsion in the Tate–Shafarevich group of elliptic curves via visibility and twists",
+          "citation": "Asuka Shiga, Nontrivial torsion in the Tate–Shafarevich group of elliptic curves via visibility and twists, arXiv:2602.19861v3 (2026), Theorem 4.12.",
+          "identifiers": {
+            "arxiv": "2602.19861"
+          },
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "urls": [
+            "https://arxiv.org/pdf/2602.19861v3#page=13"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Checked the rank version for two elliptic curves, its hypotheses on torsion, Tamagawa numbers and ranks, and the relaxed local condition in the proof.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+              "locator": "Ramification at the coefficient prime, Theorem 4.12(a,b) for comparison at bad reduction",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ]
@@ -950090,11 +950233,12 @@
           "uses": [
             {
               "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-              "locator": "Parity and the matrix, Theorem 1.4(a) at an odd coefficient place, including the auxiliary place for p=2",
+              "locator": "Parity and the matrix, Theorem 1.4(a) at an odd coefficient place, including the auxiliary place for p=2, Theorem 1.4(a) when p divides the twisted level",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-NEKOVAR-WEIGHT-TWO-ODD-PARITY",
-                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
+                "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
               ]
             }
           ]
@@ -970604,6 +970748,53 @@
           "inspection_scope": "Checked the degree, group scheme hypotheses, local factors, inverting three and restriction to the two eigenspaces. The main proof gives direct bounds over Q.",
           "novelty_limit": "The comparison up to constants is already a consequence of these estimates. The full size mean then follows from the quadratic second moment.",
           "remaining_obligation": "Independent review of the explicit local errors and paired comparison remains open."
+        },
+        {
+          "id": "REVIEW-HECKE-ANTI-INVARIANT-VISIBILITY",
+          "title": "Quadratic descent of the local Kummer condition at ramified primes",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
+            "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
+          ],
+          "application": "Base change the good untwisted models, take minus parts, and prove the rank-one condition over the signed order by length and saturation downstairs.",
+          "inspection_scope": "Checked the quadratic descent in Case 5, the flat kernel and quotient theorem, the Kummer equality at good reduction and the different conclusions and level restrictions in the two visibility comparisons.",
+          "novelty_limit": "The elliptic anti-invariant comparison is already in Mazur–Rubin. The application here needs arbitrary finite length coefficients, an integral equation after division and one quotient for the full primary group. No claim of priority.",
+          "remaining_obligation": "Independent audit of the minus-part length argument, the twisted partner and the global visibility argument under the finiteness input.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-MAZUR-RUBIN-COMPANIONS",
+              "locator": "arXiv:1203.0620, Theorem 6.1(iv) and Case 5 of the proof, pp. 11–13",
+              "statement": "An integral isomorphism at a good odd coefficient prime compares the twisted elliptic Kummer images by taking minus parts."
+            },
+            {
+              "paper_id": "REF-HECKE-TAMIOZZO-MODULAR-SHA",
+              "locator": "Theorem 4.1.1 and Corollary 4.1.2",
+              "statement": "Visibility for classes killed by p with squarefree conductor and the listed image and ramification hypotheses. The quadratic field in the theorem must be unramified at p."
+            },
+            {
+              "paper_id": "REF-HECKE-SHIGA-VISIBILITY-TWISTS",
+              "locator": "Theorem 4.12(a,b)",
+              "statement": "The rank version produces nonzero visible torsion killed by p from a congruent pair satisfying the local, Tamagawa and rank hypotheses."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
+              "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
+              "locator": "The local condition over the quadratic field, (6)–(8) and Passing to the modular quotient"
+            },
+            {
+              "path": "arithmetic/sources/raynaud-group-schemes-1974.pdf",
+              "sha256": "05cad2f5c2c33a2eea5739d255a8bb7de724e48e38dadb30507adc5e84f2edfe",
+              "locator": "§2.1, pp. 259–260, Theorem 3.3.3 and Corollary 3.3.6, p. 268"
+            },
+            {
+              "path": "arithmetic/sources/cesnavicius-selmer-flat-1301.4724v4.pdf",
+              "sha256": "5fb7c540d089f967d7432ad1ac2ed66e823d8e42ba2432c4933942bbb0433891",
+              "locator": "Proposition 2.5(d)"
+            }
+          ]
         }
       ]
     },
@@ -1303015,13 +1303206,15 @@
         },
         {
           "path": "arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md",
-          "sha256": "5b6c8a04c6f4ed2f378a69bcfe3b815e36c7c85468a07c209a3db2bbf8418b9a",
+          "sha256": "7d83ec5e9911371e4e9283d3ccd1bd19dce9359f930e86ea079668f5ab5999a6",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SUPERSINGULAR-VISIBILITY",
+            "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY",
             "ARITH-HECKE-GOOD-PRIME-VISIBILITY",
             "ARITH-HECKE-SUPERSINGULAR-IMAGE",
             "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
+            "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE",
             "EXT-HECKE-NEKOVAR-WEIGHT-TWO-ODD-PARITY"
           ],
           "dependencies": [
@@ -1303029,6 +1303222,8 @@
             "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
             "ARITH-HECKE-TATE-LATTICE-RAISING",
             "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "EXT-HECKE-BLOCH-KATO-FINITE-DUALITY",
             "EXT-HECKE-GOOD-REDUCTION-KUMMER",
             "EXT-HECKE-ISOGENY-GOOD-REDUCTION",
@@ -1303046,7 +1303241,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
           ],
-          "explanation": "Full image and finite-flat base change at every supersingular prime. Biconnected uniqueness at two and odd-place parity give primary visibility with the stated finiteness input. One graph combines all eligible primes in a finite set.",
+          "explanation": "Supersingular full image, finite-flat specialization and odd-place parity. For ramified twists the anti-invariant row works for ordinary and supersingular E. A second ramified prime gives disjointness. One graph combines the eligible primary groups under the stated finiteness inputs.",
           "statements": [
             {
               "locator": "Theorem (One quotient at a good supersingular prime).",
@@ -1303061,7 +1303256,7 @@
             {
               "locator": "Lemma (Finite-flat base change).",
               "kind": "lemma",
-              "line": 138,
+              "line": 140,
               "title": "Lemma (Finite-flat base change).",
               "nodes": [
                 "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE"
@@ -1303069,10 +1303264,30 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary (One quotient for a finite set of good primes).",
+              "locator": "Theorem (Visibility for a ramified quadratic twist).",
+              "kind": "theorem",
+              "line": 559,
+              "title": "Theorem (Visibility for a ramified quadratic twist).",
+              "nodes": [
+                "ARITH-HECKE-RAMIFIED-TWIST-VISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Anti-invariant finite-flat base change).",
+              "kind": "lemma",
+              "line": 653,
+              "title": "Lemma (Anti-invariant finite-flat base change).",
+              "nodes": [
+                "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (One quotient for good and twist-ramified primes).",
               "kind": "corollary",
-              "line": 557,
-              "title": "Corollary (One quotient for a finite set of good primes).",
+              "line": 812,
+              "title": "Corollary (One quotient for good and twist-ramified primes).",
               "nodes": [
                 "ARITH-HECKE-GOOD-PRIME-VISIBILITY"
               ],
