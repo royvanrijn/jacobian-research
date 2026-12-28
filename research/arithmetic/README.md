@@ -3267,6 +3267,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two small ordinary primes certify rank one and scalar K3 endomorphisms | Internal result | proved | [Source](K3_SMALL_PRIMES.md) |
 | Common small primes for K3 certificates and Hodge separation | Internal result | proved | [Source](K3_SMALL_PRIMES.md) |
 | A single small prime detects nonisomorphic rational K3 Hodge structures | Internal result | proved | [Source](K3_SMALL_PRIMES.md) |
+| Geometric Picard numbers and full Hodge endomorphism fields from prime counts | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
+| Bounded orbits in one residual module recover divisors and the field | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
+| An explicit list of geometric Picard lattices with Galois action | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
+| Identical prime counts can leave different rational Picard forms | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
 | Uniform integral Hodge endomorphism orders for K3 surfaces | Internal result | proved | [Source](K3_MUMFORD_TATE.md) |
 | Uniform integral Mumford–Tate index for every K3 surface | Internal result | proved | [Source](K3_MUMFORD_TATE.md) |
 | The local–global conjecture of Lombardo and Verzobio for abelian surfaces | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
@@ -3378,7 +3382,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Normalized hypergeometric comparison matrices for both Zheng pencils | Internal result | proved | [Source](ZHENG_PERIODS.md) |
 | Explicit period ratios and independent hypergeometric values under the orbit bound | Internal result | conditional | [Source](ZHENG_PERIODS.md) |
 
-**Computed obligations:** 301 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 302 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3617,6 +3621,7 @@ Scope limits:
 - For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.
 - For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.
 - With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.
+- Under Dedekind ERH alone beyond classical K3 inputs, prime-field counts outside 2B through (978·2^968 floor(log₂(2B)))² recover the geometric Picard number, rational divisor character and full Hodge endomorphism field at every rank. Uniform lifting gives a second algorithm. The uniform discriminant input gives a bounded list of lattices with action. Two Kummer surfaces show that even the rational Picard form need not be unique.
 - At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
@@ -3838,6 +3843,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.](K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
 - **verification / open:** [Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.](K3_UNIFORM_IMAGE.md) — VERIFY-ARITH-K3-UNIFORM-IMAGE
 - **verification / open:** [Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests.](K3_SMALL_PRIMES.md) — VERIFY-ARITH-K3-TWO-SMALL-PRIMES
+- **verification / open:** [Independently check the finite-level span and surface search, holomorphic field action and trace support, bounded-orbit lift, equivariant list and Kummer determinant classes.](K3_POINT_COUNTS.md) — VERIFY-ARITH-K3-POINT-COUNTS
 - **verification / open:** [Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.](K3_MUMFORD_TATE.md) — VERIFY-ARITH-K3-MUMFORD-TATE-INDEX
 - **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
