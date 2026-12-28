@@ -68361,7 +68361,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 289 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 290 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68826,6 +68826,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.
 
 **Authored scope assessment:** For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.
+
+**Authored scope assessment:** With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.
 
 **Authored scope assessment:** At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.
 
@@ -114323,6 +114325,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written deduction using the dimension-1024 endomorphism discriminant, the spin construction, the connected classification and Finis–Lapid. No replay of the external Lean input or independent review.
 
+### ARITH-K3-TWO-SMALL-PRIMES
+
+[Two small ordinary primes certify rank one and scalar K3 endomorphisms](arithmetic/K3_SMALL_PRIMES.md)
+
+**Exact scope:** For every projective K3 over Q with geometric rank one and End_Hdg(T_Q)=Q, there are distinct ordinary primes p,q≥5 outside B, each O(log²(2B)), with geometric Picard ranks two, Frobenius-fixed divisor classes and distinct determinant classes already at one uniform auxiliary prime. Conversely two rank-two reductions at primes ≥5 with distinct classes certify both hypotheses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction under imported Dedekind ERH and single-surface uniform residual containment. No independent audit, external formal replay or practical numerical cutoff.
+
+### ARITH-K3-COMMON-SMALL-PRIMES
+
+[Common small primes for K3 certificates and Hodge separation](arithmetic/K3_SMALL_PRIMES.md)
+
+**Exact scope:** For r projective K3 surfaces over Q with geometric rank one, scalar Hodge endomorphisms and pairwise nonisomorphic rational transcendental Hodge structures, the same two ordinary primes outside B certify every surface and distinguish all squared transcendental traces at each prime. Hodge-isomorphic pairs in the scalar rank-one class agree in squared traces at every common good prime.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction under imported Dedekind ERH and the rank-one uniform joint image. No independent audit, external formal replay or practical numerical cutoff.
+
+### ARITH-K3-ONE-PRIME-HODGE-TEST
+
+[A single small prime detects nonisomorphic rational K3 Hodge structures](arithmetic/K3_SMALL_PRIMES.md)
+
+**Exact scope:** At arbitrary geometric Picard ranks, projective K3 surfaces X,Y over Q have nonisomorphic rational transcendental Hodge structures exactly when at some common good s≥5 outside B, both monic twisted Frobenius polynomials P have 3⁻²²P(1+3t) integral at 3 and the two counts over F_s differ. The least such s is O(log²(2B)) when they are nonisomorphic.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction under imported Dedekind ERH and uniform K3 recognition over bounded-degree fields. No independent audit, external formal replay or practical numerical cutoff.
+
 ### ARITH-K3-HODGE-ORDER
 
 [Uniform integral Hodge endomorphism orders for K3 surfaces](arithmetic/K3_MUMFORD_TATE.md)
@@ -116432,6 +116476,7 @@ Tracked obligations from the catalogue:
 | ARITH-GREENBERG-ASCENT | claim | proved / partial | For a rank d≥2 tower B/k with pseudo-null X(B), pseudo-nullity ascends to a multiple Zp-extension C/k containing B if decomposition ranks in B/k are at least two at primes ramifying further. Under (Dec) the kernel of X(B) → X′(B) is pseudo-null. Both real-place conventions. | [arithmetic/GREENBERG_DECOMPOSITION.md](arithmetic/GREENBERG_DECOMPOSITION.md): Lemma 3 and (5) |
 | ARITH-GREENBERG-CAPITULATION-CONVERSE | claim | proved / partial | Any Zp^d-extension of number fields, d≥2, any prime, ordinary or narrow classes separately. Zero direct limit by extension implies pseudo-null X without a decomposition condition. Equivalently, if X is not pseudo-null then κ(n)=∞ for every sufficiently large n. | [arithmetic/GREENBERG_DECOMPOSITION.md](arithmetic/GREENBERG_DECOMPOSITION.md): Theorem 5, transfer and saturated base, then Why capitulation detects pseudo-nullity, both cases for the inertia factors |
 | ARITH-GREENBERG-RANK-TWO-TRANSFER | claim | proved / partial | Any Zp²-tower L/k with pseudo-null Y=X(L), ordinary or narrow classes separately. For n,a independently sufficiently large the image from n to n+a equals p^(2a) C_(n+a), with C_m the p-class group at level m. For P=Y[p^∞], the delay is bounded if Y=P and n+O(1) otherwise. With P finite, Y/P nonzero and at least one open decomposition group over p, κ(n)−n is eventually constant. | [arithmetic/GREENBERG_DECOMPOSITION.md](arithmetic/GREENBERG_DECOMPOSITION.md): Theorem 5, saturated inertia, uniform Frobenius estimate, (7), the image of a long jump (6) and exact offset with finite torsion |
+| ARITH-K3-CHEBOTAREV-EXCLUSIONS | claim | proved / partial | At degree ≤N over Q, a finite Galois extension unramified outside m≥2 has a prime outside m in every conjugacy class bounded by U(N,m) of (1). | [arithmetic/K3_SMALL_PRIMES.md](arithmetic/K3_SMALL_PRIMES.md): Lemma (Prime with exclusions). Local different and k=ω(m). |
 | ARITH-ABC-FROZEN-COFACTOR-AFFINE-CURVE-BOUND | claim | proved / partial | For released powers x^p,y^q, fixed third letter and fixed complementary factors, fixing the residue of y modulo the complementary factor of x^p shortens its interval from gamma to (gamma-w_A)_+. An affine plane-curve bound gives D<=L-m_A-m_B+(gamma-w_A)_+/p. At the cubic-quartic unit-budget witness this gives 1644/3137. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Affine curves after locking a frozen cofactor |
 | ARITH-ABC-MIXED-POWER-FIXED-DIFFERENCE | claim | proved / partial | For fixed p,q>=2 and nonzero difference, Ux^p-Vy^q=D has O_{p,q,epsilon}(X^(min(h_x/q,h_y/p)+epsilon)) positive integral points when x<=X^h_x and y<=X^h_y. A common divisor of the two exponents permits the uniform binary-form bound at complete height X. | [arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md](arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md): Higher complete-value codegrees with mixed powers |
 | ARITH-LV-RESIDUAL-ENDOMORPHISMS | claim | proved / partial | For [F:Q]≤2Jd and every abelian surface over F at ℓ>B(d), F-endomorphisms modulo ℓ give the full residual commutant. The module is semisimple even on extending coefficients to the algebraic closure. | [arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md): Lemma (Residual endomorphisms and splitting), (2)–(3) |
@@ -116467,6 +116512,7 @@ Tracked obligations from the catalogue:
 | ARITH-K3-SCALAR-HODGE-PRODUCT | claim | proved / partial | For a finite tuple of pairwise nonisomorphic rational transcendental K3 structures of dimension 21 with scalar endomorphisms, the twisted joint Mumford–Tate group is the product of the special orthogonal groups. | [arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md): Fixed primes, first paragraph and innerness for B₁₀. |
 | ARITH-K3-CONNECTED-SPIN | claim | proved / partial | In characteristic zero or odd characteristic no proper closed connected subgroup of Spin₂₁ acts irreducibly on spin. The inverse image of the unordered 7+7+7 stabilizer is a disconnected example irreducible on vectors and spin. | [arithmetic/K3_UNIFORM_IMAGE.md](arithmetic/K3_UNIFORM_IMAGE.md): Lemma (Connected spin obstruction) and the unordered decomposition. |
 | ARITH-K3-PRIMITIVE-RATIONAL-CURVES | claim | proved / partial | If the Picard group of a complex K3 is generated by an ample H of square 2j−2>0, the number of distinct rational curves in its linear system is between 1 and N_j, the j-th coefficient of the 24-coloured partition series. | [arithmetic/K3_QUADRATIC_POINTS.md](arithmetic/K3_QUADRATIC_POINTS.md): Lemma (Primitive rational curves). |
+| ARITH-K3-PICARD-CERTIFICATE | claim | proved / partial | For projective K3 surfaces over Q two good reductions in characteristic ≥5 of geometric rank two with different discriminant square classes force rank one and E=Q. Full twisted polynomials of shape (t−1)²R with no cyclotomic factor in R suffice to recover those ranks and the classes by (3). | [arithmetic/K3_SMALL_PRIMES.md](arithmetic/K3_SMALL_PRIMES.md): Checking the certificate from point counts, specialization, the odd-dimensional jump and (3). |
 | ARITH-K3-QUADRATIC-SPECIALIZATION | claim | proved / partial | A rational map from the plane over a number field to a K3 Hilbert square with dominant incidence yields dense points of exact degree two with successively linearly disjoint residue fields. | [arithmetic/K3_QUADRATIC_POINTS.md](arithmetic/K3_QUADRATIC_POINTS.md): Lemma (Specialization). |
 | ARITH-K3-JOINT-ADELIC-COVER | claim | proved / partial | For any fixed finite tuple of projective K3 surfaces over a number field, after finite extension the image on the twisted transcendental sum is the projection of a compact open of the maximal Hodge cover. This gives independent projected integral groups outside finitely many places. | [arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md): Proposition (Adelic comparison). Identity-coset lifts and local and adelic openness. |
 | ARITH-K3-MIXED-FLAG-COST | claim | proved / partial | For the projected image of the maximal cover, each nonoptimal first layer costs at least the subgroup order to 1/β outside a finite set. Optimal first layers save at most h_U up to 1+O(1/ℓ), attained on full levels at completely split primes. The finitely many excluded primes have bounded loss. | [arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md): Counting the first layer, (9)–(10) and the logarithmic fixed-prime argument. |
@@ -118907,6 +118953,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HK-BRAUER** (verification; open): Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.
 - **VERIFY-ARITH-K3-FREY-MAZUR** (verification; open): Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.
 - **VERIFY-ARITH-K3-UNIFORM-IMAGE** (verification; open): Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.
+- **VERIFY-ARITH-K3-TWO-SMALL-PRIMES** (verification; open): Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests.
 - **VERIFY-ARITH-K3-MUMFORD-TATE-INDEX** (verification; open): Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.
 - **GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES** (mathematical; proved / discharged): For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT** (mathematical; open): For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.
@@ -119127,6 +119174,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HK-BRAUER — verification; open.** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](arithmetic/HYPERKAHLER_BRAUER.md)
 - **VERIFY-ARITH-K3-FREY-MAZUR — verification; open.** [Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.](arithmetic/K3_FREY_MAZUR.md)
 - **VERIFY-ARITH-K3-UNIFORM-IMAGE — verification; open.** [Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.](arithmetic/K3_UNIFORM_IMAGE.md)
+- **VERIFY-ARITH-K3-TWO-SMALL-PRIMES — verification; open.** [Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests.](arithmetic/K3_SMALL_PRIMES.md)
 - **VERIFY-ARITH-K3-MUMFORD-TATE-INDEX — verification; open.** [Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.](arithmetic/K3_MUMFORD_TATE.md)
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT — mathematical; open.** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY — mathematical; open.** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)

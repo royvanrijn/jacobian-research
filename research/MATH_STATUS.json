@@ -166492,6 +166492,115 @@
           ]
         },
         {
+          "id": "ARITH-K3-TWO-SMALL-PRIMES",
+          "title": "Two small ordinary primes certify rank one and scalar K3 endomorphisms",
+          "state": "proved",
+          "scope": "For every projective K3 over Q with geometric rank one and End_Hdg(T_Q)=Q, there are distinct ordinary primes p,q≥5 outside B, each O(log²(2B)), with geometric Picard ranks two, Frobenius-fixed divisor classes and distinct determinant classes already at one uniform auxiliary prime. Conversely two rank-two reductions at primes ≥5 with distinct classes certify both hypotheses.",
+          "canonical_source": "arithmetic/K3_SMALL_PRIMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction under imported Dedekind ERH and single-surface uniform residual containment. No independent audit, external formal replay or practical numerical cutoff.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+              "locator": "Theorem (Two ordinary primes). Equations (1)–(3) and Checking the certificate from point counts."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "least maximum of the two ordinary primes certifying rank one",
+              "domain": "projective K3 over Q of geometric Picard rank one and scalar Hodge endomorphisms, good primes ≥5 outside B",
+              "parameters": {
+                "B": "positive integer divisible by every bad prime of the indicated surfaces, allowing extra exclusions"
+              },
+              "sense": "upper",
+              "expression": "O(log²(2B))",
+              "units": "rational prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-COMMON-SMALL-PRIMES",
+          "title": "Common small primes for K3 certificates and Hodge separation",
+          "state": "proved",
+          "scope": "For r projective K3 surfaces over Q with geometric rank one, scalar Hodge endomorphisms and pairwise nonisomorphic rational transcendental Hodge structures, the same two ordinary primes outside B certify every surface and distinguish all squared transcendental traces at each prime. Hodge-isomorphic pairs in the scalar rank-one class agree in squared traces at every common good prime.",
+          "canonical_source": "arithmetic/K3_SMALL_PRIMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction under imported Dedekind ERH and the rank-one uniform joint image. No independent audit, external formal replay or practical numerical cutoff.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+              "locator": "Theorem (Common primes and Hodge separation). Equation (4) and simultaneous choice of residual rotations."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "least maximum of two common ordinary certificate primes separating squared traces",
+              "domain": "r pairwise Hodge-unrelated projective rank-one K3 surfaces over Q with scalar Hodge endomorphisms, good primes ≥5 outside B",
+              "parameters": {
+                "B": "positive integer divisible by every bad prime of the indicated surfaces, allowing extra exclusions",
+                "r": "fixed positive number of surfaces"
+              },
+              "sense": "upper",
+              "expression": "O_r(log²(2B))",
+              "units": "rational prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-ONE-PRIME-HODGE-TEST",
+          "title": "A single small prime detects nonisomorphic rational K3 Hodge structures",
+          "state": "proved",
+          "scope": "At arbitrary geometric Picard ranks, projective K3 surfaces X,Y over Q have nonisomorphic rational transcendental Hodge structures exactly when at some common good s≥5 outside B, both monic twisted Frobenius polynomials P have 3⁻²²P(1+3t) integral at 3 and the two counts over F_s differ. The least such s is O(log²(2B)) when they are nonisomorphic.",
+          "canonical_source": "arithmetic/K3_SMALL_PRIMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction under imported Dedekind ERH and uniform K3 recognition over bounded-degree fields. No independent audit, external formal replay or practical numerical cutoff.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+              "locator": "Theorem (One-prime Hodge test). Equation (5), torsion-free eigenvalue ratios, recognition over the joint level-three field."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "least prime detecting distinct rational K3 Hodge structures by (5)",
+              "domain": "two projective K3 surfaces over Q with nonisomorphic rational transcendental Hodge structures, common good primes ≥5 outside B",
+              "parameters": {
+                "B": "positive integer divisible by every bad prime of the indicated surfaces, allowing extra exclusions"
+              },
+              "sense": "upper",
+              "expression": "O(log²(2B))",
+              "units": "rational prime"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-HODGE-ORDER",
           "title": "Uniform integral Hodge endomorphism orders for K3 surfaces",
           "state": "proved",
@@ -170372,6 +170481,12 @@
           "source": "arithmetic/K3_UNIFORM_IMAGE.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-TWO-SMALL-PRIMES",
+          "kind": "verification",
+          "question": "Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests.",
+          "source": "arithmetic/K3_SMALL_PRIMES.md"
+        },
+        {
           "node": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
           "kind": "verification",
           "question": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
@@ -170731,6 +170846,7 @@
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
         "For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.",
         "For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.",
+        "With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.",
         "At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
@@ -171117,6 +171233,7 @@
         "VERIFY-ARITH-HK-BRAUER",
         "VERIFY-ARITH-K3-FREY-MAZUR",
         "VERIFY-ARITH-K3-UNIFORM-IMAGE",
+        "VERIFY-ARITH-K3-TWO-SMALL-PRIMES",
         "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
@@ -520511,6 +520628,116 @@
         "next_action": "Check the B-type ambient rows in Table 3, the scalar discrepancy on the pullback of the finite subgroup, and stabilization of the spin lattices and commutators at fixed p."
       },
       {
+        "id": "VERIFY-ARITH-K3-TWO-SMALL-PRIMES",
+        "title": "Review the small-prime K3 certificates",
+        "scope": "Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SMALL_PRIMES.md",
+            "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+            "locator": "Scope of review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the commutators on the anisotropic plane, geometric divisor rank and the k+1 count, then Galois descent on Hodge Hom and the joint level-three field."
+      },
+      {
+        "id": "EXT-GRENIE-MOLTENI-KTH-PRIME",
+        "title": "The (k+1)-st prime with prescribed Artin symbol",
+        "scope": "Grenié–Molteni 1906.01994v2, theorem on p. 2 over Q. Under Dedekind GRH, a class C of a finite Galois extension L/Q has at least k+1 unramified primes up to (1.075 log|D_L| + √(2gk log(gk)) + 2g + 15)², g=[L:Q]/|C|, k≥1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SMALL_PRIMES.md",
+            "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+            "locator": "A class outside a prescribed set, the bound before substitution."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-ORDINARY-TRACE",
+        "title": "Ordinary reduction from the K3 Frobenius trace",
+        "scope": "Bogomolov–Zarhin 0902.1548v2, §1.1 and Lemma 1.4. For K3 surfaces over F_s with s prime, the untwisted H² polynomial is integral with eigenvalues of complex magnitude s, and ordinarity is equivalent to s not dividing the trace.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SMALL_PRIMES.md",
+            "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+            "locator": "From a residual line to a geometric divisor, integer trace exclusion."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+        "title": "A small Frobenius prime outside all exclusions",
+        "scope": "At degree ≤N over Q, a finite Galois extension unramified outside m≥2 has a prime outside m in every conjugacy class bounded by U(N,m) of (1).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SMALL_PRIMES.md",
+            "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+            "locator": "Lemma (Prime with exclusions). Local different and k=ω(m)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-RESIDUAL-ROTATIONS",
+        "title": "Both fixed-line types in the finite orthogonal commutator",
+        "scope": "In any nondegenerate dimension-21 space at a prime ℓ>10⁶+10r, r≥1, either norm type occurs for a simple fixed line in Ω, with all other eigenvalue orders above 882 and trace outside any prescribed 45+2(r−1) values.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SMALL_PRIMES.md",
+            "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+            "locator": "Lemma (Residual rotations). Split and norm-one rotations as commutators."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-PICARD-CERTIFICATE",
+        "title": "Two rank-two reductions certify the Picard rank and Hodge endomorphism field",
+        "scope": "For projective K3 surfaces over Q two good reductions in characteristic ≥5 of geometric rank two with different discriminant square classes force rank one and E=Q. Full twisted polynomials of shape (t−1)²R with no cyclotomic factor in R suffice to recover those ranks and the classes by (3).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SMALL_PRIMES.md",
+            "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+            "locator": "Checking the certificate from point counts, specialization, the odd-dimensional jump and (3)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
         "id": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
         "title": "Review the all-rank K3 image and order arguments",
         "scope": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
@@ -811791,6 +812018,90 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+        "premises": [
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "EXT-GRENIE-MOLTENI-KTH-PRIME"
+        ],
+        "conclusion": "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SMALL_PRIMES.md",
+          "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+          "locator": "Lemma (Prime with exclusions). Local different and k=ω(m)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-PICARD-CERTIFICATE",
+        "premises": [
+          "EXT-K3-FINITE-TATE-5",
+          "EXT-K3-CHARLES-JUMP",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-K3-PICARD-CERTIFICATE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SMALL_PRIMES.md",
+          "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+          "locator": "Checking the certificate from point counts, specialization, the odd-dimensional jump and (3)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-TWO-SMALL-PRIMES",
+        "premises": [
+          "ARITH-K3-RESIDUAL-IMAGE",
+          "ARITH-K3-RESIDUAL-ROTATIONS",
+          "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+          "EXT-K3-ORDINARY-TRACE",
+          "EXT-K3-FINITE-TATE-5",
+          "ARITH-K3-PICARD-CERTIFICATE"
+        ],
+        "conclusion": "ARITH-K3-TWO-SMALL-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SMALL_PRIMES.md",
+          "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+          "locator": "From a residual line to a geometric divisor and Checking the certificate from point counts, (1)–(3)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-COMMON-SMALL-PRIMES",
+        "premises": [
+          "ARITH-K3-UNIFORM-JOINT-IMAGE",
+          "ARITH-K3-TWO-SMALL-PRIMES",
+          "ARITH-K3-RESIDUAL-ROTATIONS",
+          "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+          "EXT-K3-ABSOLUTE-HODGE"
+        ],
+        "conclusion": "ARITH-K3-COMMON-SMALL-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SMALL_PRIMES.md",
+          "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+          "locator": "Simultaneous certificates, (4) and simultaneous trace exclusions in the product of Ω groups."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ONE-PRIME-HODGE-TEST",
+        "premises": [
+          "ARITH-K3-FREY-MAZUR",
+          "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+          "EXT-K3-ABSOLUTE-HODGE"
+        ],
+        "conclusion": "ARITH-K3-ONE-PRIME-HODGE-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SMALL_PRIMES.md",
+          "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+          "locator": "A single prime at arbitrary Picard ranks, (5) and recognition on the joint level-three kernel."
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-HODGE-ORDER",
         "premises": [
           "ARITH-K3-INTEGRAL-SPIN-FACTORS",
@@ -851023,6 +851334,15 @@
                 "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
                 "ARITH-HECKE-TATE-LATTICE-RAISING"
               ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "Theorem 3.1 in the quadratic field of a nonsquare after (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-K3-PICARD-CERTIFICATE"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -872466,6 +872786,15 @@
               ],
               "role": "mathematical_input",
               "locator": "Theorem 0.1 and Lemma 1.4 on ordinary reduction and the nonzero trace coefficient"
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "From a residual line to a geometric divisor, §§1.1–1.2 and Lemma 1.4 for s prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ORDINARY-TRACE",
+                "ARITH-K3-TWO-SMALL-PRIMES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -920697,6 +921026,15 @@
                 "EXT-CM-OAI-DEDEKIND-ERH",
                 "COMB-THETA-UNIFORM-COUNTS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "A class outside a prescribed set, imported Theorem 1.1 for all number fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "ARITH-K3-CHEBOTAREV-EXCLUSIONS"
+              ]
             }
           ]
         },
@@ -924261,6 +924599,23 @@
               "nodes": [
                 "EXT-K3-CHARLES-JUMP",
                 "ARITH-ZHENG-RANK-ONE"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "Proposition 18 and Remark 19, qualitative pairs compared in the introduction",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-TWO-SMALL-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "Checking the certificate, §2.2 and Theorem 1(2) with dim T=21",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-CHARLES-JUMP",
+                "ARITH-K3-PICARD-CERTIFICATE"
               ]
             }
           ]
@@ -937480,7 +937835,8 @@
           "title": "An explicit Chebotarev density theorem under GRH",
           "citation": "Loïc Grenié and Giuseppe Molteni, Journal of Number Theory 200 (2019), 441–485, DOI 10.1016/j.jnt.2018.12.005.",
           "urls": [
-            "https://sites.unimi.it/molteni/research/papers-pdf/44-molteni-An_explicit_Chebotarev_density_theorem_under_GRH.pdf#page=3"
+            "https://sites.unimi.it/molteni/research/papers-pdf/44-molteni-An_explicit_Chebotarev_density_theorem_under_GRH.pdf#page=3",
+            "https://arxiv.org/pdf/1709.07609"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -937496,8 +937852,38 @@
                 "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
                 "COMB-THETA-UNIFORM-COUNTS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "A class outside a prescribed set, comparison with unsmoothed Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-CHEBOTAREV-EXCLUSIONS"
+              ]
             }
           ]
+        },
+        {
+          "id": "REF-GRENIE-MOLTENI-KTH-PRIME",
+          "title": "Conditional upper bound for the k-th prime ideal with given Artin symbol",
+          "citation": "L. Grenié and G. Molteni, arXiv:1906.01994v2, theorem on p. 2.",
+          "urls": [
+            "https://arxiv.org/pdf/1906.01994#page=2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "A class outside a prescribed set, (1) with k=ω(m)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-GRENIE-MOLTENI-KTH-PRIME",
+                "ARITH-K3-CHEBOTAREV-EXCLUSIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the unramified prime count on p. 1, the theorem on p. 2, the removal of prime powers and ramified contributions in (4.2)–(4.4) and the threshold argument on pp. 9–10. PDF SHA-256 ab0f51c854a41471f92418d09b680458b19f1871981ccb5d380260f21a7b2bb9."
         },
         {
           "id": "REF-COMB-SUTHERLAND-ERH",
@@ -945847,6 +946233,16 @@
                 "EXT-K3-ABELIAN-DE-RHAM",
                 "ARITH-K3-LABELLED-HODGE-TYPE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "Hodge Hom under conjugation in (4) and (5), §§1.1–1.3 and Proposition 4.6(3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABSOLUTE-HODGE",
+                "ARITH-K3-ONE-PRIME-HODGE-TEST",
+                "ARITH-K3-COMMON-SMALL-PRIMES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -947161,6 +947557,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-ZHENG-RANK-ONE"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "Checking the certificate, specialization and the two discriminants in the proof of Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-K3-PICARD-CERTIFICATE"
               ]
             }
           ],
@@ -948538,6 +948942,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-K3-FINITE-TATE-5"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "locator": "From a residual line to a geometric divisor, Corollary 2 at s≥5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-FINITE-TATE-5",
+                "ARITH-K3-TWO-SMALL-PRIMES",
+                "ARITH-K3-PICARD-CERTIFICATE"
               ]
             }
           ]
@@ -960404,6 +960818,82 @@
               "path": "arithmetic/UNIFORM_K3_BRAUER.md",
               "sha256": "7cccd29e76b032a7505e268996e6b16b9054f6ea1bdfbff273e44dec70d1b93c",
               "locator": "Integral spin factors and (4)–(5)."
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-K3-SMALL-PRIMES",
+          "title": "Effective van Luijk certificates and trace separation",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-RESIDUAL-ROTATIONS",
+            "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+            "ARITH-K3-PICARD-CERTIFICATE",
+            "ARITH-K3-TWO-SMALL-PRIMES",
+            "ARITH-K3-COMMON-SMALL-PRIMES",
+            "ARITH-K3-ONE-PRIME-HODGE-TEST"
+          ],
+          "application": "Replace the surface-dependent neighborhoods in Charles’s proof by two commutator classes at a single uniform residual prime. Exclude every prime of 6ℓB by counting one more than their number in each class. Use joint images for (4) and bounded-degree recognition for (5).",
+          "inspection_scope": "Checked the van Luijk specialization argument, Charles’s rank jump and fixed spaces in §§3–4, divisor Tate in characteristic at least five, the ordinary trace criterion and the unramified k+1 count. Checked absolute Hodge conjugation, the joint commutator containment and recognition on the joint level-three kernel.",
+          "novelty_limit": "Charles already proves infinitely many ordinary pairs for this case. The bound uses the uniform residual inputs and the existing smoothed prime theorem. No priority claim.",
+          "remaining_obligation": "Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-CHARLES-1111-4117",
+              "locator": "Theorem 1(2), Proposition 18 and Remark 19",
+              "statement": "Odd dimension over a totally real E gives the lower bound at Tate places. Ordinary pairs of minimal ranks and distinct discriminants exist."
+            },
+            {
+              "paper_id": "REF-K3-FM-VAN-LUIJK",
+              "locator": "Proof of Theorem 3.1, pp. 5–6",
+              "statement": "Specialization to two rank-two spaces with unequal determinant classes forces rank one."
+            },
+            {
+              "paper_id": "EXT-PAPER-BOGOMOLOV-ZARHIN-ORDINARY-K3",
+              "locator": "§1.1 and Lemma 1.4",
+              "statement": "The untwisted trace is prime to the residue characteristic exactly for ordinary reduction."
+            },
+            {
+              "paper_id": "REF-CHARLES-FINITE-K3-TATE",
+              "locator": "Corollary 2",
+              "statement": "Divisor Tate over finite fields of characteristic at least five."
+            },
+            {
+              "paper_id": "REF-GRENIE-MOLTENI-KTH-PRIME",
+              "locator": "Theorem on p. 2 and (4.3)–(4.6)",
+              "statement": "Dedekind GRH bounds the (k+1)-st unramified prime of a class by the stated square."
+            },
+            {
+              "paper_id": "REF-ARITH-K3-ORIENTED-PERIOD",
+              "locator": "§§1.1–1.3 and Proposition 4.6(3)",
+              "statement": "Primitive K3 cohomology over the algebraic closure is an abelian motive for absolute Hodge cycles, with fully faithful Betti realization."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/K3_SMALL_PRIMES.md",
+              "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+              "locator": "Equations (1)–(5) and Residual rotations."
+            },
+            {
+              "path": "arithmetic/K3_UNIFORM_IMAGE.md",
+              "sha256": "cf9b5131d34e3dc8d2d308ba6db8682c23d9f5686c2e16246838f89afa2a03df",
+              "locator": "Equations (1), (3) and finite residual containment."
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "The uniform joint image, Large primes."
+            },
+            {
+              "path": "arithmetic/K3_FREY_MAZUR.md",
+              "sha256": "470075deffe2985f8dda23f1723f77fc8f7f6f7ecb813b1ba7de6238c46c1b8a",
+              "locator": "The Galois action on Hodge maps and Recognition by Frobenius."
+            },
+            {
+              "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+              "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+              "locator": "§§1.1–1.3 and Proposition 4.6(3)."
             }
           ]
         },
@@ -1306736,6 +1307226,88 @@
               "title": "Lemma (Uniform depth at a fixed prime).",
               "nodes": [
                 "ARITH-K3-FIXED-PRIME-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/K3_SMALL_PRIMES.md",
+          "sha256": "ee01bc3af1643cd76b580087cdf75cdb017691af10f0589a525bc0a3dffd71d9",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-TWO-SMALL-PRIMES",
+            "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+            "ARITH-K3-RESIDUAL-ROTATIONS",
+            "ARITH-K3-PICARD-CERTIFICATE",
+            "ARITH-K3-COMMON-SMALL-PRIMES",
+            "ARITH-K3-ONE-PRIME-HODGE-TEST"
+          ],
+          "dependencies": [
+            "ARITH-K3-RESIDUAL-IMAGE",
+            "ARITH-K3-UNIFORM-JOINT-IMAGE",
+            "ARITH-K3-FREY-MAZUR",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-FINITE-TATE-5",
+            "EXT-K3-CHARLES-JUMP",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-GRENIE-MOLTENI-KTH-PRIME",
+            "EXT-K3-ORDINARY-TRACE",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-ZHENG-RANK-ONE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-TWO-SMALL-PRIMES"
+          ],
+          "explanation": "Uniform ordinary van Luijk pairs, simultaneous squared trace witnesses and a single-prime rational Hodge test at all ranks, using the specified imports.",
+          "statements": [
+            {
+              "locator": "Theorem (Two ordinary primes).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (Two ordinary primes).",
+              "nodes": [
+                "ARITH-K3-TWO-SMALL-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Prime with exclusions).",
+              "kind": "lemma",
+              "line": 47,
+              "title": "Lemma (Prime with exclusions).",
+              "nodes": [
+                "ARITH-K3-CHEBOTAREV-EXCLUSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Residual rotations).",
+              "kind": "lemma",
+              "line": 87,
+              "title": "Lemma (Residual rotations).",
+              "nodes": [
+                "ARITH-K3-RESIDUAL-ROTATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Common primes and Hodge separation).",
+              "kind": "theorem",
+              "line": 256,
+              "title": "Theorem (Common primes and Hodge separation).",
+              "nodes": [
+                "ARITH-K3-COMMON-SMALL-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One-prime Hodge test).",
+              "kind": "theorem",
+              "line": 303,
+              "title": "Theorem (One-prime Hodge test).",
+              "nodes": [
+                "ARITH-K3-ONE-PRIME-HODGE-TEST"
               ],
               "mapping_kind": "exact-statement"
             }
