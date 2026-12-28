@@ -176609,6 +176609,33 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-KUMMER-431-DENSITY-ONE",
+          "title": "Simultaneous approximation on both Brauer diagonals at density one",
+          "state": "proved",
+          "scope": "For the nonisogenous pair of conductors 431 and 228442499 one fixed set of good primes of natural prime density one gives simultaneous approximation on all their full local Kummer factors, the real factor and the complete equal-invariant locus at 61 and 8689. Every such basic open contains rational points on infinitely many distinct common twists of positive rank on both sides. Uses the accepted converse at two, Liu v3 and Bhargava Proposition 9. The omitted places and full Brauer–Manin density remain open.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_density_431.gp",
+          "artifact_hash": "sha256:129132eb575e18d2c0e9138ffe2b8a37df13d73ee3ae173574db80cacbde923e",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_density_431.gp",
+            "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 tests of primary overlaps at 173, 101 and 307, the finite torsion lists, translation exits, template moduli and conic transitions. The prime deletions, signed orbits, degeneration and simultaneous lifting are written arguments. No independent review or replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+              "locator": "Theorem (Simultaneous approximation at density one)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-WATKINS-SPLIT-SURFACES",
           "title": "Watkins divisibility for split modular surfaces and higher dimensions, conditional",
           "scope": "Let A_f be the optimal weight-two trivial-character newform quotient at even squarefree N, of dimension d. Assume 2 splits completely in its coefficient field with pairwise distinct absolutely irreducible residual systems. With the specified FM inputs v₂(m_f) ≥ dim Sel₂(A_f)+d(ω(N)−1)−Σν_i ≥ rank A_f(Q), where ν_i indicates a₂=−1 and even projected dyadic monodromy. Includes simple real quadratic surfaces.",
@@ -177876,8 +177903,8 @@
         {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
-          "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The factors at 61, 8689 and infinity are covered. Can the simultaneous full factors on either diagonal have density one?",
-          "source": "arithmetic/HECKE_KUMMER_FOUR.md"
+          "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Both complete diagonals, infinity and one fixed set of full local factors of natural prime density one are covered. Can the omitted places also be included?",
+          "source": "arithmetic/HECKE_KUMMER_DENSITY.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -178328,6 +178355,12 @@
           "kind": "verification",
           "question": "Review the split modular Watkins argument.",
           "source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY",
+          "kind": "verification",
+          "question": "Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.",
+          "source": "arithmetic/HECKE_KUMMER_DENSITY.md"
         }
       ],
       "scope_notes": [
@@ -178553,7 +178586,7 @@
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
         "For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. The earlier zero regions give full precision on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. The summed rectangle moment gives simultaneous full local factors on fixed prime sets of unchanged positive natural density without Dedekind ERH (using Liu and Bhargava), one set for the entire nonzero diagonal and another for the earlier zero regions at 61 and 8689. Both include the real place and infinitely many positive-rank common twists. The gluing pencil adds all pairs of ramified twists at 61 and 8689, including both opposite demands, to the positive-density zero result. The two boundary actions allow opposite orientations without reserving earlier orders. At 61, 8689 and infinity every compatible open is now covered, using four individual Cassels–Tate calculations and the accepted converse at two. Separately, on two nonsquare unit twists the first generator can be marked modulo four with even long index against either valuation-one binary class at each prime. Density one and full Brauer–Manin density remain open.",
+        "For conductors 431 and 228442499 one fixed set of good primes of natural prime density one gives simultaneous approximation on the full local factors, both complete Brauer diagonals at 61 and 8689 and the real factor, with infinitely many common twists of positive rank on both sides in each open. The 4861 template already gives the same conclusion at positive density. Overlapping scalar translates, a count of the common quadratic labels and the gluing cubic remove the crossing and splitting restrictions. This uses the accepted converse at two for four individual twists, Liu v3 and Bhargava Proposition 9. Full Brauer–Manin density remains open. Separately, all 3600 binary patterns on the zero diagonal occur, and on two nonsquare unit twists the first generator can be marked modulo four with even long index against either valuation-one binary class at each prime.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
@@ -179056,7 +179089,8 @@
         "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
         "VERIFY-ARITH-SERRE-UNMARKED",
         "GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS",
-        "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES"
+        "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES",
+        "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -530770,7 +530804,7 @@
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "title": "Adelic density for the 431 and 228442499 Kummer surface",
-        "scope": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The factors at 61, 8689 and infinity are covered. Can the simultaneous full factors on either diagonal have density one?",
+        "scope": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Both complete diagonals, infinity and one fixed set of full local factors of natural prime density one are covered. Can the omitted places also be included?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -530833,9 +530867,14 @@
             "path": "arithmetic/HECKE_KUMMER_FOUR.md",
             "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
             "locator": "Conclusion and checks"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Full factors in increasing order and Finite certificate and scope"
           }
         ],
-        "next_action": "Preserve the two exceptional opens while adding arbitrary good and bad primes. At further primes with rational two-torsion supply ordinary disks and control the other exceptional curves."
+        "next_action": "Treat the omitted places, including 2 and 431, while preserving arbitrary simultaneous opens at the exceptional pair and the good factors. The density-one argument uses a large lower cutoff and arithmetic deletions."
       },
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
@@ -539084,6 +539123,140 @@
             "locator": "Scope of verification"
           }
         ]
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-DENSITY",
+        "title": "Torsion exclusions and conic checks on the 431 surface",
+        "scope": "At 1315697 all 126 by 30 division abscissae give no origin match and twelve surviving order-four pairs for the graph test, all leaving under translation. At 307 two rounds of conic chords agree with the power formula and all sixteen pairs of labels occur. Includes small trace and modulus checks. At 173, 101 and 307 every primary scalar action has an affine overlap witness despite empty direction crossing.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Finite certificate and scope"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_density_431.gp",
+            "sha256": "129132eb575e18d2c0e9138ffe2b8a37df13d73ee3ae173574db80cacbde923e",
+            "locator": "overlap, tors, third, trace and modulus tests, conic chords and label matrix"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_infinite_431.gp",
+            "sha256": "0910a06e54b8e84878cdf355259a4640c6b2e3038e1edde7854bf4ef1e50fcb4",
+            "locator": "Translated direction functions R and S"
+          }
+        ],
+        "evidence_type": "written+exact_certificate"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-COMMON-TEMPLATE",
+        "title": "The 4861 template serves both complete diagonals",
+        "scope": "On the same positive-density set P₀ of the boundary theorem, the enlarged return moduli allow both full exceptional diagonals, the real factor and every full local factor at primes of P₀ simultaneously.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Corollary (One template for both diagonals)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-SIGNED-CROSSING",
+        "title": "Nonempty crossing suffices on signed directions",
+        "scope": "For the direction action by units and matched translation, any nonempty crossing on the sign quotient makes the supported normal closure transitive on the signed orbit of the directions. No alternating group conclusion is needed.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Lemma (Signed crossing)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+        "title": "Signed transitivity away from branches and mixed lines",
+        "scope": "Outside natural prime density zero the normal closure of supported scalars under unit scalars, translation and the graph involution is transitive on the main set for every splitting type. Each rational mixed line has its own orbit of non-axis directions.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Proposition (Signed main orbit)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-BRANCH-LABELS",
+        "title": "The unit orbits on each origin branch",
+        "scope": "Away from density zero, after removing the shared finite roots the two unit laws have one orbit per compatible quadratic label, with four, two or one labels according to the splitting of the branch cubic.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Proposition (Origin branch orbits)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+        "title": "Changing the common label on an origin branch",
+        "scope": "On the conic of the gluing degeneration the map Nᵢ acts by a ↦ a^(1+12i)/f^(4i). For every sufficiently large prime one can connect any pair of unit labels on whole disks while keeping the linear part prime to any additional finite list.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Proposition (Power map on the origin branch)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY",
+        "title": "Audit the density-one approximation argument for the 431 surface",
+        "scope": "Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "Prime deletions through Finite certificate and scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "evidence_type": "verification_obligation",
+        "next_action": "Check the conjugate bounds, zero determinants and character counts, then audit the two orders of induction and replay the division and conic tests."
       }
     ],
     "implications": [
@@ -834537,6 +834710,148 @@
           "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
           "locator": "A surface at level 318"
         }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-COMMON-TEMPLATE",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
+          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-COMMON-TEMPLATE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "locator": "Corollary (One template for both diagonals)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SIGNED-CROSSING",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-UNIFORM"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SIGNED-CROSSING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "locator": "Lemma (Signed crossing)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "SRC-HECKE-KUMMER-431-ARITHMETIC",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-TATE-FOUR",
+          "EXT-HECKE-KUMMER-INERTIA",
+          "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+          "EXT-HECKE-KUMMER-431-LIU",
+          "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+          "EXT-HECKE-KUMMER-431-FORD",
+          "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "ARITH-HECKE-KUMMER-431-RECTANGLE-COLLISIONS",
+          "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+          "SRC-HECKE-KUMMER-431-INFINITE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "locator": "Proposition (Signed main orbit)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-BRANCH-LABELS",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "SRC-HECKE-KUMMER-431-ARITHMETIC",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-TATE-FOUR",
+          "EXT-HECKE-KUMMER-INERTIA",
+          "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+          "EXT-HECKE-KUMMER-431-LIU",
+          "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+          "EXT-HECKE-KUMMER-431-FORD",
+          "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
+          "ARITH-HECKE-KUMMER-431-SMALL-TORSION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-BRANCH-LABELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "locator": "Proposition (Origin branch orbits)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-MULTISECTION",
+          "SRC-HECKE-KUMMER-431-TRACE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "locator": "Proposition (Power map on the origin branch)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-DENSITY-ONE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+          "ARITH-HECKE-KUMMER-431-BRANCH-LABELS",
+          "ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+          "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+          "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+          "ARITH-HECKE-KUMMER-431-MULTISECTION",
+          "ARITH-HECKE-KUMMER-431-OPPOSITE",
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-TRACE",
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "SRC-HECKE-KUMMER-431-FOUR",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-DENSITY-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "locator": "Theorem (Simultaneous approximation at density one)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -871673,6 +871988,16 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-KUMMER-431-FOUR-FACTORS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "locator": "Fact 2.1 and Theorem 3.1, composite orders on both signs and the trace exclusions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+                "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
               ]
             }
           ],
@@ -964051,6 +964376,17 @@
                 "EXT-HECKE-KUMMER-431-TATE-FOUR",
                 "ARITH-HECKE-KUMMER-431-SMALL-TORSION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "locator": "Theorems 1–2 and Proposition 3, Tate torsion bases and inertia at 61, 431 and 8689",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-TATE-FOUR",
+                "EXT-HECKE-KUMMER-INERTIA",
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+                "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968503,6 +968839,15 @@
                 "ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
                 "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
                 "ARITH-HECKE-KUMMER-431-RECTANGLE-COLLISIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "locator": "Main theorem and §§7–9, simultaneous transitivity for the CM square",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-DENSITY-ONE",
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN"
               ]
             }
           ]
@@ -973547,6 +973892,16 @@
                 "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
                 "ARITH-HECKE-KUMMER-431-SMALL-TORSION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "locator": "Corollary 4.4 at 431 for both curves",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+                "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -973810,6 +974165,16 @@
                 "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
                 "ARITH-HECKE-KUMMER-431-POWER-CRITERION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "locator": "Proposition 9 (17), splitting estimate with cutoff x^0.1254",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+                "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
+              ]
             }
           ]
         },
@@ -973831,6 +974196,16 @@
               "nodes": [
                 "EXT-HECKE-KUMMER-431-LIU",
                 "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+              "locator": "Theorem 1.1 and §25, common zero-free width 0.1258",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-LIU",
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+                "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
               ]
             }
           ]
@@ -1342895,6 +1343270,121 @@
           "gaps": [],
           "explanation": "Exact output for level 318 from watkins_surface_318.gp.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+          "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-DENSITY-ONE",
+            "ARITH-HECKE-KUMMER-431-COMMON-TEMPLATE",
+            "ARITH-HECKE-KUMMER-431-SIGNED-CROSSING",
+            "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
+            "ARITH-HECKE-KUMMER-431-BRANCH-LABELS",
+            "ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+            "SRC-HECKE-KUMMER-431-DENSITY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
+            "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+            "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+            "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+            "SRC-HECKE-KUMMER-431-ESCAPE",
+            "SRC-HECKE-KUMMER-431-ARITHMETIC",
+            "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+            "EXT-HECKE-KUMMER-431-TATE-FOUR",
+            "EXT-HECKE-KUMMER-INERTIA",
+            "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+            "EXT-HECKE-KUMMER-431-LIU",
+            "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+            "EXT-HECKE-KUMMER-431-FORD",
+            "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+            "ARITH-HECKE-KUMMER-431-RECTANGLE-COLLISIONS",
+            "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+            "SRC-HECKE-KUMMER-431-INFINITE",
+            "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
+            "ARITH-HECKE-KUMMER-431-MULTISECTION",
+            "SRC-HECKE-KUMMER-431-TRACE",
+            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+            "ARITH-HECKE-KUMMER-431-OPPOSITE",
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+            "SRC-HECKE-KUMMER-431-FOUR",
+            "EXT-FALTINGS-SATZ7"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY"
+          ],
+          "explanation": "The 4861 class serves both complete diagonals. Overlaps of scalar translates give signed transitivity without a crossing test, and the gluing pencil fills mixed lines and changes the common branch label. Two orders of lifting give a fixed density-one family.",
+          "statements": [
+            {
+              "locator": "Theorem (Simultaneous approximation at density one).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (Simultaneous approximation at density one).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-DENSITY-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (One template for both diagonals).",
+              "kind": "corollary",
+              "line": 42,
+              "title": "Corollary (One template for both diagonals).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-COMMON-TEMPLATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Signed crossing).",
+              "kind": "lemma",
+              "line": 63,
+              "title": "Lemma (Signed crossing).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SIGNED-CROSSING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Signed main orbit).",
+              "kind": "proposition",
+              "line": 223,
+              "title": "Proposition (Signed main orbit).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SIGNED-MAIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Origin branch orbits).",
+              "kind": "proposition",
+              "line": 548,
+              "title": "Proposition (Origin branch orbits).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Power map on the origin branch).",
+              "kind": "proposition",
+              "line": 857,
+              "title": "Proposition (Power map on the origin branch).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BRANCH-POWER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },
