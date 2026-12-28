@@ -286,6 +286,20 @@ section Quaternionic
 open Matrix
 variable {A : Type*} [CommRing A]
 
+/-- The decomposition of the inertia element in (A). The coefficients i,j
+witness membership of the last entry in (4,q). -/
+theorem inertiaDecomposition (q r a b c d i j : A)
+    (h : b - q*c = 4*i + q*j) :
+    (2 : A) • !![a, b; c, d] =
+      (2*d) • (1 : Matrix (Fin 2) (Fin 2) A) +
+      (2*c) • !![r, q; 1, 0] + (a - d - r*c) • !![2, 0; 0, 0] +
+      i • !![0, 8; 0, 0] +
+      j • (!![2, 0; 0, 0] * !![r, q; 1, 0] - r • !![2, 0; 0, 0]) := by
+  ext s t
+  fin_cases s <;> fin_cases t <;>
+    simp <;> try ring1
+  linear_combination 2 * h
+
 /-- Adjoint expansion for the part 2Y of the cocycle, with the inverse
 cleared on the right. Scalar terms commute and cancel. -/
 theorem adjointModEight {R : Type*} [Ring R] (eight : (8 : R) = 0) (D Y : R) :
@@ -306,17 +320,21 @@ theorem adjointEntries (two : (2 : A) = 0) (D Y : Matrix (Fin 2) (Fin 2) A) :
   · linear_combination -(D 1 1 * Y 0 1 + D 0 1 * Y 0 0) * two
   · linear_combination -(D 0 0 * Y 1 0 + D 1 0 * Y 1 1) * two
 
-/-- Last coordinates of B²·FC = CF for the law of (Q3).
-The map j identifies the residue field with the doubles in O/4. -/
-theorem scalarRelation {M : Type*} [AddCommGroup M] (j : A →+ M)
-    (inj : Function.Injective j) (two : (2 : A) = 0)
-    (yB yF yC : M) (bF vC vF y : A)
-    (doubleB : yB + yB = j y)
-    (rel : (yB + yB + j y) + (yF + yC + j (bF * vC)) = yC + yF + j vF) :
-    vF = bF * vC := by
-  have zero : y + y = 0 := by rw [← two_mul, two, zero_mul]
-  rw [doubleB, ← map_add, zero, map_zero, zero_add, add_comm yF yC] at rel
-  exact inj (add_left_cancel rel.symm)
+/-- In (Q3) subtract the lifted Kummer cocycle u. Multiplication by the
+cyclotomic character is trivial on the image of the doubling map j. -/
+theorem dividedCup {G M : Type*} [Mul G] [AddCommGroup M] (j : A →+ M)
+    (inj : Function.Injective j) (χ : G → M →+ M)
+    (fixed : ∀ g a, χ g (j a) = j a) (y u : G → M) (b v w : G → A)
+    (formula : ∀ g h, y (g*h) = y g + χ g (y h) + j (b g * v h))
+    (lift : ∀ g h, u (g*h) = u g + χ g (u h))
+    (diff : ∀ g, y g = u g + j (w g)) (g h : G) :
+    w (g*h) = w g + w h + b g * v h := by
+  have e := formula g h
+  rw [diff, diff, diff, lift, map_add, fixed, add_add_add_comm (u g) (j (w g)),
+    add_assoc (u g + χ g (u h))] at e
+  apply inj
+  rw [map_add, map_add]
+  exact add_left_cancel e
 
 /-- The only possible normalized scalar line, and its exclusion when bF ≠ cF. -/
 theorem scalarConstraint {k : Type*} [Field k] (b c v w : k)
@@ -327,27 +345,21 @@ theorem scalarConstraint {k : Type*} [Field k] (b c v w : k)
     simp [h, hb] at nonzero
   exact ⟨hv, mul_right_cancel₀ hv (hb.symm.trans hc), (div_eq_iff hv).mpr hb⟩
 
-/-- Group by degree in the amplitudes. The denominator-cleared powers of
-the residue are the fixed factors p, and only the coefficients a move.
-The leading monic term is the unscaled term q. -/
-theorem coneSpecialization {ι : Type*} [Fintype ι]
-    (q : PowerSeries A) (a p : ι → PowerSeries A)
-    (h : PowerSeries.map (Polynomial.C : A →+* Polynomial A) q +
-      ∑ i, PowerSeries.rescale (1 + Polynomial.X) (PowerSeries.map Polynomial.C (a i)) *
-        PowerSeries.map Polynomial.C (p i) = 0) :
-    q + ∑ i, PowerSeries.C (PowerSeries.constantCoeff (a i)) * p i = 0 := by
+/-- Group the cone series by total degree in its three amplitudes.
+An invariant series has only its constant term. The polynomial variable
+records the scaling increment in each degree. -/
+theorem coneScaling (q : PowerSeries A)
+    (h : PowerSeries.rescale (1 + Polynomial.X)
+          (PowerSeries.map (Polynomial.C : A →+* Polynomial A) q) =
+          PowerSeries.map Polynomial.C q) :
+    q = PowerSeries.C (PowerSeries.constantCoeff q) := by
   let ev := Polynomial.evalRingHom (-1 : A)
-  have fixed (v : PowerSeries A) :
-      PowerSeries.map ev (PowerSeries.map Polynomial.C v) = v := by
+  have fixed : PowerSeries.map ev (PowerSeries.map Polynomial.C q) = q := by
     ext n
     simp [PowerSeries.coeff_map, ev]
-  have moving (v : PowerSeries A) :
-      PowerSeries.map ev (PowerSeries.rescale (1 + Polynomial.X)
-        (PowerSeries.map Polynomial.C v)) = PowerSeries.C (PowerSeries.constantCoeff v) := by
-    rw [← PowerSeries.rescale_map, fixed]
-    simp [ev]
   have e := congrArg (PowerSeries.map ev) h
-  simpa only [map_zero, map_add, map_sum, map_mul, moving, fixed] using e
+  rw [← PowerSeries.rescale_map, fixed] at e
+  simpa [ev] using e.symm
 
 /-- Test (Q5) against any linear functional killing the three fixed rows,
 in particular wedge with their product. Use C₂₁ = l(C₁₁−1) and r = H(1+lw). -/
@@ -361,6 +373,25 @@ theorem coneDifferential {k M : Type*} [Field k] [AddCommGroup M] [Module k M]
   have hl := (mul_eq_zero.mp h).resolve_left ht
   simp [hr, h₃, hl]
 
+
+/-- In a triangular basis at distinct roots conjugation by B/x fixes
+C and has nonzero derivative on the normalized Frobenius. -/
+theorem distinctOrbit {k : Type*} [Field k] (u b c a d f : k)
+    (hb : b ≠ 0) (sep : d ≠ a) :
+    let U := !![u, b; 0, u]
+    let V := !![1, c; 0, 1]
+    let F := !![a, f; 0, d]
+    U * V = V * U ∧ (U * F - F * U) 0 1 ≠ 0 := by
+  dsimp only
+  constructor
+  · ext i j
+    fin_cases i <;> fin_cases j <;>
+      simp [Matrix.mul_apply, Fin.sum_univ_two]
+    ring
+  · simp
+    intro h
+    apply mul_ne_zero hb (sub_ne_zero.mpr sep)
+    linear_combination h
 
 /-- The three coordinate tests of (Q7) distinguish conjugations modulo scalars.
 The matrices B and C in this lemma are the divided differences D_B and D_C
@@ -517,12 +548,14 @@ end Homology
 #print axioms inertiaSpan
 #print axioms inertiaCube
 #print axioms twistParity
+#print axioms inertiaDecomposition
 #print axioms adjointModEight
 #print axioms adjointEntries
-#print axioms scalarRelation
+#print axioms dividedCup
 #print axioms scalarConstraint
-#print axioms coneSpecialization
+#print axioms coneScaling
 #print axioms coneDifferential
+#print axioms distinctOrbit
 #print axioms conjugationRows
 #print axioms fixedClass
 #print axioms markedLine

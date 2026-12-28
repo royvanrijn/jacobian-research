@@ -348,8 +348,7 @@ Here we must complete at the **actual** nonzero triple. Use an
 upper triangular binary basis with residual action
 \(1+\xi E_{12}\). Write \(B_0,C,F\) for the three generators over
 \(-1,5,2\) of the [pro-two calculation](HECKE_WATKINS_QUATERNIONIC.md#three-generators),
-with \(C=1\) on the distinct unramified-pair locus. Thus
-\(\xi(C)=v_2(\Delta_E)\bmod2\) by the Hilbert symbol.
+so that \(\xi(C)=v_2(\Delta_E)\bmod2\) by the Hilbert symbol.
 
 ### Which completions occur
 
@@ -376,14 +375,19 @@ calculation applies away from its vertex.
   \(\lambda_{B_0},\lambda_C,\lambda_F\) form a basis. The generators
   determine the additive character and the matrices \(X,Y,Z\)
   themselves belong to the span of the group over the trace base.
-  Equivalently test these linear identities first on the formal
-  common nilpotent cone through zero. The character for \(C\)
-  vanishes on \(z=0\). Indeed on \(Z=0\) modulo two the first
-  row of (R) gives \(\bar R_0\), generically reduced on the
-  \(q\)-open by the distinct-root computation, hence reduced by
-  Cohen–Macaulayness and \(q\)-regularity. There \(C=1\) by
-  construction, so the identity extends. Thus \(\lambda_C\)
-  is a nonzero multiple of \(z\).
+  Read the coefficient for \(C\) directly in (A).
+  On the disk write \(C=I+2D\) by (E). Then
+  \[
+    C-I=2D_{22}I+2D_{21}X+
+       (D_{11}-D_{22}-rD_{21})Y+2jE_{12},
+           \quad j=D_{12}-qD_{21}\in(4,q).
+  \]
+  The \(Y\)-coefficient vanishes modulo \((2,q)\), since
+  \(r\) does and \(\det C\equiv1\bmod4\) makes
+  \(\operatorname{tr}D\) even. In the last term the two
+  generators \(8E_{12}=Z\) and \(2qE_{12}=YX-rY\) evaluate
+  to \(zN\) and zero respectively. Hence \(\lambda_C\) is
+  a multiple of \(z\), necessarily nonzero by the basis assertion.
 * This identifies the unique residual triple even for a
   representation for which no exponent-three elliptic lift was
   specified. Substitution gives continuous matrices in its

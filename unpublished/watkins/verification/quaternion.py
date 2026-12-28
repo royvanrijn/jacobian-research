@@ -11,7 +11,28 @@ from verify import (
 )
 
 
-def test_tangent(ainvs):
+def hilbert_table():
+    """Compute the additive Hilbert pairing without the explicit symbol formula."""
+    reps = (1, 3, 5, 7, 2, 6, 10, 14)
+    squares = {i*i % 32 for i in range(32)}
+    # The parity of a coordinate is the parity of its square. At any primitive
+    # zero one partial derivative has valuation at most 2, so precision 5 lifts.
+    primitive = [(x, y, z) for x in squares for y in squares for z in squares
+                 if (x | y | z) & 1]
+    pairing = {(a, b): int(not any((a*x + b*y - z) % 32 == 0 for x, y, z in primitive))
+               for a in reps for b in reps}
+    values = {a: tuple(pairing[a, g] for g in (7, 5, 2)) for a in reps}
+    require(len(set(values.values())) == 8, "eight distinct characters")
+    require([values[g] for g in (7, 2, 5)] == [(1, 0, 0), (0, 1, 0), (0, 0, 1)],
+            "dual characters at B, C, F")
+    for (a, b), symbol in pairing.items():
+        i, j, k = values[a]
+        u, v, w = values[b]
+        require(symbol == (i*u + j*w + k*v) % 2, ("cup product", a, b))
+    return pairing, values
+
+
+def test_tangent(ainvs, pairing, values):
     """Use f'(root) for the three square classes, independently checking (L)."""
     _, _, _, b2, b4, b6 = invariants(ainvs)
 
@@ -45,16 +66,26 @@ def test_tangent(ainvs):
     # (2,u)_2 for odd u is negative precisely for 3 and 5 modulo eight.
     chars = tuple(sorted(int(u in (3, 5)) for u in units[:2]))
     require((chars[0] != chars[1]) == (z == 3), (ainvs, z))
+    # Enumerate the kernel in (Q3) directly from norm tests, before using
+    # the explicit prediction. These binary linear equations extend to k.
+    a, b = [2*u for u in units[:2]]
+    require(values[a][1] == values[b][1] == 1, "odd valuations at C")
+    require(tuple(sorted([values[a][2], values[b][2]])) == chars, "Frobenius at 2")
+    lines = {v for t, v in values.items() if t != 1 and v[0] == 0
+             and pairing[a, t] == pairing[b, t] == 0}
+    expected = set() if z == 3 else {(0, 1, chars[0])}
+    require(lines == expected, (ainvs, "scalar candidates", lines, expected))
     return z, chars
 
 
 def table(rows):
+    pairing, values = hilbert_table()
     groups = defaultdict(list)
     for x in attach(rows, gp(rows)):
         check_image_and_allen(x)
         require((x["G"], x["e"], x["g"]) == (6, 8, 1) and x["n"] in (5, 6), x)
         require(x["v"] >= x["bound"] >= x["s"] >= x["rank"], x)
-        groups[x["n"], *test_tangent(x["ainvs"])].append(x)
+        groups[x["n"], *test_tangent(x["ainvs"], pairing, values)].append(x)
     lines = []
     for (n, z, (i, j)), xs in sorted(groups.items()):
         ex = min(xs, key=lambda x: (x["degree"], label(x)))
@@ -86,7 +117,7 @@ def main():
     if args.write:
         path.write_text(text)
     require(path.read_text() == text, "split quaternionic table")
-    print("24 curves, 72 Hensel disks, square classes and scalar constraints passed")
+    print("24 curves, 72 Hensel disks, 64 Hilbert symbols and scalar constraints passed")
 
 
 if __name__ == "__main__":

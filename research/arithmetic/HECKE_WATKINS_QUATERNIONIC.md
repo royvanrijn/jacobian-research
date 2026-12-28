@@ -25,9 +25,11 @@ a volume form by two if it vanishes at each generic point.
 Which four coordinates should we use? If the off-diagonal entries
 see all four tangent directions, they suffice. Otherwise we must
 detect a scalar direction. We will show that inertia already sees
-it, and use just the trace of \(BC\). The key point on the
-nilpotent cone is that we need control of a differential.
-We can leave the value of the half-trace undetermined.
+it, and use just the trace of \(BC\). The same coordinates work on both components.
+Where Frobenius has distinct roots, we can move it while
+fixing inertia. On the cone all three matrices commute.
+There we use the fact that their common orbit contracts
+to the identity.
 
 This is an internal argument. It uses the same FM preprint,
 local Langlands, Hecke and differential comparisons as (J), and
@@ -154,68 +156,24 @@ about embedded primes is needed.
 ## Three generators
 
 Choose \(B,C,F\) over \(-1,5,2\) in arithmetic reciprocity, also
-writing the same letters for their matrices. Thus \(B,C\) are
-in inertia and
+writing the same letters for their matrices. Thus
 \[
   \det B=-1,\quad \det C\equiv1\bmod4,\quad\det F=1,\qquad
                   \eta(B)=-1,\quad\eta(C)=1 .
 \]
-The reciprocity convention on units can be inverted. We may
-and do choose \(C\) so that **\(C=1\) on the reduced locus of
-distinct Frobenius roots**.
-
-Here are details on the group relation and that choice. The
-representations factor through the maximal pro-2 quotient by
-trivial residue. The three generators are dual modulo squares
-to the Kummer classes \(-1,2,5\) by the dyadic Hilbert symbol.
-In the free pro-2 group on them there is a relation whose image
-in the quotient with central elementary abelian Frattini
-subgroup is
+Here \(B,C\) lie in inertia. The three elements generate
+the maximal pro-two quotient by Kummer theory and the
+Frattini quotient, for any such lifts. Indeed they are
+dual to the square classes \(-1,2,5\) by the Hilbert symbol.
+In these coordinates the cup product of two continuous additive
+characters is
 \[
-                             B^2[F,C].                           \tag{2}
+             \langle b,v\rangle
+                =b_Bv_B+b_Cv_F+b_Fv_C .                         \tag{2}
 \]
-Our convention is \([g,h]=ghg^{-1}h^{-1}\).
-Precisely, divide the free group by the squares of its Frattini
-subgroup and the commutators of that subgroup with the whole group.
-The six central coordinates are the three squares and three
-pair commutators. This follows by reordering and independence,
-tested by cyclic groups of order four and upper unitriangular
-three-by-three binary matrices. The possible relation vectors
-are dual to the cup products: a linear functional killing all
-relation vectors is exactly a pushout central extension of the
-elementary abelian quotient that splits on pullback to the Galois
-group. Indeed a lift exists precisely when the chosen generator
-lifts satisfy the relations, independently of central changes.
-The three square and three mixed cup classes give the dual
-coordinates by their bilinear cocycles. Lifting here is the same
-on the full group since the extensions are 2-groups. Local Kummer
-theory identifies their values with the Hilbert symbols, nonzero
-just for \((-1,-1)\) and \((2,5)\) in this list. Thus the
-relation image is exactly the line (2).
-
-To arrange \(C\), test a relation lifting (2) in the affine group
-over \(\mathbf F_2[[T]]\), with \(F\) acting by multiplication by
-\(1+T\) and \(B,C\) by translations. Its translation is
-\(P(T)b+Q(T)c\) for the two translation coordinates. This follows
-by composition and passage to the limit. The multiplier is one
-by the unramified quotient. Modulo \(T^2\) the Frattini image
-is central elementary abelian, so \(P\in(T^2)\),
-\(Q\equiv T\bmod T^2\). On the distinct locus diagonalize \(F\)
-and take \(1+T\) equal to the ratio of the two eigencharacters
-in the upper triangular representation. The ratio specializes
-to 1 and is nonconstant. The identity gives \(c=(P/Q)b\).
-These substitutions can be made in the fraction field of the
-complete local component with the Frobenius roots adjoined, since
-the difference of the roots is inverted only for the basis change.
-The series converge before that fixed denominator, or one can
-use a valuation centred at the closed point. Write \(P/Q=\sum_{j\ge1}a_j T^j\)
-and set \(W_0=B,\ W_{j+1}=[F,W_j]\). Conjugation by \(F\)
-multiplies a translation by \(1+T\), so \(W_j\) translates by
-\(T^j b\). Replace \(C\) by \(C\prod_{j\ge1} W_j^{a_j}\)
-in increasing order. The product terminates in each finite
-2-group quotient by nilpotence. It preserves the abelianization
-and cancels \(c\) on every distinct component. Formula (2)
-still holds.
+Indeed \((-1,-1)_2=(2,5)_2=-1\) and all the other
+unordered pairs give \(1\). We write the invariant additively
+and extend scalars to \(k\).
 
 ## The integral self-twist quotient
 
@@ -261,9 +219,10 @@ in \(k\). We claim
            v(B)=0,\qquad v(F)=b_F v(C)=c_F v(C).                 \tag{4}
 \]
 Here we temporarily use the binary root axes of [(L)](HECKE_WATKINS_WILD_TWO.md#the-order-and-the-three-conjugation-directions). Write
-\(D_g=(\rho_E(g)-I)/2\), let \(b_g,c_g\) be its upper and lower
-off-diagonal entries modulo two and put \(t_g=\operatorname{tr}
-\overline D_g\). These are characters. The determinant gives
+\(D_g=(\rho_E(g)-I)/2\) and reduce its entries to \(k\). The upper and
+lower off-diagonals \(b_g,c_g\) and
+\(t_g=\operatorname{tr}(D_g)\bmod 2\) are additive, since
+\(D_{gh}=D_g+D_h+2D_gD_h\). The determinant gives
 \((t_B,t_C,t_F)=(1,0,0)\), and \(b_C=c_C=1\) since the first
 two classes in (L) have odd valuation at depth one.
 
@@ -277,23 +236,23 @@ Expanding the adjoint action gives
  Z_{gh}\equiv Z_g+Z_h+4(D_gY_h-Y_hD_g)\pmod8 .
 \]
 In particular \(s\bmod4\) is additive. Since \(B\) has order two
-in the abelianization, \(v(B)=0\). Put \(y_g=(Y_g)_{12}\bmod4\).
-The upper entry gives
-\[
- y_{gh}=y_g+y_h+2(t_g\bar y_h+b_gv(h))\quad\text{in }O/4,
-\]
-where \(2u\) for \(u\in k\) uses any lift. In particular
-\(\bar y\) is additive.
+in the abelianization, \(v(B)=0\).
 
-Apply (2) to this formula. Indeed the tuples \((t,b,v,y)\)
-with the first three coordinates added and the last combined
-as above form a finite 2-group. The correction is bilinear on
-the reductions, so the law is associative, and the kernel of
-reduction is central of exponent two. All squares and commutators
-lie in this kernel. The last coordinate of \(B^2\) is
-\(2y_B+2\bar y_B=0\). That of \([F,C]\) is
-\(2(b_Fv(C)+v(F))\), hence zero. The lower entry gives the
-same formula with \(c\) in place of \(b\). This proves (4).
+For the upper entry use \(M=(O/4)(1)\). Indeed
+\(\chi_{\rm cyc}(g)=1+2t_g\bmod4\). Writing
+\(y_g=(Y_g)_{12}\bmod4\) gives
+\[
+         y_{gh}=y_g+\chi_{\rm cyc}(g)y_h+2b_gv(h).
+\]
+Here doubling identifies \(k\) with \(2M\), using any lift.
+By Kummer theory \(\bar y\) lifts to a cocycle \(u\) in
+\(M\). In each coefficient coordinate the map on classes
+is passage from fourth-power to square classes, and the
+residual action is trivial. Write \(y=u+2w\). Cancelling
+\(u\) gives
+\(w_{gh}=w_g+w_h+b_gv(h)\), so \(b\cup v=0\).
+The lower entry gives \(c\cup v=0\) in the same way.
+Now (2) gives (4).
 
 Thus every nonzero scalar reduction has \(v(C)\ne0\).
 For instance if the third class in (L) is 3, the first two
@@ -316,55 +275,47 @@ nilpotent cone and \(K=\kappa(\mathfrak n)\). In the common residue
 field of (3) put \(r=\overline{T/2}\), \(x_0=\bar x\) and
 \(H=x_0r\). We claim
 \[
-                         H\text{ is algebraic over }k.           \tag{5}
+                         H\in k.                                 \tag{5}
 \]
 
-First \(\alpha\) satisfies a monic equation over \(R\).
-Indeed lift a system of parameters modulo two to make \(R\)
-finite over \(A=O[[t_1,\ldots,t_4]]\). The composite into each component
-ring is injective by dimension, so \(R\) is torsion-free over
-\(A\) by reducedness. Over \(A_{(2)}\) the element \(\alpha\)
-belongs to the finite algebra. This can be tested at each
-maximal ideal there, since each lies over a generic vertical
-point of \(P\) and \(\alpha=x(T/2)\).
-The characteristic polynomial of multiplication over
-\(\operatorname{Frac} A\) has coefficients in \(A_{(2)}\)
-by freeness there and in \(A[1/2]\) by integrality over that
-normal ring. Their intersection is \(A\). Write the resulting
-equation as \(\alpha^m+\sum_{i<m}a_i\alpha^i=0\).
+First \(\alpha\) is integral over \(R\). It belongs to every
+localization of height at most one by the divisibility of \(T\)
+and (3). Thus it preserves the canonical module by the
+extension argument below. This finite module
+is faithful since \(R\) is reduced and the module has rank
+one at every minimal prime. The determinant trick gives
+integrality.
 
-Now a change of frame fixes \(\alpha\) and moves only the
-coefficients of this equation. On the cone use
+Write the common cone as
 \[
  B=I+bN_l,\quad C=I+cN_l,\quad F=I+fN_l,\qquad
  N_l=g_l E_{12}g_l^{-1},\qquad
  g_l=\begin{pmatrix}1&0\\l&1\end{pmatrix}.
 \]
-This embeds the completed cone ring into \(k[[l,b,c,f]]\).
-The parametrization is dominant on the ordinary cone, and
-different homogeneous degrees in the matrix increments remain
-different degrees in \(b,c,f\) on completion.
+The completed cone ring embeds in \(S=k[[l,b,c,f]]\).
+Indeed the parametrization is dominant and the different
+homogeneous degrees in the matrix increments stay separate
+by degree in \(b,c,f\). Thus \(H\in\operatorname{Frac}S\)
+is integral over \(S\), so belongs to \(S\).
 
-Conjugate the equation by a formal matrix near the identity.
-Since \(\alpha\) is fixed, we may read the identity coefficient
-by coefficient in \(R\otimes_P P_{\mathfrak n}\), where
-\(\alpha\) is integral and 2 is a nonzerodivisor. Reduce to
-\(K\), then take the conjugating matrix to be
-\(g_l\operatorname{diag}(1+U,1)g_l^{-1}\). Its increments have
-zero constant term in \(U\), so the substitution is defined.
-It scales the three amplitudes, giving
-\[
- H^m+\sum_{i<m}\bar a_i(l,(1+U)b,(1+U)c,(1+U)f)H^i=0 .
-\]
-Clear the denominators of \(H\) in \(k[[l,b,c,f]]\). Each
-homogeneous part in the amplitudes is now polynomial in \(U\),
-so we may evaluate it at \(U=-1\). Reassemble and cancel the
-common denominator. Every coefficient has become its value at
-the identity triple, in \(k\). The equation is still monic,
-proving (5).
+Formal changes of frame act on \(R\). Indeed conjugate by
+a matrix of variables added to the identity. Every defining
+relation still vanishes at all coefficient points, hence on
+the reduced flat power series ring by density.
+To see that \(H\) is invariant write \(u\alpha=v\) with \(u,v\in R\) and \(\bar u\)
+nonzero on the cone. Conjugate \(u,v\) by a matrix formally
+near the identity. The equation persists since \(2\alpha\)
+is a trace and 2 is regular. At the generic point reduce
+coefficient by coefficient. The new denominator has nonzero
+constant term there and the ratio is still \(H\).
+In particular conjugation by \(g_V\) translates \(l\) by
+\(V\), so setting \(l=0\) shows independence of \(l\).
+Conjugation by \(g_l\operatorname{diag}(1+U,1)g_l^{-1}\)
+scales \(b,c,f\) by \(1+U\). Every positive degree \(j\)
+must therefore vanish since \((1+U)^j\ne1\) in \(k[[U]]\).
+This proves (5).
 
-Take differentials in \(K\) itself. Since \(k\) is perfect,
-\(dH=0\). For \(w=\overline{B_{12}/x}\) we have
+Thus \(dH=0\) in \(K\) itself. For \(w=\overline{B_{12}/x}\) we have
 \[
  x_0^{-1}=1+lw,\qquad l=\frac{\bar C_{21}}{\bar C_{11}-1}.
 \]
@@ -484,11 +435,24 @@ By (4) we can normalize \(v(C)=1\). Take
  \theta=\frac{dT\wedge d(B_{12}/x)\wedge dC_{21}\wedge dC_{11}}{4}.
                                                                     \tag{8}
 \]
-This form on \(P\) has weight zero. At each distinct vertical
-prime both \(C_{21}\) and \(C_{11}-1\) are divisible by 2 by
-the choice of generator. At the cone write \(dT=2d(T/2)\)
-in the vertical DVR. The remaining numerator reduces to (6),
-so we can divide once more. This proves integrality on \(P\).
+This form on \(P\) has weight zero. At each vertical DVR write
+\(dT=2d(T/2)\). We need the remaining wedge to vanish over
+its residue field. At the cone this is (6).
+
+At a prime with distinct Frobenius roots, use infinitesimal
+conjugation by \(1+\varepsilon B/x\) with \(\varepsilon^2=0\).
+It commutes with the self-twist since \(B/x\) is invariant,
+so induces a derivation on \(P\). It fixes \(B,x\) and
+the trace of \(BC\), hence also \(T/2\) in the DVR. On
+reduction it fixes \(C\) since the two inertia matrices
+are unipotent on a common line. If \(\bar B=I\) then
+\(d\overline{B_{12}/x}=0\) already. Otherwise the induced
+derivation of the residue field is nonzero. Indeed a
+nonscalar unipotent cannot commute with the normalized
+Frobenius, which has distinct eigenvalues. All four
+differentials kill this derivation, so their wedge vanishes
+in the four-dimensional differential space. This proves
+integrality on \(P\).
 
 At the elliptic point \(dT/2\) is integral on \(\mathcal T\)
 and reduces to zero on the conjugations. Indeed the trace of
@@ -501,8 +465,7 @@ normalizing unit therefore drops out, and
 \]
 has reduction \(v(B)+v(C)=1\) on the scalar vector.
 
-On conjugations
-the three remaining rows of (8) are independent. In fact
+On conjugations the three remaining rows of (8) are independent. In fact
 \(D_C=(\rho_E(C)-I)/2\bmod2\) has trace zero and in the binary
 root axes both off-diagonals equal 1 by [(L)](HECKE_WATKINS_WILD_TWO.md#stable-lattices-at-split-two):
 the two classes have odd valuation. Thus it has just one

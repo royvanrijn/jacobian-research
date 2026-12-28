@@ -117876,7 +117876,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the cycle form of geometric Breuil–Mézard, the ramified self-twist and an integral scalar tangent constraint followed by differential dependence on the cone. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
+**Verification limits:** Uses the cycle form of geometric Breuil–Mézard and the ramified self-twist. Kummer theory, invariant power series and a conjugation derivation give the second division with arbitrary lifts of the fixed reciprocity classes. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
 
 ### ARITH-HECKE-WATKINS-CYCLIC-BOUND
 
