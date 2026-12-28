@@ -69192,7 +69192,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.
 
-**Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.
+**Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. The reflected mixed mean 8/3 gives lower proportion at least 1/3 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.
 
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 
@@ -69206,7 +69206,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
 
-**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 1/9. Positive density after excluding lifts is open.
+**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118196,6 +118196,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument with the v1 inputs. Finite adelic quotients are summed by volume. No uniformity in m or assertion of independence of ranks.
 
+### ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT
+
+[Mixed three-torsion mean 8/3 after reflecting the marked real field](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
+
+**Exact scope:** Fixed squarefree m>1, positive fundamental D≤X excluding disc Q(√m), Δ=disc Q(√mD) ≡ 3 mod 9 throughout a fixed positive-density congruence family, X→∞. For h the class group three-torsion size and M=(h−1)/2 the means of M(D)(h(−Δ/3)−1) and h(D)h(−Δ/3) tend to 1/6 and 8/3. This includes D=−24t, Δ=−3t on the negative squarefree progression t ≡ 5 mod 12.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using the fixed multiplier argument with an invariant test on x, y and c at three. The two primitive strata each retain one third of the local mass. The signed pairing remains outside this count.
+
 ### ARITH-QUADRATIC-MIXED-CUBIC-CENSUS
 
 [Exact cubic multiplicities at D and 8D through one hundred million](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
@@ -118268,9 +118282,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-THREE-SELMER-PROGRESSION
 
-[Full three-Selmer means 6 and 22/3 and a simultaneous quarter](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+[Full three-Selmer means 6 and 22/3 and a simultaneous lower bound of one third](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
 
-**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The means at t and 2t are 6 and 22/3. The lower relative density of Selmer dimensions (2,1) is at least 1/4.
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The means at t and 2t are 6 and 22/3. The lower relative density of Selmer dimensions (2,1) is at least 1/3.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118278,13 +118292,13 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses Bhargava v1 on the fundamental discriminants t and −24t separately. No joint distribution or Sha finiteness input.
+**Verification limits:** The means use the two marginal moments from Bhargava v1. The simultaneous bound uses the reflected mixed moment. No Sha finiteness input.
 
 ### ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY
 
 [Simultaneous ranks zero and one with three-torsion in Sha of dimensions two and zero](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
 
-**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/4 for the simultaneous rank pair (0,1) and Sha[3] dimensions (2,0) at t and 2t, using Smith and the stated external rank inputs.
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/3 for the simultaneous rank pair (0,1) and Sha[3] dimensions (2,0) at t and 2t, using Smith and the stated external rank inputs.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118716,9 +118730,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-THREE-PRIMARY-POOL
 
-[A ninth for the three simultaneous class-rank restrictions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+[Lower density at least 2/9 for the three simultaneous class-rank restrictions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 
-**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/9 for (r(t),r(−3t),r(−6t))=(1,0,0).
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 2/9 for (r(t),r(−3t),r(−6t))=(1,0,0).
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118726,13 +118740,13 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Reflected rank bound of Bhargava Corollary 30 and the doubled marginal only.
+**Verification limits:** Bhargava Corollary 30 and both unitary mixed moments bound the doubled exception within the reflected rank increase.
 
 ### ARITH-HECKE-THREE-PRIMARY-COUNT
 
 [Two sufficient averages for the simultaneous complete primary groups](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 
-**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). It is positive if the limsup mean cosine over cubic fields is below 1/2 or the limsup mean number of exact order-nine elements of K₂ of the reflected field is below 3/2.
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). Positivity follows if the limsup mean cosine over cubic fields is below 3/4 or the limsup mean of W is below 1, the latter equivalent to a limsup mean below 2 for the number of exact order-nine elements of K₂ of the reflected field. The normalized cosine threshold is also 3/4 with the weight (H−G)/2 for the narrower outcome.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118740,7 +118754,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Only the implications are proved. The signed and order-nine estimates remain open.
+**Verification limits:** The sufficient implications are proved. An abstract distribution matches the first and second moments and both mixed limits at equality in the criteria. Arithmetic cancellation remains open.
 
 ### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
 
@@ -119458,6 +119472,8 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | gap | open / partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Corollary W4, applications and the remaining genus-three problem |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | gap | open / partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | [arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md](arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md): Remaining construction and ML1, infinite parameter tuples |
 | GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY | gap | open / partial | For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha? | [arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md): Theorem (Restriction hierarchy) and The infinite actions |
+| GAP-ARITH-HECKE-THREE-PRIMARY-COSINE | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (6) and Open question (Positive density) |
+| GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of W in (7) strictly below 1, equivalently that of the number of elements of exact order nine in K₂ of the real mirror strictly below 2? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (7) and Open question (Positive density) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | gap | open / partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Section 4, (P.9)–(P.10) |
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | gap | open / partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section 6: dependent shared-triple boundary and link to proved partial results; [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Sections 6-8: permutation and normalization obstruction, one-sided Fourier scope and precise completion target |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | gap | open / partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections5 and8 scope table and dependent-pattern cautions; [arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md): Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks; [arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md](arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md): Large inert primes and the lower-bound comparison |
@@ -120783,7 +120799,6 @@ Tracked obligations from the catalogue:
 | ARITH-C12-COPRIME-LEADING | claim | proved / complete | For every sufficiently large N=2 mod 12, the ordered numerical-pair count with a,b in C12 and gcd(a,b)=1 equals A12 J12(N) P12(N) N/(log N)^(3/2) times (1+O((log N)^(-1/65536))), uniformly in all target valuations; P12(N)=product_(p\|N,p=1 mod 12)(1-1/p). Other residue classes have zero count. This is a deduction from the target-uniform unrestricted C12 theorem, with the same analytic dependencies and no numerical onset. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Coprime summands: C12CoprimeCorrelation S.C1-S.C4 and its Mobius divisor-tail proof |
 | ARITH-SPLITTING-ORDINARY-BASIS-ORDER | claim | proved / partial | For proper H, C_H union{0} has exact asymptotic basis order min{s>=2: union_(j=2..s)jH=Z/L}, with d+1<=order<=L+1. Full H gives order2 ifLpower2, else3. For every q>=3, {0}unionC_q has exact orderlcm(2,q)+1: C4order5, C3order7, C12order13. A finite residue algorithm determines the order; no integer cutoff or exact initial exception list follows. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Theorem SplittingOrdinaryBasisOrder G.8-G.9, finite algorithm and exact examples |
 | ARITH-SPLITTING-RELATIVE-BASIS-ORDER | claim | proved / partial | For subgroup H and C_H, put d=gcd(L,{h-1}), m=L/d, S=(H-1)/d. The exact least k>=2 covering every sufficiently large N=kmodd is min{k>=2:kS=Z/m}<=max(2,m-\|H\|+1). Every fixed later order also works. For H={+/-1}, evenL>=8, order=L/2-1, so no universal relative order. All claims are eventual, fixed-parameter consequences of Goldbach existence. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Theorem SplittingRelativeBasisOrder G.7; increasing sumsets and sharp +/-1 family |
-| ARITH-HECKE-THREE-SELMER-SMALL-PRIMES | claim | proved / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³. For y=X^(1/u)≥5 and u≥2, match the law of (m,t mod 24m²), m the product of primes dividing t up to y. Total variation from uniform counting is O(exp(−cu log u)+X^(−c)) under either normalized weight. | [arithmetic/HECKE_THREE_SELMER_AVERAGES.md](arithmetic/HECKE_THREE_SELMER_AVERAGES.md): Lemma (Small prime factors and local squareclasses), (8) |
 | ARITH-X011-OCCUPANCY-FULL-FIVE-SELMER-SECOND-MOMENT-59-29 | claim | open / partial | For E=X_0(11), Cremona 11a1 (LMFDB 11.a2), negative squarefree radicands d with gcd(d,55)=1 and (d/11)=-1, X>=2 and every epsilon>0, sum_(\|d\|<=X) \|Sel_5(E^(d)/Q)\|^2 <<_epsilon X^(59/29+epsilon). This route requires the open uniform occupancy estimate through the fifth-torsion fourth moment. The separate pointwise bound bypasses occupancy. | [arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md](arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md): Conditional occupancy improvement, Corollary (Conditional five-Selmer second moment), (7) |
 | ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS | claim | conditional / partial | Under (P5), arbitrary abelian kernels of order n=5^j, 1<=j<=6, have exponents 2Theta/(n-1), Theta/n up to epsilon with Theta the improved imaginary jth moment. In degree 125 and regular degree 250 these are 11/403 and 22/1625. | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): Higher moments and mixed moments, Powers of the combined group |
 | ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST | claim | conditional / partial | Under (P5) the negative h3 h5^2 moment has exponent 297/208, and the negative h15^k moment has exponent Theta(k) with A(k)=1+(k-2/3)39/92, 1<=k<=6. Allow epsilon throughout. | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): Higher moments and mixed moments, Powers of the combined group |
@@ -121240,6 +121255,7 @@ Tracked obligations from the catalogue:
 | ARITH-THREE10-QUANTITATIVE-CORRELATION | claim | proved / partial | Let C consist of 1 and positive integers all of whose prime factors are 3 mod 10. Under the same fixed Dirichlet zero-free half-plane ZF and physical weighted-dilation root-moment input G, the ordered unweighted count R(N) on every sufficiently large even N is A J(N) N/log^(3/2)N times (1+O((log N)^(-1/32768))), uniformly in all target prime valuations. With F the set of odd primes not 3 mod 10, including 5, A=2c^2 product_(p in F)(1-(p-1)^(-2)), J(N)=product_(p\|N,p in F)(p-1)/(p-2), and c=Gamma(1/4)^(-1) lim_(s->1+) (s-1)^(1/4) F_C(s). Equivalently the finite factor modulo 10 is 15/8 when 5 does not divide N and 5/2 when it does. Odd targets have zero count and evenness is exactly finite-quotient admissibility. The prime density is 1/4 even though 3 generates the whole unit group. Four branch parameters 1/4,i/4,-1/4,-i/4, conjugated rough characters and fourth-root slot phases are retained. No general coset theorem, prescribed individual summand-state result or three-factor dependent correlation is inferred. | [arithmetic/PRIME_THREE_MOD_TEN_SUMS.md](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md): Theorem PrimeThreeModuloTenCorrelation; target energy, scalar model and complete logarithmic error budget; [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): Modules G, E and J: transferred comparison hypotheses and precision order |
 | ARITH-SMILANSKY-FIVE-FORM-PAIRS | claim | proved / partial | Under the same exact ZF/G imports and for each d in{1,2,3,4,7} and fixed h!=0, the ordinary indicator of x^2+d y^2 has count C_d(h)X/log X+o(X/log X), with the complete explicit local table in the canonical note. At h=1 the five constants are1/2,1/sqrt2,1/(3sqrt3),1/4,1/(2sqrt7). The d=4, v_2(h)=1 case is identically zero. This single application of the quadratic-character theorem includes Connors-Keating and the proposed d=2 target. No independent analytic input beyond the same ZF/G framework is added. | [arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md](arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md): Corollary SmilanskyFiveForms; Sections7-8; [../results/pointwise-binary-splitting-semigroups/introduction.tex](../results/pointwise-binary-splitting-semigroups/introduction.tex): cor:smilansky-five-pairs |
 | ARITH-MS-FLAGSHIP-COR-COMMON-FIELD-FORM-PAIRS | claim | proved / partial | Two fixed conductors in one field; independent classical genus comparison and explicit mixed leading asymptotic with existing binary inputs. | [../results/pointwise-binary-splitting-semigroups/forms.tex](../results/pointwise-binary-splitting-semigroups/forms.tex): cor:common-field-form-pairs |
+| ARITH-HECKE-THREE-SELMER-SMALL-PRIMES | claim | proved / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³. For y=X^(1/u)≥5 and u≥2, match the law of (m,t mod 24m²), m the product of primes dividing t up to y. Total variation from uniform counting is O(exp(−cu log u)+X^(−c)) under either normalized weight. | [arithmetic/HECKE_THREE_SELMER_AVERAGES.md](arithmetic/HECKE_THREE_SELMER_AVERAGES.md): Lemma (Small prime factors and local squareclasses), (8) |
 | AKF-ALL-TARGET-EXPLICIT-FULL-K-BOUND | claim | proved / partial | For every fixed k>=3, all positive N and epsilon>0, ordered positive k-full value pairs sumN number <<N^(33/(33k+35)+epsilon), including noncoprime originals. Derived ONE-WAY from coefficient-uniform primitive theorem plus original normalization. No converse to coefficient uniformity or capacity. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Theorem1 Equation1;Section10 |
 | ARITH-INFINITE-RATIONAL-REAL-A8-NODAL-FAMILY | claim | proved / partial | The explicit twisted family c=-1,t=-x for1<x<2 has eight real simple critical points,four distinct real paired critical values and four real ordinary nodes. Atx=1+11/(1+121k) for k>=1, infinitely many pairwise geometrically inequivalent rational covers have geometricA8, arithmeticS8, constantQsqrt(-7), and root spectrum{2,6}. | [arithmetic/ALTERNATING_HURWITZ_UNIFORMITY_AND_REAL_NODES.md](arithmetic/ALTERNATING_HURWITZ_UNIFORMITY_AND_REAL_NODES.md): Theorem 7 |
 | ARITH-UNIFORM-REAL-ALGEBRAIC-MAXIMAL-NODES | claim | proved / partial | For everyevenn>=8 andevery negation-symmetricrealbranchset, an evenmonicreal H anda!=0 realizefullAn, allnreal simplecriticalpoints paired atn/2realvalues, and n/2ordinaryrealcollinearnodes. Rationalbranchvalues allowcoefficientsinafiniterealnumberfield. Admissiblen=m²+1oddm give literalsquarediscriminantoverthatfield. NoQcoefficientclaim. | [arithmetic/REAL_PAIRED_LAURENT_MATCHING_WALKS.md](arithmetic/REAL_PAIRED_LAURENT_MATCHING_WALKS.md): Theorem 4 |
@@ -122242,7 +122258,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND** (mathematical; open): Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER** (verification; open): Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.
 - **VERIFY-ARITH-GU-LI-TWISTS** (verification; open): Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.
-- **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE** (verification; open): Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.
+- **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE** (verification; open): Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC** (mathematical; proved / discharged): Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
 - **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
@@ -122501,7 +122517,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND — mathematical; open.** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER — verification; open.** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 - **VERIFY-ARITH-GU-LI-TWISTS — verification; open.** [Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.](arithmetic/HECKE_GU_LI_TWISTS.md)
-- **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
+- **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)

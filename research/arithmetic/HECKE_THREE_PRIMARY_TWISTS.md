@@ -30,9 +30,10 @@ the extra restriction \(r(-3t)=0\) is optional.
 This is a pointwise test. **Positive lower density remains open here.**
 The obstruction to lifting can be counted either by a signed sum over
 cubic fields or by order-nine elements of \(K_2(\mathcal O_L)\).
-The first sum only needs a one-sided estimate. The available unsigned
-moments do give lower density \(1/9\) for the three proposed rank
-conditions together.
+The unsigned moments give lower density \(1/3\) for the simultaneous
+small Selmer groups and \(2/9\) if we also require \(r(-3t)=0\).
+A [one-sided estimate](#density-and-a-signed-cubic-count) on either
+count would control the remaining lifts.
 
 ## The mixed block on the whole progression
 
@@ -323,17 +324,27 @@ Use the [progression bijections](HECKE_THREE_SELMER_AVERAGES.md#the-progression-
 and [Bhargava, Corollaries 29 and 30 with proofs](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=55).
 The real discriminants \(d\) are exactly the positive fundamental
 discriminants \(21\bmod36\) up to \(3X\), with reflection \(t\).
-The means of \(H,H^2,G,G^2,J'\) tend to \(2,6,4/3,22/9,4/3\).
-In particular \(\limsup\Pr(J'>1)\le1/6\).
+The means of \(H,H^2,G,G^2,J',(J')^2\) tend respectively to
+\(2,6,4/3,22/9,4/3,22/9\).
+With \(D=-24t,\ \Delta=-3t\) the
+[unitary count (29), (31)](QUADRATIC_UNITARY_AVERAGE.md#reflecting-the-marked-field-at-three)
+gives \(\mathbf E GJ'\to16/9,\ \mathbf E HJ'\to8/3\).
+Consequently
+\[
+ \mathbf E_X\frac{(H-1)(J'-1)}4\to\frac1{12},\qquad
+ \mathbf E_X\frac{(H-G)(J'-1)}4\to\frac1{18}.
+\]
+The first integrand majorizes the indicator of \(H=3,J'>1\).
+The second majorizes that of \(H=3,G=1,J'>1\), since \(H\ge G\).
 
 **Proposition (Starting pool).** The lower proportion with
-\((r(t),r(-3t),r(-6t))=(1,0,0)\) is at least \(1/9\).
+\((r(t),r(-3t),r(-6t))=(1,0,0)\) is at least \(2/9\).
 
 *Proof.* Write \(H=(1+2j)G\) by the inert reflection formula,
 with \(j\in\{0,1\}\). Subtracting the moments gives
 \(\mathbf E Gj\to1/3,\ \mathbf E G^2j\to4/9\).
 The indicator of \(H=3,G=1\) dominates \((3G-G^2)j/2\),
-giving \(5/18\) as in Corollary 30. Subtract \(1/6\).
+giving \(5/18\) as in Corollary 30. Subtract \(1/18\).
 \(\square\)
 
 **Proposition (Counting criteria).** Let \(m(t)=(H-1)/2\), the number
@@ -341,14 +352,14 @@ of cubic fields of discriminant \(t\), and \(q(t)=\cos(2\pi B(t)/9)\).
 Write \(P\) for the lower proportion of the simultaneous outcome of
 the theorem, with its input on the double. Then
 \[
- P\ \ge\ \frac16-\frac23\limsup_X\mathbf E_X[m(t)q(t)] .
+ P\ \ge\ \frac14-\frac23\limsup_X\mathbf E_X[m(t)q(t)] .
  \tag{6}
 \]
-Thus an upper limit **strictly below \(1/2\)** for the mean of \(q\)
-over the cubic fields themselves suffices. For the proposed narrower
-pool replace \(m\) by \((H-G)/2\) and \(1/6\) in (6) by \(1/18\).
-Here the sufficient threshold for the weighted mean normalized by the
-total weight is \(1/4\).
+Thus an upper limit **strictly below \(3/4\)** for the mean of \(q\)
+over the cubic fields themselves suffices. For the lower proportion
+with \(G=1\) imposed as well, replace \(m\) by \(m_0=(H-G)/2\)
+and \(1/4\) in (6) by \(1/6\). The sufficient threshold after
+normalizing by the total weight is again \(3/4\).
 
 *Proof.* If \(H>1\), (4) makes \(B(t)\) divisible by three. If
 \(9\nmid B(t)\) then \(H=3\) and \(q=-1/2\), otherwise \(q=1\).
@@ -357,9 +368,11 @@ Hence exactly
  {\bf1}_{v_3(B(t))=1}=\tfrac23m(t)(1-q(t)).
 \]
 For the restricted count multiply the indicator by \({\bf1}_{G=1}\).
-The weight becomes \((H-G)/2\) since at \(H=3\) one has \(G=1,3\).
-It counts lines in \(Y\) nontrivial at three. The weights have means
-\(1/2,1/3\) respectively. Subtract the doubled exception bound.
+The weight becomes \(m_0\) since at \(H=3\) one has \(G=1,3\).
+It counts lines in \(Y\) nontrivial at three. The two weights have
+means tending to \(1/2,1/3\), respectively. A success forces \(H=3\),
+so the doubled exceptions cost at most \(1/12,1/18\) in upper density.
+This gives both bounds.
 \(\square\)
 
 A second sufficient estimate works directly on the marked pairs.
@@ -372,14 +385,14 @@ Summing first over all \(x\) gives \(H|\ker_{\rm right}M|\) before
 removing the axes. Thus by (4)
 \[
  W=|A[9]|-2H+1=T_9-H+1,\qquad
- P\ge\frac14-\frac16\limsup_X\mathbf E_X T_9
-   =\frac1{12}-\frac16\limsup_X\mathbf E_X W.                  \tag{7}
+ P\ge\frac13-\frac16\limsup_X\mathbf E_X T_9
+   =\frac16\big(1-\limsup_X\mathbf E_X W\big).                    \tag{7}
 \]
-Indeed the [simultaneous quarter](HECKE_THREE_SELMER_AVERAGES.md#the-progression-and-the-two-discriminants)
-has \(H=3,J'=1\), and each failure on it contributes at least six
-elements of order nine. The limsups are finite since \(|A[9]|\le H^2\).
-No assumption on the joint distribution with the double occurs in
-(6) or (7).
+Indeed \(H=3,J'=1\) has [lower proportion at least one third](HECKE_THREE_SELMER_AVERAGES.md#the-progression-and-the-two-discriminants),
+and each failure there contributes six elements of order nine.
+The limsups are finite since \(|A[9]|\le H^2\). Thus it suffices
+that the limsup mean of \(T_9\) be below two, equivalently that of
+\(W\) be below one.
 
 The two orientations of a cubic character give weight \(2\) for
 zero pairing and \(-1\) otherwise. This is well-defined on an
@@ -395,9 +408,32 @@ Theorem 1.2 and §9](sources/jordan-klagsbrun-poonen-skinner-zaytman-kheuristic.
 compute the mean modulo three, including the real nonsplit mirror
 case. The crucial count in (7) concerns **exact order nine**.
 
+**What the unsigned moments leave open.** The constants for both
+starting pools and the strictness in (6)–(7) can be tested on a single
+abstract distribution. The entries are masses in units of \(1/432\).
+
+| \((H,G)\) | \(J'=1\) | \(J'=3\) | \(J'=9\) |
+|---|---:|---:|---:|
+| \((1,1)\) | 210 | 32 | 1 |
+| \((3,1)\) | 96 | 24 | 0 |
+| \((3,3)\) | 48 | 12 | 0 |
+| \((9,3)\) | 8 | 0 | 0 |
+| \((9,9)\) | 1 | 0 | 0 |
+
+The row and column sums give the stated first and second moments of
+all three sizes, and the table gives \(\mathbf E HG=10/3\),
+\(\mathbf E GJ'=16/9,\ \mathbf E HJ'=8/3\) with \(H/G\in\{1,3\}\).
+The two pools have sizes \(144/432\) and \(96/432\). Give \(A\)
+type \(C_9\) on \(H=3,J'=1\), and take it elementary of size \(H\)
+elsewhere. Then \(|A[3]|=H\) and \(\mathbf E T_9=2,\ \mathbf E W=1\).
+The cosine is \(-1/2\) on \(H=3,J'=3\) and 1 on the other cells
+of positive cubic weight, giving mean \(3/4\) under either normalization.
+There are no simultaneous successes. This tests the moment inference
+alone and makes no assertion of arithmetic realization.
+
 **Open question (Positive density).** Prove positive lower density
 for \(v_3(B(t))=1,\ J'=1\). For instance, prove
-\(\limsup\mathbf E_X W<1/2\), or the cubic-field bound in (6).
+\(\limsup\mathbf E_X W<1\), or the cubic-field bound in (6).
 Either suffices. Neither has been established here.
 
 ## Exact controls and scope

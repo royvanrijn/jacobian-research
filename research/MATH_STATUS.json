@@ -174239,7 +174239,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+              "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
               "locator": "Unitary upper bound, equations (8)–(22) and final integral"
             },
             {
@@ -174276,7 +174276,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+              "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
               "locator": "The inert conductor count through The matching lower bound, (23)–(28)"
             },
             {
@@ -174324,7 +174324,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+              "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
               "locator": "Fixed positive multipliers, (29)–(30), applying (8)–(28) on each cell"
             },
             {
@@ -174350,6 +174350,49 @@
               "quantity": "limiting mean biquadratic class group three-torsion size",
               "domain": "positive fundamental D≤X in fixed positive-density congruence classes, D≠disc E, E=Q(√m) fixed real quadratic, Δ=disc Q(√mD), X→∞",
               "expression": "(16/9)|Cl(E)[3]|"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT",
+          "title": "Mixed three-torsion mean 8/3 after reflecting the marked real field",
+          "state": "proved",
+          "scope": "Fixed squarefree m>1, positive fundamental D≤X excluding disc Q(√m), Δ=disc Q(√mD) ≡ 3 mod 9 throughout a fixed positive-density congruence family, X→∞. For h the class group three-torsion size and M=(h−1)/2 the means of M(D)(h(−Δ/3)−1) and h(D)h(−Δ/3) tend to 1/6 and 8/3. This includes D=−24t, Δ=−3t on the negative squarefree progression t ≡ 5 mod 12.",
+          "canonical_source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the fixed multiplier argument with an invariant test on x, y and c at three. The two primitive strata each retain one third of the local mass. The signed pairing remains outside this count.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+              "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
+              "locator": "Reflecting the marked field at three, (31), local mass, complementary lower bounds and identity lift"
+            },
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
+              "locator": "Mixed removal of a primitive mark, (3)–(6), absolute errors for nonidentity lifts"
+            }
+          ],
+          "bounds": [
+            {
+              "sense": "exact",
+              "quantity": "Limiting mean M(D)(h(−Δ/3)−1)",
+              "domain": "Fixed squarefree m>1, positive fundamental D≤X excluding disc Q(√m), Δ=disc Q(√mD) ≡ 3 mod 9 throughout a fixed positive-density congruence family, X→∞",
+              "expression": "1/6"
+            },
+            {
+              "sense": "exact",
+              "quantity": "Limiting mean h(D)h(−Δ/3)",
+              "domain": "Fixed squarefree m>1, positive fundamental D≤X excluding disc Q(√m), Δ=disc Q(√mD) ≡ 3 mod 9 throughout a fixed positive-density congruence family, X→∞",
+              "expression": "8/3"
             }
           ]
         },
@@ -174479,9 +174522,9 @@
         },
         {
           "id": "ARITH-HECKE-THREE-SELMER-PROGRESSION",
-          "title": "Full three-Selmer means 6 and 22/3 and a simultaneous quarter",
+          "title": "Full three-Selmer means 6 and 22/3 and a simultaneous lower bound of one third",
           "state": "proved",
-          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The means at t and 2t are 6 and 22/3. The lower relative density of Selmer dimensions (2,1) is at least 1/4.",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The means at t and 2t are 6 and 22/3. The lower relative density of Selmer dimensions (2,1) is at least 1/3.",
           "canonical_source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
           "checker": null,
           "artifact_hash": null,
@@ -174491,12 +174534,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Uses Bhargava v1 on the fundamental discriminants t and −24t separately. No joint distribution or Sha finiteness input.",
+          "verification_note": "The means use the two marginal moments from Bhargava v1. The simultaneous bound uses the reflected mixed moment. No Sha finiteness input.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Theorem (Simultaneous small Selmer groups).** For \\(t<0\\) squarefree,"
             }
           ],
@@ -174517,7 +174560,7 @@
               "quantity": "Lower density of Selmer dimensions (2,1)",
               "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16",
               "sense": "lower",
-              "expression": "1/4"
+              "expression": "1/3"
             }
           ]
         },
@@ -174525,7 +174568,7 @@
           "id": "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY",
           "title": "Simultaneous ranks zero and one with three-torsion in Sha of dimensions two and zero",
           "state": "proved",
-          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/4 for the simultaneous rank pair (0,1) and Sha[3] dimensions (2,0) at t and 2t, using Smith and the stated external rank inputs.",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/3 for the simultaneous rank pair (0,1) and Sha[3] dimensions (2,0) at t and 2t, using Smith and the stated external rank inputs.",
           "canonical_source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
           "checker": null,
           "artifact_hash": null,
@@ -174540,7 +174583,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Corollary (Simultaneous asymmetry).** On the same progression, the"
             }
           ],
@@ -174549,7 +174592,7 @@
               "quantity": "Lower density of ranks (0,1) and Sha[3] dimensions (2,0)",
               "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16",
               "sense": "lower",
-              "expression": "1/4"
+              "expression": "1/3"
             }
           ]
         },
@@ -174572,7 +174615,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Theorem (Square-root means), (5)–(7)"
             }
           ],
@@ -174610,7 +174653,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Theorem (Mixed Selmer moments), (9)–(11)"
             }
           ],
@@ -174642,7 +174685,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Corollary (A growing cutoff), (12)"
             }
           ],
@@ -174674,7 +174717,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Proposition (Full-mean criterion), (13)–(15) and Counting the remaining weight"
             }
           ],
@@ -174712,7 +174755,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Proposition (Ramified formula).** For \\(d\\equiv-1\\bmod3\\) one has"
             }
           ]
@@ -174736,7 +174779,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Lemma (Two tests at three).** Fix a sign and a positive-density"
             }
           ],
@@ -174768,7 +174811,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
               "locator": "Theorem (Complete mean).** The mean of \\(3^{s(t)}\\) is \\(58/9\\)."
             }
           ],
@@ -175383,7 +175426,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
               "locator": "Proposition (Uniform mixed pairing).** With entries in units of"
             },
             {
@@ -175412,7 +175455,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
               "locator": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)"
             }
           ]
@@ -175436,16 +175479,16 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
               "locator": "Theorem (Exact primary test).** On this whole progression,"
             }
           ]
         },
         {
           "id": "ARITH-HECKE-THREE-PRIMARY-POOL",
-          "title": "A ninth for the three simultaneous class-rank restrictions",
+          "title": "Lower density at least 2/9 for the three simultaneous class-rank restrictions",
           "state": "proved",
-          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/9 for (r(t),r(−3t),r(−6t))=(1,0,0).",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 2/9 for (r(t),r(−3t),r(−6t))=(1,0,0).",
           "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -175455,12 +175498,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Reflected rank bound of Bhargava Corollary 30 and the doubled marginal only.",
+          "verification_note": "Bhargava Corollary 30 and both unitary mixed moments bound the doubled exception within the reflected rank increase.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
               "locator": "Proposition (Starting pool).** The lower proportion with"
             }
           ],
@@ -175469,7 +175512,7 @@
               "quantity": "Lower density for class ranks (1,0,0) at t, −3t, −6t",
               "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16",
               "sense": "lower",
-              "expression": "1/9"
+              "expression": "2/9"
             }
           ]
         },
@@ -175477,7 +175520,7 @@
           "id": "ARITH-HECKE-THREE-PRIMARY-COUNT",
           "title": "Two sufficient averages for the simultaneous complete primary groups",
           "state": "proved",
-          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). It is positive if the limsup mean cosine over cubic fields is below 1/2 or the limsup mean number of exact order-nine elements of K₂ of the reflected field is below 3/2.",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). Positivity follows if the limsup mean cosine over cubic fields is below 3/4 or the limsup mean of W is below 1, the latter equivalent to a limsup mean below 2 for the number of exact order-nine elements of K₂ of the reflected field. The normalized cosine threshold is also 3/4 with the weight (H−G)/2 for the narrower outcome.",
           "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -175487,12 +175530,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Only the implications are proved. The signed and order-nine estimates remain open.",
+          "verification_note": "The sufficient implications are proved. An abstract distribution matches the first and second moments and both mixed limits at equality in the criteria. Arithmetic cancellation remains open.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
               "locator": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number"
             }
           ]
@@ -175518,7 +175561,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
               "locator": "What the local data at three determine, equation (5) and the five controls"
             }
           ]
@@ -177049,7 +177092,7 @@
         {
           "node": "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
           "kind": "verification",
-          "question": "Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.",
+          "question": "Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).",
           "source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md"
         },
         {
@@ -177350,14 +177393,14 @@
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.",
         "On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. More generally, under the one-mark and three-torsion hypotheses, a bounded-degree truncated Vojta input gives uniformity off a proper closed subset of marked configurations via toric rank one or two. With four cubic fields the primes can avoid common total ramification. Examples avoiding any fixed list of primes for ranks one and two remain Zariski dense with arbitrarily many additive primes. Rank one alone and uniformity on the exceptional locus remain open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.",
-        "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.",
+        "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. The reflected mixed mean 8/3 gives lower proportion at least 1/3 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
         "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
         "For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
-        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 1/9. Positive density after excluding lifts is open."
+        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -413208,7 +413251,7 @@
           {
             "path": "arithmetic/sources/milne-cft403.pdf",
             "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
-            "locator": "Chapter V Theorem 3.27, printed p.165 / PDF p.174, product of the finite character conductors"
+            "locator": "Chapter V, Theorems 3.5–6 and Example 3.9 (modulus one), pp. 158–159, and Theorem 3.27, p. 165, product of the finite character conductors"
           }
         ]
       },
@@ -535786,7 +535829,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-            "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+            "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
             "locator": "Lemma (Small prime factors and local squareclasses), (8)"
           }
         ]
@@ -535803,7 +535846,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-            "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+            "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
             "locator": "Open question (Weighted rank exceptions), after (15)"
           }
         ],
@@ -535858,7 +535901,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-            "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+            "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
             "locator": "Progression, local images, two tests at three, assembly, weighted moments and the full-mean criterion"
           }
         ],
@@ -536227,7 +536270,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+            "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
             "locator": "Linked theorem statements in Unfolding and the compact part and Short vectors"
           }
         ],
@@ -536236,7 +536279,7 @@
       {
         "id": "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
         "title": "Review unitary averaging and the mixed cubic sieve",
-        "scope": "Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.",
+        "scope": "Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -536245,8 +536288,8 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
-            "locator": "Equations (8)–(30), including Fixed positive multipliers"
+            "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
+            "locator": "Equations (8)–(31), including the fixed multiplier proof and reflection of the marked field"
           }
         ],
         "gap_kind": "verification",
@@ -536264,7 +536307,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+            "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
             "locator": "The matching lower bound, (26)–(28)"
           }
         ],
@@ -536440,7 +536483,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+            "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
             "locator": "The local lattices and their weights, (9), and The inert conductor count, (23)–(25)"
           }
         ],
@@ -536501,6 +536544,46 @@
         ]
       },
       {
+        "id": "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
+        "title": "Signed pairing estimate for the complete three-primary groups",
+        "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|. Is the limsup of the mean of W in (7) strictly below 1, equivalently that of the number of elements of exact order nine in K₂ of the real mirror strictly below 2?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+            "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+            "locator": "Density and a signed cubic count, (7) and Open question (Positive density)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Control the sum of the two ideal evaluations in (3) on the marked pairs. The local cube test only selects whole lifts."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE",
+        "title": "Cosine estimate over cubic fields of negative discriminant",
+        "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+            "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+            "locator": "Density and a signed cubic count, (6) and Open question (Positive density)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Estimate the phase in (6) with weight (H−1)/2 and normalize by its total mass."
+      },
+      {
         "id": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "title": "Positive density for the simultaneous complete three-primary groups",
         "scope": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
@@ -536512,12 +536595,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-            "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+            "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
             "locator": "Open question (Positive density).** Prove positive lower density"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Bound the limsup of the mean cosine over cubic fields below 1/2, or the mean of the signed pairing sum W below 1/2. Fixed local data through 27 alone do not decide the scalar."
+        "next_action": "Bound the limsup of the mean cosine over cubic fields below 3/4 or the limsup mean of the signed pairing sum W below 1. The unsigned moments alone allow equality with no successes."
       },
       {
         "id": "SRC-HECKE-KUMMER-431-TRACE",
@@ -830423,15 +830506,16 @@
         "id": "RULE-THREE-AVERAGE-PROGRESSION",
         "premises": [
           "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
-          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS"
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
         ],
         "conclusion": "ARITH-HECKE-THREE-SELMER-PROGRESSION",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
-          "locator": "The progression and the two discriminants, including the inverse D′ ↦ −D′/24"
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
+          "locator": "The progression and the two discriminants, inverse D′ ↦ −D′/24 and the reflected mixed moment for the doubled exception"
         }
       },
       {
@@ -830448,7 +830532,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "From Selmer dimensions to Sha, dyadic coranks and the doubled primary part"
         }
       },
@@ -830467,7 +830551,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "From Selmer dimensions to Sha, alternative via three-primary corank one on the double"
         }
       },
@@ -830484,7 +830568,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "Square roots and exceptional ranks, (5)–(7), corank-one converse at two"
         }
       },
@@ -830502,7 +830586,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "Square roots and exceptional ranks, (5)–(7), finiteness route"
         }
       },
@@ -830517,7 +830601,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "Small prime factors and local squareclasses, (8), block truncation and the product tail"
         }
       },
@@ -830533,7 +830617,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "Mixed Selmer moments, (9)–(11), common Kummer subspace and summation"
         }
       },
@@ -830551,7 +830635,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "A growing cutoff, (12), parity and the alternating rank sequence"
         }
       },
@@ -830571,7 +830655,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "Full-mean criterion, (13)–(15), independent cubic pairs and bounded primitive marks"
         }
       },
@@ -830587,7 +830671,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "The ramified local conditions, (1)–(2) and the two exceptions"
         }
       },
@@ -830603,7 +830687,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "A character and a virtual unit at the same split prime, (3)–(4) and removal of the mark"
         }
       },
@@ -830620,7 +830704,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "locator": "Assembly of the means and the opening table"
         }
       },
@@ -830758,7 +830842,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
           "locator": "Unitary upper bound, (8)–(22) and final integral"
         }
       },
@@ -830772,7 +830856,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
           "locator": "The final bound 1/36 is strictly below 1/6"
         }
       },
@@ -830789,7 +830873,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
           "locator": "Compact part and The constant with (23)–(28), then mark removal (4)"
         }
       },
@@ -830805,7 +830889,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
           "locator": "Exact mixed moment (27), last paragraph of the proof"
         }
       },
@@ -830823,8 +830907,25 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
           "locator": "Fixed positive multipliers, all four subsections including (29)–(30)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNITARY-REFLECTION",
+        "premises": [
+          "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+          "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
+          "locator": "Reflecting the marked field at three, (31), local mass, complementary lower bounds and identity lift"
         }
       },
       {
@@ -831044,7 +831145,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "locator": "The mixed block on the whole progression, (3)"
         }
       },
@@ -831061,7 +831162,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "locator": "Why the second Tate twist detects lifts, (4)"
         }
       },
@@ -831079,7 +831180,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "locator": "Proof of the exact primary test and finite formula (1)"
         }
       },
@@ -831088,14 +831189,16 @@
         "premises": [
           "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
           "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
-          "ARITH-HECKE-THREE-SELMER-PROGRESSION"
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+          "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
         ],
         "conclusion": "ARITH-HECKE-THREE-PRIMARY-POOL",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "locator": "Starting pool, reflected moments and the doubled exception"
         }
       },
@@ -831106,15 +831209,47 @@
           "ARITH-HECKE-THREE-PRIMARY-KERNEL",
           "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
           "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
-          "ARITH-HECKE-THREE-SELMER-PROGRESSION"
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+          "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
         ],
         "conclusion": "ARITH-HECKE-THREE-PRIMARY-COUNT",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "locator": "Density and a signed cubic count, (6) and (7)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-DENSITY-COSINE",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-COUNT",
+          "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE"
+        ],
+        "conclusion": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "locator": "Density and a signed cubic count, (6) and Open question (Positive density)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-DENSITY-PAIRING",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-COUNT",
+          "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING"
+        ],
+        "conclusion": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "locator": "Density and a signed cubic count, (7) and Open question (Positive density)"
         }
       },
       {
@@ -831130,7 +831265,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "locator": "What the local data at three determine and Exact controls and scope"
         }
       },
@@ -864958,12 +865093,13 @@
             },
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "locator": "V.3.5 in Short vectors and Short three-planes",
+              "locator": "V.3.5 in Short vectors and Short three-planes, V.3.5–6 and Example 3.9 for reflection at modulus one",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
                 "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
-                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+                "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
               ]
             },
             {
@@ -970401,7 +970537,7 @@
             },
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "locator": "Cutting the level, geometric and split local inputs of §§4–11, Theorem 4, §11.3, §§15.2–15.3 including (62) and Propositions 27–28, proof of Corollary 29(i)",
+              "locator": "Cutting the level, geometric and split local inputs of §§4–11 including Lemma 11, p. 18, Theorem 4, §11.3, §§15.2–15.3 including (62) and Propositions 27–28, Corollaries 29–30 and proofs",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
@@ -970410,7 +970546,8 @@
                 "ARITH-QUADRATIC-INERT-CONDUCTOR",
                 "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
                 "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
-                "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT"
+                "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT",
+                "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
               ]
             },
             {
@@ -1335985,7 +1336122,7 @@
         },
         {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "sha256": "5ff554f03ebf2e741b29fa35b430d705c5511132fc34b3c6e1a790edc20919e5",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN",
@@ -1336012,7 +1336149,9 @@
             "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
             "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
             "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
-            "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES"
+            "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES",
+            "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+            "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
           ],
           "gaps": [
             "VERIFY-ARITH-THREE-SELMER-AVERAGES",
@@ -1336043,7 +1336182,7 @@
             {
               "locator": "Corollary (Simultaneous asymmetry).** On the same progression, the",
               "kind": "corollary",
-              "line": 97,
+              "line": 106,
               "title": "Corollary (Simultaneous asymmetry).** On the same progression, the",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY"
@@ -1336053,7 +1336192,7 @@
             {
               "locator": "Proposition (Ramified formula).** For \\(d\\equiv-1\\bmod3\\) one has",
               "kind": "proposition",
-              "line": 166,
+              "line": 175,
               "title": "Proposition (Ramified formula).** For \\(d\\equiv-1\\bmod3\\) one has",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA"
@@ -1336063,7 +1336202,7 @@
             {
               "locator": "Lemma (Two tests at three).** Fix a sign and a positive-density",
               "kind": "lemma",
-              "line": 283,
+              "line": 292,
               "title": "Lemma (Two tests at three).** Fix a sign and a positive-density",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SPLIT-MOMENT"
@@ -1336073,7 +1336212,7 @@
             {
               "locator": "Theorem (Square-root means).",
               "kind": "theorem",
-              "line": 450,
+              "line": 459,
               "title": "Theorem (Square-root means).",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SHA-ROOTS"
@@ -1336083,7 +1336222,7 @@
             {
               "locator": "Lemma (Small prime factors and local squareclasses).",
               "kind": "lemma",
-              "line": 490,
+              "line": 499,
               "title": "Lemma (Small prime factors and local squareclasses).",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES"
@@ -1336093,7 +1336232,7 @@
             {
               "locator": "Theorem (Mixed Selmer moments).",
               "kind": "theorem",
-              "line": 584,
+              "line": 593,
               "title": "Theorem (Mixed Selmer moments).",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS"
@@ -1336103,7 +1336242,7 @@
             {
               "locator": "Corollary (A growing cutoff).",
               "kind": "corollary",
-              "line": 652,
+              "line": 661,
               "title": "Corollary (A growing cutoff).",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
@@ -1336113,7 +1336252,7 @@
             {
               "locator": "Proposition (Full-mean criterion).",
               "kind": "proposition",
-              "line": 686,
+              "line": 695,
               "title": "Proposition (Full-mean criterion).",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
@@ -1336123,7 +1336262,7 @@
             {
               "locator": "Open question (Weighted rank exceptions).",
               "kind": "open question",
-              "line": 792,
+              "line": 801,
               "title": "Open question (Weighted rank exceptions).",
               "nodes": [
                 "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK"
@@ -1336337,7 +1336476,7 @@
         },
         {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "sha256": "e4b9ac388edee35f3e1cbdf5c40aae91ed005ab517bdd3134be3acd45413c081",
           "role": "proof",
           "claims": [
             "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
@@ -1336345,23 +1336484,25 @@
             "ARITH-QUADRATIC-INERT-CONDUCTOR",
             "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
             "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT",
-            "ARITH-QUADRATIC-FIXED-MULTIPLIER"
+            "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+            "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
           ],
           "dependencies": [
             "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
             "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
             "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
-            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS"
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
           ],
           "gaps": [
             "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE"
           ],
-          "explanation": "Weighted unitary lattices, cusp bounds, inert conductor estimate and a compact lower bound giving exact mixed moments for positive nonsquare twists.",
+          "explanation": "Weighted unitary lattices, cusp bounds, inert conductor estimate and a compact lower bound giving exact mixed moments for positive nonsquare twists. The local cube test at three gives the reflected mean.",
           "statements": [
             {
               "locator": "Theorem (Unitary upper bound).",
               "kind": "theorem",
-              "line": 18,
+              "line": 21,
               "title": "Theorem (Unitary upper bound).",
               "nodes": [
                 "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
@@ -1336371,7 +1336512,7 @@
             {
               "locator": "Proposition (Inert conductor multiplicity).",
               "kind": "proposition",
-              "line": 1105,
+              "line": 1108,
               "title": "Proposition (Inert conductor multiplicity).",
               "nodes": [
                 "ARITH-QUADRATIC-INERT-CONDUCTOR"
@@ -1336381,7 +1336522,7 @@
             {
               "locator": "Theorem (Exact mixed moment).",
               "kind": "theorem",
-              "line": 1307,
+              "line": 1310,
               "title": "Theorem (Exact mixed moment).",
               "nodes": [
                 "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT"
@@ -1336391,10 +1336532,20 @@
             {
               "locator": "Theorem (Fixed positive quadratic twist).",
               "kind": "theorem",
-              "line": 1390,
+              "line": 1393,
               "title": "Theorem (Fixed positive quadratic twist).",
               "nodes": [
                 "ARITH-QUADRATIC-FIXED-MULTIPLIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Reflected mixed moment).",
+              "kind": "corollary",
+              "line": 1674,
+              "title": "Corollary (Reflected mixed moment).",
+              "nodes": [
+                "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1336633,7 +1336784,7 @@
         },
         {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THREE-PRIMARY-TEST",
@@ -1336653,10 +1336804,14 @@
             "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
             "ARITH-HECKE-THREE-SELMER-PROGRESSION",
             "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
-            "CERT-ARITH-HECKE-THREE-PRIMARY"
+            "CERT-ARITH-HECKE-THREE-PRIMARY",
+            "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+            "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
           ],
           "gaps": [
-            "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"
+            "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+            "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
+            "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE"
           ],
           "explanation": "Uniform ideal evaluations, étale lifting obstruction, special-value test, finite controls, starting pool and signed counting criteria.",
           "statements": [
@@ -1336673,7 +1336828,7 @@
             {
               "locator": "Proposition (Uniform mixed pairing).** With entries in units of",
               "kind": "proposition",
-              "line": 66,
+              "line": 67,
               "title": "Proposition (Uniform mixed pairing).** With entries in units of",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-MIXED"
@@ -1336683,7 +1336838,7 @@
             {
               "locator": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)",
               "kind": "lemma",
-              "line": 130,
+              "line": 131,
               "title": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-KERNEL"
@@ -1336693,7 +1336848,7 @@
             {
               "locator": "Proposition (Starting pool).** The lower proportion with",
               "kind": "proposition",
-              "line": 328,
+              "line": 339,
               "title": "Proposition (Starting pool).** The lower proportion with",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-POOL"
@@ -1336703,7 +1336858,7 @@
             {
               "locator": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number",
               "kind": "proposition",
-              "line": 338,
+              "line": 349,
               "title": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-COUNT"
@@ -1336713,7 +1336868,7 @@
             {
               "locator": "Open question (Positive density).** Prove positive lower density",
               "kind": "open question",
-              "line": 397,
+              "line": 433,
               "title": "Open question (Positive density).** Prove positive lower density",
               "nodes": [
                 "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"

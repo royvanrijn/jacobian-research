@@ -5,7 +5,10 @@ tends to \(1/36\). The [inert conductor count](#the-inert-conductor-count)
 and [lower bound](#the-matching-lower-bound) complete the upper
 estimate below. The [fixed multiplier theorem](#fixed-positive-multipliers)
 uses the fundamental discriminant of the partner field and allows
-a nontrivial auxiliary class group. These are internal written
+a nontrivial auxiliary class group. [Reflection at three](#reflecting-the-marked-field-at-three)
+gives the mixed mean \(8/3\) for the first real field and the
+imaginary mirror of the marked field when \(\Delta\equiv3\bmod9\).
+These are internal written
 arguments using the indicated preprint results. Independent review
 of the transfer and the analytic estimates remains open.
 
@@ -1666,3 +1669,118 @@ the three quadratic contributions, by extension and norm as in
 the [biquadratic decomposition](QUADRATIC_TORSION_FIELD_COUNTS.md#biquadratic-3-torsion-summed-by-field-discriminant).
 The fixed field contributes its full factor and
 the other two give \(1+2/6+2/6+4/36=16/9\). \(\square\)
+
+## Reflecting the marked field at three
+
+**Corollary (Reflected mixed moment).**
+
+In (29) suppose the marked discriminant satisfies
+\(\Delta\equiv3\bmod9\) throughout the positive-density family.
+Put \(t=-\Delta/3\), a negative fundamental discriminant, and write
+\(h(u)=|\mathrm{Cl}(\mathbf Q(\sqrt u))[3]|\). Then
+\[
+ \mathbf E_X M(D)(h(t)-1)\longrightarrow\tfrac16,\qquad
+ \mathbf E_X h(D)h(t)\longrightarrow\tfrac83.                    \tag{31}
+\]
+In particular, for negative squarefree \(t\equiv5\bmod12\), take
+\(D=-24t,\ m=2,\ \Delta=-3t\). The inverse map \(t=-D/24\)
+identifies this progression with positive fundamental
+\(D\equiv168\bmod288\) up to 24 times the original cutoff.
+Indeed \(D/4=6(7+12k)\) is squarefree in this class.
+The first cubic is at the larger real discriminant. The pencil uses \(r=1/8,\ a=1/4\)
+and \(c'=c/8\), while the primitive mark still uses \(c\).
+
+*Proof.* The idea is to select entire lifts in the real field
+\(L=\mathbf Q(\sqrt\Delta)\). The local filter has mass one third
+on marks, while the identity belongs to the selected lifts with
+certainty. We first identify the selected set.
+
+Write \(K=\mathbf Q(\sqrt t)\). Removing the factor \(-3\) preserves
+fundamentality, since \(-3\equiv1\bmod4\) and occurs just once.
+Three is inert in \(K\). Among the \(3h(\Delta)\) lifts
+\((I,\alpha)\) of the [marked reduction](QUADRATIC_MIXED_CUBIC_MOMENT.md#transferring-the-mark-in-the-second-moment-method),
+exactly \(h(t)\) have \(\alpha\in L_3^{\times3}\). Indeed use the
+Galois module \(\mathbf F_3(\chi_t)=\mu_3\otimes\chi_\Delta\),
+with unramified conditions off 3 and zero localization at 3.
+Restriction across a quadratic field identifies the classes with
+the corresponding eigenspace by restriction and corestriction.
+It detects vanishing on inertia as well, since the index divides two.
+Over \(K\) this gives the unramified cubic characters by
+[Milne, V.3.5–6 and Example 3.9](sources/milne-cft403.pdf#page=167).
+Conjugation acts by inversion on ideal classes and the prime
+over 3 is principal, so every such character qualifies. Over \(L\)
+Kummer theory gives the virtual units trivial at 3, since away from
+3 the unramified condition is divisibility of valuations by three.
+Their norms are cubes, so the minus projection is automatic.
+The argument works also for even discriminants. The mark
+\(\beta=\alpha z^3=(y+c\sqrt\Delta)/2\) has the same local cube class
+for every primitive vector of a given lift. In particular there is
+no additional residue restriction on the vector once the lift qualifies.
+
+**Local mass.** Fix the first cubic on the cell. Put
+\(\pi=\sqrt\Delta,\ \pi^2=3n,\ n\equiv1\bmod3\) and
+\(O=\mathbf Z_3[\pi]\). The cube-root ideal of \((\beta)\) is
+primitive precisely for the two generators \(j=1,\pi\) up to units,
+since \(3O=\pi^2O\). In the residue measure of [(22)](#the-constant)
+(see also B, Lemma 11, p. 18), write
+\[
+ \beta=j^3 uNu,\qquad x=(Nj)Nu,\qquad u=A+B\pi\in O^\times .
+\]
+Indeed \(u=(\beta/j^3)/(x/Nj)\) and the measure is \(|Nj|_3\,du\)
+with additive volume one on \(O\). Thus \(A\) is a unit and \(B\)
+is uniform on \(\mathbf Z_3\) in **both** strata.
+
+We have \(uNu=A^3(1+B\pi/A)(1-3nB^2/A^2)\), a cube exactly when
+\(3\mid B\). For necessity, a unit cube has zero \(\pi\)-coefficient
+modulo 3 by direct expansion. For sufficiency, after dividing by
+\(A^3\) the displayed product lies in \(U_3\), where
+\(U_i=1+\pi^iO\). Now \(U_2^3=U_4\) by the logarithm, and cubing
+\(1+v\pi\) gives coefficient \(v/n+v^3\) in \(U_3/U_4\), surjective
+over \(\mathbf F_3\). Hence \(U_1^3=U_3\).
+
+| \(j\) | Unfiltered mass | Local cube test | Retained mass |
+|---|---:|---|---:|
+| \(1\) | \(2/3\) | \(3\mid c\) | \(2/9\) |
+| \(\pi\) | \(2/9\) | \(27\mid y\) | \(2/27\) |
+
+Indeed \(c=2B Nu\) for \(j=1\). For \(j=\pi\) we have
+\(c=6nA Nu,\ y=18n^2 B Nu\), so
+\(3\Vert c\) even for a failed test. The two rows are distinguished
+by \(v_3(x)=0,1\). The total mass changes from \(8/9\) to \(8/27\).
+This ratio is for the integral including the level variable \(c\),
+after removal of its valuation cutoff.
+
+**Inserting the test.** On each cell in (29), multiply the
+[fixed-prime test](#the-local-lattices-and-their-weights) at 3 by
+the indicated row condition. This is clopen on the admissible
+invariants and unchanged by the two orientations, which replace
+\(\beta\) by \(-\bar\beta\) upon reversal. It is constant on each
+unitary orbit and invariant under the local determinant-one basis
+changes. Thus the same local sections have the same orbital integral
+on surviving fibres. This step uses the invariant tests in the
+unitary proof. B, Theorem 6 specifies only \(F,c\), which would
+miss the trace condition on the ramified row.
+
+More explicitly, apply the compact lower estimate (28) to this test
+and separately to its complement, taking the auxiliary primes away
+from 3. Both conductor errors are bounded by the unrestricted error
+in (26). At fixed cutoffs the two tests have fixed finite level.
+Let the valuation cutoff tend to infinity before the prime cutoff
+as in the [cell normalization](#sieve-and-normalization-on-a-cell).
+By monotone convergence the only change in the main term is the
+computed mass fraction, independent of \(F\). Thus at every fixed
+\(R\) the two normalized marked sums have lower limits at least
+\((1/3)(1/2)\) and \((2/3)(1/2)\). Their sum tends to \(1/2\) by
+the proof of (29), so these lower bounds are exact limits.
+
+Finally the absolute errors (5)–(6) of the marked reduction still
+bound the errors on a subset of lifts. The identity is a local cube
+but contributes no marks at fixed \(R\) for large \(\Delta\), since
+rational vectors have \(c=0\) and nonrational integers have conjugates
+separated by at least \(\sqrt\Delta\). Thus the first sum differs from
+\(\mathbf E_X M(D)(h(t)-1)\) by \(O_W(R^{-2/3})\) in limsup.
+Let \(R\) increase. The means of \(h(D),h(t)\) tend to \(4/3,2\)
+by B, Corollaries 29–30 and their proofs, since on each cell both
+changes of discriminant are bijections to fixed congruence families
+with rescaled cutoffs. Expanding the first limit gives the second.
+\(\square\)

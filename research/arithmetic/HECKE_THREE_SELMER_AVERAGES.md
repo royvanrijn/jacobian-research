@@ -39,7 +39,7 @@ We prove the theorem after computing this statistic.
 **Theorem (Simultaneous small Selmer groups).** For \(t<0\) squarefree,
 \(t\equiv5\bmod12\), the respective means of \(3^{s(t)},3^{s(2t)}\)
 are \(6,22/3\). The lower proportion with \((s(t),s(2t))=(2,1)\)
-is at least \(1/4\).
+is at least \(1/3\).
 
 *Proof.* Neither parameter is a trivial squareclass. At 3 they are
 respectively inert and split, so the
@@ -74,14 +74,23 @@ sample and \(4/3,22/9\) in the second. For the first moments see also
 Here the restrictions specify unions of local quadratic algebras at
 2 and 3. This proves the means.
 
-For \(H=h(t)\) and \(J=h(-6t)\), powers of three, use
+Put \(H=h(t),\ G=h(-3t),\ J=h(-6t)\). For the second sample use
+the [reflected mixed moment (31)](QUADRATIC_UNITARY_AVERAGE.md#reflecting-the-marked-field-at-three)
+with first discriminant \(D'\), multiplier two and marked
+discriminant \(\Delta=D'/8=-3t\equiv3\bmod9\). Its reflection
+is \(t\). Hence \(\mathbf E HJ\to8/3\), while the unfiltered
+[fixed multiplier theorem (29)](QUADRATIC_UNITARY_AVERAGE.md#fixed-positive-multipliers)
+gives \(\mathbf E GJ\to16/9\). In particular
+\[
+ \mathbf E (H-1)(J-1)\longrightarrow \tfrac13.
+\]
+Use that \(H,J\) are powers of three to obtain
 \[
  \mathbf1_{H=3}\ge (H-1)(9-H)/12,\qquad
- \mathbf1_{J>1}\le(J-1)/2.
+ \mathbf1_{H=3,\,J>1}\le (H-1)(J-1)/4.
 \]
-The right sides have means tending to \(5/12\) and \(1/6\).
-Subtracting gives the lower bound \(1/4\) on the same parameters.
-No joint distribution or existence of a limiting proportion is needed.
+The right sides have means tending to \(5/12\) and \(1/12\).
+Subtracting gives the lower bound \(1/3\) for \(H=3,J=1\).
 \(\square\)
 
 For example \(t=-31\) gives discriminants \(-31,744\). In the
@@ -97,7 +106,7 @@ classes. Thus \(H=3,J=1\).
 
 **Corollary (Simultaneous asymmetry).** On the same progression, the
 lower proportion with ranks \(0,1\) and respective dimensions of
-\(\Sha[3]\) equal to \(2,0\) is at least \(1/4\), using the rank input
+\(\Sha[3]\) equal to \(2,0\) is at least \(1/3\), using the rank input
 below. No finiteness input is needed for the rank-zero side.
 
 *Proof.* There is no rational three-torsion on either twist since
@@ -823,9 +832,9 @@ but the full local condition relates them. The computation above
 keeps this relation. The
 [general bounded-mean comparison](HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md)
 also discusses average isogeny Selmer sizes. The exact mean here
-concerns this single quadratic twist family. The
-[mixed moment at \(D,8D\)](QUADRATIC_MIXED_CUBIC_MOMENT.md)
-and unbounded doubling gaps remain separate questions.
+concerns this single quadratic twist family. The simultaneous
+bound also uses the unitary count with one reflected field.
+Unbounded doubling gaps remain a separate question.
 
 These are internal written deductions using the cited theorems as
 external inputs. Priority, external review, independent replay of the
