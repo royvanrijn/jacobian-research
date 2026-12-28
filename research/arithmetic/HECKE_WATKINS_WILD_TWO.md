@@ -2159,12 +2159,11 @@ It uses both possible plane ranks of the fourth direction.
 The exact unmarked family order and projected Kummer cost at
 defect eight are separate local questions.
 
-For global \(S_3\) the remaining wild cases are quadratic local
-image at \(e=24,\ n=3,4,6\), the order-eight types at five and
-six, and the ramified quadratic blocks at seven and eight.
-For the first group the split calculation completes (R) at
-zero residual matrices. A nontrivial quadratic representation
-requires checking the appropriate residual point and its tangent.
+For global \(S_3\) the [strict comparison](HECKE_WATKINS_STRICT.md)
+treats quadratic local image at \(e=24\), the order-eight types
+and the ramified quadratic blocks at seven and eight under its
+stated inputs. Independent review remains open. In particular
+the nonzero residual completion in (R) needs its own calculation.
 For example \(y^2=x^3+2x+1\) has unramified quadratic image and
 exponent three. At its odd root \(r\),
 \(f'(r)=3r^2+2\equiv5\bmod8\) is unramified as a square class.

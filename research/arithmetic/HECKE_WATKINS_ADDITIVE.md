@@ -45,7 +45,9 @@ two-torsion we take [Tang, v1, Theorem 1.1](https://hexagonmath.org/pdf/2611.002
 as a preprint input for rank at **all** conductors. This uses more than
 Proposition 4.6. Tang's last proof invokes Lemma 1.2 and Propositions
 6.4, 7.6 and 8.2. Neither preprint proof has been independently verified
-here. The general conjecture remains open in this account.
+here. The [strict canonical comparison](HECKE_WATKINS_STRICT.md)
+gives a proposed conditional proof for the other wild types
+and assembles the rank statement for all curves.
 
 [Allen, Theorem 1.2 and §§2.7, 4.6, 5.8](https://patrick-allen.github.io/research/watkins.pdf#page=2)
 allows odd additive primes when \(2\parallel N_E\), there is no rational
@@ -790,7 +792,11 @@ of the [squarefree image lemma](HECKE_WATKINS_SEMISTABLE.md#reduction-to-multipl
 
 ### A sufficient local inequality
 
-Here is a precise conditional test for the remaining \(S_3\) cases.
+Here is a sufficient test for the wild \(S_3\) cases. The
+[strict comparison](HECKE_WATKINS_STRICT.md#a-strict-comparison-using-a-canonical-class)
+instead uses a canonical class and the new conditions at every
+multiplicative prime. This forgoes the \(\sum_{Q\cup R}m_p\)
+bonus and avoids the depth and exact Tor requirements at two.
 Use the odd sets and depths of the comparison now for \(E\) itself.
 Write \(j=\#\{q\in Q:a_q(E)=-1\}\) and put
 \[
@@ -869,11 +875,10 @@ are obtained.
 
 ## Remaining obligations
 
-* The [exact local triples and exceptional bounds](HECKE_WATKINS_WILD_TWO.md)
-  leave orders 4 and 8 for global \(S_3\), and order 24 with
-  nontrivial quadratic local image, including exponent seven.
-  The two-sign comparison covers the one-power losses at conductor
-  88 and at split \(t=2,\ n=6\).
+* Audit the [strict comparison](HECKE_WATKINS_STRICT.md)
+  for global \(S_3\), especially the change of residual completion,
+  the trace divisions, the CM adjoint argument, the middle cusp
+  and the action on the quotient of differential lattices.
 * For cyclic image audit the [quaternionic proof](HECKE_WATKINS_QUATERNIONIC.md),
   particularly the cycle multiplicities, the self-twist quotient,
   the scalar trace congruence and the degree-five cocycle.

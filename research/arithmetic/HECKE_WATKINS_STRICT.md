@@ -1,0 +1,1008 @@
+# Watkins divisibility and canonical differentials on the strict deformation ring
+
+**Theorem (Wild bound for global S3).**
+
+Let \(E/\mathbf Q\) have image \(S_3\) on \(V=E[2]\), with potentially
+good reduction of defect \(e=4,8\) or \(24\) at 2. Use the
+[odd sets](HECKE_WATKINS_ADDITIVE.md#comparison-with-unrestricted-odd-places)
+of **this curve**, \(N_E=2^n M\), \(s=\dim_{\mathbf F_2}\operatorname{Sel}_2(E)\),
+and \(j\) the number of nonsplit multiplicative primes in \(Q\).
+Put
+\[
+ b=k+u+t-j+\sum_{p\in R}(a(p)-1).
+\]
+With the inputs specified below, the least modular degree satisfies
+\[
+                         v_2(m_E)\ge s+b-1\ge s.                 \tag{1}
+\]
+Here \(k,u,t,r\) count respectively the odd multiplicative primes
+of odd discriminant depth, odd additive primes, and odd multiplicative
+primes of even depth with transvection or trivial Frobenius.
+Indeed \(k+u\ge1\) by the
+[ramification argument](HECKE_WATKINS_ADDITIVE.md#additive-reduction-at-two)
+applied to the residual field, and \(a(p)\ge1\).
+We give up the \(\sum_{Q\cup R}m_p\) in the earlier \(\beta\).
+This permits a single cut with new signs at every multiplicative prime.
+
+**Corollary (Watkins with the stated inputs).**
+
+For every elliptic curve over \(\mathbf Q\),
+\(2^{\operatorname{rank} E(\mathbf Q)}\mid m_E\).
+For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
+
+This is a proposed internal proof. It depends on the earlier proofs,
+the October 2026 Fontaine–Mazur preprint (FM), the stated local and
+global compatibility, deformation and duality inputs, geometric
+Breuil–Mézard at two, Kato's CM case and Tang v1. The conclusion
+is conditional on these inputs and the validity of the arguments
+here and in the linked notes. There has been no independent review.
+[Allen, Theorem 1.2](https://patrick-allen.github.io/research/watkins.pdf#page=2)
+requires \(2\parallel N_E\) and odd depth at all multiplicative primes.
+[Tang, Theorem 1.1](https://hexagonmath.org/pdf/2611.00285v1#page=1)
+covers nonzero rational two-torsion. Neither statement gives (1).
+
+The idea is to count the powers of two visible to **one** integral
+functional. At split quaternionic two the cyclic calculation already
+gives the requisite form. At a quadratic point even multiplicities
+of the special fibre allow division of an ordinary volume by two
+using the trace. One row of multiplicity one needs a Kummer test.
+At defect four there is no separate sign to count. The unramified
+involution either gives another division or supplies a scalar
+tangent direction. We also address the possible loss in passing
+from dualizing to Néron differentials.
+
+## A strict comparison using a canonical class
+
+For the strict comparison restrict to the seven rows in the
+[concluding table](#conclusion). At defect 24 this means quadratic
+local image. We retain the earlier bounds at the other local
+images of that defect.
+
+Take \(O\) a sufficiently large finite unramified extension of
+\(\mathbf Z_2\), residue field \(k_0\). Use fixed cyclotomic determinant
+and weights \(0,1\). Use the reduced flat framed potentially crystalline
+closure \(D\) at the actual residual representation. Fix the inertial
+type of \(E\). If inertia is irreducible fix also the Weil extension
+of \(E\) and set \(h=1\). Otherwise put \(h=0\). For \(h=1\) the
+**global** problem uses
+\[
+        D[a]/(a^2-1),\qquad \rho(g)\longmapsto a^{\nu(g)}\rho(g)
+                                                                  \tag{2}
+\]
+with \(\nu\) unramified parity. There are exactly two extensions
+since an inertia intertwiner is scalar and determinant is fixed.
+They are distinct. For \(h=0\) use \(D\) itself. The unramified
+quadratic twist fixes the induced representation at defect four
+and preserves the whole principal series condition there.
+
+We use [Kisin, Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7)
+including its Artin-algebra assertion, fixed determinant by splitting
+off the unramified square root in characteristic zero, and
+[Tung, Theorem 5.1.1](sources/tung-1908.06174v3.pdf) for interpolation.
+Thus the generic rings are smooth of relative dimension four.
+The extension splitting for odd minimal exponent uses the normalizer
+operator of the [quaternionic proof](HECKE_WATKINS_QUATERNIONIC.md#the-framed-ring-and-the-two-special-fibre-components),
+also after a fixed character twist to minimal conductor. Its square
+acts by a fixed scalar, with the two eigenvalues distinguished in
+characteristic zero. The conditions descend since the elliptic
+packet and its unramified quadratic twist are rational.
+These rings are equidimensional by flatness and the generic dimensions.
+
+Write \(\mathcal T\) for the lattice in the generic tangent cut out
+by integral ambient coordinates at \(E\), \(W\) for its reduction
+and \(c\) for the cost on Kummer-plane cocycles in
+[(D)](HECKE_WATKINS_WILD_TWO.md#the-tangent-cost-and-the-role-of-the-lattice).
+Here the tangent is taken before (2). In an ambient smooth formal
+power series ring \(L\) of relative dimension \(d\) put
+\[
+ \omega_D=\operatorname{Ext}^{d-4}_L(D,L)\otimes
+                                      \det\widehat\Omega_{L/O}.
+\]
+Suppose a class in \(\omega_D\) evaluates on a basis of
+\(\mathcal T\) with valuation \(-g\).
+For the comparison we will obtain
+\[
+                  v_2(m_E)\ge s+1+b+g+h-c .                      \tag{3}
+\]
+This is the analogue of (9) with \(b\) replacing \(\beta\),
+the valuation gain \(g+h\) replacing the exact top index, and
+no loss on differentials. It suffices to have \(c-g-h\le2\).
+The argument uses the special-fibre support and the Néron comparison
+proved below. For principal series it uses the specified trace class.
+
+### Finiteness and packets
+
+Use the strict one-frame presentation of the
+[additive comparison](HECKE_WATKINS_ADDITIVE.md#the-equation-count),
+with \(U\) unrestricted and the signed **new** factors at \(Q,R\).
+The mark in (2) is supplied locally, so at fixed mark the matching
+is a framed quotient by untwisting. The relative dimension is
+unchanged. When \(U\) is empty use the
+[deferred sign at \(P\)](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
+The obstruction bound counts equations over the local factors
+without using their depths. In a regular ambient ring \(L_{\rm glob}\) of relative
+dimension \(l\), the number of remaining equations plus the
+codimension of \(D\), plus \(h\) and three per scalar odd cone,
+is at most \(l\). Here the real and odd trace and sign equations
+outside the cone ideals and (2) are included among the remaining
+equations. Use the three strict slice equations. There is no
+remaining diagonal orbit. The deferred equations at \(P\) are
+counted together with the global relations, using the single
+reciprocity saving of the cited argument. No designated square
+at \(P\) needs to be a separate Koszul factor.
+
+Denote the quotient by \(A\). All reduced dyadic special points
+below have an unramified semisimple pair specializing to \(1,1\),
+or in the local \(S_3\) case have the supersingular crystalline
+support of the [exceptional chart](HECKE_WATKINS_WILD_TWO.md#the-two-blocks-with-a-three-cycle).
+Thus the [unmarked FM propagation](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+with the modular seed of \(E\) and the same odd support proves
+finiteness over \(O\). More explicitly, on a nonconstant vertical
+curve the monic signs alone cannot vary, so traces vary by the
+matrix basis argument. FM Proposition 6.1(2), §7.4 and Lemmas
+7.4–5 give support on completed forms after solvable totally real
+base change split at 2. Use FM Proposition 4.2 for constant dyadic
+pseudo, the [scalar-block exclusion](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
+for a varying unramified pair, and the
+[supersingular exclusion](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-support-in-completed-forms)
+in the last case. The tests there use the pseudo over the curve's
+function field. Nilpotents and changes of lattice do not enter.
+
+Generic global representations are absolutely irreducible by
+residual absolute irreducibility, including for principal series.
+Use [FM Theorem 1.1 and the generic comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+with Saito's local compatibility and purity. The dyadic conductor
+is exactly \(n\), \(U_2=0\), and each odd new condition forces
+nonzero monodromy by purity. At \(U\) the Swan bound gives level
+dividing the target and the depleted vector realizes \(U_p=0\).
+Infinitesimal differences lie in adjoint \(H^1_f\), by the odd
+place calculation there and by restriction to a crystalline
+extension and corestriction at 2. Use Newton–Thorne Theorem 5.4(1)
+at non-CM points.
+
+For clarity there is a separate argument at **every CM point**.
+Newton–Thorne Theorem 5.4(2) would omit CM fields in the
+two-power cyclotomic tower. Write the Tate-convention representation
+as \(\operatorname{Ind}_K^{\mathbf Q}\psi\) from the imaginary
+quadratic CM field. The trace-free adjoint is the quadratic
+character of \(K\) plus \(\operatorname{Ind}(\psi/\psi^c)\), by
+the diagonal and off-diagonal matrices. The first summand has
+zero finite Selmer group over the coefficient field by restriction
+to \(K\) and class field theory (the finite condition on a trivial
+character is unramified). Since \(\psi\psi^c=\chi_{\rm cyc}|_K\),
+the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The latter induction
+before dualizing is odd (complex conjugation interchanges the lines),
+finitely ramified and de Rham, as seen inside the tensor square.
+Its characters on \(G_K\) have distinct weights 0 and 2 at a
+fixed embedding, giving irreducibility. Apply
+[FM, Theorem 1.1 and Lemma 2.2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=8)
+to obtain a weight-three CM newform with no Tate shift in the
+arithmetic convention. Thus the adjoint summand is
+\(V_\lambda(f)(1)\) in the cohomological convention, choosing
+the corresponding conjugate form if necessary (compare FM §2.1
+and Kato (13.13.1) at good primes).
+Use [Kato, §§14.1, 15.10–15.11 and Theorem 14.2(1)](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=120)
+over \(\mathbf Q\), \(k=3,r=1\), at a place above 2. The theorem
+asserts finiteness for any finite place at this noncentral twist,
+including CM (§15, in particular §§15.14–17, 15.23). Rational
+\(H^1_f\) modulo the image of integral cohomology maps injectively
+into that finite Selmer group by the lattice exact sequence and
+the local conditions. It is divisible, hence zero, and a vector
+space equal to a finitely generated lattice image is zero.
+
+This rules out infinitesimal motion after the strict slice, since
+all marks are simple signs in characteristic zero. Thus \(A[1/2]\)
+is a product of fields. Full Hecke operators map into the image of
+\(A\) there by the traces, signs and zero operators just described.
+The elliptic packet occurs once since its traces determine its
+strict class and its local data determine the marks. We need
+neither flatness of \(A\) nor generation of the marked order by
+Hecke operators.
+
+### Determinant at the elliptic projector
+
+Tensor a free resolution of \(D\), the odd two-by-four cone
+resolutions, the sign complex (2) if present, and the Koszul
+complex on the remaining equations. Use separate ambient variables
+as in the [cyclic complex](HECKE_WATKINS_CYCLIC.md#the-integral-functional).
+The count is exact since otherwise the generic tangent at the
+elliptic point would be nonzero. A representative of the canonical
+class is a cocycle in degree \(d-4\), killing the next image even
+if the resolution continues. Tensor it with the top Koszul
+projections and for each cone a top projection giving the square
+of a minimum-valuation pivot in [(C4)](HECKE_WATKINS_CYCLIC.md#why-reducible-points-contribute-zero).
+There is no weight constraint on a strict slice. This gives a
+cocycle in degree \(l\). All higher homology modules are finite
+over \(O\) since the equation ideals act null homotopically and
+\(A\) is finite. Thus the Ext vanishing and duality argument
+following (C3), now over the regular ambient ring itself, gives
+an integral functional \(\Lambda:A\to O\). Explicitly, in the
+hyper-Ext sequence a homology in positive degree \(i\) contributes
+to total degree \(l\) through \(\operatorname{Ext}^{l-i}\),
+which vanishes since the support has codimension at least \(l\).
+The same holds in degree \(l-1\), giving the isomorphism from
+\(\operatorname{Ext}^l_{L_{\rm glob}}(A,L_{\rm glob})\) to the dual complex cohomology.
+The finite duality calculation below with base \(O\) identifies
+the former with \(\operatorname{Hom}_O(A,O)\) after choosing volume.
+
+At the generic elliptic point use saturated dyadic conormal
+rows, three pivot minor rows divided by \(2^{a(p)}\) per \(R\),
+and the remaining differentials, all at fixed dyadic sign.
+Call the square matrix \(J\). By comparison with the transverse
+Koszul resolution as in (C4)–(C5),
+\[
+ -v_2\Lambda(e_E)=v_2(\det J)+g+h+\sum_R a(p).
+\]
+Indeed the canonical numerator has valuation \(-g\) in saturated
+coordinates. The sign row is \(2\,da\) and expansion deletes
+its column regardless of the matching. At each cone the three
+divisions gain \(3a(p)\) and the squared pivot costs \(2a(p)\).
+The determinant is nonzero by generic rigidity.
+
+The [odd tangent construction](HECKE_WATKINS_SEMISTABLE.md#tangents-after-the-odd-cuts)
+gives binary nullity at least
+\[
+          s-j+(k+r+u+2)+(t+r)-1-c-3r .
+\]
+Indeed retain the toric pairing kernel at \(Q\), prescribe the
+scalar inertia there, add the other scalar characters and the
+free \(Q,R\) signs, and lose at most one dimension under strict
+conjugation. There is no real cost. Imposing \(W\) costs at most
+\(c\) and the divided odd rows at most three each. Before the
+divided rows these are lifts to the presentation because the
+framed coordinates at fixed sign are recovered from the local
+representation and \(W\) satisfies all integral differentials.
+This proves the right side of (3) as a lower bound for
+\(-v_2\Lambda(e_E)\).
+
+## Trace and division of a volume form
+
+**Lemma (Trace divisions).**
+
+For the reduced flat framed ring \(D\) above, suppose all
+multiplicities in \(Z(D/2)\) are even. Then one can take \(g=1\).
+Suppose further that the reduced fibre is smooth at the closed
+point, with a single component and multiplicity divisible by four,
+and the unramified quadratic twist preserves \(D\). If its scalar
+cocycle \(\nu I\) belongs neither to \(W\) nor to the tangent of
+the reduced fibre, one can take \(g=2\). In either construction
+multiplication of the class by \(2^g z\) still gives a canonical
+class for **any** \(z\in D[1/2]\) integral over \(D\), also after
+finite coefficient extension.
+
+*Proof.* Choose four functions \(t_i\) giving a finite map from
+\(B=O[[t_1,\ldots,t_4]]\) to \(D\) whose differentials are
+independent on \(W\). For the first assertion take general linear
+forms in ambient variables centred at the section. Avoid the
+projectivized tangent cone of the special fibre by the common
+kernel and impose the open determinant condition on \(W\).
+A finite residue extension suffices. Finiteness follows by
+completeness since the linear forms are parameters modulo 2.
+Equidimensionality and flatness give dominance on each component.
+
+In the second assertion take invariant functions. With \(x\) a
+unit matrix entry on a Frobenius lift, write \(P\) for the invariant
+ring. As in [(3) of the quaternionic calculation](HECKE_WATKINS_QUATERNIONIC.md#the-integral-self-twist-quotient)
+we have \(D=P\oplus xP,\ x^2\in P\), using the entries normalized
+by \(x^{\nu(g)}\). On binary matrix variations their differentials
+have common kernel exactly the scalar unramified variation.
+Consequently general linear combinations of the normalized entries
+work on both four-spaces. On the smooth reduced special fibre
+these parameters even give an isomorphism by formal inversion.
+
+For a finite map as above, finite duality gives
+\[
+             \omega_D=\operatorname{Hom}_B(D,B)\,dt_1\wedge
+                                      dt_2\wedge dt_3\wedge dt_4 .
+\]
+For example present over \(B[[Y_1,\ldots,Y_m]]\), with \(D\)
+finite over \(B\). Resolve the commuting variable actions on
+\(D[[Y]]\) by the Koszul complex of the differences, exact by
+successive evaluation. The derived dual of \(D[[Y]]\) is obtained
+by extending a finite free \(B\)-resolution and dualizing. On
+its Ext modules the transposed differences again give cohomology
+only in Koszul degree \(m\), by the same evaluation (the actions
+are topologically nilpotent by finiteness and completeness).
+In total degree \(m\) this gives the displayed Hom. Adjoining
+the \(t_i\) with their graph equations preserves adjunction by
+the unit pivots. On the étale open the trace corresponds to the
+ordinary pullback volume, as one sees after splitting into sections.
+
+The total trace to \(B\) lands in \(B\) by normality, also for
+integral \(z\) times elements of \(D\). For its divisibility on
+\(D\) localize at \((2)\). The module is now free over a DVR.
+Modulo two its trace is the sum of the residue-field traces
+multiplied by the lengths at the generic vertical points, by
+filtering the Artin algebra. Thus it is even. In the invariant
+case the trace is twice the trace on \(P\) of the constant
+coefficient. The generic special fibre of \(P\) over \(B\) has
+one residue field equal to \(\operatorname{Frac}(B/2)\), since
+this holds upstairs and \(P/2\hookrightarrow D/2\). Its length
+is half the upstairs length by freeness, hence even. This gives
+divisibility by four. These divisibilities hold in \(B\) itself.
+The divided trace therefore gives \(dt_1\wedge\cdots\wedge dt_4/2^g\)
+on the generic étale open, which includes the section by the
+differential test. The undivided integral trace proves the last
+assertion. \(\square\)
+
+## The exceptional disk at a quadratic residual point
+
+Use the [signed order (A)](HECKE_WATKINS_WILD_TWO.md#the-family-order-at-exponent-three)
+and the [equations (R), charts (Z) and volume (U)](HECKE_WATKINS_WILD_TWO.md#the-framed-closure-and-its-top-tor-index)
+at exponent three, transported by fixed twist at four and six.
+Here we must complete at the **actual** nonzero triple. Use an
+upper triangular binary basis with residual action
+\(1+\xi E_{12}\). Write \(B_0,C,F\) for the three generators over
+\(-1,5,2\) of the [pro-two calculation](HECKE_WATKINS_QUATERNIONIC.md#three-generators),
+with \(C=1\) on the distinct unramified-pair locus. Thus
+\(\xi(C)=v_2(\Delta_E)\bmod2\) by the Hilbert symbol.
+
+### Which completions occur
+
+Over \(q=0\bmod2\) the triples are common square-zero multiples
+by the equations. In particular at the residue they have the
+form \(X=xN,Y=yN,Z=zN,\ N=E_{12}\), with \(X=F-dI\) in
+the notation of (A). Here are details ensuring that the split
+calculation applies away from its vertex.
+
+* The calculations of (V), flatness and (U) work before completion
+  over \(O[[q]]\) at all these triples. The monomial argument is
+  polynomial on the \(Z\)-ideal, the two-nilpotent dimension bound
+  is global, and \(D_m\) is smooth away from its vertex by the
+  line and amplitude coordinates. Thus the same depth and
+  associated-prime proofs apply. Alternatively the special-fibre
+  rings are homogeneous at \(q=0\) in that argument. The
+  \(q\)-open and nonzero off-diagonal \(Z\)-opens still contain
+  all height-one points needed for (U).
+* Evaluating the order on common nilpotent triples sends any group
+  element to \(I+\lambda_g N\) with \(\lambda_g\) linear in
+  \(x,y,z\). Indeed all products of two of the nilpotents vanish,
+  the scalar constant is 1 by the split section, and the same
+  order substitution as for (R) is continuous. The three
+  \(\lambda_{B_0},\lambda_C,\lambda_F\) form a basis. The generators
+  determine the additive character and the matrices \(X,Y,Z\)
+  themselves belong to the span of the group over the trace base.
+  Equivalently test these linear identities first on the formal
+  common nilpotent cone through zero. The character for \(C\)
+  vanishes on \(z=0\). Indeed on \(Z=0\) modulo two the first
+  row of (R) gives \(\bar R_0\), generically reduced on the
+  \(q\)-open by the distinct-root computation, hence reduced by
+  Cohen–Macaulayness and \(q\)-regularity. There \(C=1\) by
+  construction, so the identity extends. Thus \(\lambda_C\)
+  is a nonzero multiple of \(z\).
+* This identifies the unique residual triple even for a
+  representation for which no exponent-three elliptic lift was
+  specified. Substitution gives continuous matrices in its
+  completion. In detail the disk order is finite and compact,
+  and its linear evaluation in the complete local algebra is
+  continuous by the finite presentation. Generic conjugacy gives
+  multiplicativity by flatness. The matrix entries recover \(q\)
+  and all variables. Conversely any coefficient lift of that
+  sign has the signed disk trace, hence gives the integral triple
+  by the same order expressions and has the indicated residue.
+  The density and generic conjugacy proof for (R) now identifies
+  the framed closure. The unramified-pair support follows from the
+  disk as at split residue.
+
+In particular for \(\xi(C)=1\) the special fibre is smooth,
+of multiplicity one, with reduced tangent the common nilpotent
+tangent, by (Z). We denote this smooth germ by \(D_{\rm nil}\).
+This description is in the actual Galois coordinates by the
+invertible linear change of amplitudes above and conjugation
+of the common line.
+
+### The two charts with zero residual Z
+
+Suppose \(Z=0\) residually. If \(Y\ne0\) residually, write,
+after a lower shear,
+\[
+ Y=\begin{pmatrix}2&l\\0&0\end{pmatrix},\quad
+ X=\begin{pmatrix}r_0-u&b_0\\2u/l&u\end{pmatrix},\quad
+ Z=zE_{12},
+\quad uz=4l,\qquad q=u(u-r_0+2b_0/l).
+\]
+Here \(l\) is a unit and \(r_0=a-d\) is the disk function in
+(A). The second column of \(Y\) gives the shear, the trace of
+\(XY\) determines the lower left entry, and \(ZY=0,ZX=4Y\)
+give the remaining equations. Substitution verifies (R).
+Eliminate \(q\) by its unit pivot. Both \(u,z\) have valuation
+one at the section, so the hypersurface gradient has depth one.
+Adjunction gives \(g=1\).
+
+Otherwise \(X\ne0\) residually and \(Y/2\) at the section is an
+integral idempotent. Diagonalize it with \(Y_E=2E_{11}\).
+Then \(X_{22}=0\) at the section by the mixed trace. Either
+off-diagonal unit gives a cyclic basis, with two free frame
+parameters given by the image of the chosen cyclic vector.
+Normalize the unit to one using diagonal scaling at the section.
+
+* For \(X_{21}\) a unit take \(X=\left(\begin{smallmatrix}r_0&q\\1&0\end{smallmatrix}\right)\).
+  Write \(Y_{22}=y,Y_{21}=p\). Then \(Y_{12}=r_0y-qp\).
+  The determinant gives \(dy=0\) at the section in characteristic
+  zero. From \(ZX=4Y\) we get \(qZ_{21}=4y,\ Z_{11}=r_0Z_{21}-4p\)
+  and \(Z_{12}=4(2-y)-r_0Z_{11}\). Here \(Z_E=8E_{12}\),
+  and \(ZY=0\) gives \(dZ_{21}=0\) even at \(q_E=0\).
+  Thus \(dq,dp\) are free on the saturated tangent beside the
+  two frame entries. The first-row residue volume \(\omega_0\)
+  of (T) is \(dq\wedge dp/2\) up to a unit and frame volume,
+  by the determinant derivative in \(y\). This formula continues
+  across \(q_E=0\) since the first-row pivots after inverting 2
+  are still units there.
+* For \(X_{12}\) a unit take \(X=\left(\begin{smallmatrix}r_0&1\\q&0\end{smallmatrix}\right)\).
+  Write \(Y_{22}=y,Y_{12}=l\). Then \(Y_{21}=r_0y-ql\),
+  \(Z_{11}=4l,\ Z_{21}=4y,\ qZ_{12}=4(2-y-r_0l)\).
+  Put \(z=Z_{12}\), \(i=v_2(q_E)\). As \(q_Ez_E=8\)
+  with both entries even, \(i=1,2\). Again \(dy=0\) and
+  \(q_E dz+z_E dq+4r_{0,E}dl=0\) is the only further
+  restriction, by generic dimension. The index of the integral
+  projection to \(dq,dl\) has valuation \(\max(0,2i-3)\).
+  Here \(\omega_0\) gives \(dq\wedge dl/2\) up to a unit
+  and frame volume. Use \(\omega_0\) at \(i=1\) and
+  \((z/4)\omega_0\) at \(i=2\) by (U).
+
+These changes of coordinates have unit Jacobian because the
+cyclic basis is recovered integrally with unit determinant, and
+the mixed trace eliminates one entry with unit coefficient.
+In each case \(g=1\), which suffices since \(c\le4\) and \(h=1\).
+
+### Odd discriminant and the Kummer test
+
+We record two facts for a quadratic local image. At \(n=8\)
+the discriminant valuation is odd. At defect 24 in the twist
+family of exponent three, if the valuation is odd then one can
+write the **actual** curve as
+\[
+ y^2=x\big((x+D_0 A)^2-32 D_0^2 d_0\big),\qquad
+ A,d_0\in\mathbf Z_2^\times,\qquad D_0=1\ \text{or}\ 2 .             \tag{4}
+\]
+
+Here are the details. Move the rational root to zero and write
+\(x(x^2+a x+B)\). Up to quadratic twist normalize \(v(B)=0,1\).
+Then \(2v(a)\ge v(B)\), since otherwise the discriminant of the
+quadratic is square. The unit twists can be absorbed into the
+parameters. Use [Tate's steps as in the triples](HECKE_WATKINS_WILD_TWO.md#exact-support-of-the-local-triples)
+and the twist rules there.
+
+* If \(v(B)=1\) the origin gives III by \(v(b_8)=2\). The
+  discriminant valuations are 8 for \(v(a)=1\), 9 otherwise,
+  giving \(n=7,8\) respectively.
+* If \(B\) is odd and \(a\) odd the image is unramified, already
+  covered by the triples. For \(a=2A\) with \(A\) even, translate
+  \(x\) by 1. The constant \(1+2A+B\) gives II if 2 modulo
+  four, otherwise \(B\equiv3\bmod4\) and \(3+4A+B\) gives
+  III by \(v(b_8)=2\). The discriminant valuation is six.
+* For \(A\) odd let \(m=v(A^2-B)\ge1\). At \(m=1\)
+  the same constant gives II and \(n=7\). At \(m=2\) take
+  \(A\equiv1\bmod4\) by a unit twist. Then \(B\equiv5\bmod8\).
+  Translating by 1 and replacing \(y\) by \(y+x\) gives
+  \(2\mid a_1,\ 4\mid a_2,\ a_3=0,\ 4\mid a_4,\ 8\mid a_6\).
+  Thus the algorithm reaches at least the starred cubic test,
+  and with discriminant valuation eight gives \(n\le4\)
+  (at least five components from \(I_0^*\) onwards).
+* At \(m\ge3\), \(B\) is square. The local quotient by the
+  rational point has roots \(0,2(A\pm\sqrt B)\) by the
+  [two-isogeny calculation](HECKE_WATKINS_WILD_TWO.md#stable-lattices-at-split-two).
+  Dividing roots by four gives minimum distance valuation zero
+  and closest depth \(m-2\). The split list rules out exponent
+  eight even after twisting. For defect 24 the depths are two
+  and three. The discriminant valuation of the original model
+  is \(6+m\), so odd parity forces \(m=5\).
+
+These calculations use \(v(\Delta)=4+2v(B)+v(a^2-4B)\).
+Quadratic twisting preserves its parity, and twisting an exponent
+at most six cannot give seven or eight by the break bound. This
+proves both assertions.
+
+When \(z\) is a unit the chart (Z) gives \(g=0\). Its binary
+tangent is exactly the tangent of \(D_{\rm nil}\). Variation of
+the common line is conjugation. Varying the amplitudes gives
+cocycles in \(\mathbf F_2 E_{12}\), which project to the fixed
+line \(L\subset V\). The image of \(H^1(L)\) in \(H^1(V)\)
+has dimension two (the connecting kernel is generated by \(\xi\)).
+It is the kernel of pairing with the rational two-torsion point.
+On the Kummer plane that pairing is the class of \(x\) by
+[the halving formula](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-chart-and-its-kummer-line),
+with \(D_0^2(A^2-32d_0)\) at zero, a square. The latter value
+also follows by taking a sufficiently close nonzero point.
+
+In (4) at \(D_0=1\), nonzero valuations of \(x\) must be even,
+and factoring out the dominant square from the parenthesis
+forces \(x\) square. For unit \(x\), depth one of \(x+A\)
+again forces square class 1, depth two fixes \(x\equiv4-A\bmod8\),
+and greater depth gives odd valuation five of the parenthesis.
+At \(D_0=2\), for \(v(x)\ne1\) the same dominant-square
+argument works since \(v(x+2A)\le1\). For \(x=2w\) with \(w\)
+a unit, the valuation of \((w+A)^2-32d_0\) must be odd, so
+\(w\equiv-A\bmod8\). Thus in either case the pairing has rank
+at most one. The two-dimensional Kummer plane intersects the
+fixed-line image in dimension at least one, so (D) gives \(c\le3\).
+Together with \(h=1\) this suffices at the smooth point too.
+
+## Multiplicities at five, seven and eight
+
+Use [Tung v3, Conjecture 5.1.3 and Corollary 8.0.2](sources/tung-1908.06174v3.pdf)
+at the **given** binary representation, with auxiliary determinant
+1 and weight two. Denote the cycles for trivial and two-dimensional
+simple compact weights by \(Z_0,Z_1\). Work in the common ambient framed special fibre. The exponent-three
+compact type has class \(\mathbf 1+\mathrm{St}\), so
+\[
+                      Z_0+Z_1=2 Z(D_3/2),                         \tag{5}
+\]
+where \(D_3\) now denotes the one-sign exponent-three ring at
+that residue. This uses the addition of the two cycles by
+[sign twisting](HECKE_WATKINS_QUATERNIONIC.md#cycle-comparison),
+including if coefficients are enlarged to split types. For a
+quadratic residue the preceding construction gives \(D_3\)
+even without an elliptic lift of exponent three. For split or
+local \(S_3\) use the earlier charts.
+
+At odd minimal exponent \(2m-1=3,5,7\), the compact class is
+\(2^{m-2}(\mathbf 1+\mathrm{St})\) by the
+[edge calculation](HECKE_WATKINS_QUATERNIONIC.md#cycle-comparison).
+Indeed [Gee–Geraghty, Theorem 3.6 and Proposition 3.7](https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf#page=7)
+identify the compact induction from the Iwahori and
+[Loeffler–Weinstein, Theorems 3.5–6 and p. 8](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8)
+give one copy of each primitive upper character of conductor
+\(2^{m-1}\) in the inducing space. The Iwahori is pro-two.
+At exponent six for \(e=8\) untwist to five. At exponent
+eight use [CNS, (3.1.1) and Lemma 3.7](sources/cesnavicius-neururer-saha-manin-degree.pdf)
+to see that a minimal supercuspidal twist has exponent six or
+seven and the twisting character has conductor exponent four.
+Its values on units have two-power order, hence twisting preserves
+the compact reduction. The unramified quadratic self-twist
+distinguishes the even minimal exponent from the odd one. Indeed
+induction from centre times maximal compact has this self-twist,
+whereas for the edge normalizer twisting negates the action of
+the element exchanging the ends. For the latter, inequivalence
+also follows from the irreducible inertia in the cases used here.
+More directly, an irreducible Weil representation with this
+self-twist splits on the unramified quadratic subgroup (use the
+two eigenspaces of the intertwiner), hence has even conductor
+by the induction formula. By [DFV, Propositions 6.4.1 and 6.5.1](https://jvoight.github.io/articles/inertial-types-042325.pdf#page=27)
+the minimal exponents are therefore seven for \(e=8\) and six
+for the supercuspidal \(e=4\).
+
+Consequently at \(e=8,\ n=5,6\) the **one-sign** cycle is
+\(2Z(D_3/2)\), and at \(e=24,n=7\) or \(e=8,n=8\) it is
+\(4Z(D_3/2)\). The latter equality uses that twisting a minimal
+type commutes with the two extension choices. In particular
+the support used in the global comparison holds and the trace
+lemma gives \(g=1\). At quadratic residue \(c\le4\), and at
+local \(S_3\) even \(c\le3\) by the dimension of all cocycles.
+At **split** residue take instead \(g=2\) by the
+[quaternionic volume form](HECKE_WATKINS_QUATERNIONIC.md#the-fourth-direction-and-a-weight-zero-form)
+in a conjugate slicing basis, transporting the class by the
+integral change of frame. Here \(c\le5\). This proves
+\(c-g-h\le2\) throughout these rows.
+
+### Defect four
+
+Now \(n=8,\ \xi(C)=1\), so \(D_3/2=D_{\rm nil}\) locally.
+Moreover \(Z_0=0\) here. Indeed the sign compact type at
+defect three reduces to the trivial weight. Its quadratic residue
+has unit discriminant class by the
+[tame chart](HECKE_WATKINS_TAME_TWO.md#varying-the-framed-lattice)
+or directly as follows. In that block the disk lattice has
+\(\rho(i)=1+2D_i\) on inertia, with the reductions of \(D_i\)
+at the closed point in the binary quadratic field and trace
+the determinant bit, by the calculation preceding (T).
+The disk order contains \(2M_2\) by the four-element
+basis in (T). Thus, scaling a stable lattice to contain a
+primitive vector puts it between \(2O^2\) and \(O^2\).
+On \(C\) the reduced divided matrix has trace zero, hence is scalar,
+so on every such lattice \(C\) acts trivially residually.
+These arguments apply to any coefficient lift, also over a
+ramified extension since \(2\) times a matrix vanishing modulo
+the coefficient uniformizer still vanishes after one division
+by 2. Thus no such lift exists, and (5) gives \(Z_1=2[D_{\rm nil}]\).
+
+For the principal series the two inverse characters \(\mu,\mu^{-1}\)
+on units have order four and conductor 16, with \(\mu^2\)
+of conductor 8. The compact type after untwisting by one of
+them is induced from \(K_0(8)\) with lower-right character
+\(\mu^2\). Indeed the character is primitive there, so Mackey's
+test gives irreducibility. The nonidentity double cosets have
+representatives \(w=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\)
+and \(g_i=\left(\begin{smallmatrix}1&0\\2^i&1\end{smallmatrix}\right)\),
+\(i=1,2\), by reducing the first column modulo 8 up to scaling
+and upper triangular action. Conjugate \(\operatorname{diag}(5,1)\)
+by \(w\), and the upper unipotent of entry \(2^{2-i}\) by \(g_i\).
+In the second test the lower-left entry becomes \(-2^{i+2}\).
+Thus in each test both elements lie in \(K_0(8)\) and the
+lower-right entry changes from 1 to 5 modulo 8. By
+[Casselman, Theorem 1](sources/casselman-atkin-lehner-1973.pdf)
+and [CNS, §3.1](sources/cesnavicius-neururer-saha-manin-degree.pdf)
+occurrence is equivalent to conductor exponent at most three
+with the prescribed central character on units, hence exactly
+three, and the line has dimension one. The two diagonal-entry
+conventions are interchanged by the level-eight Fricke matrix.
+Using conductor compatibility for local Langlands, equality
+with the central conductor forces a
+principal series with one unramified character (for an irreducible
+Weil representation the determinant break is at most the single
+break, and special type cannot give equality here). Conversely
+the indicated principal series has that conductor and character.
+This identifies the type with multiplicity one by the characterization
+in [Kisin, Theorem 2.1.1](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=8).
+Reduction gives four copies of
+the permutation class by induction through the index-four
+subgroup of the Iwahori. The cycle is \(8[D_{\rm nil}]\).
+
+For the supercuspidal case the minimal type has dimension four
+by the same Gee–Geraghty and Loeffler–Weinstein theorems, now
+with the four primitive upper characters modulo 8. We check its
+Brauer character at order three. The abelian kernel modulo 8
+of reduction modulo 4 has characters
+\(1+4X\mapsto(-1)^{\operatorname{tr}(HX)}\).
+Each occurring \(H\) pairs nontrivially with every conjugate
+of \(E_{12}\), by the primitive upper characters. Thus \(H\)
+has no binary eigenline. There are exactly two such matrices,
+conjugate, the two order-three elements. Each character space
+has dimension two. An order-three lift \(w\) of either commutes
+modulo two with both. It cannot be scalar on either space.
+Indeed the kernel of reduction modulo two preserves each space.
+If \(w\) were scalar, the commutator of \(w\) with \(1+2X\)
+would act trivially there. Commuting again with \(1+2Y\) would
+give
+\(\operatorname{tr}(H[\operatorname{Ad}(\bar w)X-X,Y])=0\)
+for all \(X,Y\). This is impossible since the image of
+\(\operatorname{Ad}(\bar w)-1\) is complementary to the
+centralizer of \(H\) by odd order and the trace pairing is perfect.
+
+On each space the eigenvalues must be the two primitive cube
+roots. Indeed coefficient conjugation interchanging them and
+fixing all two-power roots of unity preserves the compact type
+and each character label. For the type this follows already
+before minimal twisting from the rational elliptic local packet
+and the multiplicity-one type characterization, and the twisting
+character on units is fixed. Equivalently take the conjugation
+over the totally ramified two-power cyclotomic extension of
+\(\mathbf Q_2\). Hence the total trace is \(-2\), giving
+two copies of the simple two-dimensional weight and cycle
+\(4[D_{\rm nil}]\).
+
+In both cases the unramified twist preserves \(D\). The only
+scalar characters in the common nilpotent tangent are multiples
+of \(\xi\), from varying the common line. Indeed variations of
+the amplitudes alone have just the upper entry, and the lower
+shear gives \(\xi I\) in matrix variations. Thus \(\nu I\)
+in cocycle coordinates is outside that tangent. If it is outside
+\(W\) too, use \(g=2\) by the trace lemma. Otherwise it adds
+a third independent vector to the kernel of plane projection
+to cohomology on \(W\). The two framing coboundaries are there
+already. Indeed the centralizer of the transvection has dimension
+two. Commutators from \(E_{11}\) and \(E_{21}\), written as
+cocycles, give \(\xi E_{12}\) and \(\xi(I+E_{12})\), respectively.
+Both project to coboundaries in \(V\) and vanish on the kernel of \(\xi\), unlike \(\nu I\).
+Now (D) gives \(c\le3\) and \(g=1\) suffices. This proves the
+numerical test with \(h=0\).
+
+## The middle cusp for principal series
+
+For \(h=1\) use the [sign functional (I)](HECKE_WATKINS_WILD_TWO.md#an-integral-functional-for-both-signs)
+through its **dualizing** conclusion. For the unramified-field
+supercuspidal at defect four, Frobenius interchanges the two
+inertial lines, so fixed determinant determines the packet.
+Use the same argument with the single functional, as in
+[(8)](HECKE_WATKINS_ADDITIVE.md#additive-reduction-at-two).
+Indeed \(\Lambda\) kills torsion and so composes with the Hecke
+map into the torsion-free image. The coefficient pairing gives
+a cusp form whose elliptic projection has coefficient
+\(\Lambda(e_E)\). As there, project \(O\) to \(\mathbf Z_2\)
+preserving this valuation.
+
+**Lemma (Variable principal series at conductor 256).**
+
+The same dualizing conclusion holds at \(e=4\) for principal
+series when using the divided trace class above.
+
+*Proof.* Write the normalized characters as
+\(\mu|\cdot|^\sigma,\mu^{-1}|\cdot|^{-\sigma}\) with \(\mu(2)=1\)
+and a fixed choice of the order-four character. Put
+\[
+                 \alpha=2^{1/2+\sigma},\qquad
+                 \alpha'=2^{1/2-\sigma}.
+\]
+These two parameters, with their labels determined by inertia,
+lie in \(D[1/2]\) after finite coefficient extension and are
+integral over \(D\). We detail both assertions since pointwise
+integrality of newforms does not suffice.
+
+Twist by \(\mu\) or \(\mu^{-1}\) and take the conductor-eight
+new line used in the compact type calculation. Its \(U_2\)
+operator is an endomorphism of compact induction from that
+character (use the double coset, summing over the two upper
+translates of \(\operatorname{diag}(2,1)\)). Twisting back and
+using induction in stages gives an element of the type Hecke
+algebra. On the new line the eigenvalue is \(\sqrt2\) times
+the unramified inducing character at 2. Indeed order that
+character first, evaluate the normalized induction at 1 on
+the vector supported on the upper Borel times \(K_0(8)\), and
+sum the two terms with modulus factor \(2^{-1/2}\).
+Tung Theorem 5.1.1 therefore interpolates the two functions
+(up to fixed normalization scalars, fixed by this calculation).
+They are the Frobenius eigenvalues in the weight-two convention
+with product 2. At every coefficient point both have nonnegative
+valuation by weak admissibility. Over a crystalline extension
+the two lines are stable under Frobenius since the inertial
+characters extend separately, and the Hodge numbers on each
+line are nonnegative in the convention of the filtered module
+of slopes summing to one. Equivalently use the dual of the
+Tate representation and geometric Frobenius. The inequality
+for the Frobenius power divides by the residue degree.
+
+To pass to integral dependence, take the characteristic polynomial
+of multiplication over the fraction field of the finite parameter
+base \(B\) of the trace lemma. Its coefficients lie in \(B[1/2]\)
+after extending the constants, by normality there. On a dense
+open where the algebra is finite free and étale they specialize
+to integral values at every coefficient point. A power series
+with bounded denominators on the open unit polydisk with this
+property is integral. Indeed clear a minimal denominator. For
+a primitive series specialize the variables to units times a
+common uniformizer of arbitrarily small positive valuation,
+choosing residues avoiding cancellation in the first nonzero
+homogeneous piece modulo the coefficient uniformizer. One can
+also avoid the finitely many vanishing conditions defining the
+excluded closed set by the same test. The resulting valuation
+can be made arbitrarily small. This proves the assertion.
+
+Use [CNS, §§3.3–5, 3.16, Type 5, pp. 606–608, and Lemma 4.5](sources/cesnavicius-neururer-saha-manin-degree.pdf).
+We check **independence** of the whole factor away from the
+middle cusp, including the root of unity. Use the basic identity
+after (3.5.1) for denominator exponent \(i\) and unit character
+\(\chi\) of conductor exponent at most \(i\). Only \(r=0\) on
+the right contributes by the diagonal values in the proof of
+Proposition 3.4. Thus \(G(2^{-i},\chi^{-1})=0\) forces the
+entire coefficient series to vanish. Here one can cancel a
+nonzero Laurent polynomial since the series has a lower bound
+in \(t\). Indeed for the finitely many right factors
+\(g_{0,i,v}\) their translates of the new vector are all fixed
+by a common open subgroup of the upper unipotents, so the
+Whittaker character forces vanishing for sufficiently negative \(t\).
+
+At \(i<4\) both \(a(\chi\mu),a(\chi\mu^{-1})\) equal four.
+At \(i>4\) a nonzero Gauss sum requires \(a(\chi)=i\) by
+(2.1.1), so both exponents equal \(i\). In either case both
+local \(L\)-factors in the identity are 1 and the powers of
+\(2^\sigma\) in the two character epsilon factors cancel by
+equality of conductors. The sole possible \(t\) is
+\(-2\max(i,4)\). All coefficients and hence the whole dyadic
+factor are independent of the varying parameter. The bounds
+in (8) therefore apply to the sum of packets at these cusps.
+
+For \(i=4\) the width is one. At index \(2^j m\), \(m\) odd,
+put \(t=j-8\). Up to the common phase the factor is \(2^j W\).
+In the unit-character expansion of CNS the terms form a
+polynomial in \(\alpha,\alpha'\) over the integers of a finite
+extension. Explicitly the following table gives the valuation
+of the constant after replacing \(2^{\pm d\sigma}\) by
+\(2^{-d/2}\alpha^{d}\) or \(2^{-d/2}(\alpha')^d\), \(d\ge0\).
+The unit arguments and epsilon factors for primitive dyadic
+characters here have valuation zero by CNS Corollary 2.7(ii).
+
+| Character | Nonzero range | \(d\) | Constant valuation including \(2^j\) |
+|---|---|---:|---:|
+| \(\chi\ne\mu^{\pm1}\), primitive modulo 16 | \(t=-5\) | 1 | \(3-1-1/2=3/2\) |
+| \(\mu^{\pm1}\) | \(t=-4\) | 2 | \(4-3/2-1=3/2\) |
+| \(\mu^{\pm1}\) | \(t\ge-3\) | \(t+6\) | \(t+8-(t+7)/2-(t+6)/2=3/2\) |
+
+Indeed in the first row the product conductors have exponents
+2 and 3, and in the other two \(a(\mu^2)=3\). All other
+characters have zero coefficient. Only nonnegativity is needed.
+
+For this integral polynomial \(z\), the class \(2^g z\) times
+our local form is integral by the trace lemma. Use it in the
+**same** tensor complex. On every generic packet the functional
+is multiplied by \(2^g z\), by localization of the Ext pairing.
+Thus the coefficient after summing the packets is integral
+after multiplication by \(2^g\), evaluating the modified
+functional at a lift of the odd operator \(T_m\). This uses the
+odd tensor factorization of (8), also on depleted vectors.
+An integral coordinate projection on \(O\) is a trace against
+an integral element since \(O\) is unramified. Apply the same
+argument on each conjugate of the complex with the chosen local
+character labels, then sum with these integral weights. The bound
+\(-g\ge-2\) is sufficient for the required \(4-8+1=-3\) of
+CNS Proposition 5.14. This proves the lemma. \(\square\)
+
+## Removing the possible Néron loss
+
+The only remaining issue in (3) is the passage from the dualizing
+lattice to the Néron lattice. The auxiliary prime of (8) does not
+work for quadratic resolvent \(\mathbf Q(i)\). Instead we use a
+split prime and examine the two branches with automorphisms.
+
+**Lemma (Hecke action on the differential quotient).**
+
+Write \(N=2^n M\) with \(M>1\) odd. For a prime \(q\nmid N\) with
+\(q\equiv1\bmod4\), a power of \(T_q\) takes the dualizing
+lattice on \(X_0(N)_{\mathbf Z_2}\) into the Néron lattice
+of its Jacobian.
+
+*Proof.* Write \(X\) for the normal coarse model. Use
+[CNS, Proposition 6.2, Lemmas 6.8–9, proof of Proposition 6.10 and Remark 6.11](sources/cesnavicius-neururer-saha-manin-degree.pdf).
+By their comparison it suffices to extend the differential to
+a regular resolution. Work at completed strictly local rings
+of the special fibre. For a normal surface ring \(B'\) there
+write
+\[
+        Q(B')=\omega_{B'}/\pi_*\omega_{\widetilde B'}
+\]
+using a regular resolution \(\pi\) and relative dualizing modules
+over the completed unramified base. This finite length quotient
+is independent of the resolution by common domination and trace
+duality for a proper birational map to a regular surface. More
+explicitly, over a regular target the higher direct image of
+the structure sheaf vanishes by rational singularities, so
+duality gives equality on canonical modules. The same duality
+on the normal target identifies the quotient with the finite
+length dual of \(R^1\pi_*\mathcal O\) (use the triangle with
+\(\mathcal O\to R\pi_*\mathcal O\) and dualize in dimension two).
+Thus it is killed by 2 here by CNS Remark 6.11. The tests on
+completed rings suffice by faithful flatness and regular base
+change of the resolution as in CNS. In particular a global
+section passing every test lies in the lattice of the resolution.
+
+We give the local functoriality details. The two maps of the
+\(q\)-isogeny correspondence are finite and on the elliptic
+moduli stacks are étale, by unique lifting of prime-to-two
+level and the dual isogeny. Pullback takes dualizing forms to
+dualizing forms on the coarse models. Check in codimension one
+using normality. On the generic fibre this is ordinary pullback
+of differentials, and at vertical generic points the maps are
+étale since the only automorphisms there are the common
+\(\{\pm1\}\). Trace on dualizing modules for a finite map is
+evaluation at 1 under finite duality, agreeing with differential
+trace on the generic fibre. In particular the usual pullback
+then trace defining \(T_q\) preserves the dualizing lattice.
+If a source branch of the trace is regular, its contribution
+vanishes in \(Q(B')\). Indeed normalize the base change to the
+resolution of the target and resolve that normalization. A
+regular source form extends to this dominating resolution by
+the regular-target equality above. Trace first to the normalization
+by birational duality and then by the finite map to the resolved
+target. This gives an extension of the original field trace.
+The normalization here is finite by excellence, taking the
+components dominating the base.
+
+The regular stack model and (6.10.1) of CNS give an invariant
+ring at each point. For stabilizer of odd order modulo signs,
+Lemma 6.8 gives rational singularities, hence zero quotient.
+The only points left to consider have supersingular
+elliptic curve \(E_0\) and stabilizer modulo signs of order two.
+In fact a 2-Sylow subgroup before dividing by signs embeds
+into the units on a preserved odd prime line by semisimplicity
+as in Lemma 6.9. Hence the stabilizer in
+\(\operatorname{Aut}(E_0)/\{\pm1\}\simeq A_4\) has cyclic
+2-Sylow. A subgroup of \(A_4\) of even order with cyclic
+2-Sylow has order two. Write \(\iota\) for a lift, so
+\(\iota^2=-1\). The complete local ring is \(B'=R_0^{\langle\iota\rangle}\)
+for the regular deformation ring \(R_0\) of the pair on the
+stack. In the fibre of the forgetful map the nonfixed orbits
+of lines in \(E_0[q]\) give regular branches, since their
+stabilizer modulo signs is trivial. On the two eigenlines
+both maps of the correspondence induce isomorphisms of
+completed coarse rings. Indeed write \(q=a^2+b^2\), \(a\) odd
+and \(b\) even. The endomorphisms \(a\pm b\iota\) have degree
+\(q\) by duality and distinct eigenline kernels. They carry the
+given level subgroup onto itself since it is stable under
+\(\iota\) and the degrees are prime to \(N\). Thus both quotient
+points identify with the original point and the isomorphisms
+of stack deformation rings identify the stabilizers. On
+\(Q(B')\) the two contributions are an automorphism \(U\)
+and its inverse, since the isogenies are dual and multiplication
+by \(q\) induces the identity on the deformation problem. This
+description applies with either ordering of the two maps.
+
+We verify that \(U\) acts unipotently. Some two-power iterate
+of \(a+b\iota\) is \(1\bmod 2^{n+1}\) in \(\mathbf Z[\iota]\),
+since \(1+2\mathbf Z[\iota]\) modulo \(2^{n+1}\) is a 2-group.
+The corresponding iterate acts trivially on first-order
+characteristic-two deformations. Indeed on a deformation \(E'\)
+over the dual numbers its Frobenius twist is constant. For an
+endomorphism \(u\) of \(E_0\), the composite of relative Frobenius,
+\(u^{(2)}\) and Verschiebung lifts \(2u\). Multiply by \(2^n\)
+and add the identity to lift the given iterate. This preserves
+the dyadic subgroup pointwise and the tame subgroup by unique
+lifting. Its kernel is the unique lift of the composite kernel,
+so the deformed quotient with its marking is the same deformation.
+It follows that the action on the cotangent space of \(R_0\)
+is unipotent, as the remaining class of 2 is fixed. The same
+holds on \(B'\) by finiteness of the invariant extension and
+the induced maximal-ideal filtration. In detail the filtration
+by intersections with powers upstairs is cofinal by Artin–Rees,
+and its graded pieces are subspaces of quotients of symmetric
+powers of the upstairs cotangent space. Thus some two-power
+acts trivially on any prescribed finite jet of \(B'\), using
+the finite filtration and successive doubling on mixed-characteristic
+quotients.
+
+For precision this implies unipotence on the canonical quotient
+as well. Take a parameter ideal \(I=(f_1,f_2)\) in \(B'\)
+annihilating \(Q(B')\). A high enough iterate fixes \(B'/I\)
+and carries the parameters to themselves modulo \(I^2\).
+They form a regular sequence by normality in dimension two.
+Under adjunction \(\omega_{B'}/I\omega_{B'}\), with the
+ordered parameter determinant, is the dualizing module of
+\(B'/I\). The induced action there is the identity by finite
+duality over the unramified base (the dual is \(\operatorname{Ext}^1\)
+over that DVR), and the parameter change has determinant 1
+modulo \(I\). Hence a two-power of \(U\) acts trivially on
+\(Q(B')\). In characteristic two \(U+U^{-1}\) is nilpotent.
+The local tests are finite in number, and the only nonzero
+contributions return to the same point. Iteration proves the
+lemma. \(\square\)
+
+## Local algebra checks
+
+The following input to PARI/GP 2.15.4 checks the substitution on
+the \(Y\)-unit chart over the rational function field, then the
+two first-order substitutions with \(t^2=0\) at the \(X\)-unit
+points. In the first of those \(q\) may specialize to zero.
+Here \(s,d\) stand for independent variations of \(r_0,q\).
+The last loop checks the three conjugations in Mackey's test.
+The output is three occurrences of "ok" followed by the three
+matrices with bottom rows \((0,5),(-8,5),(-16,5)\).
+These are internal algebra checks only. They do not establish the
+integral closures, saturation, interpolation or the global argument.
+
+```gp
+res(X,Y,Z,q,r) = [matdet(X)+q,matdet(Y),trace(X*Y)-2*r,matdet(Z),Y*Z-2*Z,Z*Y,Z*X-4*Y,X*Z-r*Z-4*(2*matid(2)-Y),q*Z-4*Y*(X-r*matid(2))];
+chk(v) = {for(i=1,#v,if(v[i]!=0,error([i,v[i]])));print("ok")};
+chk(res([r-u,b;2*u/l,u],[2,l;0,0],[0,4*l/u;0,0],u*(u-r+2*b/l),r))
+t=Mod(t,t^2);
+X=[r+s*t,q+d*t;1,0];Y=[2,-q*p*t;p*t,0];Z=[-4*p*t,8+4*r*p*t;0,4*p*t];
+chk(res(X,Y,Z,q+d*t,r+s*t))
+X=[r+s*t,1;q+d*t,0];Y=[2,l*t;-q*l*t,0];Z=[4*l*t,8/q-(8*d/q^2+4*r*l/q)*t;0,-4*l*t];
+chk(res(X,Y,Z,q+d*t,r+s*t))
+for(i=0,2, g=if(i==0,[0,1;-1,0],[1,0;2^i,1]); u=if(i==0,[5,0;0,1],[1,2^(2-i);0,1]); v=g*u*g^(-1); if(v[2,1]%8 || v[2,2]%8!=5,error(i)); print(v))
+```
+
+## Conclusion
+
+Choose \(q\equiv1\bmod4\) good with three-cycle Frobenius on
+\(V\), possible by Chebotarev since even permutations agree with
+the trivial action on any common quadratic subfield. Then
+\(a_q(E)\) is odd. Apply the lemma to the dualizing form obtained
+above. The elliptic projection is multiplied by a unit. Pullback
+by the dual of the least-degree quotient as in (8) gives (3),
+since the pullback of \(f_E\) is \(m_E/c_E\) times a minimal
+differential and \(v_2(c_E)\ge0\).
+
+For clarity the choices in the new cases are as follows.
+
+| Local condition | \(c\) at most | \(g\) | \(h\) |
+|---|---:|---:|---:|
+| Split \(e=8\) | 5 | 2 | 1 |
+| Local \(S_3,\ e=8\) | 3 | 1 | 1 |
+| Quadratic \(e=8\) or \(n=7\) | 4 | 1 | 1 |
+| Quadratic \(e=24,\ n=3,4,6\), even discriminant valuation | 4 | 1 | 1 |
+| Same, odd discriminant valuation | 3 | 0 | 1 |
+| \(e=4,\ \nu I\notin W\) | 4 | 2 | 0 |
+| \(e=4,\ \nu I\in W\) | 3 | 1 | 0 |
+
+All satisfy \(c-g-h\le2\). The [earlier exceptional bounds](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
+and [split exceptional bound](HECKE_WATKINS_WILD_TWO.md#the-global-bound-at-split-exceptional-two)
+give (1) in the other defect-24 rows since \(b\le\beta\).
+The [triples](HECKE_WATKINS_WILD_TWO.md#exact-support-of-the-local-triples)
+exhaust the list. This proves (1).
+
+For the corollary, a transitive two-division group is \(S_3\)
+or cyclic cubic. In the first case combine (1) with
+[semistable two up to twist](HECKE_WATKINS_ADDITIVE.md)
+and [defect three or six](HECKE_WATKINS_TAME_TWO.md).
+The bound in the former case gives at least \(s\) since
+nonsplit multiplicative reduction at two with even depth
+requires an odd bad prime. For cyclic cubic use the
+[cyclic theorem](HECKE_WATKINS_QUATERNIONIC.md), with at least
+one ramified prime. Kummer theory gives the rank inequality.
+In the intransitive case use Tang v1 Theorem 1.1 as stated above.
+\(\square\)
+
+Independent verification should test the trace normalization
+and the CM input, the change of residual completion and Kummer
+calculation, the order-three compact character and principal
+series interpolation, and the two local branches on the
+resolution quotient. No global complete-intersection or
+Cohen–Macaulay assertion follows from this argument.
