@@ -167524,7 +167524,7 @@
           "id": "ARITH-K3-POINT-COUNTS",
           "title": "Geometric Picard numbers and full Hodge endomorphism fields from prime counts",
           "state": "proved",
-          "scope": "Assuming Dedekind ERH, for every projective K3 surface over Q and B≥1 divisible by all bad primes, B and the F_p counts outside 2B through (978·2^968 floor(log₂(2B)))² compute the geometric Picard rank, rational divisor Galois module and entire transcendental Hodge endomorphism field. This includes real multiplication and CM in all ranks.",
+          "scope": "For every projective K3 over Q and B≥1 divisible by all bad primes, B and exact counts outside 2B through (2^969·2B)^(310·2^969) compute the geometric Picard rank, rational divisor Galois module, Hodge endomorphism field and all further counts outside 2B unconditionally. The smaller cutoff in (1) uses Dedekind ERH.",
           "canonical_source": "arithmetic/K3_POINT_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -167534,12 +167534,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written proof using the imported prime estimate, classical K3 monodromy, absolute Hodge comparison and the presented-surface algorithm. No uniform lifting assumption on this route. No claim of practical complexity or independent verification.",
+          "verification_note": "Written proof using the polynomial prime bound with exclusions, classical K3 monodromy, absolute Hodge comparison and the presented-surface algorithm. No uniform lifting input, practical complexity claim or independent verification.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
               "locator": "Theorem (Recovery from prime counts), (1)–(2) and the regular-character test."
             }
           ],
@@ -167551,8 +167551,143 @@
                 "B": "integer ≥1, extra excluded primes allowed"
               },
               "sense": "upper",
-              "expression": "(978·2^968 floor(log₂(2B)))²",
+              "expression": "(2^969·2B)^(310·2^969)",
               "units": "rational prime"
+            },
+            {
+              "quantity": "largest input prime needed to recover the K3 Picard rank and Hodge field",
+              "domain": "projective K3 surfaces over Q with bad primes dividing B, counts at primes outside 2B",
+              "parameters": {
+                "B": "integer ≥1, extra excluded primes allowed"
+              },
+              "sense": "upper",
+              "expression": "(978·2^968 floor(log₂(2B)))²",
+              "units": "rational prime",
+              "assumptions": [
+                "Dedekind ERH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-ORDINARY-BITS",
+          "title": "The Hodge endomorphism field of a K3 surface from ordinarity bits",
+          "state": "proved",
+          "scope": "For every projective K3 over Q and B≥1 divisible by all bad primes, B and ordinarity at p∤2B through L(3393,2B) compute the actual field E. For any quotient of order ≤2^c unramified outside m divisible by 2B, precisely the fibres meeting G_E admit an ordinary Frobenius lift at p∤m, already through L(3388+c,m). No CM, parity or component restriction.",
+          "canonical_source": "arithmetic/K3_POINT_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using trace variation, the modulus 64 and Galois candidate fields. No need for the rank or a presentation. No implementation or independent verification.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+              "locator": "Theorem (Ordinary witnesses and field recovery), the polynomial P, (6) and enumeration through degree 21."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "largest input prime needed to recover the K3 Hodge field from ordinarity",
+              "domain": "projective K3 surfaces over Q with bad primes dividing B, ordinarity bits at primes outside 2B",
+              "parameters": {
+                "B": "integer ≥1, extra excluded primes allowed"
+              },
+              "sense": "upper",
+              "expression": "(2^3394·2B)^(310·2^3394)",
+              "units": "rational prime"
+            },
+            {
+              "quantity": "largest input prime needed to recover the K3 Hodge field from ordinarity",
+              "domain": "projective K3 surfaces over Q with bad primes dividing B, ordinarity bits at primes outside 2B",
+              "parameters": {
+                "B": "integer ≥1, extra excluded primes allowed"
+              },
+              "sense": "upper",
+              "expression": "(3403·2^3393 floor(log₂(2B)))²",
+              "units": "rational prime",
+              "assumptions": [
+                "Dedekind ERH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-ORDINARY-DENSITY",
+          "title": "Ordinary density in each finite Galois quotient for K3 surfaces over Q",
+          "state": "proved",
+          "scope": "For any projective K3 over Q, ordinary primes differ from primes splitting completely in E by a density-zero set. In a finite quotient π and union D of classes the ordinary primes in D have natural density |D∩π(G_E)|/([E:Q]·|π(G_E)|).",
+          "canonical_source": "arithmetic/K3_POINT_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Ordinary density over Q only. No use of an unpublished μ-ordinary theorem and no claim about generic slopes at nonsplit primes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+              "locator": "Corollary (Ordinary density), minimal-dimensional subvariety, Haar measure and finite quotients."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-RESIDUE-COUNTS",
+          "title": "The geometric Picard number and transcendental representations from counts modulo p",
+          "state": "proved",
+          "scope": "For every projective K3 over Q and B≥1 divisible by all bad primes, B and counts modulo p at p∤2B through L(7744,2B) compute r, E and all further residues outside 2B. For two surfaces with a common B, agreement there is equivalent both to isomorphism of their full transcendental G_Q-modules over every Q_ℓ and to agreement at every common good prime.",
+          "canonical_source": "arithmetic/K3_POINT_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof at every two-power depth, allowing extra exclusions in the search for equations. Isomorphism concerns the representations, without pairings. No independent replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+              "locator": "Theorem (Residue recovery and transcendental rigidity) and Computing the rank, the test modulo 128 and the 88q precision condition."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "largest input prime needed to recover the K3 Picard rank and Hodge field from residues",
+              "domain": "projective K3 surfaces over Q with bad primes dividing B, counts modulo p at primes outside 2B",
+              "parameters": {
+                "B": "integer ≥1, extra excluded primes allowed"
+              },
+              "sense": "upper",
+              "expression": "(2^7745·2B)^(310·2^7745)",
+              "units": "rational prime"
+            },
+            {
+              "quantity": "largest input prime needed to recover the K3 Picard rank and Hodge field from residues",
+              "domain": "projective K3 surfaces over Q with bad primes dividing B, counts modulo p at primes outside 2B",
+              "parameters": {
+                "B": "integer ≥1, extra excluded primes allowed"
+              },
+              "sense": "upper",
+              "expression": "(7754·2^7744 floor(log₂(2B)))²",
+              "units": "rational prime",
+              "assumptions": [
+                "Dedekind ERH"
+              ]
             }
           ]
         },
@@ -167560,7 +167695,7 @@
           "id": "ARITH-K3-RESIDUAL-RECOVERY",
           "title": "Bounded orbits in one residual module recover divisors and the field",
           "state": "proved",
-          "scope": "For a projective K3 over Q, D=3^484 and ℓ>max(44,C(D)) in the uniform lifting theorem, orbit size ≤D on H/ℓ and End(H/ℓ) detects exactly N/ℓ and integral Hodge endomorphisms modulo ℓ. Conjugation on those killing N/ℓ cuts out E. With Dedekind ERH the module is recovered from the counts (4) or via (1).",
+          "scope": "For a projective K3 over Q, D=3^484 and ℓ>max(44,C(D)) in the uniform lifting theorem, orbit size ≤D on H/ℓ and End(H/ℓ) detects exactly N/ℓ and integral Hodge endomorphisms modulo ℓ. Conjugation on those killing N/ℓ cuts out E. This module is recovered from (1) or directly through L(⌈log₂(ℓ^968)⌉,2ℓB), with (4) available under Dedekind ERH.",
           "canonical_source": "arithmetic/K3_POINT_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -167575,7 +167710,7 @@
           "sources": [
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
               "locator": "Proposition (Residual recovery), (3)–(4), the invariant functional, saturation and the annihilator."
             }
           ]
@@ -167584,7 +167719,7 @@
           "id": "ARITH-K3-PICARD-LATTICE-LIST",
           "title": "An explicit list of geometric Picard lattices with Galois action",
           "state": "proved",
-          "scope": "With Dedekind ERH and the dimension-1024 Picard discriminant input, (1) gives a finite list containing the geometric Néron–Severi lattice with its Galois action. Equation (5) bounds even the number of entries before deduplication. No realization test is asserted.",
+          "scope": "With the dimension-1024 Picard discriminant input, (1) gives a finite list containing the geometric Néron–Severi lattice with its Galois action. Equation (5) bounds even the number of entries before deduplication. No realization test is asserted.",
           "canonical_source": "arithmetic/K3_POINT_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -167599,7 +167734,7 @@
           "sources": [
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
               "locator": "Corollary (Equivariant lattice list), fixed majorant, short independent vectors and (5)."
             }
           ],
@@ -167637,7 +167772,7 @@
           "sources": [
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
               "locator": "Proposition (Failure of uniqueness), 2-isogeny, two distinct Frobenius centralizers, exceptional classes and degree-two pullback."
             }
           ]
@@ -172707,7 +172842,7 @@
         {
           "node": "VERIFY-ARITH-K3-POINT-COUNTS",
           "kind": "verification",
-          "question": "Independently check the finite-level span and surface search, holomorphic field action and trace support, bounded-orbit lift, equivariant list and Kummer determinant classes.",
+          "question": "Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples.",
           "source": "arithmetic/K3_POINT_COUNTS.md"
         },
         {
@@ -173126,7 +173261,7 @@
         "For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.",
         "For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.",
         "With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.",
-        "Under Dedekind ERH alone beyond classical K3 inputs, prime-field counts outside 2B through (978·2^968 floor(log₂(2B)))² recover the geometric Picard number, rational divisor character and full Hodge endomorphism field at every rank. Uniform lifting gives a second algorithm. The uniform discriminant input gives a bounded list of lattices with action. Two Kummer surfaces show that even the rational Picard form need not be unique.",
+        "For every projective K3 over Q, ordinarity bits recover the actual Hodge endomorphism field E and ordinary primes have density 1/[E:Q]. Counts modulo p also recover the Picard rank and determine the full transcendental representations. Exact counts recover the rational divisor module. Prime cutoffs are polynomial in 2B unconditionally and O(log²(2B)) under Dedekind ERH. Kummer pairs separate residues from divisor characters and exact counts from rational Picard forms.",
         "At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
@@ -523649,7 +523784,7 @@
       {
         "id": "ARITH-K3-FINITE-TRACE-COMPARISON",
         "title": "A finite trace comparison at every two-power level",
-        "scope": "With Dedekind ERH, for even m≥2 the primes outside m through W(d,m) determine the full trace of any continuous d-dimensional representation of G_Q over Z₂ or Z/2^j unramified outside m, uniformly for j≥1. For a K3 over Q this computes any further count away from 2B from (1).",
+        "scope": "For even m≥2 the primes outside m through W(d,m)=L(2d²,m) determine the full trace of any continuous d-dimensional representation of G_Q over Z₂ or Z/2^j unramified outside m, uniformly for j≥1. For a K3 over Q this computes any further count away from 2B from (1).",
         "topic": "arithmetic",
         "kind": "claim",
         "status": "proved",
@@ -523658,7 +523793,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_POINT_COUNTS.md",
-            "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
             "locator": "Lemma (Finite trace comparison), Effective enumeration and From the input to additional traces."
           }
         ]
@@ -523666,7 +523801,7 @@
       {
         "id": "ARITH-K3-PICARD-CHARACTER",
         "title": "Recovery of the rational geometric divisor module",
-        "scope": "For a projective K3 over Q with bad primes dividing B, under Dedekind ERH the prime counts (1) compute the rational Galois module of geometric divisor classes, including its finite quotient, by finding a presented K3 with matching twisted character outside a variable exclusion set.",
+        "scope": "For a projective K3 over Q with bad primes dividing B, the prime counts in the unconditional range of (1) compute the rational Galois module of geometric divisor classes, including its finite quotient, by finding a presented K3 with matching twisted character outside a variable exclusion set.",
         "topic": "arithmetic",
         "kind": "claim",
         "status": "proved",
@@ -523675,7 +523810,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_POINT_COUNTS.md",
-            "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
             "locator": "Recovering the divisor character, variable 2Bb test and finite-orbit comparison."
           }
         ]
@@ -523692,15 +523827,118 @@
         "sources": [
           {
             "path": "arithmetic/K3_POINT_COUNTS.md",
-            "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
             "locator": "Proposition (Trace support), absolute Hodge conjugation, the holomorphic line and the double centralizer in (2)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-KADIRI-WONG-LEAST-PRIME",
+        "title": "An explicit least prime for every nontrivial Galois field",
+        "scope": "Kadiri–Wong 2105.14181v2, Theorem 1 over Q. In every finite Galois K/Q with K≠Q, each conjugacy class occurs at an unramified prime p≤|D_K|^310.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "A prime in each class, Kadiri–Wong, Theorem 1 applied to the compositum."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-POLYNOMIAL-PRIME",
+        "title": "A polynomial prime bound allowing extra exclusions",
+        "scope": "For even m≥2 and integer h≥2 every class of a Galois extension of Q of degree ≤2^h unramified outside m occurs at p∤m with p≤L(h,m)=(2^(h+1)m)^(310·2^(h+1)), unconditionally.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "Lemma (Uniform prime cutoffs), the quadratic compositum and local different bound."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-FINITE-VALUE-TEST",
+        "title": "Testing trace membership in a finite set on prescribed fibres",
+        "scope": "For Z₂ or Z/2^j with j≥s≥1, block size sum of squares a and an auxiliary quotient of order ≤2^c, all unramified outside even m≥2, membership of a linear combination of traces in integers distinct mod 2^s on a union of fibres stable by conjugation is determined at primes outside m through L((s+1)a+c,m).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "Lemma (Finite value test), the span of differences on the joint congruence kernel."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+        "title": "Constant transcendental trace combinations on a coset vanish",
+        "scope": "For any finite family of projective K3 surfaces over Q and any ℓ, a linear combination of twisted transcendental ℓ-adic traces constant on an open coset of G_Q has value zero there.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "Lemma (Locally constant traces), projection onto the added trivial summand."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-RESIDUE-DIVISORS",
+        "title": "Identical K3 residues with distinct rational divisor characters",
+        "scope": "The Kummer surfaces of C′×C′ and C′×C for C:y²=x³+x and C′:y²=x³−4x have counts differing by 8p at p≡3 mod 4 and zero at p≡1 mod 4. Their rational divisor characters differ.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "Proposition (Different divisor characters), the exceptional permutation modules."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-K3-SHORT-OBSERVATIONS",
+        "title": "Logarithmic squared cutoffs for the three K3 observations under Dedekind ERH",
+        "scope": "With Dedekind ERH replace L(h,m) throughout the three recovery algorithms by ((h+10)·2^h floor(log₂ m))². The same replacement holds for the finite value test and the ordinary witness bound.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "Lemma (Uniform prime cutoffs), second estimate and its substitution throughout the recovery table."
           }
         ]
       },
       {
         "id": "VERIFY-ARITH-K3-POINT-COUNTS",
         "title": "Review K3 recovery from prime counts",
-        "scope": "Independently check the finite-level span and surface search, holomorphic field action and trace support, bounded-orbit lift, equivariant list and Kummer determinant classes.",
+        "scope": "Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -523709,13 +523947,13 @@
         "sources": [
           {
             "path": "arithmetic/K3_POINT_COUNTS.md",
-            "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
             "locator": "Scope of review"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Reconstruct the search allowing extra exclusions for the surface found, the double centralizer on open subgroups and the reduction of the lattice killing N. Check the majorant and the rank-19 example separately."
+        "next_action": "Check the quadratic ramification device, modulus 64 and 128 tests, projection onto the trivial summand, Haar-null argument and 88q precision before auditing the variable bad sets, field tests and examples."
       },
       {
         "id": "ARITH-K3-RESIDUAL-ROTATIONS",
@@ -817090,7 +817328,7 @@
       {
         "id": "RULE-ARITH-K3-FINITE-TRACE-COMPARISON",
         "premises": [
-          "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+          "ARITH-K3-POLYNOMIAL-PRIME",
           "EXT-K3-ORDINARY-TRACE"
         ],
         "conclusion": "ARITH-K3-FINITE-TRACE-COMPARISON",
@@ -817098,7 +817336,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Lemma (Finite trace comparison), Effective enumeration and From the input to additional traces."
         }
       },
@@ -817114,7 +817352,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Recovering the divisor character, variable 2Bb test and finite-orbit comparison."
         }
       },
@@ -817129,7 +817367,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Proposition (Trace support), absolute Hodge conjugation, the holomorphic line and the double centralizer in (2)."
         }
       },
@@ -817145,8 +817383,132 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Theorem (Recovery from prime counts), (1)–(2) and the regular-character test."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-POLYNOMIAL-PRIME",
+        "premises": [
+          "EXT-KADIRI-WONG-LEAST-PRIME"
+        ],
+        "conclusion": "ARITH-K3-POLYNOMIAL-PRIME",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Lemma (Uniform prime cutoffs), the quadratic compositum and local different bound."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-FINITE-VALUE-TEST",
+        "premises": [
+          "ARITH-K3-POLYNOMIAL-PRIME"
+        ],
+        "conclusion": "ARITH-K3-FINITE-VALUE-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Lemma (Finite value test), the span of differences on the joint congruence kernel."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-LOCALLY-CONSTANT-TRACE",
+        "premises": [
+          "EXT-CM-SS-K3-HODGE"
+        ],
+        "conclusion": "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Lemma (Locally constant traces), projection onto the added trivial summand."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ORDINARY-BITS",
+        "premises": [
+          "ARITH-K3-TRACE-SUPPORT",
+          "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+          "EXT-K3-ORDINARY-TRACE",
+          "ARITH-K3-FINITE-VALUE-TEST"
+        ],
+        "conclusion": "ARITH-K3-ORDINARY-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Theorem (Ordinary witnesses and field recovery), the polynomial P, (6) and enumeration through degree 21."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ORDINARY-DENSITY",
+        "premises": [
+          "ARITH-K3-ORDINARY-BITS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-K3-ORDINARY-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Corollary (Ordinary density), minimal-dimensional subvariety, Haar measure and finite quotients."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-RESIDUE-COUNTS",
+        "premises": [
+          "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+          "ARITH-K3-FINITE-VALUE-TEST",
+          "ARITH-K3-ORDINARY-BITS",
+          "EXT-CM-SS-K3-HODGE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-K3-PICARD-ALGORITHM"
+        ],
+        "conclusion": "ARITH-K3-RESIDUE-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Theorem (Residue recovery and transcendental rigidity) and Computing the rank, the test modulo 128 and the 88q precision condition."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-RESIDUE-DIVISORS",
+        "premises": [
+          "EXT-HECKE-KUMMER-GEOMETRY"
+        ],
+        "conclusion": "ARITH-K3-RESIDUE-DIVISORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Proposition (Different divisor characters), the exceptional permutation modules."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SHORT-OBSERVATIONS",
+        "premises": [
+          "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+          "ARITH-K3-POINT-COUNTS",
+          "ARITH-K3-ORDINARY-BITS",
+          "ARITH-K3-RESIDUE-COUNTS"
+        ],
+        "conclusion": "ARITH-K3-SHORT-OBSERVATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_POINT_COUNTS.md",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+          "locator": "Lemma (Uniform prime cutoffs), second estimate and its substitution throughout the recovery table."
         }
       },
       {
@@ -817155,7 +817517,7 @@
           "ARITH-K3-FREY-MAZUR",
           "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
           "EXT-K3-ABSOLUTE-HODGE",
-          "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
+          "ARITH-K3-POLYNOMIAL-PRIME",
           "ARITH-K3-FINITE-TRACE-COMPARISON"
         ],
         "conclusion": "ARITH-K3-RESIDUAL-RECOVERY",
@@ -817163,7 +817525,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Proposition (Residual recovery), (3)–(4), the invariant functional, saturation and the annihilator."
         }
       },
@@ -817178,7 +817540,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Corollary (Equivariant lattice list), fixed majorant, short independent vectors and (5)."
         }
       },
@@ -817192,7 +817554,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "locator": "Proposition (Failure of uniqueness), 2-isogeny, two distinct Frobenius centralizers, exceptional classes and degree-two pullback."
         }
       },
@@ -857846,6 +858208,16 @@
                 "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
                 "ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "locator": "Density within splitting classes and Counts modulo the residue characteristic, Theorem 3.1 for finite quotients.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-K3-ORDINARY-DENSITY",
+                "ARITH-K3-RESIDUE-COUNTS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -879262,7 +879634,8 @@
           "identifiers": {},
           "urls": [
             "https://arxiv.org/pdf/0902.1548",
-            "https://arxiv.org/abs/0902.1548"
+            "https://arxiv.org/abs/0902.1548",
+            "https://arxiv.org/pdf/0902.1548#page=3"
           ],
           "local_sources": [],
           "uses": [
@@ -879301,11 +879674,13 @@
             },
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "locator": "From the input to additional traces, §1.1 on the untwisted polynomial and absolute values.",
+              "locator": "§1.1 for the trace bound and Lemma 1.4 in One bit per prime.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-K3-ORDINARY-TRACE",
-                "ARITH-K3-FINITE-TRACE-COMPARISON"
+                "ARITH-K3-FINITE-TRACE-COMPARISON",
+                "ARITH-K3-ORDINARY-BITS",
+                "ARITH-K3-RESIDUE-COUNTS"
               ]
             }
           ],
@@ -880281,6 +880656,14 @@
               "role": "context",
               "nodes": [
                 "CM-RM-QUADRATIC-RATIONAL-PRIME-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "locator": "Density within splitting classes, Theorem 1 and its proof for abelian surfaces.",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-ORDINARY-DENSITY"
               ]
             }
           ]
@@ -931403,7 +931786,9 @@
               "nodes": [
                 "EXT-CM-SS-K3-HODGE",
                 "ARITH-K3-PICARD-CHARACTER",
-                "ARITH-K3-TRACE-SUPPORT"
+                "ARITH-K3-TRACE-SUPPORT",
+                "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+                "ARITH-K3-RESIDUE-COUNTS"
               ]
             }
           ]
@@ -944841,16 +945226,82 @@
             },
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "locator": "Finite trace comparison, v2 theorem on p. 2 via the prime lemma.",
+              "locator": "A prime in each class, v2 theorem on p. 2 via the ERH prime lemma.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-GRENIE-MOLTENI-KTH-PRIME",
-                "ARITH-K3-FINITE-TRACE-COMPARISON"
+                "ARITH-K3-FINITE-TRACE-COMPARISON",
+                "ARITH-K3-SHORT-OBSERVATIONS"
               ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Checked the unramified prime count on p. 1, the theorem on p. 2, the removal of prime powers and ramified contributions in (4.2)–(4.4) and the threshold argument on pp. 9–10. PDF SHA-256 ab0f51c854a41471f92418d09b680458b19f1871981ccb5d380260f21a7b2bb9."
+        },
+        {
+          "id": "REF-KADIRI-WONG-LEAST-PRIME",
+          "title": "Primes in the Chebotarev density theorem for all number fields",
+          "citation": "Habiba Kadiri and Peng-Jie Wong, with an appendix by Andrew Fiori, arXiv:2105.14181v2, Theorem 1.",
+          "urls": [
+            "https://arxiv.org/pdf/2105.14181#page=1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1 and its conclusion in §3 combining Tables 2 and 3. No replication of the numerical verification in the appendix.",
+          "uses": [
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "locator": "A prime in each class, Theorem 1 for the nontrivial enlarged field over Q.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KADIRI-WONG-LEAST-PRIME",
+                "ARITH-K3-POLYNOMIAL-PRIME"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZAMAN-LEAST-PRIME",
+          "title": "Bounding the least prime ideal in the Chebotarev density theorem",
+          "citation": "Asif Zaman, arXiv:1508.00287v3, Theorem 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1508.00287#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.1 supplies exponent 40 with an effective implied constant. The displayed numerical bound uses Kadiri–Wong.",
+          "uses": [
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "locator": "A prime in each class, comparison with an effective absolute constant.",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-POLYNOMIAL-PRIME"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-CAN-LIN-K3-ORDINARY",
+          "title": "Density of μ-ordinary primes for K3 surfaces",
+          "citation": "Trung Can and Yuxin Lin, arXiv:2609.34093v1, Theorem 1.1 and Corollary 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2609.34093#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked §1.2 including the report of unpublished work by Sawin. Neither density result is used as a premise.",
+          "uses": [
+            {
+              "path": "arithmetic/K3_POINT_COUNTS.md",
+              "locator": "Density within splitting classes, the hypotheses in Theorem 1.1 and the ordinary specialization in Corollary 1.2.",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-ORDINARY-DENSITY",
+                "ARITH-K3-ORDINARY-BITS"
+              ]
+            }
+          ]
         },
         {
           "id": "REF-K3-ALPOGE-LAWRENCE-COMPARISON",
@@ -948847,11 +949298,12 @@
             },
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "locator": "Two different lattices, Definition 2.1 and the smooth double cover in §2.",
+              "locator": "What residues forget and Two different lattices, Definition 2.1 and the smooth double cover in §2.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-KUMMER-GEOMETRY",
-                "ARITH-K3-PICARD-NONUNIQUENESS"
+                "ARITH-K3-PICARD-NONUNIQUENESS",
+                "ARITH-K3-RESIDUE-DIVISORS"
               ]
             }
           ],
@@ -954239,11 +954691,12 @@
             },
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "locator": "Recovering the divisor character, Theorems 8.33 and 8.38 on the surface found.",
+              "locator": "Theorems 8.33 and 8.38 on the match in Recovering the divisor character and Computing the rank.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-K3-PICARD-ALGORITHM",
-                "ARITH-K3-PICARD-CHARACTER"
+                "ARITH-K3-PICARD-CHARACTER",
+                "ARITH-K3-RESIDUE-COUNTS"
               ]
             }
           ],
@@ -969253,12 +969706,19 @@
             "ARITH-K3-PICARD-CHARACTER",
             "ARITH-K3-TRACE-SUPPORT",
             "ARITH-K3-POINT-COUNTS",
-            "ARITH-K3-RESIDUAL-RECOVERY"
+            "ARITH-K3-RESIDUAL-RECOVERY",
+            "ARITH-K3-POLYNOMIAL-PRIME",
+            "ARITH-K3-FINITE-VALUE-TEST",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "ARITH-K3-ORDINARY-BITS",
+            "ARITH-K3-ORDINARY-DENSITY",
+            "ARITH-K3-RESIDUE-COUNTS",
+            "ARITH-K3-SHORT-OBSERVATIONS"
           ],
-          "application": "Use the paired span at all finite depths to compute additional prime counts. Search for any matching presentation outside a variable bad set, transfer the rational character, then recover the field by testing the support of the remaining trace.",
-          "inspection_scope": "Compared finite-ring Nakayama and the discrete valuation degree bound, the smoothed prime estimate, Charles’s specialization and monodromy inputs, the presented K3 algorithm, and conjugation via the two realizations of absolute Hodge morphisms.",
-          "novelty_limit": "Finite trace determination and computation from equations are established methods. The proof here specifies the count-only input and field test. No priority claim.",
-          "remaining_obligation": "Independently check the finite-level span and surface search, holomorphic field action and trace support, bounded-orbit lift, equivariant list and Kummer determinant classes.",
+          "application": "Separate short sets of integral trace values modulo 64 or 128, then span differences on all the relevant congruence cosets. Apply the result to ordinary witnesses and recovery at arbitrary finite depth. Exact counts still use the paired span directly.",
+          "inspection_scope": "Compared finite-ring Nakayama and the discrete valuation degree bound, the smoothed prime estimate, Charles’s specialization and monodromy inputs, the presented K3 algorithm, and conjugation via the two realizations of absolute Hodge morphisms. Checked the ordinary trace criterion and compared the hypotheses in Can–Lin with the constant-trace method of Sawin for abelian surfaces. Checked both least-prime statements and the exclusion step.",
+          "novelty_limit": "The trace criterion, constant-component strategy and Chebotarev inputs have precedents. The assertions here specify finite binary, residue and exact observations over Q. No priority claim or reliance on an unpublished theorem.",
+          "remaining_obligation": "Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples.",
           "references": [
             {
               "paper_id": "REF-K3-ALPOGE-LAWRENCE-COMPARISON",
@@ -969294,13 +969754,43 @@
               "paper_id": "REF-ARITH-K3-ORIENTED-PERIOD",
               "locator": "§§1.1–1.3 and Proposition 4.6(3)",
               "statement": "Primitive cohomology is of abelian type for absolute Hodge cycles with fully faithful Betti realization over the algebraic closure."
+            },
+            {
+              "paper_id": "REF-KADIRI-WONG-LEAST-PRIME",
+              "locator": "Theorem 1",
+              "statement": "Every conjugacy class over Q for a nontrivial Galois field K occurs at an unramified prime ≤|D_K|^310."
+            },
+            {
+              "paper_id": "REF-ZAMAN-LEAST-PRIME",
+              "locator": "Theorem 1.1",
+              "statement": "Effective absolute implied constant at exponent 40."
+            },
+            {
+              "paper_id": "EXT-PAPER-BOGOMOLOV-ZARHIN-ORDINARY-K3",
+              "locator": "§1.1 and Lemma 1.4",
+              "statement": "Ordinarity is nondivisibility of the untwisted trace by the residue characteristic."
+            },
+            {
+              "paper_id": "SAWIN-ABELIAN-SURFACE-ORDINARY-PRIMES",
+              "locator": "Theorem 1 and proof",
+              "statement": "For abelian surfaces constant normalized trace components govern nonordinary density."
+            },
+            {
+              "paper_id": "REF-CAN-LIN-K3-ORDINARY",
+              "locator": "Theorem 1.1 and Corollary 1.2",
+              "statement": "For non-CM surfaces with abelian field, connectedness field inclusion and even totally real multiplicity, μ-ordinary density one gives the ordinary density."
+            },
+            {
+              "paper_id": "EXT-MOONSHOT-LENSTRA-CHEBOTAREV-NATURAL-DENSITY",
+              "locator": "Theorem 3.1",
+              "statement": "The class proportion in a finite Galois quotient gives natural density."
             }
           ],
           "proof_sources": [
             {
               "path": "arithmetic/K3_POINT_COUNTS.md",
-              "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
-              "locator": "Finite trace comparison and (1)–(4)."
+              "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+              "locator": "Uniform prime cutoffs, finite value test, (1)–(6), density and Computing the rank."
             }
           ]
         },
@@ -1316401,7 +1316891,7 @@
         },
         {
           "path": "arithmetic/K3_POINT_COUNTS.md",
-          "sha256": "153dafdd6a1cece7a9f832936dd9f78900631e7f310248a04f11e53a6d340486",
+          "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
           "role": "proof",
           "claims": [
             "ARITH-K3-FINITE-TRACE-COMPARISON",
@@ -1316410,7 +1316900,15 @@
             "ARITH-K3-POINT-COUNTS",
             "ARITH-K3-RESIDUAL-RECOVERY",
             "ARITH-K3-PICARD-LATTICE-LIST",
-            "ARITH-K3-PICARD-NONUNIQUENESS"
+            "ARITH-K3-PICARD-NONUNIQUENESS",
+            "ARITH-K3-POLYNOMIAL-PRIME",
+            "ARITH-K3-FINITE-VALUE-TEST",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "ARITH-K3-ORDINARY-BITS",
+            "ARITH-K3-ORDINARY-DENSITY",
+            "ARITH-K3-RESIDUE-COUNTS",
+            "ARITH-K3-RESIDUE-DIVISORS",
+            "ARITH-K3-SHORT-OBSERVATIONS"
           ],
           "dependencies": [
             "ARITH-K3-CHEBOTAREV-EXCLUSIONS",
@@ -1316421,27 +1316919,43 @@
             "ARITH-K3-FREY-MAZUR",
             "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
             "ARITH-K3-UNIFORM-BRAUER",
-            "EXT-HECKE-KUMMER-GEOMETRY"
+            "EXT-HECKE-KUMMER-GEOMETRY",
+            "EXT-KADIRI-WONG-LEAST-PRIME",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
           ],
           "gaps": [
             "VERIFY-ARITH-K3-POINT-COUNTS"
           ],
-          "explanation": "Trace recovery at finite depth, rational divisor transfer, trace support and residual reconstruction, an equivariant covering list and its nonuniqueness.",
+          "explanation": "Polynomial and ERH cutoffs, finite trace sets on open cosets, ordinary witnesses and density, residue rigidity, exact divisor recovery, residual reconstruction and two Kummer obstructions.",
           "statements": [
             {
               "locator": "Theorem (Recovery from prime counts).",
               "kind": "theorem",
-              "line": 10,
+              "line": 29,
               "title": "Theorem (Recovery from prime counts).",
               "nodes": [
-                "ARITH-K3-POINT-COUNTS"
+                "ARITH-K3-POINT-COUNTS",
+                "ARITH-K3-ORDINARY-BITS",
+                "ARITH-K3-RESIDUE-COUNTS",
+                "ARITH-K3-SHORT-OBSERVATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Uniform prime cutoffs).",
+              "kind": "lemma",
+              "line": 80,
+              "title": "Lemma (Uniform prime cutoffs).",
+              "nodes": [
+                "ARITH-K3-POLYNOMIAL-PRIME",
+                "ARITH-K3-SHORT-OBSERVATIONS"
               ],
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "Lemma (Finite trace comparison).",
               "kind": "lemma",
-              "line": 51,
+              "line": 112,
               "title": "Lemma (Finite trace comparison).",
               "nodes": [
                 "ARITH-K3-FINITE-TRACE-COMPARISON"
@@ -1316449,9 +1316963,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Finite value test).",
+              "kind": "lemma",
+              "line": 146,
+              "title": "Lemma (Finite value test).",
+              "nodes": [
+                "ARITH-K3-FINITE-VALUE-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Trace support).",
               "kind": "proposition",
-              "line": 188,
+              "line": 298,
               "title": "Proposition (Trace support).",
               "nodes": [
                 "ARITH-K3-TRACE-SUPPORT"
@@ -1316459,9 +1316983,59 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Locally constant traces).",
+              "kind": "lemma",
+              "line": 374,
+              "title": "Lemma (Locally constant traces).",
+              "nodes": [
+                "ARITH-K3-LOCALLY-CONSTANT-TRACE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Ordinary witnesses and field recovery).",
+              "kind": "theorem",
+              "line": 396,
+              "title": "Theorem (Ordinary witnesses and field recovery).",
+              "nodes": [
+                "ARITH-K3-ORDINARY-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Ordinary density).",
+              "kind": "corollary",
+              "line": 461,
+              "title": "Corollary (Ordinary density).",
+              "nodes": [
+                "ARITH-K3-ORDINARY-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Residue recovery and transcendental rigidity).",
+              "kind": "theorem",
+              "line": 507,
+              "title": "Theorem (Residue recovery and transcendental rigidity).",
+              "nodes": [
+                "ARITH-K3-RESIDUE-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Different divisor characters).",
+              "kind": "proposition",
+              "line": 572,
+              "title": "Proposition (Different divisor characters).",
+              "nodes": [
+                "ARITH-K3-RESIDUE-DIVISORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Residual recovery).",
               "kind": "proposition",
-              "line": 264,
+              "line": 596,
               "title": "Proposition (Residual recovery).",
               "nodes": [
                 "ARITH-K3-RESIDUAL-RECOVERY"
@@ -1316471,7 +1317045,7 @@
             {
               "locator": "Corollary (Equivariant lattice list).",
               "kind": "corollary",
-              "line": 346,
+              "line": 681,
               "title": "Corollary (Equivariant lattice list).",
               "nodes": [
                 "ARITH-K3-PICARD-LATTICE-LIST"
@@ -1316481,7 +1317055,7 @@
             {
               "locator": "Proposition (Failure of uniqueness).",
               "kind": "proposition",
-              "line": 395,
+              "line": 730,
               "title": "Proposition (Failure of uniqueness).",
               "nodes": [
                 "ARITH-K3-PICARD-NONUNIQUENESS"

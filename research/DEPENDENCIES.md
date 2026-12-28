@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22839 claim/source nodes, 18303 implication rules and 153 documented equivalence components. conditional: 231; falsified: 50; open: 827; proved: 21731.
+The graph contains 22848 claim/source nodes, 18311 implication rules and 153 documented equivalence components. conditional: 231; falsified: 50; open: 827; proved: 21740.
 
 The complete endpoint inventory contains 1027 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9344,7 +9344,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.
 
-**Authored scope assessment:** Under Dedekind ERH alone beyond classical K3 inputs, prime-field counts outside 2B through (978·2^968 floor(log₂(2B)))² recover the geometric Picard number, rational divisor character and full Hodge endomorphism field at every rank. Uniform lifting gives a second algorithm. The uniform discriminant input gives a bounded list of lattices with action. Two Kummer surfaces show that even the rational Picard form need not be unique.
+**Authored scope assessment:** For every projective K3 over Q, ordinarity bits recover the actual Hodge endomorphism field E and ordinary primes have density 1/[E:Q]. Counts modulo p also recover the Picard rank and determine the full transcendental representations. Exact counts recover the rational divisor module. Prime cutoffs are polynomial in 2B unconditionally and O(log²(2B)) under Dedekind ERH. Kummer pairs separate residues from divisor characters and exact counts from rational Picard forms.
 
 **Authored scope assessment:** At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.
 
@@ -12663,6 +12663,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-K3-COMMON-SMALL-PRIMES](arithmetic/K3_SMALL_PRIMES.md) | proved | partial | none in declared routes |
 | [ARITH-K3-ONE-PRIME-HODGE-TEST](arithmetic/K3_SMALL_PRIMES.md) | proved | partial | none in declared routes |
 | [ARITH-K3-POINT-COUNTS](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-K3-ORDINARY-BITS](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-K3-ORDINARY-DENSITY](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-K3-RESIDUE-COUNTS](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-K3-RESIDUAL-RECOVERY](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-K3-PICARD-LATTICE-LIST](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-K3-PICARD-NONUNIQUENESS](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
@@ -13015,7 +13018,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-K3-HODGE-LOCI | verification | open | partial | Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps. | VERIFY-ARITH-K3-HODGE-LOCI (open) |
 | VERIFY-ARITH-K3-ISOGENY-CLASSES | verification | open | partial | Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count. | VERIFY-ARITH-K3-ISOGENY-CLASSES (open) |
 | VERIFY-ARITH-K3-MUMFORD-TATE-INDEX | verification | open | partial | Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank. | VERIFY-ARITH-K3-MUMFORD-TATE-INDEX (open) |
-| VERIFY-ARITH-K3-POINT-COUNTS | verification | open | partial | Independently check the finite-level span and surface search, holomorphic field action and trace support, bounded-orbit lift, equivariant list and Kummer determinant classes. | VERIFY-ARITH-K3-POINT-COUNTS (open) |
+| VERIFY-ARITH-K3-POINT-COUNTS | verification | open | partial | Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples. | VERIFY-ARITH-K3-POINT-COUNTS (open) |
 | VERIFY-ARITH-K3-QUADRATIC-POINTS | verification | open | partial | Independently review the wall and its descent, the rational singular fibres, exact quadratic specialization and the compactness and elimination proof. | VERIFY-ARITH-K3-QUADRATIC-POINTS (open) |
 | VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER | verification | open | partial | Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets. | VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER (open) |
 | VERIFY-ARITH-K3-TWO-SMALL-PRIMES | verification | open | partial | Independently audit the two rotation types, cyclotomic exclusion, local determinant calculation, prime avoidance and both K3 Hodge separation tests. | VERIFY-ARITH-K3-TWO-SMALL-PRIMES (open) |
@@ -13749,7 +13752,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8039 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8048 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
