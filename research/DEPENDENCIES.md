@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22868 claim/source nodes, 18328 implication rules and 153 documented equivalence components. conditional: 231; falsified: 50; open: 829; proved: 21758.
+The graph contains 22876 claim/source nodes, 18333 implication rules and 153 documented equivalence components. conditional: 236; falsified: 50; open: 831; proved: 21759.
 
-The complete endpoint inventory contains 1029 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1031 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -40,8 +40,8 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Arithmetic fibres, discriminants and restricted-prime sums | 512 | 143 | 2 | 367 | 57 | 198 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| Set theory and determinacy | 4 | 0 | 0 | 4 | 0 | 1 |
-| **Distinct endpoints** | 1029 | 302 | 29 | 698 | 145 | 361 |
+| Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
+| **Distinct endpoints** | 1031 | 302 | 29 | 700 | 145 | 363 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15356,7 +15356,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Games of length omega with move set and payoff in the Berkeley canonical model N.
 
-**Computed obligation progress:** 4 open.
+**Computed obligation progress:** 6 open.
 
 The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.
 
@@ -15365,6 +15365,8 @@ The transfer uses two fixed games and no generic elementarity. It gives an impli
 On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question.
 
 The well-ordered collapse decisions need not belong to N. A construction using other internal states remains possible.
+
+The supremum measure in Proposition 3.12 is obtained by restricting the ambient club filter. Internal quasi-club witnesses require a further argument. Identity selection has a rank test for ordinal codes, with no bound on states imposed for TA.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15377,12 +15379,19 @@ The well-ordered collapse decisions need not belong to N. A construction using o
 | [SET-CANONICAL-REAL-PARAMETERS](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
 | [SET-CANONICAL-FRONT-SELECTION](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
 | [SET-CANONICAL-COLLAPSE-OBSTRUCTION](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-ORDINAL-CODES](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-THETA-ORDER](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-THETA-JOINT](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-LISTING-GAME](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-SELECTOR-RANK](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
 | GAP-SET-CANONICAL-CODE-SELECTION | mathematical | open | partial | Under the canonical assumptions every game on a nonempty X in N admits a selector in N for local ordinary winning strategy codes along some surjection from C_eta to X, on comeagerly many enumerations for almost all countable sets. | GAP-SET-CANONICAL-CODE-SELECTION (open) |
 | GAP-SET-CANONICAL-POWERSET-SELECTION | mathematical | open | partial | In N every game on X=P(R) admits selection of local winning strategy codes along the identity on X in the sense of Lemma 5. | GAP-SET-CANONICAL-POWERSET-SELECTION (open) |
 | GAP-SET-CANONICAL-QUASI-CLUB | mathematical | open | partial | In the canonical setting F_{C_eta}=U_{C_eta} for every ordinal eta. | GAP-SET-CANONICAL-QUASI-CLUB (open) |
+| GAP-SET-CANONICAL-THETA-SUP | mathematical | open | partial | Under the canonical assumptions, if Theta is regular in N then every target large for the supremum projection of U_Theta is large for the supremum projection of F_Theta. | GAP-SET-CANONICAL-THETA-SUP (open) |
+| GAP-SET-CANONICAL-THETA-TA | mathematical | open | partial | Under the canonical assumptions every payoff on (Theta^N)^omega in N is Taranovsky determined in N with unrestricted states. | GAP-SET-CANONICAL-THETA-TA (open) |
 | GAP-SET-CANONICAL-INTERNAL-TA | mathematical | open | partial | Under the canonical model assumptions N satisfies unrestricted Taranovsky determinacy for all nonempty move sets and payoffs in N. | GAP-SET-CANONICAL-QUASI-CLUB (open); GAP-SET-CANONICAL-CODE-SELECTION (open); Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
 
 ```mermaid
@@ -15397,76 +15406,116 @@ flowchart LR
   class n3 open
   n4["GAP-SET-CANONICAL-QUASI-CLUB<br/>open"]
   class n4 open
-  n5["SET-CANONICAL-EXTERNAL-<br/>DETERMINACY<br/>conditional"]
-  class n5 conditional
-  n6["SET-CANONICAL-ABSOLUTE-TREES<br/>conditional"]
-  class n6 conditional
-  n7["SET-CANONICAL-LOCAL-LIPSCHITZ<br/>conditional"]
+  n5["GAP-SET-CANONICAL-THETA-SUP<br/>open"]
+  class n5 open
+  n6["GAP-SET-CANONICAL-THETA-TA<br/>open"]
+  class n6 open
+  n7["SET-CANONICAL-EXTERNAL-<br/>DETERMINACY<br/>conditional"]
   class n7 conditional
-  n8["SET-CANONICAL-STRATEGY-<br/>EXTENSION<br/>conditional"]
+  n8["SET-CANONICAL-ABSOLUTE-TREES<br/>conditional"]
   class n8 conditional
-  n9["SET-CANONICAL-TWO-SELECTIONS<br/>conditional"]
+  n9["SET-CANONICAL-LOCAL-LIPSCHITZ<br/>conditional"]
   class n9 conditional
-  n10["SET-CANONICAL-COLLAPSE-<br/>OBSTRUCTION<br/>conditional"]
+  n10["SET-CANONICAL-STRATEGY-<br/>EXTENSION<br/>conditional"]
   class n10 conditional
-  n11["SET-CANONICAL-TA-CRITERION<br/>conditional"]
+  n11["SET-CANONICAL-TWO-SELECTIONS<br/>conditional"]
   class n11 conditional
-  n12["GAP-SET-CANONICAL-INTERNAL-TA<br/>open"]
-  class n12 open
-  n13["SET-CANONICAL-REAL-PARAMETERS<br/>conditional"]
+  n12["SET-CANONICAL-COLLAPSE-<br/>OBSTRUCTION<br/>conditional"]
+  class n12 conditional
+  n13["SET-CANONICAL-TA-CRITERION<br/>conditional"]
   class n13 conditional
-  n14["SET-CANONICAL-FRONT-SELECTION<br/>conditional"]
-  class n14 conditional
+  n14["GAP-SET-CANONICAL-INTERNAL-TA<br/>open"]
+  class n14 open
+  n15["SET-CANONICAL-LISTING-GAME<br/>conditional"]
+  class n15 conditional
+  n16["SET-CANONICAL-REAL-PARAMETERS<br/>conditional"]
+  class n16 conditional
+  n17["SET-CANONICAL-FRONT-SELECTION<br/>conditional"]
+  class n17 conditional
+  n18["SET-CANONICAL-ORDINAL-CODES<br/>conditional"]
+  class n18 conditional
+  n19["SET-CANONICAL-THETA-ORDER<br/>conditional"]
+  class n19 conditional
+  n20["SET-CANONICAL-SELECTOR-RANK<br/>conditional"]
+  class n20 conditional
+  n21["SET-CANONICAL-THETA-JOINT<br/>conditional"]
+  class n21 conditional
   r0{"AND<br/>RULE-SET-CANONICAL-ABSOLUTE-<br/>TREES<br/>+1 pinned source<br/>conditional"}
   class r0 conditional
-  n5 --> r0
+  n7 --> r0
   n0 --> r0
-  r0 --> n6
+  r0 --> n8
   r1{"AND<br/>RULE-SET-CANONICAL-COLLAPSE-<br/>OBSTRUCTION<br/>conditional"}
   class r1 conditional
-  n5 --> r1
-  n8 --> r1
-  n9 --> r1
-  r1 --> n10
+  n7 --> r1
+  n10 --> r1
+  n11 --> r1
+  r1 --> n12
   r2{"AND<br/>RULE-SET-CANONICAL-EXTERNAL-<br/>DETERMINACY<br/>+1 pinned source<br/>conditional"}
   class r2 conditional
   n0 --> r2
-  r2 --> n5
+  r2 --> n7
   r3{"AND<br/>RULE-SET-CANONICAL-FRONT-<br/>SELECTION<br/>conditional"}
   class r3 conditional
-  n13 --> r3
-  n5 --> r3
-  r3 --> n14
-  r4{"AND<br/>RULE-SET-CANONICAL-LOCAL-<br/>LIPSCHITZ<br/>conditional"}
+  n16 --> r3
+  n7 --> r3
+  r3 --> n17
+  r4{"AND<br/>RULE-SET-CANONICAL-LISTING-<br/>GAME<br/>conditional"}
   class r4 conditional
-  n5 --> r4
-  r4 --> n7
-  r5{"AND<br/>RULE-SET-CANONICAL-REAL-<br/>PARAMETERS<br/>conditional"}
+  n7 --> r4
+  n13 --> r4
+  r4 --> n15
+  r5{"AND<br/>RULE-SET-CANONICAL-LOCAL-<br/>LIPSCHITZ<br/>conditional"}
   class r5 conditional
-  n9 --> r5
-  n1 --> r5
-  n11 --> r5
-  r5 --> n13
-  r6{"AND<br/>RULE-SET-CANONICAL-STRATEGY-<br/>EXTENSION<br/>conditional"}
+  n7 --> r5
+  r5 --> n9
+  r6{"AND<br/>RULE-SET-CANONICAL-ORDINAL-<br/>CODES<br/>conditional"}
   class r6 conditional
-  n5 --> r6
-  r6 --> n8
-  r7{"AND<br/>RULE-SET-CANONICAL-TA-<br/>CRITERION<br/>conditional"}
+  n16 --> r6
+  r6 --> n18
+  r7{"AND<br/>RULE-SET-CANONICAL-REAL-<br/>PARAMETERS<br/>conditional"}
   class r7 conditional
-  n9 --> r7
-  n8 --> r7
-  n0 --> r7
-  r7 --> n11
-  r8{"AND<br/>RULE-SET-CANONICAL-TWO-<br/>SELECTIONS<br/>conditional"}
+  n11 --> r7
+  n1 --> r7
+  n13 --> r7
+  r7 --> n16
+  r8{"AND<br/>RULE-SET-CANONICAL-SELECTOR-<br/>RANK<br/>conditional"}
   class r8 conditional
-  n5 --> r8
-  r8 --> n9
-  r9{"AND<br/>RULE-GAP-SET-CANONICAL-<br/>INTERNAL-TA<br/>blocked"}
-  class r9 open
-  n11 --> r9
-  n4 --> r9
-  n2 --> r9
-  r9 --> n12
+  n15 --> r8
+  n19 --> r8
+  r8 --> n20
+  r9{"AND<br/>RULE-SET-CANONICAL-STRATEGY-<br/>EXTENSION<br/>conditional"}
+  class r9 conditional
+  n7 --> r9
+  r9 --> n10
+  r10{"AND<br/>RULE-SET-CANONICAL-TA-<br/>CRITERION<br/>conditional"}
+  class r10 conditional
+  n11 --> r10
+  n10 --> r10
+  n0 --> r10
+  r10 --> n13
+  r11{"AND<br/>RULE-SET-CANONICAL-THETA-JOINT<br/>conditional"}
+  class r11 conditional
+  n19 --> r11
+  n13 --> r11
+  n0 --> r11
+  r11 --> n21
+  r12{"AND<br/>RULE-SET-CANONICAL-THETA-ORDER<br/>+1 pinned source<br/>conditional"}
+  class r12 conditional
+  n1 --> r12
+  n16 --> r12
+  n13 --> r12
+  r12 --> n19
+  r13{"AND<br/>RULE-SET-CANONICAL-TWO-<br/>SELECTIONS<br/>conditional"}
+  class r13 conditional
+  n7 --> r13
+  r13 --> n11
+  r14{"AND<br/>RULE-GAP-SET-CANONICAL-<br/>INTERNAL-TA<br/>blocked"}
+  class r14 open
+  n13 --> r14
+  n4 --> r14
+  n2 --> r14
+  r14 --> n14
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -15475,6 +15524,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 15 statements and 10 routes (16 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 22 statements and 15 routes (24 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

@@ -8742,11 +8742,11 @@ Tracked obligations (computed states):
 
 Games of length omega with move set and payoff in the Berkeley canonical model N.
 
-**Authored assessment:** In the canonical model setting the club measure identifies the external winner. Internal Taranovsky determinacy is equivalent to club equality on canonical alphabets together with selection of local winning codes allowing larger alphabets. Both requirements remain open in general.
+**Authored assessment:** The club measure identifies the external winner. At Theta of N the internal and ambient order type projections agree. Both local selections hold for joint supremum and order type payoffs. Their determinacy follows for singular Theta, and reduces to the supremum test under closure of the supremum measure under omega-one indexed intersections. Internal determinacy for arbitrary games at Theta and in general remains open.
 
 [Topic guide](set-theory/README.md)
 
-**Computed obligations:** 4 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 6 unresolved; 0 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8759,6 +8759,11 @@ Games of length omega with move set and payoff in the Berkeley canonical model N
 | [Two selections for payoffs with a common real coding](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Assuming AD_R in N, on X surjecting onto its nonempty finite words, a common real relation and an internal parameter map as in (4) give both strategy selections, including on the power set of the reals. The single quasi-club test still suffices for a win. On real-surjective alphabets TA with unrestricted states and F=U hold directly. |
 | [Different real relations after a stopping time](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | On X=P(R) in N, selection on the original alphabet holds if each tail after a front has (4) with possibly different real relations and a joint parameter map. With F_X=U_X these games have internal wins. The digit choice game precludes even the almost-everywhere common coding (4) for all these games. |
 | [Obstruction to descent of the collapse table](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | For the singleton choice game on P(R) in N, no internally well-ordered subtable of the external collapse decisions covering all first responses belongs to N. An internal finite decision table on P(R) and a countably closed labelled order both exist. In general an internally well-orderable dense subset of the order in Proposition 4 would yield an internal ordinary win. |
+| [Local winning codes for order type and supremum](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | In N, for each infinite well-ordered cardinal and every payoff decided by the supremum and order type of the range, one real comparison and cut matrix per enumeration gives (4) and both selections on the original alphabet. The full club filter equality is not assumed. |
+| [The order type projection at Theta](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | In N the order type projection of U on each uncountable cardinal is the club filter on omega-one. At Theta of N the same holds for F, even with targets varying with the real trace on the disjoint union as in (9). Neither regularity of Theta nor generic elementarity is assumed. |
+| [Joint range games at Theta](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | In N the projections of F and U to supremum and order type together agree at singular Theta. If the supremum measure is closed under omega-one indexed intersections, joint equality at Theta is equivalent to supremum equality. This completeness holds if the ambient cofinality exceeds omega-one. Equality on either statistic is equivalent to internal TA for all targets of that statistic. |
+| [An equivalent selection game on the same ordinal alphabet](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Under the canonical inputs, arbitrary-state TA on an infinite cardinal is equivalent to II being able to enumerate a permitted relation on the final range for every internal assignment with nonempty sections almost everywhere. Identity selection is equivalent to selecting these relations as functions on comeagerly many enumerations of almost every countable alphabet. |
+| [An ordinal consequence of identity selection](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | For each infinite cardinal lambda in N the order type of the omega-one valued functions modulo U_lambda is at least lambda^+. Equality is equivalent to identity selection for countable ordinal codes, hence necessary for general identity selection. This is not a necessary condition established here for unrestricted states. |
 
 Tracked obligations (computed states):
 
@@ -8766,5 +8771,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does every member of the ambient club trace on each C_eta contain all countable traces of some internal structure?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-QUASI-CLUB
 - **mathematical / open:** [Can a larger canonical alphabet supply the local winning codes for each game?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-CODE-SELECTION
 - **mathematical / open:** [Does selection on P(R) itself hold for every payoff?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-POWERSET-SELECTION
+- **mathematical / open:** [Can every large supremum target at regular Theta be witnessed by an internal structure?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-THETA-SUP
+- **mathematical / open:** [Is every game on Theta of N Taranovsky determined internally?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-THETA-TA
 
 The [structured record](MATH_STATUS.json) names each retained source, checker, evidence file and assurance flag. This navigation check does not rerun mathematics.

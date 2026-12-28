@@ -36,7 +36,14 @@ The second is internal realization of club sets. Full elementarity
 of the generic ultrapower is unnecessary for this implication.
 Proposition 8.1 rules out direct descent of the well-ordered collapse
 table in general. Propositions 9 and 10 give selection results on
-\(\mathcal P(\mathbb R)^N\). The general requirements remain open.
+\(\mathcal P(\mathbb R)^N\). On \(\theta=\Theta^N\), Proposition
+11 supplies both codes for joint supremum and order type payoffs.
+Theorem 13 proves the order type projection of club equality.
+Corollary 14 settles the joint projection for singular \(\theta\)
+and reduces it to the supremum projection under a completeness
+hypothesis. For arbitrary ordinal games Theorem 15 gives an
+equivalent game of enumerating local witnesses on the same alphabet.
+The regular case and general requirements remain open.
 
 The distinction already matters in a two-move example. Let I name a
 nonempty set of reals and II name an element, ignoring later moves and
@@ -69,7 +76,8 @@ countable set and meet its dense sets as the opponent reveals moves.
   there, and the club measure. The real coding results use the full
   \(\mathrm{AD}_{\mathbb R}\) in Corollary 2.11. The tower and
   collapse inputs are stated below. Theorem 2.10 treats sets of reals. Its proof motivates the use of
-  a single ground parameter for the payoff.
+  a single ground parameter for the payoff. We compare Proposition
+  3.12, p. 18, with the internal supremum game in (5)–(6).
 - [Determinacy beyond the continuum](https://math.berkeley.edu/~goldberg/Papers/DetCon.pdf)
   (same group, 26 December 2026), §§2–3 and Theorem 4.8. Theorem 3.2 uses
   AD, the internal quasi-club ultrafilter and full elementarity of its
@@ -89,7 +97,14 @@ countable set and meet its dense sets as the opponent reveals moves.
   \(V=L(\mathcal P(\mathbb R))\), \(\Theta_{\rm reg}\) and HPC.
   We have no identification with that setup. We use the finite
   tuple argument of Lemma 2.7 below with proof and restrict the
-  witnesses to strategy codes.
+  witnesses to strategy codes. Compare also Lemma 3.14 and
+  Theorem 3.22 on ordinal representatives. Lemma 12 below counts
+  possible finite stems directly and does not assume full Łoś or
+  regularity of \(\Theta\).
+- [Koellner and Woodin, Large Cardinals from Determinacy](https://bpb-us-e1.wpmucdn.com/websites.harvard.edu/dist/f/94/files/2022/07/LCFD.pdf),
+  Theorem 2.12 and its proof, pp. 26–27 (Solovay). We use the
+  countably complete club ultrafilter on \(\omega_1\) under AD and
+  the uniform production of a club from an integer game strategy.
 - [Steel, The Derived Model Theorem](https://math.berkeley.edu/~steel/papers/dm.pdf),
   Definitions 1.15–1.16 and the proofs of Lemma 4.1 and Theorem 4.2
   (Woodin). We adapt the countable model argument to arbitrary letters
@@ -1000,9 +1015,464 @@ countable \(\eta\) by coding subsets with an enumeration, and all
 nonzero ordinals below \(\Theta^N\) by definition of \(\Theta\).
 Cantor rules out such a surjection for the whole power set of the reals.
 
+## Ordinal moves and the first missing alphabet
+
+Write \(\theta=\Theta^N\). All cardinal arithmetic and games below
+are in \(N\) unless marked otherwise. The ordinal \(\theta\) is
+an uncountable initial ordinal, since countable ordinals have real
+codes and a bijection with a smaller ordinal would give a surjection
+onto \(\theta\) from the reals. For an infinite initial ordinal
+\(\lambda\), put
+\[
+ s(z)=\sup z\leq\lambda,\qquad t(z)=\operatorname{ot}(z)<\omega_1,
+ \qquad t_a(z)=t(z\cap a).
+\]
+We take the order type of the **set of distinct moves** in ordinal
+order. Repetitions and chronology do not enter these two statistics.
+The moves themselves are unrestricted. For a statistic \(p\), write
+\(p_*F_\lambda\) for the filter of sets whose preimages belong to
+\(F_\lambda\), and similarly for \(U_\lambda\). Write
+\(\mu_\lambda=s_*U_\lambda\), \(\nu_\lambda=s_*F_\lambda\).
+
+For games decided by \(p(\operatorname{ran}x)\), TA for every target
+is equivalent to \(p_*F_\lambda=p_*U_\lambda\). Indeed, either player
+can run a witnessing II strategy for the desired range by changing
+the turn order if necessary. To play first, open with a fixed letter.
+Then feed the opening and the first opposing letter to two rounds
+of the simulation.
+Queue the two replies, output the first, and thereafter add a reply
+for each opposing letter and output the oldest pending one. Every
+letter on either side occurs eventually in both ranges. Conversely
+a win by the opposite player to the \(U_\lambda\) verdict would
+contradict external determinacy of the range game, by the club
+argument in Theorem 8. This argument also applies to the identity
+statistic on countable sets.
+
+### Proposition 11. Both local codes for the joint statistic
+
+For every \(B\subseteq(\lambda+1)\times\omega_1\) the payoff
+\[
+             (s(\operatorname{ran}x),t(\operatorname{ran}x))\in B
+\]
+satisfies (4) on **every** enumeration. In particular both selections
+of Theorem 6 exist on the original alphabet, even without any club
+equality on \(\lambda\).
+
+**Proof.** From \(g\in\lambda^\omega\) take the real comparison table
+on its indices. Use first occurrences to form a well-order with
+type \(\tau=t(\operatorname{ran}g)\). Index its initial segments,
+including the whole order, by the first omitted element or a top
+symbol. For each such cut \(c\) let \(I_c\) be the corresponding set
+of letters. Record in one real the comparison table and the matrix
+\[
+                 \mathbf 1_B(\sup I_c,\operatorname{ot}(I_d))
+                 \qquad(c,d\text{ cuts}).
+\]
+For a sequence of indices, take the downward closure in this order
+of the letters used, including the letters themselves. Its cut \(c\)
+gives the correct supremum, also for a maximum or a gap in the
+alphabet. The letters used have order type at most \(\tau\), so
+are isomorphic to exactly one initial segment \(d\). Both tests
+are relations on reals. In general \(c\) and \(d\) differ. This is
+(4), and Proposition 9 applies since an infinite well-ordered
+cardinal codes its finite words. The matrix requires neither a
+choice of codes for ordinals below \(\omega_1\) nor a choice of one
+strategy per countable set. \(\square\)
+
+### Supremum and the two club filters
+
+For \(\lambda\) regular uncountable **in \(V\)**, the pushforward in
+Proposition 3.12 of *A canonical model of set theory* gives
+\[
+ S\in\mu_\lambda
+ \quad\Longleftrightarrow\quad
+ S\text{ contains an }\omega\text{-club of }\lambda\text{ in }V
+ \qquad(S\subseteq\lambda,\ S\in N).                               \tag{5}
+\]
+Here an \(\omega\)-club is unbounded and closed under suprema of
+strictly increasing \(\omega\)-sequences. Given an ambient club
+witness on countable subsets, take countably many operations as in
+the proof of Theorem 1. The points of cofinality \(\omega\) closed
+under the operations form an \(\omega\)-club by regularity. At each
+such point close a countable cofinal sequence under the operations
+to see that the point belongs to \(S\). Conversely, closing under
+the operation taking the next larger member of an \(\omega\)-club
+suffices. In particular the trace is closed under intersections of
+length less than \(\lambda\) in \(N\), by taking witnesses and
+intersecting in \(V\). Each witness contains the points of cofinality
+\(\omega\) of an ordinary club, obtained by closing under its next
+point function.
+
+The proof of Proposition 3.12 refers directly to Theorem 2.8,
+which **restricts** the club filter of \(V\). The extra implication
+needed here is
+\[
+ S\in\mu_\lambda \ \Longrightarrow\
+ \text{some }D\in N\text{ as in (3) has }
+ \sup(M\cap\lambda)\in S\text{ for every countable }M\prec D.             \tag{6}
+\]
+An \(\omega\)-club included in \(S\) belonging to \(N\) suffices,
+by playing its next point above all earlier moves. For \(\lambda\)
+regular uncountable in \(N\), such a club is even necessary for an
+**ordinary** internal strategy for the supremum target. Close under
+that strategy in \(N\) and let the opponent play cofinally at each
+closure point of cofinality \(\omega\). This reasoning for ordinary
+strategies cannot impose a well-order on the states in (6). We do
+not infer either internal witness from (5), or ambient regularity
+of \(\theta\) from its definition.
+
+### Lemma 12. Bounding countable ordinals by shorter traces
+
+Let \(\lambda\subseteq D\) be an uncountable cardinal and take a
+nonempty subset \(Y\) of \(D\). Allow either of the following
+cases.
+
+* \(Y\) is well-orderable of cardinality \(<\lambda\), possibly
+  contained in \(\lambda\).
+* \(Y=\mathbb R\) and \(\lambda=\theta\).
+
+For countable \(u\subseteq D\) write \(z=u\cap\lambda\), \(w=u\cap Y\),
+suppressing tags. Suppose
+\(b(w)<\omega_1\) and there is a function assigning to each
+enumeration \(g\) of nonempty \(w\) a sequence listing all ordinals
+below \(b(w)\), allowing a blank. Then for some \(\beta<\lambda\)
+\[
+                     b(w)<t_\beta(z)
+                     \qquad U_D\text{-almost everywhere}.         \tag{7}
+\]
+In the real case (7) holds for **every** such \(b\), also
+\(F_D\)-almost everywhere.
+
+**Proof.** If the bound fails for every \(\beta\), then for each
+\(a<\lambda\), \(t_a(z)<b(w)\) almost everywhere. Use \(\beta=a+1\)
+and fineness at \(a\). On each such \(u\) with \(w\ne\varnothing\),
+some entry \(n\) of the list equals \(t_a(z)\) on a nonmeager set of
+enumerations in \(w^\omega\). By the Baire property this holds
+comeagerly in a cone. Press down the stem and \(n\) as in Lemma 5
+(for \(n\) use countable completeness). Thus a fixed pair \((p,n)\)
+works for almost all \(u\). A pair can work for at most one \(a\),
+since for \(a<a'\) fineness makes \(t_a(z)<t_{a'}(z)\) almost
+everywhere, and two comeager sets in the same cone intersect.
+
+For well-orderable \(Y\), least pairs give the impossible injection.
+For \(Y=\mathbb R\), send each pair to the unique \(a\) it serves
+and use a default elsewhere. This would give a surjection from
+\(\mathbb R\) onto \(\theta\). Real uniformization supplies the list
+function by choosing a real coding a well-order of type
+\(b(\operatorname{ran}g)\) and reading off the ranks of its elements.
+We can enlarge \(\beta\) to be positive.
+Now (7) depends only on the trace on
+\(\mathbb R\sqcup\beta\), a real-surjective set, so there it holds
+for the quasi-club filter too. A structure witnessing (3) on the
+smaller domain can be named in a larger rank segment as in Corollary
+7.1, so the assertion lifts to \(F_D\). \(\square\)
+
+### Theorem 13. Order type at the real-surjection boundary
+
+Let \(K\) be the internal club filter on \(\omega_1\). For every
+uncountable cardinal \(\lambda\) in \(N\), \(t_*U_\lambda=K\).
+At \(\theta\) we have the stronger conclusion
+\[
+                        t_*F_\theta=t_*U_\theta=K.                 \tag{8}
+\]
+In fact, for \(D=\theta\sqcup\mathbb R\) and every internal family
+\(B_w\subseteq\omega_1\) indexed by countable sets of reals,
+\[
+ \{u:t(z)\in B_w\}\in F_D
+ \quad\Longleftrightarrow\quad
+ \{u:t(z)\in B_w\}\in U_D
+ \quad\Longleftrightarrow\quad
+ \{w:B_w\in K\}\in U_{\mathbb R}.                                  \tag{9}
+\]
+Thus the order type can be tested even against a target varying with
+the real part of the trace.
+
+**Proof.** By Solovay's theorem under AD, \(K\) is an ultrafilter.
+First take a club \(C\subseteq\omega_1\), and let \(f\) take each
+ordinal to the next point of \(C\) strictly above it. For each
+\(0<a<\lambda\) apply Lemma 12 to \(Y=a\) inside \(\lambda\) and
+\(b(z\cap a)=f(t_a(z))\). The list is available by real uniformization
+on the comparison table of the enumeration, since this determines
+\(t_a(z)\). For \(a=0\) the bound follows by fineness and countable
+completeness. Consequently \(f(t_a(z))<t(z)\) almost everywhere
+for each \(a\). Diagonal intersection makes this simultaneous for
+\(a\in z\). Those \(t_a(z)\) exhaust \(t(z)\), so \(t(z)\) is a
+nonzero limit point of \(C\) almost everywhere. This proves the
+assertion about \(U_\lambda\).
+
+For (8) and (9) first observe that for any single function
+\(d(w,\xi)<\omega_1\) with \(\xi<\omega_1\),
+\[
+             (\forall\xi<t(z))\ d(w,\xi)<t(z)
+                         \qquad F_D\text{-almost everywhere}.     \tag{10}
+\]
+Fix \(0<a<\theta\) and temporarily take one surjection
+\(\pi:\mathbb R\to a\). On a quasi-club \(\pi[w]=z\cap a\), by
+naming the map in (3) and using elementarity for preimages. Apply
+the real case of Lemma 12 to \(b(w)=d(w,t(\pi[w]))\). This proves
+\(d(w,t_a(z))<t(z)\) on a quasi-club for each \(a\), including
+\(a=0\) by using \(d(w,0)\). Diagonalize these **conclusions** as
+in Corollary 7.1. No family of the maps \(\pi\) was chosen. This
+gives (10), and the fixed next point function proves (8) by projecting
+along (3). For this projection use a structure containing both
+sorts and take its ordinal trace.
+
+For the variable target suppose \(B_w\in K\) for almost every \(w\).
+On exceptional \(w\) substitute \(\omega_1\). The real trace lies in
+the original good set \(F_D\)-almost everywhere because \(F_{\mathbb R}=
+U_{\mathbb R}\). We explain how to handle the possible lack of a
+choice of clubs inside the \(B_w\).
+
+Use Solovay's integer game for \(B_{\operatorname{ran}h}\) with
+\(h\in\mathbb R^\omega\). Its proof gives a real witness, an I
+strategy \(\sigma\), from which a club \(C(\sigma)\) inside the
+target is defined uniformly. Indeed the proof bounds the order types
+of the strategy's output columns given a bound on the earlier
+opponent columns, using analytic boundedness. Take limit points of
+the ordinals closed under the least such bounds. The opposing strategy
+would give a club in the complement. See Koellner and Woodin,
+Theorem 2.12, pp. 26–27. By real uniformization choose these
+strategies as a function of \(h\) and denote the resulting club by
+\(C_h\).
+
+For fixed nonempty \(w\) and \(\xi<\omega_1\), the next point of
+\(C_h\) above \(\xi\) is bounded below \(\omega_1\) for comeagerly
+many \(h\in w^\omega\). Here is the category argument. For any
+function into \(\omega_1\) on this space take the union of
+basic opens on which it is bounded off a meager set. If this union
+is dense, countability of the base and regularity of \(\omega_1\)
+give the assertion. Otherwise on a disjoint nonempty open set each
+bounded sublevel is meager, by the Baire property. On its square,
+comparison of the two values by \(\leq\) has all sections meager in
+one direction and comeager in the other, impossible by the Baire
+property and the category theorem for sections. Indeed, a dense
+open subset of the square has dense open sections for comeagerly
+many inputs, by projecting its intersections with each basic open
+in the second coordinate. Apply this to countably many dense opens
+and then use an open approximation modulo meager sets.
+
+Let \(d(w,\xi)\) be the least strict bound off a meager set, with
+zero for empty \(w\). On the quasi-club in (10), one enumeration
+\(h\) works simultaneously for the countably many \(\xi<t(z)\).
+Thus \(C_h\) is cofinal below \(t(z)>0\) and \(t(z)\in B_w\).
+If the last condition of (9) fails, apply this proof to the
+complementary family. Proposition 7 now gives both equivalences.
+\(\square\)
+
+### Corollary 14. Supremum and order type together
+
+1. If \(\operatorname{cf}^N(\theta)<\theta\), both the supremum and
+   the joint statistic have equal projected filters. All their games
+   are Taranovsky determined in \(N\).
+2. If \(\mu_\theta\) is closed under intersections indexed by
+   \(\omega_1\), equality for the joint statistic is equivalent to
+   **just** \(\nu_\theta=\mu_\theta\). The completeness assumption
+   holds in particular if \(\operatorname{cf}^V(\theta)>\omega_1\).
+   For a regular cardinal of \(V\) greater than \(\omega_1\)
+   the same reduction holds provided its order type projection
+   satisfies (8).
+
+**Proof.** In the first case, take a continuous strictly increasing
+cofinal map \(e:\gamma\to\theta\) with \(\gamma<\theta\) the
+cofinality, and one surjection \(\rho:\mathbb R\to\gamma\). In (3)
+name both maps, so on a quasi-club
+\[
+                 \sup z=\sup e[\rho[w]].
+\]
+Indeed every ordinal of the trace is below a point of the cofinal
+map in the trace and the arguments of the map in the trace are
+exactly \(\rho[w]\). Apply (9) with section \(B_{\sup e[\rho[w]]}\)
+of the joint target. Project the witnessing structure back to the
+ordinal alphabet. This includes \(\gamma=\omega\), when \(\sup z\)
+is \(\theta\) almost everywhere.
+
+For the second case, for each \(\xi<\omega_1\) take the unique
+\(\mu_\theta\)-large side of
+\(\{\delta:(\delta,\xi)\in B\}\). Intersect these sides. On the
+resulting large set \(S\) all sections \(B_\delta\) are the same
+set \(E\). If \(\nu_\theta=\mu_\theta\), force \(s(z)\in S\)
+and intersect with the quasi-club given by (8) for \(E\) or its
+complement. The converse follows by ignoring order type. For the
+cofinality claim, in \(V\) use a continuous increasing cofinal map
+from the regular cofinality into \(\theta\). On an ambient club
+the supremum is the image of the supremum of the index trace, by
+the same closure argument. The pulled-back sets may be external. Each
+contains an ambient \(\omega\)-club by the closure argument for (5), and
+their intersection still does by regularity in \(V\). The argument
+with constant sections applies verbatim at the other cardinals stated.
+\(\square\)
+
+### What remains for arbitrary games
+
+In the regular case (6) at \(\theta\) remains an obligation. If
+\(\omega_1\)-indexed completeness is unavailable, the constant
+section argument also needs a replacement. Proposition 11 settles
+the code issue for both statistics, independently of these gaps.
+
+Even equality for the joint projection would leave a different test
+for arbitrary range games. For instance the fine set \(0\in z\)
+contains no large cylinder in the two statistics. Removing the
+least element of an infinite set containing 0 preserves both
+statistics. More substantially, II can force \(z\cap\omega_1\) to
+be an ordinal by storing enumerations of the predecessors of each
+countable ordinal seen and dovetailing them. No ordinary internal
+strategy on \(\lambda\ge\omega_1\) does this. From each opening
+\(0<\alpha<\omega_1\) close under the strategy, obtaining a
+uniformly enumerated countable set containing \(\alpha\). I can
+enumerate that set against the strategy, so it contains every
+predecessor of \(\alpha\). First indices would then code a well-order
+of type \(\alpha\) by a real uniformly in \(\alpha\). This would
+inject \(\omega_1\) into the reals. Each digit is constant on a
+member of \(K\), so countable completeness of \(K\) makes the whole
+code constant on a large set. In particular even this quasi-club
+cannot be witnessed using well-orderable states, which would allow
+least choices.
+
+For arbitrary payoffs on a regular well-ordered alphabet, Theorem
+3.2 of *Determinacy beyond the continuum* assumes AD, an ultrafilter
+**on the countable subsets** given by the internal club game, and
+full elementarity of the associated generic ultrapower. Its proof
+uses Łoś first for the local winning strategy and then for the dense
+sets certifying local comeagerness in the Banach–Mazur argument.
+Here the first filter hypothesis is equivalent to \(F_\lambda=
+U_\lambda\) by inclusion. Corollary 7.1 allows selection for fixed
+payoffs on the identity alphabet in place of the generic hypothesis.
+Proposition 11 supplies both selections for its specified class.
+For an arbitrary payoff the comparison table need not determine
+membership and the cut matrix no longer specifies the game. Neither
+the full filter equality nor the general selector has been obtained
+by this argument. Failure of ordinary strategies does not refute
+either or TA with unrestricted states.
+
+### Theorem 15. A selection game on the same alphabet
+
+For an infinite cardinal \(\lambda\), consider internal assignments
+\[
+             z\longmapsto {\cal W}(z)\subseteq{\cal P}(z^{<\omega})
+\]
+with \({\cal W}(z)\ne\varnothing\) for \(U_\lambda\)-almost all
+\(z\). In the following game I and II still play single ordinals
+below \(\lambda\). Write \(z\) for the final range of both sides.
+II must enumerate, on designated turns, the words of some
+\(R\in{\cal W}(z)\), with repetitions and blanks allowed.
+
+Use a fixed schedule of II's turns with infinitely many free turns
+and infinitely many slots of each finite length \(k\). A slot takes
+\(k+1\) turns of II. Use the first as a flag, zero for blank and
+one for listing the word formed by the next \(k\) letters. All other
+flags lose. All letters, even fillers and flags, count toward \(z\).
+Thus the relation is read by positive listings, each completed at
+a finite stage.
+
+The following are equivalent.
+
+1. Every game on \(\lambda\) in \(N\) has an internal nondeterministic
+   winner, with arbitrary states.
+2. For every such assignment II has an internal nondeterministic win
+   in this selection game.
+
+Moreover, **identity selection** for all games on \(\lambda\) is
+equivalent to this separate statement. For every such assignment
+there is an internal function of \(g\) selecting a member of
+\({\cal W}(\operatorname{ran}g)\) on comeagerly many enumerations
+of almost every \(z\). Output relations are coded using indices of
+\(g\). This last statement asks for a function, with no requirement
+to list its output during play.
+
+**Proof.** On each good countable alphabet containing 0 and 1,
+II has an ordinary win. Enumerate the whole alphabet on free turns
+and list one permitted relation on the other turns. This argument
+is for one alphabet at a time. Thus the external winner is II by
+Theorem 1. This proves necessity in the first equivalence since
+an internal win can be resolved externally. For necessity in the
+second assertion use the selected local II strategy against I
+playing \(g\). The range is then exactly \(\operatorname{ran}g\).
+The resulting list gives the requested relation.
+
+For the converse in both assertions, fix a game and its externally
+winning player \(i\). Use as \({\cal W}(z)\) all graphs of ordinary
+local wins for \(i\), coding an entry by the history followed by the
+answer. Theorem 1 gives the required domain. A function selecting
+such graphs immediately gives identity selection.
+
+For the strategic version simulate the winning II multifunction
+on the side. At each decision of \(i\), send the letters of the
+current history as successive I moves, then send zeros until the
+list contains an entry for that history. Always run at least one
+round. Use the answer and retain the simulation. The wait must
+finish on every continuation. Otherwise DC gives a complete
+auxiliary play with this history on its alphabet but no answer
+for it, contrary to totality of the enumerated graph. Allow every
+such finite simulation as a transition, starting afresh at the
+first decision and totalizing irrelevant inputs. Every resulting
+complete play lies on the final auxiliary alphabet and follows
+the **one** graph enumerated there. This proves sufficiency without
+selecting a family of strategies. \(\square\)
+
+The empty-relation requirement \({\cal W}(z)=\{\varnothing\}\)
+on a prescribed large set and \({\cal W}(z)=\varnothing\) elsewhere
+already tests full quasi-club equality, up to the harmless coding
+turns. Indeed a win gives the club target. Conversely run its club
+strategy on the side, feeding all I letters and all blank fillers
+as challenges and dovetailing all replies on free turns, so that
+the two ranges agree. The additional content of Theorem 15 is
+the ability to commit to entries of the relation as play proceeds.
+
+### Corollary 16. An ordinal test for identity selection
+
+In \(N\) let \(L_\lambda\) be the order type of functions
+\(b:[\lambda]^{\leq\omega}\to\omega_1\) modulo \(U_\lambda\),
+ordered by strict inequality almost everywhere. This is a
+well-order by countable completeness and DC. Then
+\[
+ L_\lambda\geq\lambda^+,\qquad
+ L_\lambda=\lambda^+\quad\Longleftrightarrow\quad
+ \begin{gathered}
+ \text{every such }b\text{ has a real well-order code for }b(\operatorname{ran}g)\\
+ \text{selected internally on comeagerly many enumerations}\\
+ \text{of almost every countable alphabet.}
+ \end{gathered}
+\]
+In particular identity selection for all games implies the equality.
+
+**Proof.** For each \(\alpha<\lambda^+\) separately fix an
+injection \(e:\alpha\to\lambda\). The function
+\(z\mapsto\operatorname{ot}(e^{-1}[z])\) represents rank \(\alpha\).
+Indeed each strictly smaller value gives the position of a unique
+element of \(e^{-1}[z]\). Its image under \(e\) presses down to a
+constant by normality, and the functions from proper initial
+segments of \(e\) are strictly ordered by fineness. These exhaust
+the predecessors. The function itself has a code from \(g\) by
+the induced comparison on first indices. This proves the lower
+bound and sufficiency of the equality for ordinal codes.
+
+Conversely, from a selected code list its elements' ranks, as in
+Lemma 12. For any one \(b\) every predecessor \(c\) equals entry
+\(n\) on a comeager part of some cone for almost every \(z\),
+with one common stem and \(n\), by exactly the countable cover
+and pressing down argument of that lemma. Its proof only requires
+success on comeagerly many enumerations. Two distinct predecessor
+classes cannot use the same pair. Taking least pairs embeds the
+predecessors into \(\lambda^{<\omega}\times\omega\), so the rank
+of \(b\) is below \(\lambda^+\). Finally apply Theorem 15 to the
+families coding well-orders of type \(b(z)\) on subsets of
+\(\omega\), coding the field and the ordering by words of lengths
+one and two. Almost every \(z\) contains \(\omega\). \(\square\)
+
+This isolates a consequence of the selector hypothesis using only
+ordinal-valued functions. Compare the computation of the image
+of \(\omega_1\) in Mohammadpour–Sargsyan, Theorem 3.22, with their
+different domain, uniformization and regularity hypotheses. Here
+even a failure of the rank equality would obstruct **identity**
+selection only. Theorem 15 allows much larger states.
+
 ## Open question. Internal determinacy
 
-Do both requirements of Theorem 8 hold? The club problem is to obtain
+Do both requirements of Theorem 8 hold? On \(\theta\), can (6)
+be proved for every supremum target when \(\theta\) is regular in
+\(N\)? For arbitrary games on that alphabet the exact test is
+Theorem 15. Corollary 16 tests only the ordinal part of identity
+selection. The general club problem is to obtain
 (3) for general members of \(U_{C_\eta}\)
 beyond the real-surjective case. For selection, seek the table of
 Lemma 5 in \(N\), possibly on a larger canonical alphabet. For

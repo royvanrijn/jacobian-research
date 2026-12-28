@@ -126920,7 +126920,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Games of length omega with move set and payoff in the Berkeley canonical model N.
 
-**Computed obligation progress:** 4 open.
+**Computed obligation progress:** 6 open.
 
 The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.
 
@@ -126929,6 +126929,8 @@ The transfer uses two fixed games and no generic elementarity. It gives an impli
 On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question.
 
 The well-ordered collapse decisions need not belong to N. A construction using other internal states remains possible.
+
+The supremum measure in Proposition 3.12 is obtained by restricting the ambient club filter. Internal quasi-club witnesses require a further argument. Identity selection has a rank test for ordinal codes, with no bound on states imposed for TA.
 
 ### SET-CANONICAL-EXTERNAL-DETERMINACY
 
@@ -127074,12 +127076,94 @@ The well-ordered collapse decisions need not belong to N. A construction using o
 
 **Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
 
+### SET-CANONICAL-ORDINAL-CODES
+
+[Local winning codes for order type and supremum](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** In N, for each infinite well-ordered cardinal and every payoff decided by the supremum and order type of the range, one real comparison and cut matrix per enumeration gives (4) and both selections on the original alphabet. The full club filter equality is not assumed.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-THETA-ORDER
+
+[The order type projection at Theta](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** In N the order type projection of U on each uncountable cardinal is the club filter on omega-one. At Theta of N the same holds for F, even with targets varying with the real trace on the disjoint union as in (9). Neither regularity of Theta nor generic elementarity is assumed.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-THETA-JOINT
+
+[Joint range games at Theta](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** In N the projections of F and U to supremum and order type together agree at singular Theta. If the supremum measure is closed under omega-one indexed intersections, joint equality at Theta is equivalent to supremum equality. This completeness holds if the ambient cofinality exceeds omega-one. Equality on either statistic is equivalent to internal TA for all targets of that statistic.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-LISTING-GAME
+
+[An equivalent selection game on the same ordinal alphabet](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** Under the canonical inputs, arbitrary-state TA on an infinite cardinal is equivalent to II being able to enumerate a permitted relation on the final range for every internal assignment with nonempty sections almost everywhere. Identity selection is equivalent to selecting these relations as functions on comeagerly many enumerations of almost every countable alphabet.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-SELECTOR-RANK
+
+[An ordinal consequence of identity selection](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** For each infinite cardinal lambda in N the order type of the omega-one valued functions modulo U_lambda is at least lambda^+. Equality is equivalent to identity selection for countable ordinal codes, hence necessary for general identity selection. This is not a necessary condition established here for unrestricted states.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
 ### Topic obligations
 
 - **GAP-SET-CANONICAL-INTERNAL-TA** (mathematical; open): Under the canonical model assumptions N satisfies unrestricted Taranovsky determinacy for all nonempty move sets and payoffs in N.
 - **GAP-SET-CANONICAL-QUASI-CLUB** (mathematical; open): In the canonical setting F_{C_eta}=U_{C_eta} for every ordinal eta.
 - **GAP-SET-CANONICAL-CODE-SELECTION** (mathematical; open): Under the canonical assumptions every game on a nonempty X in N admits a selector in N for local ordinary winning strategy codes along some surjection from C_eta to X, on comeagerly many enumerations for almost all countable sets.
 - **GAP-SET-CANONICAL-POWERSET-SELECTION** (mathematical; open): In N every game on X=P(R) admits selection of local winning strategy codes along the identity on X in the sense of Lemma 5.
+- **GAP-SET-CANONICAL-THETA-SUP** (mathematical; open): Under the canonical assumptions, if Theta is regular in N then every target large for the supremum projection of U_Theta is large for the supremum projection of F_Theta.
+- **GAP-SET-CANONICAL-THETA-TA** (mathematical; open): Under the canonical assumptions every payoff on (Theta^N)^omega in N is Taranovsky determined in N with unrestricted states.
 
 Tracked obligations from the catalogue:
 
@@ -127087,3 +127171,5 @@ Tracked obligations from the catalogue:
 - **GAP-SET-CANONICAL-QUASI-CLUB — mathematical; open.** [Does every member of the ambient club trace on each C_eta contain all countable traces of some internal structure?](set-theory/CANONICAL_MODEL_GAMES.md)
 - **GAP-SET-CANONICAL-CODE-SELECTION — mathematical; open.** [Can a larger canonical alphabet supply the local winning codes for each game?](set-theory/CANONICAL_MODEL_GAMES.md)
 - **GAP-SET-CANONICAL-POWERSET-SELECTION — mathematical; open.** [Does selection on P(R) itself hold for every payoff?](set-theory/CANONICAL_MODEL_GAMES.md)
+- **GAP-SET-CANONICAL-THETA-SUP — mathematical; open.** [Can every large supremum target at regular Theta be witnessed by an internal structure?](set-theory/CANONICAL_MODEL_GAMES.md)
+- **GAP-SET-CANONICAL-THETA-TA — mathematical; open.** [Is every game on Theta of N Taranovsky determined internally?](set-theory/CANONICAL_MODEL_GAMES.md)
