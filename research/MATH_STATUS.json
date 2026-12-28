@@ -87714,7 +87714,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Proposition 1, cofactor basis and resultant on a fixed line"
             }
           ]
@@ -87738,7 +87738,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 2, top forms and limiting homogeneous resultant"
             }
           ]
@@ -87762,7 +87762,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Proposition 3, centered power sums in (4)"
             }
           ]
@@ -87786,7 +87786,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 4, primitivity, distinct values on Bessel roots and the two-node recurrence"
             }
           ],
@@ -87819,7 +87819,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 5 through the second radial correction at (5)"
             }
           ]
@@ -87843,7 +87843,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 7 (Moving pairs and the three-moment window)."
             }
           ]
@@ -87867,7 +87867,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 8 (Localization at linear size)."
             }
           ]
@@ -87891,7 +87891,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 9 (Prime in the three degrees)."
             }
           ],
@@ -87926,7 +87926,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 10 (Finite cubic range)."
             },
             {
@@ -87964,7 +87964,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Proposition 12 (Two-prime criterion)."
             }
           ],
@@ -87997,7 +87997,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 11 (Density one for the binary cubic)."
             }
           ],
@@ -88026,11 +88026,11 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
-          "verification_note": "Written proof by the linear coefficient test at each prime power and Schlickewei, Theorem 4.1, applied to the two consecutive degrees. No effective final start. The Pell pairs do not satisfy the full moment conditions.",
+          "verification_note": "Written proof by the linear coefficient test at each prime power and Schlickewei, Theorem 4.1, applied to the two consecutive degrees. The Schlickewei argument is ineffective. Theorem 15 gives a separate explicit cutoff. The Pell pairs do not satisfy the full moment conditions.",
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 13 (Escape from bounded degree)."
             }
           ],
@@ -88063,7 +88063,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 14 (One large prime factor)."
             }
           ],
@@ -88075,6 +88075,145 @@
               "expression": "8",
               "units": "field degree",
               "domain": "Triple at m with m+3=kp, p prime at least 11, 1<=k<p/3."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL",
+          "title": "Effective abc doubles the log log degree obstruction and bounds all starts of degree at most eight",
+          "scope": "For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), d>(Y_2-1)log(Y_2)/(2B). Thus d>=(1-o(1))log log N along growing triples. Degree at most eight is excluded for m>=3^(H_128001)-1.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "proof_type": "written",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written application of the pinned logarithmic radical theorem, Dusart Theorem 5.2 and (28). The consecutive pair excludes d<=8 before using N(N+2)+1=(N+1)^2. The threshold is computable but impractical. Imported checks do not verify this deduction.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+              "locator": "Theorem 15 (Effective radical test)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "lower",
+              "expression": "(Y_2-1)log(Y_2)/(2B) (strict)",
+              "units": "field degree",
+              "domain": "For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), with the binary cubic triple at m=N-1."
+            },
+            {
+              "quantity": "Possible starting order m of a binary cubic triple",
+              "sense": "upper",
+              "expression": "3^(H_128001)-2",
+              "units": "orders",
+              "domain": "Binary cubic triple at m of field degree at most eight, H_t=2^(2^(3*2^(50t)))."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION",
+          "title": "A large prime forces large ramification in a nonunit reduction of a binary cubic triple",
+          "scope": "For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. If prime q>=173 divides j=N,N+1 or N+2, b_q=log_q(3(N+2))<=q/12 and both nodes are nonunits at a place over q, then s=min(v_q(a),v_q(b))<=1/(q-7)+10b_q/q^2 with v_q(q)=1. Thus d>=q-7-10b_q. Such a place exists for the first two degrees and for the last if d>8.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "proof_type": "written",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written comparison of the same extra prime power in the three short coefficient ranges. Opposite residues in the last placement lead to r=4,T=5, then a discrepancy of -167/225 at the next even order. No abc input to the local comparison.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+              "locator": "Lemma 16 (Large prime and local ramification)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "lower",
+              "expression": "q-7-10b_q",
+              "units": "field degree",
+              "domain": "Binary cubic triple at m=N-1, prime q>=173 dividing N(N+1)(N+2), b_q=log_q(3(N+2))<=q/12 and both nodes nonunits at some place over q."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
+          "title": "A binary cubic triple forces field degree at least (2-o(1)) log N",
+          "scope": "For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), d>F_t(N)=Y_2-7-10B/V. In particular d>=(2-o(1))log N. For each integer D_0>=1 no triple with d<=D_0 occurs for m>=3^max(H_128001,2D_0)-1.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "proof_type": "written",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written application of Lemma 16 at the largest prime divisor from Theorem 15. The initial pair handles the small-degree exception of Theorem 14.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+              "locator": "Theorem 17 (Logarithmic degree obstruction)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "lower",
+              "expression": "Y_2-7-10B/V (strict)",
+              "units": "field degree",
+              "domain": "For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), with the binary cubic triple at m=N-1."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET",
+          "title": "Growing offsets exclude binary cubic triples without either resultant test",
+          "scope": "For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. Let N+L=Kp for integers L>=3,K>=1 and prime p>6(L+K). Then d<=2L(2L+1) if the three H_l of Proposition 18 have no common geometric root modulo p, in particular if p does not divide 9(L-1)(L-2)-2. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), a triple is impossible for 2L(2L+1)<=Y_2-7-10B/V with no resultant hypothesis. This includes L<=c sqrt(log N) eventually for each fixed 0<c<1/sqrt(2). No restriction on K modulo three.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "proof_type": "written",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written proof using the row expansion (25), first corrections at a cube-root collision and the intersection length of the cross differences after changing the pivot polynomial. No assertion that a qualifying offset always exists.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+              "locator": "Proposition 18 (Offset criterion)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "upper",
+              "expression": "2L(2L+1)",
+              "units": "field degree",
+              "domain": "Binary cubic triple at m=N-1, N+L=Kp with integers L>=3,K>=1, prime p>6(L+K) and H_L,H_(L-1),H_(L-2) having no common geometric root modulo p."
             }
           ]
         },
@@ -88097,7 +88236,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+              "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
               "locator": "Theorem 6, equations (6) to (10) and the polynomial solution obstruction"
             }
           ],
@@ -88557,7 +88696,7 @@
         "The product-phase cube values in all dimensions n>=2 and at all nonzero algebraic scales are jointly independent over the compact polynomial line and triangle field. The unit square at scale -1 gives gamma+E1(1). Separating gamma and pi over the field generated by e and that sum remains open. Mixed multiplicative differences of noncompact exponential tails reduce to compact boxes. Unmodified values through depth N on a rank rho group require at most N+rho deletions for independence, with no identified exceptional list.",
         "The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.",
         "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.",
-        "With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values."
+        "With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values."
       ],
       "gap_ids": [
         "FACTORIAL-GENERAL-FC",
@@ -528711,8 +528850,25 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
             "locator": "Equations (1) and (2) and the monomial coefficient argument in Proposition 1"
+          }
+        ]
+      },
+      {
+        "id": "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS",
+        "title": "Local prime tests before the bounded-degree finiteness argument",
+        "scope": "For a binary cubic triple at m with N=m+1 and d=[Q(a,b):Q], at each prime q>=11 dividing j=N,N+1 both nodes are nonunits at every place over q. For j=N+2 and d>8 there is at least one such place. In any of these placements with a nonunit place, q>4d+1 and q^h exactly dividing j imply q^h-1<=2d log_q(3j).",
+        "topic": "factorial",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+            "locator": "Theorem 13, proof of (28) through the unique linear minimum, and Theorem 14, The unit calculation through the last paragraph before Reducing the nonunit case to a single valuation"
           }
         ]
       },
@@ -528734,7 +528890,7 @@
           },
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
             "locator": "Theorem 10, certificate criterion and replay instructions"
           }
         ]
@@ -528752,7 +528908,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
             "locator": "Equation (3) and its coefficient proof"
           }
         ]
@@ -528770,7 +528926,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
             "locator": "Separation for the binary quadratic, irreducibility of Z_N"
           }
         ],
@@ -528808,7 +528964,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
             "locator": "Separation for the binary quadratic, choice of p in the primitivity argument"
           }
         ],
@@ -528829,11 +528985,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+            "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
             "locator": "Remaining question"
           }
         ],
-        "next_action": "For the binary cubic, apply (28) to N=m+1 and N+1 and the resultant (R) to the last degree in Theorem 14. A growing sequence of triples requires field degree tending to infinity and every prime factor of each degree j=N,N+1,N+2 at most sqrt(3j). Control the nonunit reductions at j=kp with 3k>=p where higher powers change (31), or compare both columns near the scaled Laguerre zeros in Theorem 8. The bounded-degree exclusion has no numerical cutoff. Theorem 11 gives density zero."
+        "next_action": "For the binary cubic, use (43) and Proposition 18. Growing triples require d>=(2-o(1))log N, have no offset 3<=L<=c sqrt(log N) with N+L=Kp, p>6(L+K) for any fixed c<1/sqrt(2) eventually, and all prime factors of each j=N,N+1,N+2 at most sqrt(3j). Address starts without qualifying offsets. Control smaller positive valuations at j=kp with 3k>=p beyond Lemma 16, or compare both columns near the scaled Laguerre zeros in Theorem 8. Theorem 11 gives density zero."
       },
       {
         "id": "EXT-HODGE-LATTICE-UNIQUENESS",
@@ -821456,7 +821612,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "The first three orders, formal change of variable in (3)"
         }
       },
@@ -821471,7 +821627,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Proposition 1, cofactor basis and resultant on a fixed line"
         }
       },
@@ -821485,7 +821641,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 2, top forms and limiting homogeneous resultant"
         }
       },
@@ -821500,7 +821656,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Proposition 3, centered power sums in (4)"
         }
       },
@@ -821517,7 +821673,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 4, primitivity, distinct values on Bessel roots and the two-node recurrence"
         }
       },
@@ -821531,7 +821687,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 5 through the second radial correction at (5)"
         }
       },
@@ -821545,7 +821701,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 7 (Moving pairs and the three-moment window)."
         }
       },
@@ -821560,7 +821716,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 8 (Localization at linear size)."
         }
       },
@@ -821575,7 +821731,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 9 (Prime in the three degrees)."
         }
       },
@@ -821592,7 +821748,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 10 (Finite cubic range)."
         }
       },
@@ -821607,7 +821763,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Proposition 12 (Two-prime criterion)."
         }
       },
@@ -821623,7 +821779,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 11 (Density one for the binary cubic)."
         }
       },
@@ -821641,7 +821797,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 13 (Escape from bounded degree)."
         }
       },
@@ -821658,8 +821814,85 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 14 (One large prime factor)."
+        }
+      },
+      {
+        "id": "DERIVE-SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS",
+        "premises": [
+          "SRC-FACTORIAL-FLAT-TOP-DIVIDED-DIFFERENCE",
+          "FACTORIAL-FLAT-TOP-GROUP-FIBRES",
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES"
+        ],
+        "conclusion": "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+          "locator": "Theorem 13, proof of (28) through the unique linear minimum, and Theorem 14, The unit calculation through the last paragraph before Reducing the nonunit case to a single valuation"
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL",
+        "premises": [
+          "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS",
+          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "EXT-FACTORIAL-DUSART-THETA-AND-PI"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+          "locator": "Theorem 15 (Effective radical test)."
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION",
+        "premises": [
+          "SRC-FACTORIAL-FLAT-TOP-DIVIDED-DIFFERENCE",
+          "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+          "locator": "Lemma 16 (Large prime and local ramification)."
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
+        "premises": [
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL",
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+          "locator": "Theorem 17 (Logarithmic degree obstruction)."
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET",
+        "premises": [
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
+          "locator": "Proposition 18 (Offset criterion)."
         }
       },
       {
@@ -821673,7 +821906,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "locator": "Theorem 6, equations (6) to (10) and the polynomial solution obstruction"
         }
       },
@@ -836075,7 +836308,7 @@
             {
               "path": "arithmetic/sources/dusart-primes-1002.0442v1.pdf",
               "sha256": "3f11eca84613ad00e6a447f99b318d5c3d76e360283efcc6d3eebdda25ff3923",
-              "locator": "Theorem 6.9, (6.5), pp. 9–10"
+              "locator": "Theorem 6.9, (6.5), pp. 9–10 and Theorem 5.2, pp. 4–5"
             }
           ],
           "uses": [
@@ -836182,6 +836415,15 @@
                 "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
                 "ARITH-ERDOS977-FACTORIAL-SHIFTS"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "locator": "Theorem 15, Dusart Theorem 5.2, k=2, eta=0.2 for x>=3594641",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FACTORIAL-DUSART-THETA-AND-PI",
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -836189,7 +836431,7 @@
           "citation_aliases": [],
           "id": "EXT-PAPER-ARXIV-1002-0442",
           "title_status": "source_title",
-          "verification_basis": "Theorems 6.9, 6.10 and 6.11 checked in the primary preprint for prime counting and the upper bounds on the two sums over primes."
+          "verification_basis": "Theorems 6.9, 6.10 and 6.11 checked in the primary preprint for prime counting and the upper bounds on the two sums over primes. For the binary cubic, Theorem 5.2 and its table for theta on pp. 4–5 were inspected. The analytic estimates are imported."
         },
         {
           "title": "The Amazing Image Conjecture",
@@ -930128,6 +930370,15 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
                 "ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "locator": "Theorem 15, logarithmic bound for 1+N and 1+N(N+2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL"
               ]
             }
           ],
@@ -1322720,7 +1322971,7 @@
         },
         {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "28b4fe4b83ac7e450b1924fdc2f75c15b2eeab1f951152d66632afeb589b1c01",
+          "sha256": "889a1b3db81cb2462aab8149d3a0fb6331c5044bbdc22f35f93a088d7f072170",
           "role": "proof",
           "claims": [
             "FACTORIAL-FLAT-TOP-RANK-ONE-INTERPOLATION",
@@ -1322739,14 +1322990,21 @@
             "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
             "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY",
             "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DEGREE-ESCAPE",
-            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR"
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET",
+            "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS"
           ],
           "dependencies": [
             "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS",
             "EXT-FILASETA-TRIFONOV-BESSEL-IRREDUCIBILITY",
             "EXT-NAGURA-THREE-HALVES-INTERVAL",
             "EXT-MATOMAKI-RADZIWILL-REAL-SHORT-MEANS",
-            "EXT-ARITH-SCHLICKEWEI-FIXED-PLACES-SUBSPACE-THEOREM"
+            "EXT-ARITH-SCHLICKEWEI-FIXED-PLACES-SUBSPACE-THEOREM",
+            "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+            "EXT-FACTORIAL-DUSART-THETA-AND-PI"
           ],
           "gaps": [
             "GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW"
@@ -1322755,7 +1323013,7 @@
             {
               "locator": "Proposition 1 (Rank one and interpolation).",
               "kind": "proposition",
-              "line": 74,
+              "line": 78,
               "title": "Proposition 1 (Rank one and interpolation).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-RANK-ONE-INTERPOLATION"
@@ -1322765,7 +1323023,7 @@
             {
               "locator": "Theorem 2 (Independent groups).",
               "kind": "theorem",
-              "line": 134,
+              "line": 138,
               "title": "Theorem 2 (Independent groups).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-GROUP-FIBRES"
@@ -1322775,7 +1323033,7 @@
             {
               "locator": "Proposition 3 (Two groups at start one).",
               "kind": "proposition",
-              "line": 188,
+              "line": 192,
               "title": "Proposition 3 (Two groups at start one).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-TWO-GROUP-INITIAL"
@@ -1322785,7 +1323043,7 @@
             {
               "locator": "Theorem 4 (Three moments suffice for two quadratic coefficients).",
               "kind": "theorem",
-              "line": 227,
+              "line": 231,
               "title": "Theorem 4 (Three moments suffice for two quadratic coefficients).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-QUADRATIC-TRIPLES"
@@ -1322795,7 +1323053,7 @@
             {
               "locator": "Theorem 5 (Compact limits and escape).",
               "kind": "theorem",
-              "line": 285,
+              "line": 289,
               "title": "Theorem 5 (Compact limits and escape).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-COMPACT-PAIRS"
@@ -1322805,7 +1323063,7 @@
             {
               "locator": "Theorem 6 (An explicit window at every start).",
               "kind": "theorem",
-              "line": 369,
+              "line": 373,
               "title": "Theorem 6 (An explicit window at every start).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW"
@@ -1322815,7 +1323073,7 @@
             {
               "locator": "Theorem 7 (Moving pairs and the three-moment window).",
               "kind": "theorem",
-              "line": 541,
+              "line": 545,
               "title": "Theorem 7 (Moving pairs and the three-moment window).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-MOVING-PAIRS"
@@ -1322825,7 +1323083,7 @@
             {
               "locator": "Theorem 8 (Localization at linear size).",
               "kind": "theorem",
-              "line": 701,
+              "line": 705,
               "title": "Theorem 8 (Localization at linear size).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCALIZATION"
@@ -1322835,7 +1323093,7 @@
             {
               "locator": "Theorem 9 (Prime in the three degrees).",
               "kind": "theorem",
-              "line": 837,
+              "line": 841,
               "title": "Theorem 9 (Prime in the three degrees).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME"
@@ -1322845,7 +1323103,7 @@
             {
               "locator": "Theorem 10 (Finite cubic range).",
               "kind": "theorem",
-              "line": 926,
+              "line": 930,
               "title": "Theorem 10 (Finite cubic range).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RANGE"
@@ -1322855,7 +1323113,7 @@
             {
               "locator": "Theorem 11 (Density one for the binary cubic).",
               "kind": "theorem",
-              "line": 987,
+              "line": 991,
               "title": "Theorem 11 (Density one for the binary cubic).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY"
@@ -1322865,7 +1323123,7 @@
             {
               "locator": "Proposition 12 (Two-prime criterion).",
               "kind": "proposition",
-              "line": 1030,
+              "line": 1034,
               "title": "Proposition 12 (Two-prime criterion).",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES"
@@ -1322875,25 +1323133,67 @@
             {
               "locator": "Theorem 13 (Escape from bounded degree).",
               "kind": "theorem",
-              "line": 1404,
+              "line": 1408,
               "title": "Theorem 13 (Escape from bounded degree).",
               "nodes": [
-                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DEGREE-ESCAPE"
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DEGREE-ESCAPE",
+                "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS"
               ],
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "Theorem 14 (One large prime factor).",
               "kind": "theorem",
-              "line": 1451,
+              "line": 1457,
               "title": "Theorem 14 (One large prime factor).",
               "nodes": [
-                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR"
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR",
+                "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 15 (Effective radical test).",
+              "kind": "theorem",
+              "line": 1862,
+              "title": "Theorem 15 (Effective radical test).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 16 (Large prime and local ramification).",
+              "kind": "lemma",
+              "line": 1922,
+              "title": "Lemma 16 (Large prime and local ramification).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 17 (Logarithmic degree obstruction).",
+              "kind": "theorem",
+              "line": 2095,
+              "title": "Theorem 17 (Logarithmic degree obstruction).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 18 (Offset criterion).",
+              "kind": "proposition",
+              "line": 2124,
+              "title": "Proposition 18 (Offset criterion).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET"
               ],
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "The divided difference, finite fibres, sharp initial and binary cases, moving roots and explicit general window use different arguments. The one-coordinate theorem supplies the specialization for generic directions. Theorems 7 to 10 separate the moving-pair region, necessary cubic localization, prime family and finite test. Proposition 12 bounds the field degree using the unit intersection and excludes triples with a second prime. Theorem 11 counts the remaining starts. Theorem 13 bounds prime powers and excludes growing triples of bounded degree. Theorem 14 uses all reductions of the pair at one large prime factor and a symmetric quartic resultant."
+          "explanation": "The divided difference, finite fibres, sharp initial and binary cases, moving roots and explicit general window use different arguments. The one-coordinate theorem supplies the specialization for generic directions. Theorems 7 to 10 separate the moving-pair region, necessary cubic localization, prime family and finite test. Proposition 12 bounds the field degree using the unit intersection and excludes triples with a second prime. Theorem 11 counts the remaining starts. Theorem 13 bounds prime powers and excludes growing triples of bounded degree. Theorem 14 uses all reductions of the pair at one large prime factor and a symmetric quartic resultant. Theorem 15 gives an effective threshold with the three-degree radical. Lemma 16 and Theorem 17 strengthen the degree growth to logarithmic. Proposition 18 removes both resultant tests for short offsets."
         },
         {
           "path": "factorial/image-rigidity/flat_top_binary_cubic_triples.py",

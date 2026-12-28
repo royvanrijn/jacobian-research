@@ -37,8 +37,12 @@ Here are the distinctions that matter for longer runs.
   A [single large prime factor](#a-large-prime-factor-in-any-of-the-three-degrees)
   \(p>\sqrt{3j}\) of \(j=m+1\) or \(m+2\) also suffices, and
   the same holds at \(j=m+3\) for all sufficiently large starts.
-  Along growing triples the field degree would tend to infinity,
-  both nodes would have linear size and one would approach the
+  With \(N=m+1\), [effective abc and the local rows](#effective-degree-bounds-from-three-consecutive-degrees)
+  force \([\mathbb Q(a,b):\mathbb Q]\ge(2-o(1))\log N\)
+  along growing triples. This [excludes offsets](#short-offsets-without-the-two-resultant-tests)
+  \(3\le L\le c\sqrt{\log N}\) for fixed \(c<1/\sqrt2\)
+  when \(N+L=Kp\) with prime \(p>6(L+K)\).
+  Both nodes would have linear size and one would approach the
   scaled Laguerre zeros in each complex embedding.
 * In every dimension an explicit window works for arbitrary coefficients.
   If \(s\) counts the distinct values among **all** \(a_i\), including zero
@@ -1449,6 +1453,8 @@ product of absolute values is
 Thus the theorem with exponent \(1/2\) puts all sufficiently large
 such vectors in finitely many proper rational subspaces. Each line
 contains at most one. This argument supplies no numerical final start.
+[Theorem 15](#effective-degree-bounds-from-three-consecutive-degrees)
+gives an effective alternative using the local inequality (28).
 
 ## A large prime factor in any of the three degrees
 
@@ -1846,6 +1852,462 @@ valuation.
 
 This excludes all nonunit cases and proves Theorem 14.
 
+## Effective degree bounds from three consecutive degrees
+
+Write \(U=\log N\), with natural logarithms. The three degrees use
+a **single** prime product, even at the common factor 2 of the outer
+degrees. The height to compare with this product is \((N+1)^2\).
+First we use (28) with this radical, then improve the order
+of magnitude by comparing all three rows at the same prime.
+From Theorems 13 and 14 we need only the local test (28) and
+the existence of a nonunit place. The Schlickewei argument and
+the exclusion for small multipliers in Theorem 14 are unnecessary.
+
+**Theorem 15 (Effective radical test).**
+For any integer \(t\ge128001\) put
+\[
+ \eta=64000/t,\quad \mathcal H_t=2^{\,2^{3\cdot 2^{50t}}},\quad
+ B=\log(3(N+2)),\quad V=\log(U/3),\quad
+ Y_r=\frac{r(1-\eta)U}{1+0.2/V^2}\quad(r=1,2).
+\]
+For \(U\ge \mathcal H_t\) every binary cubic triple satisfies
+\[
+                 d>\frac{(Y_2-1)\log Y_2}{2B}.                    \tag{36}
+\]
+In particular \(d\ge(1-o(1))\log\log N\). There is **no** triple
+of degree at most eight for
+\[
+                      m\ge 3^{\mathcal H_{128001}}-1.                     \tag{37}
+\]
+This is a computable exclusion threshold, with no assertion that
+there is a last example or that the range below it is feasible to search.
+
+Use [OpenAI's logarithmic radical bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean)
+at revision `0a7d702b` (declaration `log_radical_bound` in the solution). The [statement and constants](../../arithmetic/sources/openai-effective-abc-challenge-0a7d702b.lean)
+are at lines 12, 21–28 and 57–64. See the [arithmetic note](../../arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum)
+for the import and verification scope. Here \(0<\eta<1/2\) and
+\(\lceil64000/\eta\rceil=t\), giving exactly \(\mathcal H_t\) as threshold
+on the **logarithm** of the sum. Apply the result to
+\[
+     1+N=N+1,\qquad
+     N(N+2)+1=(N+1)^2 .
+\]
+Both sums are positive and primitive since one summand is 1.
+For \(r=1,2\), respectively, the radical of the product of the
+three entries is exactly \(\operatorname{rad}\prod_{i=0}^r(N+i)\).
+If \(q_r\) is the largest prime divisor of that product then
+\[
+ r(1-\eta)U < \log\operatorname{rad}\Big(\prod_{i=0}^r(N+i)\Big)
+               \le\vartheta(q_r),\qquad
+ \vartheta(x)=\sum_{p\le x,\ p\ {\rm prime}}\log p .
+\]
+By [Dusart, Theorem 5.2, \(k=2,\ \eta_2=0.2\), pp. 4–5](../../arithmetic/sources/dusart-primes-1002.0442v1.pdf#page=4),
+\(\vartheta(x)\le x(1+0.2/\log^2 x)\) for \(x\ge3594641\).
+We have \(U\ge e^{100}\), \(V>98\), \(B\le U+2\), and
+\(Y_r>U/3\). Applying the estimate at \(Y_r\) gives \(q_r>Y_r\).
+
+If \(q_r>4d+1\), apply (28) at a degree divisible by \(q_r\),
+initially with \(r=1\). This gives \(d>(Y_r-1)\log Y_r/(2B)\).
+For \(q_r\le4d+1\) the same follows from \(d\ge(q_r-1)/4\)
+and \(2\log Y_r\le2\log(2U)<B\). Already for \(r=1\) this lower
+bound exceeds eight, since \(Y_1-1>U/4,\ V>98,\ B\le U+2\).
+Thus Theorem 14 allows \(r=2\), proving (36). Taking \(t=128001\)
+proves (37), since \(N=m+1\) and \(\log 3>1\). This also makes
+the last placement of the large-prime exclusion in Theorem 14 effective.
+
+For a completely specified moving bound take
+\(t=\max\{i\in\mathbb Z:i\ge128001,\ \mathcal H_i\le U\}\) when nonempty.
+Then \(t\to\infty\), \(Y_r/U\to r\), \(B/U\to1\), and
+\(\log Y_r/\log U\to1\). The leading constant from (28) is
+therefore \(1/2\) with two degrees and 1 with three.
+
+### The same jump in adjacent rows
+
+**Lemma 16 (Large prime and local ramification).**
+Suppose \(q\ge173\) is a prime dividing \(j\in\{N,N+1,N+2\}\).
+Put \(b_q=\log_q(3(N+2))\) and assume \(b_q\le q/12\).
+At any place over \(q\) where both nodes of a triple are nonunits,
+\[
+  s=\min(v_q(a),v_q(b))\le\frac1{q-7}+\frac{10b_q}{q^2},
+  \qquad d\ge q-7-10b_q .                                        \tag{38}
+\]
+Here \(v_q(q)=1\). For the first two degrees every place works.
+For the last degree at least one works if \(d>8\), by the unit
+calculation of Theorem 14.
+
+Suppose \(s\) exceeds the stated upper bound. In the three rows
+\(n=j+l\), the shifts \(l\) are three consecutive integers in
+\([-2,2]\) including zero. For \(c_e=[w^e]Z_n\) minimize
+\[
+  W_l(e)=(e-1)s+v_q\binom ne-v_q(n)
+                     -\sum_{u=2}^e v_q(3n-u),\qquad 1\le e\le n.  \tag{39}
+\]
+This is \((e-1)s+v_q(c_e/c_1)\), with \(W_l(1)=0\).
+A unique minimum at 1 is impossible. A unique minimum at \(e\)
+forces the divided difference of \(w^e\) to vanish on the scaled
+residue nodes, as in Theorem 9.
+
+For \(e\ge q^2/4\) the sum in (39) is at most
+\((e-1)/(q-1)+b_q\) by counting multiples. Since \(v_q(n)\le b_q\)
+and \(10(e-1)/q^2>2\), these weights are positive. Below this
+cutoff the multiples counted have \(u=3l+kq\), with \(k\ge1\)
+apart from \(k=0\) for \(l>0\). There is at most one **positive**
+multiple \(i=rq<q^2/4+6\), \(i\le j+4\), with
+\(T=v_q(3j-i)\ge2\). Indeed \(i\) is specified modulo \(q^2\),
+and \(3j-i>0\). Its extra valuation \(T-1\) enters row \(l\)
+at \(M_l=i+3l\). These same \(i,T\) work for every row in
+which the extra valuation occurs.
+
+For \(l\ne0\) set
+\(k_l(e)=\lfloor(e+\max(0,-3l))/q\rfloor\). For \(e<q^2/4\),
+\[
+ W_l(e)\ \ge\ (e-1)s-k_l(e)-(T-1)\mathbf1_{e\ge M_l}.             \tag{40}
+\]
+Omit the last term if \(i\) is absent or \(3\mid i\).
+For \(l<0\) just count the multiples. For \(l>0\), write
+\(h=v_q(j)\). When \(e\ge3l\), the term \(u=3l\) costs \(h\).
+In \(\binom{j+l}e\) the levels \(q^2,\ldots,q^h\) each return
+one, since \(j+l\) has residue \(l<e<q^2\) at each such level.
+At level \(q\) another one is returned if \(e\bmod q>l\).
+These carry counts follow by subtracting the factorial floors.
+If \(e\bmod q\le l\), then \(\lfloor(e-3l)/q\rfloor
+=\lfloor e/q\rfloor-1\), saving one in the positive multiples.
+For \(e<3l\) there is no cost. Finally, if \(3\mid i\), then
+\(h=1\) since \(0<i<q^2\), and for \(e\ge M_l\) the residue
+of \(n\) at each of \(q^2,\ldots,q^T\) is \(i/3+l\) in
+\([0,e)\). These carries cancel the entire extra valuation.
+
+For \(e\ge2\), \((e-1)s-k_l(e)>0\) since for \(k_l(e)=k\ge1\)
+we have \(e-1\ge kq-7\). Hence a triple requires the extra
+valuation with \(3\nmid i\). Now \(j\bmod q^2\) is either
+\((i+q^2)/3\) or \((i+2q^2)/3\), so \(j\ge q^2/3\) and
+\(h=1\). All \(M_l\) exist and are below \(q^2/3\).
+For each \(l\ne0\) the extra valuation must occur below the cutoff,
+or 1 wins alone. At \(M_l\) equality holds in (40). Indeed
+\(n\bmod q^2>M_l\) and the binomial valuation is zero for
+\(l<0\) and one for \(l>0\), by the units digits. Thus
+\[
+             W_l(M_l)=(i+3l-1)s-r-T+1\le0 .                     \tag{41}
+\]
+To see both the inequality and uniqueness among \(e\ge2\) of
+any nonpositive minimum, note that \(k_l(M_l)=r\).
+For \(e>M_l\) in the same block the bound strictly increases.
+For \(k_l(e)=r+k,\ k\ge1\), we have \(e-M_l\ge kq-6\),
+so \((e-M_l)s>k\). This proves the assertion. In particular
+\(s\le(r+T-1)/(rq-7)\le b_q/(q-7)<1/10\).
+
+For \(l=0\) the short weights with \(2\le e<q\) are positive,
+by the factor \(j\) in the binomial. For \(q\le e<q^2/4\) use
+\[
+ W_0(e)\ge(e-1)s-1-\lfloor e/q\rfloor-(T-1)\mathbf1_{e\ge i}.
+\]
+At \(i\) the binomial is a unit by the two digits, so
+\(W_0(i)=(i-1)s-r-T\). This value is negative, since by
+(41) for a shift \(l=\pm1\) it is at most \(-1+3s<0\).
+The equality at \(i\) uses only \(i<q^2/3\) and the direct
+count through \(i\), so negativity itself places \(i\) below
+the cutoff. Before \(i\), the bound for \(e\ge q\) is at least
+\((q-1)s-2>-1+3s\). After \(i\) the same block comparison
+as in (41) gives a strict increase over \(W_0(i)\).
+
+For shifts \(0,1,2\), (41) is strict at \(l=1\). For
+\(-1,0,1\) it is strict at \(l=-1\). Thus the scaled nodes
+would annul the divided differences of two coprime powers
+\(i,i\pm3\), impossible. For \(-2,-1,0\) the same argument
+works unless \(W_{-1}(i-3)=0\). Then \(W_{-2}(i-6)=-3s\)
+and \(W_0(i)=-1+3s\). The powers \(i-6,i\) have gcd dividing
+2. The only possibility is even \(r\) and opposite nonzero
+scaled residues. This exception needs more than the lowest powers.
+
+#### Opposite residues in the last placement
+
+Put \(z=(a-b)/2,\ w=(a+b)/2\), so \(v_q(z)=s,\ v_q(w)>s\).
+Write \(D_e=[a,b]X^e\). Relative to \(z^{e-1}\), this is
+\[
+  \sum_{\substack{0\le k<e\\k\equiv e-1\bmod 2}}
+                  \binom ek(w/z)^k .                             \tag{42}
+\]
+In row \(-2\) put \(M=i-6\). Apart from \(M\), the next
+weight is at least \(s\) higher, by (40) and \(qs-1>7s\).
+Since \(M\equiv-6\bmod q\), (42) forces \(v_q(w)\ge2s\).
+For \(e=i\), the coefficients of (42) for \(k<q\) are
+divisible by \(q\) since \(q\mid i\) and \(k\) is odd.
+Hence this term in row zero gains at least
+\(\min(1+s,qs)=1+s\) over its weight, reaching at least \(4s\).
+
+In row zero the only candidates now are 1 and \(q\), of actual
+relative valuations 0 and \((q-1)s-2\). Indeed \(r\ge2\), so
+the latter weight is exact by the two digits and \(D_q/z^{q-1}\)
+is a unit. Before \(i\) all other weights exceed the smaller of
+the two. For \(i<e<i+q\) below the cutoff the binomial contributes
+at least one, so the weight is at least \(4s\). From \(i+q\)
+onward below the cutoff the weight is at least
+\(-1+3s+qs-1=W_0(q)+4s\). Thus
+\[
+ s=\frac2{q-1}=\frac{r+T-1}{rq-4},\qquad
+ T-1=r+\frac{2r-8}{q-1}.
+\]
+As \(2\le r<q/4+6/q\), integrality forces \(r=4,\ T=5\).
+
+We finish this tie explicitly. In the following expansions errors
+\(o(z^k)\) have valuation strictly above \(ks\). Coefficients in
+the same row satisfy
+\[
+           c_{e+1}/c_e=(n-e)/((e+1)(3n-e-1)).
+\]
+In row \(-2\) divide by \(c_M z^{M-1}\). Through valuation
+\(s\) only \(M,M+1\) enter. The coefficient ratio reduces to
+\(4/5\), giving \(-6w/z+(4/5)z=o(z)\), or
+\(w=\gamma z^2+o(z^2)\), \(\gamma=2/15\).
+
+In rows zero and \(-1\) divide by the respective linear coefficients.
+Write \(\alpha=c_q/c_1\) in row zero and \(\beta=c_{i-3}/c_1\)
+in row \(-1\). Through valuation \(2s\) the equations are
+\[
+\begin{aligned}
+ 0&=1+A z^2+\alpha z^{q-1}+o(z^2),\\
+ 0&=1+D z^2+\beta z^{4(q-1)}(1+E z^2)+o(z^2),\\
+ A&=\gamma/2+1/18,\qquad D=2\gamma/5+1/30,\qquad
+ E=6\gamma^2-2\gamma+1/2 .
+\end{aligned}
+\]
+For clarity, in either row the low powers \(1,2,3\) use
+\(D_2=2w,\ D_3=z^2+3w^2\). The low ratios \(c_2/c_1,c_3/c_1\)
+reduce to \(1/4,1/18\) and \(1/5,1/30\), respectively.
+At \(q\) the correction in (42) vanishes through this precision.
+At \(i-3\) the quadratic correction has coefficient
+\(\binom{-3}2=6\), and the next two coefficient ratios relative
+to \(c_{i-3}\) reduce to \(1,1/2\). Formula (42) at \(i-2\)
+gives the term \(-2\gamma\). To check truncation, in row zero
+between \(q\) and \(2q\) the interior binomials cost an extra one,
+and the next pre-jump block starts at weight \(2qs-s-3=1+s\).
+The terms from \(i\) on have already been bounded by at least
+\(4s\) for the short weights. In row \(-1\) the blocks before the jump
+apart from the initial one start at weight at least \((q-4)s-1=1-3s\).
+After the jump the next block costs at least \(qs-1\) extra.
+The tail \(e\ge q^2/4\) in (39) has weight at least
+\((1/2-10/q^2)b_q>2s\) since \(b_q\ge1\).
+
+The two equations imply that the rational unit
+\(\beta/\alpha^4\) reduces to \(-1\), hence differs from
+\(-1\) by valuation at least one. Substitution would give
+\(D-4A-E=0\bmod q\), whereas its value is \(-167/225\).
+This contradiction explains the safe lower limit on \(q\).
+Finally \(s\ge1/d\) by ramification. Inverting the upper bound
+on \(s\) with \(1/(1+x)\ge1-x\) proves (38).
+
+**Theorem 17 (Logarithmic degree obstruction).**
+With the notation and threshold of Theorem 15, every triple satisfies
+\[
+ \boxed{\displaystyle
+ d>F_t(N):=\frac{2(1-64000/t)U}{1+0.2/V^2}
+                      -7-\frac{10B}{V}.}                         \tag{43}
+\]
+In particular \(d\ge(2-o(1))\log N\). Indeed \(d>8\) by
+Theorem 15. Use \(q=q_2>Y_2>U/3\), so \(q\ge173\) and
+\(b_q\le B/V\le (U+2)/98<q/12\). Lemma 16 applies at a
+nonunit place, proving (43). The moving choice of \(t\) in
+Theorem 15 gives the limit. Even with \(t=128001\), (43)
+exceeds \(U/2\), so for any integer degree cap \(D_0\ge1\)
+one may exclude all \(m\ge3^{\max(\mathcal H_{128001},2D_0)}-1\).
+The bound concerns the field of the ordered pair, allowing both
+nodes to vary with the start.
+
+## Short offsets without the two resultant tests
+
+Directly from (19) and (36), under the hypotheses of Proposition 12
+a triple is impossible if
+\[
+             (4L+3)^2\le (Y_2-1)\log Y_2/(2B).
+\]
+Thus every fixed \(c<1/4\) works eventually for
+\(4\le L\le c\sqrt{\log\log N}\). One can replace the right
+side by \(F_t(N)\) using (43). In fact both the exceptional primes
+and the degree loss in (19) can be reduced.
+
+**Proposition 18 (Offset criterion).**
+Let \(N+L=Kp\), with integers \(L\ge3,\ K\ge1\) and prime
+\(p>6(L+K)\). There is no restriction modulo three on \(K\).
+If \(H_L,H_{L-1},H_{L-2}\) have no common root modulo \(p\)
+over the algebraic closure, a triple requires
+\[
+                         d\le 2L(2L+1).                           \tag{44}
+\]
+The root hypothesis holds if
+\[
+                       p\nmid 9(L-1)(L-2)-2 .                    \tag{45}
+\]
+In particular for \(U\ge \mathcal H_t\) there is **no** triple whenever
+\(2L(2L+1)\le F_t(N)\), with no resultant hypothesis. This
+covers \(3\le L\le c\sqrt{\log N}\) eventually for every
+\(0<c<1/\sqrt2\).
+
+Indeed the common root of two adjacent \(H_l,H_{l-1}\), if
+present, must be
+\[
+        -(3l-1)(3l-2)/(l-1)=-9l-2/(l-1)
+\]
+by (21) and the calculation of \(sH_l\) at a root of \(H_{l-1}\)
+in Proposition 12. Comparing \(l=L,L-1\) gives (45) as a sufficient
+test. Under the numerical exclusion in the proposition,
+\(4L^2\le F_t(N)<2U\), while \(p^2>6(N+L)\) implies
+\(p>9L^2\). Thus (45) is automatic. The limit follows from
+(43) with the moving \(t\). Even outside this range, for each
+\(L\ge3\) the possible exceptional primes have a product at most
+\(9(L-1)(L-2)-2\), independently of \(K\). For instance across
+**all** \(N\) there are fewer than \(3L^2/2\) candidate pairs
+\((K,p)\) failing (45) for that \(L\), since \(K<p/6\) and
+the sum of the distinct prime divisors is at most their product.
+This replaces the exceptional count using (22) for these offsets.
+It does not produce an offset at every start.
+
+Both former exceptions can actually occur in this test. For \(L=4\)
+the integer in (45) is 52. At \(p=443\)
+one has \(H_4(111)=H_3(111)=0\bmod p\) since \(111=-110/3\bmod p\)
+and substitution gives \(H_3(111)=0\bmod p\). For \(K=7,\ p=193\)
+we have \(84^2+84+1=0\bmod p\) and \(G_7(98)=G_7(84\cdot98)=0\bmod p\),
+by substitution in
+\(G_7=T^6-84T^5+3150T^4-67200T^3+856800T^2-6168960T+19535040\).
+Thus the first prime divides \(E_4\), the second divides \(J_7\).
+For \(K=7,\ L=4\) both give (44), namely \(d\le72\).
+These examples concern the tests alone.
+
+### Two nonunits, including the cube-root collision
+
+We prove the local exclusion without \(J_K\). Retain (24)–(26)
+and their notation. The coefficient identities there require
+only \(p>6(L+K)\) and \(l=L,L-1,L-2\ge1\). In particular
+\(B\) in (25) has simple roots and \(C\) is nonzero at them.
+For \(s>1/p\) the argument following (24) is unchanged.
+
+For \(0<s<1/p\) the minimizing powers \(Kp-3l\) force both
+valuations to equal \(s\) and the residue of \(b/a\) to be a
+primitive cube root if they do not already contradict each other.
+At \(w=a,b\), separate the terms \(r\le2l\) of (24) as in (25).
+This gives
+\[
+ \frac{Z_{Kp-l}(w)}{w^{Kp-3l}}
+     =H_l(w)\sum_{i=0}^{K-1}b_i(p/w^p)^i+o(w)
+\]
+where the error has valuation strictly above \(s\).
+Indeed the coefficient errors in the unit parts cost at least one.
+For \(r>2l\) the relative valuation is at least
+\((i+1)(1-ps)+(p+2l-r)s>s\). The sum is a unit with
+constant term one and is the same in all rows. Taking ratios to
+the first row and dividing by \(a^{3i}\) for the next rows
+\(i=1,2\), we get equality at \(z=1,b/a\) up to valuation
+strictly above \(s\) of the normalized functions \(U_i\)
+following (26), with \(a\) replacing \(\rho\). But
+\(U_2-U_1^2\) has first term a unit times \(a z^7\).
+The two residues have distinct seventh powers, a contradiction.
+
+For \(s=1/p\) use \(\nu=pv_p\), so \(\nu(\rho)=1\).
+When \(\Delta F_1^*\) is a unit, (27) and its proof apply
+unchanged, since \(3L-3\ge6\). Otherwise \(v/u\) reduces to
+a primitive cube root. The calculation of \(U_2-U_1^2\) after
+(26) gives
+\[
+       \min_i\nu(\Delta F_i^*)\le1,\qquad
+       \nu(W(u)),\nu(W(v))\ge3L-7\ge2.
+\]
+Let \(x,y\) be the simple roots of \(B\) lifting
+\(\bar u^p,\bar v^p\) in an unramified extension. Then
+\(\nu(u^p-x),\nu(v^p-y)\ge3L-7\). For both \(l=L-1,L-2\)
+the valuations of \(\Delta V_l\) equal the **same** number
+\(\epsilon\), zero if \(C(x),C(y)\) differ modulo \(p\)
+and one otherwise. Indeed \(v-u\) is a unit, and in the second
+case the constant terms agree through precision \(\nu\ge2\)
+while \(g_l(\rho z)\) has linear term \(\rho z\,l/(3l+1)\).
+
+Put \(w_0=\nu(W(u))\). In (26) both displayed terms must
+have equal valuation, since \(3(L-i)+\epsilon<3L\). Thus
+\[
+ \nu(\Delta F_1^*)=\nu(\Delta F_2^*)+3,\qquad
+ \nu(\Delta F_2^*)=1,\qquad w_0=3L-7+\epsilon .
+\]
+For the middle equality use the exact valuation one of
+\(\Delta(U_2-U_1^2)\), since the first equality gives
+\(\nu(\Delta U_1)\ge3\). Consequently
+\(\nu(W(v))=w_0\) as well.
+
+Let \(R=v/u\), and lift its residue to the cube root \(\xi\).
+The first normalized function gives, with errors of \(\nu\ge2\),
+\[
+ R^3=1-(c_{L-1}-c_L)\rho(v-u)+O(\rho^2),\qquad
+ c_l=2l/(3l-1).
+\]
+It follows that \(\nu(R-\xi)\ge1\), hence
+\(v^p=\xi^p u^p+O(\rho^p)\) by the binomial theorem.
+Also \(y-\xi^p x\) is zero modulo \(p\) by unramifiedness.
+Taylor expansion at \(x,y\) now gives
+\[
+       \frac{B(v^p)}{B(u^p)}
+           =\xi^p B'(y)/B'(x)+O(\rho^2).
+\]
+In fact the two displacements have valuation \(w_0\) by
+simplicity, and division loses \(w_0\) from precision \(p\),
+with \(w_0\ge2,\ p-w_0\ge2\).
+Since \(W(v)/W(u)=1+O(\rho^2)\) and \(\bar R^3=1\),
+the unramified scalar \(\xi^p B'(y)/B'(x)\) reduces to one.
+It is therefore one modulo \(p\). Returning to the definition
+of \(W\) would give
+\[
+ 1+O(\rho^2)=R^{-3L}H_L(\rho v)/H_L(\rho u)
+    =1+\big(c_L+L(c_{L-1}-c_L)\big)\rho(v-u)+O(\rho^2).
+\]
+This is impossible because the coefficient is
+\(6L(L-1)/((3L-1)(3L-4))\), a unit. Thus a cube-root
+collision modulo \(p\) cannot lift even when the resultant
+test for \(G_K\) fails.
+
+### Length on the unit locus
+
+A mixed pair of residues would give a common root of the three
+\(H_l\). Hence all reductions are units. Put \(e=2L+2\),
+and work over \(\overline{\mathbb F}_p\) with the three \(A_i\)
+of (23), of degrees \(e-2,e-1,e\). They have no common zero.
+We count the common zeros of **all three** cross differences
+\((A_i(x)A_j(y)-A_j(x)A_i(y))/(x-y)\), with multiplicity.
+All three vanish in \(R/pR\) itself by the argument of (23).
+
+First the two in (23) alone have finite intersection on
+\(\mathbb P^1\times\mathbb P^1\), homogenized to bidegree
+\((e-1,e-1)\). Over \(x=\infty\) the equations are
+\(A_0(y)=A_1(y)=0\), homogenized to degree \(e-1\), so
+\(y=\infty\) is impossible. At a common root \(\alpha\),
+\(A_0'(\alpha)A_2(\alpha)\ne0\) by (21) and the hypothesis.
+In \(t=1/x\), after removing a common unit, the equations are
+\(A_j(y)-(A_j(1/t)/A_2(1/t))A_2(y)=0\). The ratios start
+with \(t^2,t\), giving independent linear parts there.
+Thus no curve projecting onto the first line is possible.
+No finite vertical line occurs either, since at a fixed \(x\)
+the undivided numerators cannot both vanish identically in
+\(y\) by linear independence and absence of common zeros.
+
+Replace \(A_2\) by \(P=A_2+\lambda C_0\), where \(C_0\) is
+a linear combination of \(A_0,A_1\) of degree \(e-1\)
+nonzero at every root of \(A_2\). Such a choice avoids finitely
+many lines. Choose \(\lambda\) so \(P\) has simple roots and
+avoids the coordinates of the finite affine common zeros of
+all three cross differences. This avoids finitely many values,
+since \(A_2/C_0\) has a simple pole at infinity and hence
+nonzero derivative, and \(A_2,C_0\) are coprime. The ideal
+of all three differences is unchanged. The two using \(P\)
+still have finite intersection by the same argument at infinity.
+
+The latter intersection has length \(2(e-1)^2\) by bidegree.
+Indeed with \(h=e-1\), the two equations form a regular
+sequence locally at their intersection. Twisting the Koszul
+resolution by \((n,n)\) for \(n\ge2h\) gives length
+\((n+1)^2-2(n-h+1)^2+(n-2h+1)^2=2h^2\), using the
+monomial counts and vanishing of higher cohomology in
+nonnegative bidegrees. It includes the \(e(e-1)\) ordered
+distinct pairs of roots of \(P\), away from the desired affine
+locus by construction. The remaining length is at most
+\((e-1)(e-2)\). The finite free algebra of Proposition 12
+modulo \(p\), after scalar extension, is a quotient on the
+unit locus. Its dimension is \(d\), proving (44).
+
 ## Remaining question
 
 For \(r\) nonempty independently weighted groups and any unused
@@ -1856,13 +2318,15 @@ They exceed 10000, have \(m+1,m+2,m+3\) all composite and admit no
 certificate from Proposition 12. Apply (28) to both \(N,N+1\)
 whenever a degree bound is available. Theorem 14 excludes a prime
 factor above \(\sqrt{3j}\) in either of those degrees. At \(j=N+2\)
-such a prime forces \(d\le8\) and must divide (R). Theorem 13
-leaves only finitely many starts in this last case, without an
-explicit cutoff. For a growing sequence all three degrees therefore
-have only prime factors at most \(\sqrt{3j}\) and \(d\to\infty\).
-A remaining arithmetic problem is to control the nonunit reductions
-when \(3k\ge p\) in \(j=kp\). Extra multiples of \(p^2\) can
-then change (31). The coarse norm conditions alone admit the
+such a prime forces \(d\le8\) and must divide (R), so this
+case lies strictly below (37). Along a growing sequence all prime
+factors are eventually at most \(\sqrt{3j}\), while (43) requires
+\(d\ge(2-o(1))\log N\). Proposition 18 excludes the stated short
+offsets even at primes dividing the earlier resultants. It remains
+to address starts without a qualifying offset, for example by
+controlling smaller positive valuations than those excluded by
+Lemma 16 when \(3k\ge p\) in \(j=kp\). Extra multiples of \(p^2\)
+can then change (31). The coarse norm conditions alone admit the
 integer examples preceding Theorem 13. Analytically, (15)
 leaves the region near the scaled Laguerre zeros. The next analytic
 step is to compare both columns of the transfer matrix there, retaining

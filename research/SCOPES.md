@@ -44712,7 +44712,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
-**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values.
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -60614,7 +60614,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written proof by the linear coefficient test at each prime power and Schlickewei, Theorem 4.1, applied to the two consecutive degrees. No effective final start. The Pell pairs do not satisfy the full moment conditions.
+**Verification limits:** Written proof by the linear coefficient test at each prime power and Schlickewei, Theorem 4.1, applied to the two consecutive degrees. The Schlickewei argument is ineffective. Theorem 15 gives a separate explicit cutoff. The Pell pairs do not satisfy the full moment conditions.
 
 ### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR
 
@@ -60629,6 +60629,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof by simultaneous divided differences at valuation 1/p, the symmetric quartic in the algebra of all reductions and Theorem 13. The last placement alone does not provide an effective cutoff. The nonunit exclusion requires 3k<p.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL
+
+[Effective abc doubles the log log degree obstruction and bounds all starts of degree at most eight](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), d>(Y_2-1)log(Y_2)/(2B). Thus d>=(1-o(1))log log N along growing triples. Degree at most eight is excluded for m>=3^(H_128001)-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written application of the pinned logarithmic radical theorem, Dusart Theorem 5.2 and (28). The consecutive pair excludes d<=8 before using N(N+2)+1=(N+1)^2. The threshold is computable but impractical. Imported checks do not verify this deduction.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCAL-RAMIFICATION
+
+[A large prime forces large ramification in a nonunit reduction of a binary cubic triple](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. If prime q>=173 divides j=N,N+1 or N+2, b_q=log_q(3(N+2))<=q/12 and both nodes are nonunits at a place over q, then s=min(v_q(a),v_q(b))<=1/(q-7)+10b_q/q^2 with v_q(q)=1. Thus d>=q-7-10b_q. Such a place exists for the first two degrees and for the last if d>8.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written comparison of the same extra prime power in the three short coefficient ranges. Opposite residues in the last placement lead to r=4,T=5, then a discrepancy of -167/225 at the next even order. No abc input to the local comparison.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE
+
+[A binary cubic triple forces field degree at least (2-o(1)) log N](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), d>F_t(N)=Y_2-7-10B/V. In particular d>=(2-o(1))log N. For each integer D_0>=1 no triple with d<=D_0 occurs for m>=3^max(H_128001,2D_0)-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written application of Lemma 16 at the largest prime divisor from Theorem 15. The initial pair handles the small-degree exception of Theorem 14.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET
+
+[Growing offsets exclude binary cubic triples without either resultant test](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. Let N+L=Kp for integers L>=3,K>=1 and prime p>6(L+K). Then d<=2L(2L+1) if the three H_l of Proposition 18 have no common geometric root modulo p, in particular if p does not divide 9(L-1)(L-2)-2. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), a triple is impossible for 2L(2L+1)<=Y_2-7-10B/V with no resultant hypothesis. This includes L<=c sqrt(log N) eventually for each fixed 0<c<1/sqrt(2). No restriction on K modulo three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the row expansion (25), first corrections at a cube-root collision and the intersection length of the cross differences after changing the pivot polynomial. No assertion that a qualifying offset always exists.
 
 ### FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW
 
@@ -62187,6 +62243,7 @@ Tracked obligations from the catalogue:
 | DQC-BOTH-PARITIES-INITIAL-VALUATIONS | claim | proved / partial | For both M=p odd and M=p+1 even, the normalized recurrence and exact Pi differences force vQp-2=nu+ell-1-(S-2)/e and vQp-3=nu+ell-2-(S-3)/e. The even orientation first has vQp-1=nu+ell-(S-1)/e. All minima are strict. S1 contradicts the exact Gauss boundary immediately. | see incoming proof routes |
 | EBQ-ADJACENT-WEIGHTED-FACE-CANCELLATION-OBSTRUCTION | claim | proved / partial | In C take s=sqrt(21)>0,w=(s-6)/360,a^2=w,c=-a,b=(s-5)/12,k=1. All coefficients are nonzero, and the weighted boundary forcing T has T2=T3=0 even though the individual second boundary moments and M1=1+b are nonzero. Therefore the separate binomial two-windows alone do not exclude arbitrary weighted forcing cancellations. This is an obstruction to that inference, not a Strong Factorial counterexample or a proof that a stronger compatible-moment method cannot work. | see incoming proof routes |
 | FACTORIAL-LINKED-BETA-CHAIN-THROUGH-9 | claim | proved / complete | For all nonnegative integer exponent profiles, the complete monic Euclidean chain on J_(n+1),J_n has consecutive degrees down to zero and positive leading coefficients for 1<=n<=9. | [factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md](factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md): Sections 2–4, all-order initial steps and fixed-start exact coefficient checks |
+| SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME-TESTS | claim | proved / partial | For a binary cubic triple at m with N=m+1 and d=[Q(a,b):Q], at each prime q>=11 dividing j=N,N+1 both nodes are nonunits at every place over q. For j=N+2 and d>8 there is at least one such place. In any of these placements with a nonunit place, q>4d+1 and q^h exactly dividing j imply q^h-1<=2d log_q(3j). | [factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md): Theorem 13, proof of (28) through the unique linear minimum, and Theorem 14, The unit calculation through the last paragraph before Reducing the nonunit case to a single valuation |
 | FACT-AIRY-GLOBAL-CONTOUR-ENVELOPE-TWO-TEN-SEVEN | claim | proved / partial | For every complex xi there exists an Ai contour with both ends strictly in cubic-decay sectors such that its absolute exponential integral is less than20000000*(\|Ai(xi)\|+\|Ai_prime(xi)\|). The specified contour constructions retain the stated local-truncation compatibility when the physical truncation radius is sufficiently large relative to sqrt(\|zeta\|) and m^(-1/3). No arbitrary fixed inverse disk is asserted to meet those conditions. | [factorial/image-rigidity/EXPLICIT_AIRY_CONTOUR_ENVELOPE.md](factorial/image-rigidity/EXPLICIT_AIRY_CONTOUR_ENVELOPE.md): Lemma ExplicitJointAiryContourEnvelope |
 | FACTORIAL-GAP-TWO-UNIFORM-AIRY-VECTOR-REMAINDER | claim | proved / partial | For theACTUALlocal period, P_m=A Ai(xi)+m^-1/3 B_*Ai-prime(xi)+R_m, xi=m^2/3zeta, \|A\|>=c0>0 and \|R_m\|<=C_R/m(\|Ai\|+\|Ai-prime\|). Analytic h=A+Bt+(t2-zeta)G has uniformCauchyboundonG_t; compatiblefinitecycles andnonlocalgap justifyoneIBP. The amplitude is neverassumedanalytic at infinity. | [factorial/image-rigidity/GAP_TWO_LARGE_LOWER_EXPONENT_ENDPOINT_THEOREM.md](factorial/image-rigidity/GAP_TWO_LARGE_LOWER_EXPONENT_ENDPOINT_THEOREM.md): Section4, E11--E13 |
 | FACT-GAP2-RECTANGLE-COPRIMALITY-EQUIVALENCE | claim | proved / partial | For fixed integers a>=40000,n>=1,N=n+1, gcd_Q(A_(N,a),A_(n,a))=1 iff U(Z)=A_(N,a)(N2[-a2+2a^(3/2)Z]) and L(Z)=A_(n,a)(the SAME common-N argument) have no common complex zero inside \|ReZ\|<1/20,\|ImZ\|<4. Quantifying gives a genuine equivalence of the two still-OPEN all-a goals. Common-root wording is overC/equivalently every characteristic-zero extension, not a specified nonclosed field. | [factorial/image-rigidity/GAP_TWO_GRACE_GLOBAL_LOCALIZATION.md](factorial/image-rigidity/GAP_TWO_GRACE_GLOBAL_LOCALIZATION.md): Corollary UpperRootRectangleCoprimalityEquivalence, G12 |
