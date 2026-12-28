@@ -828,6 +828,12 @@ At \(q=127,\ n=8\) one has \(q=-1\bmod16\) and
 \(127^{7/8}>4\pi\exp(1+\gamma)\). Frobenius exchanges eigenlines,
 so the split calculation does not apply. This is a surviving set
 of numerical conditions, without any assertion of realization.
+
+Retaining the [finite-prime weights](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+and using Dedekind ERH gives uniformity below 359. At 359 the weighted
+test forces simultaneous trace-zero patterns at 2, 3 and 5. Their
+local spectra alone still allow unbounded orders.
+
 For moving \(q\), even exclusion of odd projective images needs
 control of torsion in weight one across varying levels or a different
 argument. When \(q=p\) the fixed-set lemma is unavailable. On the

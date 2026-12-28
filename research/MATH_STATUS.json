@@ -169120,7 +169120,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
               "locator": "The exact toric test"
             }
           ]
@@ -169144,7 +169144,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
               "locator": "The modular factor over the rationals"
             }
           ]
@@ -169168,7 +169168,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
               "locator": "Recovering the same orders at the residual prime"
             }
           ]
@@ -169192,7 +169192,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
               "locator": "One small additive prime, parity test and Proof of the one-prime theorem"
             }
           ],
@@ -169622,6 +169622,130 @@
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
               "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
               "locator": "ZI5 and the tensor product of saturated summands"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-FROBENIUS-ORDERS",
+          "title": "Bounded and unbounded Frobenius orders on the orthogonal factor",
+          "state": "proved",
+          "scope": "For a fixed semistable rational prime ℓ and sufficiently large tensor primes p, the only unbounded projective orders come from D(ℓ,k) with 0<k<4ℓ and ℓ not dividing k at good reduction, or k=(ℓ+1)²,−(ℓ−1)² at toric rank two. Such orders tend to infinity. Rank one is impossible. All other orders lie in {1,2,3,4,6,8,12}, with cap 6 for non-even spectra.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "checker": "arithmetic/verify_threefold_frobenius.py",
+          "artifact_hash": "sha256:4e0dd59760894b673f0e7fdb79fa4bb4c1104cc2421abc27b34b946600db60da",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written classification and CPython 3.12.3 checks of the quadratic table and even spectra. The local cutoff depends on ℓ. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+              "locator": "Orders at a semistable rational prime, through Positive toric rank"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-BOUNDARY-359",
+          "title": "The remaining Frobenius spectra at 359 under ERH",
+          "state": "proved",
+          "scope": "Over Q in the one-additive-prime case (359,12), Dedekind ERH forces 2,3,5 into the table of even spectra, with simultaneous residual weight-two traces zero. Exactly 648 good triples and 1320 triples allowing formal rank two pass the rational spectrum and four-place weight tests. No global realization.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "checker": "arithmetic/verify_threefold_frobenius.py",
+          "artifact_hash": "sha256:4e0dd59760894b673f0e7fdb79fa4bb4c1104cc2421abc27b34b946600db60da",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal CPython 3.12.3 enumeration and rational interval checks. ERH input checked at the statement and pin only. No independent replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+              "locator": "The boundary at 359 and Evidence and open step"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-WEIGHTED-RANGES",
+          "title": "Threefold uniformity from weighted discriminants at fixed primes",
+          "state": "proved",
+          "scope": "For full Mumford–Tate threefolds over Q with at most one additive prime q, large-p full image holds uniformly for q<359 using Dedekind ERH. With non-even spectra at 2,3,5 or through 23 the ERH ranges are q<503 or q<599 respectively. The sign condition at 2,3,5 gives q<479 without ERH. Each local condition requires semistability at its indicated primes. Several fixed supports are also covered.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "checker": "arithmetic/verify_threefold_frobenius.py",
+          "artifact_hash": "sha256:4e0dd59760894b673f0e7fdb79fa4bb4c1104cc2421abc27b34b946600db60da",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal CPython 3.12.3 interval checks through 599. The ERH rows use the imported Dedekind statement without independent replay. No effective cutoff on p.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+              "locator": "Larger fixed supports"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "strict upper endpoint for the possible additive prime in the weighted uniformity criterion",
+              "domain": "full Mumford–Tate abelian threefolds over Q semistable away from at most one prime q, semistable at any indicated test primes",
+              "parameters": {
+                "hypotheses": "sign condition at 2,3,5"
+              },
+              "sense": "upper",
+              "expression": "479",
+              "units": "strict rational prime threshold"
+            },
+            {
+              "quantity": "strict upper endpoint for the possible additive prime in the weighted uniformity criterion",
+              "domain": "full Mumford–Tate abelian threefolds over Q semistable away from at most one prime q, semistable at any indicated test primes",
+              "parameters": {
+                "hypotheses": "Dedekind ERH"
+              },
+              "sense": "upper",
+              "expression": "359",
+              "units": "strict rational prime threshold"
+            },
+            {
+              "quantity": "strict upper endpoint for the possible additive prime in the weighted uniformity criterion",
+              "domain": "full Mumford–Tate abelian threefolds over Q semistable away from at most one prime q, semistable at any indicated test primes",
+              "parameters": {
+                "hypotheses": "Dedekind ERH and no escaping spectrum at 2"
+              },
+              "sense": "upper",
+              "expression": "383",
+              "units": "strict rational prime threshold"
+            },
+            {
+              "quantity": "strict upper endpoint for the possible additive prime in the weighted uniformity criterion",
+              "domain": "full Mumford–Tate abelian threefolds over Q semistable away from at most one prime q, semistable at any indicated test primes",
+              "parameters": {
+                "hypotheses": "Dedekind ERH and non-even spectra at 2,3,5"
+              },
+              "sense": "upper",
+              "expression": "503",
+              "units": "strict rational prime threshold"
+            },
+            {
+              "quantity": "strict upper endpoint for the possible additive prime in the weighted uniformity criterion",
+              "domain": "full Mumford–Tate abelian threefolds over Q semistable away from at most one prime q, semistable at any indicated test primes",
+              "parameters": {
+                "hypotheses": "Dedekind ERH and non-even spectra through 23"
+              },
+              "sense": "upper",
+              "expression": "599",
+              "units": "strict rational prime threshold"
             }
           ]
         }
@@ -170952,6 +171076,12 @@
           "kind": "verification",
           "question": "Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.",
           "source": "arithmetic/ABELIAN_TORSION_GROWTH.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-FROBENIUS",
+          "kind": "verification",
+          "question": "Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md"
         }
       ],
       "scope_notes": [
@@ -171204,7 +171334,8 @@
         "With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.",
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
-        "The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field."
+        "The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
+        "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -171604,7 +171735,8 @@
         "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
         "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
         "VERIFY-ARITH-ZHENG-INTEGRAL",
-        "VERIFY-ARITH-ABELIAN-TORSION-GROWTH"
+        "VERIFY-ARITH-ABELIAN-TORSION-GROWTH",
+        "VERIFY-ARITH-SERRE-FROBENIUS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -525094,7 +525226,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "The exact toric test"
           }
         ],
@@ -525112,7 +525244,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Additive reduction and inertia orders"
           }
         ],
@@ -525130,7 +525262,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "The modular factor over the rationals and Recovering the same orders at the residual prime"
           }
         ],
@@ -525148,7 +525280,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "The modular factor over the rationals"
           }
         ],
@@ -525166,7 +525298,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "From polynomial divisibility to a geometric factor"
           }
         ],
@@ -525184,7 +525316,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Recovering the same orders at the residual prime"
           }
         ],
@@ -525202,7 +525334,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Odd projective images at fixed ramification"
           }
         ],
@@ -525220,7 +525352,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Odd projective images at fixed ramification"
           }
         ],
@@ -525238,7 +525370,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "The even case and the last two inertia orders"
           }
         ],
@@ -525256,7 +525388,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Additive reduction and inertia orders and Odd projective images at fixed ramification"
           }
         ],
@@ -525274,7 +525406,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Frobenius when the tame action splits"
           }
         ],
@@ -525292,7 +525424,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "From polynomial divisibility to a geometric factor"
           }
         ]
@@ -525309,7 +525441,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Additive reduction and inertia orders"
           }
         ]
@@ -525326,7 +525458,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Odd projective images at fixed ramification"
           }
         ]
@@ -525343,7 +525475,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Frobenius when the tame action splits"
           }
         ]
@@ -525360,13 +525492,18 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Remaining one-prime problem"
+          },
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "The boundary at 359 and Evidence and open step"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Test nonsplit order eight at q=127. For moving q seek control of weight-one torsion or an obstruction to simultaneous congruences with the weight-two form."
+        "next_action": "At 359 with inertia order twelve, exclude the surviving triples at 2,3,5 globally or force additional weight. Without ERH the first open test is (127,8). Moving support still needs a replacement for the fixed-level argument."
       },
       {
         "id": "VERIFY-ARITH-SERRE-TENSOR-TESTS",
@@ -525380,7 +525517,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
             "locator": "Remaining one-prime problem"
           }
         ],
@@ -525893,6 +526030,131 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the two uses of smooth proper comparison, the norm locus, field descent of cycle multiples and the product lattice. For (D) see VERIFY-ARITH-ZHENG-QUARTIC."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-SEMISTABLE-FROBENIUS",
+        "title": "Semistable Tate filtration away from the residue characteristic",
+        "scope": "Silverberg–Zarhin v2, Propositions 2.3–2.4. For semistable reduction the rational Tate invariants identify with the special fibre Tate module, and their orthogonal complement with the Tate module of its torus.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "Passing to actual equalities"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-FINITE-FIELD-SPECTRA",
+        "title": "Frobenius over a prime field and elliptic traces",
+        "scope": "Waterhouse, Chapter 2, pp. 526–528 and Theorem 4.1(1),(5). Frobenius acts semisimply on rational auxiliary Tate modules. Over a prime field nonreal irreducible Weil polynomials occur with exponent one, and elliptic trace zero occurs. Over a quadratic extension each trace prime to the characteristic in the Hasse interval occurs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "Passing to actual equalities and Local existence and its limit"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-TV-WEIGHTS",
+        "title": "Finite and real terms of the two basic inequalities",
+        "scope": "Tsfasman–Vlăduţ v1, §3.1 GRH Theorem 3.1 assuming Dedekind ERH, and §3.2 Proposition 3.1 unconditionally, for asymptotically exact number field families with genus half the logarithmic absolute discriminant.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "Retaining the local weights, (3)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-SERRE-LOCAL-ESCAPE",
+        "title": "Every finite list of auxiliary primes admits simultaneous escaping spectra",
+        "scope": "The good escaping polynomials occur over the individual prime fields. Any finite list of them admits simultaneous local tensor spectra in the same prime fields for infinitely many p, even with PSL₂ projection and compatible tame group data at 359 if 359 is omitted from the test set. No global existence.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "Local existence and its limit"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+        "title": "Finite-prime weights for fixed support",
+        "scope": "For an unbounded sequence of exceptional tensor primes over Q and fixed additive support, after passage to a subsequence the log root discriminant is bounded below by the real term plus the sum of weights divided by ramification indices in (3). The stronger row assumes ERH. Inverse tame action in order above two gives residue degree two.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "Retaining the local weights"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-SQUARE-CLASSES-359",
+        "title": "A further square-class obstruction at 359",
+        "scope": "Under ERH, in the (359,12) case the prime-field tests exclude all sufficiently large residual primes in a set of natural density 193/256, including 1/256 beyond the modulo 24 exclusion. This does not exclude every residual prime.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "A further test in the prime field"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-FROBENIUS",
+        "title": "Review the Frobenius classification and weighted ranges",
+        "scope": "Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+            "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+            "locator": "Evidence and open step"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Replay the rational comparisons through 599 and check the use of fixed support, ERH and the ramified residue degree."
       }
     ],
     "implications": [
@@ -815310,7 +815572,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "The exact toric test"
         }
       },
@@ -815331,7 +815593,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "The modular factor over the rationals"
         }
       },
@@ -815347,7 +815609,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "From polynomial divisibility to a geometric factor"
         }
       },
@@ -815363,7 +815625,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "Additive reduction and inertia orders"
         }
       },
@@ -815383,7 +815645,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "Recovering the same orders at the residual prime"
         }
       },
@@ -815399,7 +815661,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "Odd projective images at fixed ramification"
         }
       },
@@ -815414,7 +815676,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "Frobenius when the tame action splits"
         }
       },
@@ -815433,7 +815695,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "locator": "One small additive prime, parity test and Proof of the one-prime theorem"
         }
       },
@@ -815851,6 +816113,111 @@
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
           "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
           "locator": "ZI5, representatives, saturated tensor products and correspondence action"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-FROBENIUS-ORDERS",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-TORIC-RANK",
+          "EXT-ARITH-SERRE-SEMISTABLE-FROBENIUS",
+          "EXT-ARITH-SERRE-FINITE-FIELD-SPECTRA",
+          "EXT-ARITH-SERRE-ENDO-POLYNOMIAL"
+        ],
+        "conclusion": "ARITH-SERRE-FROBENIUS-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "locator": "Orders at a semistable rational prime, through Positive toric rank"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-LOCAL-ESCAPE",
+        "premises": [
+          "ARITH-SERRE-FROBENIUS-ORDERS",
+          "EXT-ARITH-SERRE-FINITE-FIELD-SPECTRA",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-SERRE-LOCAL-ESCAPE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "locator": "Local existence and its limit"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-FIXED-ODD",
+          "ARITH-SERRE-INERTIA-TYPES",
+          "EXT-ARITH-SERRE-TV-WEIGHTS"
+        ],
+        "conclusion": "ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "locator": "Retaining the local weights"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-BOUNDARY-359",
+        "premises": [
+          "ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "ARITH-SERRE-FROBENIUS-ORDERS",
+          "ARITH-SERRE-MODULAR-FACTOR",
+          "ARITH-SERRE-TORIC-RANK"
+        ],
+        "conclusion": "ARITH-SERRE-BOUNDARY-359",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "locator": "The boundary at 359 and Evidence and open step"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SQUARE-CLASSES-359",
+        "premises": [
+          "ARITH-SERRE-BOUNDARY-359",
+          "ARITH-SERRE-FIXED-ODD",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-SERRE-SQUARE-CLASSES-359",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "locator": "A further test in the prime field"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-WEIGHTED-RANGES",
+        "premises": [
+          "ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+          "ARITH-SERRE-FROBENIUS-ORDERS",
+          "ARITH-SERRE-ONE-SMALL-ADDITIVE",
+          "ARITH-SERRE-SPLIT-TAME",
+          "ARITH-SERRE-INERTIA-TYPES",
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "conclusion": "ARITH-SERRE-WEIGHTED-RANGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "locator": "Larger fixed supports"
         }
       }
     ],
@@ -852592,6 +852959,16 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-ABELIAN-TORSION-FLAG-COST"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "Theorem 3.1, pp. 3–4",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-SERRE-LOCAL-ESCAPE",
+                "ARITH-SERRE-SQUARE-CLASSES-359"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "resource_type": "paper",
@@ -877460,6 +877837,14 @@
                 "ARITH-SERRE-FIXED-WITNESS"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "II, Theorem 1.1(a), finite-field count",
+              "nodes": [
+                "ARITH-SERRE-FROBENIUS-ORDERS"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "resource_type": "book",
@@ -886580,8 +886965,19 @@
                 "EXT-CM-NEWTON-HONDA-TATE-CLASSIFICATION",
                 "CM-RM-SPLIT-LARGE-ORDER-FINITE-FIELD-REALIZABILITY"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "Chapter 2, pp. 526–528 and Theorem 4.1(1),(5)",
+              "nodes": [
+                "EXT-ARITH-SERRE-FINITE-FIELD-SPECTRA",
+                "ARITH-SERRE-FROBENIUS-ORDERS",
+                "ARITH-SERRE-LOCAL-ESCAPE"
+              ],
+              "role": "mathematical_input"
             }
-          ]
+          ],
+          "verification_basis": "Checked rational semisimplicity, Honda existence, prime-field multiplicity and the elliptic trace conditions. Inspected PDF SHA-256 7be2bf9dde45454afa3dd9a0ea1ba05acbe952b6b573a0c37c2b1b8f0cccbb47."
         },
         {
           "id": "EXT-CM-NEWTON-MOONEN-2010",
@@ -922329,6 +922725,16 @@
                 "EXT-CM-OAI-DEDEKIND-ERH",
                 "ARITH-K3-CHEBOTAREV-EXCLUSIONS"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "Theorem 1.1 for the projective number fields",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "ARITH-SERRE-BOUNDARY-359",
+                "ARITH-SERRE-WEIGHTED-RANGES"
+              ],
+              "role": "mathematical_input"
             }
           ]
         },
@@ -922523,9 +922929,18 @@
                 "ARITH-SERRE-TAME-DESCENT"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "Propositions 2.3–2.4",
+              "nodes": [
+                "EXT-ARITH-SERRE-SEMISTABLE-FROBENIUS",
+                "ARITH-SERRE-FROBENIUS-ORDERS"
+              ],
+              "role": "mathematical_input"
             }
           ],
-          "verification_basis": "Checked the filtration, invariant dimensions, minimal extension and integral characteristic polynomials. Inspected PDF SHA-256 30c6403c897d5dce9bab263320f7cf7ed09397f8954a2fea22906434b1cac4e2."
+          "verification_basis": "Checked the filtration, invariant dimensions, minimal extension and integral characteristic polynomials. Inspected PDF SHA-256 30c6403c897d5dce9bab263320f7cf7ed09397f8954a2fea22906434b1cac4e2. Checked invariants and toric orthogonality at semistable reduction."
         },
         {
           "id": "REF-CM-ZARHIN-FINITE-CHAR-TATE",
@@ -949777,6 +950192,14 @@
                 "ARITH-SERRE-ONE-SMALL-ADDITIVE"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "Conjecture 8.1",
+              "nodes": [
+                "ARITH-SERRE-WEIGHTED-RANGES"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -950205,6 +950628,14 @@
               "locator": "§9.2, Theorem 9.14 and Lemma 9.16",
               "nodes": [
                 "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "§9.5, (4)",
+              "nodes": [
+                "ARITH-SERRE-FROBENIUS-ORDERS"
               ],
               "role": "context"
             }
@@ -951102,7 +951533,8 @@
           "title": "Infinite global fields and the generalized Brauer–Siegel theorem",
           "citation": "M. A. Tsfasman and S. G. Vlăduţ, arXiv:math/0205129v1.",
           "urls": [
-            "https://arxiv.org/pdf/math/0205129#page=22"
+            "https://arxiv.org/pdf/math/0205129#page=22",
+            "https://arxiv.org/pdf/math/0205129#page=19"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -951115,9 +951547,18 @@
                 "ARITH-SERRE-ONE-SMALL-ADDITIVE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+              "locator": "§3.1 GRH Theorem 3.1, §3.2 Proposition 3.1",
+              "nodes": [
+                "EXT-ARITH-SERRE-TV-WEIGHTS",
+                "ARITH-SERRE-WEIGHTED-DISCRIMINANT"
+              ],
+              "role": "mathematical_input"
             }
           ],
-          "verification_basis": "Checked the unconditional explicit formula argument and the real coefficient using half the logarithmic discriminant as genus. Inspected PDF SHA-256 f03b3dad40f1ab5ddbc29a3f50ef824082ab63edc61bdb0d99c3ad7dab64f677.",
+          "verification_basis": "Checked the unconditional explicit formula argument and the real coefficient using half the logarithmic discriminant as genus. Inspected PDF SHA-256 f03b3dad40f1ab5ddbc29a3f50ef824082ab63edc61bdb0d99c3ad7dab64f677. Checked both prime power coefficients, real terms and the asymptotic exactness hypothesis.",
           "local_sources": []
         },
         {
@@ -963019,7 +963460,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
               "locator": "From polynomial divisibility to a geometric factor"
             }
           ]
@@ -1311372,7 +1311813,7 @@
         },
         {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
-          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "sha256": "5aa52a32a1436bd72a85999d2ec0d068e35ab36dd4c3dc3646a2e147a7c3afd7",
           "role": "proof",
           "claims": [
             "ARITH-SERRE-ONE-SMALL-ADDITIVE",
@@ -1311922,6 +1312363,119 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md",
+          "sha256": "12f99b0fa5524538a94f1aaf54375e838d9e7e4a4e081ad4105c3d7a78ae34d1",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-FROBENIUS-ORDERS",
+            "ARITH-SERRE-LOCAL-ESCAPE",
+            "ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+            "ARITH-SERRE-BOUNDARY-359",
+            "ARITH-SERRE-SQUARE-CLASSES-359",
+            "ARITH-SERRE-WEIGHTED-RANGES"
+          ],
+          "dependencies": [
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-TORIC-RANK",
+            "ARITH-SERRE-MODULAR-FACTOR",
+            "ARITH-SERRE-INERTIA-TYPES",
+            "ARITH-SERRE-FIXED-ODD",
+            "ARITH-SERRE-SPLIT-TAME",
+            "ARITH-SERRE-ONE-SMALL-ADDITIVE",
+            "EXT-ARITH-SERRE-ENDO-POLYNOMIAL",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-ARITH-SERRE-SEMISTABLE-FROBENIUS",
+            "EXT-ARITH-SERRE-FINITE-FIELD-SPECTRA",
+            "EXT-ARITH-SERRE-TV-WEIGHTS"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-ONE-ADDITIVE",
+            "VERIFY-ARITH-SERRE-FROBENIUS",
+            "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY"
+          ],
+          "explanation": "The rational tensor spectrum classifies residue degrees. Finite and ramified weights strengthen fixed-support bounds while explicit exceptions limit this approach.",
+          "statements": [
+            {
+              "locator": "Theorem (Orders at a semistable rational prime).",
+              "kind": "theorem",
+              "line": 47,
+              "title": "Theorem (Orders at a semistable rational prime).",
+              "nodes": [
+                "ARITH-SERRE-FROBENIUS-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Simultaneous spectral obstruction).",
+              "kind": "proposition",
+              "line": 206,
+              "title": "Proposition (Simultaneous spectral obstruction).",
+              "nodes": [
+                "ARITH-SERRE-LOCAL-ESCAPE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Weighted discriminant test).",
+              "kind": "proposition",
+              "line": 264,
+              "title": "Proposition (Weighted discriminant test).",
+              "nodes": [
+                "ARITH-SERRE-WEIGHTED-DISCRIMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Three auxiliary primes under ERH).",
+              "kind": "corollary",
+              "line": 313,
+              "title": "Corollary (Three auxiliary primes under ERH).",
+              "nodes": [
+                "ARITH-SERRE-BOUNDARY-359"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Square classes at 2).",
+              "kind": "proposition",
+              "line": 353,
+              "title": "Proposition (Square classes at 2).",
+              "nodes": [
+                "ARITH-SERRE-SQUARE-CLASSES-359"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform ranges with local hypotheses).",
+              "kind": "theorem",
+              "line": 422,
+              "title": "Theorem (Uniform ranges with local hypotheses).",
+              "nodes": [
+                "ARITH-SERRE-WEIGHTED-RANGES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/verify_threefold_frobenius.py",
+          "sha256": "4e0dd59760894b673f0e7fdb79fa4bb4c1104cc2421abc27b34b946600db60da",
+          "role": "evidence",
+          "claims": [
+            "ARITH-SERRE-FROBENIUS-ORDERS",
+            "ARITH-SERRE-BOUNDARY-359",
+            "ARITH-SERRE-SQUARE-CLASSES-359",
+            "ARITH-SERRE-WEIGHTED-RANGES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-SERRE-FROBENIUS"
+          ],
+          "explanation": "Quadratic reductions, even orders, four-place enumeration, square-class examples and exact interval checks at the prime boundaries.",
+          "statements": []
         }
       ]
     },

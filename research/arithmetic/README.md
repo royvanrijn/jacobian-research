@@ -3351,8 +3351,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Uniform integral Hodge and Tate classes on all powers of the square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
 | A uniform cycle multiple for Hodge isometries between linked square quartics | Internal result | proved | [Source](ZHENG_INTEGRAL_POWERS.md) |
 | One exceptional prime set for arbitrary mixed products of square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
+| Bounded and unbounded Frobenius orders on the orthogonal factor | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
+| The remaining Frobenius spectra at 359 under ERH | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
+| Threefold uniformity from weighted discriminants at fixed primes | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
 
-**Computed obligations:** 296 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 297 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3607,6 +3610,7 @@ Scope limits:
 - On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 - For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
 - The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
+- With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH.
 
 Tracked obligations (computed states):
 
@@ -3831,5 +3835,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](HECKE_KUMMER_ZERO.md) — VERIFY-ARITH-HECKE-KUMMER-431-SHARED
 - **verification / open:** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](ZHENG_INTEGRAL_POWERS.md) — VERIFY-ARITH-ZHENG-INTEGRAL
 - **verification / open:** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](ABELIAN_TORSION_GROWTH.md) — VERIFY-ARITH-ABELIAN-TORSION-GROWTH
+- **verification / open:** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) — VERIFY-ARITH-SERRE-FROBENIUS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

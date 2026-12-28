@@ -4632,7 +4632,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 296 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 297 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7979,6 +7979,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Uniform integral Hodge and Tate classes on all powers of the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | conditional | Assuming algebraicity of the geometric generic volume (D), one M>0 kills all Hodge cycle cokernels over Z[1/2] and all odd-adic Tate cycle cokernels for every power of every rational square-cover fibre with full primitive SO. Cycles over Q suffice even over number fields. The prime support of 2M works for S(−3) and the entire certified square subfamily. |
 | [A uniform cycle multiple for Hodge isometries between linked square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | proved | For linked rational square-cover fibres with full primitive SO, the primitive rational Hodge isometries exist. One positive integer B makes each Bf the primitive block of an integral correspondence over Q, uniformly over pairs. |
 | [One exceptional prime set for arbitrary mixed products of square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | conditional | Under (D) all finite products of rational square-cover fibres with full primitive SO, including repetitions, have Hodge cycle surjectivity over Z[1/(2MB)] and integral Tate surjectivity at every ℓ not dividing 2MB, over every number field using cycles over Q. For unrelated distinct members the support of 2M suffices. |
+| [Bounded and unbounded Frobenius orders on the orthogonal factor](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | proved | For a fixed semistable rational prime ℓ and sufficiently large tensor primes p, the only unbounded projective orders come from D(ℓ,k) with 0<k<4ℓ and ℓ not dividing k at good reduction, or k=(ℓ+1)²,−(ℓ−1)² at toric rank two. Such orders tend to infinity. Rank one is impossible. All other orders lie in {1,2,3,4,6,8,12}, with cap 6 for non-even spectra. |
+| [The remaining Frobenius spectra at 359 under ERH](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | proved | Over Q in the one-additive-prime case (359,12), Dedekind ERH forces 2,3,5 into the table of even spectra, with simultaneous residual weight-two traces zero. Exactly 648 good triples and 1320 triples allowing formal rank two pass the rational spectrum and four-place weight tests. No global realization. |
+| [Threefold uniformity from weighted discriminants at fixed primes](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | proved | For full Mumford–Tate threefolds over Q with at most one additive prime q, large-p full image holds uniformly for q<359 using Dedekind ERH. With non-even spectra at 2,3,5 or through 23 the ERH ranges are q<503 or q<599 respectively. The sign condition at 2,3,5 gives q<479 without ERH. Each local condition requires semistability at its indicated primes. Several fixed supports are also covered. |
 
 Tracked obligations (computed states):
 
@@ -8203,6 +8206,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md) — VERIFY-ARITH-HECKE-KUMMER-431-SHARED
 - **verification / open:** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md) — VERIFY-ARITH-ZHENG-INTEGRAL
 - **verification / open:** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](arithmetic/ABELIAN_TORSION_GROWTH.md) — VERIFY-ARITH-ABELIAN-TORSION-GROWTH
+- **verification / open:** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) — VERIFY-ARITH-SERRE-FROBENIUS
 
 ## Combinatorics
 
