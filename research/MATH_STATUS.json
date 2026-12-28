@@ -174072,6 +174072,154 @@
               "locator": "The two ranks and the role of finiteness, Matrix and consequences"
             }
           ]
+        },
+        {
+          "id": "ARITH-LONG-JOINT-MONODROMY",
+          "title": "Full product monodromy for the two genus-three characters",
+          "state": "proved",
+          "scope": "For distinct complex six-sets differing in one place, adjoining the same two disjoint moving branches gives geometric monodromy with Zariski closure Sp₆ × Sp₆ on first homology. Ordered and unordered pairs are allowed.",
+          "canonical_source": "arithmetic/LONG_TWO_BRANCHES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+              "locator": "Theorem LT9 (Joint monodromy). and proof"
+            }
+          ],
+          "verification_note": "Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-LONG-TWO-BRANCH-RIGIDITY",
+          "title": "No persistent fixed or repeated elliptic factor with six fixed branches",
+          "state": "proved",
+          "scope": "On the genus-three surface of two moving branches off a fixed complex six-set, no nonconstant curve carries a fixed elliptic isogeny factor or two copies of one varying elliptic factor. One varying copy can occur.",
+          "canonical_source": "arithmetic/LONG_TWO_BRANCHES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+              "locator": "Theorem LT10 (Rigidity on the two-parameter surface). and proof"
+            }
+          ],
+          "verification_note": "Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-LONG-DOUBLE-OPTIMAL-POINTS",
+          "title": "Optimal points for two copies of a marked elliptic curve",
+          "state": "proved",
+          "scope": "For a fixed non-CM complex elliptic target and six fixed branches, two copies in the octic Jacobian give an optimal point after marking the target. Effective Zilber–Pink gives finiteness. Joint image curves with a common varying elliptic factor are optimal in the joint surface closure. Candidate lists require moduli equations and have not been computed.",
+          "canonical_source": "arithmetic/LONG_TWO_BRANCHES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+              "locator": "Proposition LT11 (Optimal points). and proof"
+            }
+          ],
+          "verification_note": "Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-LONG-OCTIC-DEGREE-BOUND",
+          "title": "A finite rational test for the octic multiplicities",
+          "state": "proved",
+          "scope": "In the three LT6 rows, maps to Long’s E of degrees at most floor(√(a^a)), a = ack(6,13), suffice to recover a rational Hom basis for either octic. Elimination enumerates all rational pairs and scalar classes with the target multiplicities before testing the parameter rank. The cutoff is impractical.",
+          "canonical_source": "arithmetic/LONG_TWO_BRANCHES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+              "locator": "Proposition LT12 (Both degrees bounded). and proof"
+            }
+          ],
+          "verification_note": "Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-LONG-TWO-BRANCH-MAPS",
+          "title": "Low-degree obstruction for Long’s genus pattern (2,2,3,3)",
+          "state": "proved",
+          "scope": "For each LT6 neighbour over Q with a disjoint new pair and arbitrary scalar, a map of degree at most four to the rational isogeny class on either octic bounds the sum of octic contributions by one. Multiplicity two forbids any rational elliptic involution on that octic.",
+          "canonical_source": "arithmetic/LONG_TWO_BRANCHES.md",
+          "checker": "arithmetic/verify_long_two_branches.py",
+          "artifact_hash": "sha256:3a7df4882c053e66c797d496126521a0e2b5a500541de21bbfc8ead4f8aef6a4",
+          "evidence": [
+            "arithmetic/verify_long_two_branches.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+              "locator": "Theorem LT13 (The five sextics). and proof"
+            }
+          ],
+          "verification_note": "Internal proof and exact SageMath 10.9 replay. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "ARITH-LONG-TWO-BRANCH-PARAMETERS",
+          "title": "Positive-rank parameters with four sections in all three rows",
+          "state": "proved",
+          "scope": "Each LT6 neighbour admits a disjoint quadratic toggle with positive-rank genus-one parameter, generic rank exactly four and positive sign on infinitely many distinct twists. Two and one independent octic contributions in either order would suffice for rank at least six given infinitely many rational parameters.",
+          "canonical_source": "arithmetic/LONG_TWO_BRANCHES.md",
+          "checker": "arithmetic/verify_long_two_branches.py",
+          "artifact_hash": "sha256:3a7df4882c053e66c797d496126521a0e2b5a500541de21bbfc8ead4f8aef6a4",
+          "evidence": [
+            "arithmetic/verify_long_two_branches.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+              "locator": "Proposition LT14 (Positive sign with four sections). and proof"
+            }
+          ],
+          "verification_note": "Internal proof and exact SageMath 10.9 replay. No independent replay, formal verification or external review."
         }
       ],
       "open_questions": [
@@ -175568,6 +175716,18 @@
           "kind": "mathematical",
           "question": "Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.",
           "source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md"
+        },
+        {
+          "node": "GAP-ARITH-LONG-TWO-BRANCH-SIX",
+          "kind": "mathematical",
+          "question": "Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?",
+          "source": "arithmetic/LONG_TWO_BRANCHES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-LONG-TWO-BRANCHES",
+          "kind": "verification",
+          "question": "Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.",
+          "source": "arithmetic/LONG_TWO_BRANCHES.md"
         }
       ],
       "scope_notes": [
@@ -175838,7 +175998,8 @@
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
-        "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open."
+        "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.",
+        "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Four sections and positive sign occur in each row. Rank six remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -176271,7 +176432,9 @@
         "GOAL-ARITH-GU-LI-THREE-EXPONENT",
         "VERIFY-ARITH-GU-LI-TWISTS",
         "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
-        "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC"
+        "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
+        "GAP-ARITH-LONG-TWO-BRANCH-SIX",
+        "VERIFY-ARITH-LONG-TWO-BRANCHES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -532638,12 +532801,17 @@
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "For disjoint quartics seek three copies with maps of degree at least four and an infinite rational parameter curve. For positive sign and five sections, test a character square with a genus-three corner of partial multiplicity outside LT1. Specialization jumps remain possible.",
+        "next_action": "For disjoint quartics seek three copies with maps of degree at least four and an infinite rational parameter curve. For the three (2,2,3,3) rows test simultaneous factors with both least octic degrees at least five. Specialization jumps remain possible.",
         "sources": [
           {
             "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
             "sha256": "c9255d1f66b4b0c3d6a3fae29fcf5680e789565b2010c600b5f8ff622be55d6d",
             "locator": "Replay and remaining work"
+          },
+          {
+            "path": "arithmetic/LONG_TWO_BRANCHES.md",
+            "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+            "locator": "Parameters and independence through Replay and open problem"
           }
         ]
       },
@@ -534352,6 +534520,110 @@
         ],
         "gap_kind": "mathematical",
         "next_action": "Control nonfundamental discriminants in the large-prime tail of the twisted plane count or give a direct lower bound."
+      },
+      {
+        "id": "SRC-ARITH-LONG-FLAT-FORMS",
+        "title": "Flat holomorphic forms on an octic with two moving roots",
+        "scope": "In a nonconstant disk of pairs the period derivative has rank equal to the number of roots with nonzero velocity. No nonzero flat class remains holomorphic throughout the disk.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_TWO_BRANCHES.md",
+            "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+            "locator": "LT10, derivative formula through the odd places of the constant rational function"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LONG-OPTIMA-LIST",
+        "title": "Listing optima at congruence level",
+        "scope": "OpenAI December 11 Theorem 1.2 for a connected Shimura variety at congruence level with canonical embedding over the algebraic numbers and locally closed input given over a number field. List all complex optima, defects and special closures.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_TWO_BRANCHES.md",
+            "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+            "locator": "LT11, application of Theorems 1.1–1.2 to the marked and joint images"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-LONG-TWO-BRANCH-CHECKS",
+        "title": "Incidence, involution and parameter checks for the five fixed sextics",
+        "scope": "Exact rational kernels, residual equations, projective elimination, three-trace tests and positive parameter witnesses in LT13 and LT14.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/verify_long_two_branches.py",
+            "sha256": "3a7df4882c053e66c797d496126521a0e2b5a500541de21bbfc8ead4f8aef6a4",
+            "locator": "All assertions and deterministic inputs"
+          },
+          {
+            "path": "arithmetic/verify_long_twist_obstructions.py",
+            "sha256": "27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+            "locator": "Models, projectivities, traces and quadratic fields"
+          },
+          {
+            "path": "arithmetic/verify_long_even_and_sextics.py",
+            "sha256": "44d5fd905faee8c2d83d980c1786bef9c171d877573f4e412e9b8ab8344d1551",
+            "locator": "free_involutions and third_trace"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-LONG-TWO-BRANCH-SIX",
+        "title": "Rank six from the two new branches",
+        "scope": "Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Use the fixed six labels in degree five. Test both octics with the same multiplier, excluding rational elliptic involutions on a double contributor.",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_TWO_BRANCHES.md",
+            "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+            "locator": "Replay and open problem"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-LONG-TWO-BRANCHES",
+        "title": "Review the two-branch obstructions",
+        "scope": "Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Replay the five sextics and audit the imported optimality and endomorphism statements separately.",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_TWO_BRANCHES.md",
+            "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+            "locator": "Replay and open problem"
+          }
+        ]
       }
     ],
     "implications": [
@@ -827829,6 +828101,113 @@
           "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
           "locator": "The final bound 1/36 is strictly below 1/6"
         }
+      },
+      {
+        "id": "RULE-ARITH-LONG-JOINT-MONODROMY",
+        "premises": [
+          "SRC-ARITH-COMPLEX-BRANCH-MONODROMY"
+        ],
+        "conclusion": "ARITH-LONG-JOINT-MONODROMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "locator": "Theorem LT9 (Joint monodromy). and proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-TWO-BRANCH-RIGIDITY",
+        "premises": [
+          "SRC-ARITH-LONG-FLAT-FORMS",
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI"
+        ],
+        "conclusion": "ARITH-LONG-TWO-BRANCH-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "locator": "Theorem LT10 (Rigidity on the two-parameter surface). and proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-DOUBLE-OPTIMAL-POINTS",
+        "premises": [
+          "ARITH-LONG-JOINT-MONODROMY",
+          "ARITH-LONG-TWO-BRANCH-RIGIDITY",
+          "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+          "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+          "EXT-ARITH-LONG-OPTIMA-LIST",
+          "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
+        ],
+        "conclusion": "ARITH-LONG-DOUBLE-OPTIMAL-POINTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "locator": "Proposition LT11 (Optimal points). and proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-OCTIC-DEGREE-BOUND",
+        "premises": [
+          "ARITH-LONG-TWO-BRANCH-RIGIDITY",
+          "ARITH-LONG-OCTIC-RIGIDITY",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES"
+        ],
+        "conclusion": "ARITH-LONG-OCTIC-DEGREE-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "locator": "Proposition LT12 (Both degrees bounded). and proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-TWO-BRANCH-MAPS",
+        "premises": [
+          "ARITH-LONG-FOUR-CHARACTER-CEILING",
+          "ARITH-LONG-FOUR-SEXTIC-MAPS",
+          "ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+          "ARITH-LONG-OCTIC-RIGIDITY",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+          "SRC-ARITH-LONG-TWO-BRANCH-CHECKS"
+        ],
+        "conclusion": "ARITH-LONG-TWO-BRANCH-MAPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "locator": "Theorem LT13 (The five sextics). and proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-TWO-BRANCH-PARAMETERS",
+        "premises": [
+          "ARITH-LONG-TWO-BRANCH-MAPS",
+          "ARITH-LONG-SEXTIC-NEIGHBOURS",
+          "ARITH-LONG-OCTIC-SIGN",
+          "EXT-FALTINGS-SATZ7",
+          "EXT-ARITH-MILNE-MORDELL-WEIL",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "SRC-ARITH-LONG-TWO-BRANCH-CHECKS"
+        ],
+        "conclusion": "ARITH-LONG-TWO-BRANCH-PARAMETERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "locator": "Proposition LT14 (Positive sign with four sections). and proof"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -966794,6 +967173,16 @@
                 "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD",
                 "ARITH-COMPLEX-BRANCH-RECURSION"
               ]
+            },
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "locator": "LT11, December 11 Theorems 1.1 and 1.2, proof of Theorem 1.1 and final section on listing",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+                "EXT-ARITH-LONG-OPTIMA-LIST",
+                "ARITH-LONG-DOUBLE-OPTIMAL-POINTS"
+              ]
             }
           ]
         },
@@ -966817,6 +967206,15 @@
                 "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
                 "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
                 "ARITH-COMPLEX-BRANCH-RECURSION"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_TWO_BRANCHES.md",
+              "locator": "LT11, moduli, Hodge tensors and special domains",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+                "ARITH-LONG-DOUBLE-OPTIMAL-POINTS"
               ]
             }
           ]
@@ -1331422,6 +1331820,126 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/LONG_TWO_BRANCHES.md",
+          "sha256": "3c33f4046233e4f20f872ba4aeeddfd8909da4787dc4d7beabfe558a8e20dfef",
+          "role": "proof",
+          "claims": [
+            "ARITH-LONG-JOINT-MONODROMY",
+            "ARITH-LONG-TWO-BRANCH-RIGIDITY",
+            "ARITH-LONG-DOUBLE-OPTIMAL-POINTS",
+            "ARITH-LONG-OCTIC-DEGREE-BOUND",
+            "ARITH-LONG-TWO-BRANCH-MAPS",
+            "ARITH-LONG-TWO-BRANCH-PARAMETERS"
+          ],
+          "dependencies": [
+            "ARITH-LONG-DISJOINT-EVEN-QUARTICS",
+            "ARITH-LONG-FOUR-CHARACTER-CEILING",
+            "ARITH-LONG-FOUR-SEXTIC-MAPS",
+            "ARITH-LONG-GEOMETRIC-NEIGHBOURS",
+            "ARITH-LONG-OCTIC-RIGIDITY",
+            "ARITH-LONG-OCTIC-SIGN",
+            "ARITH-LONG-SEXTIC-NEIGHBOURS",
+            "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+            "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "EXT-ARITH-LONG-OPTIMA-LIST",
+            "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+            "EXT-ARITH-MILNE-MORDELL-WEIL",
+            "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+            "EXT-FALTINGS-SATZ7",
+            "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+            "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS",
+            "SRC-ARITH-LONG-FLAT-FORMS",
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "SRC-ARITH-LONG-TWO-BRANCH-CHECKS"
+          ],
+          "gaps": [
+            "GAP-ARITH-LONG-TWO-BRANCH-SIX",
+            "VERIFY-ARITH-LONG-TWO-BRANCHES",
+            "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem LT9 (Joint monodromy).",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem LT9 (Joint monodromy).",
+              "nodes": [
+                "ARITH-LONG-JOINT-MONODROMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LT10 (Rigidity on the two-parameter surface).",
+              "kind": "theorem",
+              "line": 81,
+              "title": "Theorem LT10 (Rigidity on the two-parameter surface).",
+              "nodes": [
+                "ARITH-LONG-TWO-BRANCH-RIGIDITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition LT11 (Optimal points).",
+              "kind": "proposition",
+              "line": 160,
+              "title": "Proposition LT11 (Optimal points).",
+              "nodes": [
+                "ARITH-LONG-DOUBLE-OPTIMAL-POINTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition LT12 (Both degrees bounded).",
+              "kind": "proposition",
+              "line": 307,
+              "title": "Proposition LT12 (Both degrees bounded).",
+              "nodes": [
+                "ARITH-LONG-OCTIC-DEGREE-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LT13 (The five sextics).",
+              "kind": "theorem",
+              "line": 369,
+              "title": "Theorem LT13 (The five sextics).",
+              "nodes": [
+                "ARITH-LONG-TWO-BRANCH-MAPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition LT14 (Positive sign with four sections).",
+              "kind": "proposition",
+              "line": 500,
+              "title": "Proposition LT14 (Positive sign with four sections).",
+              "nodes": [
+                "ARITH-LONG-TWO-BRANCH-PARAMETERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Joint monodromy, infinitesimal rigidity, optimal points, bounded rational degrees, low-degree obstruction and specialization for the three LT6 neighbours."
+        },
+        {
+          "path": "arithmetic/verify_long_two_branches.py",
+          "sha256": "3a7df4882c053e66c797d496126521a0e2b5a500541de21bbfc8ead4f8aef6a4",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-LONG-TWO-BRANCH-CHECKS",
+            "ARITH-LONG-TWO-BRANCH-MAPS",
+            "ARITH-LONG-TWO-BRANCH-PARAMETERS"
+          ],
+          "dependencies": [
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "SRC-ARITH-LONG-EVEN-AND-SEXTIC-CHECKS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact SageMath calculation on five fixed sextics. Covers the eight elliptic targets in degrees two to four, involution tests, three-trace exclusions and three rational lifts."
         }
       ]
     },

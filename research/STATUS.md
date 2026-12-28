@@ -4650,7 +4650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 326 unresolved; 105 resolved within their exact scope.
+**Computed obligations:** 328 unresolved; 105 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8139,6 +8139,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Two-descent gives rank zero for the first Gu–Li twist](arithmetic/HECKE_GU_LI_TWISTS.md) | proved | proved | For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sel₂(A)=0, rank A=0, Sha(A)[2^∞]=0 and dim Sel₂(B)≤1. Both rational torsion groups vanish. |
 | [The Gu–Li twist has Sha[9] of order 3²⁰ and pairing rank sixteen](arithmetic/HECKE_GU_LI_TWISTS.md) | proved | proved | For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sha(A)[3]=C₃^18. In the displayed basis the full three-Selmer pairing has rank 16. The two displayed vectors span the image from nine-Selmer. Sha(A)[9]=C₃^16 ⊕ C₉² without assuming finiteness. |
 | [Ranks zero and one and the three-primary groups of the Gu–Li twists](arithmetic/HECKE_GU_LI_TWISTS.md) | proved | proved | For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), analytic and rational ranks are 0,1. Both Sha are finite with zero 2-primary parts. Sha(B)[3^∞]=0 and Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)² for a single unknown e≥2. |
+| [Full product monodromy for the two genus-three characters](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For distinct complex six-sets differing in one place, adjoining the same two disjoint moving branches gives geometric monodromy with Zariski closure Sp₆ × Sp₆ on first homology. Ordered and unordered pairs are allowed. |
+| [No persistent fixed or repeated elliptic factor with six fixed branches](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | On the genus-three surface of two moving branches off a fixed complex six-set, no nonconstant curve carries a fixed elliptic isogeny factor or two copies of one varying elliptic factor. One varying copy can occur. |
+| [Optimal points for two copies of a marked elliptic curve](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For a fixed non-CM complex elliptic target and six fixed branches, two copies in the octic Jacobian give an optimal point after marking the target. Effective Zilber–Pink gives finiteness. Joint image curves with a common varying elliptic factor are optimal in the joint surface closure. Candidate lists require moduli equations and have not been computed. |
+| [A finite rational test for the octic multiplicities](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | In the three LT6 rows, maps to Long’s E of degrees at most floor(√(a^a)), a = ack(6,13), suffice to recover a rational Hom basis for either octic. Elimination enumerates all rational pairs and scalar classes with the target multiplicities before testing the parameter rank. The cutoff is impractical. |
+| [Low-degree obstruction for Long’s genus pattern (2,2,3,3)](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For each LT6 neighbour over Q with a disjoint new pair and arbitrary scalar, a map of degree at most four to the rational isogeny class on either octic bounds the sum of octic contributions by one. Multiplicity two forbids any rational elliptic involution on that octic. |
+| [Positive-rank parameters with four sections in all three rows](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | Each LT6 neighbour admits a disjoint quadratic toggle with positive-rank genus-one parameter, generic rank exactly four and positive sign on infinitely many distinct twists. Two and one independent octic contributions in either order would suffice for rank at least six given infinitely many rational parameters. |
 
 Tracked obligations (computed states):
 
@@ -8391,6 +8397,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](arithmetic/HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
 - **verification / open:** [Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) — VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE
 - **mathematical / open:** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) — GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC
+- **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
+- **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.](arithmetic/LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 
 ## Combinatorics
 

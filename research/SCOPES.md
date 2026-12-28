@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 324 open; 103 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 326 open; 103 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69139,6 +69139,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 
 **Authored scope assessment:** For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
+
+**Authored scope assessment:** In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Four sections and positive sign occur in each row. Rank six remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118044,6 +118046,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the accepted October 2026 all-prime converse at (A,2,0) and (B,3,1). Its retrospective proof-audit tasks remain separate. No explicit generator or full order of Sha.
 
+### ARITH-LONG-JOINT-MONODROMY
+
+[Full product monodromy for the two genus-three characters](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** For distinct complex six-sets differing in one place, adjoining the same two disjoint moving branches gives geometric monodromy with Zariski closure Sp₆ × Sp₆ on first homology. Ordered and unordered pairs are allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification.
+
+### ARITH-LONG-TWO-BRANCH-RIGIDITY
+
+[No persistent fixed or repeated elliptic factor with six fixed branches](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** On the genus-three surface of two moving branches off a fixed complex six-set, no nonconstant curve carries a fixed elliptic isogeny factor or two copies of one varying elliptic factor. One varying copy can occur.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification.
+
+### ARITH-LONG-DOUBLE-OPTIMAL-POINTS
+
+[Optimal points for two copies of a marked elliptic curve](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** For a fixed non-CM complex elliptic target and six fixed branches, two copies in the octic Jacobian give an optimal point after marking the target. Effective Zilber–Pink gives finiteness. Joint image curves with a common varying elliptic factor are optimal in the joint surface closure. Candidate lists require moduli equations and have not been computed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification.
+
+### ARITH-LONG-OCTIC-DEGREE-BOUND
+
+[A finite rational test for the octic multiplicities](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** In the three LT6 rows, maps to Long’s E of degrees at most floor(√(a^a)), a = ack(6,13), suffice to recover a rational Hom basis for either octic. Elimination enumerates all rational pairs and scalar classes with the target multiplicities before testing the parameter rank. The cutoff is impractical.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Imported results have the scopes recorded in the source. No independent review or formal verification.
+
+### ARITH-LONG-TWO-BRANCH-MAPS
+
+[Low-degree obstruction for Long’s genus pattern (2,2,3,3)](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** For each LT6 neighbour over Q with a disjoint new pair and arbitrary scalar, a map of degree at most four to the rational isogeny class on either octic bounds the sum of octic contributions by one. Multiplicity two forbids any rational elliptic involution on that octic.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact SageMath 10.9 replay. No independent replay, formal verification or external review.
+
+### ARITH-LONG-TWO-BRANCH-PARAMETERS
+
+[Positive-rank parameters with four sections in all three rows](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** Each LT6 neighbour admits a disjoint quadratic toggle with positive-rank genus-one parameter, generic rank exactly four and positive sign on infinitely many distinct twists. Two and one independent octic contributions in either order would suffice for rank at least six given infinitely many rational parameters.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact SageMath 10.9 replay. No independent replay, formal verification or external review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -121508,6 +121594,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GU-LI-TWISTS** (verification; open): Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE** (verification; open): Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC** (mathematical; open): Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.
+- **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
+- **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.
 
 Tracked obligations from the catalogue:
 
@@ -121760,6 +121848,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GU-LI-TWISTS — verification; open.** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](arithmetic/HECKE_GU_LI_TWISTS.md)
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC — mathematical; open.** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
+- **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
+- **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.](arithmetic/LONG_TWO_BRANCHES.md)
 
 ## Combinatorics
 
