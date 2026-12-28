@@ -163,11 +163,11 @@ alone does not supply the characteristic-zero point of FM Theorem 7.1.
   basis. FM Proposition 3.1 and Lemma 3.2 allow contraction before
   measuring the frame loss, at most three. In each closed trace
   image of an intersection the same Frobenius cuts thus leave at
-  least \(2d-2-u>d\) for \(d>u+2\). This bound and the seed bound
-  exceed the bad-locus dimensions in FM Lemma 3.8. A line in a
-  Noether normalization base avoiding their images generically,
-  after finite residue extension, gives a curve by lying over.
-  FM Lemma 3.9 makes the prescribed local images finite. Both
+  least \(2d-2-u>d\) for \(d>u+2\). Both this and the seed bound
+  exceed the dimension of the [exceptional traces](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison).
+  Use any prime in \(P\) for the cyclotomic rank loss there.
+  The same test gives finite local images at all allowed odd
+  places, using inertia and the original Frobenius. Both
   original and seed curves admit frames at the same residual
   point. Theorem 5.1 now propagates from the seed and across each
   intersection. As a separate check, choosing \(d>u+4\) also

@@ -422,52 +422,35 @@ theorem markedLine (a b d s l : R)
   simp [mulVec, dotProduct, Fin.sum_univ_two] at ht hb
   linear_combination ht - s * hb
 
-/-- The six-trace test on the quotient by translations preserving T.
-The separated quotient and its three generators are hypotheses. -/
-theorem sixTraces {G : Type*} [Group G] (T : G → R) (s : Fin 3 → G)
-    (generate : Subgroup.closure (Set.range s) = ⊤)
-    (sep : ∀ a, (∀ h, T (a*h) = T h) → a = 1)
-    (ch : ∀ g h, T (g*g*h) = T g * T (g*h) + T h)
-    (single : ∀ i, T (s i) = 0)
-    (pair : ∀ i j, i < j → T (s i * s j) = 0) (g : G) :
-    T g ^ 2 = 0 := by
-  have inv (a : G) (ha : T a = 0) : a⁻¹ = a := by
-    apply inv_eq_of_mul_eq_one_right
-    apply sep
-    intro h
-    rw [ch, ha, zero_mul, zero_add]
-  have ordered (i j : Fin 3) (ij : i < j) : Commute (s i) (s j) := by
-    have e := inv _ (pair i j ij)
-    rw [_root_.mul_inv_rev, inv _ (single i), inv _ (single j)] at e
-    exact e.symm
-  have gen (x : G) : x ∈ Subgroup.closure (Set.range s) := by simp [generate]
-  have central (i : Fin 3) (x : G) : Commute (s i) x := by
-    induction gen x using Subgroup.closure_induction with
-    | mem y hy =>
-      obtain ⟨j, rfl⟩ := hy
-      rcases lt_trichotomy i j with h | rfl | h
-      · exact ordered i j h
-      · exact Commute.refl _
-      · exact (ordered j i h).symm
-    | one => exact Commute.one_right _
-    | mul _ _ _ _ hx hy => exact hx.mul_right hy
-    | inv _ _ hx => exact hx.inv_right
-  have all (x : G) : x⁻¹ = x ∧ ∀ y, Commute x y := by
-    induction gen x using Subgroup.closure_induction with
-    | mem z hz =>
-      obtain ⟨i, rfl⟩ := hz
-      exact ⟨inv _ (single i), central i⟩
-    | one => exact ⟨inv_one, Commute.one_left⟩
-    | mul x y _ _ hx hy =>
-      refine ⟨?_, fun z => (hx.2 z).mul_left (hy.2 z)⟩
-      rw [_root_.mul_inv_rev, hx.1, hy.1, (hy.2 x).eq]
-    | inv _ _ hx => exact ⟨congrArg Inv.inv hx.1, fun z => (hx.2 z).inv_left⟩
-  have h := ch g 1
-  have sq : g*g = 1 := by exact (congrArg (g * ·) (all g).1.symm).trans (mul_inv_cancel g)
-  rw [sq, mul_one, mul_one] at h
-  rw [pow_two]
-  exact add_right_cancel (h.symm.trans (zero_add (T 1)).symm)
+/-- Clear the inverse of the group commutator C by C * (V * U) = U * V. -/
+theorem commutatorCut (U V C : Matrix (Fin 2) (Fin 2) R)
+    (hu : U.det = 1) (hv : V.det = 1) (hc : C * (V * U) = U * V) :
+    (U * V - V * U).det = 2 - C.trace := by
+  have hd := congrArg Matrix.det hc
+  simp only [Matrix.det_mul, hu, hv, mul_one] at hd
+  rw [← hc, show C * (V * U) - V * U = (C - 1) * (V * U) by rw [sub_mul, one_mul],
+      det_mul, det_mul, hv, hu, mul_one, mul_one]
+  simp [Matrix.det_fin_two, Matrix.trace, Fin.sum_univ_two] at hd ⊢
+  linear_combination hd
 
+/-- If the first generator is nontrivial unipotent, put it in Jordan form.
+This test applied to each other generator forces the same invariant line. -/
+theorem jordanCut {k : Type*} [Field k] (a : k) (V : Matrix (Fin 2) (Fin 2) k)
+    (h : (!![a, 1; 0, a] * V - V * !![a, 1; 0, a]).det = 0) : V 1 0 = 0 := by
+  suffices hh : (V 1 0)^2 = 0 from sq_eq_zero_iff.mp hh
+  simp [Matrix.det_fin_two, Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h
+  linear_combination -h
+
+/-- When the first generator is scalar, the remaining pair may instead
+have a member with distinct eigenvalues. Either coordinate line suffices. -/
+theorem diagonalCut {k : Type*} [Field k] (a b : k) (V : Matrix (Fin 2) (Fin 2) k)
+    (sep : a ≠ b) (h : (!![a, 0; 0, b] * V - V * !![a, 0; 0, b]).det = 0) :
+    V 0 1 = 0 ∨ V 1 0 = 0 := by
+  rw [← mul_eq_zero]
+  apply (mul_eq_zero.mp (show (a-b)^2 * (V 0 1 * V 1 0) = 0 from ?_)).resolve_left
+    (pow_ne_zero _ (sub_ne_zero.mpr sep))
+  simp [Matrix.det_fin_two, Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h
+  linear_combination h
 
 /-- Count (C) and the two strict margins for crossing an intersection.
 The cohomological, connectedness and dimension bounds are hypotheses. -/
@@ -543,7 +526,9 @@ end Homology
 #print axioms conjugationRows
 #print axioms fixedClass
 #print axioms markedLine
-#print axioms sixTraces
+#print axioms commutatorCut
+#print axioms jordanCut
+#print axioms diagonalCut
 #print axioms crossingCount
 #print axioms projectorIdentity
 #print axioms projectorDenominator

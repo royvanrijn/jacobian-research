@@ -151,29 +151,69 @@ Begin with \(P\cup A\cup U\) in FM §§6–7. The modular form of
 base change stays cuspidal by regularity (FM Lemma 4.6). There
 is also a **target** in the localized propagation theorem, FM Theorem 5.1.
 After Lemma 2.2 that target is assumed not virtually solvable.
-The following choice works for either transitive residual image.
+The requirement is on the determinant. The semisimple residue
+is specified separately, as also observed in the proof of
+[Proposition 2.3, pp. 6–7](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026/two-adic-promodularity.pdf#page=6).
 
-Write \(F:y^2=z^3+az+b\) integrally with roots \(r_i\). Take
-\(F_*:y^2=\prod_i(z-r_i-tr_i^2)\). The new differences are
-\((r_i-r_j)(1-tr_k)\). Thus the permutation of the three
-nonzero two-torsion points gives the same binary representation.
-Take \(t\) a sufficiently large multiple of six, the discriminant
-and all the initially allowed primes. Any prime dividing
-\(1+at^2+bt^3\) is new and greater than three. Such a prime
-exists since \(b\ne0\). There exactly one old root equals \(1/t\),
-so the new cubic has exactly one double root and \(c_4\) is a unit.
-This gives multiplicative reduction. The Tate module is irreducible
-by its reduction and has infinite unipotent inertia with a unique
-fixed line defined over \(\mathbb Q_2\). Hence it is absolutely
-irreducible. A solvable connected monodromy group would stabilize
-that line by triangularization, making it globally invariant by
-normality. Thus \(V_2(F_*)\) is an admissible regular de Rham
-target of cyclotomic determinant. Enlarge the allowed odd set by
-the bad primes of \(F_*\) before choosing the fields. This only
-inflates the original family in the support argument. It does
-not change any equation count or the final Hecke level. See also
-[Lemma 11.1 of the standalone paper](../../unpublished/watkins/main.tex).
-We use no family assertion of Theorem 7.1 for a vertical component.
+For all curves take \(J_0:y^2+y=x^3-x^2\), label
+[11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3).
+Here \(\Delta=-11,\ c_4=16\), and \(4x^3-4x^2+1\)
+is irreducible modulo three. Thus \(V_2(J_0)\) has cyclotomic
+determinant, is regular de Rham, and admits no rational line
+by reduction of a saturated lattice. At 11 the infinite unipotent
+inertia group has a unique fixed line defined over \(\mathbb Q_2\).
+A solvable identity component of algebraic monodromy would
+preserve this line, hence by normality so would the entire group.
+Include 11 before choosing fields. This affects only the allowed
+set in the support argument. Keep the original deformation
+problem and Hecke level.
+
+Here is the test in [Lemma 11.1](../../unpublished/watkins/main.tex)
+for finding curves to which FM Theorem 5.1 applies. Let \(L\) be
+one of our totally real abelian two-extensions of degree \(d\).
+In the characteristic-two trace space of determinant one prescribe
+a residual Frobenius trace at each allowed odd place, with at
+least one such place. Every closed trace locus left of dimension
+greater than \(d\) contains a curve with the required image
+properties.
+
+* Take \(H\) the inverse image of the order-three subgroup, of
+  index \(e=1,2\). Its abelian pro-two rank is at most
+  \(ed-(d-1)\) by class field theory, using just the units
+  downstairs. Their rational module is the regular representation
+  minus constants, by Dirichlet. Each constituent stays irreducible
+  over \(\mathbb Q_2\) by Eisenstein for translated cyclotomic
+  polynomials of two-power order. Multiplicity one forces any
+  nonzero kernel of the simultaneous dyadic logarithms to contain
+  a rational vector. This would give a nontorsion unit of zero
+  logarithm, impossible.
+* For a varying virtually solvable curve the connected monodromy
+  fixes one or two lines, since scalars would give finite image.
+  Every lift of a three-cycle has nonzero trace, so cannot swap
+  lines. Such lifts generate \(H\). Thus the trace on \(H\) is
+  \(a+a^{-1}\), and it is zero off \(H\) by irreducibility for
+  \(S_3\). Ordering the distinct roots at one lift \(z\), with
+  first root \(\lambda\), recovers
+  \(a(g)=(T(zg)-\lambda^{-1}T(g))/(\lambda-\lambda^{-1})\).
+  Multiplicativity and the trace identities are closed conditions.
+  On the reduced locus, after removing the residual character,
+  only the free abelian parameters contribute. An allowed odd
+  Frobenius raised to \(e\) has infinite cyclotomic image but
+  constant character value. This removes one rank and leaves
+  dimension at most \((e-1)d\).
+* Take a line in a Noether normalization missing the bad image
+  generically, after extending constants, and normalize a curve
+  above it. At each allowed odd place the image becomes pro-two
+  after killing the residual matrices over a finite extension.
+  A tame generator then has eigenvalues of finite order by
+  Frobenius conjugation and its unipotent part squares to one.
+  Thus inertia is finite. The original Frobenius also has finite
+  order by its prescribed trace and determinant.
+
+This proves the two image properties directly in both cases.
+Only the seed and the curves used for crossing intersections
+require them. We use no family assertion of Theorem 7.1 for a
+vertical component.
 
 For \(S_3\) take the [single cyclic field and unmarked
 calculation](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support).

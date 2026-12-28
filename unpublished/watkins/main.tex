@@ -120,9 +120,8 @@ show that successive components meet in large enough dimension
 to apply that theorem. For cyclic cubic image one must also
 bound the reducible locus. Lemma~\ref{fields} proves the
 required Selmer bound by exploiting the conjugacy of the
-two character ratios. We give an auxiliary elliptic curve with the same
-two-division and multiplicative reduction to meet the hypothesis
-on the target in FM \S2.2, including when our curve has CM.
+two character ratios. One fixed elliptic curve supplies the
+determinant for FM Theorem 5.1, even in the CM case.
 This distinction matters even for modular elliptic curves. The
 auxiliary representations whose finiteness we need live in
 characteristic two. Modularity of the elliptic curve itself says
@@ -4251,16 +4250,12 @@ adjunction gives the claimed valuation \(-3\).
 
 \section{Why the invariant ring is finite}\label{finite}
 \subsection{From one supported curve to another}
-Return to the curve \(F\) being deformed. The obstruction to
-finiteness would be a curve in characteristic two. It might have
-no characteristic-zero point of the kind required by the family
-assertion in Theorem 7.1 of FM~\cite{r2846} (6 October 2026).
-Our argument follows the strategy of FM \S7. First find one
-curve in the support. Then, at every intersection to be crossed,
-find a new curve to which FM Theorem 5.1 applies. We will
-count equations directly to justify this passage. Support means
-set-theoretic containment of the closed trace image, with
-determinant fixed.
+A positive-dimensional special fibre would give a curve in
+characteristic two. FM Theorem 7.1 \cite{r2846} requires a
+characteristic-zero point. Instead we follow FM \S7 from one
+curve to the next, checking the hypotheses of Theorem 5.1 at
+each crossing. Support means containment of the closed trace
+image with determinant fixed.
 
 \begin{lemma}\label{vertical}
 For a characteristic-two curve in our problem with varying trace,
@@ -4269,19 +4264,16 @@ the trace belongs to the support of completed definite forms at
 a fixed tame level.
 \end{lemma}
 \begin{proof}
-If \(A_0/2\) has positive dimension, pass to a one-dimensional
-quotient and normalize, extending the finite residue field.
-For \(S_3\) the trace must vary. A residual basis of four
-group algebra elements has invertible trace pairing, so traces
-recover the multiplication table and every other matrix in
-that basis. Two lifts with these traces are strictly conjugate
-by lifting matrix units. The marks are monic over the traces.
-For the cyclic case use the following argument.
+Normalize a one-dimensional domain quotient of \(A_0/2\).
+For \(S_3\) traces recover the multiplication table and all
+matrices in a residual matrix basis by the invertible trace
+pairing. Lifting matrix units gives strict conjugacy. In the
+cyclic case traces and marks generate the invariant ring by
+Section~\ref{global}. In both cases the marks are monic over
+the traces, including by the Frobenius equation at ordinary
+two. Thus the trace varies.
 
-For a curve on the invariant ring the traces again vary,
-since traces and marks generate by Section~\ref{global} and the marks are roots of monic polynomials over the trace
-ring (at ordinary 2 use the local Frobenius trace and determinant).
-It lifts after ramification to a matrix curve. Indeed factor a
+Consider the cyclic curve. It lifts after ramification to a matrix curve. Indeed factor a
 nonzero rank-one matrix \(u\) over the DVR using an entry of least
 valuation, and after ramification distribute that valuation so
 both vectors vanish residually. If \(u=0\) use zero vectors. All
@@ -4307,50 +4299,37 @@ residue the nilpotent locus has constant pseudo. At a cubic
 residue the unramified roots are distinct already on reduction.
 Quadratic twists do not change these assertions.
 
-\paragraph{An auxiliary target.}
-There are two different requirements. FM \S7.2 needs a cuspidal
-lift of the residue. The newform of \(F\) serves even with CM.
-But Theorem 5.1 uses the determinant of a target as in FM \S2,
-where after Lemma 2.2 the target is assumed not virtually solvable.
-Here is a uniform way to meet both requirements.
+\paragraph{One determinant for all curves.}
+Two elliptic curves enter the argument. The newform of \(F\)
+supplies the residual system, even when \(F\) has CM.
+FM Theorem 5.1 (p.~32) first fixes the determinant
+\(\chi=\det r\) of a target as in FM \S2, then asks for
+\lq\lq a semisimple residual representation with determinant
+\(\bar\chi\)\rq\rq. Here the data over the field \(B\) are
+\(\varepsilon|_{G_B}\) and \(F[2]^{\rm ss}|_{G_B}\), since
+\(\bar\varepsilon=1\). The proof of
+\cite[Proposition 2.3, pp.~6--7]{PM} explicitly separates
+the two choices in applying this theorem.
 
-Write \(F:y^2=f(z)=z^3+az+b\) with integral coefficients and
-roots \(r_i\) of \(f\). The cubic is irreducible. Put
+To realize \(\chi\) take \(r=V_2(J_0)\) for \(11.\mathrm a3\) \cite{data},
 \[
- F_*:\quad y^2=\prod_i(z-r_i-t r_i^2),\qquad
- D(t)=1+at^2+bt^3 .
+             J_0:\quad y^2+y=x^3-x^2 .
 \]
-The differences of the new roots are
-\((r_i-r_j)(1-t r_k)\) for complementary \(k\). Hence the
-discriminant is multiplied by \(D(t)^2\), and the bijection on
-roots identifies the two binary Galois modules since every
-permutation of the three nonzero vectors is linear.
-
-Take \(t\) a large multiple of \(6\operatorname{disc}(f)\) and
-all the primes in \(P\cup Q\cup R\cup U\). As \(b\ne0\), some
-prime \(q\) divides \(D(t)\), and \(q\nmid t\). Modulo \(q\)
-exactly one old root equals \(1/t\), so the new cubic has one
-double and one simple root. Thus \(c_4\) is a unit and reduction
-is multiplicative. For example from the CM curve \(y^2=z^3+2\)
-one can simply take \(t=-2\). This gives \(y^2=z^3-12z+34\)
-with \(c_4=576\) and discriminant \(-388800\), of valuation two
-at \(5\).
-
-Take \(r=V_2(F_*)\). It has cyclotomic determinant, is odd,
-finitely ramified and de Rham of weights \(0,1\). A rational
-invariant line would reduce to one in the binary module by
-saturation. At \(q\) the Tate parameter has positive valuation,
-so inertia contains an infinite unipotent subgroup, with unique
-fixed line defined over \(\Q_2\). This also excludes an invariant
-line over the algebraic closure. The connected monodromy group
-contains the unipotent one-parameter group. If solvable it would
-fix that unique line by triangularization, and normality would
-make the line globally invariant. This verifies the target
-hypothesis. Enlarge the allowed odd set by the bad primes of
-\(F_*\) before choosing any fields. This merely inflates our
-curve of representations to a larger Galois group. The enlargement
-is confined to this support argument and changes neither the
-deformation equations nor the level used to measure \(m_E\).
+This gives the cyclotomic determinant, oddness and de Rham
+weights \(0,1\). The discriminant is \(-11\) and \(c_4=16\).
+The two-division cubic \(4x^3-4x^2+1\) has no root modulo three, so a
+rational invariant line is impossible by reduction of its
+saturated lattice. Tate uniformization at 11 gives an infinite
+unipotent inertia subgroup with unique fixed line defined over
+\(\Q_2\). Its Zariski closure is connected. If the identity
+component of monodromy were solvable, triangularization would
+make it preserve this line, and normality would make the line
+globally invariant. This verifies the condition after FM
+Lemma 2.2, including absolute irreducibility.
+Allow 11 as well as the original bad and auxiliary primes
+before choosing fields. This enlarges only the Galois group
+used for support. The deformation conditions and the level
+measuring \(m_E\) stay unchanged.
 
 \paragraph{The fields and the charts.}
 Let \(\Sigma\) be the resulting set of odd primes. We use
@@ -4381,7 +4360,7 @@ in both fields. If \(\alpha_2=1\), mark the \(m=[B:A]\)
 places over one distinguished dyadic place \(v_0\) of \(A\).
 In all other cases, including \(S_3\), take \(m=0\). Choose
 \[
-  d_A>u_A+6,\qquad d>2m+u+2,\qquad m>u+2\quad\text{if marked}.
+  d_A>u_A+4,\qquad d>2m+u+2,\qquad m>u+2\quad\text{if marked}.
 \]
 This is possible since \(m/d=1/d_A\) when marked.
 
@@ -4406,6 +4385,103 @@ and finite images at the allowed odd places. Here
 change split at two. A curve in the
 trace image of an intersection will let us apply the theorem
 to the next component.
+
+\paragraph{Finding the curves for propagation.}
+The same test works over \(L=A,B\). After fixing a Frobenius
+trace to its residual value at every allowed odd place, any
+closed characteristic-two trace locus of dimension \(>d_L\)
+contains a curve with the two required image properties.
+We prove this version of FM Lemmas 3.8--9 directly.
+
+Let \(G=G_{L,S_L}\) for the allowed set, and \(H\) the inverse
+image of the cyclic subgroup of order three in the residue.
+Thus \(e=[G:H]\) is one or two. The free pro-two abelian rank
+of \(H\) is at most
+\[
+                        (e-1)d_L+1 .
+\]
+Indeed by class field theory the dyadic units of the field
+of \(H\) contribute \(e d_L\) before dividing by global units.
+Class groups and the pro-two parts of the remaining local units
+are finite. Already the units of \(L\) remove \(d_L-1\).
+Here is why their dyadic logarithms have full rank.
+By the real logarithm and Dirichlet's theorem the rational unit
+module is the regular representation of \(\operatorname{Gal}(L/\Q)\)
+minus the trivial summand. It is multiplicity free since this
+group is abelian. Each rational constituent stays irreducible
+over \(\Q_2\), since the cyclotomic polynomials of two-power
+order stay irreducible there by translation and Eisenstein.
+A nonzero kernel of the simultaneous dyadic logarithms would
+therefore contain a rational constituent, hence a nontorsion
+unit. This is impossible even at a single embedding. This
+also proves the rank bound one for \(G\) itself.
+
+To read a curve as a representation, split a lift \(z\)
+of a three-cycle by Hensel after finite residue extension.
+In the generic Cayley--Hamilton algebra \(E\) of FM Proposition 3.1
+its idempotents \(p,q\) have trace one. For \(b\in pEp\),
+polarizing Cayley--Hamilton with \(q\) makes
+\(b+T(b)q\) scalar, so \(b=T(b)p\). Likewise for \(q\).
+If the opposite corners pair nontrivially, rescale one pair
+to get matrix units by cyclicity of trace. They span since
+both diagonal corners have dimension one. Otherwise the two
+diagonal projections are characters. This realizes the trace
+and determinant in either case. Continuity follows from the
+finite algebra over the curve ring, hence a stable lattice
+exists by compactness.
+
+A varying curve with virtually solvable image has trace on
+\(H\) of the form \(a+a^{-1}\) for a character \(a\), and
+trace zero off \(H\). Indeed the identity component fixes
+a line by triangularization. Three fixed lines would make
+it scalar, hence trivial by the determinant, giving constant
+trace. A unique line is globally invariant, possible only in
+the cyclic case. For two lines the group permutes them.
+An element swapping them has trace zero, so every lift of
+a three-cycle preserves both. These lifts generate \(H\)
+since their quotients include the residual kernel. In the
+\(S_3\) case global irreducibility forces the other coset to swap.
+
+To make this a closed test, lift the distinct roots at \(z\)
+on the entire trace locus. For either ordering
+\(\lambda,\lambda^{-1}\) put
+\[
+ a(g)=\frac{T(zg)-\lambda^{-1}T(g)}{\lambda-\lambda^{-1}}\qquad(g\in H).
+\]
+On a sum of characters this selects the one with value
+\(\lambda\) at \(z\). Impose multiplicativity, the trace sum
+and vanishing off \(H\). The formula gives continuity and
+the values generate the quotient topologically, since with
+determinant fixed traces do so by FM p.~11. After dividing by the
+constant lift of its reduction, \(a\) takes values in principal units. On the
+reduced quotient the torsion in the abelian pro-two group
+therefore contributes nothing. One more parameter disappears.
+For a Frobenius \(f\) at a place over 11, \(a(f^e)\) is
+constant by the imposed trace and determinant. Yet \(f^e\)
+has infinite image in the cyclotomic pro-two quotient, since
+it acts by a positive power of 11. Thus \(a\) after removing its
+residue factors through the quotient by the closed subgroup
+generated by \(f^e\). Its free rank bounds the dimension
+since one value per free generator suffices. The tests
+leave dimension at most \((e-1)d_L\), at most \(d_L\).
+
+Take a component of dimension \(>d_L\) and a finite Noether
+normalization over a power series ring. The bad closed set
+has proper closed image. After finite residue extension take
+a line avoiding it generically, using the lowest homogeneous
+part of a nonzero equation of the image. Lift the generic
+point by lying over and normalize its closure. The resulting
+curve has varying trace and non-virtually-solvable image.
+
+At an allowed odd place pass to a finite local extension
+trivializing the reduction of a stable lattice on the curve.
+The image there is pro-two, so inertia is procyclic and
+tame. For residue size \(q\), Frobenius conjugates a generator
+to its \(q\)-th power. Thus its eigenvalues
+are roots of unity and its unipotent part squares to one.
+Inertia was therefore finite already downstairs. The
+original Frobenius has finite order by its prescribed trace
+and determinant, so the entire local image is finite.
 
 \paragraph{Producing one curve in the support.}
 Base change the weight-two form of \(F\) to \(A\) and transfer
@@ -4432,73 +4508,54 @@ dimension at least \(1+2d_A\) by FM Proposition 4.4.
 
 Impose characteristic two and the residual Frobenius trace
 at every allowed odd place of \(A\), including those over
-the auxiliary conductors. When marked, impose the constant
-residual pseudo at \(v_0\) as well. For this it suffices to
-kill six traces set-theoretically. Indeed the local trace
-in characteristic two factors through the maximal pro-two
-quotient. Modulo each power of the maximal ideal it factors
-through a finite group by continuity. In this group divide
-out by the normal subgroup of translations preserving the
-trace function. Every element then has two-power order,
-since for \(j\ge1\)
+the auxiliary conductors. When marked we need only an invariant
+line at \(v_0\). Choose lifts \(x,y,z\) of three generators
+of the maximal pro-two quotient there, using Kummer theory
+and the Frattini quotient. Impose
 \[
- T(g^{2^j}h)=T(g)^{2^{j-1}}T(g^{2^{j-1}}h)+T(h)
+           T(x)=T([x,y])=T([x,z])=T([y,z])=0 .
 \]
-by Cayley--Hamilton and \(T(g)\) is residually zero.
-Pass to the limit. The pro-two quotient has three generators
-by Kummer theory and the Frattini quotient. Kill their traces
-and those of the three pairwise products. In each finite quotient
-by the trace stabilizer just used, the same identity with
-\(j=1\) now makes each generator and each pairwise product
-square to one. Thus the generators commute and every word
-squares to one in the quotient. Consequently
-\(T(g)^2=T(g^2)=T(1)=0\) modulo every power of the
-maximal ideal for every \(g\). This gives constant pseudo
-on the reduced locus, since the determinant is fixed.
+All four vanish residually. With \(r_0=4\) in the marked
+case and zero otherwise the remaining dimension is at least
+\[
+                        2d_A-u_A-r_0>d_A .
+\]
+The preceding test gives a supported curve with both image
+properties. Call it the seed.
 
-Put \(r_0=6\) with marks and zero otherwise. All equations
-vanish at the closed point. The remaining dimension is at least
+In the marked case the image at \(v_0\) is pro-two. The reduction
+on a stable lattice is an extension of trivial characters,
+and the congruence kernel is pro-two. Hence the three chosen
+elements generate the image topologically. Each pair preserves
+a common line over the algebraic closure. Indeed for determinant-one
+matrices \(U,V\),
 \[
-                    2d_A-u_A-r_0>d_A .
+         \det(UV-VU)=2-\operatorname{tr}([U,V]).
 \]
-Since \(A\) is abelian, FM
-Lemma 3.8 bounds the reducible locus by one and the dihedral
-locus by \(d_A\). Finite projective image gives constant trace.
-These tests exhaust virtually solvable images. Indeed over the
-algebraic closure the solvable identity component fixes a line
-by triangularization. If it fixes just one, the full group
-preserves it by normality. If just two, the group permutes
-them, giving the dihedral case when irreducible. If at least
-three, the identity component is scalar.
-Choose a curve outside these exceptional loci at its generic
-point. For clarity, take a component of dimension greater than
-\(d_A\) and a finite Noether normalization over a power
-series ring. The bad closed sets have proper closed images.
-After finite residue extension a line avoiding them generically
-exists by the lowest homogeneous term of a nonzero equation
-for their union. Lift its generic point by lying over and
-normalize the closure. The resulting representation is not
-virtually solvable, and has finite local images at the allowed
-odd places by FM Lemma 3.9, since its determinant is trivial.
+In a diagonal basis for nonscalar \(U\) vanishing forces one
+off-diagonal entry of \(V\) to vanish. In nonscalar upper Jordan form
+it forces the lower left entry to vanish. For scalar \(U\)
+any eigenline of \(V\) works. Now \(x\) is unipotent. If it
+is nontrivial its unique line works for all three. Otherwise
+use the common line of \(y,z\).
 
 \paragraph{Putting both curves in charts.}
-Call this auxiliary curve the seed curve. We show that both it
-and the curve of the lemma pass through transverse points of
-\(Y\) after restriction to \(B\). Without marks take a stable lattice.
-Suppose there are marks. The seed is absolutely irreducible over \(A\)
-by construction. Our original generic representation
-also stays absolutely irreducible over \(A\).
-Indeed a unique invariant line would descend by normality, and
-three such lines would give scalar restriction despite the two
-distinct residual cubic characters. A pair of lines permuted
-transitively would force trace zero on a quadratic coset containing
-elements of nonzero residual trace, by disjointness from the cubic
-field.
+We show that the seed and our curve both pass through transverse
+points of \(Y\) after restriction to \(B\). Without marks take
+a stable lattice. Suppose there are marks. The seed is
+absolutely irreducible over \(A\) by construction.
+Our original generic representation stays absolutely irreducible
+over \(A\) too. Otherwise the invariant lines are permuted
+by normality. One line would descend, and three would give
+scalar restriction despite the distinct cubic characters.
+Two lines permuted transitively would give trace zero on
+a quadratic coset, impossible as the lifts of three-cycles
+generate the group in the cyclic case.
 
-At \(v_0\) the seed has constant scalar pseudo. For our curve
-the local pseudo is an unramified pair, possibly varying. In
-either case a local invariant line exists after finite coefficient
-extension, by semisimplification, even for coincident roots. A nonzero vector on this line generates a lattice
+Both curves have an invariant line at \(v_0\) after finite
+coefficient extension. For ours this follows from the
+unramified local character pair, even for coincident roots.
+A nonzero vector on the chosen line generates a lattice
 under \(G_A\) by compactness and irreducibility. Its reduction
 is nonzero and belongs to no globally invariant line, since its
 orbit spans the reduction. Restriction to \(B\) introduces no new
@@ -4571,7 +4628,7 @@ one to be globally invariant gives two closed tests covering
 geometric reducibility. Fix the global line in an adapted
 basis, allowing one parameter for its position. The two
 diagonal characters with fixed product cost at most one
-dimension by abelian Leopoldt as in FM Lemma 3.8. With these
+dimension by the unit argument above. With these
 characters fixed, an infinitesimal upper extension is a
 cocycle for \(\alpha\) or \(\alpha^{-1}\). At a mark its
 restriction vanishes. Indeed an upper triangular matrix
@@ -4611,8 +4668,8 @@ at least
 \[
                        h-3-m-u=2d-2m-2-u>d.
 \]
-As for the seed, FM Lemmas 3.8 and 3.9 therefore give a curve
-with the two required image properties. If the preceding
+The same test as for the seed now gives a curve with the
+two required image properties. If the preceding
 component has potentially pro-modular trace image, this curve
 is potentially pro-modular, since its trace lies in both
 closed images. Apply FM Theorem 5.1 to the next closed
@@ -4865,10 +4922,8 @@ Consider \(1849.\mathrm c1\) with coefficients
 The two-division cubic \(4Z^3+Z^2-154Z-107\)
 has root \(7+x/2-3x^2/4\). The polynomial \(P\) is
 irreducible modulo three with discriminant \(4\cdot43^2\),
-so \(K=\Q(x)\) is cyclic. For the auxiliary curve use
-\(y^2=Z^3+57Z^2+782Z+968\), whose cubic has root
-\(x-2x^2\) and discriminant \(4\cdot11^4\cdot43^2\).
-Here \(c_4=14448\) is a unit at 11. Take \(\Sigma=\{11,43\}\).
+so \(K=\Q(x)\) is cyclic. Including the prime of \(J_0\)
+gives \(\Sigma=\{11,43\}\).
 
 Two splits as seen in the table below. The element
 \((x^2+5x+6)/2\) satisfies \(Y^3-26Y^2+39Y+2=0\),
@@ -6309,11 +6364,10 @@ they check polynomial specialization after clearing denominators
 and the differential dependence given the cone identities.
 For (Q7) they verify the three coordinate tests modulo scalars.
 
-In Section~\ref{finite} they check the fixed class calculation
+For Section~\ref{finite} they check the commutator determinant,
+the diagonal and Jordan tests for a common line, the fixed class
 in an eigenbasis, the moving line test and the inequalities
-from (C) under the stated dimension bounds. They also deduce
-square-zero trace from the six tests given the trace identity
-on the three-generator quotient by the trace stabilizer.
+from (C) given the dimension bounds.
 For Section~\ref{examples} they give \(m_E B=D\,i p\) and the
 denominator criterion under the stated lattice hypotheses.
 The Galois relation, construction of modular homology, deformation

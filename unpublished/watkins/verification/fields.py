@@ -41,18 +41,24 @@ def legendre(a, p):
     return 1 if s == 1 else -1
 
 
-def equations(row):
+def equations(row, target):
     require(row["lmfdb_label"] == "1849.c1", "label")
     a1, a2, a3, a4, a6 = row["ainvs"]
     b2, b4, b6 = a1*a1 + 4*a2, a1*a3 + 2*a4, a3*a3 + 4*a6
     require((b2, 2*b4, b6) == (1, -154, -107), "division polynomial")
     require(discriminant(-1, -14, -8) == 4*43**2, "cubic discriminant")
-    # Clear denominators before testing the three primitive elements.
+    # Clear denominators before testing the two primitive elements.
     require(not any(evaluate((28, 2, -3), (b2, 8*b4, 16*b6))), "division field")
     require(not any(evaluate((6, 5, 1), (-52, 156, 16))), "integral element")
-    require(not any(evaluate((0, 1, -2), (57, 782, 968))), "target polynomial")
-    require(discriminant(57, 782, 968) == 4 * 11**4 * 43**2, "target")
-    require(16 * (57**2 - 3*782) == 14448 and 14448 % 11 != 0, "target c4")
+    # The fixed determinant source y^2+y=x^3-x^2 has b2=-4, b4=0, b6=1.
+    require(target["lmfdb_label"] == "11.a3" and target["ainvs"] == [0, -1, 1, 0, 0],
+            "fixed determinant source")
+    a1, a2, a3, a4, a6 = target["ainvs"]
+    b2, b4, b6 = a1*a1 + 4*a2, a1*a3 + 2*a4, a3*a3 + 4*a6
+    b8 = (b2*b6 - b4*b4)//4
+    require(all((4*x**3 + b2*x*x + 2*b4*x + b6) % 3 for x in range(3)), "target cubic")
+    require(-b2*b2*b8 - 8*b4**3 - 27*b6**2 + 9*b2*b4*b6 == -11, "target discriminant")
+    require(b2*b2 - 24*b4 == 16, "target c4")
     # Sign changes in three disjoint intervals locate all real roots.
     require([cubic(x) > 0 for x in (-5, -2, 0, 3, 5)] ==
             [False, True, False, False, True], "real embeddings")
@@ -79,7 +85,7 @@ def odd_primes():
     u = sum(2 if legendre(q, p) == 1 else 1 for p in (11, 43, r))
     d_a, d = 2*2**3, 2*2**6
     m = d // d_a
-    require(u == 4 and d_a > u+6 and m > u+2 and d > 2*m+u+2, "dimensions")
+    require(u == 4 and d_a > u+4 and m > u+2 and d > 2*m+u+2, "dimensions")
     print("r roots", roots, "signs", signs, "degrees", d_a, d, "marks", m, "odd", u)
 
 
@@ -120,7 +126,10 @@ def main():
     args = parser.parse_args()
     data = json.loads((HERE / "fields.json").read_text())
     row, = batch_records(data, 1, 1, False, 2 if args.live else None)
-    equations(row)
+    batch = json.loads((HERE / "differences.json").read_text())[0]
+    target, = (r for r in batch_records(batch, 8, 60, False, None)
+               if r["lmfdb_label"] == "11.a3")
+    equations(row, target)
     odd_primes()
     table = dyadic()
     path = HERE / "fields.tex"

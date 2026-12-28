@@ -352,21 +352,25 @@ they would be constant.
 For clarity, use [FM, Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
 with the modular seed \(F\), in the **marked** case. As in the
 [additive comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
-use the seed side of §7.4, imposing also the constant local pseudo
-at the distinguished place of the first field, as in FM. This
-costs at most six equations. Indeed modulo each power of the
-maximal ideal divide the finite group through which the trace
-factors by its translation stabilizer. Every element has two-power
-order in this quotient since
-\(T(g^{2^j}h)=T(g)^{2^{j-1}}T(g^{2^{j-1}}h)+T(h)\) and
-\(T(g)\) is residually zero. The trace thus factors through the
-maximal pro-two quotient. Kummer theory gives three generators.
-Kill their traces and the three pairwise product traces. The
-identity at \(j=1\) makes the generators and their pairwise
-products square to one modulo the trace stabilizer. They commute,
-so every element squares to one there. Hence \(T(g)^2=T(1)=0\)
-for every \(g\) and the reduced pseudo is constant.
-Take \(d_A>u_A+6\). In both layers allow all places over
+use the seed side of §7.4. At the distinguished dyadic
+place only a common line is needed. Take three generators
+\(x,y,z\) of the local maximal pro-two quotient by Kummer theory
+and the Frattini quotient. Impose on lifts the four conditions
+\[
+ T(x)=T([x,y])=T([x,z])=T([y,z])=0.
+\]
+Take \(d_A>u_A+4\). The [curve test](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+now applies. The local reduction on a stable lattice on the
+chosen curve is an extension of trivial characters, so the image
+is pro-two. For determinant-one matrices \(U,V\) the commutator
+condition gives \(\det(UV-VU)=2-T([U,V])=0\). In a diagonal
+basis with distinct eigenvalues this forces an off-diagonal entry
+of \(V\) to vanish. In upper Jordan form it forces the lower left
+entry to vanish. Thus each pair shares a line geometrically.
+If \(x\) is nontrivial unipotent its unique line works. Otherwise
+\(x=1\) and a common line of \(y,z\) works.
+
+In both layers allow all places over
 \(\Sigma\cup T\) from the [field construction](#fields-for-the-strict-selmer-bound). The seed cuts therefore give finite images at
 every allowed odd place upstairs. The seed curve enters a
 transverse chart. Our curve enters such a chart directly. It stays absolutely
@@ -376,8 +380,8 @@ pair permuted transitively, or scalar restriction. The last is
 excluded by distinct residual characters there, the pair by
 trace zero on a quadratic coset, incompatible with the cubic
 residual trace. At the distinguished dyadic place take the
-invariant line supplied by the local rank-one condition (when
-all matrices vanish choose any line). Generate a stable lattice
+invariant line just obtained for the seed, or one supplied
+by the local character pair for our curve. Generate a stable lattice
 by the global orbit over that first field of a vector on the
 line. The orbit spans the ambient vector space by irreducibility,
 and compactness bounds it in a lattice. In the lattice generated
@@ -409,8 +413,8 @@ In the reducible locus, fix the diagonal characters and the
 global line. A moving transverse line at a mark forces the
 upper extension to vanish locally in the relative tangent.
 The [strict Selmer bound](#fields-for-the-strict-selmer-bound), one
-coboundary, the character dimension at most one by abelian
-Leopoldt and \(1+m\) line parameters give at most
+coboundary, the character dimension at most one by the same
+unit argument and \(1+m\) line parameters give at most
 \(2d-2m+u+3<2d-m+1\). Without marks use \(d+u+3<2d+1\).
 Thus the generic point of each chosen intersection is
 absolutely irreducible. Forgetting the frame, the lines

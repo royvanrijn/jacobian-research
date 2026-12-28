@@ -551,7 +551,8 @@ The seed construction of FM §7.4 (base change, transfer and
 Proposition 4.4) gives a completed Hecke component of dimension
 at least \(1+2d\). Cutting by two and the residual Frobenius
 trace at each allowed odd place leaves dimension at least
-\(2d-u>d\). By FM Lemmas 3.8–9 there is a supported curve
+\(2d-u>d\). The [curve test](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+using any one allowed odd prime gives a supported curve
 with non-virtually-solvable generic image and finite images at
 the allowed odd places.
 
