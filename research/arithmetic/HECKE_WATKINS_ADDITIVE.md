@@ -869,10 +869,11 @@ are obtained.
 * For cyclic image the [invariant argument](HECKE_WATKINS_CYCLIC.md)
   and its [inert extension](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
   leave only split 2 at \((8,5),(8,6),(24,3),(24,4),(24,6)\)
-  beyond (7a). The [split lattice classification](HECKE_WATKINS_WILD_TWO.md#stable-lattices-at-split-two)
-  is pointwise and gives the saturated cost at \(e=24\). The framed
-  family, integral top functional and degree comparison remain to
-  be established, as does the full tangent calculation at \(e=8\).
+  beyond (7a). The [split exceptional family](HECKE_WATKINS_WILD_TWO.md#the-framed-closure-and-its-top-tor-index)
+  gives \(\gamma=2\) at \(e=24\). The local cost \(c-\gamma\)
+  exceeds two only at \(t=2,\ n=6\), where it is three. The global
+  invariant functional and degree comparison remain to be established,
+  as does the full tangent calculation at \(e=8\).
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
   argument and the cusp calculation. For the extensions also

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22924 claim/source nodes, 18361 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 837; proved: 21797.
+The graph contains 22926 claim/source nodes, 18363 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 837; proved: 21799.
 
 The complete endpoint inventory contains 1036 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9382,7 +9382,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 with a local three-cycle at e=24 and n₂=3,4,6 the two-sign comparison gives s(E)+β−δ, recovering the loss at 88. For split 2 the five wild triples have pointwise lattice orders, and e=24 has saturated costs 3 to 5. The integral conormal index is open. Independent review remains open.
+**Authored scope assessment:** With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 with a local three-cycle at e=24 and n₂=3,4,6 the two-sign comparison gives s(E)+β−δ, recovering the loss at 88. For split 2 at e=24 the family order selects the isolated-root leaf at t=2. The framed top Tor index has γ=2, giving local cost 1 to 3 with 3 only at t=2, n₂=6. Global split comparisons remain open. Independent review remains open.
 
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
@@ -12825,6 +12825,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-OPPOSITE-SIGNS](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-LATTICES](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-COST](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-FAMILY-ORDER](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-INDEX](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-THREE-CYCLE-BLOCKS](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SHARED-PARTS](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SMALL-TORSION](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
@@ -13056,7 +13058,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS | verification | open | partial | Independently check the ramified local conditions including at two, the nonsplit inertia argument, the constant three in (7) and both directions of the mean comparison. | VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS (open) |
 | VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS | verification | open | partial | Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded. | VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS (open) |
 | VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT | verification | open | partial | Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations. | VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT (open) |
-| VERIFY-ARITH-HECKE-WATKINS-ADDITIVE | verification | open | partial | Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. | VERIFY-ARITH-HECKE-WATKINS-ADDITIVE (open) |
+| VERIFY-ARITH-HECKE-WATKINS-ADDITIVE | verification | open | partial | Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. | VERIFY-ARITH-HECKE-WATKINS-ADDITIVE (open) |
 | VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE | verification | open | partial | Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently. | VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE (open) |
 | VERIFY-ARITH-HK-BRAUER | verification | open | partial | Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold. | VERIFY-ARITH-HK-BRAUER (open) |
 | VERIFY-ARITH-HK-SHAFAREVICH | verification | open | partial | Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K. | VERIFY-ARITH-HK-SHAFAREVICH (open) |
@@ -13804,7 +13806,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8106 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8108 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
