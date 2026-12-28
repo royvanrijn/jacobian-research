@@ -3459,6 +3459,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact dyadic conductor, inertia and two-division triples | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Signed edge coinvariants at conductor exponent three | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Spherical coinvariants over the full characteristic-two trace disk | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
+| Finite Hecke support on a product of dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Trace disks for both Weil extensions of the exceptional type | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | The excess tangent cost as a local Tate pairing rank | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Exceptional charts with a local three-cycle | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |

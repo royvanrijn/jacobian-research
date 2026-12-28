@@ -158,18 +158,18 @@ or in the local \(S_3\) case have the supersingular crystalline
 support of the [exceptional chart](HECKE_WATKINS_WILD_TWO.md#the-two-blocks-with-a-three-cycle).
 Thus the [unmarked FM propagation](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 with the modular seed of \(E\) proves finiteness over \(O\).
-For FM Theorem 5.1 the fixed target \(11.\mathrm a3\) supplies
+For FM Theorem 5.1 the dual Tate module of \(11.\mathrm a3\) supplies
 the determinant, with 11 allowed for propagation before choosing
 the fields. The original seed supplies the residue. On a nonconstant vertical
 curve the monic signs alone cannot vary, so traces vary by the
 matrix basis argument. The unmarked intersection count and FM
 Theorem 5.1 give support on completed forms after solvable totally real
 base change split at 2. Use FM Proposition 4.2 for constant dyadic
-pseudo, the [scalar-block exclusion](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
-for a varying unramified pair, and the
-[supersingular exclusion](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-support-in-completed-forms)
-in the last case. The tests there use the pseudo over the curve's
-function field. Nilpotents and changes of lattice do not enter.
+pseudo and the [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
+for a varying unramified pair or supersingular disk. The
+auxiliary inverse cyclotomic determinant puts all the tests in
+the same integral block. Nilpotents and changes of lattice do
+not enter the local trace on the curve.
 
 Generic global representations are absolutely irreducible by
 residual absolute irreducibility, including for principal series.

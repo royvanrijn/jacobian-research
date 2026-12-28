@@ -428,9 +428,10 @@ of FM Theorem 7.1 for a vertical component.
 
 After the further base change the trace
 still varies by the monic trace-of-powers identity. The dyadic
-pseudo is unramified in characteristic two. The
-[scalar-block exclusion](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
-using FM Propositions 4.1–2 now rules it out. Thus \(A_0\) is
+pseudo is unramified in characteristic two. Use the inverse
+cyclotomic determinant in FM as in the additive comparison.
+The [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
+covers the scalar and distinct unramified cases. Thus \(A_0\) is
 finite by complete Nakayama.
 
 At irreducible characteristic-zero points, FM Theorem 1.1 and

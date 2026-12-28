@@ -164,9 +164,23 @@ by reduction of a saturated lattice. At 11 the infinite unipotent
 inertia group has a unique fixed line defined over \(\mathbb Q_2\).
 A solvable identity component of algebraic monodromy would
 preserve this line, hence by normality so would the entire group.
-Include 11 before choosing fields. This affects only the allowed
-set in the support argument. Keep the original deformation
-problem and Hecke level.
+Use its **dual** as the FM target for propagation. This leaves
+the monodromy test unchanged and gives exponents \(0,-1\).
+In FM Table 1 and Proposition 4.2, with \(\varepsilon\) cyclotomic,
+we get
+\[
+  \chi_{\rm FM}=\varepsilon^{-1},\qquad
+  \psi=\chi_{\rm FM}\varepsilon=1,\qquad
+  \det_{\rm block}=\chi_{\rm FM}\varepsilon^2=\varepsilon.
+\]
+Thus the weight-two seed already has the required central
+character. Arithmetic Frobenius on the Tate module and geometric
+Frobenius on its dual have the same polynomial. The twist of
+the dual by \(\varepsilon\) in the block recovers the Tate
+module by the integral Weil pairing. Both determinants are
+one on reduction. The original deformation problem still
+has cyclotomic determinant. Include 11 only in the allowed
+set for support before choosing fields.
 
 Here is the test in [Lemma 11.1](../../unpublished/watkins/main.tex)
 for finding curves to which FM Theorem 5.1 applies. Let \(L\) be
@@ -227,14 +241,12 @@ After further solvable totally real base change split at 2 the trace
 is supported on completed forms of fixed tame level. It stays
 nonconstant by the monic trace-of-a-power identity.
 
-The exclusions there are local at 2. In the signed case the central
-pseudo is constant and FM Proposition 4.2 gives a contradiction.
-For ordinary reduction use the [scalar-block proof](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
-for trace \(\alpha+\alpha^{-1}\) on Frobenius and unramified
-semisimplification, including ramified extensions of the characters.
-For supersingular reduction use [crystalline support and compact coinvariants](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-support-in-completed-forms).
-Neither argument requires a condition on an odd local component after
-propagation. This proves special-fibre finiteness. The count now cuts
+The exclusions are local at two. Constant dyadic pseudo
+contradicts FM Proposition 4.2. For ordinary and supersingular
+reduction use the [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
+with the unramified trace disk and the crystalline disk respectively.
+Only the local pseudo enters. No odd local condition is needed
+after propagation. This proves special-fibre finiteness. The count now cuts
 a flat Cohen–Macaulay product by parameters, proving finite flatness.
 Replacing a full marked factor by its new quotient preserves its
 dimension and Cohen–Macaulay property and only takes a quotient of

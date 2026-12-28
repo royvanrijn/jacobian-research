@@ -452,6 +452,21 @@ section Support
 open Matrix
 variable {R : Type*} [CommRing R]
 
+/-- The alternating pairing transforms by the determinant, even integrally. -/
+theorem alternatingPairing (G : Matrix (Fin 2) (Fin 2) R) :
+    Gᵀ * !![0, 1; -1, 0] * G = G.det • !![0, 1; -1, 0] := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.det_fin_two] <;> ring
+
+/-- The contragredient twisted by the determinant is the original action
+in the basis given by the alternating pairing. No division by two occurs. -/
+theorem dualTwist (G H : Matrix (Fin 2) (Fin 2) R) (gh : G * H = 1) :
+    (G.det • Hᵀ) * !![0, 1; -1, 0] = !![0, 1; -1, 0] * G := by
+  rw [smul_mul_assoc, ← mul_smul_comm, ← alternatingPairing G,
+    ← Matrix.mul_assoc, ← Matrix.mul_assoc, ← Matrix.transpose_mul, gh,
+    Matrix.transpose_one, Matrix.one_mul]
+
 /-- At a matrix with separated eigenvalues, any class fixed by conjugation
 modulo scalars is a multiple of the class of E₁₁. Clear the inverse first. -/
 theorem fixedClass (X : Matrix (Fin 2) (Fin 2) R) (a b c : R)
@@ -586,6 +601,8 @@ end Homology
 #print axioms coneDifferential
 #print axioms distinctOrbit
 #print axioms conjugationRows
+#print axioms alternatingPairing
+#print axioms dualTwist
 #print axioms fixedClass
 #print axioms markedLine
 #print axioms commutatorCut

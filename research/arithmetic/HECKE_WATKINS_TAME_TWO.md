@@ -99,8 +99,8 @@ Depress the cubic to \(f=x^3+Ax+B\) by translating by \(-C/3\).
 
 ## The two compact types
 
-Work first with determinant cyclotomic and trivial compact central
-character, before the simultaneous normalization twist in FM §4.2.
+Work with cyclotomic determinant and trivial central character,
+the integral block used again in the compact-open test.
 Use the block of the residual semisimplification and coefficients
 \(O\) unramified, splitting the residual characters and simples,
 with residue field \(k_0\). For the scalar block take just the
@@ -770,141 +770,135 @@ unramified trace disk otherwise. Here is a single test for all
 these cases, also used in the paper for the wild types.
 
 ### A single compact-open test
-Use a putative characteristic-two curve in the support after
-[the propagation argument](../../unpublished/watkins/watkins.pdf) over a totally
-real solvable field split completely at two, as in Section 11 of the paper. Restriction keeps
-a varying trace nonconstant since the trace of a fixed positive
-power is a monic polynomial in the trace with constant coefficients.
-All local dyadic pseudos are the original one, up to conjugacy,
-since two splits completely. We can therefore work over
-**one** disk \(A=k_0[[s]]\) of the spherical quotient lemma.
-For a constant local pseudo the finiteness in FM Proposition
-4.2 would already force constant global trace. Thus \(s\)
-maps to a nonzero element of the maximal ideal of the normalized
-curve ring, giving an injection of \(A\).
+We detect support at finite level, letting the dyadic
+parameters vary independently. Compare [Unrestricted pro-modularity at the prime two, Lemmas 3.3–3.6](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026/two-adic-promodularity.pdf).
 
-The question is whether taking spherical coinvariants can
-kill the family. Compare the test on curves in
-[Unrestricted pro-modularity at the prime two, Lemmas 3.3–3.6](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026/two-adic-promodularity.pdf). There the compact subgroup is
-in \(\mathrm{SL}_2(\mathbf Q_2)\). Here the full
-\(K=\mathrm{GL}_2(\mathbf Z_2)\) suffices. We will apply (K)
-directly over the trace disk.
+Use FM Propositions 4.1--4.2 with the [inverse cyclotomic
+determinant](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison). Shrink tame level to remove any tame character.
+With trivial centre the function model and Hecke operators
+extend by scalars, so we may start over the unramified
+\(O\) of the compact calculation, with residue field \(k_0\)
+splitting the simples.
 
-**Comparing the two actions.**
-Write \(\chi\) for the cyclotomic character.
-In FM Proposition 4.2 our global determinant is \(\chi\),
-the completed forms have central character \(\chi^2\), and
-the local Galois parameter is \(V\otimes\chi\) of determinant
-\(\chi^3\). Twist functions by \(\chi^{-1}\circ\det\),
-thus their compact dual by \(\chi\circ\det\). This exact
-equivalence carries the projectives to those with trivial
-central character. On local bases remove the Galois twist as
-in FM. Write a bar for reduction
-modulo the coefficient uniformizer. Both twists become the identity
-after reduction, including on extensions. Take coinvariants
-**after** reduction.
+For the full generator \(P_v\) put \(E_v=\operatorname{End}(P_v)\).
+FM p.~27 takes the integral map \(R_v\to Z(E_v)\) of PT Theorem 1.2,
+(1), from the local block pseudo-ring. On p.~28 FM identifies its
+action with that of \(\rho\otimes\varepsilon\).
+Restriction to \(P'\) gives precisely the action in (CH)
+by PT Corollary 6.4 and Proposition 6.6. No surjectivity onto
+the centre is needed. The twist disappears in characteristic two.
 
-Here is why the central actions agree on the reduced
-noncharacter summand \(\bar P'\). PT Proposition 6.6 sends
-both actions of a trace at \(g\) under the modified Colmez
-functor to \(g+g^{-1}\). The reduced functors agree by PT
-\S4.4, first on finite-length objects and then by inverse
-limits. By exactness the functor kills the image of the
-difference. Any nonzero such image has a finite-length
-quotient and hence a simple quotient, necessarily
-a character by the list in PT \S4.4. This is impossible
-since \(\bar P'\) has no character quotient. Thus the
-two actions coincide on the summand itself. We need no
-comparison on the omitted projective. Endomorphisms of a
-projective reduce onto those of its reduction, by lifting
-through the reduction map. The kernel consists of uniformizer
-multiples by torsion freeness. Thus the corner algebra also
-reduces to the one used in the compact calculation.
+Write \(R,E_{\rm loc},P\) for the completed tensor products
+of \(R_v,E_v,P_v\) over \(O\). In the residual Hecke summand
+\(\mathbb T\) with compact dual \(M\) of completed forms, the
+right \(E_{\rm loc}\)-module \(L=\operatorname{Hom}(P,M)\) is
+finite over \(R\) and finite and faithful over \(\mathbb T\).
 
-**The diagonal restriction.**
-At \(v\mid2\) use the local pseudo-base \(R_v\) of FM,
-the full compact generator \(P_v\) and \(E_v=\operatorname{End}(P_v)\).
-Write \(R,E_{\rm loc},P\) for their respective completed
-products over the coefficient DVR. Let \(\mathbb T\)
-be the residual Hecke summand, \(M\) the compact forms in
-it and \(L=\operatorname{Hom}(P,M)\) the right \(E_{\rm loc}\)-module.
-By FM Proposition 4.2, \(L\) is finite over \(R\) and finite
-and faithful over \(\mathbb T\), with the specified local action.
-
-Use the same map \(R_v\to A\) at each place to form \(R\to A\).
-Put \(N=L\otimes_R A\). This finite \(A\)-module satisfies
+**Lemma (Independent trace disks).**
+At each dyadic place take a disk \(R_v\twoheadrightarrow
+A_v=k_0[[s_v]]\) of the spherical quotient lemma. Put
+\(B=k_0[[s_v:v\mid2]]\) and let \(\mathcal I\) be the
+product of the subgroups \(K_0(2)\) upper triangular modulo
+two in \(K=\mathrm{GL}_2(\mathbf Z_2)\). Then
 \[
-                            N[1/s]\ne0 .
+  \operatorname{Supp}_B(L\otimes_R B)
+       =\operatorname{Supp}_B(M_{\mathcal I}\otimes_R B).
 \]
-Indeed support gives \(\mathbb T\to D\) for the fraction field
-\(D\) of the normalized curve by FM Proposition 4.1(4). Thus
-\(N\otimes_A D\twoheadrightarrow L\otimes_{\mathbb T}D\ne0\),
-by localizing at the curve prime, applying Nakayama and extending
-the residue field.
+In particular \(\mathbb T\otimes_R B\) is finite-dimensional
+over \(k_0\).
 
-Set \(U_v=E_v\otimes_{R_v}A\), \(C_v=(\bar P_v)_K\otimes_{R_v}A\),
-and \(U=\bigotimes_A U_v,\ C=\bigotimes_A C_v\).
-Closed coinvariants satisfy
+**Proof.**
+At a geometric point of \(\operatorname{Spec}B\) with field
+\(\Omega\), put
 \[
-         (\bar M)_{\prod_v K}\otimes_R A
-                    \simeq N\otimes_U C .                        \tag{Sph}
+ N=L\otimes_R\Omega,\qquad
+ U_v=E_v\otimes_{R_v}\Omega,\qquad
+ C_v=(P_v)_{K_0(2)}\otimes_{R_v}\Omega .
+\]
+Write \(U,C\) for the tensor products of \(U_v,C_v\) over
+\(\Omega\). Then
+\[
+                 M_{\mathcal I}\otimes_R\Omega\simeq
+                         N\otimes_U C .                         \tag{Sph}
 \]
 Indeed \(M=L\widehat\otimes_{E_{\rm loc}}P\) by the product
-block equivalence in the proof of FM Proposition 4.2.
-Each \(E_v\) is finite over \(R_v\) by PT Corollary 6.4.
-Modulo the maximal ideal of \(R_v\) the generator corresponds
-to a finite-length module, whose smooth constituents are
-admissible. Thus \((\bar P_v)_K\) is finite over \(R_v\) by
-compact Nakayama. Take a finite presentation of \(L\) over
-\(E_{\rm loc}\) and use right exactness of coinvariants.
-For the resulting completed products of finite modules, finite
-presentations over the individual \(R_v\) give the displayed
-ordinary tensors after diagonal restriction. This calculation
-uses no flatness of the diagonal map.
+block equivalence in FM Proposition 4.2. Each \(E_v\) is
+finite over \(R_v\) by PT Corollary 6.4. Modulo the maximal
+ideal of \(R_v\) the generator thus has finite length, with
+admissible smooth dual. Compact Nakayama gives finiteness of
+\((P_v)_{K_0(2)}\) over \(R_v\). Take a finite presentation
+of \(L\) over \(E_{\rm loc}\) and apply closed coinvariants.
+On each copy of \(P\) we impose the relations one factor
+at a time. This gives the completed product of the local
+coinvariants. Finite presentations over the \(R_v\) now give
+ordinary tensors on the fibre. Only right exactness was used.
 
-**The missing character.**
-Let \(e_v\) select \(P'\) inside \(P_v\). We claim
-\[
-                         s\in U_v e_v U_v .
-\]
-Only scalar residue needs proof. Any finite-length right
-module over the quotient corresponds to a compact object
-having only trivial factors by PT \S4.1. It is trivial on
-\(\mathrm{SL}_2(\mathbf Q_2)\) by perfectness and the unipotent
-filtration. Thus it is a module over \(\Lambda\) of
-the compact calculation, by determinant and trivial central character.
-The reduced central trace of Frobenius kills the module \(W=\mathcal S\otimes_{k_0}\Lambda\) by the
-comparison on \(\bar P'\) above, since \(W\) is a quotient
-of that projective. It therefore kills the regular module
-\(\Lambda\) by the exact sequence with \(I\), hence every
-such object. Its value on the disk is \(s\). Applying this to
-the quotient modulo each power of \(s\) proves the claim by
-separatedness, since \(U_v\) is finite over \(A\).
+It suffices to show \(S\otimes_{U_v}C_v\ne0\) for every simple
+right \(U_v\)-module \(S\). Indeed any nonzero \(N\) has a
+simple quotient, a tensor product of local simples. The sum
+of the local radicals extended to \(U\) is nilpotent and the
+quotient is a product of matrix algebras over \(\Omega\).
 
-Put \(e=\bigotimes_v e_v\). By the comparison above and
-the spherical quotient lemma,
-\[
-                 eC\simeq eUe/J,\qquad J^{2n+1}=0
-\]
-where \(n\) is the number of dyadic places. Indeed \(J\)
-is the sum of the images of the local ideals with arbitrary
-other factors. In any product of \(2n+1\) such terms some
-place occurs three times.
+First suppose the residue is scalar and \(s_v=0\). By the
+same presentation argument and PT (20) the test on a simple
+gives the coinvariants of the corresponding compact simple,
+extended from \(k_0\) to \(\Omega\). These are the duals of
+the invariants in the trivial and Steinberg representations.
+Both are nonzero. For Steinberg use the indicator of the
+fibre of infinity under reduction of the projective line.
+It is fixed by \(K_0(2)\) and nonconstant.
 
-Invert \(s\) for the rest of the argument. The idempotent
-\(e\) is full by tensoring expressions for 1, so \(Ne\ne0\).
-Inserting \(1=\sum_i a_i e b_i\) between tensor factors gives
+Everywhere else we can even use \(K\). Indeed let \(e\)
+select \(P'\) in \(P_v\). It is full in \(U_v\), trivially
+so outside the scalar block. In the scalar block put
+\(D=E_v\otimes_{R_v}A_v\). We have
 \[
-               N\otimes_U C\simeq Ne\otimes_{eUe}eC
-                       \simeq Ne/(Ne)J\ne0 .
+                              s_v\in DeD .
 \]
-Indeed \(Ne=(Ne)J\) would give zero by iteration. But the
-left side of (Sph) vanishes after inverting \(s\).
-The residual coinvariants are finite-dimensional by FM
-Proposition 4.1(1), since the small uniform subgroups there
-lie in our compact group. Hence the maximal ideal of \(R\) acts
-nilpotently, and \(s\) lifts into that ideal. This contradiction
-proves finiteness by complete Nakayama.
+To see this take \(D/(DeD+s_v^jD)\) as a right module for
+any \(j\ge1\). Its compact object has only trivial factors
+by PT §4.1. Thus the perfect group \(\mathrm{SL}_2(\mathbf Q_2)\)
+acts trivially, since its image lies in the nilpotent group
+acting trivially on the successive quotients.
+By determinant and the trivial central character the action
+factors through the square-class algebra \(\Lambda\) of
+the compact calculation. There we proved that the central
+Frobenius trace kills \(\Lambda\). Hence it kills this object,
+where its value is \(s_v\). Separatedness of the finite
+\(A_v\)-module \(D/DeD\) proves the claim. Here \(s_v\ne0\)
+in \(\Omega\), giving fullness.
+
+Now \(eC_v\) surjects onto the spherical coinvariants of
+\(P'\) on this fibre. By (K) these are \(eU_ve/J\) for a
+nilpotent ideal \(J\), since the disk quotient remains a
+quotient after specialization. Inserting a sum
+\(1=\sum_i a_i e b_i\) gives
+\[
+ S\otimes_{U_v}C_v\simeq Se\otimes_{eU_ve}eC_v
+                  \twoheadrightarrow Se/(Se)J\ne0 .
+\]
+Indeed \(Se\ne0\) by fullness and \(J^3=0\).
+This proves the support equality.
+
+Finally \(M_{\mathcal I}\) is finite over \(O\) by FM
+Proposition 4.1(1), since \(\mathcal I\) contains the small
+uniform subgroups there. Its tensor with \(B\) is supported
+at most at the closed point. Every point of
+\(\mathbb T\otimes_R B\) lies over the support on the left
+by finite faithfulness and Nakayama. The algebra is finite
+over \(B\), proving the assertion.
+
+Return to [the propagation argument in Section 11](../../unpublished/watkins/watkins.pdf). Since two splits completely,
+the local traces factor through the indicated disks,
+giving a map from \(B\) to the normalized curve ring. At a
+geometric generic point, support gives a Hecke eigensystem
+with this restricted trace. The two maps agree on \(R\)
+by FM Proposition 4.2, so the trace takes values in a finite
+field by the lemma. Yet restriction preserves variation. A fixed
+positive power of every group element belongs to the subgroup,
+and in determinant one the trace of that power is a monic
+polynomial in the trace. This contradiction proves finiteness
+by complete Nakayama.
 
 ### Generic comparison
 

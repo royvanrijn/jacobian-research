@@ -117654,6 +117654,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the projective block and the spherical calculation. The Steinberg dual tensored with the regular representation of the square classes proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient before inversion. Lean checks the matrix kernel and ideal identities with the stated hypotheses.
 
+### ARITH-HECKE-WATKINS-INDEPENDENT-DISKS
+
+[Finite Hecke support on a product of dyadic trace disks](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** In the split dyadic setting of FM Proposition 4.2 with inverse cyclotomic determinant, take a KW or unramified special-fibre disk at each place as in Lemma 6.1. On their completed product the compact generator module and the Iwahori coinvariants of completed forms have the same support. The restricted Hecke algebra is finite-dimensional, even with nilpotents.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof conditional on the FM and Paškūnas–Tung inputs. The integral block action restricts to the action of Section 6. The regular spherical quotient detects simples away from the closed scalar point. There the Iwahori subgroup fixes a nonconstant indicator modulo constants as well as the trivial line. Lean checks the alternating pairing and determinant twist only.
+
 ### ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS
 
 [Trace disks for both Weil extensions of the exceptional type](arithmetic/HECKE_WATKINS_WILD_TWO.md)
