@@ -117758,7 +117758,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal argument using type interpolation, integral dependence, the Type 5 Whittaker expansion and localization of the functional.
+**Verification limits:** Internal argument using traces on the inertial lines of Kisin’s period module, integral dependence, the Type 5 Whittaker expansion and localization of the functional.
 
 ### ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL
 

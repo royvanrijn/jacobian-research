@@ -233,7 +233,7 @@ The action of inertia reduces to the identity over the **entire**
 
 Take the 2-torsion-free reduced closure of the framed potentially
 crystalline points of the specified type and determinant, using
-[Kisin, Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7).
+[Kisin, Corollary 2.7.7 and Theorem 3.3.8](https://doi.org/10.1090/S0894-0347-07-00576-0).
 Its characteristic-zero local dimension at the elliptic point is
 four. Indeed the unrestricted dimension is five, and the varying
 determinant divided by the fixed one is unramified by weight and

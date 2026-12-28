@@ -25,8 +25,8 @@ of two?
 For the first curve Patrick Allen's theorem predicts both factors.
 For the second, the discriminant is \(-16\cdot23\). The prime 2
 occurs twice in the conductor and Allen's theorem makes no prediction.
-The difference matters. Even a proof of Watkins's conjecture for every
-curve could not give Allen's full exponent on both of these examples.
+Section~\ref{examples} gives both descents and recovers the degrees
+from the single Hecke operator \(T_3\).
 
 \medskip
 \begin{abstract}
@@ -81,7 +81,7 @@ discriminant valuation. Otherwise \(\delta_2=0\). For cyclic
 cubic image \(b=u+\sum_{p\in R}(a(p)-1)\), where \(u\) counts
 the odd additive primes and \(R\) the odd multiplicative primes.
 \end{theorem}
-\begin{corollary}
+\begin{corollary}\label{rank}
 Under these hypotheses and Tang's Theorem 1.1 \cite{r2852},
 \(2^{\operatorname{rank}E(\Q)}\mid m_E\) for every \(E/\Q\).
 \end{corollary}
@@ -92,23 +92,29 @@ the two groups in the theorem exhaust the possibilities. The Kummer
 map embeds \(E(\Q)/2E(\Q)\) into the Selmer group.
 \end{proof}
 
+When a twist at two changes additive reduction to semistable
+reduction or to defect three, Corollary~\ref{gain} gives at
+least one further factor of two. Its proof keeps track of which
+local Selmer coordinates we really need to kill.
+
 \paragraph{Inputs and scope.}
 The transitive case uses neither Tang's rank theorem nor Allen's
 complete intersection theorem. For local calculations at two we
 use the crystalline rings of Khare--Wintenberger and Kisin,
 the block and compatibility results of Pašk\=unas--Tung and
-Colmez--Dospinescu--Pašk\=unas, and Tung's interpolation and
-cycle theorems. For passage to modular forms we use
+Colmez--Dospinescu--Pašk\=unas, and Tung's cycle theorem. For passage to modular forms we use
 Fontaine--Mazur modularity, Saito's local compatibility and
 adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
 \v Cesnavičius--Neururer--Saha. We give the precise versions
 at their points of use.
 
-The dependence on the Fontaine--Mazur preprint at 2
-\cite{r2846} (FM) includes a use of the component argument
-in its proof. We deduce the needed support statement from its Lemmas 7.4
-and 7.5. We give an auxiliary elliptic curve with the same
+One use of the Fontaine--Mazur preprint at 2
+\cite{r2846} (FM) needs care. Its Theorem 7.1 on families
+requires a characteristic-zero point. For our characteristic-two
+curve we derive the support statement in Lemma~\ref{vertical}
+from the seed dimension in FM Proposition 4.4 and the propagation
+criteria in FM Lemmas 7.4 and 7.5. We give an auxiliary elliptic curve with the same
 two-division and multiplicative reduction to meet the hypothesis
 on the target in FM \S2.2, including when our curve has CM.
 This distinction matters even for modular elliptic curves. The
@@ -143,8 +149,12 @@ one lost scalar dimension on passing to strict equivalence.
 We keep that last calculation in the \(S_3\) case. Even the
 odd scalar primes, however, lead here to rank-one matrix cones.
 A complete intersection comparison would require new hypotheses.
-We follow one numerator through the equations. A cocycle representing a canonical differential can
-be used even when the free resolution continues past its degree.
+We first put a differential on the product of the local spaces.
+On a rank-one cone a single slope gives the required form.
+We then cut by the remaining equations. Lemma~\ref{residue}
+turns that form into an integral functional even when the cut
+has higher Koszul homology or the local resolution continues
+past the codimension.
 At a scalar local image we must sometimes divide a volume twice
 by two. At a quadratic image one division usually suffices. Where
 even that division fails we exhibit an extra tangent satisfying
@@ -408,11 +418,11 @@ calculation \(b,c\) denote lists only. The opposite lists have
 equal length \(m\ge2\), enlarging by dummy pairs and their
 equations if necessary. Write \(n\) for the total variable count.
 The ordinary equations \(f\) include the global relations, slice,
-traces, and any separate sign equations. Let \(d_*\) be the
+traces, and any separate sign equations. Let \(\rho_*\) be the
 codimension of the additional dyadic ideal, zero when represented
 by a cone or smooth parameters alone. The presentation satisfies
 \[
-       \#f+d_*+\sum_{\rm cones}(l-1)=n-1,\qquad
+       \#f+\rho_*+\sum_{\rm cones}(l-1)=n-1,\qquad
                        l=\text{number of columns}. \tag{C2}
 \]
 
@@ -623,162 +633,247 @@ Kummer condition. We shall need
 For semistable reduction at two we compute the net cost directly,
 since a mark can move at fixed residual representation.
 
-\subsection{A complex over the ambient ring}
-For now assume that the invariant ring \(A_0\) (the whole slice
-ring in the strict case) is finite over \(O\), and that generically
-the elliptic packet gives one simple point. These assertions are
-proved under our inputs in Sections~\ref{finite}--\ref{generic}.
-Tensor the Koszul complex on \(f\), one maximal-minor resolution
-for each independent cone, and a free resolution of \(D\) when
-present, using completed base change on separate variables. In
-the cyclic case take the weight-zero part term by term. Call the
-result \(C_\bullet\). Put \(N=n-1\) there and \(N=n\) in the strict
-case. The degree of interest is \(N\) by the count above. The
-complex can continue beyond it. We have \(H_0=A_0\).
+\subsection{Cutting a singular space by equations}\label{cut}
 
-All homologies are finite over \(O\). Indeed before
-taking invariants they are finite modules killed by the equations
-and the cone ideals, since these act null homotopically on the
-corresponding resolutions. Fixed weights are finite over \(A_0\).
-No vanishing of the higher homologies is needed.
+Separate the local geometry from the equations that match it
+globally. Start with the ambient power series ring \(L\) in
+\(n\) variables over \(O\). In \(L\) impose just the independent
+rank-one cones and the dyadic ideal of \(D\) when present. Denote
+this quotient by \(T\). Keep the traces on the cones, the separate
+sign equations and all remaining relations in the list \(f\).
+Write
+\[
+  \eta=\begin{cases}0&S_3,\\1&C_3,\end{cases}
+  \qquad N=n-\eta,\qquad
+  \rho_T=\rho_*+\sum_{\rm cones}(l-1),\qquad e=\# f=N-\rho_T .
+\]
+Here \(\rho_*\) is the codimension imposed by \(D\), or zero in
+its absence. We use the counts of Section~\ref{global}. An upper
+bound on the number of equations suffices, by padding. In fact at
+a smooth transverse point none can be redundant. In the strict
+case all weights are zero and the subscript 0 has no effect.
+In the cyclic case the coordinates of \(L\) have weights
+\(0,1,-1\) with equal opposite counts as in (C2), and the
+equations in \(f\) have total weight zero.
 
-For clarity the cone resolution has term in degree \(j\ge1\)
-given by the exterior power of \(j+1\) columns, the divided power
-of degree \(j-1\) on the dual rows and the dual row determinant.
-The differential deletes a column and contracts by it, with
-alternating signs, ending in the minors. This is the maximal-minor
-resolution (Eagon--Northcott, \emph{Ideals defined by matrices and a
-certain complex associated with them}, exactness criterion).
-Here is a direct exactness check. Away from the vertex reduce a
-unit pivot to a single 1 in its row and column by invertible
-operations. The differential deleting the pivot column pairs
-every wedge without that column with the wedge including it and
-one additional first dual row, by a unit. Cancel these pairs
-(filter by the number of nonpivot columns). The remaining wedges
-contain the pivot and only second dual rows, giving the Koszul
-resolution on the remaining second-row variables. Thus positive
-homology is supported at the vertex. At a minimal prime of the
-union of its supports, positive homology has finite length and
-the regular local ring has depth at least \(2l\). Starting at
-the top, the kernel of the first map must vanish since a free
-module has no finite-length submodule. Its cokernel has depth
-at least \(2l-1\). Repeat down the complex by the depth lemma,
-always with positive depth, proving exactness. The tensor
-of the cone resolutions is exact off degree zero as the variables
-are disjoint and the cones flat. Use row weights \(1,0\) and
-column offsets \(-1,0\) for each pair, so the entries have the
-conjugation weights. In each top term select the divided-power
-basis vector with equal row multiplicities \((l-2)/2,(l-2)/2\).
-It has weight zero (column offsets sum to \(-l/2\), the two
-row contributions total \(1+(l-2)/2\) in the entry convention).
-Select the tensor of these components and the top Koszul basis.
-For the dyadic resolution also choose a cocycle representing the indicated form in degree \(d_*\). Projection on the chosen factors defines an \(L_0\)-linear map \(C_N\to L_0\).
+Write \(\Omega_L^n=\det\widehat\Omega_{L/O}\) and similarly for
+other power series rings. The following observation is the
+reason one local form suffices.
 
-Here \(L_0=L\) in the strict case, with no weight restriction.
-The resolution of the dyadic quotient can be chosen homogeneous
-by lifting weight bases of the syzygies in successive finite jets.
-Project the cocycle to weight zero as well. The resulting map
-kills the next differential precisely because the dyadic
-representative is a cocycle. This point frees the argument from
-any depth assumption on \(D\).
+\begin{lemma}[Integral residue]\label{residue}
+Let \(T\) be an equidimensional homogeneous quotient of \(L\) of
+codimension \(\rho_T\), with the preceding weights and counts.
+Let \(f\) be the list of \(e\) homogeneous equations. Suppose
+\(A_0=(T/(f))_0\) is finite over \(O\). There is a map
+\[
+ \left(\omega_T/(f)\omega_T\right)_0
+      \longrightarrow \operatorname{Hom}_O(A_0,O),\qquad
+ \omega_T=\operatorname{Ext}^{\rho_T}_L(T,\Omega_L^n).
+\]
+At a transverse simple section in characteristic zero its value
+on the projector is the local form divided by the wedge of
+the equation differentials, up to orientation. In the cyclic case
+assume some opposite product is nonzero there and contract the
+form with the orbit vector before dividing. This calculation
+requires no regularity of the cut on the closed fibre.
+\end{lemma}
 
-For the strict case use the ordinary volume on \(L\). We explain
-the corresponding volume for cyclic cubic image.
+\begin{proof}
+Use the Koszul complex \(K=K_T(f)\) over the already singular
+ring \(T\), placing its \(i\)-th term in degree \(-i\). Give
+each Koszul generator the weight of its equation. Project onto
+the last exterior power, then apply a representative of
+\(\Theta\in(\omega_T)_0\). In the derived category this reads
+\[
+            K\longrightarrow T[e]
+                  \xrightarrow{\ \Theta\ }\Omega_L^n[N].
+\]
+The first arrow is a chain map because there is no term beyond
+\(e\) in \(K\). The second is an Ext class. On a free resolution
+of \(T\) it kills the incoming differential in degree \(\rho_T\),
+even if that resolution continues. Homogeneous resolutions are
+obtained by lifting weight bases modulo the maximal ideal at each
+step by projection in finite jets and Nakayama. The cocycle
+representing \(\Theta\) can be projected to weight zero as well.
 
-Here are details on the normalization that converts this map
-into an integral residue. Write
+Changing \(\Theta\) by \(\sum f_i\Theta_i\) changes the composite
+by zero. Indeed move \(f_i\) through the projection to \(K\),
+where multiplication by \(f_i\) is null homotopic by exterior
+multiplication by the corresponding generator. Use opposite
+weights for \(\Theta_i\) and \(f_i\). This argument also works
+after inverting invariant elements. It will remove the entire
+reducible contribution.
+
+Taking weight zero term by term is exact, so preserves
+quasi-isomorphisms. Trivializing \(\Omega_L^n\) by the ordered
+coordinate volume gives a map \(K_0\to L_0[N]\). To convert it
+to a scalar residue we must fix a volume on the quotient.
+In the strict case put \(B=L_0=L,\ a=N\) and use the same
+coordinate volume. In the cyclic case write
 \(B=O[[z,(u_{ij})]]\) with independent entries, of relative
-dimension \(a\), and \(q=a-N=(m-1)^2\). The Segre quotient
-\(L_0\) has an integral canonical class in
-\(\operatorname{Ext}^q_B(L_0,\Omega_B^a)\), with continuous
-relative differentials, given off the vertex by
+dimension \(a\). Then \(L_0\) has codimension \(q=a-N=(m-1)^2\)
+in \(B\). Use the class in \(\operatorname{Ext}^q_B(L_0,\Omega_B^a)\)
+given off the vertex by
 \[
   \omega=\iota_{\mathcal E}\Omega,\qquad
   \mathcal E=\sum b_i\partial_{b_i}-\sum c_i\partial_{c_i},
   \qquad\Omega=dz\,db\,dc .                                          \tag{C3}
 \]
-Indeed start over the polynomial ring. On any \(u_{ij}\ne0\)
-one has a free multiplicative coordinate \(b_i\) and quotient
-coordinates \(z,b_k/b_i\ (k\ne i), b_i c_j\) (all columns).
-The equal list sizes give \(\Omega=\pm d\log b_i\wedge\omega\)
-with \(\omega\) the ordinary coordinate volume there. This is
-the adjunction identification of Ext by the Koszul resolution on
-the solved minor equations. To check extension across the vertex,
-the square Segre ring is Cohen--Macaulay. Over a field its degree
-\(d\) piece for \(d\ge0\) is the space of sections of
-\(\mathcal O(d,d)\) on the product of two projective
-\((m-1)\)-spaces. The \v Cech complex of the \(u_{ij}\) away from
-its initial term in each degree computes the cohomology of that
-bundle. Negative degrees have no sections, and intermediate
-cohomology vanishes by the projective space formula and Künneth
-(the two equal twists cannot give one top and one degree-zero
-factor). This gives full depth at the vertex. Flatness by the
-monomial basis gives the assertion over \(O\). The canonical
-module has full depth there too, by dualizing a length-\(q\)
-free resolution over the regular ambient ring and dualizing back.
-Since \(2m-1\ge3\), the section extends by depth. Complete the
-resulting Ext class. The same pivot formulas hold in continuous
-differentials on the completed ring.
+On \(u_{ij}\ne0\) the quotient coordinates are \(z,b_k/b_i\)
+for \(k\ne i\) and \(b_i c_h\) for all \(h\). The equal list
+sizes give \(\Omega=\pm d\log b_i\wedge\omega\), with \(\omega\)
+the ordinary coordinate volume there. This is the Koszul
+adjunction on the solved minor equations. One can first make
+this calculation on polynomial charts and then complete.
 
-Place chain degree \(i\) in cohomological degree \(-i\). Projection
-on top followed by this class gives
+We recall why such a class extends uniquely across a subset of
+codimension at least two. For an equidimensional quotient \(R\)
+of a regular local ring \(P\) of codimension \(j\), dualize a free
+resolution. It is exact below \(j\) by grade. At a prime of height
+\(h\) in \(R\), the cokernel of the differential into term \(j\)
+has depth at least \(h\) by the depth lemma, since the ambient
+local dimension is \(h+j\). Its image in the next free term is
+torsion free over the ambient domain. Thus the kernel, the
+canonical module up to volume, has depth at least \(\min(2,h)\).
+Vanishing of the first two local cohomology groups gives extension
+and uniqueness. For (C3) the vertex has codimension \(2m-1\ge3\)
+by the monomial description of \(L_0\).
+
+Now compose
 \[
- C_\bullet\longrightarrow L_0[N]\longrightarrow \Omega_B^a[a].
+             K_0\longrightarrow L_0[N]
+                         \longrightarrow\Omega_B^a[a].
 \]
-The composite corresponds to an integral \(O\)-linear functional
-\(\Lambda:A_0\to O\). Here is an explicit justification of the
-duality used in this assertion. For a finite \(O\)-module \(M\)
-with continuous local \(B\)-action the Ext groups into \(\Omega_B^a\)
-vanish below \(a\) and in degree \(a\) give
-\(\operatorname{Hom}_O(M,O)\). For free \(M\) use the Koszul
-resolution on \(X_i\otimes1-1\otimes X_i|_M\) on \(B\otimes_O M\),
-where \(X_i\) are the variables of \(B\). Evaluation in each
-variable is exact by power series division since the actions are
-topologically nilpotent. Dualize and evaluate the transpose matrices
-in the same way, pairing with the coordinate volume. For torsion
-use a composition series and the regular local Koszul resolution
-of the residue field, then separate free quotient from torsion.
-Truncation by homology now gives the assertion, since contributions
-of \(H_i\) for \(i>0\) in total degree \(a\) or \(a-1\) involve
-Ext below \(a\). This construction commutes with localization at a
-generic section. On a simple section it pairs the Koszul complex
-on translated coordinates with their volume with value one.
-Replacing the equations by a different regular system thus divides
-the numerator by the corresponding Jacobian determinant. These
-statements follow also by comparing top exterior powers in the
-two Koszul resolutions.
+Every homology of \(K_0\) is finite over \(O\). Before taking
+invariants it is a finite \(T/(f)\)-module by the Koszul homotopies,
+and fixed weights are finite over \(A_0\).
+For a finite \(O\)-module \(M\) with continuous local \(B\)-action,
+Ext into \(\Omega_B^a\) vanishes below \(a\) and in degree \(a\)
+is naturally \(\operatorname{Hom}_O(M,O)\). For \(O\)-free \(M\)
+resolve it on \(B\otimes_O M\) by the Koszul complex of the
+commuting operators \(X_i\otimes1-1\otimes X_i|_M\). Successive
+evaluation is exact by power series division since the actions
+are topologically nilpotent. Dualize and evaluate the transpose
+operators, pairing with the coordinate volume. For \(O\)-torsion
+use a composition series and the residue field resolution on
+the uniformizer and all \(X_i\), then separate torsion from the
+free quotient.
+
+It follows that precomposition with \(K_0\to H_0(K_0)=A_0\)
+gives an isomorphism
+\[
+ \operatorname{Ext}^a_B(A_0,\Omega_B^a)
+   \ \xrightarrow{\ \sim\ }\
+ \operatorname{Hom}_{D(B)}(K_0,\Omega_B^a[a]).
+\]
+Indeed truncating by the positive homologies \(H_i\) gives only
+Ext degrees \(a-i\) and \(a-i-1\) in the two relevant positions,
+both below \(a\). This proves integrality.
+
+At a simple section the resolution on translated coordinates
+pairs with their volume with value one. Replacing these coordinates
+by a transverse system divides the numerator by the Jacobian,
+by comparison of the last exterior powers. This gives the stated
+rule by adjunction, first for \(T\), then for the cut. In the
+cyclic case invert the nonzero \(u_{ij}\). Every weight \(w\)
+module now identifies with its weight-zero part times \(b_i^w\).
+Indeed \(b_i^{-1}=c_j/u_{ij}\). Dividing a homogeneous equation
+by this power scales its differential at a zero by the same
+factor. The matching change of Koszul basis scales the numerator
+equally. Thus the calculation descends to the quotient coordinates
+above, with precisely the contraction (C3).
+\end{proof}
+
+\paragraph{A cut with higher homology.}
+Over \(O=\Z_2\) take two coordinate three-planes meeting along
+the zero section. Their ring is
+\(T=O[[x,y,z]]\times_O O[[u,v,w]]\), with maps to \(O\) given
+by constant terms. Cut by
+\[
+                (x-2)(x-4)+u,\qquad y+v,\qquad z+w .
+\]
+These are regular on each plane separately. The difference
+of constant terms maps their direct sum onto \(O\) with kernel
+\(T\). The resulting Koszul sequence gives
+\(H_1(K_T)\simeq H_2(K_O(8,0,0))=O/8\).
+Yet the volume \(dx\,dy\,dz\) on the first plane and zero on the
+second extends across their intersection by the depth argument.
+The residue is the coefficient of \(x\) on restriction to
+\(O[x]/((x-2)(x-4))\). Indeed the three projector values are
+\(-1/2,1/2,0\) at \(x=2,4,0\) by the derivative rule, and they
+determine an integral functional uniquely. Thus the factor of
+two is detected even with nonzero positive homology.
+
+\subsection{The form on a rank-one cone}
+
+Write the rows of an independent two-by-\(l\) cone as \(x,y\).
+All our \(l\) are even. On the chart \(x_i\ne0\) write
+\(y_j=t x_j\). For \(0\le k\le l-2\) take
+\[
+                       t^k\,dx_1\cdots dx_l\,dt .
+\]
+On the opposite row chart \(x_j=s y_j\) this becomes
+\(-s^{l-2-k}\,dy_1\cdots dy_l\,ds\). Hence it is regular away
+from the vertex. In the cyclic basis the columns occur in pairs
+of matrix columns. The top entries have weights \(0,1\) in each
+pair and \(t\) has weight \(-1\). Choose \(k=(l-2)/2\) to make
+the form invariant.
+
+For the numerator relative to the \(l-1\) pivot equations
+\(p_j=x_i y_j-y_i x_j\), use \(y_i=t x_i\) and
+\(y_j=t x_j+p_j/x_i\) for \(j\ne i\). The Jacobian in the
+\(y\)-variables is \(\pm x_i^{2-l}\). Thus the numerator is
+\[
+                x_i^{l-2}t^k=x_i^{l-2-k}y_i^k                     \tag{C4}
+\]
+up to sign. For two matrices (\(l=4\)) this says simply
+\(x_i y_i\) in the cyclic case. In the strict case choose the
+endpoint giving the pure power of a least-valuation entry.
+
+Here are the ring details for using these forms together.
+The cone is finite free over the variables
+\(x_1,y_l,x_{i+1}-y_i\ (1\le i<l)\). Indeed, modulo these
+linear forms the minors kill every quadratic monomial. The two
+rows become \((0,t_1,\ldots,t_{l-1})\) and
+\((t_1,\ldots,t_{l-1},0)\), and a minor moves the two indices
+apart until one hits the zero boundary. Thus \(1\) and lifts of
+the \(l-1\) linear variables span over the parameter ring by
+graded induction. In degree \(j\) the monomial basis obtained by
+pairing row and column indices has size
+\((j+1)\binom{j+l-1}{l-1}\), exactly the coefficient of
+\((1+(l-1)X)/(1-X)^{l+1}\). This proves freeness over \(O\)
+with the stated parameters, and completion preserves it.
+
+Consequently the product \(T\) is finite free over a power series
+extension of \(D\) (use \(O\) when \(D\) is absent), of the
+claimed pure codimension in \(L\). Setting a cone to its vertex
+costs \(l+1\) dimensions. Off these vertices combine the cone
+forms with the given dyadic class and the volume on the remaining
+variables. This is adjunction for the pivot equations over \(D\).
+More explicitly, extend a resolution of \(D\) by flat base change
+and use the Koszul complex of the pivot equations, which solve
+independent variables over \(D\) on the polynomial charts. The
+calculation persists under flat completion at the original closed
+point followed by localization. The two row formulas agree on
+overlaps, so the resulting section of \(\omega_T\) extends
+uniquely by the depth argument in Lemma~\ref{residue}. In the
+cyclic case it has weight zero since the remaining ambient
+variables have total weight zero. This supplies \(\Theta\).
+
 
 \subsection{The value at the elliptic projector}
-For a cone with \(l\) columns, choose a column \((x,y)\) having an
-entry of minimum valuation \(a_p\) at the point. Use the \(l-1\)
-minors involving that column.
-
-In the cyclic slicing basis the two entries of a least-valuation column have the \emph{same}
-valuation. Indeed the common image line is defined over
-\(\mathbf Q_2\) in the original binary lattice, and its primitive
-vector has both coordinates units in the conjugate eigenbasis.
-
-At an odd scalar place the minimum valuation is \(a(p)\)
-by definition, and at a dyadic cone it is one, as shown below.
-For the strict case take the component corresponding to a pure
-power of the chosen pivot. The following comparison explains the
-choice in both cases.
-
-The top comparison to the divided-power basis has coefficients
-up to signs
-\[
-                       x^{l-2-j}y^j,\qquad 0\le j\le l-2,             \tag{C4}
-\]
-where \((x,y)\) is the pivot column. Indeed subtract multiples of
-the pivot column to clear its row and use the shear sending its
-line to the first axis. In this basis the Koszul comparison in
-degree \(i\) sends the wedge on the other \(i\) columns to the
-wedge including the pivot times \(x^{i-1}\) and the repeated
-second dual row, by the contraction differential. Undoing the
-shear gives (C4), possibly reversing the order. The divided
-powers give no binomial multipliers. This comparison is a homotopy
-equivalence of the two resolutions, equivariantly with a homogeneous
-pivot (one can lift homogeneous bases through the exact complexes).
+Assume for now the finiteness of \(A_0\) and simplicity of the
+generic elliptic point proved under our inputs in
+Sections~\ref{finite}--\ref{generic}. Apply Lemma~\ref{residue}
+and write \(\Lambda=\Lambda_\Theta\).
+For each cone use a pivot column \((x_i,y_i)\) containing an
+entry of minimum valuation \(a_p\) at the point. In the cyclic
+slicing basis both entries of this column have the same valuation,
+since a primitive vector on the common rational image line has
+two unit coordinates in the conjugate eigenbasis. Thus (C4)
+has valuation \((l-2)a_p\) in both cases. At an odd scalar place
+\(a_p=a(p)\) by definition. At a dyadic cone it is one, as
+shown below.
 
 Form \(J\) from the differentials of \(f\), the pivot minor rows
 divided by \(2^{a_p}\), and a basis for the saturated dyadic
@@ -801,30 +896,16 @@ gain \(g\) gives exactly the numerator of valuation \(-g\)
 in coordinates dual to the saturated conormal, by comparison
 with the Koszul resolution at the smooth generic section.
 
-For clarity, the orbit correction in the cyclic case can be
-computed before taking the quotient.
-
-The orbit vector has entry ideal \((2)\). All nonzero weights
-vanish residually, and the conjugation calculation with \(F[4]\)
-(or the real cone coordinates themselves) gives an entry of
-valuation one.
-
-After inverting a nonzero opposite product the complexes reduce to the Koszul
-complex on the transverse equations. The selected top component
-evaluates by (C4) with valuation \((l-2)a_p\) per cone. Use the fixed-sign matrix, with saturated dyadic conormal
-rows when present. Before dividing the cone rows, its cofactor
-vector is a multiple
-of \(\mathcal E\) with multiplier of valuation
-\(j_0+\sum(l-1)a_p-1\), by primitivity of \(\mathcal E/2\).
-Equivalently wedge the undivided rows and compare with (C3).
-This multiplier is the Jacobian on the quotient in the chosen
-volume. The two independent factors from local adjunction and
-from the removed sign have already been recorded as \(g,h\) in
-(J). For weighted equations this computation can be made by
-dividing each by a weight-one coordinate to its weight on that
-open set. Their differentials at the zero acquire only the
-corresponding powers, cancelled by the top basis transformation
-in (C4) and the weight-zero choice.
+In the cyclic case the orbit vector \(\mathcal E\) has entry
+ideal \((2)\). All nonzero weights vanish residually, and the
+real calculation with \(F[4]\) gives an entry of valuation one.
+Before the cone row divisions the cofactor vector of the fixed-sign
+matrix is a multiple of \(\mathcal E\). Its multiplier has valuation
+\(j_0+\sum(l-1)a_p-1\) by primitivity of \(\mathcal E/2\).
+Equivalently the wedge of the undivided rows equals that multiplier
+times (C3). Thus this is exactly the Jacobian on the quotient.
+The dyadic numerator and the deleted sign row give \(g,h\)
+as in the strict case.
 
 In particular (J) involves a loss of one for contraction in
 addition to the loss of one in passing from the nullity of a
@@ -881,23 +962,18 @@ inverts invariant units at that point.
 
 In the dyadic cone choose the first entry in the first column
 of a matrix of nonzero trace at the diagonal point as pivot.
-It is an invariant unit there. With pivot invertible the resolution
-reduces to the Koszul resolution on the \(l-1\) pivot minors.
-
-Use (C4) at that pivot.
-
-Thus the selected middle coefficient is in the lower-entry ideal.
-It makes the top projection null homotopic after localization.
-Indeed express that coefficient in the full equation ideal as
-above. Multiplication by any generator is homotopic to zero on
-the tensor complex, by Koszul contraction or lifting the zero
-map on the resolved cone quotient. Composing with the other top
-projections gives the desired homotopy, taking the weight-zero
-part of each map with its source and target shifts. All these
-operations use only fixed-weight modules over localized invariants.
-The same reasoning works if the two lines were exchanged, since
-the middle coefficient is symmetric. This proves vanishing without
-assuming reducedness at Eisenstein points.
+It is an invariant unit there. In \(T\) the lower entry of
+this column therefore belongs to \((f)\), since the minors
+already vanish. The slope \(t\) belongs to the same ideal.
+The dyadic cone has \(l=4\) or \(6\), so its middle form
+contains a positive power of \(t\). Hence locally
+\(\Theta\in(f)\omega_T\), including at vertices of other cones.
+Indeed form the product with the other factors first, extending
+their section by depth as above, and then use the regular dyadic
+pivot chart. Exchanging the ordering of the two axes exchanges
+the two slope formulas with the same middle exponent.
+Lemma~\ref{residue} now kills the functional on this entire
+local factor, including nilpotents.
 
 Consequently \(\Lambda\) factors integrally through the image
 of \(A_0\) on the irreducible factors. Indeed the kernel maps to
@@ -1367,8 +1443,8 @@ line by its slope. In the basis obtained by a lower unitriangular
 shear all lower rows vanish, the first diagonal entries are prescribed
 and the three upper entries are free. This works over Artin rings.
 If \(c=0\), modulo two all traces vanish. The generic two-by-six cone
-has relative dimension seven and is Cohen--Macaulay by the maximal-minor resolution
-of Section~\ref{functional}. The three trace equations cut its special fibre to dimension
+has relative dimension seven and is Cohen--Macaulay by the
+explicit free basis of Section~\ref{functional}. The three trace equations cut its special fibre to dimension
 four. Away from the origin choose the common image line in
 \(\mathbb P^1\), then each trace-zero matrix with image there is
 one free multiple of a map from the quotient to the line. This
@@ -1644,7 +1720,7 @@ Depress the cubic to \(f=x^3+Ax+B\) by translating by \(-C/3\).
   four forces \(z\equiv1\bmod2\) over an unramified ring, but then
   the result is 2 modulo four. This gives ramified \(C_2\).
 
-\subsection{Fixing the Weil extension}
+\subsection{Fixing the Weil extension}\label{weiltraces}
 
 Take \(O\) a sufficiently large finite unramified extension of
 \(\mathbf Z_2\), residue field \(k_0\). Use fixed cyclotomic determinant
@@ -1663,23 +1739,58 @@ They are distinct. For \(h=0\) use \(D\) itself. The unramified
 quadratic twist fixes the induced representation at defect four
 and preserves the whole principal series condition there.
 
-We use Kisin, Theorem 1.2.2~\cite{r2849}
-including its Artin-algebra assertion, fixed determinant by splitting
-off the unramified square root in characteristic zero, and
-Tung, Theorem 5.1.1~\cite{r2419} for interpolation.
-Thus the generic rings are smooth of relative dimension four.
-The extension splitting for odd minimal exponent uses the normalizer
-operator on compact induction from the Iwahori. Compose translation
-by the element exchanging the two ends of the edge with the
-inverse of its action in one chosen extension of the inducing type.
-The two extensions give opposite eigenvalues by reciprocity.
-The square acts by the central uniformizer, trivial after fixing
-the central character, up to normalization. Tung's interpolation
-and density therefore give the two idempotents after inverting two,
-also after a fixed character twist to minimal conductor. Its square
-acts by a fixed scalar, with the two eigenvalues distinguished in
-characteristic zero. The conditions descend since the elliptic
-packet and its unramified quadratic twist are rational.
+First allow the determinant to vary. Kisin's Corollary 2.7.7
+and Theorem 3.3.8~\cite{Kis08} characterize the potentially
+crystalline quotient on finite coefficient algebras and give
+formal smoothness of its entire framed generic fibre. The framed
+statement applies also at scalar residue. Here \(K=\Q_2\), \(d=2\)
+and the two Hodge weights are distinct, so the flag contributes one
+dimension and the total is \(2^2+1=5\).
+
+At each coefficient point the determinant divided by the
+cyclotomic character is crystalline of weight zero, hence
+unramified. Indeed the quotient has trivial inertial type,
+and its filtered line is that of the unramified character with
+the given unit Frobenius. Thus inertia has the prescribed
+determinant on the whole generic fibre by reducedness and
+density of coefficient points. At a fixed-determinant point
+the ratio on Artin lifts therefore varies just by its Frobenius
+value. This has a unique square root reducing to 1 in
+characteristic zero. Untwisting by this unramified character
+splits off one formal disk. The fixed-determinant completions
+are formally smooth of dimension four. We take no square roots
+over the integral ring.
+
+\paragraph{One trace separates the signs.}
+Let \(A\) be this generic ring before selecting an extension.
+Choose a finite Galois extension \(L/\Q_2\) killing the inertial
+type on \(I_L\), with maximal unramified subfield \(L_0\).
+Kisin's Theorem 2.5.5(2), Proposition 2.7.2 and the proof
+of Theorem 2.7.6~\cite{Kis08}, applied over \(L\), give a
+rank-two projective module over \(L_0\otimes_{\Q_2}A\)
+with commuting semilinear Frobenius \(\varphi\) and Galois
+descent action. It specializes to the period module in Kisin's
+dual convention. For a lift \(w\) of geometric Frobenius,
+\[
+                     U_w=w\varphi
+\]
+is linear since the two actions on \(L_0\) cancel. It gives the
+Weil operator in that convention. Its trace lies in \(A\)
+since it commutes with \(\varphi\), and the same holds for
+\(U_{iw}=i U_w\) for any inertia element \(i\).
+
+For absolutely irreducible inertia the matrices of inertia
+span the matrix algebra over a splitting field. Since \(U_w\)
+is invertible, the trace pairing gives an \(i\) for which
+\(t=\tr U_{iw}\) has nonzero value \(t_E\) at the elliptic
+point. The only possible values are \(t_E,-t_E\), by the two
+extensions above. Thus \(t^2=t_E^2\) by reducedness and density.
+The idempotents \((1\pm t/t_E)/2\) separate the two generic
+loci. The elliptic value is defined over the ground field by
+specialization, so no splitting field remains in the formula.
+If we change the residual completion while keeping the same
+two extensions, we can still use this reference value \(t_E\).
+It depends only on the chosen Weil representation.
 These rings are equidimensional by flatness and the generic dimensions.
 
 The unramified sign in this construction is distinct from the
@@ -1837,14 +1948,10 @@ The action of inertia reduces to the identity over the \emph{entire}
 \subsection{From the compact modules to trace disks}
 
 Take the 2-torsion-free reduced closure of the framed potentially
-crystalline points of the specified type and determinant, using
-Kisin, Theorem 1.2.2~\cite{r2849}.
-Its characteristic-zero local dimension at the elliptic point is
-four. Indeed the unrestricted dimension is five, and the varying
-determinant divided by the fixed one is unramified by weight and
-type. Locally in characteristic zero take its unique square root
-near 1 and untwist, splitting off one disk. There are infinitely
-many distinct traces. Otherwise the generic locus would be covered
+crystalline points of the specified type and determinant.
+By the preceding argument with Kisin's Theorem 3.3.8~\cite{Kis08}
+the characteristic-zero germ at the elliptic point is formally
+smooth of dimension four. There are infinitely many distinct traces. Otherwise the generic locus would be covered
 by finitely many dimension-three frame orbits, by absolute
 irreducibility. Equivalently a constant trace infinitesimal deformation
 is inner by the matrix-basis argument, whereas the smooth fixed
@@ -2328,7 +2435,7 @@ be tested on the actual curve.
 
 These rings are strict-frame-stable, Cohen--Macaulay of relative
 dimension four and smooth at their generic sections. The
-potentially crystalline quotient, Kisin Theorem 1.2.2~\cite{r2849}
+potentially crystalline quotient of Kisin, Corollary 2.7.7~\cite{Kis08},
 maps onto them since its equations vanish at every coefficient
 point. This uses reducedness, flatness and density as in (T).
 In particular its finite-algebra condition holds for their
@@ -2885,7 +2992,7 @@ even at \(q_E=0\) by continuation in (Z). Formula (U) adds
 For the cyclic case we must make the form invariant. In the
 strict case we may make the same unramified change of frame.
 
-For the dyadic resolution use the top functional representing
+For the dyadic factor use the form
 \[
                          (Z_{11}/4)\,\omega_0                       \tag{L1}
 \]
@@ -3704,15 +3811,8 @@ series ring \(L\) in \(b\) variables use
           \omega_D=\operatorname{Ext}^{b-4}_L(D,L)
                                \otimes\det\widehat\Omega_{L/O}.
 \]
-It suffices to check a rational top form at primes of height at
-most one. Indeed the dual of a free resolution is exact below
-the codimension by grade. The cokernel at that step of the
-incoming differential has depth at least the local dimension
-of \(D\) by the depth lemma after localization. Its map to the
-next free module has torsion-free image over the ambient domain,
-so the kernel \(\omega_D\) has depth at least two at primes of
-height at least two, and at least one at height one. This proves
-extension and uniqueness by the first two local cohomology groups.
+By the depth argument in Lemma~\ref{residue} it suffices to
+check a rational top form at primes of height at most one.
 We use this for \(P\) and \(R\), equidimensional by (Q2) and the
 generic description. After inverting 2 the extension (Q2) is
 étale, so the usual smooth adjunction formula applies to both.
@@ -3822,7 +3922,10 @@ Return to the curve \(F\) being deformed. The obstruction to
 finiteness would be a curve in characteristic two. It might have
 no characteristic-zero point of the kind required by the family
 assertion in Theorem 7.1 of FM~\cite{r2846} (6 October 2026).
-We enter the argument one step earlier.
+We give the deduction from the numbered results of FM, following
+the seed construction of its \S7.4. Here support refers to
+containment of the closed trace image, with fixed determinant.
+Only a set-theoretic containment is needed.
 
 \begin{lemma}\label{vertical}
 For a characteristic-two curve in our problem with varying trace,
@@ -3934,26 +4037,65 @@ in characteristic two and adds an invariant local line at each
 mark. A residual point is transverse if no marked line is globally
 invariant, even geometrically.
 
-We use the conclusion reached on p.~58 of FM \S7.4 just before
-the return to the characteristic-zero locus. Every component
-through a transverse residual point has potentially pro-modular
-trace image. To recall why, the seed over \(A\) supplies a
-supported component of dimension at least \(1+2d_A\) by FM
-Propositions 4.1 and 4.4 and Lemma 4.6. Prescribe characteristic
-two, one residual Frobenius trace per allowed odd place and,
-if marked, the constant residual pseudo at \(v_0\). The cost is
-bounded independently of \(d_A\), leaving dimension greater than
-\(d_A\). The selection in FM \S7.4 using Lemma 3.8 gives a
-non-virtually-solvable curve with finite images at the allowed
-odd places. Restricted to \(B\) it enters a transverse chart.
-Theorem 5.1 starts propagation there, Lemma 7.4 covers that chart
-and Lemma 7.5 reaches every transverse chart. The hypotheses on
-the selected curve are used to \emph{start} this argument.
+We claim that \emph{every component through a transverse
+residual point} has potentially pro-modular trace image, meaning
+that after an allowed further extension its trace image lies in
+the completed Hecke support. Here is the full implication.
 
-\paragraph{Putting our curve in a chart.}
-Without marks take a stable lattice. With marks we must check
-transversality because our local pseudo need not be constant.
-Over \(A\) our generic representation stays absolutely irreducible.
+\paragraph{Producing one curve in the support.}
+Base change the weight-two form of \(F\) to \(A\) and transfer
+to the quaternion algebra ramified just at infinity. This is
+the classical base change and transfer in FM Lemma 4.6. Take
+\(d_A\) even. The packet stays cuspidal by regularity, and the
+determinant is cyclotomic. In the conventions of FM \S2 the
+central character of completed forms is \(\chi\varepsilon\)
+with \(\chi=\varepsilon\) cyclotomic. To see the normalization,
+start with a weight-two definite form of trivial central
+character and multiply its values at \(g\) by
+\(\varepsilon(\operatorname{nrd}g)\), using the finite idelic
+character. Reduced norms of rational quaternion units are
+totally positive, and away from two the compact level has
+unit norms. This gives a well-defined completed form with
+central transformation \(\varepsilon^2\), since a scalar has
+reduced norm its square. The multiplier is a unit reducing to
+one, including on the good Hecke representatives. Scaling the
+original form to have a unit value therefore gives a nonzero
+residual eigenfunction for the required system in the function
+model of FM Proposition 4.1. Take a component of this Hecke summand.
+It is a closed trace locus by FM Proposition 4.1(4), of
+dimension at least \(1+2d_A\) by FM Proposition 4.4.
+
+Impose characteristic two and the residual Frobenius trace
+at each allowed odd place. When marked, impose the constant
+residual pseudo at \(v_0\) as well. This last condition costs
+at most \(r_0\) equations, the number of generators of the
+fixed local pseudo-ring for \(\Q_2\) over the coefficient ring.
+Take \(r_0=0\) without marks. All equations vanish at the
+closed point. The remaining dimension is at least
+\[
+                    2d_A-u_A-r_0>d_A
+\]
+by our free choice of \(d_A\). Since \(A\) is abelian, FM
+Lemma 3.8 bounds the reducible locus by one and the dihedral
+locus by \(d_A\). Finite projective image gives constant trace.
+Choose a curve outside these exceptional loci at its generic
+point. For clarity, take a component of dimension greater than
+\(d_A\) and a finite Noether normalization over a power
+series ring. The bad closed sets have proper closed images.
+After finite residue extension a line avoiding them generically
+exists by the lowest homogeneous term of a nonzero equation
+for their union. Lift its generic point by lying over and
+normalize the closure. The resulting representation is not
+virtually solvable, and has finite local images at the allowed
+odd places by FM Lemma 3.9, since its determinant is trivial.
+
+\paragraph{Putting both curves in charts.}
+Call this auxiliary curve the seed curve. We show that both it
+and the curve of the lemma pass through transverse points of
+\(Y\) after restriction to \(B\). Without marks take a stable lattice. With marks we must check
+transversality. The seed representation over \(A\) is absolutely
+irreducible by construction. Our original generic representation
+also stays absolutely irreducible over \(A\).
 Indeed a unique invariant line would descend by normality, and
 three such lines would give scalar restriction despite the two
 distinct residual cubic characters. A pair of lines permuted
@@ -3961,19 +4103,31 @@ transitively would force trace zero on a quadratic coset containing
 elements of nonzero residual trace, by disjointness from the cubic
 field.
 
-The unramified pair gives a local invariant line at \(v_0\)
-after finite coefficient extension, including when the roots
-coincide. A nonzero vector on this line generates a lattice
+The seed has constant scalar pseudo at \(v_0\). For our curve
+the local pseudo is an unramified pair, possibly varying. In
+either case a local invariant line exists after finite coefficient
+extension, by semisimplification, even for coincident roots. A nonzero vector on this line generates a lattice
 under \(G_A\) by compactness and irreducibility. Its reduction
 is nonzero and belongs to no globally invariant line, since its
 orbit spans the reduction. Restriction to \(B\) preserves the
 distinct characters and all nonsplit residual extensions by
 FM Proposition 6.1(3),(5). It thus introduces no new global
 invariant line. By normality every transported line above
-\(v_0\) is transverse. The trace of our curve therefore lies in
-one of the supported images just obtained. Take a common solvable
-totally real Galois extension split at two and a common tame level
-as in FM Lemma 4.6.
+\(v_0\) is transverse.
+
+\paragraph{Propagation.}
+The seed remains a curve on restriction by the monic trace
+identity below, remains in the support by FM Lemma 4.6 and
+retains the two properties required to start FM Lemma 7.4.
+Indeed virtual solvability passes back across a finite extension
+and finite local images remain finite. That lemma gives potential
+pro-modularity for every component through its transverse point.
+FM Lemma 7.5 then gives the claim for every transverse chart.
+In particular the component containing our curve has supported
+trace image after base change. Neither finiteness of the odd
+local images nor the virtual-solvability test was required of
+our own curve for this last step. A common field and tame level
+exist by FM Lemmas 7.5 and 4.6.
 \end{proof}
 
 Restriction keeps a varying trace nonconstant since the trace
@@ -4145,7 +4299,7 @@ quotient.
 At additive two the prescribed type gives precisely the conductor
 of \(F\) at two, with \(U_2=0\). For the local infinitesimal test
 at a potentially crystalline point Kisin's finite-algebra condition
-makes the self-extension crystalline over a finite Galois extension.
+\cite[Corollary 2.7.7]{Kis08} makes the self-extension crystalline over a finite Galois extension.
 The adjoint class therefore dies with \(B_{\rm cris}\) already over
 \(\Q_2\), by restriction and corestriction. At multiplicative two
 a nonzero trace pivot recovers the line over the dual numbers.
@@ -4346,28 +4500,24 @@ lie in \(D[1/2]\) after finite coefficient extension and are
 integral over \(D\). We detail both assertions since pointwise
 integrality of newforms does not suffice.
 
-Twist by \(\mu\) or \(\mu^{-1}\) and take the conductor-eight
-new line used in the compact type calculation. Its \(U_2\)
-operator is an endomorphism of compact induction from that
-character (use the double coset, summing over the two upper
-translates of \(\operatorname{diag}(2,1)\)). Twisting back and
-using induction in stages gives an element of the type Hecke
-algebra. On the new line the eigenvalue is \(\sqrt2\) times
-the unramified inducing character at 2. Indeed order that
-character first, evaluate the normalized induction at 1 on
-the vector supported on the upper Borel times \(K_0(8)\), and
-sum the two terms with modulus factor \(2^{-1/2}\).
-Tung Theorem 5.1.1 therefore interpolates the two functions
-(up to fixed normalization scalars, fixed by this calculation).
-They are the Frobenius eigenvalues in the weight-two convention
-with product 2. At every coefficient point both have nonnegative
-valuation by weak admissibility. Over a crystalline extension
-the two lines are stable under Frobenius since the inertial
-characters extend separately, and the Hodge numbers on each
-line are nonnegative in the convention of the filtered module
-of slopes summing to one. Equivalently use the dual of the
-Tate representation and geometric Frobenius. The inequality
-for the Frobenius power divides by the residue degree.
+Use the same period module as in Section~\ref{weiltraces}.
+After adjoining the character values, project onto the two
+inertial lines by the usual character averages in the finite
+inertia quotient. Each character extends to the Weil group,
+so \(U_w\) preserves the lines. For either idempotent \(P\),
+\(\operatorname{tr}(P U_w)\) belongs to the generic ring by
+the trace calculation there. Choose the lift of geometric
+Frobenius corresponding to \(2\) by reciprocity. In the
+weight-two normalization these traces are the two inducing
+characters evaluated at \(2\), multiplied by \(\sqrt2\).
+They are \(\alpha',\alpha\), respectively, with product 2.
+Both have nonnegative valuation at every coefficient point.
+Indeed choose \(a>0\) such that \(w^a\) acts trivially on \(L\).
+Then \(U_w^a=\varphi^a\). On each inertial line the induced
+filtration has nonnegative Hodge numbers in the dual convention.
+Weak admissibility gives nonnegative Newton number on that line,
+so the valuation of its \(\varphi^a\)-eigenvalue is nonnegative.
+Divide by \(a\).
 
 To pass to integral dependence, take the characteristic polynomial
 of multiplication over the fraction field of the finite parameter
@@ -4433,7 +4583,7 @@ characters have zero coefficient. Only nonnegativity is needed.
 
 For this integral polynomial \(z\), the class \(2^g z\) times
 our local form is integral by the trace lemma. Use it in the
-\emph{same} tensor complex. On every generic packet the functional
+\emph{same} Koszul cut. On every generic packet the functional
 is multiplied by \(2^g z\), by localization of the Ext pairing.
 Thus the coefficient after summing the packets is integral
 after multiplication by \(2^g\), evaluating the modified
@@ -4622,8 +4772,10 @@ since at multiplicative reduction the strict change is at least
 \(v(m_F)\ge d+b-2\ge s(E)-\lambda+b-1\).
 It remains to pay \(\lambda\) when the base is different.
 
-\subsection{The constant at the base}
-At a semistable base the optimal Manin constant is odd by
+\subsection{The two Manin constants}
+In this subsection \(F\) may denote either the base or the
+target. We show that its least-degree Manin constant \(c_F\)
+is odd. In the semistable case the optimal Manin constant is odd by
 \cite[Theorem 1.2]{r1756}. Every least-degree map factors through
 the optimal quotient by multiplicity one, and the remaining
 isogeny has cyclic kernel by minimality. It has odd degree since
@@ -4631,7 +4783,7 @@ an even cyclic kernel on the dual side would give a rational
 point of order two on \(F\). The differential multiplier is
 then a unit by the dual isogeny.
 
-At a base of defect three we give the short transitive case
+At additive reduction at two we give the transitive case
 of the lifting argument of Tang \cite[\S2]{r2852}, following
 Chi--Liu--Nie. If \(2\mid c_F\), lift the map analytically
 through \([2]\) on the upper half plane, using the branch zero
@@ -4750,9 +4902,9 @@ local factor gives
   2^{v_2(N_E)-2}& e(F)=3 .
  \end{cases}
 \]
-Consequently \(v(m_E)-v(m_F)\) is at least \(A\) plus the
+Consequently \(v(m_E)-v(m_F)\) equals \(A\) plus the
 valuation of the displayed ratio.
-Here \(c_F\) is odd and \(c_E\) integral. For good reduction
+Indeed both Manin constants are odd. For good reduction
 \(A\) is positive and congruent to \(h\) modulo two. For
 multiplicative reduction \(A\) is half the new \(c_4\)-valuation
 since \(j\) is unchanged and \(c_4(F)\) is a unit. This valuation
@@ -4766,6 +4918,119 @@ In all cases the increment pays \(\lambda\).
 This proves Theorem~\ref{main} under the stated inputs.
 \hfill\(\square\)
 
+\subsection{How much of a twist remains}\label{gainsection}
+The preceding proof paid for a twist by discarding the full
+localization of a Selmer class. Often only one coordinate matters.
+Here is the effect on the exponent.
+
+\begin{corollary}[Dyadic twists]\label{gain}
+Under the hypotheses of Theorem~\ref{main}, suppose \(E\ne F\)
+in the choice of Section~\ref{global}. Let \(h=v_2(D)\) for
+the twisting discriminant and put
+\[
+  G=A+2h-3+
+  \begin{cases}
+     v_2(9-a_2(F)^2)& F\text{ good at two},\\
+     0& F\text{ multiplicative at two},\\
+     1& F\text{ of defect three at two}.
+  \end{cases}
+\]
+Here \(A=(v_2(\Delta_E)-v_2(\Delta_F))/6\).
+Use the image \(G_2\) on \(V\) at two and write \([P]\) for the
+indicator of \(P\). Then
+\[
+             v(m_E)\ge s(E)+b-1+G-\kappa ,
+\]
+where \(\kappa\) is given by the table. The improvement
+\(G-\kappa\) is always positive.
+\begin{center}\small
+\begin{tabular}{lcc}\toprule
+Base reduction at two & \(h=2\) & \(h=3\)\\\midrule
+Good ordinary & 1 & \(1+[G_2=1]\)\\
+Good supersingular & 0 & 1\\
+Multiplicative & 0 & \([\text{global image } C_3]\)\\
+Defect three & \([G_2=S_3]\) & \([G_2\ne C_3]\)\\\bottomrule
+\end{tabular}
+\end{center}
+\end{corollary}
+
+\begin{proof}
+The norm calculation gives \(v(m_E)-v(m_F)=G\), since
+\(v_2(N_E)=2h\) in these cases. We need the bound at \(F\)
+with loss at most \(\kappa\) from \(s(E)+b-1\).
+Keep the odd tests unchanged. In the strict case the allowance
+for the dyadic calculation is two dimensions, so a net cost
+\(2+\kappa\) suffices. In the cyclic case it suffices to put
+\(s(E)-\kappa\) Selmer dimensions in \(\mathcal P\), since the
+real class still supplies one more.
+
+\paragraph{Good ordinary.}
+At a nonscalar residue, killing localization costs at most two
+since \(d_2=1\). This already kills the connected pairing, saving
+its one test in Section~\ref{good}. The remaining cost is at most
+one, including the free mark where present.
+
+At scalar residue we only need the two plane coordinates to be
+unit characters. This costs at most two valuation bits. When
+\(h=2\) the twist is by \(-1\). Over \(\Q_2(i)\) the pairing
+with the connected vector becomes unramified by the finite flat
+sequence of \(F\). Since the extension is totally ramified, the
+unramified character there extends to an unramified character
+of \(\Q_2\). The difference factors through the quadratic group.
+Thus the pairing is a combination of the classes of \(5,-1\),
+both units. Only the other valuation bit can cost a dimension.
+
+\paragraph{Good supersingular.}
+Here \(d_2=0\), so killing localization costs one. When \(h=2\) the
+Kummer lines actually agree. Use \(f(x)\) and \(r_0\) of the
+supersingular calculation in Section~\ref{good}. A model of the
+twist is \(y^2=-f(x)\). Choose \(4x=-(1+4u)\) with
+\(u\equiv A_2\bmod2\). Then \(-64f(x)\equiv1\bmod8\), giving
+a local point. Its Kummer coordinate is \(-(x-r_0)\), as seen
+by replacing \(x\) by \(-x\) to make the cubic monic. Thus
+\[
+             -4(x-r_0)\equiv1+\pi^4\bmod\pi^6 .
+\]
+This is the same nontrivial square-norm class calculated there.
+
+\paragraph{Multiplicative.}
+Over the quadratic field where \(E\) becomes split multiplicative the
+pairing with the toric point vanishes by Tate uniformization.
+It therefore lies in the span of the character of that field,
+namely the twisting character times a possibly trivial unramified
+character. Killing it costs at most one. For strict image
+the calculation following (Shear) then costs only one more,
+also at scalar residue. For cyclic image we need just a unit
+pairing. This is automatic for \(h=2\) and costs at most one
+for \(h=3\).
+
+\paragraph{Defect three.}
+Use the same tangent \(W\) at \(F\) but test it against the
+Kummer space of \(E\) in (D). The unrestricted cost is
+\(3+d_2\). At \(C_3\) the gain one pays the excess even for the unrestricted cyclic count. At
+\(S_3\) the excess is one. At an unramified transvection
+\(d_2=1\) and the gain is one. At a ramified transvection
+the plane projection of \(W\) has dimension at most one by
+the inertia calculation in Section~\ref{compact}, so (D) costs
+at most three. This proves the \(h=3\) column.
+
+For \(h=2\) and either transvection, the unramified plane
+class used in Section~\ref{compact} is still Kummer. In the
+unramified quadratic case negating the roots preserves the
+depressed integral form. At formal parameter two the coordinates
+\(4(x-r_j)\) are unchanged modulo eight under this sign change,
+since \(4x\equiv1\bmod8\). In the ramified case use the
+pre-depression model. The quadratic coefficient changes sign
+and stays odd, so \(4x\equiv5\bmod8\) as before. The odd
+rational root and the other roots of valuation one again give
+a square and the class of \(5\), respectively. Thus the original
+projected directions still pass the test.
+
+Finally \(G\ge3\) for the semistable bases and \(G\ge2\) for
+defect three by the preceding calculation. The table gives
+strict improvement in each case.
+\end{proof}
+
 \section{How far the estimates go}\label{data}
 The opening pair illustrates a real boundary. The first discriminant
 is \(2^9\cdot71\), so Allen supplies \(s+1=2\). For \(92.\mathrm a1\)
@@ -4773,15 +5038,189 @@ there is one odd prime of odd depth and \(b=1\). The estimate
 supplies \(s=1\), exactly the valuation of six. In particular one
 cannot keep \(\omega(N)-1\) without some restriction on reduction.
 
+\subsection{Two degrees from one Hecke operator}\label{examples}
+
+Here are checks on the two opening curves independent of the large
+tables. They use neither the bound of this paper nor Allen's theorem.
+
+\paragraph{The Selmer dimensions.}
+The discriminants in the order of the introduction are
+\(2^9\cdot71\) and \(-2^4\cdot23\). At each odd bad prime reduction
+is multiplicative of depth one. At two the first curve is split
+multiplicative. For the second, translate the singular point by
+\(x=X+1,\ y=Y+1\), giving
+\(Y^2+2Y=X^3+3X^2+2X\). Here \(a_6=0,\ b_8=8,\ b_6=4\), so
+Tate's algorithm gives type IV and conductor exponent two.
+Both curves have points of infinite order, respectively
+\((-3,5)\) and \((0,1)\). Indeed their point counts at 3 and 5
+are \(7,10\) and \(7,8\), which exclude all rational torsion
+by prime-to-characteristic reduction.
+
+For the upper bounds use the square-norm description in
+Section~\ref{good}. Let \(K\) be the field of a root \(r\)
+of the monic two-division cubic, with coordinate \(z=4x\)
+on the first curve and \(z=x\) on the second. The cubics are
+\[
+ z^3-3z^2-184z+976,\qquad z^3-z+1.
+\]
+At every odd prime the Kummer class \(z-r\) has even valuations.
+Indeed a denominator of \(z\) has even valuation. Otherwise
+only primes at a root reducing to \(z\) can occur. There is at
+most one such prime and it has residue degree one, also at the
+bad prime where the cubic discriminant has valuation one. The
+norm is a square. We can avoid the exceptional points of the
+coordinate formula by local continuity.
+
+At two the second cubic is irreducible modulo two, so the norm
+again forces even valuation. For the first curve the local algebra
+is a line and a ramified quadratic field, by the simple root
+modulo two and the discriminant. The rational coordinate is a
+square since it pairs with the unique rational two-torsion point,
+the toric point at split multiplicative reduction. The norm
+now forces even valuation in the quadratic field too.
+
+Both class numbers are one. For the second field the discriminant
+is \(-23\) and the Minkowski bound is less than two. For the first
+write
+\[
+ t^3-t^2-6t-2=0,\qquad r=5t^2-8t-18.
+\]
+Substitution gives the stated cubic. The polynomial for \(t\)
+is irreducible modulo three, of discriminant \(568=8\cdot71\).
+The order is maximal by Dedekind's test at two, where zero is
+the only repeated root and the constant term is \(-2\).
+The Minkowski bound is less than six. The primes above two
+are generated by \(t,t+1\), three is inert, and the sole prime
+of norm five is generated by \((t-2)/t\).
+
+The Selmer classes thus come from units of square norm modulo
+squares. The dimensions of these spaces are two and one by
+the unit theorem, since \(-1\) has negative norm. In the first
+field there is one more test. At the smallest root \(r\) a
+Kummer coordinate must be positive, since a real point lies
+on or to the right of that root. But \(1+2/t=t^2-t-5\) is a
+unit of norm one and is negative there. Indeed the conjugate
+\(-1/2<t<0\) gives the unique negative \(r\). Thus in each case
+the Selmer dimension and rank are exactly one.
+
+\paragraph{Why both targets are optimal.}
+We can exclude all prime-degree rational isogenies directly.
+Two is excluded already. Suppose there is a stable line at an
+odd prime \(\ell\). For the semistable curve of level 142 both
+diagonal characters are unramified outside \(\ell\), by the
+Tate curve at multiplicative primes. At \(\ell\) one of the
+two is unramified, again by the Tate curve if multiplicative.
+At good reduction this follows as soon as some \(\ell\)-torsion
+survives reduction, since inertia acts trivially on the reduction.
+
+For the remaining possibility use the formal-group argument of
+Serre \cite[Proposition 12]{Ser}. If all the torsion of order
+\(\ell\) is formal, the first unit coefficient of \([\ell](t)\)
+has degree \(\ell^2\) by Weierstrass preparation, counting the
+\(\ell^2\) distinct roots including zero. The series is nonzero
+on reduction because multiplication on the special fibre is
+nonconstant. Its linear coefficient is \(\ell\). Thus every
+nonzero torsion parameter has valuation \(1/(\ell^2-1)\) by the
+Newton polygon, impossible for a point of the stable line, whose
+field has degree at most \(\ell-1\).
+Consequently one diagonal character is unramified at every finite
+place and hence trivial. This would give eigenvalue one at each
+good prime different from \(\ell\), excluded by the counts at
+3 and 5 above.
+
+At level 92 put \(\pi^3=2\) and substitute
+\(X=\pi^2 u,\ Y=X+2v\) in the translated equation. This gives
+\[
+               v^2+\pi^2uv+v=u^3+\pi u^2 ,
+\]
+a good model. Over the maximal unramified extension, inertia
+acts on the special fibre through the order-three automorphism
+scaling \(u\) by a primitive cube root of unity and fixing \(v\).
+It fixes just three geometric points, including infinity.
+Frobenius inverts this automorphism, so a stable line has
+trivial inertia character. Prime-to-two torsion reduces
+injectively, forcing \(\ell=3\). But at 5 the Frobenius
+discriminant \((-2)^2-20=-16\) is nonsquare modulo three.
+
+Both targets are optimal by the cyclic-kernel argument of
+Section~\ref{assembly}. For the valuations at two alone this
+last odd-prime check could be omitted.
+
+\paragraph{The integral projector.}
+Put \(H=H_1(X_0(N)(\mathbf C),\Z)\). The projector onto the
+elliptic plane in \(H_{\Q}\) has exact denominator \(m_E\).
+Indeed the optimal quotient induces a surjection \(p\) on integral
+homology by connectedness of the kernel. Its adjoint \(i\) is a
+primitive injection by unimodularity. Pullback and norm give
+\(p i=m_E\) on elliptic homology. Thus the orthogonal projector
+is \(i p/m_E\). Its numerator takes a primitive value, so no
+factor of the denominator cancels.
+
+Here \(a_3=-3\) for both curves. Write \(T=T_3\) on \(H\).
+Use the following polynomials, respectively,
+\[
+\begin{aligned}
+ h_{142}&=X(X-3)(X-1)(X+1)(X^3-X^2-4X+3)(X^3+X^2-8X-3),\\
+ h_{92}&=X(X-1)(X^2-5).
+\end{aligned}
+\]
+Put \(B=h_N(T)\), \(D=h_N(-3)\). Integer matrix calculation gives
+\[
+     (T+3)B=0,\qquad B^2=DB,\qquad \tr B=2D.
+\]
+Thus \(B/D\) projects onto exactly the elliptic plane, since
+it fixes that plane and has rank two. It is self-adjoint by
+the prime-to-level Hecke correspondence. The triples
+\((\operatorname{rank}H,D,\gcd_{i,j} B_{ij})\) are
+\[
+                    (34,-9072,252),\qquad (20,48,8).
+\]
+The denominators are \(9072/252=36\) and \(48/8=6\).
+
+Here are instructions to reproduce these small integer calculations.
+Use the Farey triangulation. Directed edges are indexed by bottom
+rows \((c,d)\) in \(\mathbf P^1(\Z/N)\), since a matrix \(g\)
+carries \(0\to\infty\) to its edge and left cosets are determined
+by that row. The three permutations
+\[
+              (d,-c),\qquad(d,-c-d),\qquad(c,c+d)
+\]
+reverse an edge, cycle a face and preserve the terminal cusp,
+respectively. The first two have cycles of lengths two and three
+at both levels. This gives the cellular chains of the compact
+surface by filling the cusps. Use a spanning tree on the cusps
+and then a spanning tree of the dual graph avoiding the first
+tree. Each remaining edge closes along the first tree. These
+cycles give an integral basis modulo the face boundaries. Indeed
+the non-tree edges freely parametrize cycles, and the incidence
+matrix of the dual tree, omitting one face, has determinant
+\(\pm1\). The sum of the oriented face boundaries is zero.
+
+Apply \(T\) to each edge by summing the paths obtained on both
+endpoints by \(z\mapsto3z\) and \(z\mapsto(z+b)/3\) for
+\(b=0,1,2\), the four representatives of the Hecke correspondence.
+Replace each path by the difference of the continued-fraction
+paths from infinity to its two endpoints. Consecutive convergents
+have determinant \(\pm1\), so their edges are in the list. The
+change is a boundary by the triangulation in the upper half plane.
+The supplementary integer calculation checks the images of every
+face boundary as well as the three matrix identities.
+
+\subsection{The population and the boundary of Allen's hypotheses}
+
+
 We use every curve in the first three conductor blocks of Cremona's tables, including
 all curves in each isogeny class, with labels in the LMFDB convention
 \cite{data}. We join minimal equations, ranks, torsion orders,
 labels and modular degrees, checking equality of the keys and
 repeated equations. The source files are the data supplied for
-the LMFDB. We also use a sample of 492 distinct curves,
-the union of 39 selected examples with the 456 exceptions to the
-extrapolation below. For 417 of the 492 we compared all six fields
-directly with the LMFDB. For each curve we recompute conductor and
+the LMFDB. We compared six fields directly with the LMFDB for 629
+distinct curves. The 39 selected examples and the 456 exceptions to
+the extrapolation below overlap in three labels. Nine twist pairs
+add 18 curves. A check of all 120 numerical differences below
+adds another 119.
+
+For each curve in the full range we recompute conductor and
 torsion in PARI/GP. For every odd torsion order we perform a
 two-descent. If \(\mathtt{ellrank}\) returns \((r_1,r_2,z,L)\),
 then \(s=r_2+z\) in this case \cite{pari}. We check
@@ -4803,7 +5242,10 @@ Family & Total & \(r>0\)& Min & Eq. & Refined & Fail & Example\\\midrule
 \end{center}
 All 199,530 pass the rank test, with equality 487 times. All
 98,882 with transitive image pass the refined bound, with equality
-7,097 times. Of the 83,210 transitive curves outside Allen's hypotheses,
+7,097 times. On Allen's 15,672 curves we recover his exponent,
+with 3,926 equalities. On 200 of these curves \(s\) exceeds the
+rank, and 42 of those attain Allen's exponent.
+Of the 83,210 transitive curves outside Allen's hypotheses,
 72,608 have a predicted exponent strictly greater than \(s\),
 attained on 2,787 of them.
 
@@ -4851,7 +5293,67 @@ Each has rank and Selmer dimension one. Their degrees are
 has actual examples in both conductor exponents. A zero is
 a count in this range only.
 
-Here are the classification details. At odd multiplicative \(p\),
+\paragraph{Testing the twist gain.}
+For each of the 10,494 curves of Corollary~\ref{gain} we find
+the unique twist by \(-4,8,-8\) with conductor exponent at most
+two and locate its minimal model in the same data. The next
+table gives the range of \(G-\kappa\) and counts equalities in
+the stronger bound. The last columns give one equality in each
+row, with \(s=s(E)\) and \(v=v(m_E)\). There are 1,108 equalities,
+including 31 with \(s>r\). Since the gain is positive, these are
+all new. Using the strongest estimate in each case therefore gives
+\(7,097+1,108=8,205\) equalities among the 98,882 transitive curves.
+
+\begin{center}\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrllrr}\toprule
+Base & \(h\) & Curves & Min & Max & Equal & \(E\) & \(F\) & \(s\) & \(v\)\\\midrule
+\input verification/twists.tex
+\bottomrule\end{tabular}
+\end{center}
+We check each match directly. With \(u=\operatorname{sgn}(D)2^A\),
+verify \(A\equiv h\bmod2\) and
+\[
+  (c_4,c_6,\Delta)_E=(u^2 c_4(F),u^3 c_6(F),u^6\Delta_F).
+\]
+Thus \(u/D\) is a square. We recover \(a_2(F)\) by counting
+points on the reduced equation, including at bad reduction.
+
+We can check the transfer independently of the Selmer count.
+Write \(P\) for the squared norm ratio in Section~\ref{assembly}
+times \(2^A\). Then \(P m_F/m_E=(c_F/c_E)^2\) should be an odd
+rational square. We find 1 in 10,451 pairs, 9 in 40 and 25 in
+three. For instance \(\curve{176}{b}{3}\) twists to
+\(\curve{11}{a}{3}\). The equations in this order are
+\[
+             y^2=x^3+x^2-5x-13,\qquad y^2+y=x^3-x^2 .
+\]
+They differ by the twist by \(-1\), as one sees by completing
+the square and changing the abscissa. Here \(h=2\), \(A=2\)
+and \(a_2(F)=-2\), so \(P=40\). The recorded degrees are
+\(m_E=8\) and \(m_F=5\). Replacing the quotients by the degrees
+in the norm identity would miss a factor of 25.
+
+We can check the difference of valuations directly. At level
+176 one Hecke operator leaves too large an eigenspace. Since
+\(a_3=a_5=1\), repeat the integral calculation of
+Section~\ref{examples} with
+\[
+\begin{aligned}
+ h(X)&=(X+1)(X^2-9)(X^2-X-4)(X^2+X-4),\\
+ j(X)&=X^3-11X-6,\qquad B=h(T_3)j(T_5),\qquad D=h(1)j(1).
+\end{aligned}
+\]
+For \(T_5\) use the six representatives obtained by replacing
+3 by 5. On homology of rank 38 we get \(T_3B=T_5B=B\),
+\(B^2=DB,\ \tr B=2D,\ D=2048\) and content 256.
+The optimal degree is eight. At level 11 the whole homology
+has rank two, giving optimal degree one. Both curves have odd
+point count at 3, hence no rational two-torsion. The isogenies
+from the optimal targets have odd degree by minimality, so the
+difference really is \(3=v(40)\), independently of the records.
+
+\paragraph{Reproducing the classification.} At odd multiplicative \(p\),
 write \(d=v_p(\Delta)\). For even \(d\) the largest \(a\) giving
 scalar Frobenius with the required sign and trivial inertia modulo
 \(2^a\) is the largest with \(2^a\mid d,\ 2^a\mid p-1\) and
@@ -4861,7 +5363,13 @@ scalar Frobenius with the required sign and trivial inertia modulo
 \]
 Indeed the Tate parameter is \(1/j+O(1/j^2)\), and principal
 units are uniquely two-divisible. If \(a=0\) the prime is in \(Q\).
-Test splitness there by the local coefficient.
+Test splitness there by the local coefficient. We repeat the
+odd count with integer power tests in the residue field and
+test splitness by the square class of \(-c_6\), obtained from
+the tangent cone at the node. At multiplicative two, \(a_1\)
+is odd, the node has abscissa \(a_3\bmod 2\), and the tangent
+splits precisely when \(a_2+a_3\) is even. These \(a_i\) are
+Weierstrass coefficients.
 
 For transitive image the discriminant distinguishes the global
 groups. At two we count roots of the two-division cubic over
@@ -4890,33 +5398,40 @@ orbit size is two. For quaternionic inertia all three projective
 involutions act freely and the orbit size is four. Thus twice the
 ramification index at two of a quartic root field gives the defect.
 
-The supplementary files give the input hashes, the descent
-and classification code, the three tables and the complete list
-of extrapolation failures. A short replay starts from six stored
-fields for each of the 492 curves, repeats the local tests and
-descents and recovers the middle table. Only the full population
-run tests completeness in the indicated range. On all 492 curves
-PARI's \texttt{ellmoddegree} gives the recorded integer in every
-case. It computes the quotient by the square of the Manin constant
-and this agreement is used only as a diagnostic.
-These tests do not certify those degrees or supply any premise of the proof.
+The supplement gives the input hashes, code and four tables.
+The 629 stored LMFDB records suffice for an offline replay of
+the local tests and descents on these curves, the second table,
+the nine illustrated pairs and the following list of differences.
+Testing completeness requires the full population.
+
+PARI's numerical \texttt{ellmoddegree} gives \(q=m/c^2\).
+In the full run \(m/q=1\) on 199,410 curves. The remaining
+120 ratios are 4, 9, 16 and 25 with counts 91, 26, 2 and 1.
+Among transitive curves the ratio is 9 on 24 curves, including
+nine in Allen's family, and 25 on \(11.\mathrm a3\) alone.
+Thus \(v(q)=v(m)\) throughout the transitive sample. On all
+10,494 pairs \(q_E/q_F=P\). These diagnostics do not certify
+degrees or supply any premise of the proof.
 
 \paragraph{Scope of formal checking.}
-The accompanying Lean proofs verify the divisibility of maximal
-minors from residual nullity in Section~\ref{functional}, the
-nilpotence identity for inverse branches, the cone contribution
-and both final counts from their numerical hypotheses. For (Q5)
-they verify the square formula, centrality and the trace implication
-from commutation with \(C\). The passage from (Rel) to commutation
-is a separate mathematical argument. The deformation,
-comparison and modularity arguments require separate verification.
+The Lean proofs check the maximal minor bound in
+Section~\ref{functional}, nilpotence for the inverse branches,
+the cone contribution and both final counts from their
+numerical hypotheses. For (Q5) they check the square and
+centrality formulas and deduce the trace implication from (Q4),
+\(\det B=-1\), invertibility of \(C_{12}\) and \(B^2FC=CF\).
+For (Q7) they verify the three coordinate tests modulo scalars.
+For Section~\ref{examples} they give \(m_E B=D\,i p\) and the
+denominator criterion under the stated lattice hypotheses.
+The Galois relation, construction of modular homology, deformation
+theory and modularity arguments remain outside the formalization.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
 \begin{thebibliography}{99}
-\small\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\small\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
 \bibitem{Wat} M. Watkins, \emph{Computing the modular degree of an elliptic curve},
 Experiment. Math. 11 (2002), 487--502.
 \bibitem{CDT} F. Calegari, V. Dimitrov and Y. Tang,
@@ -4953,6 +5468,9 @@ correspondence between Barsotti--Tate groups and Kisin modules when
 \href{https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf}{\emph{Fontaine--Mazur modularity at the prime 2}}.
 \bibitem{r2847} Vytautas Pašk\=unas and Shen-Ning Tung, arXiv 2104.08948v2,
 \href{https://arxiv.org/pdf/2104.08948v2}{\emph{Finiteness properties of the category of mod p representations of \(\mathrm{GL}_2(\Q_p)\)}}.
+\bibitem{Kis08} M. Kisin,
+\href{https://doi.org/10.1090/S0894-0347-07-00576-0}{\emph{Potentially semi-stable deformation rings}},
+J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
 \bibitem{r2849} Mark Kisin, ICM Hyderabad (2010),
 \href{https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf}{\emph{The structure of potentially semi-stable deformation rings}}.
 \bibitem{r2850} Pierre Colmez, Astérisque 330 (2010),
@@ -4976,9 +5494,12 @@ correspondence between Barsotti--Tate groups and Kisin modules when
 \bibitem{Du} A. Dujella, \emph{Number Theory}, Zagreb, 2021.
 \bibitem{Cas} W. Casselman, \emph{On some results of Atkin and Lehner},
 Math. Ann. 201 (1973), 301--314.
+\bibitem{Ser} J.-P. Serre,
+\href{https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf}{\emph{Propriétés galoisiennes des points d'ordre fini des courbes elliptiques}},
+Invent. Math. 15 (1972), 259--331.
 \bibitem{data} J. E. Cremona, \href{https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01}{\emph{Elliptic curve data}}, revision 6fedd3ab,
 first three conductor blocks. The LMFDB Collaboration,
 \href{https://www.lmfdb.org/api/ec_curvedata/}{\emph{The L-functions and modular forms database}}, rational elliptic curves, December 2026.
-\bibitem{pari} The PARI Group, \href{https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html}{\emph{PARI/GP}, elliptic curves}, entry for \texttt{ellrank}.
+\bibitem{pari} The PARI Group, \href{https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html}{\emph{PARI/GP}, elliptic curves}, entries for \texttt{ellrank} and \texttt{ellmoddegree}.
 \end{thebibliography}
 \end{document}

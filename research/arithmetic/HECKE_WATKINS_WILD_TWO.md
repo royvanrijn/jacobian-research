@@ -523,7 +523,7 @@ be tested on the actual curve.
 
 These rings are strict-frame-stable, Cohen–Macaulay of relative
 dimension four and smooth at their generic sections. The
-[potentially crystalline quotient, Kisin Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7)
+[potentially crystalline quotient, Kisin Corollary 2.7.7](https://doi.org/10.1090/S0894-0347-07-00576-0)
 maps onto them since its equations vanish at every coefficient
 point. This uses reducedness, flatness and density as in (T).
 In particular its finite-algebra condition holds for their
@@ -1840,7 +1840,7 @@ and [Saito, Theorems 0–2](sources/saito-hilbert-0612077.pdf)
 give weight two with the prescribed local representation and \(U_2=0\). Projective inertia
 \(A_4\) excludes a CM induction, since it cannot preserve a pair
 of lines. For infinitesimal points (R) factors through the
-[potentially crystalline quotient, Kisin Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7). Restriction to a
+[potentially crystalline quotient, Kisin Corollary 2.7.7](https://doi.org/10.1090/S0894-0347-07-00576-0). Restriction to a
 crystalline extension and corestriction put the adjoint class
 in \(H^1_f\) at 2. The [generic comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 then applies unchanged at odd places, including the Swan bound,
@@ -2004,24 +2004,19 @@ sign. This verifies the algebra hypotheses of (I).
 **The weight-zero local form.** Use ten ambient variables at
 2 for (R) before adjoining \(D\), namely \(q\) and three
 independent entries per matrix. There are three weights of
-each sign, all others zero. Replace the dyadic cone resolution
-in the [integral functional](HECKE_WATKINS_CYCLIC.md#the-integral-functional)
-by a homogeneous free resolution of (R) of length six.
-Such a resolution exists by Cohen–Macaulayness and the depth
-formula. At each step choose weight vectors lifting a basis of
-the syzygy module modulo the maximal ideal by weight projection
-in finite jets and Nakayama. Tensor with the Koszul complex
-on \(D(D+2)\), the odd cone resolutions and the Koszul complex
-on the remaining equations. The matched local factor has relative
+each sign, all others zero. Use (R) of codimension six
+as the dyadic factor of the
+[integral functional](HECKE_WATKINS_CYCLIC.md#the-integral-functional).
+Keep \(D(D+2)\) among the Koszul equations. The matched local factor has relative
 dimension four. In the count (C2) its codimension is now \(6+1\)
 in eleven variables. The relative count is unchanged since the
 mark is already supplied in the local lifting problem and any
 place of \(U\) gives the required surjectivity on \(H^2\).
-In particular for \(b\) total ambient variables the complex has
-length \(b-1\). Opposite variable counts agree, and the remaining
+In particular for \(b\) total ambient variables the sum of
+codimension and cut length is \(b-1\). Opposite variable counts agree, and the remaining
 Koszul equations have total weight zero.
 
-For the dyadic resolution use the top functional representing
+For the dyadic factor use the form
 \[
                          (Z_{11}/4)\,\omega_0                       \tag{L1}
 \]
@@ -2046,18 +2041,12 @@ on each matrix and preserves the volume up to a unit. Hence
 At \(j=1\) even \(\omega_0\) suffices. At \(j=2\) it alone
 would lose one power.
 
-Tensor this top functional with the odd middle components and
-the Koszul top projection. Taking weight zero and composing
-with the Segre canonical class (C3) gives an integral
-\(\Lambda:A_0\to O\). Indeed the resolutions on disjoint local
-variables remain resolutions on base change to the ambient
-power series ring. The defining ideals act null homotopically
-on the tensor complex. Its fixed-weight homologies are finite
-over \(A_0\), hence finite over \(O\). The Ext vanishing below
-the relative dimension of the regular ambient ring of (C3)
-therefore applies exactly as in the cyclic proof. This uses
-neither regularity of the global cut at the closed point nor
-flatness of its invariants.
+Combine (L1) with the middle forms (C4) on the odd cones.
+Project the Koszul cut to its last exterior power, use this
+product class, take weight zero and compose with (C3). Finiteness
+of \(A_0\) gives an integral \(\Lambda:A_0\to O\) by the same
+Ext argument. This requires neither regularity of the cut at
+the closed point nor flatness of its invariants.
 
 **The sign factor on the projector.** Form the rectangular
 matrix \(J_+\) at \(D=0\) in the remaining \(b-1\) variables.

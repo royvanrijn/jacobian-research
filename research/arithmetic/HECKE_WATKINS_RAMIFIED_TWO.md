@@ -407,7 +407,7 @@ as in the [generic comparison](HECKE_WATKINS_LOCAL_DEFECT.md#finiteness-and-the-
 gives exactly level \(M\), weight two and trivial character.
 The points are non-CM by multiplicative inertia.
 For dual-number points at 2 use
-[Kisin, Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7)
+[Kisin, Corollary 2.7.7](https://doi.org/10.1090/S0894-0347-07-00576-0)
 with trivial inertial type. The crystalline quotient for finite
 local coefficient algebras maps to the charts since its kernel
 vanishes on the dense crystalline coefficient points there.

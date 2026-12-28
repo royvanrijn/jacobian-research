@@ -174,8 +174,99 @@ theorem frobeniusTrace (B C F : Matrix (Fin 2) (Fin 2) A)
   linear_combination (F 0 0 * C 0 1 - F 0 1 * C 0 0) * hb + F 0 1 * hbc -
     B 0 1 * h₀ - B 1 1 * h₁
 
-end Quaternionic
+/-- Cayley–Hamilton in the normalization of the inertia generator. -/
+theorem inertiaSquare (B : Matrix (Fin 2) (Fin 2) A)
+    (hb : B.trace = 0) (hd : B.det = -1) : B * B = 1 := by
+  simp [Matrix.det_fin_two, Matrix.trace, Fin.sum_univ_two] at hb hd
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two]
+  · linear_combination B 0 0 * hb - hd
+  · linear_combination B 0 1 * hb
+  · linear_combination B 1 0 * hb
+  · linear_combination B 1 1 * hb - hd
 
+/-- (Q5) from the image of (Rel), after clearing the inverses on the right.
+The input relation is B²FC = CF, obtained from B²[F,C] = 1. -/
+theorem traceFromRelation (B C F : Matrix (Fin 2) (Fin 2) A)
+    (unit : IsUnit (C 0 1)) (rel : B * B * (F * C) = C * F)
+    (hd : B.det = -1) (hb : B.trace = 0) (hbc : (B * C).trace = 0) :
+    (B * F).trace = 0 := by
+  rw [inertiaSquare B hb hd, one_mul] at rel
+  exact frobeniusTrace B C F unit rel hb hbc
+
+
+/-- The three coordinate tests of (Q7) distinguish conjugations modulo scalars.
+The matrices B and C in this lemma are the divided differences D_B and D_C
+over the residue field, in the conjugate slicing basis. -/
+theorem conjugationRows (B C X : Matrix (Fin 2) (Fin 2) A)
+    (diag : C 0 0 = C 1 1) (sep : IsUnit (B 1 1 - B 0 0))
+    (lower : IsUnit (C 1 0)) (upper : IsUnit (C 0 1))
+    (hc : (X * C - C * X) 1 0 = 0)
+    (hb : (X * B - B * X) 0 1 = 0)
+    (ha : (X * C - C * X) 0 0 = 0) :
+    X = Matrix.scalar (Fin 2) (X 0 0) := by
+  simp only [Matrix.sub_apply, Matrix.mul_apply, Fin.sum_univ_two, diag] at hc hb ha
+  have hd : X 1 1 = X 0 0 := by
+    apply lower.mul_right_cancel
+    linear_combination hc
+  have hx : X 0 1 = 0 := by
+    rw [hd] at hb
+    apply sep.mul_right_cancel
+    linear_combination hb
+  have hy : X 1 0 = 0 := by
+    rw [hx] at ha
+    apply upper.mul_right_cancel
+    linear_combination -ha
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [Matrix.scalar, hx, hy, hd]
+
+
+end Quaternionic
+section Homology
+
+variable {H V : Type*} [AddCommGroup H] [AddCommGroup V]
+
+/-- On the lattice H, B/D has image in the elliptic plane. The map p is
+pushforward and i its adjoint. We use p ∘ B = D p, the adjoint of B ∘ i = D i. -/
+theorem projectorIdentity (B : H →ₗ[ℤ] H) (p : H →ₗ[ℤ] V) (i : V →ₗ[ℤ] H)
+    (D m : ℤ) (image : ∀ x, ∃ v, B x = i v)
+    (adjoint : ∀ x, p (B x) = D • p x) (degree : ∀ v, p (i v) = m • v)
+    (x : H) : m • B x = D • i (p x) := by
+  obtain ⟨v, hv⟩ := image x
+  have h := congrArg i (adjoint x)
+  rw [hv, degree, map_smul, map_smul] at h
+  rw [hv]
+  exact h
+
+/-- The denominator of the projector is exactly m. Primitivity of the
+inclusion gives a linear functional taking value 1 on its image. -/
+theorem projectorDenominator (B : H →ₗ[ℤ] H) (p : H →ₗ[ℤ] V) (i : V →ₗ[ℤ] H)
+    (D m d : ℤ) (hD : D ≠ 0)
+    (identity : ∀ x, m • B x = D • i (p x)) (onto : Function.Surjective p)
+    (linear : H →ₗ[ℤ] ℤ) (v : V) (primitive : linear (i v) = 1) :
+    (∀ x, ∃ y, d • B x = D • y) ↔ m ∣ d := by
+  constructor
+  · intro h
+    obtain ⟨x, hx⟩ := onto v
+    obtain ⟨y, hy⟩ := h x
+    have e := congrArg (fun z : H => linear (m • z)) hy
+    rw [smul_comm m d, identity, hx, smul_comm m D, map_smul, map_smul,
+        primitive, map_smul, map_smul, smul_eq_mul, smul_eq_mul, smul_eq_mul,
+        smul_eq_mul, mul_one, mul_comm d D] at e
+    exact ⟨linear y, mul_left_cancel₀ hD e⟩
+  · rintro ⟨k, rfl⟩ x
+    refine ⟨k • i (p x), ?_⟩
+    rw [mul_comm m k, mul_smul, identity, smul_comm k D]
+
+end Homology
+
+
+#print axioms projectorIdentity
+#print axioms projectorDenominator
+#print axioms conjugationRows
+#print axioms inertiaSquare
+#print axioms traceFromRelation
 #print axioms squareModFour
 #print axioms centralModFour
 #print axioms frobeniusTrace

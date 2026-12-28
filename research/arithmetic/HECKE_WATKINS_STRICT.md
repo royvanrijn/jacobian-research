@@ -75,17 +75,38 @@ They are distinct. For \(h=0\) use \(D\) itself. The unramified
 quadratic twist fixes the induced representation at defect four
 and preserves the whole principal series condition there.
 
-We use [Kisin, Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7)
-including its Artin-algebra assertion, fixed determinant by splitting
-off the unramified square root in characteristic zero, and
-[Tung, Theorem 5.1.1](sources/tung-1908.06174v3.pdf) for interpolation.
-Thus the generic rings are smooth of relative dimension four.
-The extension splitting for odd minimal exponent uses the normalizer
-operator of the [quaternionic proof](HECKE_WATKINS_QUATERNIONIC.md#the-framed-ring-and-the-two-special-fibre-components),
-also after a fixed character twist to minimal conductor. Its square
-acts by a fixed scalar, with the two eigenvalues distinguished in
-characteristic zero. The conditions descend since the elliptic
-packet and its unramified quadratic twist are rational.
+We use [Kisin, Corollary 2.7.7 and Theorem 3.3.8](https://doi.org/10.1090/S0894-0347-07-00576-0)
+for finite coefficient algebras and formal smoothness of the entire
+framed potentially crystalline generic fibre. Its dimension is
+\(2^2+1=5\) since the two Hodge weights are distinct. The determinant
+divided by the cyclotomic character is crystalline of weight zero
+at every coefficient point by the type and weights, hence unramified.
+On inertia the same equality holds on the whole generic ring by
+reducedness and density. At a fixed determinant point the Frobenius
+value of the ratio on Artin lifts has a unique square root reducing
+to 1 in characteristic zero. Untwisting splits off a formal disk and
+leaves a formally smooth germ of dimension four.
+
+Write \(A\) for the fixed-determinant generic ring before specifying
+the extension. Over a finite Galois \(L/\mathbf Q_2\) killing the
+inertial type, with maximal unramified subfield \(L_0\),
+[Kisin, Theorem 2.5.5(2), Proposition 2.7.2 and proof of Theorem 2.7.6](https://doi.org/10.1090/S0894-0347-07-00576-0)
+give the period module over \(L_0\otimes_{\mathbf Q_2}A\) in the dual convention,
+with commuting semilinear Frobenius \(\varphi\) and descent action.
+For a geometric Frobenius lift \(w\), the Weil operator \(U_w=w\varphi\)
+is linear because the two actions on \(L_0\) cancel. Its trace lies in
+\(A\) since it commutes with \(\varphi\). Likewise for \(U_{iw}=i U_w\)
+for inertia elements \(i\).
+
+For absolutely irreducible inertia the inertia matrices span the
+matrix algebra over a splitting field. Since \(U_w\) is invertible,
+some \(t=\operatorname{tr}(U_{iw})\) has nonzero elliptic value \(t_E\)
+by the trace pairing. The two extensions above give only \(t_E,-t_E\).
+By density and reducedness \(t^2=t_E^2\), so the generic loci are cut
+out by the idempotents \((1\pm t/t_E)/2\). The elliptic specialization
+defines \(t_E\) over the ground field. It depends only on the
+chosen extension, so we may use the same value at another
+residual completion of that type.
 These rings are equidimensional by flatness and the generic dimensions.
 
 Write \(\mathcal T\) for the lattice in the generic tangent cut out
@@ -204,29 +225,20 @@ Hecke operators.
 
 ### Determinant at the elliptic projector
 
-Tensor a free resolution of \(D\), the odd two-by-four cone
-resolutions, the sign complex (2) if present, and the Koszul
-complex on the remaining equations. Use separate ambient variables
-as in the [cyclic complex](HECKE_WATKINS_CYCLIC.md#the-integral-functional).
-The count is exact since otherwise the generic tangent at the
-elliptic point would be nonzero. A representative of the canonical
-class is a cocycle in degree \(d-4\), killing the next image even
-if the resolution continues. Tensor it with the top Koszul
-projections and for each cone a top projection giving the square
-of a minimum-valuation pivot in [(C4)](HECKE_WATKINS_CYCLIC.md#why-reducible-points-contribute-zero).
-There is no weight constraint on a strict slice. This gives a
-cocycle in degree \(l\). All higher homology modules are finite
-over \(O\) since the equation ideals act null homotopically and
-\(A\) is finite. Thus the Ext vanishing and duality argument
-following (C3), now over the regular ambient ring itself, gives
-an integral functional \(\Lambda:A\to O\). Explicitly, in the
-hyper-Ext sequence a homology in positive degree \(i\) contributes
-to total degree \(l\) through \(\operatorname{Ext}^{l-i}\),
-which vanishes since the support has codimension at least \(l\).
-The same holds in degree \(l-1\), giving the isomorphism from
-\(\operatorname{Ext}^l_{L_{\rm glob}}(A,L_{\rm glob})\) to the dual complex cohomology.
-The finite duality calculation below with base \(O\) identifies
-the former with \(\operatorname{Hom}_O(A,O)\) after choosing volume.
+Impose \(D\) and the independent odd two-by-four cones in
+separate variables. Use the [integral functional](HECKE_WATKINS_CYCLIC.md#the-integral-functional)
+on their product with the remaining formal variables. In (C4)
+use the endpoint giving the square of a minimum-valuation pivot.
+A strict slice has no weight constraint. Combine these forms with
+the degree \(d-4\) class on \(D\), including when its resolution
+continues. Keep (2) when present and the other equations in the
+Koszul cut. The count is exact since otherwise the generic tangent
+at the elliptic point would be nonzero. The sum of codimension
+and number of equations is \(l\). The Ext argument following
+(C3) applies directly over the ambient power series ring of
+relative dimension \(l\), with no orbit or invariant quotient.
+Since \(A\) is finite it gives an integral functional
+\(\Lambda:A\to O\), irrespective of positive Koszul homology.
 
 At the generic elliptic point use saturated dyadic conormal
 rows, three pivot minor rows divided by \(2^{a(p)}\) per \(R\),
@@ -711,28 +723,24 @@ lie in \(D[1/2]\) after finite coefficient extension and are
 integral over \(D\). We detail both assertions since pointwise
 integrality of newforms does not suffice.
 
-Twist by \(\mu\) or \(\mu^{-1}\) and take the conductor-eight
-new line used in the compact type calculation. Its \(U_2\)
-operator is an endomorphism of compact induction from that
-character (use the double coset, summing over the two upper
-translates of \(\operatorname{diag}(2,1)\)). Twisting back and
-using induction in stages gives an element of the type Hecke
-algebra. On the new line the eigenvalue is \(\sqrt2\) times
-the unramified inducing character at 2. Indeed order that
-character first, evaluate the normalized induction at 1 on
-the vector supported on the upper Borel times \(K_0(8)\), and
-sum the two terms with modulus factor \(2^{-1/2}\).
-Tung Theorem 5.1.1 therefore interpolates the two functions
-(up to fixed normalization scalars, fixed by this calculation).
-They are the Frobenius eigenvalues in the weight-two convention
-with product 2. At every coefficient point both have nonnegative
-valuation by weak admissibility. Over a crystalline extension
-the two lines are stable under Frobenius since the inertial
-characters extend separately, and the Hodge numbers on each
-line are nonnegative in the convention of the filtered module
-of slopes summing to one. Equivalently use the dual of the
-Tate representation and geometric Frobenius. The inequality
-for the Frobenius power divides by the residue degree.
+Use the same period module as in the [strict comparison](#a-strict-comparison-using-a-canonical-class).
+After adjoining the character values, project onto the two
+inertial lines by the usual character averages in the finite
+inertia quotient. Each character extends to the Weil group,
+so \(U_w\) preserves the lines. For either idempotent \(P\),
+\(\operatorname{tr}(P U_w)\) belongs to the generic ring by
+the trace calculation there. Choose the lift of geometric
+Frobenius corresponding to \(2\) by reciprocity. In the
+weight-two normalization these traces are the two inducing
+characters evaluated at \(2\), multiplied by \(\sqrt2\).
+They are \(\alpha',\alpha\), respectively, with product 2.
+Both have nonnegative valuation at every coefficient point.
+Indeed choose \(a>0\) such that \(w^a\) acts trivially on \(L\).
+Then \(U_w^a=\varphi^a\). On each inertial line the induced
+filtration has nonnegative Hodge numbers in the dual convention.
+Weak admissibility gives nonnegative Newton number on that line,
+so the valuation of its \(\varphi^a\)-eigenvalue is nonnegative.
+Divide by \(a\).
 
 To pass to integral dependence, take the characteristic polynomial
 of multiplication over the fraction field of the finite parameter
@@ -796,7 +804,7 @@ characters have zero coefficient. Only nonnegativity is needed.
 
 For this integral polynomial \(z\), the class \(2^g z\) times
 our local form is integral by the trace lemma. Use it in the
-**same** tensor complex. On every generic packet the functional
+**same** Koszul cut. On every generic packet the functional
 is multiplied by \(2^g z\), by localization of the Ext pairing.
 Thus the coefficient after summing the packets is integral
 after multiplication by \(2^g\), evaluating the modified
@@ -1006,6 +1014,38 @@ In the intransitive case use Tang v1 Theorem 1.1 as stated above.
 Independent verification should test the trace normalization
 and the CM input, the change of residual completion and Kummer
 calculation, the order-three compact character and principal
-series interpolation, and the two local branches on the
+series Frobenius parameters, and the two local branches on the
 resolution quotient. No global complete-intersection or
 Cohen–Macaulay assertion follows from this argument.
+
+## Keeping more Selmer classes in the twist argument
+
+[Corollary on dyadic twists in the paper](../../unpublished/watkins/main.tex)
+strengthens the transitive bound when twisting at two takes
+\(E\) from additive reduction to a base \(F\) of good,
+multiplicative or defect-three reduction. Use the odd count
+\(b\) of the paper, taking the signs of \(E\). Write \(h\)
+for the valuation of the twisting discriminant, \(A\) for the
+change in minimal discriminant valuation divided by six and
+\(G=v_2(m_E)-v_2(m_F)\). The norm calculation in Section 14 gives
+\(G=A+2h-3\) plus \(v_2(9-a_2(F)^2),0,1\) respectively.
+The additive lifting proof there applies to the target as well
+as to a base of defect three, so both Manin constants are odd.
+
+Under the same inputs \(v_2(m_E)\ge s(E)+b-1+G-\kappa\).
+For \(H\) the binary image at two the losses are
+
+| Reduction of the base | \(h=2\) | \(h=3\) |
+|---|---:|---:|
+| Ordinary | 1 | \(1+[H=1]\) |
+| Supersingular | 0 | 1 |
+| Multiplicative | 0 | \([\text{global image }C_3]\) |
+| Defect three | \([H=S_3]\) | \([H\ne C_3]\) |
+
+The savings come from keeping unit classes in the ordinary and
+toric tests and comparing the unramified or supersingular Kummer
+line before and after the twist by \(-1\). The proof with the
+local coordinates and the definition of \(b\) is in the article.
+The [verification code](../../unpublished/watkins/verification/verify.py)
+checks the stronger inequality and the odd square in the norm
+formula separately. These checks are finite only.

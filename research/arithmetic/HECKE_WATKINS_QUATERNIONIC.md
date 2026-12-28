@@ -58,26 +58,19 @@ Let \(R\) be the reduced flat framed closure for the extension
 of the elliptic point over a finite **unramified** coefficient DVR
 \(O\) with residue field \(k\) containing \(\mathbf F_4\).
 The sign is defined over the ground field since the elliptic packet
-is rational. Use [Kisin, Theorem 1.2.2](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7)
+is rational. Use [Kisin, Corollary 2.7.7 and Theorem 3.3.8](https://doi.org/10.1090/S0894-0347-07-00576-0)
 as in the [trace disk argument](HECKE_WATKINS_TAME_TWO.md#from-the-compact-modules-to-trace-disks).
 The generic ring is smooth of relative dimension four in the
 completed deformation sense. The determinant accounts for one
 unramified parameter, split off locally by its square root.
 Specifying the extension selects open and closed generic components.
-For example use the interpolating Hecke action of
-[Tung, Theorem 5.1.1](sources/tung-1908.06174v3.pdf) on the compact
-type. The normalizer element interchanging the ends acts on the
-inducing space with the two choices differing by sign. By reciprocity
-it gives an operator on the multiplicity line with two distinct
-values (compose translation with the inverse of one extension's
-intertwiner). Its quadratic identity holds by density. This also
-gives the splitting after a coefficient extension, which descends
-since the two packet conditions are stable. We use only smoothness
-after inverting 2. The normalizer operator here is defined on
-compact induction from the Iwahori with the central uniformizer
-acting trivially, the quotient appropriate to our fixed central
-character. Equivalently one can work before that quotient, where
-its square acts by the central uniformizer.
+In the [strict comparison](HECKE_WATKINS_STRICT.md#a-strict-comparison-using-a-canonical-class)
+we give the trace argument. On the period module, one geometric
+Frobenius lift has nonzero trace \(t_E\) at the elliptic point since
+the inertia matrices span the matrix algebra. Its trace \(t\)
+over the generic ring satisfies \(t^2=t_E^2\) and the two
+idempotents are \((1\pm t/t_E)/2\). This only uses the ring after
+inverting 2.
 
 ### Cycle comparison
 
@@ -602,34 +595,18 @@ The [integral cusp lemma (I)](HECKE_WATKINS_WILD_TWO.md#an-integral-functional-f
 applies with \(\epsilon=0\) since the cubic field is disjoint
 from \(\mathbf Q(i)\).
 
-Here are the changes in the complex giving the functional.
-There are nine local variables of total weight zero before
-the mark and codimension five. Use a finite homogeneous free
-resolution over that regular ambient ring, choosing homogeneous
-syzygy generators by projection and Nakayama. **It can extend
-past degree five.** Represent the class (7) by a cocycle on
-term five with the ambient volume fixed. The representative
-can be taken of weight zero by projection in finite jets,
-since the form and volume have weight zero. The cocycle
-annihilates the image from degree six. Tensor with the Koszul
-top projection for \((a-1)(a+1)\), the odd middle projections
-and the other Koszul top projection. With \(b\) total ambient
-variables, (C2) puts this map in degree \(b-1\), by the same
-relative dimension four and the same one-mark matching.
-Extend it by zero on the other summands. It is a chain map
-to the shifted ambient ring since each factor is a cocycle.
-
-Take weight zero and compose with (C3). As in the
-[integral functional proof](HECKE_WATKINS_CYCLIC.md#the-integral-functional),
-the fixed-weight homologies are finite over \(O\): all equation
-ideals act null homotopically, and \(A_0\) is finite. The same
-Ext vanishing on finite modules below the ambient relative
-dimension identifies the composite with an integral functional
-\(\Lambda:A_0\to O\), regardless of the additional resolution
-terms. On the smooth generic section comparison with a Koszul
-resolution identifies the local cocycle with its evaluated form
-by adjunction. In particular no equality with a Tor index for
-a non-Cohen–Macaulay ring is being assumed.
+Use the [integral functional](HECKE_WATKINS_CYCLIC.md#the-integral-functional)
+with (7) as the dyadic class. There are nine local variables of
+total weight zero and codimension five before the mark. On a
+homogeneous resolution the class kills the image from degree six,
+even if the resolution continues. On the product use (C4) with
+the middle exponent on each odd cone. Leave \((a-1)(a+1)\) in
+the Koszul cut. With \(b\) ambient variables the sum of codimension
+and cut length is \(b-1\) by (C2), using the same relative
+dimension four and the same one-mark matching. Taking weight zero
+and using (C3) gives an integral functional \(\Lambda:A_0\to O\)
+by finiteness. Adjunction on the smooth generic section evaluates
+the local class without any equality with a Tor index.
 
 Use the rectangular matrix of [(L2)](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image)
 at fixed sign, now with five saturated local rows, and write

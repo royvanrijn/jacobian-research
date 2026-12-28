@@ -14,13 +14,26 @@ At odd primes count one for each additive prime, one for each multiplicative pri
 
 On Allen's family \(b=\omega(N)-1\) and \(\delta_2=1\). The exponent agrees exactly. The paper explains why the unconditional theorem on that family does not give the new implication on the larger family. The pair [142.d1](https://www.lmfdb.org/EllipticCurve/Q/142/d/1) and [92.a1](https://www.lmfdb.org/EllipticCurve/Q/92/a/1) shows what changes.
 
-Section 3 constructs one integral functional by taking a cocycle in the expected degree of a dual complex. The argument permits further terms in the resolution. It avoids a global complete intersection comparison, an exact top Tor calculation and a general Cohen–Macaulay assumption on the dyadic deformation ring. Specific cones and charts still use depth arguments. Sections 7–10 establish the proposed local estimates. Sections 11–14 explain the passage to the Hecke algebra, an integral differential and the specified curve.
+**The two opening degrees are exact.** Section 15.1 proves the Selmer dimensions by descent. On both curves the eigenvalue \(-3\) of \(T_3\) singles out the elliptic plane in integral homology tensored with \(\mathbb Q\). The denominator of its projector is the degree. The [integer checker](verification/projector.py) constructs both homology lattices using Farey triangles. It takes no database input and needs only Python. It also checks the valuations for a twist pair at levels 176 and 11. From this directory run
 
-Two details are worth checking in the proof. In Section 10 the two inertia trace equations and a central subgroup modulo four force the Frobenius trace equation. In Section 11 the cuspidal seed and the target required by the propagation argument play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) gives the same two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument.
+~~~sh
+python3 verification/projector.py
+~~~
+
+| Curve | Homology rank | \(h(-3)\) | Content of \(h(T_3)\) | Degree | \(v_2(m)\) |
+|---|---:|---:|---:|---:|---:|
+| 142.d1 | 34 | −9,072 | 252 | 36 | 2 |
+| 92.a1 | 20 | 48 | 8 | 6 | 1 |
+
+Section 3 constructs the integral functional in two steps. Put a canonical differential on the product of the local spaces. On each matrix cone this takes one slope coordinate. Then cut by the remaining equations. Lemma 3.1 applies even with positive Koszul homology or further terms in the local resolution. The article gives an example with first Koszul homology of order eight. This removes the need to resolve the cones by maximal minors, to compare global complete intersections or to assume Cohen–Macaulayness of every dyadic ring. Specific local depth calculations remain. Sections 7–10 establish the proposed local estimates. Sections 11–14 explain the passage to the Hecke algebra, an integral differential and the specified curve.
+
+Section 5 uses [Kisin, Corollary 2.7.7 and Theorem 3.3.8](https://doi.org/10.1090/S0894-0347-07-00576-0) for finite coefficient algebras and formal smoothness of the entire framed potentially crystalline generic fibre. A single Frobenius trace on his period module distinguishes the signs. Traces on the two inertial lines give the parameters in Section 13. This removes the use of Tung's Theorem 5.1.1. The proof still uses his geometric Breuil–Mézard result.
+
+Two details are worth checking in the proof. In Section 10 the two inertia trace equations and a central subgroup modulo four force the Frobenius trace equation. In Section 11 the cuspidal seed and the target required by the propagation argument play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) gives the same two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Lemma 11.1 derives the characteristic-two support statement from numbered results of the Fontaine–Mazur preprint. The family assertion of its Theorem 7.1 requires a characteristic-zero point which the curve in question need not contain.
 
 ## Reproduce the tables
 
-Run from this directory. The tested versions are Python 3.12.3 with the standard library and PARI/GP 2.15.4 with `gp` on PATH. The short replay is offline. It recomputes the [extrapolation table](verification/boundary.tex) and [list of 456 curves](verification/extrapolation.csv) from the six stored input fields, including new descents and numerical degree checks.
+Run from this directory. The tested versions are Python 3.12.3 with the standard library and PARI/GP 2.15.4 with `gp` on PATH. The short replay is offline. It recomputes the [extrapolation table](verification/boundary.tex), [list of 456 curves](verification/extrapolation.csv) and [39 examples](verification/examples.csv) from the six stored input fields. It repeats descents and numerical degree checks, tests all nine illustrated twist pairs and reproduces the [120 differences](verification/differences.csv) between numerical quotients and recorded degrees.
 
 ~~~sh
 python3 verification/verify.py "$(mktemp -d)" --sample
@@ -43,7 +56,7 @@ cache=$(mktemp -d)
 python3 verification/verify.py "$cache" --jobs 4 --rows "$cache/curves.csv"
 ```
 
-The first three blocks contain 199,530 curves with \(N<30{,}000\), counting all members of each isogeny class. The program validates SHA-256 digests and joins `allcurves`, `alldegphi` and `alllabels` on Cremona conductor, class and index. It checks key uniqueness, repeated coefficients and LMFDB labels. The GP worker receives only the five coefficients. It checks conductor and torsion order on the whole population and runs `ellrank` on the 98,882 curves with odd torsion order. The upper rank bound plus the reported dimension of the pairing contribution gives \(s\) here. The tabulated rank must be inside the reported interval. Python independently factors the conductors, checks Allen's conditions and verifies the local two-division images at additive two by integer root subdivision. See Section 15 for the scalar-depth and defect tests.
+The first three blocks contain 199,530 curves with \(N<30{,}000\), counting all members of each isogeny class. The program validates SHA-256 digests and joins `allcurves`, `alldegphi` and `alllabels` on Cremona conductor, class and index. It checks key uniqueness, repeated coefficients and LMFDB labels. The GP worker receives only the five coefficients. It checks conductor and torsion order on the whole population and runs `ellrank` on the 98,882 curves with odd torsion order. The upper rank bound plus the reported dimension of the pairing contribution gives \(s\) here. The tabulated rank must be inside the reported interval. Python independently factors the conductors, checks Allen's conditions, reconstructs the odd and dyadic corrections from residue-field powers and nodal tangents, and verifies the local two-division images at additive two by integer root subdivision. See Section 15 for the scalar-depth and defect tests.
 
 | Test | Curves | Equalities | Violations |
 |---|---:|---:|---:|
@@ -52,17 +65,38 @@ The first three blocks contain 199,530 curves with \(N<30{,}000\), counting all 
 | Selmer dimension, transitive image | 98,882 | 384 | 0 |
 | Refined bound, transitive image | 98,882 | 7,097 | 0 |
 | Refined bound, transitive image outside Allen | 83,210 | 3,171 | 0 |
+| Including the twist gain, transitive image | 98,882 | 8,205 | 0 |
+| Including the twist gain, transitive image outside Allen | 83,210 | 4,279 | 0 |
 
-Among those 83,210 curves the refined bound exceeds \(s\) on 72,608 and is attained on 2,787 of those. In this sample all 456 failures of the unrestricted extrapolation of Allen's exponent have \(v_2(N)=2\), defect three and shortfall one. The cases divide into 441 with global \(S_3\) and 15 with cyclic cubic image.
+On 200 of Allen's 15,672 curves the Selmer dimension exceeds rank. Of these, 42 attain Allen's exponent. Among the 83,210 curves outside Allen's hypotheses with transitive image the refined bound exceeds \(s\) on 72,608 and is attained on 2,787 of those. In this sample all 456 failures of the unrestricted extrapolation of Allen's exponent have \(v_2(N)=2\), defect three and shortfall one. The cases divide into 441 with global \(S_3\) and 15 with cyclic cubic image.
 
 - [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the first and third printed tables.
 - [Examples](verification/examples.csv) gives the 39 selected records including all examples in the family and wild tables. Selection favors positive rank, then smaller slack, conductor and label. The code includes additional labeled tests.
 - [Extrapolation failures](verification/extrapolation.csv) gives all 456 labels, the recorded degree and both predicted exponents. Every entry lies outside Allen's hypotheses.
-- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. For 417 curves the six fields came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). The last batch of 76, one of which also appears in the selected extract, uses the pinned Cremona source and has a null API timestamp. The server requested a browser challenge on that batch. The full run checks the union against the pinned source.
-- Add `--live` to either command to compare the seven stored queries with the live database. These checks pause between calls and depend on API availability. The frozen replay needs no access to the API.
-- The [GP worker](verification/curve.gp) computes local data and descents. As a separate diagnostic for the 492 curves [PARI's ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) returned the recorded degree in each case. This numerical routine returns a quotient by the square of the Manin constant. The population test takes the degrees and ranks from the data files.
+- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The six fields for all 629 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The full run checks the union against the pinned source.
+- Use `--live-batch 1` through `--live-batch 10` to repeat individual queries, in order of selected examples, six extrapolation batches, twist pairs and two batches of degree differences. The optional `--live` runs them all, waiting 90 seconds between calls. A server challenge can interrupt a live refresh. The frozen replay needs no access to the API.
+- The [GP worker](verification/curve.gp) computes local data and descents. The separate [PARI ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) check compares numerical values of \(m/c^2\) with recorded degrees. On 509 of the first 510 curves the values agree. On [11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) the quotient is \(1/5\) and the degree is 5.
 
-The population run compares all five generated files byte for byte with this bundle. The SHA-256 of the full row list serialized by `json.dumps(rows, sort_keys=True)` is `bed622a7efc73f93f4e34685aecad63938d2c18788383dff57ff61c05a7ad745`. The finite checks supply no premise of the general argument.
+For the additional numerical check on every curve, add `--degrees` to the full population command. This writes `tables/quotients.csv` with each degree, PARI quotient and their ratio. It requires a positive integral square for that ratio and an odd square for transitive image. It also checks the ratio of the two quotients directly against the predicted transfer factor in every twist pair. This longer run recomputes the quotients even when the descents are cached. Only this run checks completeness of the 120 differences. The full CSV digest is `f593a8b1ce79a86137bd9c0abf415cc9babc6eb69bce52f4ac2e72d73c100778`. The summary counts ratios of the recorded degree to the numerical quotient.
+
+| Family | 1 | 4 | 9 | 16 | 25 |
+|---|---:|---:|---:|---:|---:|
+| All curves | 199,410 | 91 | 26 | 2 | 1 |
+| Transitive | 98,857 | 0 | 24 | 0 | 1 |
+| Allen | 15,663 | 0 | 9 | 0 | 0 |
+| Transitive outside Allen | 83,194 | 0 | 15 | 0 | 1 |
+
+All 14,902 transitive curves of defect 4, 8 or 24 gave ratio one. These numerical tests cannot certify the degrees. The [difference list](verification/differences.csv) gives each label, recorded degree, numerical quotient, ratio, global image and Allen indicator. In sample mode the optional row export covers the main 510 curves. The other 119 curves are included in the separate difference list.
+
+### A stronger bound for dyadic twists
+
+Corollary 14.1 applies when twisting at two takes additive reduction to semistable reduction or defect three. Starting with \(s(E)+b-1\), add \(G-\kappa\). Here \(G\) is the valuation of the transfer factor \(P\) in Section 15, and \(\kappa\) is the number of extra Selmer dimensions that the proof may spend. It suffices to control certain coordinates of the local class. This keeps at least one further factor of two in every row.
+
+The [twist calculation](verification/twist.gp) tries all three discriminants \(-4,8,-8\). The [fourth table](verification/twists.tex) uses exact matching of the two minimal equations to the population. Python independently checks the twist class from \(c_4,c_6,\Delta\) of the two models and recovers \(a_2(F)\) by counting points modulo two. All 10,494 pairs satisfy the stronger inequality, with 1,108 new equalities including 31 with Selmer dimension larger than rank. The ratio \(P m_F/m_E\) equals 1 on 10,451 pairs, 9 on forty and 25 on three. For example [176.b3](https://www.lmfdb.org/EllipticCurve/Q/176/b/3) has degree 8, and its base 11.a3 has degree 5. Their degree valuations differ by \(v_2(40)=3\) as predicted. The two-operator calculation in Section 15.2 gives optimal degree 8 at 176, and the optimal degree at 11 is 1. Only the valuations transfer immediately to both specified curves.
+
+The full run writes `tables/twists.csv` under the cache with the model labels, discriminant, base reduction, trace, minimal discriminant valuations, both degrees, transfer factor, square, rank, Selmer dimension, old bound, increment, loss, gain, new bound, valuation and slack. In each row of the printed table we minimize slack, then prefer higher rank, smaller conductor and earlier label. The CSV digest is `8403e290325a7f508720e1c457e3849f4b7ef07a3cb797f4444279dbcc91cce4`.
+
+The population run compares all seven generated files byte for byte with this bundle. The SHA-256 of the full row list serialized by `json.dumps(rows, sort_keys=True)` is `bed622a7efc73f93f4e34685aecad63938d2c18788383dff57ff61c05a7ad745`. The finite checks supply no premise of the general argument.
 
 ### CSV fields
 
@@ -89,7 +123,7 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [nine Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, three matrix calculations for (Q5) and the two final counts given their numerical premises. For (Q5) they prove the square and centrality formulas modulo four and the trace implication when the matrices commute. The Galois relation giving commutation remains a written proof. They use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
+The [fourteen Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, six matrix calculations for (Q5) and (Q7) and the two final counts given their numerical premises. For (Q5) they prove the square and centrality formulas modulo four and the full trace implication from the matrix relation \(B^2FC=CF\), the two inertia traces, determinant and unit hypotheses. The Galois argument establishing the relation remains a written proof. For (Q7) the three coordinate tests distinguish all conjugations modulo scalars under the stated unit hypotheses. Two further lemmas prove the projector identity and its exact denominator criterion from the integral maps, image, adjoint and primitivity hypotheses. They do not construct modular homology. The proofs use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
 
 ```sh
 pkgs=../../research/arithmetic/formal/square-full/.lake/packages

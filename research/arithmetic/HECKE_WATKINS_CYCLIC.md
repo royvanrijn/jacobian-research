@@ -22,7 +22,7 @@ residue. The other genuinely additive dyadic types remain separate.
 The residual characters become distinct over \(\mathbf F_4\). Keep
 both off-diagonal spaces until **after** forming the complex of the
 global equations. Taking weight zero then retains their products.
-A functional on the top term gives an integral linear functional on
+A canonical differential gives an integral linear functional on
 the invariant ring. We compute its denominator on the specific
 elliptic projector. Two powers of two are spent passing from the
 framed tangent count to that denominator. The dyadic factor supplies
@@ -283,47 +283,100 @@ marks generate as above.
 
 ## The integral functional
 
-Form the tensor complex \(D_\bullet\) over \(L\) of the Koszul
-complex on \(f\) and one Eagon–Northcott resolution per generic
-two-by-\(l\) cone. Take **weight zero term by term** to obtain
-\(C_\bullet\) over \(L_0\). Its length is \(N=n-1\) and
-\(H_0=A_0\). All homologies are finite over \(O\). Indeed before
-taking invariants they are finite modules killed by the equations
-and the cone ideals, since these act null homotopically on the
-corresponding resolutions. Fixed weights are finite over \(A_0\).
-No vanishing of the higher homologies is needed.
+Impose only the independent cones in \(L\) to obtain \(T\). In
+the additive variants also impose the separate fixed-sign dyadic
+factor in its own variables. Keep traces on the cones, signs and
+all other equations in \(f\). Put \(j=\operatorname{codim}_L T\),
+\(e=\# f\), so \(j+e=N=n-1\). Over \(T\) use the Koszul complex
+\(K=K_T(f)\) in nonpositive degrees, generators weighted as their
+equations. A weight-zero class \(\Theta\) in
+\(\omega_T=\operatorname{Ext}^j_L(T,\det\widehat\Omega_{L/O})\)
+gives the composite
+\[
+           K\longrightarrow T[e]\longrightarrow
+                   \det\widehat\Omega_{L/O}[N].
+\]
+The first arrow projects onto the last exterior power, of weight
+zero by (C2). The second is a cocycle on a homogeneous resolution,
+obtained by lifting weight generators and then projecting the
+representative in finite jets. It kills the incoming differential
+even if the resolution continues. Only the class modulo
+\((f)\omega_T\) matters. Move each \(f_i\) back to \(K\), where
+multiplication by it is null homotopic by exterior multiplication.
+Use coefficient classes of the opposite weight. This also works
+after inverting invariants.
 
-For clarity the cone resolution has term in degree \(j\ge1\)
-given by the exterior power of \(j+1\) columns, the divided power
-of degree \(j-1\) on the dual rows and the dual row determinant.
-The differential deletes a column and contracts by it, with
-alternating signs, ending in the minors. This is the maximal-minor
-resolution (Eagon–Northcott, *Ideals defined by matrices and a
-certain complex associated with them*, exactness criterion).
-Here is a direct exactness check. Away from the vertex reduce a
-unit pivot to a single 1 in its row and column by invertible
-operations. The differential deleting the pivot column pairs
-every wedge without that column with the wedge including it and
-one additional first dual row, by a unit. Cancel these pairs
-(filter by the number of nonpivot columns). The remaining wedges
-contain the pivot and only second dual rows, giving the Koszul
-resolution on the remaining second-row variables. Thus positive
-homology is supported at the vertex. At a minimal prime of the
-union of its supports, positive homology has finite length and
-the regular local ring has depth at least \(2l\). Starting at
-the top, the kernel of the first map must vanish since a free
-module has no finite-length submodule. Its cokernel has depth
-at least \(2l-1\). Repeat down the complex by the depth lemma,
-always with positive depth, proving exactness. The tensor
-of the cone resolutions is exact off degree zero as the variables
-are disjoint and the cones flat. Use row weights \(1,0\) and
-column offsets \(-1,0\) for each pair, so the entries have the
-conjugation weights. In each top term select the divided-power
-basis vector with equal row multiplicities \((l-2)/2,(l-2)/2\).
-It has weight zero (column offsets sum to \(-l/2\), the two
-row contributions total \(1+(l-2)/2\) in the entry convention).
-Select the tensor of these components and the top Koszul basis.
-Projection defines an \(L_0\)-linear map \(C_N\to L_0\).
+Here is the extension argument used twice below. For an
+equidimensional quotient \(R\) of codimension \(j\) in a regular
+local ring, its canonical module has depth at least \(\min(2,h)\)
+at every prime of height \(h\) in \(R\). Dualize a free resolution.
+It is exact below \(j\) by grade. Locally the cokernel into degree
+\(j\) has depth at least \(h\) by the depth lemma in ambient
+dimension \(j+h\). Its image in the next free term is torsion
+free, so its kernel has the stated depth. Vanishing of local
+cohomology in degrees zero and one thus extends canonical classes
+uniquely over closed subsets of codimension at least two.
+
+Write the rows of an independent two-by-\(l\) cone as \(x,y\).
+All our \(l\) are even. On the chart \(x_i\ne0\) write
+\(y_j=t x_j\). For \(0\le k\le l-2\) take
+\[
+                       t^k\,dx_1\cdots dx_l\,dt .
+\]
+On the opposite row chart \(x_j=s y_j\) this becomes
+\(-s^{l-2-k}\,dy_1\cdots dy_l\,ds\). Hence it is regular away
+from the vertex. In the cyclic basis the columns occur in pairs
+of matrix columns. The top entries have weights \(0,1\) in each
+pair and \(t\) has weight \(-1\). Choose \(k=(l-2)/2\) to make
+the form invariant.
+
+For the numerator relative to the \(l-1\) pivot equations
+\(p_j=x_i y_j-y_i x_j\), use \(y_i=t x_i\) and
+\(y_j=t x_j+p_j/x_i\) for \(j\ne i\). The Jacobian in the
+\(y\)-variables is \(\pm x_i^{2-l}\). Thus the numerator is
+\[
+                x_i^{l-2}t^k=x_i^{l-2-k}y_i^k                     \tag{C4}
+\]
+up to sign. For two matrices (\(l=4\)) this says simply
+\(x_i y_i\) in the cyclic case. In the strict case choose the
+endpoint giving the pure power of a least-valuation entry.
+
+Here are the ring details for using these forms together.
+The cone is finite free over the variables
+\(x_1,y_l,x_{i+1}-y_i\ (1\le i<l)\). Indeed, modulo these
+linear forms the minors kill every quadratic monomial. The two
+rows become \((0,t_1,\ldots,t_{l-1})\) and
+\((t_1,\ldots,t_{l-1},0)\), and a minor moves the two indices
+apart until one hits the zero boundary. Thus \(1\) and lifts of
+the \(l-1\) linear variables span over the parameter ring by
+graded induction. In degree \(j\) the monomial basis obtained by
+pairing row and column indices has size
+\((j+1)\binom{j+l-1}{l-1}\), exactly the coefficient of
+\((1+(l-1)X)/(1-X)^{l+1}\). This proves freeness over \(O\)
+with the stated parameters, and completion preserves it.
+
+Consequently the product \(T\) is finite free over a power series
+extension of the separate dyadic factor \(D\) (use \(O\) when \(D\) is absent), of the
+claimed pure codimension in \(L\). Setting a cone to its vertex
+costs \(l+1\) dimensions. Off these vertices combine the cone
+forms with the given dyadic class and the volume on the remaining
+variables. This is adjunction for the pivot equations over \(D\).
+More explicitly, extend a resolution of \(D\) by flat base change
+and use the Koszul complex of the pivot equations, which solve
+independent variables over \(D\) on the polynomial charts. The
+calculation persists under flat completion at the original closed
+point followed by localization. The two row formulas agree on
+overlaps, so the resulting section of \(\omega_T\) extends
+uniquely by the depth argument above. In the
+cyclic case it has weight zero since the remaining ambient
+variables have total weight zero. This supplies \(\Theta\).
+
+
+Take weight zero term by term and trivialize the ambient volume.
+This gives \(C_\bullet=K_0\to L_0[N]\), with \(H_0=A_0\).
+All homologies are finite over \(O\). Before taking weight zero
+they are finite \(T/(f)\)-modules by the Koszul homotopies, and
+fixed weights are finite over \(A_0\).
 
 Here are details on the normalization that converts this map
 into an integral residue. Write
@@ -343,25 +396,13 @@ coordinates \(z,b_k/b_i\ (k\ne i), b_i c_j\) (all columns).
 The equal list sizes give \(\Omega=\pm d\log b_i\wedge\omega\)
 with \(\omega\) the ordinary coordinate volume there. This is
 the adjunction identification of Ext by the Koszul resolution on
-the solved minor equations. To check extension across the vertex,
-the square Segre ring is Cohen–Macaulay. Over a field its degree
-\(d\) piece for \(d\ge0\) is the space of sections of
-\(\mathcal O(d,d)\) on the product of two projective
-\((m-1)\)-spaces. The Čech complex of the \(u_{ij}\) away from
-its initial term in each degree computes the cohomology of that
-bundle. Negative degrees have no sections, and intermediate
-cohomology vanishes by the projective space formula and Künneth
-(the two equal twists cannot give one top and one degree-zero
-factor). This gives full depth at the vertex. Flatness by the
-monomial basis gives the assertion over \(O\). The canonical
-module has full depth there too, by dualizing a length-\(q\)
-free resolution over the regular ambient ring and dualizing back.
-Since \(2m-1\ge3\), the section extends by depth. Complete the
-resulting Ext class. The same pivot formulas hold in continuous
-differentials on the completed ring.
+the solved minor equations. The vertex
+has codimension \(2m-1\ge3\), so the depth argument above gives
+extension. The pivot calculations persist in continuous differentials
+after completion.
 
-Place chain degree \(i\) in cohomological degree \(-i\). Projection
-on top followed by this class gives
+Place chain degree \(i\) in cohomological degree \(-i\). Composition
+with this class gives
 \[
  C_\bullet\longrightarrow L_0[N]\longrightarrow \Omega_B^a[a].
 \]
@@ -434,36 +475,15 @@ inverts invariant units at that point.
 
 In the dyadic cone choose the first entry in the first column
 of a matrix of nonzero trace at the diagonal point as pivot.
-It is an invariant unit there. With pivot invertible the resolution
-reduces to the Koszul resolution on the \(l-1\) pivot minors.
-The top comparison to the divided-power basis has coefficients
-up to signs
-\[
-                       x^{l-2-j}y^j,\qquad 0\le j\le l-2,             \tag{C4}
-\]
-where \((x,y)\) is the pivot column. Indeed subtract multiples of
-the pivot column to clear its row and use the shear sending its
-line to the first axis. In this basis the Koszul comparison in
-degree \(i\) sends the wedge on the other \(i\) columns to the
-wedge including the pivot times \(x^{i-1}\) and the repeated
-second dual row, by the contraction differential. Undoing the
-shear gives (C4), possibly reversing the order. The divided
-powers give no binomial multipliers. This comparison is a homotopy
-equivalence of the two resolutions, equivariantly with a homogeneous
-pivot (one can lift homogeneous bases through the exact complexes).
-
-Thus the selected middle coefficient is in the lower-entry ideal.
-It makes the top projection null homotopic after localization.
-Indeed express that coefficient in the full equation ideal as
-above. Multiplication by any generator is homotopic to zero on
-the tensor complex, by Koszul contraction or lifting the zero
-map on the resolved cone quotient. Composing with the other top
-projections gives the desired homotopy, taking the weight-zero
-part of each map with its source and target shifts. All these
-operations use only fixed-weight modules over localized invariants.
-The same reasoning works if the two lines were exchanged, since
-the middle coefficient is symmetric. This proves vanishing without
-assuming reducedness at Eisenstein points.
+It is an invariant unit there. In \(T\) the lower entry of
+this column lies in \((f)\), hence so does the slope \(t\).
+Since \(l=4,6\), the middle exponent in (C4) is positive.
+Thus \(\Theta\in(f)\omega_T\) locally, including at the vertices
+of other cones. Indeed first extend the product of the other
+forms by depth and then use the regular dyadic pivot chart.
+Exchanging the axes gives the same middle exponent. The Koszul
+homotopy above kills the entire reducible contribution, even on
+a thickening.
 
 ### Evaluation at the elliptic point
 
@@ -486,7 +506,7 @@ valuation one.
 
 Let \(j_0\) be the minimum valuation of maximal minors of \(J\).
 On the product-inverted chart the complexes reduce to the Koszul
-complex on the transverse equations. The selected top component
+complex on the transverse equations. The selected form
 evaluates by (C4) with valuation \((l-2)a_p\) per cone. Before
 row division the cofactor vector of the equations is a multiple
 of \(\mathcal E\) with multiplier of valuation
@@ -496,8 +516,8 @@ This multiplier is the Jacobian on the quotient in the chosen
 volume. For weighted equations this computation can be made by
 dividing each by a weight-one coordinate to its weight on that
 open set. Their differentials at the zero acquire only the
-corresponding powers, cancelled by the top basis transformation
-in (C4) and the weight-zero choice. Hence for the elliptic
+corresponding powers, cancelled by changing the Koszul basis
+and using the weight-zero form (C4). Hence for the elliptic
 projector \(e_F\) in the generic invariant algebra we obtain
 \[
              -v_2\Lambda(e_F)=j_0+\sum_{\rm cones}a_p-1.              \tag{C5}
