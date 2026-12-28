@@ -1,8 +1,10 @@
 # Moving toric witnesses for marked genus-three Jacobians
 
-A rational Weierstrass point suffices for the
-[open-set theorem](#the-open-set-in-marked-moduli). There is **no
-rational torsion hypothesis**. Assume the curve acquires smooth
+The [unmarked theorem](ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md)
+removes the rational Weierstrass point from the basic
+[open-set theorem](#the-open-set-in-marked-moduli). Neither needs
+rational torsion. Here we retain the mark for the cubic refinements.
+Assume the curve acquires smooth
 reduction at every prime where the Jacobian is not semistable,
 apart from a fixed finite set. Ordering the seven finite roots can
 then cost almost a full prime in the height inequality. At the two

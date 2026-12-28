@@ -172548,7 +172548,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-              "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+              "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
               "locator": "Which discriminant to use and The two rational lines"
             },
             {
@@ -172577,7 +172577,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-              "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+              "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
               "locator": "Inertia and the two blowups"
             }
           ]
@@ -172601,8 +172601,114 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-              "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+              "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
               "locator": "The open set in marked moduli through A fixed number field, omitting the four-field refinement"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-UNMARKED-INTERIOR",
+          "title": "Ordering eight branch points at a smooth specialization",
+          "state": "proved",
+          "scope": "Over a fixed number field, away from fixed model exclusions, potentially smooth genus-three curve reduction puts the ordered configuration in the interior. On a fixed modification of the stable configuration space the relative log discrepancy divisor is effective and contributes local weight ≥1−1/e for branch ramification index e, off the generic centres. This includes equality bounds for types 2⁴ and 4² and weight ≥8/e from two blowups for orders 6, 7 and 8.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "checker": "arithmetic/verify_threefold_unmarked.gp",
+          "artifact_hash": "sha256:c2e8adc707b25822a775e29ef6485837ec902c7af48ef1183441e3d78d1c4b5b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The written proof treats all components and intersections. Internal PARI/GP 2.15.4 checks on seven sample configurations and 18 generators verify the fixed dimensions and the three isolated spectra by differentiating cross ratios.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+              "locator": "The symmetric boundary and The interior contribution, (2)–(5)"
+            },
+            {
+              "path": "arithmetic/verify_threefold_unmarked.gp",
+              "sha256": "c2e8adc707b25822a775e29ef6485837ec902c7af48ef1183441e3d78d1c4b5b",
+              "locator": "differential and checktype"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-UNMARKED-BOUNDARY",
+          "title": "Semistable contacts of small weight without a rational branch",
+          "state": "proved",
+          "scope": "At residue characteristic >7 a semistable genus-three hyperelliptic Jacobian has unramified branch ordering if W=0. For 0<W<15/14 the only splits are one pair of length 1/2 or 1 or two disjoint pairs of length 1/2 each. Toric rank is one or two and the geometric component group has order ≤2. If inertia fixes no branch, at least three twins force W≥15/14.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument over unramified local extensions, including nonsplit conics and the nonprincipal octic top. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+              "locator": "The symmetric boundary and Semistable contacts without a global mark"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-UNMARKED-WITNESSES",
+          "title": "Moving toric witnesses on unmarked hyperelliptic genus-three moduli",
+          "state": "proved",
+          "scope": "Fix a number field F and finite S_* containing the places through seven. Assume potentially smooth curve reduction at all nonsemistable Jacobian places outside S_*. On a nonempty open of M₀,₈/S₈ there is a semistable witness outside S_* of toric rank one or two with geometric component group of order ≤2. The normalized log norm sum of such places outside any fixed S containing S_* is ≥h_*/20−O_{F,S}(1) for the maximum projective difference height. No Mumford–Tate, mark, split conic or torsion hypothesis.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "checker": "arithmetic/verify_threefold_unmarked.gp",
+          "artifact_hash": "sha256:c2e8adc707b25822a775e29ef6485837ec902c7af48ef1183441e3d78d1c4b5b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the indicated preprint and local estimates. An internal PARI/GP 2.15.4 check covers all 119 split weights and 833 changes of infinity. The height inequality and unbounded local arguments are separate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+              "locator": "Statement (1), The symmetric boundary, Separating the two heights and The open and the image through Northcott"
+            },
+            {
+              "path": "arithmetic/verify_threefold_unmarked.gp",
+              "sha256": "c2e8adc707b25822a775e29ef6485837ec902c7af48ef1183441e3d78d1c4b5b",
+              "locator": "checksplits"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-UNMARKED-OPEN",
+          "title": "Uniform large-prime image on unmarked hyperelliptic genus-three moduli",
+          "state": "proved",
+          "scope": "For fixed F and finite S_* containing all places through seven there are a nonempty open of unmarked hyperelliptic genus-three moduli and one cutoff B(F,S_*). For curves over F in this open with full Mumford–Tate group and potentially smooth curve reduction wherever the Jacobian is nonsemistable outside S_*, the image on J[p] is GSp₆(F_p) for every p>B. No rational Weierstrass point or rational torsion is required. Uses the fixed-field witness theorem and threefold alternative.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction. The threefold alternative, exact toric test and truncated Vojta retain their separate input and review limits. No conclusion on the exceptional locus or uniformly over varying fields.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+              "locator": "Statement and The open and the image, including the witness place above p"
             }
           ]
         },
@@ -172625,7 +172731,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-              "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+              "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
               "locator": "Corollary (Avoiding common total ramification), Two small loci on the boundary and The cost at a prime"
             }
           ]
@@ -172649,7 +172755,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-              "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+              "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
               "locator": "Prescribing the inertia orders"
             },
             {
@@ -172678,7 +172784,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-              "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+              "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
               "locator": "Avoiding any fixed list of witness primes and Varying the quintic"
             },
             {
@@ -177892,6 +177998,18 @@
           "kind": "verification",
           "question": "Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.",
           "source": "arithmetic/HECKE_KUMMER_FOUR.md"
+        },
+        {
+          "node": "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
+          "kind": "mathematical",
+          "question": "For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-UNMARKED",
+          "kind": "verification",
+          "question": "Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md"
         }
       ],
       "scope_notes": [
@@ -178160,6 +178278,7 @@
         "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.",
         "On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. On a nonempty open of marked configurations one rational Weierstrass point suffices for uniformity over a fixed number field with full Mumford–Tate group and potentially smooth curve reduction at additive places outside a fixed finite set. Two blowups at orders six and seven cover the ordering cost in truncated Vojta. Rank one or two suffices. Over Q there are dense examples with prescribed branch inertia including order seven and no rational three-torsion even after quadratic twisting. In the four-field case the witnesses can avoid common total ramification and examples avoiding any fixed list remain dense. Rank one alone and uniformity on the exceptional locus remain open.",
+        "For fixed F and finite S_* containing the places through seven, unmarked hyperelliptic genus-three curves have uniform full residual image off a proper closed subset with full Mumford–Tate group and potentially smooth curve reduction at nonsemistable Jacobian places outside S_*. The boundary height supplies the strict saving even when the interior cost is met exactly. The witness bound h_*/20−O(1) needs no Mumford–Tate hypothesis. Uniformity on the exceptional locus and unrestricted bounded-degree uniformity remain open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. The reflected mixed mean 8/3 gives lower proportion at least 1/3 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
@@ -178614,7 +178733,9 @@
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
-        "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
+        "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
+        "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
+        "VERIFY-ARITH-SERRE-UNMARKED"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -534589,7 +534710,7 @@
           },
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-            "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+            "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
             "locator": "Evidence and remaining question"
           }
         ],
@@ -534615,7 +534736,7 @@
           },
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-            "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+            "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
             "locator": "Evidence and remaining question"
           }
         ],
@@ -534645,7 +534766,7 @@
       {
         "id": "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
         "title": "Bounded-degree truncated Vojta with discriminant coefficient one",
-        "scope": "OpenAI Theorem A (1.1) on the smooth proper resolution of the marked branch configuration space over a fixed number field F, reduced normal crossing boundary, relative degree ≤5040 and tolerance 1/30 for the big pullback of O(1). The log canonical height is bounded above off a proper closed set by the log root discriminant plus the once-per-place contact count, height error and constant.",
+        "scope": "OpenAI Theorem A (1.1) on the smooth proper resolution of the ordered eight-point configuration space over a fixed number field F, reduced normal crossing boundary, relative degree ≤5040 with a rational mark or ≤40320 without one and tolerance 1/30 for the big pullback of O(1). The log canonical height is bounded above off a proper closed set by the log root discriminant plus the once-per-place contact count, height error and constant.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -534659,7 +534780,7 @@
           }
         ],
         "evidence_type": "external_theorem",
-        "audit_boundary": "Checked the statement, local normalization, extension argument and proof conclusion. The stated preprint result is an imported input."
+        "audit_boundary": "Checked Theorem A for arbitrary fixed relative degree, the two degree bounds, local normalization, extension argument and the height comparison in §§11.3–4. The preprint proof is an imported input."
       },
       {
         "id": "EXT-ARITH-SERRE-FIXED-THREEFOLD",
@@ -534673,7 +534794,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-            "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+            "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
             "locator": "The two rational lines, finite maximum over exceptional fibres"
           }
         ],
@@ -534711,7 +534832,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-            "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+            "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
             "locator": "The two rational lines, alternative for integral parameters"
           }
         ],
@@ -534731,7 +534852,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-            "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+            "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
             "locator": "Evidence and remaining question"
           }
         ],
@@ -534752,13 +534873,55 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-            "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+            "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
             "locator": "Evidence and remaining question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
         "next_action": "Control the tensor alternative on the subvarieties excluded by the height inequality. The two inertia blowups already suffice off the exceptional locus."
+      },
+      {
+        "id": "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
+        "title": "Unmarked genus-three uniformity on the exceptional locus",
+        "scope": "For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "open_problem",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+            "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+            "locator": "Scope and evidence"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Control the tensor on exceptional subvarieties. The ambient truncated inequality does not restrict to a subvariety inside its exceptional set."
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-UNMARKED",
+        "title": "Audit unmarked moving witnesses and uniformity",
+        "scope": "Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+            "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+            "locator": "Scope and evidence"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the tangent lines for all stabilizers, total pullbacks and the two equality cases. Audit the preprint inputs separately."
       },
       {
         "id": "EXT-ZHENG-GROSS-KOBLITZ",
@@ -830190,7 +830353,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "locator": "Which discriminant to use and The two rational lines"
         }
       },
@@ -830204,7 +830367,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "locator": "Inertia and the two blowups"
         }
       },
@@ -830224,8 +830387,70 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "locator": "The open set in marked moduli through A fixed number field, omitting the four-field refinement"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-UNMARKED-INTERIOR",
+        "premises": [
+          "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "ARITH-SERRE-UNMARKED-INTERIOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+          "locator": "The symmetric boundary and The interior contribution, (2)–(5)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-UNMARKED-BOUNDARY",
+        "premises": [
+          "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
+          "EXT-ARITH-SERRE-CLUSTER-LENGTHS"
+        ],
+        "conclusion": "ARITH-SERRE-UNMARKED-BOUNDARY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+          "locator": "The symmetric boundary and Semistable contacts without a global mark"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-UNMARKED-WITNESSES",
+        "premises": [
+          "ARITH-SERRE-UNMARKED-INTERIOR",
+          "ARITH-SERRE-UNMARKED-BOUNDARY",
+          "EXT-ARITH-SERRE-TRUNCATED-VOJTA"
+        ],
+        "conclusion": "ARITH-SERRE-UNMARKED-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+          "locator": "Statement (1), The symmetric boundary, Separating the two heights and The open and the image through Northcott"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-UNMARKED-OPEN",
+        "premises": [
+          "ARITH-SERRE-UNMARKED-WITNESSES",
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-TORIC-RANK"
+        ],
+        "conclusion": "ARITH-SERRE-UNMARKED-OPEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+          "locator": "Statement and The open and the image, including the witness place above p"
         }
       },
       {
@@ -830243,7 +830468,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "locator": "Corollary (Avoiding common total ramification), Two small loci on the boundary and The cost at a prime"
         }
       },
@@ -830262,7 +830487,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "locator": "Prescribing the inertia orders"
         }
       },
@@ -830279,7 +830504,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "locator": "Avoiding any fixed list of witness primes and Varying the quintic"
         }
       },
@@ -895690,6 +895915,15 @@
                 "ARITH-SERRE-MARKED-OPEN-FOUR"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "locator": "The interior contribution, Theorem 1.10 for the boundary and symmetry ideals",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+                "ARITH-SERRE-UNMARKED-INTERIOR"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -930442,6 +930676,18 @@
                 "ARITH-SERRE-MARKED-PRESCRIBED"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "locator": "The interior contribution and Semistable contacts without a global mark, Definitions 1.4–1.7, Lemma 2.22, Theorems 9.3 and 10.3(1),(3),(7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
+                "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+                "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+                "ARITH-SERRE-UNMARKED-INTERIOR",
+                "ARITH-SERRE-UNMARKED-BOUNDARY"
+              ]
             }
           ]
         },
@@ -939755,6 +940001,15 @@
                 "ARITH-SERRE-MARKED-OPEN-FOUR"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "locator": "Separating the two heights, Theorem A (1.1) with relative degree bound 8! and proof of Corollary 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
+                "ARITH-SERRE-UNMARKED-WITNESSES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -969732,6 +969987,14 @@
                 "ARITH-SERRE-MARKED-OPEN"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "locator": "Statement, Conjecture 8.1 and the tensor obstruction on p. 19",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-UNMARKED-OPEN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -974356,6 +974619,48 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-MOON-SWINARSKI-FIXED-LOCI",
+          "title": "Effective curves on M̄₀,ₙ from group actions",
+          "citation": "Han-Bom Moon and David Swinarski, Definition 2.5 and Lemma 3.1(1), p. 5.",
+          "urls": [
+            "https://faculty.fordham.edu/dswinarski/publications/1406.2196.pdf#page=5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the balanced cycle definition and orbit count in the proof. Only the dimension comparison is used. The proof here treats every choice of primitive root separately.",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "locator": "The interior contribution, cyclic fixed-locus dimensions",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-UNMARKED-INTERIOR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-ARIAS-DE-REYNA-ET-AL-GENUS-THREE",
+          "title": "Large Galois images for Jacobian varieties of genus 3 curves",
+          "citation": "Sara Arias-de-Reyna, Cécile Armana, Valentijn Karemaker, Marusia Rebolledo, Lara Thomas and Núria Vila, Theorem 4.1.",
+          "urls": [
+            "https://lmbp.uca.fr/~rebolledo/page-fichiers/Wine_Project2.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 4.1 and its proof. The good fibre and local congruences are chosen for a prescribed residual prime.",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+              "locator": "Statement, comparison with prescribed residual image",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-UNMARKED-OPEN"
               ]
             }
           ]
@@ -1339219,7 +1339524,7 @@
         },
         {
           "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
-          "sha256": "2bd46cb33e4b26050af58f6e78e30b7705d567984dc5cb8fcaef2b2232200e2e",
+          "sha256": "267509b7dbf0ddcce5f0f8cbaa685df2182a42473fa19f02ae0f8ee85c66b774",
           "role": "proof",
           "claims": [
             "ARITH-SERRE-MOVING-LINES",
@@ -1339259,7 +1339564,7 @@
             {
               "locator": "Theorem (Moving single nodes).",
               "kind": "theorem",
-              "line": 94,
+              "line": 96,
               "title": "Theorem (Moving single nodes).",
               "nodes": [
                 "ARITH-SERRE-MOVING-LINES"
@@ -1339269,7 +1339574,7 @@
             {
               "locator": "Theorem (Uniformity off a proper closed subset).",
               "kind": "theorem",
-              "line": 199,
+              "line": 201,
               "title": "Theorem (Uniformity off a proper closed subset).",
               "nodes": [
                 "ARITH-SERRE-MARKED-OPEN"
@@ -1339279,7 +1339584,7 @@
             {
               "locator": "Corollary (Avoiding common total ramification).",
               "kind": "corollary",
-              "line": 222,
+              "line": 224,
               "title": "Corollary (Avoiding common total ramification).",
               "nodes": [
                 "ARITH-SERRE-MARKED-OPEN-FOUR"
@@ -1339289,7 +1339594,7 @@
             {
               "locator": "Lemma (Two point blowups for the isolated symmetries).",
               "kind": "lemma",
-              "line": 351,
+              "line": 353,
               "title": "Lemma (Two point blowups for the isolated symmetries).",
               "nodes": [
                 "ARITH-SERRE-MARKED-BLOWUPS"
@@ -1339299,7 +1339604,7 @@
             {
               "locator": "Proposition (Dense configurations with prescribed inertia).",
               "kind": "proposition",
-              "line": 666,
+              "line": 668,
               "title": "Proposition (Dense configurations with prescribed inertia).",
               "nodes": [
                 "ARITH-SERRE-MARKED-PRESCRIBED"
@@ -1339309,10 +1339614,68 @@
             {
               "locator": "Proposition (Density with moving witnesses).",
               "kind": "proposition",
-              "line": 745,
+              "line": 747,
               "title": "Proposition (Density with moving witnesses).",
               "nodes": [
                 "ARITH-SERRE-MARKED-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md",
+          "sha256": "e573ec98056d83785f9400b83d45e67d01b8899dafc256f7e3e5fbe59db5c0f5",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-UNMARKED-INTERIOR",
+            "ARITH-SERRE-UNMARKED-BOUNDARY",
+            "ARITH-SERRE-UNMARKED-WITNESSES",
+            "ARITH-SERRE-UNMARKED-OPEN"
+          ],
+          "dependencies": [
+            "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+            "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
+            "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+            "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+            "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-TORIC-RANK"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
+            "VERIFY-ARITH-SERRE-UNMARKED"
+          ],
+          "explanation": "Symmetric boundary weights and the separate interior height give moving witnesses and fixed-field uniformity without a mark. Exceptional configurations remain open.",
+          "statements": [
+            {
+              "locator": "Theorem (Unmarked moving witnesses and uniform image).",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem (Unmarked moving witnesses and uniform image).",
+              "nodes": [
+                "ARITH-SERRE-UNMARKED-WITNESSES",
+                "ARITH-SERRE-UNMARKED-OPEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Ordering at a smooth specialization).",
+              "kind": "lemma",
+              "line": 184,
+              "title": "Lemma (Ordering at a smooth specialization).",
+              "nodes": [
+                "ARITH-SERRE-UNMARKED-INTERIOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Small boundary weight).",
+              "kind": "lemma",
+              "line": 314,
+              "title": "Lemma (Small boundary weight).",
+              "nodes": [
+                "ARITH-SERRE-UNMARKED-BOUNDARY"
               ],
               "mapping_kind": "exact-statement"
             }
