@@ -3449,8 +3449,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
 | Cubic elliptic maps on the octic with four extra branches | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | All-degree classification of the sextic neighbours of Long’s full characters | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
+| Exact full three-Selmer dimensions for twists by three-adic units | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
+| A three-Selmer dimension gap of seventeen from the Gu–Li field | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
+| Generic three-ranks two and zero on Li’s sextic and its double | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
+| A marked Hermitian orbit reduction for the mixed cubic moment | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
+| Exact cubic multiplicities at D and 8D through one hundred million | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
 
-**Computed obligations:** 314 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 317 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3716,6 +3721,7 @@ Scope limits:
 - For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. No disjoint rational quartic allows a cubic map to the class. In the four-sextic case the generic rank with a rational parameter is at most four, even allowing arbitrary gluing degrees. Infinitude at rank six remains open.
 - Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 - With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
+- The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
 
 Tracked obligations (computed states):
 
@@ -3956,5 +3962,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
 - **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC
 - **verification / open:** [Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — VERIFY-ARITH-SERRE-MARKED
+- **mathematical / open:** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH
+- **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
+- **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

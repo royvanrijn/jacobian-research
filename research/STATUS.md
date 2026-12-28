@@ -4650,7 +4650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 314 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 317 unresolved; 103 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8095,6 +8095,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption](arithmetic/PROJECTIVE_PERIOD_RATIOS.md) | proved | conditional | Assuming (M) for algebraic pairs over Qbar, the field D generated over Qbar by all within-step Plücker ratios of Hodge filtrations of smooth projective varieties over Qbar satisfies acl(D) ∩ P[1/(2πi)] = Qbar and acl(D) ∩ Frac(P) = D. Any collection of whole steps works. An abstract polarized rational Hodge structure alone need not satisfy the exclusion. |
 | [Cubic elliptic maps on the octic with four extra branches](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For Long’s octic and the eight j-invariants of the rational isogeny class, exactly 30 disjoint geometric four-sets give a cubic map from the genus-five double cover, each with a unique pencil. No such four-set is Galois stable over Q. |
 | [All-degree classification of the sextic neighbours of Long’s full characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | Over Q, replacing one rational branch of a full genus-two character and allowing any multiplier gives an E factor only in the three LT6 rows up to coordinates and reflection. Optimal degrees are 2, 2, 3. The four-sextic pattern 2,1,1,1 is impossible. With a rational parameter the four-sextic generic rank is at most four, so rank five in LT1 forces Long’s family and sign −1. |
+| [Exact full three-Selmer dimensions for twists by three-adic units](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | proved | For E:y²=x³+16, nontrivial t represented by a 3-adic unit and e the positive-sign indicator, s(t)=2r(t)+e at inert 3 and s(t)=2r(−3t)+1−e at split 3. The doubling error has absolute value one when neither field is trivial. |
+| [A three-Selmer dimension gap of seventeen from the Gu–Li field](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | proved | For m=94574786321691514818630542453164741573 the ordinary three-ranks at −m, −2m, 3m, 6m are 9, 1, 8, 0. For y²=x³+16 the full three-Selmer dimensions at −m and −2m are 18 and 1. Explicit cocycles for nine classes. The distinct Mordell source y²=x³−4m has rank 18. |
+| [Generic three-ranks two and zero on Li’s sextic and its double](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | proved | The two genus-two Jacobians on the specified ICARM 5641 line have rational three-ranks 2 and 0. Three progressions force at least two classes in infinitely many distinct imaginary quadratic fields. At t=14,−16 the rank pairs are (2,0), at 8 the pair is (3,1). No uniform specialized partner bound. |
+| [A marked Hermitian orbit reduction for the mixed cubic moment](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) | proved | proved | For positive odd fundamental D>1 and partner 8D, the mixed limsup below 1/6 is equivalent to the weighted marked rational orbit limit below 4/3. Removal of marks has iterated error O_W(R^(−2/3)). The second moments give a sufficient (1,1) upper density below 7/54. The strict bounds remain open. |
+| [Exact cubic multiplicities at D and 8D through one hundred million](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) | proved | proved | Over 20264212 odd positive fundamental discriminants 1<D≤10^8 the mixed sum is 442131. There are 2518212 with positive three-rank and trivial partner three-torsion, including five of rank three. |
 
 Tracked obligations (computed states):
 
@@ -8335,6 +8340,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](arithmetic/PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
 - **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC
 - **verification / open:** [Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — VERIFY-ARITH-SERRE-MARKED
+- **mathematical / open:** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH
+- **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
+- **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
 
 ## Combinatorics
 

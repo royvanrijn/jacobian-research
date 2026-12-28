@@ -172822,6 +172822,140 @@
           "dependency_coverage": "partial",
           "graph_scope_note": "Over Q, replacing one rational branch of a full genus-two character and allowing any multiplier gives an E factor only in the three LT6 rows up to coordinates and reflection. Optimal degrees are 2, 2, 3. The four-sextic pattern 2,1,1,1 is impossible. With a rational parameter the four-sextic generic rank is at most four, so rank five in LT1 forces Long’s family and sign −1.",
           "verification_note": "Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "title": "Exact full three-Selmer dimensions for twists by three-adic units",
+          "state": "proved",
+          "scope": "For E:y²=x³+16, nontrivial t represented by a 3-adic unit and e the positive-sign indicator, s(t)=2r(t)+e at inert 3 and s(t)=2r(−3t)+1−e at split 3. The doubling error has absolute value one when neither field is trivial.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Local tangent computations and the minus ray quotient. No assertion here at odd 3-adic valuation.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+              "locator": "Proposition (Twists by a three-adic unit)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+          "title": "A three-Selmer dimension gap of seventeen from the Gu–Li field",
+          "state": "proved",
+          "scope": "For m=94574786321691514818630542453164741573 the ordinary three-ranks at −m, −2m, 3m, 6m are 9, 1, 8, 0. For y²=x³+16 the full three-Selmer dimensions at −m and −2m are 18 and 1. Explicit cocycles for nine classes. The distinct Mordell source y²=x³−4m has rank 18.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/three_selmer_record.gp",
+          "artifact_hash": "sha256:e7b5e1fe410d00b99fe0bd37adb46568b177d53eefb041082852efd3d1d3ba17",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/three_selmer_record.gp",
+            "arithmetic/hecke-slice-profiles/replay/three_selmer_smooth.cpp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4 and GCC 13.3.0 integer replays. The upper bounds use rounded harmonic sums and an odd-index subgroup. No GRH or independent replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+              "locator": "Theorem (The record pair) through Rank of the source curve"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_smooth.cpp",
+              "sha256": "612f982b100112f983f4b26519696a60f80d8446d675ebc2d7fb7981e5345101",
+              "locator": "Complete integer checker"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-LI-SEXTIC-THREE-RANKS",
+          "title": "Generic three-ranks two and zero on Li’s sextic and its double",
+          "state": "proved",
+          "scope": "The two genus-two Jacobians on the specified ICARM 5641 line have rational three-ranks 2 and 0. Three progressions force at least two classes in infinitely many distinct imaginary quadratic fields. At t=14,−16 the rank pairs are (2,0), at 8 the pair is (3,1). No uniform specialized partner bound.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/three_selmer_sextic.gp",
+          "artifact_hash": "sha256:b6f72f9198dee786a41bf1a26997b50859fb77074b0bda6bc2b1649b5fb4887c",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/three_selmer_sextic.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact PARI/GP 2.15.4 replay of identities, two Jacobian orders, three residue tests and six class numbers.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+              "locator": "Proposition (Asymmetry before specialization) and specialization table"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
+          "title": "A marked Hermitian orbit reduction for the mixed cubic moment",
+          "state": "proved",
+          "scope": "For positive odd fundamental D>1 and partner 8D, the mixed limsup below 1/6 is equivalent to the weighted marked rational orbit limit below 4/3. Removal of marks has iterated error O_W(R^(−2/3)). The second moments give a sufficient (1,1) upper density below 7/54. The strict bounds remain open.",
+          "canonical_source": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses stated preprint inputs for the separate fields and the split local and geometric problem. No mixed integral lattice mass or equidistribution estimate is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+              "locator": "A discrepancy criterion, Mixed removal of a primitive mark and A Hermitian realization"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS",
+          "title": "Exact cubic multiplicities at D and 8D through one hundred million",
+          "state": "proved",
+          "scope": "Over 20264212 odd positive fundamental discriminants 1<D≤10^8 the mixed sum is 442131. There are 2518212 with positive three-rank and trivial partner three-torsion, including five of rank three.",
+          "canonical_source": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/three_selmer_mixed.cpp",
+          "artifact_hash": "sha256:e04c8b72dcf38d74648089a8784532ce5dc55b81ba8adb85cf4921564044dbe0",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/three_selmer_mixed.cpp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal GCC 13.3.0 integer replay. Finite population only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+              "locator": "Exact finite test"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -174246,6 +174380,24 @@
           "kind": "verification",
           "question": "Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.",
           "source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md"
+        },
+        {
+          "node": "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
+          "kind": "mathematical",
+          "question": "Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.",
+          "source": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md"
+        },
+        {
+          "node": "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
+          "kind": "mathematical",
+          "question": "For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.",
+          "source": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md"
+        },
+        {
+          "node": "VERIFY-ARITH-THREE-SELMER-DOUBLING",
+          "kind": "verification",
+          "question": "Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.",
+          "source": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md"
         }
       ],
       "scope_notes": [
@@ -174509,7 +174661,8 @@
         "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.",
         "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. No disjoint rational quartic allows a cubic map to the class. In the four-sextic case the generic rank with a rational parameter is at most four, even allowing arbitrary gluing degrees. Infinitude at rank six remains open.",
         "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
-        "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open."
+        "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.",
+        "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -174928,7 +175081,10 @@
         "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
         "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
         "GAP-ARITH-SERRE-MARKED-CUBIC",
-        "VERIFY-ARITH-SERRE-MARKED"
+        "VERIFY-ARITH-SERRE-MARKED",
+        "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
+        "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
+        "VERIFY-ARITH-THREE-SELMER-DOUBLING"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -531793,6 +531949,214 @@
             "locator": "Isogeny table, root data, sextic models and finite field routines"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-ROSSER-SCHOENFELD-RECIPROCALS",
+        "title": "Explicit prime reciprocal bounds",
+        "scope": "For x at least 286 the prime reciprocal sum differs from log log x plus the prime Mertens constant by less than 1/(2 log² x).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/rosser_schoenfeld_1962.pdf",
+            "sha256": "8e37b06f82e09421bceb2502578c47b61469141f0287e6acedb70e01765ab556",
+            "locator": "Theorem 5, (3.17)–(3.18), p. 70"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GU-MORDELL-RANK",
+        "title": "Gu’s two-isogeny rank bound",
+        "scope": "For positive squarefree m congruent to 1 mod 4 and prime to 3, rank of y²=x³−4m is at most 1+r(−m)+r(3m).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/gu-quadratic-three-rank-2612.01297v1.pdf",
+            "sha256": "99f9b7f1e1f0ed554f1364048134439233660133e7a3ac57c764d193b392b84b",
+            "locator": "Theorem 3 and Lemma 5, pp. 2, 4–5"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-BHARGAVA-TERNARY-CUBIC-INPUTS",
+        "title": "Short lifts, the split rational quotient and second moments with local conditions",
+        "scope": "Bhargava 2612.02815v1. Theorem 4 bounds nonidentity short lifts weighted by h−1 on a dyadic discriminant interval. Lemma 9 gives the PGL3 torsor for nonzero discriminant and c, Proposition 10 supplies local points for locally fundamental discriminant and primitive cube ideals, and Corollary 29(i) gives real second moment 22/9 in fixed positive-density congruence families. No mixed Theorem 6 is imported.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
+            "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
+            "locator": "Theorem 4, Lemma 9, Proposition 10 and Corollary 29(i)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS",
+        "title": "Cubic multiplicity and the two real quadratic margins",
+        "scope": "At a positive quadratic field discriminant the cubic field multiplicity is (h3−1)/2. Its mean is 1/6 with finitely many fixed local specifications of positive density.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bhargava-varma-1401.5875v1.pdf",
+            "sha256": "37f2129cc22674fb5f55fdbc1f013633cfe336ad12b6ce4d678fb6c4041acd79",
+            "locator": "Proposition 35 in the maximal case and Corollary 4, §5.4"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CERT-ARITH-RECORD-THREE-CLASSES",
+        "title": "Two imaginary class-group lower bounds and smooth harmonic prefixes",
+        "scope": "At the two discriminants in the table the indicated forms and local residues pass, the 86 binary rows have rank 18 and all 13003 signed smooth prefix bounds hold through 2^78.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_record.gp",
+            "sha256": "e7b5e1fe410d00b99fe0bd37adb46568b177d53eefb041082852efd3d1d3ba17",
+            "locator": "All integer and reduced-form inputs and checks"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_smooth.cpp",
+            "sha256": "612f982b100112f983f4b26519696a60f80d8446d675ebc2d7fb7981e5345101",
+            "locator": "Mesh, signed recurrences and prefix bounds"
+          },
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+            "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+            "locator": "Certifying both class numbers"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "CERT-ARITH-LI-SEXTIC",
+        "title": "Two sextic norm identities, reduction counts and three specializations",
+        "scope": "The indicated parameter line, resultant and residue tests, two finite-field counts and six reduced-form class number counts at 8, 14 and −16.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_sextic.gp",
+            "sha256": "b6f72f9198dee786a41bf1a26997b50859fb77074b0bda6bc2b1649b5fb4887c",
+            "locator": "All polynomial, prime, residue and discriminant inputs"
+          },
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+            "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+            "locator": "The parameter line behind the record"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "CERT-ARITH-CUBIC-PAIR-CENSUS",
+        "title": "Positive reduced Hessian enumeration through 8 times 10^8",
+        "scope": "At the stated bounds the fourfold weighted form tallies give the displayed joint histogram for all 20264212 odd quadratic discriminants.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_mixed.cpp",
+            "sha256": "e04c8b72dcf38d74648089a8784532ce5dc55b81ba8adb85cf4921564044dbe0",
+            "locator": "Complete coefficient loops, sieve and histogram"
+          },
+          {
+            "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+            "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+            "locator": "Exact finite test"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
+        "title": "Mixed cubic moment below one sixth",
+        "scope": "Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+            "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+            "locator": "Equations (1) and (4)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Bound the normalized weighted Hermitian orbit count below 4/3, controlling integral multiplicities and cusps, or bound the (1,1) upper density below 7/54."
+      },
+      {
+        "id": "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
+        "title": "Subspace-weighted partner comparisons",
+        "scope": "For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+            "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+            "locator": "Equation (2)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "First bound the mixed two-plane and one-line mean below 1/432."
+      },
+      {
+        "id": "VERIFY-ARITH-THREE-SELMER-DOUBLING",
+        "title": "Audit the record pair, sextic and mixed transfer",
+        "scope": "Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+            "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+            "locator": "Replay and scope"
+          },
+          {
+            "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+            "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+            "locator": "Mixed removal, Hermitian realization and exact finite test"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Check the two GP scripts and two C++ programs separately from the written arguments and the imported preprint statements."
       }
     ],
     "implications": [
@@ -824335,6 +824699,113 @@
           "sha256": "c9255d1f66b4b0c3d6a3fae29fcf5680e789565b2010c600b5f8ff622be55d6d",
           "locator": "LT8, A uniform obstruction for the four sextics through What survives"
         }
+      },
+      {
+        "id": "RULE-THREE-LOCAL-UNIT",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+          "locator": "Proposition (Twists by a three-adic unit), (1)–(2)"
+        }
+      },
+      {
+        "id": "RULE-THREE-RECORD-PAIR",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "CERT-ARITH-RECORD-THREE-CLASSES",
+          "EXT-HECKE-CLASS-NUMBER-FORMULA",
+          "EXT-ARITH-ROSSER-SCHOENFELD-RECIPROCALS",
+          "EXT-ARITH-GU-MORDELL-RANK"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+          "locator": "Theorem (The record pair), class number and rank certificates"
+        }
+      },
+      {
+        "id": "RULE-THREE-LI-SEXTIC",
+        "premises": [
+          "CERT-ARITH-LI-SEXTIC"
+        ],
+        "conclusion": "ARITH-HECKE-LI-SEXTIC-THREE-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+          "locator": "Proposition (Asymmetry before specialization) and exact specializations"
+        }
+      },
+      {
+        "id": "RULE-THREE-MIXED-MARK",
+        "premises": [
+          "EXT-ARITH-BHARGAVA-TERNARY-CUBIC-INPUTS",
+          "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS",
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT"
+        ],
+        "conclusion": "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+          "locator": "Equations (1)–(7) including the unweighted short-lift bound and anti-invariant Brauer class"
+        }
+      },
+      {
+        "id": "RULE-THREE-MIXED-CENSUS",
+        "premises": [
+          "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS",
+          "CERT-ARITH-CUBIC-PAIR-CENSUS"
+        ],
+        "conclusion": "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+          "locator": "Exact finite test, Hessian reduction and boundary weights"
+        }
+      },
+      {
+        "id": "RULE-THREE-PLANES-TO-DOUBLING",
+        "premises": [
+          "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES"
+        ],
+        "conclusion": "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+          "locator": "Equation (2), a positive weighted difference forces a rank gap of at least k"
+        }
+      },
+      {
+        "id": "RULE-THREE-PLANES-TO-MIXED",
+        "premises": [
+          "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
+          "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS"
+        ],
+        "conclusion": "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+          "locator": "Equation (2) at k=1 and the first margin"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -853614,6 +854085,14 @@
                 "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN",
                 "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "locator": "Theorem 9 and Propositions 10–12",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -857942,6 +858421,22 @@
                 "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
                 "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "locator": "V.1.7 and V.3.5–8, ray class exact sequence and conductors",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "locator": "III.2.1 and VII.7.1, local invariant and global injection",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
               ]
             }
           ],
@@ -871910,6 +872405,15 @@
                 "ARITH-ERDOS364-TYPICAL-DIVISOR-TOTIENT",
                 "ARITH-ERDOS364-FOUR-CONTINUATION-COUNTS",
                 "ARITH-ERDOS364-BASE-TWO-CONTINUATION-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "locator": "Theorem 5, prime reciprocal estimates (3.17)–(3.18)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ROSSER-SCHOENFELD-RECIPROCALS",
+                "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
               ]
             }
           ],
@@ -909133,7 +909637,13 @@
             "https://arxiv.org/pdf/1401.5875",
             "https://arxiv.org/abs/1401.5875"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bhargava-varma-1401.5875v1.pdf",
+              "sha256": "37f2129cc22674fb5f55fdbc1f013633cfe336ad12b6ce4d678fb6c4041acd79",
+              "locator": "Corollary 4, §5.4 and Proposition 35 for maximal orders"
+            }
+          ],
           "resource_type": "paper",
           "uses": [
             {
@@ -909167,6 +909677,16 @@
               "nodes": [
                 "ARITH-ABC-COHERENT-NORM-POLAR-COMPLETION",
                 "ARITH-ABC-COHERENT-NORM-ONE-MARK-RING-CLASS-COMPLETION"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "locator": "Corollary 4, §5.4 and Proposition 35 for maximal orders",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS",
+                "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
+                "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS"
               ]
             }
           ],
@@ -913211,6 +913731,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-QUADRATIC-NORM-COLOUR-CLASS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "locator": "Section 3, odd-index comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
               ]
             }
           ],
@@ -940652,6 +941180,14 @@
               "nodes": [
                 "EXT-HECKE-CLASS-NUMBER-FORMULA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "locator": "Theorem 19.12 for imaginary quadratic fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
+              ]
             }
           ],
           "local_sources": [
@@ -962338,6 +962874,88 @@
               "role": "context",
               "nodes": [
                 "ARITH-LONG-SEXTIC-NEIGHBOURS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GU-2612-01297",
+          "title": "An imaginary quadratic field of 3-rank at least 9 and the FrontierMath open problem on large ℓ-rank",
+          "citation": "Qiyuan Gu, Hexagon 2612.01297v1, Theorems 1 and 3, Tables 1–2 and Corollary 4.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01297v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/gu-quadratic-three-rank-2612.01297v1.pdf",
+              "sha256": "99f9b7f1e1f0ed554f1364048134439233660133e7a3ac57c764d193b392b84b",
+              "locator": "Theorem 3 and Lemma 5, Tables 1–2 and Proposition 6"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "locator": "Theorem 3 and Lemma 5, Tables 1–2 and Proposition 6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GU-MORDELL-RANK",
+                "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BHARGAVA-2612-02815",
+          "title": "Ternary cubic forms and the second moment of 3-torsion in class groups of quadratic fields",
+          "citation": "Manjul Bhargava, Hexagon 2612.02815v1, December 14, 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.02815v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
+              "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
+              "locator": "Theorem 4, proof of Theorem 5, Lemma 9, Proposition 10, Corollary 29(i)"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "locator": "Theorem 4, proof of Theorem 5, Lemma 9, Proposition 10, Corollary 29(i)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-TERNARY-CUBIC-INPUTS",
+                "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ICARM-LI-MORDELL-POINTS",
+          "title": "Elliptic Curve Rank Leaderboard",
+          "citation": "ICARM, NSF DMS 2425401, Samuel Li’s Mordell curves. Parameter data and 18 points accessed 28 December 2026.",
+          "urls": [
+            "https://elliptic-rank.icarm.cloud/curve/5643",
+            "https://elliptic-rank.icarm.cloud/curve/5641",
+            "https://elliptic-rank.icarm.cloud/curve/5569"
+          ],
+          "resource_type": "database",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+              "locator": "Curves 5643 (witness points), 5641 and 5569 (parameter and formula)",
+              "role": "mathematical_input",
+              "nodes": [
+                "CERT-ARITH-RECORD-THREE-CLASSES",
+                "CERT-ARITH-LI-SEXTIC",
+                "ARITH-HECKE-LI-SEXTIC-THREE-RANKS",
+                "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
               ]
             }
           ]
@@ -1325741,6 +1326359,182 @@
           "gaps": [],
           "statements": [],
           "explanation": "Lattice certificates for rational and quadratic units, projective two-pair calculation and Frobenius tests at 10,020 marked changes up to reflection."
+        },
+        {
+          "path": "arithmetic/HECKE_THREE_SELMER_DOUBLING.md",
+          "sha256": "d1e621d091c3fa597d473abc8518b9fc7a673b053f0884f85fdc8d186cfed10a",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+            "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+            "ARITH-HECKE-LI-SEXTIC-THREE-RANKS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-HECKE-CLASS-NUMBER-FORMULA",
+            "EXT-ARITH-ROSSER-SCHOENFELD-RECIPROCALS",
+            "EXT-ARITH-GU-MORDELL-RANK",
+            "CERT-ARITH-RECORD-THREE-CLASSES",
+            "CERT-ARITH-LI-SEXTIC"
+          ],
+          "gaps": [
+            "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+            "VERIFY-ARITH-THREE-SELMER-DOUBLING"
+          ],
+          "explanation": "Exact local formula, two class numbers, rank and sextic specializations.",
+          "statements": [
+            {
+              "locator": "Theorem (The record pair).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (The record pair).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Twists by a three-adic unit).",
+              "kind": "proposition",
+              "line": 28,
+              "title": "Proposition (Twists by a three-adic unit).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Asymmetry before specialization).",
+              "kind": "proposition",
+              "line": 286,
+              "title": "Proposition (Asymmetry before specialization).",
+              "nodes": [
+                "ARITH-HECKE-LI-SEXTIC-THREE-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+          "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
+            "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS",
+            "EXT-ARITH-BHARGAVA-TERNARY-CUBIC-INPUTS",
+            "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+            "CERT-ARITH-CUBIC-PAIR-CENSUS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
+            "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
+            "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+            "VERIFY-ARITH-THREE-SELMER-DOUBLING"
+          ],
+          "explanation": "Mixed removal of a primitive mark, twisted rational orbits and a finite population.",
+          "statements": [
+            {
+              "locator": "Proposition (A discrepancy criterion).",
+              "kind": "proposition",
+              "line": 43,
+              "title": "Proposition (A discrepancy criterion).",
+              "nodes": [
+                "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Mixed removal of a primitive mark).",
+              "kind": "theorem",
+              "line": 114,
+              "title": "Theorem (Mixed removal of a primitive mark).",
+              "nodes": [
+                "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A Hermitian realization).",
+              "kind": "proposition",
+              "line": 201,
+              "title": "Proposition (A Hermitian realization).",
+              "nodes": [
+                "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_smooth.cpp",
+          "sha256": "612f982b100112f983f4b26519696a60f80d8446d675ebc2d7fb7981e5345101",
+          "role": "evidence",
+          "claims": [
+            "CERT-ARITH-RECORD-THREE-CLASSES",
+            "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-THREE-SELMER-DOUBLING"
+          ],
+          "explanation": "Integer coefficient enclosures for the two signed smooth sums.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/three_selmer_mixed.cpp",
+          "sha256": "e04c8b72dcf38d74648089a8784532ce5dc55b81ba8adb85cf4921564044dbe0",
+          "role": "evidence",
+          "claims": [
+            "CERT-ARITH-CUBIC-PAIR-CENSUS",
+            "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-THREE-SELMER-DOUBLING"
+          ],
+          "explanation": "Exact reduced cubic enumeration and joint counts.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/gu-quadratic-three-rank-2612.01297v1.pdf",
+          "sha256": "99f9b7f1e1f0ed554f1364048134439233660133e7a3ac57c764d193b392b84b",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-GU-MORDELL-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Theorem 3, point and form data",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
+          "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-BHARGAVA-TERNARY-CUBIC-INPUTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Short lifts, untwisted matrices and individual second moments",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/bhargava-varma-1401.5875v1.pdf",
+          "sha256": "37f2129cc22674fb5f55fdbc1f013633cfe336ad12b6ce4d678fb6c4041acd79",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-BHARGAVA-VARMA-CUBIC-MARGINS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Local real first moments and class-field count",
+          "statements": []
         }
       ]
     },
