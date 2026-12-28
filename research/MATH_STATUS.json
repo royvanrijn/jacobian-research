@@ -165720,6 +165720,170 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-ODD-STOPPING-COST",
+          "title": "The sharp exponential cost of undecided odd Selmer paths at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Under exp(θT) weighting for 0≤θ≤(3/2)log 2, the joint odd path discrepancy in (8) is at most exp(−gL+o(L)), g=0.2714474… from (2). The undecided mass has this exact rate, even with n₁=3 and a central odd T fixed at the tilted mean up to o(L). Equation (9) gives the cost at every odd m/L→y in [5/6,x_*].",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
+          "artifact_hash": "sha256:607f9afede98717d1e520c6d06c5f279cb282ceb93f3f06555bad7c4b57c8481",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The third-dimensional survival factor is 1/8. A matching lower count prescribes a shortage of three-cycles with the exact positive dimension. Sharpness concerns the stopping rule. Finite checks bound constants and test odd transitions through dimension 31.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Theorem (Odd path comparison and sharp stopping cost)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Negative logarithmic rate for an undecided odd Selmer path",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. For 0≤θ≤(3/2)log 2 under exp(θT) weighting.",
+              "sense": "exact",
+              "expression": "lim −log P_θ(U)/L = 0.996(1−exp(−s))/3, s+2(log 2)(1−exp(−s))/3=log 8"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+          "title": "Weighted comparison through the last tested odd Selmer layer",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. At positive odd v=O(L) and θ in a fixed compact subset of (−∞,(3/2)log 2] with limsup(v/L−Λ′(θ))<0.396, (14) has exponentially small summed error after removing Z_X(θ) exp(−θv), also split by group.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the actual first space for tested transitions. Bound large first dimensions with the large alternating block before weighting. The comparison only includes actual paths in R.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Lemma (Weighted comparison on the tested paths)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-DERIVATIVE-BRANCHES",
+          "title": "Two branches of the corank-one valuation law on paths reaching one by the tested depth",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. For odd v/L→x in (0,√2+8/3+0.396), (5) gives the two rates on R. The group is exponentially reweighted below x_* and T is normal around x_* L above it. Below x_* the cuts can be dropped for 0<x≤5/6 or I_T(x)<g.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Sum the weighted comparison with the odd group law. Outside R the subcritical extension uses an absolute comparison at zero or a nonpositive limiting saddle.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Theorem (Two branches on paths reaching one)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+          "title": "A half-normal contribution and an exact tail criterion at the second critical point",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. On R or with H≤0.133L, the sharp mass (3) and the conditional limit z−Z given Z≤z hold. The same holds for T≥yL with 3.814627…=y₀<y<x_*. Without a cut the sharp equivalent and the full limit are each equivalent to (4). The capped moment (18) is sufficient and remains open.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The odd lattice contributes half the critical Gaussian mass before conditioning. The inverse tilt costs 8^H. The proof covers all bounded windows for 2H/σ_* and leaves the smaller-T contribution on U open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Theorem (Critical mass and the missing tail)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Negative logarithmic point rate for Y at the second critical point with a cut on H",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. Condition on Selmer corank one. Count Y=v and H≤0.133L jointly.",
+              "sense": "exact",
+              "expression": "(3 log 2/2)(√2+8/3)−√2−2/3"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DERIVATIVE-BSD",
+          "title": "Normalized first derivatives at 431 on the rank-one branch",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Assuming OpenAI strong elliptic BSD of 25 December 2026, Theorem 1.1, Selmer corank one is exactly rank one and v₂(L′(E_D,1)/(Ω Reg))=T+2H there. Here Ω is the full real Néron period, Reg uses 2[0] and 2H is the two-primary Sha length. The critical contribution (3) applies to these derivatives with its stated cuts. The unrestricted half-normal law remains open.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Checked (1.1), p. 1, its assembly on p. 7 and the local normalization. The strong BSD preprint is a separate assumption. No replay of its proof chain or Lean development.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Corollary (Interpretation as a derivative)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT",
+          "title": "Limits of relative comparison from the tested odd Selmer paths",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Among abstract continuations compatible with the prime data, the measured prefixes through d and the estimates (8), the extremes of the negative logarithmic point rate for Y are g and I_*. The cut y₀ is sharp at exponential resolution for these data.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Keep the undecided paths above one forever or assign a drop from three to one after the tests. These completions concern information in the estimates, without claiming their arithmetic realization.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Proposition (Indistinguishable prefixes)."
+            }
+          ],
+          "bounds": []
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-CUP-RESIDUES",
           "title": "Exceptional residues of the twisted Kummer cup product",
           "state": "proved",
@@ -170742,6 +170906,12 @@
           "source": "arithmetic/HECKE_VALUATION_TRANSITION.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-DERIVATIVE-TAIL",
+          "kind": "mathematical",
+          "question": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)?",
+          "source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
           "kind": "mathematical",
           "question": "Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?",
@@ -171374,6 +171544,7 @@
         "At 431, for λ=2+2k and log(2+k)=o(√L), the rank and two-primary group law is universal exactly when k→∞. The prime counts change separately. At k/√t→c with t=2L/3, the count of contributions of four tends to Poisson(c²).",
         "At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even. The pointwise Gaussian law with centre 5L/6 and scale √(7L/6) holds after summing over all groups, also on each central λ fibre and the stated translates. At each central V the conditional two-primary group law tends to the even chain law. The proof controls O(log L) lifting layers. Rational rank zero uses the low-corank converse.",
         "At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.",
+        "At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.133L, H half the two-primary Sha length, or on paths reaching one by the tested depth. The undecided paths have exact exponential cost 0.2714474… and their contribution at V₁=v remains open.",
         "For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.",
         "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
@@ -171735,6 +171906,7 @@
         "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL",
         "GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH",
         "GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH",
+        "GAP-ARITH-HECKE-DERIVATIVE-TAIL",
         "GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED",
         "GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION",
         "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
@@ -493897,6 +494069,26 @@
         "next_action": "For θ_c(x−x_c)<0.128, bound the part of V=v with T below x_c L−Mσ_c by o(Z_F(θ_c)exp(−θ_c v)) as M grows after L. Farther out also extend the relative comparison at the critical tilt."
       },
       {
+        "id": "GAP-ARITH-HECKE-DERIVATIVE-TAIL",
+        "title": "The missing large-group tail at the derivative transition",
+        "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+            "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+            "locator": "Open question (Continuation of odd paths)."
+          }
+        ],
+        "next_action": "Estimate (17) on paths not reaching one by depth d. It suffices to bound the capped (31/4)^H moment in (18) under exp(T) weighting, even with exp(0.0009L) loss. The first possible obstruction already has n₁=3."
+      },
+      {
         "id": "ARITH-HECKE-MS-DETERMINANT-BAR",
         "title": "The determinant and the central involution",
         "scope": "For the odd-class-number split-at-two cubic prime family over W(F4), use the specified transverse framed slice, discrete finite local conditions and real determinant homotopy. The derived ring with local determinant conditions splits over the even everywhere unramified character ring as the compatible globally trivialised problem times the bar of C2. Both classical rings are the Hecke order after base change. On localised group homology the divided powers pair with the transpose of the central shift, and the derived dual recovers the integral Bockstein. It does not descend to the globally trivialised ring, which still has at least three independent residue-field functionals on first homotopy. The stricter determinant fibre before gluing also has nonzero first homotopy. Graded freeness on bottom generators fails.",
@@ -812525,6 +812717,109 @@
         }
       },
       {
+        "id": "RULE-HECKE-ODD-STOPPING-COST",
+        "premises": [
+          "ARITH-HECKE-TILTED-PRIMES",
+          "ARITH-HECKE-TILTED-PATHS",
+          "ARITH-HECKE-GROWING-SHA",
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "EXT-HECKE-SMITH-BILINEAR-SYMBOLS"
+        ],
+        "conclusion": "ARITH-HECKE-ODD-STOPPING-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "locator": "Theorem (Odd path comparison and sharp stopping cost)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ODD-WEIGHTED-COMPARISON",
+        "premises": [
+          "ARITH-HECKE-ODD-STOPPING-COST",
+          "ARITH-HECKE-TILTED-PRIMES",
+          "ARITH-HECKE-TILTED-PATHS",
+          "ARITH-HECKE-GROWING-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "locator": "Lemma (Weighted comparison on the tested paths)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DERIVATIVE-BRANCHES",
+        "premises": [
+          "ARITH-HECKE-ODD-STOPPING-COST",
+          "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+          "ARITH-HECKE-TILTED-PRIMES",
+          "ARITH-HECKE-TILTED-PATHS",
+          "ARITH-HECKE-GROWING-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-DERIVATIVE-BRANCHES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "locator": "Theorem (Two branches on paths reaching one)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+        "premises": [
+          "ARITH-HECKE-ODD-STOPPING-COST",
+          "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+          "ARITH-HECKE-DERIVATIVE-BRANCHES",
+          "ARITH-HECKE-TILTED-PRIMES",
+          "ARITH-HECKE-GROWING-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "locator": "Theorem (Critical mass and the missing tail)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DERIVATIVE-BSD",
+        "premises": [
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+          "ARITH-HECKE-CENTRAL-VALUATIONS",
+          "ARITH-HECKE-GROWING-SHA",
+          "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW"
+        ],
+        "conclusion": "ARITH-HECKE-DERIVATIVE-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "locator": "Corollary (Interpretation as a derivative)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DERIVATIVE-PREFIX-LIMIT",
+        "premises": [
+          "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+          "ARITH-HECKE-ODD-STOPPING-COST"
+        ],
+        "conclusion": "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "locator": "Proposition (Indistinguishable prefixes)."
+        }
+      },
+      {
         "id": "RULE-HECKE-KUMMER-CUP-RESIDUES",
         "premises": [
           "EXT-HECKE-KUMMER-SZ-RESIDUES"
@@ -935351,6 +935646,15 @@
               "nodes": [
                 "ARITH-HECKE-TILTED-PATHS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "locator": "v2, Theorem 5.2, p. 35",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+                "ARITH-HECKE-ODD-STOPPING-COST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -938106,6 +938410,14 @@
               "nodes": [
                 "ARITH-HECKE-TILTED-PATHS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "locator": "v2, Case 2.13, Theorem 2.14 and §3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ODD-STOPPING-COST"
+              ]
             }
           ]
         },
@@ -940162,6 +940474,15 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
                 "ARITH-HECKE-VISIBILITY-9517"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "locator": "Theorem 1.1 and (1.1), p. 1, assembly on p. 7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+                "ARITH-HECKE-DERIVATIVE-BSD"
               ]
             }
           ]
@@ -948355,7 +948676,8 @@
             "arxiv": "1304.3971v2"
           },
           "urls": [
-            "https://arxiv.org/pdf/1304.3971#page=9"
+            "https://arxiv.org/pdf/1304.3971#page=9",
+            "https://arxiv.org/pdf/1304.3971#page=11"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -948376,6 +948698,15 @@
               "nodes": [
                 "ARITH-HECKE-SHA-LOGARITHMIC-RANGE",
                 "ARITH-HECKE-GROWING-SHA"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "locator": "Theorem 3.11, p. 11",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+                "ARITH-HECKE-DERIVATIVE-BRANCHES"
               ]
             }
           ]
@@ -963006,6 +963337,77 @@
               "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
               "sha256": "8f5cdf0ec5c8cd8a12d0fa0d96a8bc2632fd04cc9b1e959ebe21cae83c9df7f0",
               "locator": "Theorem (Transition at a finite central valuation)."
+            }
+          ]
+        },
+        {
+          "id": "ANTE-HECKE-DERIVATIVE-TRANSITION",
+          "title": "Odd alternating paths and the normalized derivative",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-HECKE-ODD-STOPPING-COST",
+            "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+            "ARITH-HECKE-DERIVATIVE-BRANCHES",
+            "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+            "ARITH-HECKE-DERIVATIVE-BSD",
+            "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT"
+          ],
+          "application": "Use the odd chain to isolate the critical contribution and a separate conditional derivative identification. The prefix comparison retains the first space. An exact shortage cost shows the limitation for longer paths.",
+          "inspection_scope": "Inspected the leading term and conventions, fixed-corank matrix weight, whole-path error and prime-subset theorem. The arithmetic proof imports the existing first-matrix and prefix calculations.",
+          "novelty_limit": "The preprint supplies the leading term as an explicit assumption. Neither the matrix weight nor the whole-path error gives the needed relative upper bound. No priority claim.",
+          "remaining_obligation": "Review the inherited pairing and first-matrix bounds, the shortage count and weighted comparison. The continuation estimate (4) remains open.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+              "locator": "Theorem 1.1 and (1.1), p. 1, assembly on p. 7",
+              "statement": "The rank-one leading term uses all finite Euler factors, the integral basis for the regulator of 2[0] and every real component of the minimal period."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "v2, Case 2.13, Theorem 2.14 and §3.1",
+              "statement": "The global path estimate is absolute for the favoured twist family with fixed local restrictions."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Theorem 5.2, p. 35",
+              "statement": "The symbol estimate applies on separate subsets in fixed classes. Its degree and discriminant costs in the prefix comparison are unchanged by a tilt constant on prime boxes."
+            },
+            {
+              "paper_id": "REF-HECKE-BKLPR-ALTERNATING",
+              "locator": "Theorem 3.11, p. 11",
+              "statement": "Relative to corank zero, corank one weights the limiting alternating cokernel by inverse group order before normalization."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Theorem (Odd path comparison and sharp stopping cost)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Lemma (Weighted comparison on the tested paths)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Theorem (Two branches on paths reaching one)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Theorem (Critical mass and the missing tail)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Corollary (Interpretation as a derivative)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+              "locator": "Proposition (Indistinguishable prefixes)."
             }
           ]
         },
@@ -990667,6 +991069,118 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "fd9a1e9ac0e4aa2f68130e72dbeabeb8c4e21a985613e73b42c9a21c531bc4b8",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-ODD-STOPPING-COST",
+            "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+            "ARITH-HECKE-DERIVATIVE-BRANCHES",
+            "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+            "ARITH-HECKE-DERIVATIVE-BSD",
+            "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-TILTED-PRIMES",
+            "ARITH-HECKE-TILTED-PATHS",
+            "ARITH-HECKE-GROWING-SHA",
+            "ARITH-HECKE-CENTRAL-VALUATIONS",
+            "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-DERIVATIVE-TAIL"
+          ],
+          "explanation": "The odd path comparison, two-sided stopping cost, weighted comparison, critical mass on stated cuts, sharp prefix obstruction and conditional derivative identification.",
+          "statements": [
+            {
+              "locator": "Corollary (Interpretation as a derivative).",
+              "kind": "corollary",
+              "line": 35,
+              "title": "Corollary (Interpretation as a derivative).",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-BSD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Critical mass and the missing tail).",
+              "kind": "theorem",
+              "line": 101,
+              "title": "Theorem (Critical mass and the missing tail).",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two branches on paths reaching one).",
+              "kind": "theorem",
+              "line": 137,
+              "title": "Theorem (Two branches on paths reaching one).",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-BRANCHES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Odd path comparison and sharp stopping cost).",
+              "kind": "theorem",
+              "line": 183,
+              "title": "Theorem (Odd path comparison and sharp stopping cost).",
+              "nodes": [
+                "ARITH-HECKE-ODD-STOPPING-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Weighted comparison on the tested paths).",
+              "kind": "lemma",
+              "line": 410,
+              "title": "Lemma (Weighted comparison on the tested paths).",
+              "nodes": [
+                "ARITH-HECKE-ODD-WEIGHTED-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Indistinguishable prefixes).",
+              "kind": "proposition",
+              "line": 539,
+              "title": "Proposition (Indistinguishable prefixes).",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Continuation of odd paths).",
+              "kind": "open question",
+              "line": 570,
+              "title": "Open question (Continuation of odd paths).",
+              "nodes": [
+                "GAP-ARITH-HECKE-DERIVATIVE-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
+          "sha256": "607f9afede98717d1e520c6d06c5f279cb282ceb93f3f06555bad7c4b57c8481",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-ODD-STOPPING-COST",
+            "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
+            "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+            "ARITH-HECKE-GROWING-SHA"
+          ],
+          "gaps": [],
+          "explanation": "Rational brackets for the rate, cutoffs and moment margin, odd nullity contraction and finite conditional order checks using the growing-group recurrence.",
+          "statements": []
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_10487_field.py",

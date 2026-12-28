@@ -68361,7 +68361,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 296 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 297 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68784,6 +68784,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At 431, among nonvanishing twists V=v₂(L(E_D,1)/Ω) is even. The pointwise Gaussian law with centre 5L/6 and scale √(7L/6) holds after summing over all groups, also on each central λ fibre and the stated translates. At each central V the conditional two-primary group law tends to the even chain law. The proof controls O(log L) lifting layers. Rational rank zero uses the low-corank converse.
 
 **Authored scope assessment:** At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.
+
+**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.133L, H half the two-primary Sha length, or on paths reaching one by the tested depth. The undecided paths have exact exponential cost 0.2714474… and their contribution at V₁=v remains open.
 
 **Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
 
@@ -114029,6 +114031,92 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Above the central mean the arithmetic error is charged before tilting to control the entire order tail. The full far upper branch remains open.
 
+### ARITH-HECKE-ODD-STOPPING-COST
+
+[The sharp exponential cost of undecided odd Selmer paths at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Under exp(θT) weighting for 0≤θ≤(3/2)log 2, the joint odd path discrepancy in (8) is at most exp(−gL+o(L)), g=0.2714474… from (2). The undecided mass has this exact rate, even with n₁=3 and a central odd T fixed at the tilted mean up to o(L). Equation (9) gives the cost at every odd m/L→y in [5/6,x_*].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The third-dimensional survival factor is 1/8. A matching lower count prescribes a shortage of three-cycles with the exact positive dimension. Sharpness concerns the stopping rule. Finite checks bound constants and test odd transitions through dimension 31.
+
+### ARITH-HECKE-ODD-WEIGHTED-COMPARISON
+
+[Weighted comparison through the last tested odd Selmer layer](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. At positive odd v=O(L) and θ in a fixed compact subset of (−∞,(3/2)log 2] with limsup(v/L−Λ′(θ))<0.396, (14) has exponentially small summed error after removing Z_X(θ) exp(−θv), also split by group.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the actual first space for tested transitions. Bound large first dimensions with the large alternating block before weighting. The comparison only includes actual paths in R.
+
+### ARITH-HECKE-DERIVATIVE-BRANCHES
+
+[Two branches of the corank-one valuation law on paths reaching one by the tested depth](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. For odd v/L→x in (0,√2+8/3+0.396), (5) gives the two rates on R. The group is exponentially reweighted below x_* and T is normal around x_* L above it. Below x_* the cuts can be dropped for 0<x≤5/6 or I_T(x)<g.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sum the weighted comparison with the odd group law. Outside R the subcritical extension uses an absolute comparison at zero or a nonpositive limiting saddle.
+
+### ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW
+
+[A half-normal contribution and an exact tail criterion at the second critical point](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. On R or with H≤0.133L, the sharp mass (3) and the conditional limit z−Z given Z≤z hold. The same holds for T≥yL with 3.814627…=y₀<y<x_*. Without a cut the sharp equivalent and the full limit are each equivalent to (4). The capped moment (18) is sufficient and remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The odd lattice contributes half the critical Gaussian mass before conditioning. The inverse tilt costs 8^H. The proof covers all bounded windows for 2H/σ_* and leaves the smaller-T contribution on U open.
+
+### ARITH-HECKE-DERIVATIVE-BSD
+
+[Normalized first derivatives at 431 on the rank-one branch](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Assuming OpenAI strong elliptic BSD of 25 December 2026, Theorem 1.1, Selmer corank one is exactly rank one and v₂(L′(E_D,1)/(Ω Reg))=T+2H there. Here Ω is the full real Néron period, Reg uses 2[0] and 2H is the two-primary Sha length. The critical contribution (3) applies to these derivatives with its stated cuts. The unrestricted half-normal law remains open.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** Checked (1.1), p. 1, its assembly on p. 7 and the local normalization. The strong BSD preprint is a separate assumption. No replay of its proof chain or Lean development.
+
+### ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT
+
+[Limits of relative comparison from the tested odd Selmer paths](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Among abstract continuations compatible with the prime data, the measured prefixes through d and the estimates (8), the extremes of the negative logarithmic point rate for Y are g and I_*. The cut y₀ is sharp at exponential resolution for these data.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Keep the undecided paths above one forever or assign a drop from three to one after the tests. These completions concern information in the estimates, without claiming their arithmetic realization.
+
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 
 [Exceptional residues of the twisted Kummer cup product](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
@@ -119172,6 +119260,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL** (mathematical; open): Conjecture: with (N, K3) as in GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER and d > 1 a divisor of N, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has a derivation D_d with D_d(T_p) = T_p if chi_d(p) = -1 and D_d(T_p) = 0 if chi_d(p) = 1 for every prime p not dividing d, with U_p for p | N and p = 2 included. Verified for the named operators at 21 levels. At level N d the grading is a theorem (ARITH-HECKE-DEPLETED-TWIST-GRADING); at level N it is equivalent, for the algebra generated by the T_p with p not dividing d, to stability of the q-expansions modulo 2 under the projection to chi_d(n) = -1 (ARITH-HECKE-TWIST-GRADING-Q-EXPANSION-CRITERION), and to the existence modulo 4 of the twist T_p -> chi_d(p) T_p as a ring automorphism. Proved in the note on the Galois side: quadratic twists grade a universal fixed-determinant deformation ring modulo 2 and the twist itself acts on any quotient modulo 4 whose ideal is homogeneous modulo 2; the condition of unipotent inertia at a prime of N is of this kind, also for the character ramified at that prime, while a condition of trivial inertia is not; on the factors the twist cannot exist modulo 8. On the 51 stored blocks at the 21 levels a derivation for chi_d exists exactly when d divides the odd part of the discriminant of the cubic field of the block (32 blocks with such a field), and none exists for the 240 characters ramified at 2 (checker). For D < 0 the gradings exist, by genus theory, on the quotient of the factor given by theta series of weight one. For d = 1 mod 4, when N has a prime = 3 mod 4 or d = 1 mod 8, the conjecture is proved in the note from quoted standard facts (smooth models and the q-expansion principle; Atkin-Lehner-Li theory of twists; Carayol's representation and local-global compatibility at the primes of N): the cusp forms of level N with character chi_d coincide modulo 2 with those without character at the factor, and the twist by chi_d is an automorphism of their Hecke algebra. For D < 0 this makes the factor at a composite level free of rank 2^(omega(N)-1) over an even part and deficient when it is not Gorenstein. These proofs were not reviewed and the quoted facts were not compared with their sources; a PARI comparison of characteristic polynomials at 24 pairs (N, d) with N <= 415 agrees with the hypothesis. At 5447 a separate conditional argument bounds the algebra generated by twisted traces and the twisted ordinary operator by 16. Equality with the measured block dimension gives all three gradings at every prime away from each conductor, including the two odd characters. This uses the representation, flatness, ordinary and theta-series inputs of the note. The finite checker tests the retained primes only. The same conditional argument gives the gradings at 8759 for discriminants 461, -19 and -8759 by a transfer criterion and the verified dimension 16. At both levels norm counts now prove the necessary lower bound independently of modular symbols. The upper bound and descent retain their stated hypotheses. In the two-prime family of the completeness theorem, the even character of conductor l gives a derivation sending U_r - 1 to a unit. The socle bound then forces equality with the eight-dimensional presentation and deficit 2. At 6167 the frozen presentation and slice profile agree with fresh modular symbols. In this family the free effective diamond action and the Petersson adjoint give the required derivation directly from the field hypotheses. This does not prove a general grading at the bad primes. Open in general are the characters chi_d with d* < 0, for which there are no forms of weight 2 with that character, among them chi_D for D < 0; and the pairs with all primes of N = 1 mod 4 and chi_d(2) = -1, where the cover of modular curves is ramified at elliptic points. For the open cases no identification of the factor with a deformation ring is available, and the local problem at 2 was not set up. At negative discriminant the effective diamond argument now constructs the good-prime even grading for all these fields. The simultaneous derivative detects exactly d-r4 independent square-zero directions. The general claims about bad operators and odd characters are separate.
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH** (mathematical; open): Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.
 - **GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH** (mathematical; open): For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). For fixed x with θ_c x−Λ(θ_c)≥0.128, decide the local rate (2) and the supercritical normal law of the Tamagawa sum given V=v, v even and v/L→x. Here θ_c=(log 2)/2.
+- **GAP-ARITH-HECKE-DERIVATIVE-TAIL** (mathematical; open): For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)?
 - **GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED** (mathematical; proved / discharged): Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.3, and what is its exact structure?
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION** (mathematical; proved / discharged): Can the strict real contribution in P3.4 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?
@@ -119410,6 +119499,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL — mathematical; open.** [Does the mod 2 Hecke factor at squarefree level N carry, for every d \| N, a derivation acting on T_p as multiplication by \[chi_d(p) = -1\]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH — mathematical; open.** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH — mathematical; open.** [For E=\[1,−1,1,−9,−8\], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). For fixed x with θ_c x−Λ(θ_c)≥0.128, decide the local rate (2) and the supercritical normal law of the Tamagawa sum given V=v, v even and v/L→x. Here θ_c=(log 2)/2.](arithmetic/HECKE_VALUATION_TRANSITION.md)
+- **GAP-ARITH-HECKE-DERIVATIVE-TAIL — mathematical; open.** [For E=\[1,−1,1,−9,−8\], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)?](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action?](arithmetic/HECKE_BIANCHI_MARKS.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
