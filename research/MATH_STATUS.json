@@ -165221,6 +165221,86 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+          "title": "Full three-Selmer dimensions of rational twists with a three-isogeny",
+          "state": "proved",
+          "scope": "For A/Q with rational three-isogeny of character a, t=ad, S the bad primes and 3, r(t) the quadratic three-rank and s(d) the full three-Selmer dimension of the twist, r(t)−|S|−1 ≤ s(d) ≤ r(t)+r(−3t)+1+2|S|. In the split case the error from r(t)+r(−3t) lies in [−b,1+b] for the sum b of local invariant dimensions at S, so s(d)=2r(t)+O_A(1). For each such A, unbounded s(d) is equivalent to unbounded quadratic three-ranks.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Direct cohomological proof with unramified Artin reciprocity and Kummer theory. Includes a derivation of the reflection inequalities. The size estimates up to constants also follow by quadratic base change from Česnavičius.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+              "locator": "Proposition (Uniform comparison)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-NEAR-COMPANIONS",
+          "title": "Mazur–Rubin at three for the twist by two is equivalent to an unbounded class-rank gap",
+          "state": "proved",
+          "scope": "For E/Q given by y²=x³+16, |s_E(d)−s_E(2d)−2(r(d)−r(2d))|≤3 for all rational squareclasses. Conjecture 7.14 at three for E and E^(2) is equivalent to an unbounded absolute rank gap between d and 2d. For all split pairs over Q the conjecture says precisely that the bounded-difference multipliers are 1 and −3.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof of the equivalences. The doubled rank gap, its Mazur–Rubin equivalent and unbounded quadratic three-ranks remain unresolved here. No two-power result or moment theorem is used.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+              "locator": "Theorem (The fixed multiplier two) and Corollary (All split pairs)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-MEAN",
+          "title": "Bounded average size of the full three-Selmer group in rational three-isogeny twist families",
+          "state": "proved",
+          "scope": "For every fixed A/Q with a rational three-isogeny, sum |Sel_3(A^(D)/Q)| over fundamental discriminants of both signs with |D|≤X is O_A(X) for X≥1. Even one split family with this bound implies the linear quadratic class-group three-torsion second moment. No asymptotic or uniformity in A.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses Pagano’s Theorem 1.1 and Corollary 1.2 as imported results after an injective change of squareclass. The split converse uses the pointwise lower bound independently of Pagano.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+              "locator": "Theorem (Full three-Selmer mean) and the split converse following (9)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Power of X in the sum of full three-Selmer sizes of quadratic twists",
+              "domain": "Fixed rational elliptic curve with a rational three-isogeny, both signs of fundamental discriminant, absolute value at most X for X≥1",
+              "sense": "upper",
+              "value": 1
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
           "title": "Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b",
           "scope": "E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. At each prime of Q or R the toric valuation is even, the others have one common parity z. The toric unit bit w satisfies w=0 for positive sign, w=z for negative sign and n_p=2 mod 4, and z=0 for negative sign and 4 dividing n_p. Together with the other local conditions of the proposition these compute Sel_2(E). In particular sel2(E) ≤ 1+d+h2+t+r−b.",
@@ -172409,6 +172489,18 @@
           "source": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md"
         },
         {
+          "node": "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+          "kind": "mathematical",
+          "question": "Are the differences between the quadratic class-group three-ranks at d and 2d unbounded? This is equivalent to Mazur–Rubin at three for the specified pair.",
+          "source": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
+          "kind": "verification",
+          "question": "Independently check the ramified local conditions including at two, the nonsplit inertia argument, the constant three in (7) and both directions of the mean comparison.",
+          "source": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
           "kind": "verification",
           "question": "Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.",
@@ -173004,6 +173096,7 @@
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
         "For arbitrary elliptic curves over a number field, near-companionship at 2^h is equivalent to Galois isomorphism at 2^(h+1). The reducible argument uses lower Selmer ranks, allowing bounded errors from auxiliary primes. The written proof awaits independent review.",
+        "At three over Q, a split residual module gives full Selmer dimension twice the corresponding quadratic three-rank up to bounded error. For y²=x³+16 and its twist by two the Mazur–Rubin implication is equivalent to unbounded rank gaps at d and 2d, still open here. Pagano’s second moment gives a bounded mean full group size for each rational three-isogeny twist family, including nonsplit modules.",
         "The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.",
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
@@ -173358,6 +173451,10 @@
         "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
         "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
         "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER",
+        "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
+        "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+        "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+        "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
@@ -521615,6 +521712,82 @@
         "next_action": "Check the quadratic old-place correction, comparisons (2) and (5), the rank-one estimates and simultaneous prescription (12). Replay the binary checker separately."
       },
       {
+        "id": "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
+        "title": "Mazur–Rubin at three for the pair of twists by one and two",
+        "scope": "For E/Q given by y²=x³+16 and E^(2), three-Selmer near-companionship over Q implies isomorphic three-torsion. Since the invariant dimensions differ, the task is to disprove near-companionship for this pair.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+            "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+            "locator": "Theorem (The fixed multiplier two)"
+          }
+        ],
+        "next_action": "Separate the full three-Selmer dimensions along common quadratic twists, or prove the equivalent doubling gap."
+      },
+      {
+        "id": "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+        "title": "Unbounded quadratic three-rank differences under doubling",
+        "scope": "Over rational squareclasses d, the absolute difference of the three-ranks of the class groups at d and 2d is unbounded.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+            "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+            "locator": "Theorem (The fixed multiplier two)"
+          }
+        ],
+        "next_action": "It suffices to find arbitrarily large positive differences in one signature. Control the two fields at d and 2d together since an individual large rank or a second moment does not give the needed comparison."
+      },
+      {
+        "id": "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+        "title": "Unbounded three-ranks in both quadratic signatures",
+        "scope": "For each sign the three-ranks of ordinary class groups of quadratic fields of that sign are unbounded.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+            "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+            "locator": "Proposition (Uniform comparison) and Theorem (The fixed multiplier two)"
+          }
+        ],
+        "next_action": "By the comparison it suffices to prove unbounded three-Selmer dimensions in any one fixed rational three-isogeny twist family. The doubling gap is stronger than needed."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
+        "title": "Review the three-Selmer comparison and quadratic class-group transfer",
+        "scope": "Independently check the ramified local conditions including at two, the nonsplit inertia argument, the constant three in (7) and both directions of the mean comparison.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+            "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+            "locator": "Antecedents and scope"
+          }
+        ],
+        "next_action": "Check (3)–(6) without assuming a global splitting, the local squareclass table, and the field-discriminant reindexing against Pagano’s exact hypotheses."
+      },
+      {
         "id": "EXT-HECKE-YU-TWO-SELMER-NECESSITY",
         "title": "Yu’s necessity at two",
         "scope": "Yu, arXiv:1610.01195v2 Theorem 2. Two-Selmer near-companionship over a number field forces Galois isomorphism of two-torsion.",
@@ -814796,6 +814969,65 @@
         }
       },
       {
+        "id": "RULE-THREE-UNRAMIFIED-AND-KUMMER",
+        "premises": [
+          "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+          "locator": "Proposition (Uniform comparison) and (3)–(6)"
+        }
+      },
+      {
+        "id": "RULE-THREE-SPLIT-PAIR-COMPARISON",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-NEAR-COMPANIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+          "locator": "Theorem (The fixed multiplier two) and Corollary (All split pairs)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PAGANO-TO-FULL-SELMER-MEAN",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-MEAN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+          "locator": "Theorem (Full three-Selmer mean) and (9)"
+        }
+      },
+      {
+        "id": "RULE-THREE-DOUBLING-GAP-TO-UNBOUNDED-RANKS",
+        "premises": [
+          "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+        ],
+        "conclusion": "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+          "locator": "Theorem (The fixed multiplier two), reflection and both signatures"
+        }
+      },
+      {
         "id": "RULE-HECKE-RESOLVE-RATIONAL-TWO-TORSION-TWISTS",
         "premises": [
           "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
@@ -831329,6 +831561,46 @@
               "locator": "Corollary HR, reduction to (10)"
             },
             "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "EQUIV-ARITH-MAZUR-RUBIN-THREE-DOUBLING",
+        "title": "The rational three-Selmer pair and the doubled class-rank gap",
+        "members": [
+          "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
+          "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP"
+        ],
+        "directions": [
+          {
+            "id": "RULE-THREE-MAZUR-RUBIN-TO-DOUBLING-GAP",
+            "premises": [
+              "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
+              "ARITH-HECKE-THREE-NEAR-COMPANIONS"
+            ],
+            "conclusion": "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+              "locator": "Theorem (The fixed multiplier two), (7) and nonisomorphism"
+            }
+          },
+          {
+            "id": "RULE-THREE-DOUBLING-GAP-TO-MAZUR-RUBIN",
+            "premises": [
+              "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+              "ARITH-HECKE-THREE-NEAR-COMPANIONS"
+            ],
+            "conclusion": "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+              "locator": "Theorem (The fixed multiplier two), (7) and the bounded-kernel definition"
+            }
           }
         ]
       }
@@ -854032,6 +854304,16 @@
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
                 "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
                 "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Equation (5), Theorems 0.4, 0.8 and Example V.3.9 for modulus one",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
               ]
             }
           ],
@@ -902493,6 +902775,14 @@
                 "ARITH-ABC-IMAGINARY-QUADRATIC-TRIANGLE-REFLECTION",
                 "GAP-ARITH-ABC-DEGREE-54-SIGNED-TRIANGLE-CUBIC-DISCRIMINANT-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Equation (6), comparison with the statement in Fouvry–Klüners (1)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -914574,6 +914864,14 @@
                 "ARITH-GENUS-THREE-RANK-ZERO-UNBOUNDED-THREE-SHA",
                 "ARITH-GENUS-THREE-RANK-ZERO-SHA-THREE-FOUR-FIXTURE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Antecedents and scope, Theorems 2.1 and 2.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-MEAN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -925076,6 +925374,15 @@
                 "ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST"
               ],
               "locator": "Stronger moments from Pagano’s inputs"
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Theorem (Full three-Selmer mean) after (9), Theorem 1.1 and Corollary 1.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+                "ARITH-HECKE-THREE-SELMER-MEAN"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -943338,6 +943645,15 @@
                 "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
                 "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Theorem (The fixed multiplier two), Definition 7.11 and Conjecture 7.14 in arXiv v2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-NEAR-COMPANIONS",
+                "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR"
+              ]
             }
           ]
         },
@@ -951216,6 +951532,14 @@
               "nodes": [
                 "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Antecedents and scope, distinction from twists by characters into the third roots of unity",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-NEAR-COMPANIONS"
+              ]
             }
           ]
         },
@@ -957328,6 +957652,33 @@
                 "EXT-HECKE-KUMMER-431-BOURGAIN",
                 "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
                 "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-CESNAVICIUS-SELMER-GROUPS-CLASS-GROUPS",
+          "title": "Selmer groups and class groups",
+          "citation": "Kęstutis Česnavičius, arXiv:1307.4261v3, Theorems 2.2(a), 3.1 and 4.1.",
+          "identifiers": {
+            "arxiv": "1307.4261"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1307.4261"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Proposition 2.1, the bounds and their proofs in §§2–3, and the bounded-degree reduction in Theorem 4.1. The split lower bound uses both summands in 2.2(a). The direct proof supplies explicit local constants.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "locator": "Antecedents and scope",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+                "ARITH-HECKE-THREE-SELMER-MEAN"
               ]
             }
           ]
@@ -969097,6 +969448,33 @@
               "locator": "The general law, (3)–(4), Geometrically isotypic varieties, (10a)–(10e), (11)–(12) and A bounded-error formula, (13)."
             }
           ]
+        },
+        {
+          "id": "REVIEW-ARITH-THREE-SELMER-CLASS-GROUPS",
+          "title": "Quadratic base change for the three-Selmer size estimates",
+          "nodes": [
+            "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+            "ARITH-HECKE-THREE-SELMER-MEAN"
+          ],
+          "relation": "classical_corollary",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-CESNAVICIUS-SELMER-GROUPS-CLASS-GROUPS",
+              "locator": "v3, Proposition 2.1, Theorems 2.2(a), 3.1 and 4.1",
+              "statement": "In bounded degree, a filtration by constant and cyclotomic lines bounds Selmer size above by the class torsion size to twice the dimension. The direct sum lower bound counts both lines when the module splits."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+              "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+              "locator": "Antecedents and scope and Proposition (Uniform comparison)"
+            }
+          ],
+          "application": "Twist once to trivialize the isogeny kernel. Over the varying quadratic extension the rational eigenspace is fixed, and the opposite eigenspace is the desired twist Selmer group.",
+          "inspection_scope": "Checked the degree, group scheme hypotheses, local factors, inverting three and restriction to the two eigenspaces. The main proof gives direct bounds over Q.",
+          "novelty_limit": "The comparison up to constants is already a consequence of these estimates. The full size mean then follows from the quadratic second moment.",
+          "remaining_obligation": "Independent review of the explicit local errors and paired comparison remains open."
         }
       ]
     },
@@ -1313740,6 +1314118,70 @@
               "title": "Lemma (Successive translations up to bounded error).",
               "nodes": [
                 "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
+          "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+            "ARITH-HECKE-THREE-NEAR-COMPANIONS",
+            "ARITH-HECKE-THREE-SELMER-MEAN"
+          ],
+          "dependencies": [
+            "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT"
+          ],
+          "gaps": [
+            "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
+            "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
+            "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+            "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS"
+          ],
+          "explanation": "Direct two-character comparison, the fixed and general split criteria and the transfer of the quadratic second moment to full three-Selmer size.",
+          "statements": [
+            {
+              "locator": "Proposition (Uniform comparison).",
+              "kind": "proposition",
+              "line": 29,
+              "title": "Proposition (Uniform comparison).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The fixed multiplier two).",
+              "kind": "theorem",
+              "line": 160,
+              "title": "Theorem (The fixed multiplier two).",
+              "nodes": [
+                "ARITH-HECKE-THREE-NEAR-COMPANIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (All split pairs).",
+              "kind": "corollary",
+              "line": 209,
+              "title": "Corollary (All split pairs).",
+              "nodes": [
+                "ARITH-HECKE-THREE-NEAR-COMPANIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Full three-Selmer mean).",
+              "kind": "theorem",
+              "line": 237,
+              "title": "Theorem (Full three-Selmer mean).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-MEAN"
               ],
               "mapping_kind": "exact-statement"
             }
