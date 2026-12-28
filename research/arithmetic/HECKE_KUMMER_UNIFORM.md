@@ -26,12 +26,13 @@ singleton. On \(S_1\) the first theorem applies in full. Let \(C_p\)
 be the orbit of \(D\) under \(T^{\pm1}\) and all unit multipliers
 on the quotient. Then
 \[
-             |C_p|=(1-o(1))p^2/2.
+             |C_p|=p^2/2+o(p^{3/2}).
 \]
 On every finite selection from either set the group contains the
 product of the alternating groups on the \(C_p\), and the kernel
 on these quotients contains all independent even sign flips.
 The joint action here is restricted to the indicated orbits.
+Both orders at every missed affine point must be at most \(p^{1/2+o(1)}\).
 No cyclicity of a whole elliptic reduction group is required.
 
 Write \(Y_p\) for the full inverse image of \(C_p\) on the resolved
@@ -273,9 +274,127 @@ each \(a+1\) by \(2^a\). The whole sign quotient has
 \[
   \frac14\sum_{\pm}(\#E_\pm-1)(\#A_\pm-1)+(p-1)/2=p^2/2+O(p)
 \]
-points by cancellation of the linear trace terms. This proves
-the orbit estimate. The full surface adds only \(O(p)\) boundary
+points by cancellation of the linear trace terms. This already
+proves a relative error tending to zero. The full surface adds only \(O(p)\) boundary
 points to the undivided core.
+
+### Varying just one coordinate
+
+In fact only \(o(p^{3/2})\) points of the quotient can be left
+outside \(C_p\). Both orders of any missed affine point must be
+less than \(\sqrt{x}L^{1/4}\). We give the argument since the
+whole-group count alone does not give this improvement.
+
+Fix the second point \((v_0,w_0)\) on twist \(d\) and vary the
+first, writing \(z\) for its abscissa to distinguish it from
+the dyadic bound. Put \((z',v')=T^{-1}(z,v_0)\).
+We strengthen the [fixed-line argument](HECKE_KUMMER_INFINITE.md#reaching-arbitrary-cyclic-subgroups)
+to **every** \(v_0\in\mathbb F_p\). Work over the function field
+in \(z\) and put \(\rho=G(v_0)/F(z)\). This is not a cube, by
+the simple poles, so there is no rational point at infinity on
+the generic member \(G(v)=\rho F(x)\) over that field.
+Translation is defined over the field using only \(\rho\).
+Its output has finite rational function coordinates, neither
+of which can be a root of its cubic by irreducibility. Degrees
+are bounded uniformly, since the translation on the smooth
+family is given on finitely many charts by fixed formulas.
+In particular at the generic point of each line one can use
+a chart defined there, even if a particular chord fails.
+
+If \(z'\) were constant, \(G(v')\) would have a simple pole,
+impossible for a cubic of a rational function. If \(v'\) were
+constant, \(F(z')\) would be a nonzero constant times \(F(z)\).
+The poles force \(z'\) to be affine linear. Comparing the quadratic,
+constant and linear coefficients in this depressed cubic with both
+lower coefficients nonzero forces \(z'=z\). Moreover \(v'=v_0\).
+Indeed as \(z\) tends to infinity, scale the first coordinate by
+\(\rho^{1/3}\) over the local extension. The reduction
+\(G(v)=X_0^3\) is smooth, the matches are collinear and the input
+has finite reduction. Translation thus preserves the second
+coordinate on reduction. Since this coordinate was assumed constant
+it equals \(v_0\) identically. A fixed point would make the
+translation class zero after the dominant base change by \(\rho\),
+hence already generically zero, contradicting the affine translated
+direction. This proves nonconstancy on both sides.
+
+Now neither \(F(z')\) nor \(G(v')\) can be a geometric square.
+Otherwise there would be a nonconstant rational map from the
+projective line to the corresponding elliptic curve over the
+algebraic closure, impossible by Lüroth's theorem. Since
+\(G(v')=G(v_0)F(z')/F(z)\), this proves independence of
+\(F(z)\) and \(F(z')\) without any transversality exception.
+Consequently the smooth projective model of
+\[
+             d y^2=F(z),\qquad y'^2=F(z')
+\]
+is geometrically connected of bounded genus. The maps to \(E^d\)
+and to either **one** of \(E,A\) are
+\[
+       f_1=(z,y),\qquad f_2=(z',y')\quad\text{or}\quad
+       f_2=(v',(w_0/y)y').
+\]
+They have degrees 2 and \(D_2=O(1)\). Changing the sign of \(y'\)
+negates only the second map, hence both mixed push-pulls vanish
+(the groups of homomorphisms have no torsion). All these assertions
+also hold with sides interchanged, by using the inverse ratio and
+scaling the other abscissa at infinity.
+
+For subgroups of indices \(b_1,b_2\) in the two finite groups the
+number of rational curve points satisfying both conditions is
+\[
+             \ll (p+1)/(b_1b_2)+\sqrt p.                       \tag{2}
+\]
+The bounded constant here allows even a disconnected pullback.
+To see this, use the product of the two quotients of Frobenius
+minus identity as in the [subgroup count](HECKE_KUMMER_INFINITE.md#counting-in-cyclic-subgroups).
+Its finite constant kernel has order \(b_1b_2\) prime to \(p\).
+On pullback to the curve the number of geometric components is
+the index of the geometric monodromy subgroup. This equals the
+number of kernel characters trivial on that subgroup. Their
+associated line bundles are distinct in the dual isogeny kernel
+and become trivial on the curve. Indeed pushing out the torsor
+by a character gives its character line bundle, and trivial
+geometric monodromy gives the trivial torsor there. Any such pair
+of classes is killed on the first side by 2 and on the second by
+\(D_2\), by pushing their pullback sum to the two factors. Thus
+there are at most \(4D_2^2\) components. Each Frobenius-stable
+component of degree \(h\) has genus \(1+h(g-1)\) for base genus
+\(g\), and the other components have no rational points. Sum the
+Hasse–Weil bounds and divide by \(b_1b_2\), the number of rational
+lifts of a satisfying point. This proves (2). For an input subgroup
+alone of odd index the component count is one by the same argument
+and the main term is exact up to \(O(\sqrt p)\).
+
+Take the first point's cyclic subgroup of order
+\(k\ge\sqrt{x}L^{1/4}\). Inclusion-exclusion for its generators
+alone gives
+\[
+     \frac{(p+1)k}{\#E^d(\mathbb F_p)}
+          \frac{\varphi(k)}{k}+O(2^{\omega(k)}\sqrt p)
+                   \gg k L^{-o(1)}
+\]
+rational curve points. For either output let \(m'\mid n'\)
+be its invariant factors. To exclude output orders below
+\(n'/\sqrt L\), take the union of subgroups killed by
+\(j\mid n'\), \(j<n'/\sqrt L\). Each has index at least
+\(n'/j>\sqrt L\). Discarding the input generator requirement
+but retaining its subgroup, (2) bounds the loss per output by
+\[
+                O\big(\tau(n')(k/\sqrt L+\sqrt p)\big)
+                   =k\,O(L^{-1/4+o(1)}),
+\]
+where the ratio to the generator main term is
+\(O(L^{-1/4+o(1)})\). Delete also boundedly many points at poles
+and excluded chart values. The surviving input differs from
+the proposed first point by a unit scalar, and both outputs
+belong together to \(C_p\) by the direction count. Stability under
+\(T\) and the scalars now puts the original pair in \(C_p\).
+
+On either side there
+are at most \(m\sqrt{x}L^{1/4}\tau(n)\le x^{3/4}L^{-3/4+o(1)}\)
+elements of smaller order. Taking the product proves the claimed
+bound. In particular every remaining component has this same
+restriction on its points, regardless of how its twist changes.
 
 ## Separation and precision
 

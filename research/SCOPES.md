@@ -116035,7 +116035,7 @@ Tracked obligations from the catalogue:
 
 [Independent alternating actions on large Kummer orbits at positive density](arithmetic/HECKE_KUMMER_UNIFORM.md)
 
-**Exact scope:** For each of two positive natural density prime sets the direction orbit on the sign quotient has (1−o(1))p²/2 points. The joint actions restricted to these orbits contain independent alternating permutations and even sign flips on every finite selection from either set. Smaller orbits are not excluded.
+**Exact scope:** For each of two positive natural density prime sets the direction orbit on the sign quotient misses o(p^(3/2)) points of the core. Both orders at every missed affine point are at most p^(1/2+o(1)). The joint actions restricted to these orbits contain independent alternating permutations and even sign flips on every finite selection from either set. Smaller orbits are not excluded.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

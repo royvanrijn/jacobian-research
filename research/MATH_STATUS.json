@@ -170166,7 +170166,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
               "locator": "Theorem (Single intersections)."
             }
           ]
@@ -170175,7 +170175,7 @@
           "id": "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
           "title": "Independent alternating actions on large Kummer orbits at positive density",
           "state": "proved",
-          "scope": "For each of two positive natural density prime sets the direction orbit on the sign quotient has (1−o(1))p²/2 points. The joint actions restricted to these orbits contain independent alternating permutations and even sign flips on every finite selection from either set. Smaller orbits are not excluded.",
+          "scope": "For each of two positive natural density prime sets the direction orbit on the sign quotient misses o(p^(3/2)) points of the core. Both orders at every missed affine point are at most p^(1/2+o(1)). The joint actions restricted to these orbits contain independent alternating permutations and even sign flips on every finite selection from either set. Smaller orbits are not excluded.",
           "canonical_source": "arithmetic/HECKE_KUMMER_UNIFORM.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/kummer_intersection_431.gp",
           "artifact_hash": "sha256:b823247049004c860153ab918eadf8b6ab39faf338a17d0a00cfc6717205ab29",
@@ -170193,7 +170193,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
               "locator": "Theorem (Uniform direction orbit)."
             }
           ]
@@ -170220,7 +170220,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
               "locator": "Theorem (Simultaneous local regions)."
             }
           ]
@@ -170247,7 +170247,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
               "locator": "Proposition (Mixed ramified targets)."
             }
           ]
@@ -522902,11 +522902,11 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
             "locator": "Comparison and open questions"
           }
         ],
-        "next_action": "Reach leftover small-order points from the large direction orbit and control one-origin targets with shared surviving orders. At split primes supply the ordinary disks. At 61 and 8689 treat the opposite ramified types and remaining unit products including 2G+T at valuation one."
+        "next_action": "Handle pairs of orders at most p^(1/2+o(1)) outside the direction orbit and control one-origin targets with shared surviving orders. At split primes supply the ordinary disks. At 61 and 8689 treat the opposite ramified types and remaining unit products including 2G+T at valuation one."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -526999,7 +526999,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
             "locator": "Replay"
           },
           {
@@ -527028,7 +527028,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
             "locator": "The component and its size, application of Ford's Theorems 6 and 1(v)"
           }
         ]
@@ -527047,7 +527047,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
             "locator": "Replay"
           }
         ],
@@ -817547,7 +817547,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
           "locator": "Theorem (Single intersections)."
         }
       },
@@ -817558,6 +817558,7 @@
           "ARITH-HECKE-KUMMER-431-INTERSECTION",
           "EXT-HECKE-KUMMER-431-FORD",
           "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-KUMMER-431-INFINITE",
           "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
           "SRC-HECKE-KUMMER-431-PERMUTATIONS"
         ],
@@ -817566,7 +817567,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
           "locator": "Theorem (Uniform direction orbit)."
         }
       },
@@ -817585,7 +817586,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
           "locator": "Theorem (Simultaneous local regions)."
         }
       },
@@ -817602,7 +817603,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
           "locator": "Proposition (Mixed ramified targets)."
         }
       },
@@ -1314643,7 +1314644,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "19deb75599f773f58db7d46686a86fbd011c80eaba9f80a7ad0bf22622b1ffdd",
+          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-INTERSECTION",
@@ -1314693,7 +1314694,7 @@
             {
               "locator": "Theorem (Simultaneous local regions).",
               "kind": "theorem",
-              "line": 44,
+              "line": 45,
               "title": "Theorem (Simultaneous local regions).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-LARGE-REGIONS"
@@ -1314703,7 +1314704,7 @@
             {
               "locator": "Proposition (Mixed ramified targets).",
               "kind": "proposition",
-              "line": 441,
+              "line": 560,
               "title": "Proposition (Mixed ramified targets).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION"
