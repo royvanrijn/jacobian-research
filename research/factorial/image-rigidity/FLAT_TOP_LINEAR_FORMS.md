@@ -28,8 +28,14 @@ Here are the distinctions that matter for longer runs.
   for two groups in every dimension.
 * In the binary quadratic family the maximum is two at **every** start.
   For every binary degree, adjacent zeros occur both near fixed limits and
-  along escaping sequences as the order grows. Three consecutive zeros
-  cannot stay in a compact set of coefficients as the order grows.
+  along escaping sequences as the order grows. For \(D\ge3\) the pair
+  classification extends through separations of order \(\sqrt m\)
+  up to a small multiple of \(m\) in the scaled variables. Throughout
+  this range triples are eventually excluded.
+* For the binary cubic the maximum is two through start 10000 and
+  whenever any of \(m+1,m+2,m+3\) is prime. Along any sequence of
+  triples with growing starts, both nodes would have linear size and
+  one would approach the scaled Laguerre zero set.
 * In every dimension an explicit window works for arbitrary coefficients.
   If \(s\) counts the distinct values among **all** \(a_i\), including zero
   when present, its length is \(n+s+(D-1)s^2\), improved to \(n+s\)
@@ -527,14 +533,467 @@ starting at \(m\ge1\) would give \(F=P+O(t^{m+L})\) with
 \(P\) has degree at most \(m+L-1\) and vanishes through that degree.
 This contradiction proves (6).
 
+## Binary pairs up to a small multiple of the order
+
+**Theorem 7 (Moving pairs and the three-moment window).**
+Write \(a=Dh,\ b=Dk,\ h=c+z,\ k=c-z\).
+There are absolute constants \(\epsilon,\eta>0\) and \(m_0\) with
+the following properties for \(m\ge m_0\) and every integer \(D\ge3\).
+
+* There is no triple with \(\max(|h|,|k|)\le\epsilon m\).
+* Every adjacent zero pair there has real \(c\), purely imaginary \(z\)
+  and a unique nonzero integer label \(l\) defined below. For each
+  \(0<|l|\le\eta m\) there is exactly one ordered pair in the disc
+  with that label. Interchanging the nodes negates \(l\).
+* Uniformly for the pairs in the disc, with \(c_*=(D-2)/(D-1)\),
+  \[
+  \begin{split}
+   z&=\pi i l\left(1+O((1+l^2)/m^2)\right),\\
+   c&=c_*-\frac{2(D-2)}{3D}\frac{\pi^2 l^2}{m}
+             +O\left(\frac1m+\frac{l^2}{m^2}+\frac{l^4}{m^3}\right).
+  \end{split}                                                     \tag{11}
+  \]
+  In particular for the cubic and \(l/\sqrt m\to\tau\), the midpoint
+  tends to \(1/2-2\pi^2\tau^2/9\) and \(z-\pi i l\to0\).
+
+The logarithm keeps the oscillation of the endpoints separate from the
+motion of the midpoint. The estimates below apply even when the moments
+themselves are exponentially large or small. Compare the bounded-set
+remainder in Long and Le Blanc, Proposition 2.3, cited above.
+
+### A uniform logarithmic expansion
+
+Use \(H_m\) of Proposition 1 with \(n=2\). Put \(y=1/m\) and
+\[
+ L_m(h)=\log(H_m(Dh)/H_m(0)),\quad L_m(0)=0,\qquad
+ p_m(X)=L_m'(mX).
+\]
+In the matrix of Proposition 1 the Hermitian part is the real diagonal,
+whose largest entry is \(-(D-2)m-2\). Testing an eigenvector shows
+that every zero of \(H_m(DmX)\) has real part at most \(-1/3\).
+Thus the logarithm exists for \(|h|<m/3\), and the sum over its
+\(m+1\) roots bounds the coefficient of \(X^j\) in \(p_m\) by
+\(2\cdot3^{j+1}\) in modulus.
+
+The row coefficients give
+\(w H_m''+(1-\sigma-w)H_m'+(m+1)H_m=0,\ \sigma=Dm+3\).
+Hence
+\[
+ yX p_m'+X p_m^2-(D+2y+DX)p_m+D(1+y)=0.
+\]
+Use the rational functions
+\[
+ P_0(Y)=\frac{1+Y}{1+2Y/D},\qquad
+ P_j(Y)=\frac{\sum_{i=0}^{j-1} P_i(Y)P_{j-1-i}(Y)-D P_{j-1}(Y)}
+                     {D+(2-j)Y}.
+\]
+These are the coefficients at \(Y=y\) for the low indices needed
+below. In particular we never divide at the resonance \(j=Dm+2\).
+
+Let \(u=c/m,\ v=z/m\) and take the normalized logarithmic difference
+\[
+ A_m(u,v)=\frac12\int_{-1}^1 p_m(u+t v)\,dt .
+\]
+For \(s_i=m/(m+i),\ i=0,1,2\), write \(A^{[i]}=A_{m+i}(s_i u,s_i v)\).
+They are the chord averages with the physical nodes held fixed.
+Set \(B_m\) and \(C_m\) equal to the first and second ordinary
+divided differences of these values in \(s\) at \(s_0,s_1\) and
+\(s_0,s_1,s_2\), respectively.
+
+Here is a justification of uniform Taylor estimates even after those
+divisions. For \(J=\lfloor m/2\rfloor\) use the same approximation
+for all three values, evaluated at \(s=s_i\),
+\[
+ T(s)=\frac12\int_{-1}^1\sum_{j=0}^J P_j(sy)s^j(u+tv)^j\,dt.
+\]
+On a sufficiently small fixed polydisc in \(u,v\) the omitted tails
+are \(O(\rho^m)\) for some \(\rho<1\), by the root bound. Divided
+differences cost at most \(O(m^2)\), still exponentially small.
+For \(|Y|\le 1/(j+1)\), all the denominators defining
+\(P_i(Y)\), \(1\le i\le j\), have modulus at least \(D-1\).
+The recurrence gives \(|P_j(Y)|\le K^{j+1}\) for an absolute \(K\) by using
+the coefficients of the analytic solution
+\(U=6+2X(U+U^2)\) as majorants. Consequently \(T\) is uniformly
+bounded on \(|s|\le2\) for small \(u,v\) (use \(|sy|\le2/m\)
+for \(j\le J\), with the same denominator bound since
+\(|2-i|\,2/m\le1\)). Its tail starting at \(j=3\) is
+\(O((|u|+|v|)^3)\) there. Cauchy's integral formula on \(|s|=2\)
+bounds the first two divided differences by a constant times the
+same supremum. The first three terms can be Taylor expanded in \(sy\)
+with uniform remainders. These estimates also give uniform bounds
+on derivatives in \(u,v\) on a smaller polydisc.
+
+In detail, for \(r=|u|+|v|+y\), we have
+\(T(s)=1+sL+s^2Q+O(r^3)\), where
+\[
+ \begin{split}
+ L&=((D-2)y-(D-1)u)/D,\\
+ D^2 Q&=-2(D-2)y^2-(D^2-5D+5)yu
+           +(D-1)(D-2)(u^2+v^2/3).
+ \end{split}
+\]
+Indeed \(P_1=(P_0^2-DP_0)/(D+Y)\) and
+\(P_2=(2P_0-D)P_1/D\). Thus
+\[
+ A_m=1+L+Q+O(r^3),\quad B_m=L+2Q+O(r^3),\quad C_m=Q+O(r^3).       \tag{12}
+\]
+The term \((s_1-1)Q\) in the first difference is absorbed in the error.
+
+### Solving the two equations
+
+For small \(u,v\) the averages are near one, excluding a zero on the
+diagonal. Off it the row vanishes exactly when
+\(z A^{[i]}=\pi i_{\mathbb C} l_i\) for an integer \(l_i\), where
+\(i_{\mathbb C}=\sqrt{-1}\). The logarithms use the branch fixed
+at zero. Since \(z=mv\) and (12) bounds the divided differences,
+\(|z(A^{[i]}-A^{[0]})|=O(|v|r)\). Shrinking the polydisc makes this
+less than \(\pi\). Thus a pair has one nonzero label \(l\), and
+the two equations are exactly
+\[
+ B_m=0,\qquad v A_m=\pi i_{\mathbb C} l/m .                       \tag{13}
+\]
+A triple must also have \(C_m=0\).
+
+The map \((u,v)\mapsto(B_m,v A_m)\) has derivative uniformly close
+to \(\operatorname{diag}(-(D-1)/D,1)\) on a sufficiently small fixed
+ball for large \(m\). This follows from (12) at the origin by Cauchy's
+estimate on radius \(y\), and the uniform second derivative bounds
+above throughout the ball. Its value at the origin is \(O(y)\).
+Subtracting the residual times the inverse diagonal from the variables
+therefore gives a contraction of Lipschitz constant at most \(1/2\).
+It maps a closed ball of radius \(b\) to itself if the displacement
+at zero is at most \(b/2\). Choose \(\epsilon\) so the coefficient
+disc lies in the injectivity ball, then a smaller ball contained in
+the coefficient disc and \(\eta\) so this displacement condition
+holds there. This gives existence and uniqueness as stated.
+Conjugation followed by interchange takes \((u,v)\) to
+\((\bar u,-\bar v)\) and preserves (13), proving the reality assertions.
+
+Now \(u=c_* y+O(r^2)\), hence \(r=O(y+|v|)\). Substituting into
+(12) gives
+\[
+ C_m=\frac{D-2}{3D^2}\big((D-1)v^2-3y^2\big)+O(r^3).             \tag{14}
+\]
+Since \(|v|\gg y\) by (13) and \(v\) is imaginary, the leading term
+is negative with magnitude at least a fixed multiple of \(r^2\).
+This excludes triples. For (11), (12) first gives \(A_m=1+O(r^2)\)
+and the formula for \(z\). In \(B_m\) one may sharpen the cubic error
+after substitution to \(O(y^3+y|v|^2+|v|^4)\). Indeed the degree-three
+terms of \(T\) are even in \(v\), \(u=O(y+|v|^2)\), and the tail
+starting at degree four is bounded as above with 4 replacing 3.
+Replacing \(u\) by \(c_*y\) inside \(Q\) costs the same error.
+Solving \(L=-2Q\) up to this error and replacing \(v\) by
+\(\pi i_{\mathbb C}l/m\) in the square gives (11).
+
+## Where a cubic triple would have to lie
+
+For the rest of the note take \(D=3,\ N=m+1\), and use the degree as
+subscript:
+\[
+ Z_N(w)=\sum_{j=0}^N\binom Nj(2N)_j w^{N-j}.
+\]
+Thus \(Z_N\) here is \(H_m\), distinct from the quadratic sequence
+in Theorem 4. We return to the unscaled coefficients \(a,b\).
+
+**Theorem 8 (Localization at linear size).**
+Along any sequence of cubic triples with \(N\to\infty\),
+\[
+ |a|\asymp N,\qquad |b|\asymp N,\qquad
+ \min_{w\in\{a,b\}}\operatorname{dist}(w,\{Z_N=0\})=o(N).
+                                                                    \tag{15}
+\]
+In particular at least one of the normalized nodes approaches the
+rectangle \([-3,-1]+i[-2\sqrt2,2\sqrt2]\). This conclusion concerns
+distance to the set, allowing the choice of node to vary.
+
+Only the logarithmic derivative and one exact step in degree are needed.
+For comparison, [Kuijlaars and McLaughlin, Theorem 7.1 and Corollary 7.3](https://arxiv.org/pdf/math/0204248)
+give asymptotics and zero localization for \(L_N^{(\alpha_N)}(Nx)\)
+when \(\alpha_N<-N,\ -\alpha_N/N\to A>1\), including the present
+\(\alpha_N=-3N\) since \(Z_N=(-1)^N N! L_N^{(-3N)}\).
+One needs a comparison at the same two nodes through three orders.
+We give a direct argument without using those asymptotics.
+
+### The two steps in the ratio
+
+Put \(g_N(x)=Z_N'(Nx)/Z_N(Nx)\) and
+\(R_N(x)=Z_{N+1}(Nx)/(N Z_N(Nx))\). In the following formulas \(w=Nx\).
+Set
+\[
+ b_N(w)=(N+1)w-(3N+1)(3N+2),\quad
+ A_N(w)=\frac{2N(3N+2)w-3N b_N(w)}{2N(2N+1)},\quad
+ B_N(w)=\frac{w b_N(w)}{2N(2N+1)}.
+\]
+Then \(Z_{N+1}=A_N Z_N+B_N Z_N'\). For instance, for a gamma
+variable \(X\) of shape \(2N\) and rate one put
+\(I_j=E[X^j(X+w)^{N+1}]\). Integration by parts gives
+\(I_0=(w+3N)Z_N-wZ_N'\),
+\(I_1=(3N+1)I_0-w(N+1)Z_N\) and
+\(I_2=(3N+2-w)I_1+2NwI_0\).
+Use \(I_2=2N(2N+1) Z_{N+1}\).
+Also
+\[
+ x g_N^2-(3+x)g_N+1=-(xg_N'+g_N)/N.                             \tag{16}
+\]
+
+On a fixed disc free of scaled zeros along a subsequence, \(g_N\)
+and its derivatives are locally bounded, by the sum of simple
+fractions with residues \(1/N\). After passage to a subsequence
+\(g_N\to g\) locally uniformly there, with \(xg^2-(3+x)g+1=0\).
+The factor \(2xg-(3+x)\) cannot vanish there since its square is
+\(x^2+2x+9\) with simple zeros. Subtract the limiting equation in
+(16) and divide by \(x(g_N+g)-(3+x)\) to obtain
+\(g_N=g+g_1/N+O(N^{-2})\), locally uniformly, with
+\(g_1=-(xg'+g)/(2xg-3-x)\). Indeed the first subtraction gives
+\(O(1/N)\) also for derivatives on smaller discs, and repeating
+the substitution gives the displayed remainder.
+
+Writing \(t=xg\), this gives
+\[
+ x=\frac{t(3-t)}{1-t},\qquad
+ R_N(x)=R(x)+R_1(x)/N+O(N^{-2}),\qquad
+ R(x)=\frac{3x+27+(x-9)t}{4}=\frac{(3-t)^3}{4(1-t)}.             \tag{17}
+\]
+Here \(t=1\) is impossible by its quadratic, and \(t=3\) would give
+\(x=0\) where \(t=0\). Thus \(R\ne0\). The expansion coefficient
+\(R_1\) depends only on the chosen analytic branch and \(x\), by the
+rational formulas for \(A_N,B_N\). The next row has no zero on
+smaller discs, and differentiating the ratio gives
+\[
+ g_{N+1}(Nx/(N+1))=g_N(x)+R_N'(x)/(N R_N(x)).
+\]
+It therefore uses the same branch and the same expansion functions
+in its own scaled variable. In particular
+\[
+ N\big(R_{N+1}(Nx/(N+1))-R_N(x)\big)\longrightarrow -xR'(x).    \tag{18}
+\]
+
+### Excluding two regular nodes
+
+For any adjacent pair the larger modulus is \(O(N)\). To see this,
+all scaled roots lie in the stated rectangle by Proposition 1:
+the real part follows from the diagonal and the imaginary part from
+the row sums of the skew-Hermitian part divided by \(i\).
+If \(|a|/N\to\infty\), equality of the monic values forces
+\(|b|/N\to\infty\) by the product of distances to those roots.
+There \(R_N(x)=x+O(1)\) uniformly, using \(g_N=1/x+O(1/x^2)\)
+in the exact step. More explicitly \(R_N(x)-x\) is analytic at
+infinity and uniformly bounded on a fixed enclosing circle, so its
+divided difference at \(x,y\) is \(O(1/|xy|)\) for both large,
+by its Laurent series. Thus the divided difference of \(R_N\)
+cannot vanish. Adjacent zeros would force it to vanish, including
+the derivative condition at coincident nodes.
+
+Pass to limits \(x,y\) of \(a/N,b/N\). If both stay a positive
+distance from the scaled roots, (17) and (18) show that the two
+values of \(R\) and the two values of \(xR'(x)/R(x)\) agree.
+In terms of \(t\) the latter function is
+\(2t^2/(t^2-2t+3)\). Distinct parameters \(t,u\) would therefore
+satisfy \(3(t+u)=2tu\). But with \(\mathcal R(t)=(3-t)^3/(4(1-t))\),
+\[
+ \mathcal R(t)-\mathcal R(3t/(2t-3))
+  =\frac{t^3(t-3)^3}{(t-1)(t+3)(2t-3)^2},
+\]
+which cannot vanish for such a pair. The denominators are nonzero
+by the relation and \(t,u\ne1\). Equal parameters imply \(x=y\).
+On one common disc the vanishing divided difference of \(R_N\)
+now gives \(R'(x)=0\), hence \(t=x=0\) by (17). This contradicts
+Theorem 7. This proves the distance assertion.
+
+### Excluding just one sublinear node
+
+Suppose \(x=0\), so \(y\) lies in the rectangle by the preceding
+argument. At the second node the two successive ratios must both
+tend to \(27/4\) by equality with the first node, where neither
+denominator vanishes. The first step has limiting coefficient
+\(y(y-9)/4\ne0\) on \(g_N\), so the latter is bounded there.
+The exact transfer on the column \((Z_N,Z_N')\),
+with output divided by \(N\), is
+\[
+ T_N(w)=\frac1N\begin{pmatrix}
+ A_N & B_N\\
+ A_N'-NB_N/w & A_N+B_N'+(1+(3N-1)/w)B_N
+ \end{pmatrix}.
+\]
+This follows from the row equation. Both successive matrices at \(b\)
+tend to the same matrix \(T\), with first row
+\((\alpha,\beta)=((3y+27)/4,y(y-9)/4)\) and second row
+\((-\beta/y,\alpha+(1+3/y)\beta)\).
+Normalize the initial column by \(Z_N(b)\) and take a convergent
+subsequence with limit \(v=(1,g)^{\mathsf T}\).
+The first coordinates of \(v,Tv,T^2v\) are \(1,r,r^2\) for
+\(r=27/4\). Since \(\beta\ne0\), the first coordinates of a vector
+and its image determine the vector. Thus \(Tv=rv\).
+This gives \(yg^2-(3+y)g+1=0\) and (17) with \(t=yg\).
+The equation \(\mathcal R(t)=27/4\) gives \(t^2(t-9)=0\),
+so \(y=0\) or \(27/4\), both impossible. Interchanging the nodes
+proves (15).
+
+## Cubic triples at specified starts with unrestricted coefficients
+
+**Theorem 9 (Prime in the three degrees).**
+If one of \(m+1,m+2,m+3\) is a prime \(p\ge23\), the maximum
+binary cubic run at \(m\) is two.
+
+We use only Theorem 2 for attainability and algebraicity.
+For a triple write
+\[
+ [F]=[a,b]F,\qquad D_j=[w^j],\qquad
+ [Z_N]=[Z_{N+1}]=[Z_{N+2}]=0 .
+\]
+Here the brackets on \(w^j\) denote a divided difference, including at
+\(a=b\). Choose any extension of the valuation \(v_p(p)=1\) to the
+coefficient field. For every prime the nodes are integral there.
+Indeed if \(s=\min(v_p(a),v_p(b))<0\), scale both by an element of
+valuation \(s\) and reduce the divided differences after dividing out
+the leading scale. Only the leading monomials remain. At two residue
+nodes, at least one nonzero, the divided differences of two consecutive
+powers cannot both vanish. For distinct nodes this follows by taking
+ratios, and for coincident nodes by differentiation. Both nodes zero
+in characteristic zero are already excluded by the positive linear
+coefficients.
+
+Modulo \(p\), \(Z_p=w^p\). Hence for \(s=0\) the reductions must
+coincide at a unit. If \(Z_{p+1}\) occurs, its reduction
+\(w^p(w+2)\) has nonzero derivative there. Otherwise use
+\(Z_{p-j}\equiv w^p P_j(1/w)\) at units for \(j=1,2\), with
+\[
+ P_1=t+2t^2+2t^3,\qquad P_2=t^2+8t^3+36t^4+96t^5+120t^6.
+\]
+Only indices through \(2j\) survive in the row. The remainder of
+\(P_2'\) modulo \(P_1'\) is \(-(22t+4)/3\), and
+\(P_1'(-2/11)=57/121\), excluding simultaneous derivatives for
+the primes stated.
+
+Suppose \(s>0\). If the coefficient of \(w^e\) has valuation \(v_e\),
+the corresponding divided difference has valuation at least
+\(v_e+(e-1)s\). When one index uniquely minimizes this expression,
+its power must have vanishing divided difference at the scaled residue
+nodes. The constant term is always omitted.
+
+* In \(Z_p\) every interior coefficient has valuation at least two,
+  by the binomial and rising factorial factors. The unique minimizing
+  exponent is \(p\) for \(s<2/(p-1)\). It forces equal nonzero
+  scaled residues.
+* In \(Z_{p-j}\) for \(j=1,2\), the lowest unit exponent is \(p-3j\),
+  and every lower positive coefficient has valuation one. Thus that
+  exponent uniquely minimizes up to \(s<1/(p-3j-1)\), and exponent
+  one uniquely minimizes above that threshold.
+* In \(Z_{p+1}\), the lowest unit exponent is \(p\) and the coefficient
+  of \(w\) has valuation one. Above \(1/(p-1)\), exponent one
+  uniquely minimizes.
+
+For \(N=p-1\) or \(p-2\), \(Z_{p-1}\) immediately rules out
+\(s>1/(p-4)\). Below that threshold its exponent \(p-3\) rules
+out the equal scaled residues forced by \(Z_p\). At equality use
+\(Z_{p-2}\) if present, with exponent \(p-6\), or \(Z_{p+1}\)
+with exponent one.
+
+For \(N=p\) we have \(s\le1/(p-1)\), equal nonzero scaled residues,
+and \(v_p(D_p)\ge2\) by the interior coefficients of \(Z_p\).
+For \(Z_{p+1},Z_{p+2}\), denote the coefficients of \(w^p\)
+by \(u_1,u_2\). Their contributions \(u_jD_p\) have valuation at least two. The terms above \(w^p\) are respectively
+\(w^{p+1}\) and \(w^{p+2}+q w^{p+1}\), \(q=2(p+2)^2\equiv8\).
+Below \(w^p\) the nonconstant terms modulo \(p^2\) have the forms
+\[
+ \begin{split}
+ Z_{p+1}:&\quad -3p w+(p/6)w^3+p w^4 F(w),\\
+ Z_{p+2}:&\quad -3p(8w+w^2)+p w^6 G(w),
+ \end{split}
+\]
+with integral local coefficients. Indeed in row \(p+j\) at exponent
+\(e<p\) the binomial contributes a factor \(p\) for \(e>j\),
+and the rising factorial contains \(3p\) for \(e<3j\).
+For \(1\le e\le j\) the product after removing \(3p\) from
+the rising factorial reduces to \(-(2j)_{j-e}\) by the product of
+the nonzero residues. At \(j=1,e=3\) the factors after division
+by \(p\) in the binomial are \(-1/6\) and \(-1\).
+
+Use \(D_{p+j}=a^p D_j+b^j D_p\). The first row above gives
+\(a^p-3p+(p/6)D_3\) of valuation at least
+\(\min(2,1+3s)\). It follows that \(ps=1\).
+The second gives \((8+a+b)(a^p-3p)\) of valuation at least
+\(\min(2,1+5s)\), since \(v_p(a^p)=1\).
+But \(8+a+b\) is a unit and \(v_p(D_3)=2s\) by equality of the
+scaled residues. These two estimates are incompatible. This proves
+Theorem 9.
+
+### A modular test using short rows
+
+**Theorem 10 (Finite cubic range).**
+The maximum binary cubic run is two at every start \(1\le m\le10000\).
+Together with Theorem 9 this also proves the same assertion whenever
+any of \(m+1,m+2,m+3\) is prime.
+
+Here is the certificate criterion, valid without a cutoff on \(N\).
+Choose \(5\le\ell<N\) with \(2N+\ell=kp\) for \(k=1\) or \(2\)
+and a prime \(p>N+2,\ p>3\). Put \(d=N-\ell\).
+Modulo \(p\) the three rows are
+\[
+ Z_{N+i}(w)=w^d A_i(w),\qquad
+ A_i(w)=w^{3i}\sum_{j=0}^{\ell-2i}
+   \binom{N+i}j(2N+2i)_j w^{\ell-2i-j}\quad(0\le i\le2).
+\]
+Indeed \(kp\) is the only multiple of \(p\) in each rising interval
+through \(3(N+i)-1\), and has valuation one. The binomials are units.
+Thus the lowest unit exponent of each row is \(d+3i\), with all
+lower positive coefficients of valuation one.
+
+The argument of Theorem 9 excludes \(s<0\). For \(s>1/(d+5)\)
+the last row has unique minimum at exponent one. For
+\(0<s\le1/(d+5)\) the first two have unique minima at \(d,d+3\),
+including when \(d=1\). These exponents are coprime since
+\(d=3N-kp\) is prime to three, so the two divided differences
+cannot vanish after scaling. It remains to rule out \(s=0\).
+
+Require gcd one for the three \(A_i\), and separately for the three
+\(d A_i+w A_i'\). These tests exclude one zero residue and the
+coincident unit case. For distinct units \(x,y\) with common values
+of the rows at the two points, both polynomials
+\[
+ F_j(x,y)=\frac{A_0(x)A_j(y)-A_j(x)A_0(y)}{x-y},\qquad j=1,2,
+\]
+must vanish. Take their resultant in \(y\), requiring it to be
+nonzero, remove all factors \(x\), and retain the product \(r(x)\)
+of all distinct irreducible factors. Both residues must be roots of
+\(r\) by symmetry. It suffices to find a linear combination
+\(V=x^d(A_0+h A_1+h^2 A_2)\) whose powers from zero through
+\(\deg r-1\) span \(\mathbb F_p[x]/(r)\). Then \(x\) itself is
+a polynomial in \(V\) on this set, excluding distinct residues with
+the same values. Degree at most one needs no rank test. Extra roots
+of the resultant can only make the sufficient criterion harder.
+
+The [exact checker](flat_top_binary_cubic_triples.py) uses the first
+successful \(\ell\le60\) and \(1\le h\le4\) for \(26\le m\le10000\).
+For starts 1 through 25 it uses primes above \(3(N+2)\) and takes
+the gcd of the projections from the first and second divided differences
+and from the first and third. Gcd one excludes a common point.
+The inputs are generated by the displayed formulas. The controls include
+direct binomial expansion, agreement of both methods on overlapping
+starts, invalid parameters and a deliberately nonseparating square.
+
+Run from the root with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0:
+
+```sh
+.venv/bin/python research/factorial/image-rigidity/flat_top_binary_cubic_triples.py
+```
+
+The internal run passed all controls and certified 25 direct and 9975
+shortened cases. The largest successful \(\ell\) used was 39.
+No general existence of a successful prime is asserted.
+
 ## Remaining question
 
 For \(r\) nonempty independently weighted groups and any unused
 coordinates, can \(r+1\) consecutive moments vanish? The finite
 test in Theorem 2 depends on the start and the multiplicities.
-Theorem 5 leaves escaping binary triples for \(D\ge3\) as a specific
-obstruction to extending the compact argument. Counting free scalars
-in an arbitrary subfamily cannot suffice, as the special lines after
+For the binary cubic, the remaining starts exceed 10000 with
+\(m+1,m+2,m+3\) all composite. For an unbounded sequence, (15)
+leaves the region near the scaled Laguerre zeros. The next analytic
+step is to compare both columns of the transfer matrix there, retaining
+both oscillating contributions and the transition at the endpoints.
+The ratio expansion (18) alone requires a fixed zero-free disc.
+Counting free scalars in an arbitrary subfamily cannot suffice, as the special lines after
 Proposition 1 show. The group structure is part of the question.
 All proofs here are internal. No independent review, formal verification
 or priority claim is implied.

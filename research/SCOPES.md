@@ -44682,7 +44682,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
-**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. The general upper window depends on n, D and the number of distinct coefficient values.
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -60487,6 +60487,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The first two divided differences in reciprocal order use a locally uniform expansion through fourth order. The D=2 triple exclusion is a separate result.
+
+### FACTORIAL-FLAT-TOP-BINARY-MOVING-PAIRS
+
+[Adjacent binary pairs and exclusion of triples up to a small multiple of the order](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For n=2 and integers D>=3, write a=D(c+z), b=D(c-z). Uniformly for sufficiently large m and max(|a|,|b|)<=epsilon D m for some absolute epsilon>0, adjacent zeros have real midpoint c, imaginary z and a unique nonzero integer label l. Every 0<|l|<=eta m for some absolute eta>0 gives exactly one such pair. Equation (11) gives both coordinates through the square-root transition. No three consecutive zeros occur in this region.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uniformly truncated logarithmic derivative recurrence, two divided differences and local inversion, with no numerical cutoff claimed.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCALIZATION
+
+[Both nodes of a cubic triple must have linear size and one must approach the scaled Laguerre zeros](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y), along any sequence of triples starting at m tending to infinity both moduli are comparable to N=m+1 and the smaller distance of a,b to the zeros of the monic completion of degree N is o(N). This is a necessary condition on hypothetical triples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by two successive ratios on zero-free discs and the exact transfer on the remaining mixed case. No asymptotics on the zero set assumed.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME
+
+[Sharp binary cubic window when one of the three degrees is prime and at least 23](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** Over all complex a,b for (x+y)^3+(x+y)(a x+b y), the maximum run at m>=1 is two whenever one of m+1,m+2,m+3 is prime and at least 23.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written p-adic proof, including coincident reductions and the additional congruence when p=m+1. Attainment and algebraicity use the group fibre theorem.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-RANGE
+
+[Sharp binary cubic window through start 10000 and at all starts with a prime among the three degrees](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** Over all complex a,b for (x+y)^3+(x+y)(a x+b y), the maximum run is two at each m=1..10000 and at each m>=1 for which at least one of m+1,m+2,m+3 is prime. The exclusion of triples transfers to characteristic zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact run under CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. All controls, 25 direct and 9975 shortened tests passed. The infinite prime case uses a separate proof. No assurance beyond internal checking.
 
 ### FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW
 
