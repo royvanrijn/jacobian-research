@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 316 open; 101 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 317 open; 101 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69127,6 +69127,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
+
+**Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -117576,6 +117578,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and SageMath 10.9 replay, including the LT8 unit checker. No independent replay, formal verification or external review.
 
+### ARITH-HECKE-THREE-SELMER-PROGRESSION
+
+[Full three-Selmer means 6 and 22/3 and a simultaneous quarter](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The means at t and 2t are 6 and 22/3. The lower relative density of Selmer dimensions (2,1) is at least 1/4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Bhargava v1 on the fundamental discriminants t and −24t separately. No joint distribution or Sha finiteness input.
+
+### ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY
+
+[Simultaneous ranks zero and one with three-torsion in Sha of dimensions two and zero](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/4 for the simultaneous rank pair (0,1) and Sha[3] dimensions (2,0) at t and 2t, using Smith and the stated external rank inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Only the doubled side needs a rank input beyond Smith. Zero divisible two-primary corank there suffices. Alternative via the accepted low-corank converse at three. No independent audit of either preprint proof chain.
+
+### ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA
+
+[Full three-Selmer dimensions in the two ramified squareclasses](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** For E:y²=x³+16, squarefree d prime to three, e=1 for d positive and 0 otherwise, s(−3d)=2r(d)+e at inert three. At split three with d≠1 put a=r(−3d) and q the three-rank after quotienting Cl(K_d) by one prime above three. Then s(−3d)=a+q+1_{a=q+e}. Also s(1)=s(−3)=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local tangent values on the ramified twists and intersection of the Kummer graph with the two global images.
+
+### ARITH-HECKE-THREE-SELMER-SPLIT-MOMENT
+
+[A split-prime character paired with a locally cubical virtual unit](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** In each fixed positive-density congruence family of fundamental discriminants D of one sign split at three, d the squarefree radicand, A=h₃(−3d), B the three-torsion size after quotienting Cl(K_d) by one prime over three, the mean of (A−1)(B−1) is 1/3 by |D|.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Bhargava v1 Theorem 6 with type 111 and 9 dividing c, local factor 1/36, primitive residue fraction 1/4. The two tests concern one quadratic field.
+
+### ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN
+
+[The mean full three-Selmer size is 58/9 for the twists of y²=x³+16](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Squarefree nonzero t of both signs ordered by |t|, E:y²=x³+16. Mean 58/9. Positive and negative means 19/3 and 59/9. The local classes 1, −1, 3, −3 have respective means (6,22/3,6,14/3) for positive and (22/3,6,22/3,46/9) for negative parameters.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using Bhargava v1. The last row uses the restricted character and virtual unit count. No priority claim.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -121025,6 +121097,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; open): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING** (verification; open): Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.
+- **VERIFY-ARITH-THREE-SELMER-AVERAGES** (verification; open): Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.
 
 Tracked obligations from the catalogue:
 
@@ -121269,6 +121342,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH — mathematical; open.** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
+- **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
 
 ## Combinatorics
 

@@ -3461,8 +3461,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Counting elliptic covers on a pencil of binary sextics | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
 | Uniform effective count of split genus-two specializations | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
 | Rational branch changes retaining a geometric Long factor | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
+| Full three-Selmer means 6 and 22/3 and a simultaneous quarter | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
+| Simultaneous ranks zero and one with three-torsion in Sha of dimensions two and zero | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
+| Full three-Selmer dimensions in the two ramified squareclasses | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
+| A split-prime character paired with a locally cubical virtual unit | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
+| The mean full three-Selmer size is 58/9 for the twists of y²=x³+16 | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
 
-**Computed obligations:** 318 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 319 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3729,6 +3734,7 @@ Scope limits:
 - Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 - With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
 - The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
+- For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 
 Tracked obligations (computed states):
 
@@ -3973,5 +3979,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH
 - **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
 - **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
+- **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

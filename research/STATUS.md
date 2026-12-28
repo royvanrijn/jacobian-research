@@ -4650,7 +4650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 318 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 319 unresolved; 103 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8107,6 +8107,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Counting elliptic covers on a pencil of binary sextics](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | proved | Fix any five distinct algebraic points on the projective line. At most 3N⁴ geometric sixth points off the fixed set yield a genus-two double cover with an elliptic map of degree at most N. |
 | [Uniform effective count of split genus-two specializations](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | proved | For five fixed Galois-stable branches over a number field K of degree e, at most 3(aed)^(2a) moving points of degree at most d over K off the five-set give a geometrically nonsimple Jacobian, with a = ack(6,11). Conjugates count separately. Elimination gives a terminating enumeration independent of any a priori height cutoff. |
 | [Rational branch changes retaining a geometric Long factor](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | proved | Across the 52 single marks, a different rational branch gives a geometric factor isogenous to Long’s E precisely in the three LT6 rows and their reflections, with arbitrary scalar. Multiplicity one and optimal geometric degrees 2, 2, 3. No classification of other isogeny classes. |
+| [Full three-Selmer means 6 and 22/3 and a simultaneous quarter](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. The means at t and 2t are 6 and 22/3. The lower relative density of Selmer dimensions (2,1) is at least 1/4. |
+| [Simultaneous ranks zero and one with three-torsion in Sha of dimensions two and zero](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. Lower relative density at least 1/4 for the simultaneous rank pair (0,1) and Sha[3] dimensions (2,0) at t and 2t, using Smith and the stated external rank inputs. |
+| [Full three-Selmer dimensions in the two ramified squareclasses](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | For E:y²=x³+16, squarefree d prime to three, e=1 for d positive and 0 otherwise, s(−3d)=2r(d)+e at inert three. At split three with d≠1 put a=r(−3d) and q the three-rank after quotienting Cl(K_d) by one prime above three. Then s(−3d)=a+q+1_{a=q+e}. Also s(1)=s(−3)=1. |
+| [A split-prime character paired with a locally cubical virtual unit](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | In each fixed positive-density congruence family of fundamental discriminants D of one sign split at three, d the squarefree radicand, A=h₃(−3d), B the three-torsion size after quotienting Cl(K_d) by one prime over three, the mean of (A−1)(B−1) is 1/3 by \|D\|. |
+| [The mean full three-Selmer size is 58/9 for the twists of y²=x³+16](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | Squarefree nonzero t of both signs ordered by \|t\|, E:y²=x³+16. Mean 58/9. Positive and negative means 19/3 and 59/9. The local classes 1, −1, 3, −3 have respective means (6,22/3,6,14/3) for positive and (22/3,6,22/3,46/9) for negative parameters. |
 
 Tracked obligations (computed states):
 
@@ -8351,6 +8356,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH
 - **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
 - **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
+- **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
 
 ## Combinatorics
 
