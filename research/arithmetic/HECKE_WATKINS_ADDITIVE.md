@@ -26,6 +26,12 @@ class-number restriction.
 It strengthens the elementary [class criterion](#cyclic-cubic-image).
 For \(S_3\) the [order-three chart and its twists](HECKE_WATKINS_TAME_TWO.md)
 give \(v_2(m_E)\ge s(E)+\beta-1\) at dyadic defects 3 and 6.
+At dyadic defect 24 with split two-division the
+[paired comparison](HECKE_WATKINS_WILD_TWO.md#the-global-bound-at-split-exceptional-two)
+gives at least this bound for \(S_3\) and
+[the invariant functional](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image)
+gives \(s(E)+u-1\) for cyclic cubic image, with \(u\) all odd
+additive primes.
 
 This is an internal argument. It uses the preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
@@ -861,24 +867,21 @@ are obtained.
 ## Remaining obligations
 
 * The [exact local triples and exceptional bounds](HECKE_WATKINS_WILD_TWO.md)
-  leave orders 4 and 8 for global \(S_3\), and order 24 at exponent
-  7 or with scalar residual semisimplification. At exponent three
-  the local fixed-extension test fails already at conductor 88.
-  The [two-sign cusp comparison](HECKE_WATKINS_WILD_TWO.md#pairing-the-two-weil-extensions)
-  recovers that factor for global \(S_3\) with a local three-cycle.
-* For cyclic image the [invariant argument](HECKE_WATKINS_CYCLIC.md)
-  and its [inert extension](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
-  leave only split 2 at \((8,5),(8,6),(24,3),(24,4),(24,6)\)
-  beyond (7a). The [split exceptional family](HECKE_WATKINS_WILD_TWO.md#the-framed-closure-and-its-top-tor-index)
-  gives \(\gamma=2\) at \(e=24\). The local cost \(c-\gamma\)
-  exceeds two only at \(t=2,\ n=6\), where it is three. The global
-  invariant functional and degree comparison remain to be established,
-  as does the full tangent calculation at \(e=8\).
+  leave orders 4 and 8 for global \(S_3\), and order 24 with
+  nontrivial quadratic local image, including exponent seven.
+  The two-sign comparison covers the one-power losses at conductor
+  88 and at split \(t=2,\ n=6\).
+* For cyclic image the [invariant argument](HECKE_WATKINS_CYCLIC.md),
+  its [inert extension](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
+  and the [split exceptional argument](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image)
+  leave only split 2 at \((8,5),(8,6)\) beyond (7a).
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
   argument and the cusp calculation. For the extensions also
   audit the sign and edge modules, lattice variation, saturated lines,
   marked propagation and integral residue on the elliptic projector.
   Check the opposite-sign flatness and reduction, half-difference
-  at every cusp and split elliptic orders separately.
+  at every cusp and split elliptic orders separately. For the
+  cyclic comparison check the sign mark, the weight-zero top
+  form and the orbit correction in (L2).
   No formal verification or independent replay is claimed.
