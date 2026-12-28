@@ -176527,6 +176527,111 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-THETA-TATE-27",
+          "title": "A signed theta congruence modulo 27 and its correction modulo 81",
+          "state": "proved",
+          "scope": "For squarefree n>0 congruent to 7 modulo 12, c(−n)≡n⁷L(−13,χ₃ₙ) modulo 27 in the Pacetti–Tornaría sign. With S=∂⁷πU₃ℋ₁₄, π retaining indices 1 modulo 3, g−S≡27gP(1−θ(3z)⁴) modulo 81 as full series, including imprimitive terms. The divided difference modulo 3 has a weight-75/2 representative of level 108.",
+          "canonical_source": "arithmetic/HECKE_THETA_TATE.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_tate.gp",
+          "artifact_hash": "sha256:6dec14a9ec1484d53027555ad4a8cd4a686251db554e2d33897b3e5a32f18832",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_tate.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Seventh Rankin–Cohen bracket and Sturm at weight 38, level 324. PARI/GP 2.15.4 checked through 2052 including 108 imprimitive discriminants. No BSD or Selmer input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "locator": "The signed congruence and the next digit, (1)–(4), modular comparison, seven derivatives and Exact replay"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+          "title": "The exact signed normalization of the negative Fermat coefficients",
+          "state": "proved",
+          "scope": "For every positive n congruent to 7 or 3 modulo eight, the coefficient of F₋ is respectively c(−n) or 3c(−n). This identifies the signed c⁰ on the squarefree progression.",
+          "canonical_source": "arithmetic/HECKE_THETA_TATE.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_tate.gp",
+          "artifact_hash": "sha256:6dec14a9ec1484d53027555ad4a8cd4a686251db554e2d33897b3e5a32f18832",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_tate.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact projections at level 1728 through 576 with PARI/GP 2.15.4. The comparison uses no central-value identity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "locator": "Relation to the classical congruence, (5) and Exact replay"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-TATE-SHA",
+          "title": "The theta coefficient tests exponent nine on the Selmer plane",
+          "state": "proved",
+          "scope": "For squarefree n>0 congruent to 7 modulo 12, c(−n)≡n⁷(4L(−1,χ₃ₙ)−6h(−n)) modulo 27. If the imaginary class group has three-rank one, rank zero with Sha[3^∞]≃C₉² on y²=x³−16n³ is equivalent to c(−n)≡±9 modulo 27. Valuation one detects C₃² in rank zero, and vanishing modulo 27 detects full lifting from 27.",
+          "canonical_source": "arithmetic/HECKE_THETA_TATE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the existing scalar comparison and the shifted sum. Full lifting permits rational points.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "locator": "Class numbers and the Selmer plane"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-TATE-DEFECT",
+          "title": "A Hecke Jordan block measures the split trace defect at 81",
+          "state": "proved",
+          "scope": "On indices 3 modulo 4 the mod-three divided discrepancy R satisfies (T(p²)−aₚ)R=δₚg for p>3. The scalar is zero at inert primes and −v² modulo three when p=u²+27v² with 2u=aₚ. It is −1 at 7. This identifies the CM determinant term discarded at 27.",
+          "canonical_source": "arithmetic/HECKE_THETA_TATE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "An identity of Hecke actions on q-expansions. No implication for the fourth Selmer pairing is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "locator": "The trace defect at 81, (6)–(7) and the split Frobenius comparison"
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
+              "locator": "Untwisted matrix (5) and the Frobenius calculation at 7"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS",
           "title": "All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface",
           "state": "proved",
@@ -178327,6 +178432,18 @@
           "source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-THETA-TATE",
+          "kind": "verification",
+          "question": "Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.",
+          "source": "arithmetic/HECKE_THETA_TATE.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-THETA-TATE-81",
+          "kind": "mathematical",
+          "question": "For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?",
+          "source": "arithmetic/HECKE_THETA_TATE.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
           "kind": "verification",
           "question": "Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.",
@@ -178642,7 +178759,8 @@
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.",
         "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.",
         "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.",
-        "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction."
+        "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
+        "The signed conductor-27 comparison holds on the projected Cohen series including its square factors. A weight-75/2 form gives the next digit. The exact Sha test uses three-rank one, and the Hecke defect alone does not determine the Selmer image at 81."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -179085,6 +179203,8 @@
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
+        "VERIFY-ARITH-HECKE-THETA-TATE",
+        "GAP-ARITH-HECKE-THETA-TATE-81",
         "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
         "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
         "VERIFY-ARITH-SERRE-UNMARKED",
@@ -538365,6 +538485,142 @@
         "gap_kind": "verification"
       },
       {
+        "id": "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+        "title": "Theta transformation and prime Sturm bound for the conductor-27 comparison",
+        "scope": "The theta multiplier on Γ₀(4), the even positive lattice theta theorem at ranks two and four, and Sturm’s integral coefficient criterion at a prime on congruence subgroups. The applications use weights 38 and 2 at levels 324 and 1728.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/gangl-modular-forms-lecture7.pdf",
+            "sha256": "2ab0b5adef225118eb876fad3279cd3644980369a8770a8592cc5a579c5da05e",
+            "locator": "Remark 7.10, Definition 7.12 and Theorem 7.17, theta multiplier and Hecke–Schoeneberg theorem"
+          },
+          {
+            "path": "arithmetic/sources/sturm-congruence-1987-theorem-preview.pdf",
+            "sha256": "3a10acc1d3d081072a1900b40cc0917ea223a6437b16f1ccfa0f6cb112edfe3d",
+            "locator": "Theorem 1 on p. 276 for integral forms modulo a prime, including primes dividing the level"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+        "title": "Cohen’s Eisenstein series at weight 29/2",
+        "scope": "For Q and the trivial class character, the plus form of level 4, factor J²⁹ and constant ζ(−27) has coefficient (4) on positive discriminants Df² and vanishes on indices 2,3 modulo four.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
+            "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
+            "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR",
+        "title": "The negative Fermat eigenform and the CM trace",
+        "scope": "F₋=η(6z)η(18z)θ(3z) has weight 3/2, level 108, trivial character and T(p²)-eigenvalue aₚ for p>3. The normalized form of level 27 has the Eisenstein-integer norm expansion of §5.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/nekovar-class-numbers-shimura.pdf",
+            "sha256": "8174a546e249f47b9293d16303c9954a0ac4da6c15d6c56141b5b588fe2a6533",
+            "locator": "III §5 and Propositions 6.3–6.4, pp. 12–16, CM series, F₋ and its eigenvalues. See also pp. 18–19, Proposition 7.2 and (7.1)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-TATE-SHIMURA",
+        "title": "Shimura’s good-prime coefficient action",
+        "scope": "For p>3 and trivial character at levels 108 and 1728, the weights 3/2 and 75/2 use the three-term Hecke coefficient formula with λ=1 and 37 respectively.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
+            "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
+            "locator": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3"
+          }
+        ]
+      },
+      {
+        "id": "CERT-ARITH-HECKE-THETA-TATE",
+        "title": "Theta counts, Bernoulli sums and two Sturm prefixes",
+        "scope": "Through 2052 check (2) modulo 81 on all indices. Through 576 compare both projections in (5) exactly. Verify the 16 signs in the odd progression in Table 1 and controls including 1399 and 3559.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/theta_tate.gp",
+            "sha256": "6dec14a9ec1484d53027555ad4a8cd4a686251db554e2d33897b3e5a32f18832",
+            "locator": "cohen14, counts, run, prefix checks and literal control values"
+          },
+          {
+            "path": "arithmetic/sources/pacetti-tornaria-composite-levels.pdf",
+            "sha256": "d1a3130571957e5d5c027f986a9b4603fb3563227b9291263bd197e8d98291b2",
+            "locator": "§§2–2.1, pp. 2–3, Q₁, Q₂, half-count, sign and Table 1"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-THETA-TATE",
+        "title": "Review the theta congruence and trace defect",
+        "scope": "Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_TATE.md",
+            "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+            "locator": "Modular comparison, (1)–(7) and Exact replay"
+          }
+        ],
+        "gap_kind": "verification"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-THETA-TATE-81",
+        "title": "Compare the corrected coefficient with the Selmer image at 81",
+        "scope": "For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_TATE.md",
+            "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+            "locator": "The trace defect at 81, scope after (7)"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
         "id": "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
         "title": "Signed pairing estimate for the complete three-primary groups",
         "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|. Is the limsup of the mean of W in (7) strictly below 1, equivalently that of the number of elements of exact order nine in K₂ of the real mirror strictly below 2?",
@@ -834264,6 +834520,71 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-THETA-TATE-27",
+        "premises": [
+          "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+          "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+          "CERT-ARITH-HECKE-THETA-TATE"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-TATE-27",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_TATE.md",
+          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "locator": "The signed congruence and the next digit, (1)–(4), modular comparison, seven derivatives and Exact replay"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-TATE-NORMALIZATION",
+        "premises": [
+          "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+          "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR",
+          "CERT-ARITH-HECKE-THETA-TATE"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_TATE.md",
+          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "locator": "Relation to the classical congruence, (5) and Exact replay"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-TATE-SHA",
+        "premises": [
+          "ARITH-HECKE-THETA-TATE-27",
+          "ARITH-HECKE-TATE-SHIFTED-SUM",
+          "ARITH-HECKE-TATE-EXPONENT-NINE"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-TATE-SHA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_TATE.md",
+          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "locator": "Class numbers and the Selmer plane"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-TATE-DEFECT",
+        "premises": [
+          "ARITH-HECKE-THETA-TATE-27",
+          "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+          "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR",
+          "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-TATE-DEFECT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_TATE.md",
+          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "locator": "The trace defect at 81, (6)–(7) and the split Frobenius comparison"
+        }
+      },
+      {
         "id": "RULE-ARITH-HECKE-KUMMER-431-MULTISECTION",
         "premises": [
           "SRC-HECKE-KUMMER-431-TRACE",
@@ -875003,6 +875324,14 @@
               "locator": "bibitem Sturm",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "Theorem 1 on p. 276 for integral forms modulo a prime, including primes dividing the level",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -975015,6 +975344,14 @@
                 "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA",
                 "ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "III §5 and Propositions 6.3–6.4, pp. 12–16, CM series, F₋ and its eigenvalues. See also pp. 18–19, Proposition 7.2 and (7.1).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR"
+              ]
             }
           ]
         },
@@ -976365,6 +976702,158 @@
           "verification": "source_read",
           "verification_basis": "The separate internal elliptic audit checked the classical normalization of geometric Frobenius in (4), Theorem 2.3.1 and §2.5. Checked §§1.3, 2.1–2.3, (4), Theorem 2.3.1 and §2.5. Geometric reciprocity, lower triangular induction in Tate normalization on p. 289, determinant characters at a norm ratio with zero monodromy, weight-two unitary convention, and the classical correspondence at all places for the dual of the covariant representation. PDF SHA-256 5b2042b8863162f06ba822c4e463bf4290163ad2b57baca05f5ecb71693243fb.",
           "local_sources": []
+        },
+        {
+          "id": "REF-THETA-TATE-PACETTI-TORNARIA",
+          "title": "Computing central values of twisted L-series, the case of composite levels",
+          "citation": "Ariel Pacetti and Gonzalo Tornaría, §§2–2.1, Table 1, author PDF.",
+          "urls": [
+            "https://www.cmat.edu.uy/~tornaria/pub/Pacetti-Tornaria-CompositeLevels.pdf#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/pacetti-tornaria-composite-levels.pdf",
+              "sha256": "d1a3130571957e5d5c027f986a9b4603fb3563227b9291263bd197e8d98291b2",
+              "locator": "§§2–2.1, pp. 2–3, Q₁, Q₂, half-count, sign and Table 1"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "§§2–2.1, pp. 2–3, Q₁, Q₂, half-count, sign and Table 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "CERT-ARITH-HECKE-THETA-TATE",
+                "ARITH-HECKE-THETA-TATE-27"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-TATE-SU",
+          "title": "Eisenstein series in Kohnen plus space for Hilbert modular forms",
+          "citation": "Ren He Su, arXiv:1403.7662v2, Theorem 9.1 specialized to the classical Cohen series.",
+          "urls": [
+            "https://arxiv.org/pdf/1403.7662v2#page=26"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
+              "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
+              "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-COHEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-TATE-GANGL",
+          "title": "Modular forms, Lecture 7",
+          "citation": "Herbert Gangl, Remark 7.10 and Theorem 7.17 (Hecke and Schoeneberg).",
+          "urls": [
+            "https://www.maths.dur.ac.uk/users/herbert.gangl/MF-2014/MFLecture7-easyreading.pdf"
+          ],
+          "resource_type": "lecture notes",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/gangl-modular-forms-lecture7.pdf",
+              "sha256": "2ab0b5adef225118eb876fad3279cd3644980369a8770a8592cc5a579c5da05e",
+              "locator": "Remark 7.10, Definition 7.12 and Theorem 7.17, theta multiplier and Hecke–Schoeneberg theorem"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "Remark 7.10, Definition 7.12 and Theorem 7.17, theta multiplier and Hecke–Schoeneberg theorem",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-TATE-PURKAIT",
+          "title": "Hecke operators in half-integral weight",
+          "citation": "Soma Purkait, arXiv:1208.4326v1, Theorem 4 (Shimura).",
+          "urls": [
+            "https://arxiv.org/pdf/1208.4326v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
+              "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
+              "locator": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-TATE-ONO",
+          "title": "A note on a question of J. Nekovář and the Birch and Swinnerton-Dyer conjecture",
+          "citation": "Ken Ono, theorem and case (i), pp. 2–4 of the author PDF.",
+          "urls": [
+            "https://uva.theopenscholar.com/files/ken-ono/files/032.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "Relation to the classical congruence, negative twists at 19 modulo 24",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-TATE-27",
+                "ARITH-HECKE-THETA-TATE-NORMALIZATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-TATE-KAZALICKI",
+          "title": "2-adic and 3-adic part of class numbers and properties of central values of L-functions",
+          "citation": "Matija Kazalicki, (1.2) and Proposition 4.8(c) in the author PDF.",
+          "urls": [
+            "https://web.math.pmf.unizg.hr/~mkazal/reprints/values.pdf#page=19"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "locator": "Relation to the classical congruence, derivative after U₃ for the form attached to Δ",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-TATE-27"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -988484,6 +988973,48 @@
               "path": "../unpublished/watkins/main.tex",
               "sha256": "d3b3cb7806c18dbe2f44806ea77bf5df0519219aa0422c21d093d3b95df2ca40",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
+            }
+          ]
+        },
+        {
+          "id": "ANT-THETA-TATE-27",
+          "title": "The negative Fermat coefficient and the Cohen comparison",
+          "nodes": [
+            "ARITH-HECKE-THETA-TATE-27",
+            "ARITH-HECKE-THETA-TATE-NORMALIZATION"
+          ],
+          "relation": "classical_method",
+          "application": "Identify the exact factor of three before comparing the signed coefficient with the projected seventh derivative.",
+          "inspection_scope": "Checked the cited statements and normalizations, the two Sturm comparisons and the bracket proof. No priority determination.",
+          "novelty_limit": "The mod-three comparison and the derivative method have precedents. The cited Δ congruence has a different input and correction.",
+          "remaining_obligation": "Check for other higher congruences in the conductor-27 family before any novelty claim.",
+          "references": [
+            {
+              "paper_id": "REF-THETA-TATE-PACETTI-TORNARIA",
+              "locator": "§2.1 and Table 1",
+              "statement": "The half-difference starts at q⁴−q⁷."
+            },
+            {
+              "paper_id": "REF-ARITH-NEKOVAR-CLASS-NUMBERS-SHIMURA",
+              "locator": "Propositions 6.3, 6.4, 7.2 and (7.1)",
+              "statement": "The corrected negative coefficient divides by three for discriminants 5 modulo eight."
+            },
+            {
+              "paper_id": "REF-THETA-TATE-ONO",
+              "locator": "Case (i)",
+              "statement": "The scaled negative coefficient at squarefree 19 modulo 24 is minus the class number modulo three."
+            },
+            {
+              "paper_id": "REF-THETA-TATE-KAZALICKI",
+              "locator": "Proposition 4.8(c)",
+              "statement": "A first derivative after U₃ and a square-supported term occur for the lift of Δ modulo 81."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_TATE.md",
+              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "locator": "The signed congruence and the next digit through Relation to the classical congruence"
             }
           ]
         }
@@ -1034921,7 +1035452,8 @@
           "sha256": "3a10acc1d3d081072a1900b40cc0917ea223a6437b16f1ccfa0f6cb112edfe3d",
           "claims": [
             "EXT-D8-ETA32-AND-STURM",
-            "EXT-D11-ETA11-AND-STURM"
+            "EXT-D11-ETA11-AND-STURM",
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1342005,12 +1342537,13 @@
           "sha256": "8174a546e249f47b9293d16303c9954a0ac4da6c15d6c56141b5b588fe2a6533",
           "role": "imported-source",
           "claims": [
-            "EXT-ARITH-NEKOVAR-FERMAT-SIGN"
+            "EXT-ARITH-NEKOVAR-FERMAT-SIGN",
+            "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "II §§2,4 and III §5, pp. 9, 12–13, models and functional equation"
+          "explanation": "II §§2,4 and III §5, pp. 9, 12–13, models and functional equation and III §§5–7, CM trace and negative half-integral eigenform."
         },
         {
           "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
@@ -1342827,6 +1343360,121 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_THETA_TATE.md",
+          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-THETA-TATE-27",
+            "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+            "ARITH-HECKE-THETA-TATE-SHA",
+            "ARITH-HECKE-THETA-TATE-DEFECT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+            "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+            "CERT-ARITH-HECKE-THETA-TATE",
+            "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR",
+            "ARITH-HECKE-TATE-SHIFTED-SUM",
+            "ARITH-HECKE-TATE-EXPONENT-NINE",
+            "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-THETA-TATE",
+            "GAP-ARITH-HECKE-THETA-TATE-81"
+          ],
+          "explanation": "Signed comparison at 27, correction at 81, exact normalization, Selmer consequence and Hecke extension.",
+          "statements": [
+            {
+              "locator": "Theorem (The signed congruence and the next digit).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (The signed congruence and the next digit).",
+              "nodes": [
+                "ARITH-HECKE-THETA-TATE-27"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Normalization).",
+              "kind": "proposition",
+              "line": 209,
+              "title": "Proposition (Normalization).",
+              "nodes": [
+                "ARITH-HECKE-THETA-TATE-NORMALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A signed test for the three-primary group).",
+              "kind": "corollary",
+              "line": 256,
+              "title": "Corollary (A signed test for the three-primary group).",
+              "nodes": [
+                "ARITH-HECKE-THETA-TATE-SHA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A nontrivial Hecke extension).",
+              "kind": "proposition",
+              "line": 302,
+              "title": "Proposition (A nontrivial Hecke extension).",
+              "nodes": [
+                "ARITH-HECKE-THETA-TATE-DEFECT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/gangl-modular-forms-lecture7.pdf",
+          "sha256": "2ab0b5adef225118eb876fad3279cd3644980369a8770a8592cc5a579c5da05e",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Remark 7.10, Definition 7.12 and Theorem 7.17, theta multiplier and Hecke–Schoeneberg theorem"
+        },
+        {
+          "path": "arithmetic/sources/pacetti-tornaria-composite-levels.pdf",
+          "sha256": "d1a3130571957e5d5c027f986a9b4603fb3563227b9291263bd197e8d98291b2",
+          "role": "imported-source",
+          "claims": [
+            "CERT-ARITH-HECKE-THETA-TATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "§§2–2.1, pp. 2–3, Q₁, Q₂, half-count, sign and Table 1"
+        },
+        {
+          "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
+          "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-HECKE-THETA-TATE-COHEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character"
+        },
+        {
+          "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
+          "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3"
         },
         {
           "path": "arithmetic/sources/weibel-kbook-vi.pdf",

@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 338 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 340 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69217,6 +69217,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
 
 **Authored scope assessment:** For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
+
+**Authored scope assessment:** The signed conductor-27 comparison holds on the projected Cohen series including its square factors. A weight-75/2 form gives the next digit. The exact Sha test uses three-rank one, and the Hecke defect alone does not determine the Selmer image at 81.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -119248,6 +119250,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** PARI/GP 2.15.4, three certified class groups, exact Bernoulli sums and good reductions for the two rank-two examples. Higher-weight conclusions use finite coefficient periodicity.
 
+### ARITH-HECKE-THETA-TATE-27
+
+[A signed theta congruence modulo 27 and its correction modulo 81](arithmetic/HECKE_THETA_TATE.md)
+
+**Exact scope:** For squarefree n>0 congruent to 7 modulo 12, c(−n)≡n⁷L(−13,χ₃ₙ) modulo 27 in the Pacetti–Tornaría sign. With S=∂⁷πU₃ℋ₁₄, π retaining indices 1 modulo 3, g−S≡27gP(1−θ(3z)⁴) modulo 81 as full series, including imprimitive terms. The divided difference modulo 3 has a weight-75/2 representative of level 108.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Seventh Rankin–Cohen bracket and Sturm at weight 38, level 324. PARI/GP 2.15.4 checked through 2052 including 108 imprimitive discriminants. No BSD or Selmer input.
+
+### ARITH-HECKE-THETA-TATE-NORMALIZATION
+
+[The exact signed normalization of the negative Fermat coefficients](arithmetic/HECKE_THETA_TATE.md)
+
+**Exact scope:** For every positive n congruent to 7 or 3 modulo eight, the coefficient of F₋ is respectively c(−n) or 3c(−n). This identifies the signed c⁰ on the squarefree progression.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact projections at level 1728 through 576 with PARI/GP 2.15.4. The comparison uses no central-value identity.
+
+### ARITH-HECKE-THETA-TATE-SHA
+
+[The theta coefficient tests exponent nine on the Selmer plane](arithmetic/HECKE_THETA_TATE.md)
+
+**Exact scope:** For squarefree n>0 congruent to 7 modulo 12, c(−n)≡n⁷(4L(−1,χ₃ₙ)−6h(−n)) modulo 27. If the imaginary class group has three-rank one, rank zero with Sha[3^∞]≃C₉² on y²=x³−16n³ is equivalent to c(−n)≡±9 modulo 27. Valuation one detects C₃² in rank zero, and vanishing modulo 27 detects full lifting from 27.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the existing scalar comparison and the shifted sum. Full lifting permits rational points.
+
+### ARITH-HECKE-THETA-TATE-DEFECT
+
+[A Hecke Jordan block measures the split trace defect at 81](arithmetic/HECKE_THETA_TATE.md)
+
+**Exact scope:** On indices 3 modulo 4 the mod-three divided discrepancy R satisfies (T(p²)−aₚ)R=δₚg for p>3. The scalar is zero at inert primes and −v² modulo three when p=u²+27v² with 2u=aₚ. It is −1 at 7. This identifies the CM determinant term discarded at 27.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An identity of Hecke actions on q-expansions. No implication for the fourth Selmer pairing is assumed.
+
 ### ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS
 
 [All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface](arithmetic/HECKE_KUMMER_TRACE.md)
@@ -122887,6 +122945,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY** (mathematical; open): For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE** (verification; open): Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.
 - **VERIFY-ARITH-HECKE-TATE-TWISTS** (verification; open): Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.
+- **VERIFY-ARITH-HECKE-THETA-TATE** (verification; open): Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.
+- **GAP-ARITH-HECKE-THETA-TATE-81** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?
 - **VERIFY-ARITH-HECKE-KUMMER-431-FOUR** (verification; open): Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.
 - **GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL** (mathematical; open): For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.
 - **VERIFY-ARITH-SERRE-UNMARKED** (verification; open): Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.
@@ -123153,6 +123213,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY — mathematical; open.** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE — verification; open.** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md)
 - **VERIFY-ARITH-HECKE-TATE-TWISTS — verification; open.** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
+- **VERIFY-ARITH-HECKE-THETA-TATE — verification; open.** [Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.](arithmetic/HECKE_THETA_TATE.md)
+- **GAP-ARITH-HECKE-THETA-TATE-81 — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?](arithmetic/HECKE_THETA_TATE.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-FOUR — verification; open.** [Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.](arithmetic/HECKE_KUMMER_FOUR.md)
 - **GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL — mathematical; open.** [For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md)
 - **VERIFY-ARITH-SERRE-UNMARKED — verification; open.** [Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md)
