@@ -19,9 +19,9 @@ curves have genera at most two. Over the genus-one cover
   this leaves its squareclass unchanged. Thus every nonsingular rational
   twist value in this equality case has root number \(-1\).
 * For four genus-two characters, if two contribute two each and
-  \(T(\mathbb Q)\ne\varnothing\), the rank is at most four. The parity
-  question with contributions \(2,1,1,1\) and four genus-two characters
-  is left open.
+  \(T(\mathbb Q)\ne\varnothing\), the rank is at most four. [LT8](#a-uniform-obstruction-for-the-four-sextics)
+  gives this bound with a rational parameter for all four-sextic
+  cases, including the case of one full contribution.
 
 **Theorem LT2 (the octic).** A genus-three hyperelliptic curve over
 \(\mathbb Q\) with Jacobian isogenous to \(E^3\) is isomorphic over
@@ -41,8 +41,12 @@ in any rank-six example with rational parameters.
 [LT5](#the-sign-before-finding-the-last-quotient) proves negative
 sign on the entire octic and gives a local test elsewhere.
 [LT6](#how-many-of-the-remaining-maps-can-have-low-degree)
-forces at least two of the three single contributions in the
-four-sextic pattern to require degree at least five.
+classifies the low-degree neighbours of a full sextic.
+[LT7](#cubic-maps-on-the-twelve-branches) rules out even a single
+degree-three map on the genus-five curve for a rational disjoint
+quartic. [LT8](#a-uniform-obstruction-for-the-four-sextics) uses
+specialization and unit equations to exhaust the sextic neighbours
+at every degree. The pattern \(2,1,1,1\) cannot occur.
 
 These are restrictions on generic constructions for one isogeny class.
 They do not bound ranks of individual specializations. The rank-five
@@ -920,6 +924,449 @@ modulo 32, with \(R,T\) not both even, leaves just
 and positive rank would give at least eight cosets. This proves
 finiteness, hence also finiteness on \(T\), and completes LT6.
 
+## Cubic maps on the twelve branches
+
+**Theorem LT7 (disjoint quartics).** For every rational four-point
+branch set disjoint from \(D\), the genus-five curve \(C_{DG}\)
+has **no** degree-three map even over \(\overline{\mathbb Q}\)
+to a genus-one curve with \(j\) in the eight-entry table. Allowing
+the four new points to be defined over arbitrary extensions gives
+30 possible four-sets, each with a unique cubic pencil. None is
+Galois stable.
+
+Here a pencil identifies maps on the line up to target projectivity.
+We fix the source coordinate throughout. For comparison,
+[Xarles, Theorem 2](https://arxiv.org/pdf/1303.4220#page=2) gives
+a genus-five curve with two independent maps for general elliptic
+\(j\ne0,1728\). The eight prescribed points and the degree condition
+are essential to the test here.
+
+Over the algebraic closure translate the image of a Weierstrass
+point to the origin and use the parity rule of LT6. There are twelve
+odd preimages of four values, and the total multiplicity is twelve.
+Thus every fibre is a triple of distinct points. Even a single
+ramification at one of the four values is inadmissible. Conversely
+a cubic on the line with four such fibres gives the double cover by
+pullback, up to a constant twist. Indeed the branch divisor determines
+the squareclass over the algebraic closure, and the quadratic extension
+has degree two over the source line and degree three over the target
+elliptic field.
+
+Partition the eight known roots by fibre, allowing an empty last
+part. Order nonempty parts by first occurrence in a fixed list of
+roots. There are at least three. In order, normalize the target values
+to \(0,\infty,1,\lambda\). For each \(E_i\) take the six values
+\((e-a)/(b-a)\) from permutations of the three roots of its cubic.
+These exhaust the cross ratios since the three double transpositions
+leave a cross ratio unchanged and allow any distinguished point to
+be placed at infinity. All 48 values are distinct. All arithmetic
+takes place in \(\mathbb Q(\zeta_{60})\), containing the quadratic
+fields of the octic and the eight cubics. This allows unmarked maps
+and all conjugate assignments.
+
+For cubic forms \(P,Q\) impose the vanishing of \(P,Q,P-Q,P-\lambda Q\)
+on the respective parts. The first three blocks leave a kernel of
+dimension exactly the size of the last part in every case. Restrict
+the last block to a basis of this kernel and test its determinant
+at each \(\lambda\). A zero-dimensional kernel gives no solution.
+Two kernel vectors satisfy \(P_1Q_2-P_2Q_1=0\) since the binary
+sextic vanishes at eight points. Thus one nonzero vector suffices
+even when the kernel is larger than a line. If its reduced degree
+is two, every vector cancels, including possible cancellation at
+infinity.
+
+The part sizes \(3221,3320,3311,2222\) give \(840,280,280,105\)
+partitions respectively. Among the \(1505\cdot48\) systems the
+nonzero kernels are as follows.
+
+| Target | Kernel dimension | Reduced degree | Systems | Smooth twelve-point pullbacks |
+|---|---:|---:|---:|---:|
+| \(E_6\) | 1 | 2 | 72 | 0 |
+| \(E_6\) | 2 | 2 | 3 | 0 |
+| \(E_0\) | 1 | 3 | 12 | 12 |
+| \(E_6\) | 1 | 3 | 18 | 18 |
+| \(E_3\) | 1 | 3 | 1 | 0 |
+
+In particular the partition into the four irreducible pairs gives
+**no nonzero kernel** for any target. This includes all \(3\cdot24\)
+labelled assignments with four rational target values. For reduced
+degree three test the binary product \(PQ(P-Q)(P-\lambda Q)\)
+for squarefreeness, requiring affine degree at least eleven.
+The exceptional cubic can be seen directly. With
+\(A=2t^3-2t,\ B=(1-9t^2)/10\),
+\[
+ -30(A^2+15B^2)(A^2+400B^2/27)=D(t)(t^2+1/3)^2 .
+\]
+The target quartic has the required \(E_3\) invariants after the
+displayed scaling, but the residual divisor doubles an old pair.
+For each smooth product divide by \(D\) and make the result monic.
+All have degree four, all are different, and each has a nonrational
+coefficient. Consequently no choice of rational multiplier or
+positive-rank parameter curve can complete this construction.
+
+## A uniform obstruction for the four sextics
+
+**Theorem LT8 (all degrees).** Suppose a genus-two character \(h\)
+contributes two in LT1. Replace one rational branch by a different
+rational point outside the six and allow any rational multiplier.
+Every resulting genus-two character contributing to the rank is
+one of the three rows of LT6 up to the stated coordinates and
+reflections, with exactly the indicated multiplier modulo squares.
+The optimal degrees in those rows are \(2,2,3\).
+
+Consequently the four-sextic pattern \(2,1,1,1\) is impossible
+even without a rational parameter. With \(T(\mathbb Q)\ne\varnothing\)
+the generic rank for four sextics is at most four. Under the full
+hypotheses of LT1 with a rational parameter, **rank five forces
+Long's family and negative sign**.
+
+### Why gluing reduces to a question about three labels
+
+Suppose a neighbour contributes. It has a rational Weierstrass
+point, so take a pointed map to the isogeny class. For the
+induced surjection from the Jacobian \(J\) to an elliptic curve, let
+\(F\) be the identity component of its kernel and \(U=J/F\). This
+gives a map to \(U\) of some degree \(n\), with injective pullback
+\(U\hookrightarrow J\) by duality. There is only one copy by the
+five-point test, so \(F\) is not rationally isogenous to \(U\),
+and all maps to the class factor up to translation through \(U\).
+Indeed they vanish on \(F\). Degrees are multiples of \(n\ge2\).
+
+For the gluing interpretation see
+[Frey–Kani, §1, pp. 2–3](https://www.queensu.ca/academia/kani/sites/acadkaniwww/files/uploaded_files/Papers/FreyKani1989.pdf#page=2).
+Push-pull gives \(U\cap F=U[n]=F[n]\) in \(J\), the last
+equality following from containment and order. The kernel of
+addition is a graph, anti-isometric for the two Weil pairings
+since the pullback of the principal polarization restricts to
+degree \(n\) on the orthogonal factors and the kernel is isotropic.
+Equivalently the two restriction degrees agree by the intersection
+order, applying the dual quotient argument in both directions.
+The [uniform torsion bound](HECKE_UNIFORM_KUMMER_EXPONENT.md#the-uniform-bound)
+gives \(n^2\le a^a\), \(a=\operatorname{ack}(6,11)\). This is
+a bound for optimal degrees only. The elimination below does not
+use this large bound or the external uniformity theorem.
+
+Translate the image of the new branch \(u\) to zero. The six
+Weierstrass points map to labels in \(U[2]\), and these labels
+generate \(U[2]\). In fact \(J[2]\) surjects onto \(U[2]\) since
+one can correct a lift by a half in \(F\). Differences from the
+chosen point generate \(J[2]\). To see this, put that point at
+infinity in a quintic model. The five differences have order two
+and their sum is zero by the divisor of \(y\). Any extra relation
+would give a singleton or a pair by taking complements. A function
+with pole at most twice infinity is linear in \(x\) and cannot
+vanish at two distinct branch points or have a single simple pole.
+
+Each label count has the parity of \(n\), by the odd-fibre rule.
+In odd degree the counts are \(3,1,1,1\). In even degree there
+must be at least three labels so the counts are \(2,2,2,0\).
+Thus **at least three of the five fixed branches have nonzero
+label**, in a Galois-stable subset.
+
+### Specialization separates unequal labels
+
+Work at any odd prime of good reduction of \(U\) where the five
+fixed branches are integral with distinct reductions. Pass to a
+finite extension splitting the roots and absorbing any scalar twist.
+If \(u\) reduces to a fixed branch \(w\), put \(\delta=u-w\),
+\(x=w+\delta X\) and rescale \(y\) by \(\delta\). The local chart is
+\[
+ Y^2=X(X-1)\prod_{b\ne w}(w-b+\delta X),
+\]
+where the product uses the four other fixed branches. Its special
+fibre is a smooth affine conic containing the sections at \(0,1\),
+and the generic fibre is smooth. By the Néron mapping property
+([Bosch–Lütkebohmert–Raynaud, §1.4, Proposition 2, p. 19](https://www.math.stonybrook.edu/~kamenova/homepage_files/Bosch_Raynaud_Neron_Model_tc.pdf))
+the map extends on this smooth chart. On the special fibre it is
+constant since the conic completes geometrically to a projective
+line and an elliptic curve admits no nonconstant map from that line,
+also in positive characteristic by Lüroth's theorem. Specialization
+is injective on two-torsion. Hence \(w\) has label zero.
+This argument imposes no restriction on the valuation of \(\delta\)
+or on prime divisors of the degree.
+
+Scale each full sextic by putting its largest rational root at 1
+and make it monic, retaining the original twist separately. Take
+\(S\) to consist of \(2,3,5\) and the primes of nonzero valuation
+of its discriminant. The denominators are supported there, and
+all targets have good reduction outside \(S\) by the table. The
+52 marks pair under reflection. In each of the 26 positive marks
+the five remaining points consist of three rationals and one
+quadratic pair, or one rational and two quadratic pairs. The
+quadratics are \(x^2-a\). In particular \(|S|\le5,\ \max S\le149\)
+in these coordinates. For every prime outside \(S\), the new
+point avoids reduction to every nonzero label. This gives the
+following exhaustive **union** of tests.
+
+* For three nonzero-labelled rationals \(a,b,c\),
+  \(t=(u-a)(b-c)/((u-c)(b-a))\) and \(1-t\) are rational \(S\)-units.
+* For two nonzero-labelled pairs \(\pm\sqrt a,\pm\sqrt b\), write
+  \(u=m/n\) in primitive coordinates. Both \(m^2-an^2\) and
+  \(m^2-bn^2\) are \(S\)-units. The denominator \(n\) need not be
+  one, or even an \(S\)-unit.
+* For a nonzero-labelled rational \(r\) and pair, write their images
+  under \(1/(x-r)\) as \(\infty,A\pm B\sqrt d\). Then
+  \(y=(1/(u-r)-A)/B\) is \(S\)-integral and \(y^2-d\) is an \(S\)-unit.
+
+Indeed outside \(S\) each difference of fixed roots is a unit.
+The tests follow by evaluating linear forms on primitive coordinates,
+so \(u=\infty\) is included. In the last test \(A\) is \(S\)-integral
+and \(B,d\) are \(S\)-units, with \(d=-1,-5,-15,5,15\).
+For example, reduction to a member of the conjugate pair is exactly
+what can make \(y^2-d\) vanish away from \(S\). The three tests
+exhaust stable subsets of size at least three, taking smaller
+subsets when possible.
+
+### Certifying the unit equations
+
+Here are details of the [unit checker](verify_long_branch_units.py).
+It uses number fields, integer lattices and outward-rounded real
+intervals. The only role of lattice reduction is to propose bases.
+For each short-vector exclusion it checks the unimodular change
+and computes the successive leading Gram determinants, starting
+with \(1\). Their ratios are the squared Gram–Schmidt lengths.
+A nonzero combination has squared norm at least the ratio for
+its last nonzero index. Every ratio must exceed the specified
+squared bound.
+
+We use rational units and quadratic units of norm one. In
+\(K=\mathbb Q(\sqrt d)\), choose for each split \(p\in S\)
+a norm-one \(g_p=(a'+b'\sqrt d)/(2p)\) with \(pg_p\) integral
+but \(g_p\) nonintegral. The finite loop \(1\le b'\le8p\)
+finds and checks such an element in each instance. Its valuations
+above \(p\) are \(1,-1\), in some order, and all others vanish.
+Thus a norm-one \(S\)-unit has form
+\[
+ \beta=\zeta\epsilon^j\prod g_p^{e_p}.
+\]
+Nonsplit valuations vanish by the norm. The torsion is \(\pm1\),
+also \(\pm i\) for \(d=-1\). Omit \(\epsilon\) in imaginary fields.
+For \(d=5,15\) the positive norm-one generators are respectively
+\((3+\sqrt5)/2,4+\sqrt{15}\), the smallest units of norm one
+greater than one by checking the coefficient of \(\sqrt d\)
+in the integer ring. Division by powers then proves generation.
+At the positive real embedding \(1<g_p<8\).
+There are at most three free generators in each quadratic search.
+
+Write \(h_{\rm W}\) for absolute logarithmic height and
+\(D_0=\prod p^{|e_p|}\). A bound
+\[
+ 2^{H_0}\ \ge\ \exp(2h_{\rm W}(\beta))
+   =D_0\max(|\beta|,|\beta|^{-1})
+\]
+gives \(\sum |e_p|\le H_0,\ |j|\le4H_0\), by taking real
+logarithms when needed. The absolute value uses one fixed embedding.
+
+**Initial bounds.** Apply [Győry–Yu, Theorem 1 (2), pp. 10–11](https://www.impan.pl/shop/publication/transaction/download/product/83173)
+to \(x+(1-x)=1\) over the field in use, including all infinite
+places and all primes over \(S\). Take their \(H=4\), which
+exceeds \(\pi/[K:\mathbb Q]\). For degree \(f\) and place count
+\(s\), their bound is
+\[
+ h_{\rm W}(x)<4c_1 P R_S(1+\log^* R_S/\log^* P),\qquad
+ c_1=s^{2s+3.5}2^{7s+27}\log(2s)f^{2(s+1)}(\log^*(2f))^3 ,
+\]
+where \(P\le149^f\), and \(\log^*=\max(1,\log)\).
+For \(f\le2,\ s\le12\), \(c_1<10^{80}\), \(R_S<10^{22}\).
+For the two-pair calculation \(f\le4,\ s\le24\), \(c_1<10^{165}\),
+\(R_S<10^{56}\).
+
+For the regulator bounds, use rational primes, the split generators
+above in every quadratic subfield, and one norm-one unit for each
+real quadratic subfield. The additional possible radicands are
+\(3,-3\), with \(2+\sqrt3\) for the real one. Only independence
+is required here. Over a rational prime these valuation vectors
+are constant or transform by the distinct quadratic characters
+trivial on its decomposition group. They form a basis over
+\(\mathbb Q\) since the number of such characters equals the
+number of primes above it. At infinity the real quadratic units
+likewise give the independent nonconstant characters. Thus the
+determinant bounds the regulator from above by the sublattice
+index formula. With product-formula normalization each logarithmic
+entry has magnitude below \(12\) in degree at most two and \(24\)
+in degree four, giving the bounds by the determinant expansion.
+In particular \(10^{150}\) suffices initially for the rational
+prime exponents and the quadratic \(H_0\) when \(\beta,1-\beta\)
+are units. The two-pair case below starts at \(10^{300}\).
+
+**Finite-place reduction.** For a product of local units
+\(\zeta\prod g_i^{v_i}\), \(\zeta^4=1\), test congruence to
+one modulo \(p^k\) in the full integer ring, \(k\ge2\).
+Set \(M=4p(p^2-1)\). Each \(g_i^M\) reduces to one modulo \(p\)
+by the unit group in the rational, split, inert or ramified ring.
+By binomial expansion \(g_i^{Mp^k}=1+p^k c_i\bmod p^{2k}\).
+If the tested congruence holds then \(\sum v_i c_i=0\bmod p^k\)
+by raising it to \(Mp^k\). Use just the scalar coefficient over
+\(\mathbb Q\) or the second integral-basis coefficient over \(K\).
+Divide this linear congruence and its modulus by their common gcd.
+A unit pivot then gives a basis of the kernel lattice by solving
+for that coordinate. Increase \(k\) until the Gram test excludes
+every nonzero exponent vector in the current box, using the sum
+of squared coordinate bounds. This gives a strict upper bound \(k\)
+on the congruence depth. Pure torsion is handled separately.
+
+For rational \(t,1-t\), clear denominators and signs to obtain
+a primitive smooth triple \(l+m=n\) supported on \(S\). At each
+prime dividing a member use the signed ratio of the other two
+which is congruent to one. The exponent vector uses only the
+other primes and is nonzero except for \(1+1=2\). Iterate the
+simultaneous bounds until stable. The two least prime-support
+sizes are at most one and two since the three supports are disjoint.
+Enumerate those two members, test the sum and absolute difference,
+then take all six ratios with signs giving the unit equation.
+
+**Infinite-place reduction.** To exclude \(|1-\beta|<2^{-k}\)
+for \(k\ge4\), take logarithms of absolute values over the reals
+or arguments over the complex numbers. In the latter case include
+\(\pi/2\) with an integer coefficient accounting for both torsion
+and the period. Its magnitude is at most \(H_0+1\) since the
+generators have positive real part. The resulting linear form
+has absolute value \(<2\cdot2^{-k}\). Multiply its coefficients
+by \(2^k\) and approximate each by an integer with certified error
+less than one, using intervals of \(k+80\) bits. Append this integer
+column to the identity matrix. The exponent vector, with the
+rounded linear form appended, has length at most \(22H_0\).
+Indeed the sum of absolute exponents is at most \(5H_0\) in the
+real case and \(2H_0+1\) in the imaginary one, and rounding costs
+at most that sum plus two in the final coordinate. The same bound
+allows one extra logarithm with exponent one in the real case.
+Increase \(k\) until the Gram test rules out such a nonzero vector.
+
+**One rational and one conjugate pair.** Take
+\(\beta=(y+\sqrt d)/(y-\sqrt d)\). Both \(\beta,1-\beta\)
+are \(S\)-units. Fix the exact support of the \(e_p\). Then
+\[
+ m_0=D_0 N(1-\beta)=D_0(2-\operatorname{Tr}\beta)
+\]
+is a nonzero integer supported on the remaining primes of \(S\).
+At a prime of \(D_0\) the two valuations of \(1-\beta\) are
+\(0,-|e_p|\). Elsewhere its ideal is invariant under conjugation
+because \(\bar\beta=\beta^{-1}\). Thus the finite cut \(k_p\)
+gives \(v_p(m_0)\le2k_p-1\), also at ramified primes.
+The infinite cut \(k\) gives
+\[
+ D_0\max(|\beta|,|\beta|^{-1})\le |m_0|\,2^{2k+2}.
+\]
+For a real value with absolute value above two or below one half
+this follows directly by factoring out the larger absolute value.
+Otherwise use \(|N(1-\beta)|=|1-\beta|^2/|\beta|\).
+Iterate these bounds on \(H_0\) while they improve.
+
+Enumerate \(D_0\le 2^{H_0}\) and all exponent signs up to inversion,
+which negates \(y\). Include the torsion-only cases directly.
+In real fields enumerate both directions of the unit exponent
+using the recurrence of \(D_0\operatorname{Tr}(\epsilon^j\prod g_p^{e_p})\)
+with coefficients \(\operatorname{Tr}\epsilon,-1\). The positive
+terms are convex, so one may stop in each direction once increasing
+above \(2^{H_0+1}\). Test smoothness of \(m_0\) for both signs,
+then recover \(y=\sqrt d(\beta+1)/(\beta-1)\).
+
+### Two conjugate pairs with arbitrary denominators
+
+Write \(\alpha=\sqrt a,\ \gamma=\sqrt b\), interchanging the
+pairs if necessary to put an imaginary root first when possible.
+Use
+\[
+ V=(u+\alpha)/(u-\alpha),\quad W=(u+\gamma)/(u-\gamma),\quad
+ \rho=(\alpha+\gamma)/(\alpha-\gamma).
+\]
+Here \(a,b,a-b\) are \(S\)-units and their rational heights
+before taking logarithms are below \(2^{16}\). Both ratios are
+norm-one \(S\)-units in the respective quadratic fields. Indeed
+outside \(S\) each linear factor on the primitive pair is a unit.
+In the compositum, \(V/(-\rho)\) and \(1-V/(-\rho)\) are
+\(S\)-units by expansion, since \(-\rho=V(\gamma)\).
+The initial height estimate applies. Using
+\(h_{\rm W}(\alpha),h_{\rm W}(\gamma)\le8\log2\)
+and the elementary height inequalities for sums and products gives
+\(H_0=10^{300}\) for \(V\). For any subsequent bound \(H_0\)
+for \(V\), \(4H_0+256\) bounds the same quantity for \(W\)
+by substituting \(u=\alpha(V+1)/(V-1)\). Include \(u=\infty\)
+separately.
+
+Large exponents of \(V\) now force \(W\) close to a **fixed** value.
+At a split prime for \(\alpha\), take a local square root and choose
+the sign of \(u\) so \(v_p(V)=-e<0\), inverting both ratios if
+needed. Scale \(u,\alpha,\gamma\) together by a power of \(p\)
+to make both roots integral, using the largest common power that
+can be removed. In these scaled coordinates let \(c=v_p(a-b)\).
+For \(e>c\) one has \(v_p(u-\alpha)=e+v_p(2\alpha)\) and
+\[
+ W/\rho-1=\frac{2\gamma(\alpha-u)}{(u-\gamma)(\alpha+\gamma)}
+       \equiv0\bmod p^{e-c}.
+\]
+Indeed \(v_p(u-\gamma)=v_p(\alpha-\gamma)\) in every local factor,
+with \(v_p(p)=1\). In the second quadratic algebra \(\rho\)
+has norm one, and its valuations are bounded in magnitude by \(c\).
+At a split prime divide \(\rho\) by the unique \(g_p^j\),
+\(|j|\le c\), making it a local unit. The same exponent occurs
+in \(W\). At a nonsplit prime no adjustment is necessary.
+
+Use the finite cut with the remaining generators of \(W\) and
+this adjusted target as one extra column of exponent \(-1\).
+Thus the tested vector cannot be zero. A cut \(k\) bounds \(e\)
+by \(k+c\). To check the column modulo \(p^{2k}\), take
+\(L=2k+3c+10\) and an integer \(r\) with
+\(v_p(r^2-a)\ge2L\), \(v_p(r)<L\). One of the roots of \(a\)
+is congruent to \(r\bmod p^L\) by factoring the difference,
+also at two. Use \((a+b+2r\gamma)/(a-b)\) for \(\rho\).
+The denominator and adjustment together lose at most \(2c\)
+digits. The local unit test uses the integral minimal polynomial
+at \(p\) and unit norm of the approximation.
+
+If \(\alpha\) is real, both roots are positive in the chosen
+embeddings. Use the real cut for \(W\) with the extra logarithm
+\(\log|\rho|\) of exponent \(-1\). The test excludes
+\(|W/\rho-1|<2^{-k}\), hence
+\(\max(|V|,|V|^{-1})\le 2^{k+40}\).
+Indeed after possible inversion \(|u-\alpha|=2\alpha/|V-1|\).
+Use the displayed identity above, \(\alpha,\gamma\le 2^8\),
+\(|a-b|\ge2^{-16}\), and
+\(|u-\gamma|\ge|\alpha-\gamma|/2\) beyond that bound.
+When both roots are real the coefficient of \(\log|\rho|\)
+is fixed even if the second ratio is torsion.
+
+Add the resulting archimedean bit bound (zero for imaginary
+\(\alpha\)) to the finite exponent bounds times the bit lengths
+of their primes. This is a new \(H_0\). Iterate while it decreases.
+Enumerate \(V\) in the final exponent boxes, using for its real
+unit exponent the archimedean bit bound plus three times the sum
+of the finite exponent bounds. Recover \(u\) and test both binary
+quadratic values. For example, the real pair
+\(a=1280/81,\ b=16/1215\) gives bounds \(16,9\) at \(11,109\)
+and 103 archimedean bits. The two-pair calculation never assumes
+that \(1-V\) is a unit.
+
+### What survives
+
+Take the union for each positive mark, with duplicates and old
+roots removed. There are 10,020 proposals. Test the genus-two
+Frobenius identity of LT1 at good reductions from 7 through 149,
+allowing either sign at each prime. The test only depends on the
+five-set and the projective residue of \(u\). If the new branch
+reduces to infinity, use \(x=r+1/X\) with \(r\) a nonbranch
+residue. The binary form then has degree six with one root at
+zero. An arbitrary scalar, including that used to make the new
+linear factor primitive locally, is covered by the two signs
+and the inertia argument of LT1.
+
+Only the following three marked changes survive, in the scaled
+coordinates. The middle column counts all proposals at that mark.
+
+| Full form up to scaling, removed root | Proposals | New root |
+|---|---:|---:|
+| \(H(5x),1/5\) | 136 | \(-19/45\) |
+| \(J(15x),1/15\) | 536 | \(-11/3\) |
+| \(J(15x),1\) | 540 | \(13/237\) |
+
+Undoing the scaling gives exactly the rows in LT6, where the maps
+and unique multipliers were checked. Since the exhibited degrees
+are prime they are optimal. In the proposed \(2,1,1,1\) square
+both neighbours would therefore be small, contradicting LT6.
+With no full corner the sum is at most four. With two full corners
+and a rational parameter use LT1. This proves LT8, including the
+equality statement by the genus alternatives in LT1.
+
 ## Replay and remaining work
 
 Run from the repository root with SageMath 10.9.
@@ -927,13 +1374,21 @@ Run from the repository root with SageMath 10.9.
 ~~~sh
 sage -python research/arithmetic/verify_long_twist_obstructions.py
 sage -python research/arithmetic/verify_long_even_and_sextics.py
+sage -python research/arithmetic/verify_long_cubic_incidence.py
+sage -python research/arithmetic/verify_long_branch_units.py
 ~~~
 
 The [original checker](verify_long_twist_obstructions.py) supplies
 the models and the earlier exclusions. The [second checker](verify_long_even_and_sextics.py)
 replays LT4–LT6 using exact arithmetic. Its finite sign comparisons
 against elliptic root numbers are controls on the formula. The proof
-of that formula uses local representations. Both runs are internal.
+of that formula uses local representations.
+The [cubic checker](verify_long_cubic_incidence.py) enumerates
+all geometric pencils for LT7. The [unit checker](verify_long_branch_units.py)
+replays LT8, including direct comparisons on fractions with numerator
+of absolute value and positive denominator at most 20 in the
+one-pair test and 40 in the two-pair test. Those small controls
+are separate from the exhaustive lattice bounds. All runs are internal.
 The enumerations, descent, specialization argument and applications
 of imported results still need independent mathematical review.
 No independent replay or formal verification is asserted.
@@ -941,10 +1396,11 @@ No independent replay or formal verification is asserted.
 For an even disjoint quartic, the remaining rank-six problem is
 \(m_2=1,m_3=2\) without rational elliptic involutions and with an
 infinite rational parameter curve. LT3 cannot force an involution
-from either of these partial multiplicities. General disjoint
-quartics need not have this splitting. For a positive sign, leave the
-octic entirely. In the four-sextic pattern seek at least two maps of
-degree five or greater whose curves have no lower-degree map to the
-isogeny class, testing LT5 at a rational lift and proving positive
-rank of the parameter curve. Neither infinitely many twists of rank
-at least six nor finiteness has been established.
+from either of these partial multiplicities. For a general disjoint
+quartic, any map from \(C_{DG}\) to the class must have degree at least
+four by LT7 and the same branch count in degrees one and two.
+For a positive sign and five sections, leave both the octic and
+the four-character setting of LT1 with rational parameters.
+One possibility to test is a character square with a genus-three
+corner of partial multiplicity. Neither infinitely many twists of
+rank at least six nor finiteness has been established.

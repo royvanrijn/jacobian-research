@@ -69120,7 +69120,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
 
-**Authored scope assessment:** For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.
+**Authored scope assessment:** For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. No disjoint rational quartic allows a cubic map to the class. In the four-sextic case the generic rank with a rational parameter is at most four, even allowing arbitrary gluing degrees. Infinitude at rank six remains open.
 
 **Authored scope assessment:** Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 
@@ -117377,6 +117377,34 @@ Tracked obligations from the catalogue:
 **Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR.
 
 **Verification limits:** Separate conditional implication under Goel 2612.01785v1, Theorem 5.2(4). The comparison torsor claim and its underlying estimates remain assumed. No independent review.
+
+### ARITH-LONG-CUBIC-INCIDENCE
+
+[Cubic elliptic maps on the octic with four extra branches](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For Long’s octic and the eight j-invariants of the rational isogeny class, exactly 30 disjoint geometric four-sets give a cubic map from the genus-five double cover, each with a unique pencil. No such four-set is Galois stable over Q.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review.
+
+### ARITH-LONG-SEXTIC-NEIGHBOURS
+
+[All-degree classification of the sextic neighbours of Long’s full characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** Over Q, replacing one rational branch of a full genus-two character and allowing any multiplier gives an E factor only in the three LT6 rows up to coordinates and reflection. Optimal degrees are 2, 2, 3. The four-sextic pattern 2,1,1,1 is impossible. With a rational parameter the four-sextic generic rank is at most four, so rank five in LT1 forces Long’s family and sign −1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review.
 
 ### Supporting statements and targets
 
