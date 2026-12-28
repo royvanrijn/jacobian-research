@@ -182739,6 +182739,98 @@
         "VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY",
         "VERIFY-CM-RANK-FOUR-PFAFFIAN-ORDINARITY"
       ]
+    },
+    {
+      "id": "set-theory",
+      "title": "Set theory and determinacy",
+      "summary": "Games of length omega with move set and payoff in the Berkeley canonical model N.",
+      "status": "Conditional on the canonical model inputs, the club measure in N identifies the ordinary winner in V. Internal Taranovsky determinacy remains open here.",
+      "readme": "set-theory/README.md",
+      "results": [
+        {
+          "id": "SET-CANONICAL-EXTERNAL-DETERMINACY",
+          "title": "External determinacy and the club measure",
+          "state": "partial",
+          "scope": "Assuming ZFC with a proper class of supercompacts and the stated Berkeley inputs, for every nonempty X in N and payoff A in N on X^omega, the game has an ordinary winner in V, identified by the U_X-almost everywhere countable winner in N.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-ABSOLUTE-TREES",
+          "title": "Absolutely complementing trees for arbitrary move sets",
+          "state": "partial",
+          "scope": "Under the same inputs, each such A has complementing trees in V for every prescribed forcing size bound. Every ground winning strategy still wins for the tree interpretation on the fixed alphabet.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-LOCAL-LIPSCHITZ",
+          "title": "Lipschitz comparison by countable restrictions",
+          "state": "partial",
+          "scope": "In N, comparison by nonexpansive reductions on U_X-almost every countable restriction agrees with ordinary nonexpansive reducibility in V on these payoffs. It is semilinear up to complement and has well-founded strict part.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-STRATEGY-EXTENSION",
+          "title": "Countably closed systems of partial strategies",
+          "state": "partial",
+          "scope": "The club measure tests extendibility of countable partial move tables to an external winning strategy. A nondeterministic win in N with unrestricted states is equivalent to an internal countably closed order carrying such tables and densely assigning each decision history.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        }
+      ],
+      "open_questions": [
+        {
+          "node": "GAP-SET-CANONICAL-INTERNAL-TA",
+          "kind": "mathematical",
+          "question": "Does the canonical model admit nondeterministic winning strategies for every game on a nonempty set?",
+          "source": "set-theory/CANONICAL_MODEL_GAMES.md"
+        }
+      ],
+      "scope_notes": [
+        "The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.",
+        "The club filter of V restricted to N need not be identified with the internal quasi-club filter for these deductions. Neither internal strategy existence nor a state bound follows here."
+      ],
+      "gap_ids": [
+        "GAP-SET-CANONICAL-INTERNAL-TA"
+      ]
     }
   ],
   "graph": {
@@ -524635,6 +524727,67 @@
           }
         ],
         "evidence_type": "written+exact_certificate"
+      },
+      {
+        "id": "EXT-SET-CANONICAL-MODEL",
+        "title": "Canonical parameters, club measures and matched tower and collapse extensions",
+        "scope": "At arbitrarily large supercompacts, the tower images of canonical sets are fixed ground sets and there is a matching Levy collapse with the same countable ordinal sequences and expanded canonical model as specified in the note. Use AD, countable closure, canonical codes and the ambient club trace in N.",
+        "topic": "set-theory",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "assumptions": [
+          "ZFC with a proper class of supercompact cardinals",
+          "Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse"
+        ],
+        "citation": "Berkeley Inner Model Theory Group, A canonical model of set theory, 27 December 2026, Definition 2.2, Theorem 2.3, Proposition 2.4, Lemma 2.6 proof, Theorem 2.8, Corollary 2.11, Theorem 2.31 and proof of Theorem 2.3(4).",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+            "locator": "Inputs and comparison, Reading the payoff after a collapse"
+          }
+        ]
+      },
+      {
+        "id": "EXT-SET-SOLOVAY-FACTOR",
+        "title": "Solovay factor lemma for the Levy collapse",
+        "scope": "For inaccessible kappa, a ground poset of size below kappa and a generic h for it in a full collapse extension W, W is a full collapse extension of V[h].",
+        "topic": "set-theory",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "citation": "Neeman and Norwood, Happy and mad families in L(R), Lemma 17 (Solovay).",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+            "locator": "A small table that works in every matched extension, factor and tail arguments"
+          }
+        ]
+      },
+      {
+        "id": "GAP-SET-CANONICAL-INTERNAL-TA",
+        "title": "Taranovsky determinacy in the canonical model",
+        "scope": "Under the same canonical model assumptions find in N for each nonempty X and payoff A on X^omega a nondeterministic winning strategy with arbitrary set of states, or refute that assertion.",
+        "topic": "set-theory",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "next_action": "Construct in N the countably closed order in Proposition 4 with dense decisions and labels passing the club test. Unrestricted unions of extendible partial tables fail even in a binary game.",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+            "locator": "Open question. Internal determinacy"
+          }
+        ]
       }
     ],
     "implications": [
@@ -814127,6 +814280,65 @@
           "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
           "locator": "Corollary (Three extra factors on the zero regions)."
         }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-EXTERNAL-DETERMINACY",
+        "premises": [
+          "EXT-SET-CANONICAL-MODEL",
+          "EXT-SET-SOLOVAY-FACTOR"
+        ],
+        "conclusion": "SET-CANONICAL-EXTERNAL-DETERMINACY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "locator": "Theorem 1 parts 1–2, equation (1), uniformity, Lemma 2 and Playing in the ground universe"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-ABSOLUTE-TREES",
+        "premises": [
+          "SET-CANONICAL-EXTERNAL-DETERMINACY",
+          "EXT-SET-CANONICAL-MODEL",
+          "EXT-SET-SOLOVAY-FACTOR"
+        ],
+        "conclusion": "SET-CANONICAL-ABSOLUTE-TREES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "locator": "Theorem 1 part 3, Complementing trees on the original alphabet"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-LOCAL-LIPSCHITZ",
+        "premises": [
+          "SET-CANONICAL-EXTERNAL-DETERMINACY"
+        ],
+        "conclusion": "SET-CANONICAL-LOCAL-LIPSCHITZ",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "locator": "Corollary 3. Lipschitz comparison inside the model"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-STRATEGY-EXTENSION",
+        "premises": [
+          "SET-CANONICAL-EXTERNAL-DETERMINACY"
+        ],
+        "conclusion": "SET-CANONICAL-STRATEGY-EXTENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "locator": "Proposition 4. An internal test for the missing strategy"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -949028,6 +949240,125 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the model with all cyclic subgroups of the specified order over the enlarged ring class field, including exceptional j. PDF SHA-256 b561f21a614750aed597aca84e3cfa589ca4f5e5bfd751d7547ed1d204a97770.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SET-CANONICAL-MODEL",
+          "title": "A canonical model of set theory",
+          "citation": "Berkeley Inner Model Theory Group, 27 December 2026.",
+          "urls": [
+            "https://math.berkeley.edu/~goldberg/Papers/CanonicalModel.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+              "locator": "Definition 2.2, Theorem 2.3, Proposition 2.4, Lemma 2.6 proof, Theorems 2.8 and 2.10, Corollary 2.11, §2.7",
+              "nodes": [
+                "EXT-SET-CANONICAL-MODEL",
+                "SET-CANONICAL-EXTERNAL-DETERMINACY",
+                "SET-CANONICAL-ABSOLUTE-TREES"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Read the statements and proof passages on parameter coding, sequence closure, the club test and matching extensions. The underlying tower construction and sealing are assumed, without independent verification. Inspected PDF SHA-256 41abe6ad546c32e596753f92647d016eeaa100c7f45832254cbe29635da79f27.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SET-DETCON",
+          "title": "Determinacy beyond the continuum",
+          "citation": "Berkeley Inner Model Theory Group, 26 December 2026.",
+          "urls": [
+            "https://math.berkeley.edu/~goldberg/Papers/DetCon.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+              "locator": "§2, Lemma 3.1, Theorem 3.2 and Theorem 4.8",
+              "nodes": [
+                "SET-CANONICAL-EXTERNAL-DETERMINACY",
+                "SET-CANONICAL-LOCAL-LIPSCHITZ",
+                "SET-CANONICAL-STRATEGY-EXTENSION",
+                "GAP-SET-CANONICAL-INTERNAL-TA"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Compared the strategy definition, the auxiliary generic play, the quasi-club and elementarity hypotheses, and the state bound in the Lipschitz game. Inspected PDF SHA-256 0145efa885d49fa7929600f94114c816322bccab3fa6098cbf39ccd52a58ab81.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SET-STEEL-DERIVED",
+          "title": "The Derived Model Theorem",
+          "citation": "J. R. Steel, Logic Colloquium 2006, 2009, pp. 280–327.",
+          "urls": [
+            "https://math.berkeley.edu/~steel/papers/dm.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+              "locator": "Definitions 1.15–1.16, Lemma 4.1 and Theorem 4.2",
+              "nodes": [
+                "SET-CANONICAL-ABSOLUTE-TREES",
+                "SET-CANONICAL-EXTERNAL-DETERMINACY"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Compared the two-tree construction and stationary tower correctness argument. The note gives the adaptation with arbitrary letters. Inspected PDF SHA-256 664f9bab9a1f480a181074eba79350da582eeb0108d2a6220f3d49000fcecf2a.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SET-SOLOVAY-FACTOR",
+          "title": "Happy and mad families in L(R)",
+          "citation": "I. Neeman and Z. Norwood, Lemma 17 (Solovay).",
+          "urls": [
+            "https://pi.math.cornell.edu/~zbnorwood/files/hmlr.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+              "locator": "Lemma 17, p. 10",
+              "nodes": [
+                "EXT-SET-SOLOVAY-FACTOR",
+                "SET-CANONICAL-EXTERNAL-DETERMINACY",
+                "SET-CANONICAL-ABSOLUTE-TREES"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the factor statement for an inaccessible cardinal and a small ground forcing. The bounded product absorption is explained in the note. Inspected PDF SHA-256 5742896ee0bcd7143d5b67a21aeb4038b0a855fb3e2e9058f4402fbb85fadc1d.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SET-TARANOVSKY",
+          "title": "A version of determinacy for all sets",
+          "citation": "D. Taranovsky, MathOverflow 480783, revised 5 January 2025.",
+          "urls": [
+            "https://mathoverflow.net/questions/480783/a-version-of-determinacy-for-all-sets"
+          ],
+          "resource_type": "web",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+              "locator": "Definition of weak quasistrategy and the paragraph on forcing",
+              "nodes": [
+                "SET-CANONICAL-STRATEGY-EXTENSION",
+                "GAP-SET-CANONICAL-INTERNAL-TA"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Compared the countably closed collapse approach with the criterion using countable restrictions of ordinary external strategies.",
           "local_sources": []
         }
       ],
@@ -1308837,6 +1309168,78 @@
           ],
           "explanation": "Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic.",
           "statements": []
+        },
+        {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "role": "proof",
+          "claims": [
+            "SET-CANONICAL-EXTERNAL-DETERMINACY",
+            "SET-CANONICAL-ABSOLUTE-TREES",
+            "SET-CANONICAL-LOCAL-LIPSCHITZ",
+            "SET-CANONICAL-STRATEGY-EXTENSION"
+          ],
+          "dependencies": [
+            "EXT-SET-CANONICAL-MODEL",
+            "EXT-SET-SOLOVAY-FACTOR"
+          ],
+          "gaps": [
+            "GAP-SET-CANONICAL-INTERNAL-TA"
+          ],
+          "explanation": "Conditional external determinacy, forcing interpretations and the distinction between identifying a winner and producing a strategy internally.",
+          "statements": [
+            {
+              "locator": "Theorem 1. External determinacy and the winner in the club measure",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem 1. External determinacy and the winner in the club measure",
+              "nodes": [
+                "SET-CANONICAL-EXTERNAL-DETERMINACY",
+                "SET-CANONICAL-ABSOLUTE-TREES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2. Simultaneous correctness for all local plays",
+              "kind": "lemma",
+              "line": 193,
+              "title": "Lemma 2. Simultaneous correctness for all local plays",
+              "nodes": [
+                "SET-CANONICAL-EXTERNAL-DETERMINACY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 3. Lipschitz comparison inside the model",
+              "kind": "corollary",
+              "line": 315,
+              "title": "Corollary 3. Lipschitz comparison inside the model",
+              "nodes": [
+                "SET-CANONICAL-LOCAL-LIPSCHITZ"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4. An internal test for the missing strategy",
+              "kind": "proposition",
+              "line": 366,
+              "title": "Proposition 4. An internal test for the missing strategy",
+              "nodes": [
+                "SET-CANONICAL-STRATEGY-EXTENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question. Internal determinacy",
+              "kind": "open question",
+              "line": 419,
+              "title": "Open question. Internal determinacy",
+              "nodes": [
+                "GAP-SET-CANONICAL-INTERNAL-TA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

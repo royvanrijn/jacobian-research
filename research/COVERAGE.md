@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11049/11049 documents; 11886 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11050/11050 documents; 11891 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -11061,3 +11061,4 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [plurality-stability/verify_three_cell_mixed_width_modal_band.py](plurality-stability/verify_three_cell_mixed_width_modal_band.py) | evidence | 0 | PIS-THREE-CELL-MIXED-WIDTH-MODAL-FULL-SUPPORT-BAND, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | The canonical directed replay passed all eleven rate slabs and matched the archived receipt. The two inequalities use the same radial lower row and proxy. |
 | [plurality-stability/verify_three_cell_wider_width_cube_cover.py](plurality-stability/verify_three_cell_wider_width_cube_cover.py) | evidence | 0 | PIS-THREE-CELL-WIDER-CIRCULAR-MASS-BAND, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL | Full 29-slab replay, with both rate endpoint norms below 2499/2500 on every slab and the enlarged central scalar budget checked. |
 | [requirements.txt](requirements.txt) | documentation | 0 |  | Retained collection/tooling information; it asserts no independent mathematical result. |
+| [set-theory/CANONICAL_MODEL_GAMES.md](set-theory/CANONICAL_MODEL_GAMES.md) | proof | 5 | SET-CANONICAL-EXTERNAL-DETERMINACY, SET-CANONICAL-ABSOLUTE-TREES, SET-CANONICAL-LOCAL-LIPSCHITZ, SET-CANONICAL-STRATEGY-EXTENSION, GAP-SET-CANONICAL-INTERNAL-TA | Conditional external determinacy, forcing interpretations and the distinction between identifying a winner and producing a strategy internally. |

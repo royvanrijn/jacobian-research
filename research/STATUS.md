@@ -8620,4 +8620,25 @@ Tracked obligations (computed states):
 - **verification / open:** [Review the type A1 potential density-one theorem with at most two active labels per rational simple factor.](foundations/extended-geometry/CM_NEWTON_ORDINARITY_SOURCE_REVIEW.md) — VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY
 - **verification / open:** [Review the single balanced rank-four pair theorem and the componentwise linked rank-four theorem over the original field.](foundations/extended-geometry/CM_NEWTON_ORDINARITY_SOURCE_REVIEW.md) — VERIFY-CM-RANK-FOUR-PFAFFIAN-ORDINARITY
 
+## Set theory and determinacy
+
+Games of length omega with move set and payoff in the Berkeley canonical model N.
+
+**Authored assessment:** Conditional on the canonical model inputs, the club measure in N identifies the ordinary winner in V. Internal Taranovsky determinacy remains open here.
+
+[Topic guide](set-theory/README.md)
+
+**Computed obligations:** 1 unresolved; 0 resolved within their exact scope.
+
+| Principal result | Authored state | Graph status | Scope |
+|---|---|---|---|
+| [External determinacy and the club measure](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Assuming ZFC with a proper class of supercompacts and the stated Berkeley inputs, for every nonempty X in N and payoff A in N on X^omega, the game has an ordinary winner in V, identified by the U_X-almost everywhere countable winner in N. |
+| [Absolutely complementing trees for arbitrary move sets](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Under the same inputs, each such A has complementing trees in V for every prescribed forcing size bound. Every ground winning strategy still wins for the tree interpretation on the fixed alphabet. |
+| [Lipschitz comparison by countable restrictions](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | In N, comparison by nonexpansive reductions on U_X-almost every countable restriction agrees with ordinary nonexpansive reducibility in V on these payoffs. It is semilinear up to complement and has well-founded strict part. |
+| [Countably closed systems of partial strategies](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | The club measure tests extendibility of countable partial move tables to an external winning strategy. A nondeterministic win in N with unrestricted states is equivalent to an internal countably closed order carrying such tables and densely assigning each decision history. |
+
+Tracked obligations (computed states):
+
+- **mathematical / open:** [Does the canonical model admit nondeterministic winning strategies for every game on a nonempty set?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-INTERNAL-TA
+
 The [structured record](MATH_STATUS.json) names each retained source, checker, evidence file and assurance flag. This navigation check does not rerun mathematics.

@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22637 claim/source nodes, 18185 implication rules and 152 documented equivalence components. conditional: 209; falsified: 50; open: 802; proved: 21576.
+The graph contains 22644 claim/source nodes, 18189 implication rules and 152 documented equivalence components. conditional: 214; falsified: 50; open: 803; proved: 21577.
 
-The complete endpoint inventory contains 1005 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1006 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -40,7 +40,8 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Arithmetic fibres, discriminants and restricted-prime sums | 492 | 142 | 2 | 348 | 57 | 182 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 1005 | 301 | 29 | 675 | 145 | 344 |
+| Set theory and determinacy | 1 | 0 | 0 | 1 | 0 | 1 |
+| **Distinct endpoints** | 1006 | 301 | 29 | 676 | 145 | 345 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15200,5 +15201,69 @@ flowchart LR
 ```
 
 Overview: 80 statements and 82 routes (1025 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+
+Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
+
+## Set theory and determinacy
+
+Games of length omega with move set and payoff in the Berkeley canonical model N.
+
+**Computed obligation progress:** 1 open.
+
+The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.
+
+The club filter of V restricted to N need not be identified with the internal quasi-club filter for these deductions. Neither internal strategy existence nor a state bound follows here.
+
+| Principal claim | Graph state | Dependency coverage | Current blockers |
+|---|---|---|---|
+| [SET-CANONICAL-EXTERNAL-DETERMINACY](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-ABSOLUTE-TREES](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-LOCAL-LIPSCHITZ](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+| [SET-CANONICAL-STRATEGY-EXTENSION](set-theory/CANONICAL_MODEL_GAMES.md) | conditional | partial | Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open) |
+
+| Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
+|---|---|---|---|---|---|
+| GAP-SET-CANONICAL-INTERNAL-TA | mathematical | open | partial | Under the same canonical model assumptions find in N for each nonempty X and payoff A on X^omega a nondeterministic winning strategy with arbitrary set of states, or refute that assertion. | GAP-SET-CANONICAL-INTERNAL-TA (open) |
+
+```mermaid
+flowchart LR
+  n0["EXT-SET-CANONICAL-MODEL<br/>conditional"]
+  class n0 conditional
+  n1["GAP-SET-CANONICAL-INTERNAL-TA<br/>open"]
+  class n1 open
+  n2["SET-CANONICAL-EXTERNAL-<br/>DETERMINACY<br/>conditional"]
+  class n2 conditional
+  n3["SET-CANONICAL-ABSOLUTE-TREES<br/>conditional"]
+  class n3 conditional
+  n4["SET-CANONICAL-LOCAL-LIPSCHITZ<br/>conditional"]
+  class n4 conditional
+  n5["SET-CANONICAL-STRATEGY-<br/>EXTENSION<br/>conditional"]
+  class n5 conditional
+  r0{"AND<br/>RULE-SET-CANONICAL-ABSOLUTE-<br/>TREES<br/>+1 pinned source<br/>conditional"}
+  class r0 conditional
+  n2 --> r0
+  n0 --> r0
+  r0 --> n3
+  r1{"AND<br/>RULE-SET-CANONICAL-EXTERNAL-<br/>DETERMINACY<br/>+1 pinned source<br/>conditional"}
+  class r1 conditional
+  n0 --> r1
+  r1 --> n2
+  r2{"AND<br/>RULE-SET-CANONICAL-LOCAL-<br/>LIPSCHITZ<br/>conditional"}
+  class r2 conditional
+  n2 --> r2
+  r2 --> n4
+  r3{"AND<br/>RULE-SET-CANONICAL-STRATEGY-<br/>EXTENSION<br/>conditional"}
+  class r3 conditional
+  n2 --> r3
+  r3 --> n5
+  classDef proved fill:#e6f4ea,stroke:#2e7d32
+  classDef conditional fill:#fff8e1,stroke:#a66b00
+  classDef open fill:#fff4e5,stroke:#bf6a00
+  classDef stale fill:#fce8e6,stroke:#c62828
+  classDef falsified fill:#ffebee,stroke:#8e0000
+  classDef unmapped fill:#f1f3f4,stroke:#607d8b
+```
+
+Overview: 6 statements and 4 routes (7 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

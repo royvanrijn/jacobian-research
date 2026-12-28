@@ -125393,3 +125393,85 @@ Tracked obligations from the catalogue:
 - **CM-SPHERE-FULL-WIDTH-UNRESTRICTED-RECONSTRUCTION — mathematical; open.** [Determine whether any allowed upper-half full-width specialization outside the fixed-top conductor-18 degree-(5,1) family with three correction columns has a coherent blind direction. A computable finite cutoff is available, and the fixed-top conductor-18 degree-(5,1) family has an optimal fourteen-row theorem.](foundations/extended-geometry/CM_NEWTON_FULL_WIDTH_STRIP_MOMENTS.md)
 - **VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY — verification; open.** [Review the type A1 potential density-one theorem with at most two active labels per rational simple factor.](foundations/extended-geometry/CM_NEWTON_ORDINARITY_SOURCE_REVIEW.md)
 - **VERIFY-CM-RANK-FOUR-PFAFFIAN-ORDINARITY — verification; open.** [Review the single balanced rank-four pair theorem and the componentwise linked rank-four theorem over the original field.](foundations/extended-geometry/CM_NEWTON_ORDINARITY_SOURCE_REVIEW.md)
+
+## Set theory and determinacy
+
+**Topic scope:** Games of length omega with move set and payoff in the Berkeley canonical model N.
+
+**Computed obligation progress:** 1 open.
+
+The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.
+
+The club filter of V restricted to N need not be identified with the internal quasi-club filter for these deductions. Neither internal strategy existence nor a state bound follows here.
+
+### SET-CANONICAL-EXTERNAL-DETERMINACY
+
+[External determinacy and the club measure](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** Assuming ZFC with a proper class of supercompacts and the stated Berkeley inputs, for every nonempty X in N and payoff A in N on X^omega, the game has an ordinary winner in V, identified by the U_X-almost everywhere countable winner in N.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-ABSOLUTE-TREES
+
+[Absolutely complementing trees for arbitrary move sets](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** Under the same inputs, each such A has complementing trees in V for every prescribed forcing size bound. Every ground winning strategy still wins for the tree interpretation on the fixed alphabet.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-LOCAL-LIPSCHITZ
+
+[Lipschitz comparison by countable restrictions](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** In N, comparison by nonexpansive reductions on U_X-almost every countable restriction agrees with ordinary nonexpansive reducibility in V on these payoffs. It is semilinear up to complement and has well-founded strict part.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-STRATEGY-EXTENSION
+
+[Countably closed systems of partial strategies](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** The club measure tests extendibility of countable partial move tables to an external winning strategy. A nondeterministic win in N with unrestricted states is equivalent to an internal countably closed order carrying such tables and densely assigning each decision history.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### Topic obligations
+
+- **GAP-SET-CANONICAL-INTERNAL-TA** (mathematical; open): Under the same canonical model assumptions find in N for each nonempty X and payoff A on X^omega a nondeterministic winning strategy with arbitrary set of states, or refute that assertion.
+
+Tracked obligations from the catalogue:
+
+- **GAP-SET-CANONICAL-INTERNAL-TA — mathematical; open.** [Does the canonical model admit nondeterministic winning strategies for every game on a nonempty set?](set-theory/CANONICAL_MODEL_GAMES.md)
