@@ -176900,7 +176900,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_TATE.md",
-              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
               "locator": "The signed congruence and the next digit, (1)–(4), modular comparison, seven derivatives and Exact replay"
             }
           ]
@@ -176926,7 +176926,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_TATE.md",
-              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
               "locator": "Relation to the classical congruence, (5) and Exact replay"
             }
           ]
@@ -176950,7 +176950,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_TATE.md",
-              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
               "locator": "Class numbers and the Selmer plane"
             }
           ]
@@ -176974,13 +176974,89 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_TATE.md",
-              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
               "locator": "The trace defect at 81, (6)–(7) and the split Frobenius comparison"
             },
             {
               "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
               "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
               "locator": "Untwisted matrix (5) and the Frobenius calculation at 7"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-ARTIN-LIFT",
+          "title": "The divided weight-one Shimura lift and two inverses for the correction",
+          "state": "proved",
+          "scope": "For squarefree t ≡ 7 mod 12, Shₜ Rₒ = Rₜ E* + Gₜ D* mod 3, with G=gₒ and D=(243.1.b.a − E)/3 after removing the factor at 3. Stars retain indices prime to six. Sh₇(−Rₒ−G)=D*. In (g·F₃[X]≤₁₈)ₒ the seventh coefficient and the defect at 5,7,11 suffice, as do the lifts at 7 and 19.",
+          "canonical_source": "arithmetic/HECKE_THETA_ARTIN.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_artin.gp",
+          "artifact_hash": "sha256:bf10b252ef2fb4667c9946342df1973c6379c571f663b636e49da58e84e12208",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_artin.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Binary lattices and good Hecke recurrences, with both determinants 2 mod 3 in PARI/GP 2.15.4. No uniqueness outside the specified space.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+              "locator": "The divided series and The lift and its inverse, (1)–(2) and both matrices"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-ARTIN-PAIRING",
+          "title": "A scalar pairing and a cubic permutation pairing test exponent 27",
+          "state": "proved",
+          "scope": "For squarefree n>0 congruent to 7 mod 12, imaginary three-rank one and 27 dividing c(−n), the mixed entry at 81 is a sum λ+γ. The scalar term vanishes iff 81 divides L(−13,χ₃ₙ), the cubic term iff the strict generator lifts to the χ₋ₙ-twisted permutation module on the roots of x³−3 with the stated nine-Kummer line. Rank zero and Sha[3^∞] ≃ C₂₇² for E₋ₙ iff the sum is nonzero.",
+          "canonical_source": "arithmetic/HECKE_THETA_ARTIN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written comparison by naturality. Does not identify the sum with the theta digit. No BSD or rank converse.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+              "locator": "Splitting the fourth pairing, (3)–(7), local line, simultaneous pullback and kernel proof"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-ARTIN-EXAMPLES",
+          "title": "Two rank-zero twists with three-primary group C₂₇² from opposite pairing terms",
+          "state": "proved",
+          "scope": "For n=141079 and 162439 on y²=x³−16n³ the rank is zero and Sha[3^∞] ≃ C₂₇². Only the scalar term is nonzero for the first, only the cubic term for the second. The signed coefficients are −27 and 27.",
+          "canonical_source": "arithmetic/HECKE_THETA_ARTIN.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_artin.gp",
+          "artifact_hash": "sha256:bf10b252ef2fb4667c9946342df1973c6379c571f663b636e49da58e84e12208",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_artin.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4 certified the quadratic groups and checked explicit sextic elements, ideal factorizations and local cubes. No sextic class-group hypothesis or BSD input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+              "locator": "Two exponent-27 certificates and Exact replay, mirror norm and imaginary ideal transfer"
             }
           ]
         },
@@ -178799,8 +178875,14 @@
         {
           "node": "GAP-ARITH-HECKE-THETA-TATE-81",
           "kind": "mathematical",
-          "question": "For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?",
-          "source": "arithmetic/HECKE_THETA_TATE.md"
+          "question": "For squarefree n ≡ 7 mod 12 of imaginary three-rank one with 27 dividing c(−n), does λ+γ vanish exactly when n⁷L(−13,χ₃ₙ)/27 + Rₙ vanishes mod 3? Compare the cubic lift on b ≥ 4 and the cancellation ratios on b = 3 without BSD.",
+          "source": "arithmetic/HECKE_THETA_ARTIN.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-THETA-ARTIN",
+          "kind": "verification",
+          "question": "Independently audit the divided lift, the two inverse matrices, the CM cocycle, the local nine-Kummer line and the addition of the two pairing entries. Replay both sextic certificates.",
+          "source": "arithmetic/HECKE_THETA_ARTIN.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
@@ -179120,7 +179202,7 @@
         "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.",
         "In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).",
         "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
-        "The signed conductor-27 comparison holds on the projected Cohen series including its square factors. A weight-75/2 form gives the next digit. The exact Sha test uses three-rank one, and the Hecke defect alone does not determine the Selmer image at 81."
+        "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -179566,6 +179648,7 @@
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
         "VERIFY-ARITH-HECKE-THETA-TATE",
         "GAP-ARITH-HECKE-THETA-TATE-81",
+        "VERIFY-ARITH-HECKE-THETA-ARTIN",
         "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
         "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
         "VERIFY-ARITH-SERRE-UNMARKED",
@@ -539096,7 +539179,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_TATE.md",
-            "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+            "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
             "locator": "Modular comparison, (1)–(7) and Exact replay"
           }
         ],
@@ -539105,7 +539188,7 @@
       {
         "id": "GAP-ARITH-HECKE-THETA-TATE-81",
         "title": "Compare the corrected coefficient with the Selmer image at 81",
-        "scope": "For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?",
+        "scope": "For squarefree n ≡ 7 mod 12 of imaginary three-rank one with 27 dividing c(−n), does λ+γ vanish exactly when n⁷L(−13,χ₃ₙ)/27 + Rₙ vanishes mod 3? Compare the cubic lift on b ≥ 4 and the cancellation ratios on b = 3 without BSD.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -539113,12 +539196,84 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "arithmetic/HECKE_THETA_TATE.md",
-            "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
-            "locator": "The trace defect at 81, scope after (7)"
+            "path": "arithmetic/HECKE_THETA_ARTIN.md",
+            "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+            "locator": "The remaining comparison, (8) and the two valuation cases"
           }
         ],
         "gap_kind": "mathematical"
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-ARTIN-LIFT",
+        "title": "Shimura coefficients and Hecke compatibility at divisors of the squarefree index",
+        "scope": "Weight 75/2, level 1728 and trivial character. The positive squarefree lifts use λ=37 and commute with T(p²), T(p) for p>3 including p dividing the index.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
+            "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
+            "locator": "Theorem 5, Proposition 3.4 and (2)–(4)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER",
+        "title": "Transfer on the three roots and the value on principal idèles",
+        "scope": "For finite index subgroups Shapiro followed by summation is corestriction. For number fields the global Artin map is trivial on principal idèles and at unramified primes sends uniformizers to Frobenius.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "Milne II.1.11, corestriction before II.1.30 and VII.8.1(a), p. 221"
+          }
+        ]
+      },
+      {
+        "id": "CERT-ARITH-HECKE-THETA-ARTIN",
+        "title": "Two modular inverses and two sextic witnesses",
+        "scope": "Check the binary series through 100, both 19 by 19 matrices, imaginary quadratic class groups, residues modulo 81, theta counts and both explicit cubic transfer tests.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/theta_artin.gp",
+            "sha256": "bf10b252ef2fb4667c9946342df1973c6379c571f663b636e49da58e84e12208",
+            "locator": "artin, inverse, control, positive, negative and run"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-THETA-ARTIN",
+        "title": "Review the divided Shimura lift and cubic pairing at 81",
+        "scope": "Independently audit the divided lift, the two inverse matrices, the CM cocycle, the local nine-Kummer line and the addition of the two pairing entries. Replay both sextic certificates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_ARTIN.md",
+            "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+            "locator": "Theorems (2) and (4)–(6), both certificates and Exact replay"
+          }
+        ],
+        "gap_kind": "verification"
       },
       {
         "id": "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
@@ -835202,7 +835357,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_TATE.md",
-          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
           "locator": "The signed congruence and the next digit, (1)–(4), modular comparison, seven derivatives and Exact replay"
         }
       },
@@ -835218,7 +835373,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_TATE.md",
-          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
           "locator": "Relation to the classical congruence, (5) and Exact replay"
         }
       },
@@ -835234,7 +835389,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_TATE.md",
-          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
           "locator": "Class numbers and the Selmer plane"
         }
       },
@@ -835251,8 +835406,63 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_TATE.md",
-          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
           "locator": "The trace defect at 81, (6)–(7) and the split Frobenius comparison"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-ARTIN-LIFT",
+        "premises": [
+          "ARITH-HECKE-THETA-TATE-27",
+          "ARITH-HECKE-THETA-TATE-DEFECT",
+          "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+          "EXT-ARITH-HECKE-THETA-ARTIN-LIFT",
+          "CERT-ARITH-HECKE-THETA-ARTIN"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-ARTIN-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_ARTIN.md",
+          "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+          "locator": "The divided series and The lift and its inverse, (1)–(2) and both matrices"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-ARTIN-PAIRING",
+        "premises": [
+          "ARITH-HECKE-THETA-TATE-SHA",
+          "ARITH-HECKE-TATE-EXPONENT-NINE",
+          "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-ARTIN-PAIRING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_ARTIN.md",
+          "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+          "locator": "Splitting the fourth pairing, (3)–(7), local line, simultaneous pullback and kernel proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-ARTIN-EXAMPLES",
+        "premises": [
+          "ARITH-HECKE-THETA-ARTIN-PAIRING",
+          "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "ARITH-HECKE-THETA-TATE-27",
+          "CERT-ARITH-HECKE-THETA-ARTIN"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-ARTIN-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_ARTIN.md",
+          "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+          "locator": "Two exponent-27 certificates and Exact replay, mirror norm and imaginary ideal transfer"
         }
       },
       {
@@ -869615,6 +869825,14 @@
                 "ARITH-HECKE-TATE-SCALAR-REDUCTION",
                 "ARITH-HECKE-TATE-BREAK-81"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Milne II.1.11, corestriction before II.1.30 and VII.8.1(a), p. 221",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -876021,6 +876239,14 @@
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Theorem 1 after multiplication by A at level 243",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -876103,7 +876329,8 @@
           "identifiers": {},
           "urls": [
             "https://www.pollack-math.net/NABDofficial.pdf",
-            "https://www.pollack-math.net/NABDofficial.pdf#page=148"
+            "https://www.pollack-math.net/NABDofficial.pdf#page=148",
+            "https://www.pollack-math.net/NABDofficial.pdf#page=82"
           ],
           "local_sources": [],
           "uses": [
@@ -876122,6 +876349,14 @@
               "nodes": [
                 "EXT-ARITH-LEGENDRE-TERNARY-DIAGONAL",
                 "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Theorem 2.27, p. 69, comparison with the split-prime test after (1)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-ARTIN-LIFT"
               ]
             }
           ],
@@ -957067,6 +957302,14 @@
                 "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
                 "ARITH-HECKE-KUMMER-431-MARKED-FOUR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Theorem 1.3, Example 1.4 and Proposition 4.4, naturality and sum on the mixed entry",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM"
+              ]
             }
           ],
           "verification": "source_read",
@@ -977572,6 +977815,14 @@
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Theorem 7.17, binary discriminants −243",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+              ]
             }
           ]
         },
@@ -977598,6 +977849,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Theorem 5, Proposition 3.4 and (2)–(4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-ARTIN-LIFT"
               ]
             }
           ]
@@ -977641,6 +977900,28 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-THETA-TATE-27"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-ARTIN-LMFDB",
+          "title": "Newform 243.1.b.a and Artin representation 2.243.3t2.b.a",
+          "citation": "LMFDB, character, q-expansion and Artin field for 243.1.b.a, defining polynomial for 2.243.3t2.b.a.",
+          "urls": [
+            "https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/243/1/b/a/",
+            "https://www.lmfdb.org/ArtinRepresentation/2.243.3t2.b.a"
+          ],
+          "resource_type": "dataset",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_ARTIN.md",
+              "locator": "Identification of labels in (1). The coefficient proof uses the explicit lattices.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-ARTIN-LIFT"
               ]
             }
           ]
@@ -989803,7 +990084,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_THETA_TATE.md",
-              "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+              "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
               "locator": "The signed congruence and the next digit through Relation to the classical congruence"
             }
           ]
@@ -1035644,7 +1035925,8 @@
             "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
             "EXT-HECKE-PRIME-TANGENT-DESCENT",
             "EXT-GREENBERG-RECIPROCITY",
-            "EXT-ARITH-UNITARY-AVERAGE-INPUTS"
+            "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
+            "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1344354,7 +1344636,7 @@
         },
         {
           "path": "arithmetic/HECKE_THETA_TATE.md",
-          "sha256": "2c988285e70a5a5b9b2df9eb901b60e4400a46b40c11093aad5b9e2ca77204c3",
+          "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THETA-TATE-27",
@@ -1344372,8 +1344654,7 @@
             "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
           ],
           "gaps": [
-            "VERIFY-ARITH-HECKE-THETA-TATE",
-            "GAP-ARITH-HECKE-THETA-TATE-81"
+            "VERIFY-ARITH-HECKE-THETA-TATE"
           ],
           "explanation": "Signed comparison at 27, correction at 81, exact normalization, Selmer consequence and Hecke extension.",
           "statements": [
@@ -1344420,6 +1344701,68 @@
           ]
         },
         {
+          "path": "arithmetic/HECKE_THETA_ARTIN.md",
+          "sha256": "95bf11262a3c01b62732a345102ee889c2d963b330457d856d256435782290b3",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-THETA-ARTIN-LIFT",
+            "ARITH-HECKE-THETA-ARTIN-PAIRING",
+            "ARITH-HECKE-THETA-ARTIN-EXAMPLES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-THETA-TATE-27",
+            "ARITH-HECKE-THETA-TATE-DEFECT",
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+            "EXT-ARITH-HECKE-THETA-ARTIN-LIFT",
+            "CERT-ARITH-HECKE-THETA-ARTIN",
+            "ARITH-HECKE-THETA-TATE-SHA",
+            "ARITH-HECKE-TATE-EXPONENT-NINE",
+            "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+            "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+            "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-THETA-ARTIN",
+            "GAP-ARITH-HECKE-THETA-TATE-81"
+          ],
+          "explanation": "Divided Shimura lift, coefficient recovery, scalar and cubic pairing comparison at 81 and two exact exponent-27 examples. The uniform theta test remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (The divided Shimura lift).",
+              "kind": "theorem",
+              "line": 90,
+              "title": "Theorem (The divided Shimura lift).",
+              "nodes": [
+                "ARITH-HECKE-THETA-ARTIN-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A scalar and a cubic pairing).",
+              "kind": "theorem",
+              "line": 240,
+              "title": "Theorem (A scalar and a cubic pairing).",
+              "nodes": [
+                "ARITH-HECKE-THETA-ARTIN-PAIRING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Opposite nonzero summands).",
+              "kind": "corollary",
+              "line": 382,
+              "title": "Corollary (Opposite nonzero summands).",
+              "nodes": [
+                "ARITH-HECKE-THETA-ARTIN-EXAMPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "arithmetic/sources/gangl-modular-forms-lecture7.pdf",
           "sha256": "2ab0b5adef225118eb876fad3279cd3644980369a8770a8592cc5a579c5da05e",
           "role": "imported-source",
@@ -1344460,7 +1344803,8 @@
           "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
           "role": "imported-source",
           "claims": [
-            "EXT-ARITH-HECKE-THETA-TATE-SHIMURA"
+            "EXT-ARITH-HECKE-THETA-TATE-SHIMURA",
+            "EXT-ARITH-HECKE-THETA-ARTIN-LIFT"
           ],
           "dependencies": [],
           "gaps": [],

@@ -372,10 +372,12 @@ and determinant \(u_g^2+27v_g^2=p\). The curve used there is
 obtained by scaling \(Y^2=4X^3-27\). The map on \(y^2=x^3+b\)
 is \(((x^3+4b)/x^2,y(x^3-8b)/x^3)\) with \(b=16\).
 Thus \(u_g=u\) and \(v_g^2=v^2\bmod3\). Formula (6) sees this
-failure of scalar continuation in the Hecke action. It does not
-identify a fourth Selmer pairing or prove that \(81\mid c(-n)\)
-tests full lifting from 81. Such an interpretation needs another
-arithmetic argument.
+failure of scalar continuation in the Hecke action. The [weight-one comparison](HECKE_THETA_ARTIN.md)
+identifies the divided Shimura lift and recovers the squarefree
+coefficients in the space above. The fourth Selmer pairing splits
+into scalar and cubic terms. Whether their sum vanishes exactly
+when \(81\mid c(-n)\) on the indicated plane remains
+[open](HECKE_THETA_ARTIN.md#the-remaining-comparison).
 
 ## Exact replay
 

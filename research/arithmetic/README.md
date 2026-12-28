@@ -3587,6 +3587,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The exact signed normalization of the negative Fermat coefficients | Internal result | proved | [Source](HECKE_THETA_TATE.md) |
 | The theta coefficient tests exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_THETA_TATE.md) |
 | A Hecke Jordan block measures the split trace defect at 81 | Internal result | proved | [Source](HECKE_THETA_TATE.md) |
+| The divided weight-one Shimura lift and two inverses for the correction | Internal result | proved | [Source](HECKE_THETA_ARTIN.md) |
+| A scalar pairing and a cubic permutation pairing test exponent 27 | Internal result | proved | [Source](HECKE_THETA_ARTIN.md) |
+| Two rank-zero twists with three-primary group C₂₇² from opposite pairing terms | Internal result | proved | [Source](HECKE_THETA_ARTIN.md) |
 | All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface | Internal result | proved | [Source](HECKE_KUMMER_TRACE.md) |
 | Prescribing the first generator modulo four on the valuation-one region | Internal result | proved | [Source](HECKE_KUMMER_FOUR.md) |
 | Brauer–Manin-compatible approximation at 61, 8689 and infinity | Internal result | proved | [Source](HECKE_KUMMER_FOUR.md) |
@@ -3598,7 +3601,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Split Watkins bound via Allen for systems ramified at two, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 | Polarization type (4,104) and unequal augmented lengths at level 318 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 
-**Computed obligations:** 343 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 344 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3883,7 +3886,7 @@ Scope limits:
 - For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
 - In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).
 - For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
-- The signed conductor-27 comparison holds on the projected Cohen series including its square factors. A weight-75/2 form gives the next digit. The exact Sha test uses three-rank one, and the Hecke defect alone does not determine the Selmer image at 81.
+- The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
 
 Tracked obligations (computed states):
 
@@ -4146,7 +4149,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
 - **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS
 - **verification / open:** [Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.](HECKE_THETA_TATE.md) — VERIFY-ARITH-HECKE-THETA-TATE
-- **mathematical / open:** [For squarefree n>0 congruent to 7 modulo 12 with imaginary three-rank one and 27 dividing c(−n), can one directly identify the next pairing on E_{−n} with a test of 81 dividing c(−n) using the correction and no BSD input?](HECKE_THETA_TATE.md) — GAP-ARITH-HECKE-THETA-TATE-81
+- **mathematical / open:** [For squarefree n ≡ 7 mod 12 of imaginary three-rank one with 27 dividing c(−n), does λ+γ vanish exactly when n⁷L(−13,χ₃ₙ)/27 + Rₙ vanishes mod 3? Compare the cubic lift on b ≥ 4 and the cancellation ratios on b = 3 without BSD.](HECKE_THETA_ARTIN.md) — GAP-ARITH-HECKE-THETA-TATE-81
+- **verification / open:** [Independently audit the divided lift, the two inverse matrices, the CM cocycle, the local nine-Kummer line and the addition of the two pairing entries. Replay both sextic certificates.](HECKE_THETA_ARTIN.md) — VERIFY-ARITH-HECKE-THETA-ARTIN
 - **verification / open:** [Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.](HECKE_KUMMER_FOUR.md) — VERIFY-ARITH-HECKE-KUMMER-431-FOUR
 - **mathematical / open:** [For a fixed number field F, establish large-prime uniformity also on the exceptional closed subset for full Mumford–Tate hyperelliptic genus-three Jacobians, without reduction conditions.](ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) — GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL
 - **verification / open:** [Independently audit the interior blowups, the boundary log cotangent calculation and principalization, the orbit spectra, the extension and component bounds, the semistable refinement, the height argument and both tensor tests including at p. Replay the tree, character and split checks.](ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) — VERIFY-ARITH-SERRE-UNMARKED
