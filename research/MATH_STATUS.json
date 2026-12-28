@@ -172860,6 +172860,78 @@
           ]
         },
         {
+          "id": "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+          "title": "Normalized elliptic logarithms and the punctured projective plane",
+          "state": "proved",
+          "scope": "Under (M) let E over k = Qbar be non-CM, P algebraic non-torsion and τ = ω₂/ω₁, λ = z_P/ω₁ in one uniformization. Then R = k(τ,λ) has transcendence degree two, acl(R) ∩ P* = k and acl(R) ∩ Frac(P) = R. Both intersections also hold with k(λ) in place of R.",
+          "canonical_source": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written argument from relative H¹. The comparison assumption includes arbitrary auxiliary pairs. Independent review is pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+              "locator": "MF1, (1) and The punctured plane"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "title": "The three period intersections for mixed Hodge flags",
+          "state": "proved",
+          "scope": "Under (M) let D be the field of within-step ratios of any finite list of whole Hodge steps from the tensor category of relative cohomology of quasi-projective pairs over k = Qbar and Tate objects, with orbit X. Then D = k(X) by evaluation. Its algebraic closure meets Frac(P) in D, P in k and P* in the evaluated ring of regular functions on X. The last ring is polynomial. For full flags it is k exactly when every irreducible Levi constituent over k of the Lie algebra of the unipotent radical modulo brackets has a nonnegative Hodge cocharacter weight. The stabilizer test (3) covers partial flags.",
+          "canonical_source": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional on Goel 2612.01785v1 Theorem 5.2(4), including all finite enlargements. Internal written proof. Abstract mixed Hodge structures without a geometric comparison need not satisfy the numerical criterion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+              "locator": "MF2–MF3, (2)–(4) and the CM and mixed Tate cases"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-JOINT-ELLIPTIC-FLAGS",
+          "title": "Normalized elliptic logarithms over all smooth projective Hodge flags",
+          "state": "proved",
+          "scope": "Assuming (M), any compositum D of the non-CM elliptic ratio fields of MF1 and fields of smooth projective Hodge steps over k = Qbar satisfies acl(D) ∩ P* = k and acl(D) ∩ Frac(P) = D. Each MF1 logarithm ratio is transcendental over the field of all smooth projective Hodge flags over k.",
+          "canonical_source": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written argument by projections of the joint radical and finite support. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+              "locator": "MF4, The boundary of the exclusion"
+            }
+          ]
+        },
+        {
           "id": "ARITH-LONG-CUBIC-INCIDENCE",
           "title": "Cubic elliptic maps on the octic with four extra branches",
           "state": "proved",
@@ -174722,6 +174794,12 @@
           "source": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md"
         },
         {
+          "node": "VERIFY-ARITH-MIXED-HODGE-FLAGS",
+          "kind": "verification",
+          "question": "Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.",
+          "source": "arithmetic/MIXED_HODGE_FLAGS.md"
+        },
+        {
           "node": "GAP-ARITH-SERRE-MARKED-CUBIC",
           "kind": "mathematical",
           "question": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.",
@@ -175021,7 +175099,8 @@
         "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.",
-        "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input."
+        "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
+        "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -175440,6 +175519,7 @@
         "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY",
         "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
         "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
+        "VERIFY-ARITH-MIXED-HODGE-FLAGS",
         "GAP-ARITH-SERRE-MARKED-CUBIC",
         "VERIFY-ARITH-SERRE-MARKED",
         "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
@@ -532304,6 +532384,134 @@
         "next_action": "Check the normal crossings and Tate presentations and the two field descents in PR1. Review the orbit inputs (O) and (M) separately."
       },
       {
+        "id": "EXT-MIXED-FLAG-MUMFORD-TATE",
+        "title": "Deligne splitting and the reductive quotient of a mixed Mumford–Tate group",
+        "scope": "André §2 Lemma 2(b,c) and Bakker–Brunebarbe–Klingler–Tsimerman §6.1. For a graded-polarizable rational mixed Hodge structure the Deligne bigrading acts through the complex Mumford–Tate group. The group is connected and its quotient on the weight graded is reductive with kernel the unipotent radical. Restriction to a full Tannakian subcategory closed under subquotients gives a surjection.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF2, first paragraph of proof and MF3, the morphism q"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-MIXED-FLAG-RELATIVE-HODGE",
+        "title": "Mixed Hodge filtrations on relative cohomology and the one-motive lattice",
+        "scope": "Deligne, Théorie de Hodge III, (8.1.19–20), (8.2.4)(i), (8.3.1–3), (8.3.8–9) and (10.1.3.1). For quasi-projective pairs over the algebraic numbers the relative cone and logarithmic resolutions give algebraic de Rham steps, polarizable weight graded and nonnegative untwisted weights. For [Z → E] the lattice is the pullback along exp and F⁰ is the kernel of the complexified Lie projection.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF3, filtrations and weight argument, and (5) in MF1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-MIXED-FLAG-RELATIVE-PERIODS",
+        "title": "Relative de Rham entries and effective periods in both directions",
+        "scope": "Huber–Müller-Stach, Periods and Nori Motives, July 2025 annotated edition, Theorems 11.4.2 and 12.2.1, correction p. 266 using Commelin–Habegger–Huber §10.6 at zero potential. The k-linear span of untwisted relative de Rham to Betti entries of quasi-projective pairs over k = Qbar is the effective Kontsevich–Zagier ring.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF3, comparison entries and the Čech correction"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-MIXED-FLAG-UNIPOTENT-EXPONENTIAL",
+        "title": "Polynomial exponential and the nilpotent Lie correspondence",
+        "scope": "Milne, Algebraic Groups (2022), 14.32 and 14.36–37. Over characteristic zero a unipotent algebraic group is identified as a variety with its Lie algebra via exponential. The finite Baker–Campbell–Hausdorff law gives the correspondence including closed subgroups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF2, connectedness and polynomial coordinates on the unipotent quotient"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-MIXED-FLAG-INVARIANTS",
+        "title": "Regular functions on a mixed flag orbit and an abelianization test",
+        "scope": "For a graded-polarizable rational tuple with Tate line adjoined the mixed Mumford–Tate orbit of selected Hodge steps descends to k = Qbar with connected stabilizer H. With U the radical and L the weight Levi, let N be generated by L-conjugates of U ∩ H at a split flag. The regular functions form a polynomial ring of dimension dim U − dim N. They are constant precisely when the translates of Lie(U ∩ H) span Lie(U) modulo brackets.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF2 and (2)–(3)"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-MIXED-HODGE-FLAGS",
+        "title": "Review the mixed flag criterion and normalized logarithms",
+        "scope": "Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF1–MF5, including Arbitrary numerical flags"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the descent of the Hodge subquotients, determinant localization, relative period comparison with its correction, and the abelianization test over the algebraic closure. Audit the torsor hypothesis separately."
+      },
+      {
+        "id": "ARITH-NUMERICAL-FLAG-PRESENTATIONS",
+        "title": "A presentation criterion for arbitrary numerical flags",
+        "scope": "Under (M), for any finite tuple of flags with k-locus Z and field D of within-step ratios, acl(D) ∩ Frac(P) = D and acl(D) ∩ P* = k together are equivalent to a rational presentation on a finite comparison torsor with geometrically integral generic fibre after every finite enlargement and a pole on the original torsor for each pulled-back nonconstant element of k(Z). This need not be decidable for abstract flags.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+            "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+            "locator": "MF5, Arbitrary numerical flags"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
         "id": "EXT-ARITH-LONG-NERON-EXTENSION",
         "title": "A smooth proper model of an elliptic curve over a DVR is its Néron model",
         "scope": "Bosch–Lütkebohmert–Raynaud §1.4 Proposition 2. A smooth proper extension of an abelian variety over a connected Dedekind base is its Néron model. Apply the mapping property to a smooth affine chart after finite extension at a good odd prime.",
@@ -825362,6 +825570,100 @@
         ]
       },
       {
+        "id": "RULE-ARITH-MIXED-FLAG-INVARIANTS",
+        "premises": [
+          "EXT-MIXED-FLAG-MUMFORD-TATE",
+          "EXT-PERIOD-PARABOLIC-QUOTIENT",
+          "EXT-MIXED-FLAG-UNIPOTENT-EXPONENTIAL"
+        ],
+        "conclusion": "ARITH-MIXED-FLAG-INVARIANTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+          "locator": "MF2, weight contraction, connected stabilizer, Levi invariance, polynomial section and lower central series"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MIXED-HODGE-FLAG-PERIODS",
+        "premises": [
+          "ARITH-MIXED-FLAG-INVARIANTS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE",
+          "EXT-MIXED-FLAG-RELATIVE-HODGE",
+          "EXT-MIXED-FLAG-RELATIVE-PERIODS"
+        ],
+        "conclusion": "ARITH-MIXED-HODGE-FLAG-PERIODS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+          "locator": "MF3, evaluation on the comparison torsor, enlarged stabilizer, faithful flatness and opposite powers of the weight parameter"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+        "premises": [
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE",
+          "EXT-MIXED-FLAG-RELATIVE-HODGE"
+        ],
+        "conclusion": "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+          "locator": "MF1, the relative line, nonsplitting, full row action and the punctured plane"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-JOINT-ELLIPTIC-FLAGS",
+        "premises": [
+          "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "ARITH-MIXED-FLAG-INVARIANTS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE"
+        ],
+        "conclusion": "ARITH-JOINT-ELLIPTIC-FLAGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+          "locator": "MF4, joint row submodule, projection to a single elliptic extension and the full affine fibre"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-NUMERICAL-FLAG-PRESENTATIONS",
+        "premises": [
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "EXT-MIXED-FLAG-RELATIVE-PERIODS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE"
+        ],
+        "conclusion": "ARITH-NUMERICAL-FLAG-PRESENTATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+          "locator": "MF5, union of evaluated torsors, the generic fibre field criterion and descent of regularity"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
+      },
+      {
         "id": "RULE-ARITH-LONG-CUBIC-INCIDENCE",
         "premises": [
           "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
@@ -839646,6 +839948,15 @@
                 "EXT-EIT-CHH-ABSOLUTE-EXPONENTIAL-PERIOD-COMPARISON",
                 "FACT-EIT-SIMPLEX-ABSOLUTE-COHOMOLOGICAL-REPRESENTATION"
               ]
+            },
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF3, §10.6, affine Čech integrations on log pairs specialized to zero potential as in the correction to HMS 11.4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MIXED-FLAG-RELATIVE-PERIODS",
+                "ARITH-MIXED-HODGE-FLAG-PERIODS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -839655,7 +839966,7 @@
           ],
           "id": "EXT-PAPER-ARXIV-2007-08280",
           "title_status": "source_title",
-          "verification_basis": "Scoped primary-source read of the absolute comparison as applied to the fixed simplex.",
+          "verification_basis": "Scoped primary-source read of the absolute comparison as applied to the fixed simplex. For MF3 separately inspected the proof of Proposition 10.1 in §10.6 at zero potential.",
           "retained_review_scope": "arXiv:2007.08280v4, Proposition 11.1, Setting 11.3 and Theorem 12.4. The actual closed simplex with polynomial potential is an absolute exponential period. Separate applications remain scoped to the records for those applications."
         },
         {
@@ -852924,7 +853235,9 @@
           "title": "Th\\'eorie de Hodge. III",
           "citation": "P.~Deligne, \\emph{Th\\'eorie de Hodge. III}, Publ. Math. Inst. Hautes \\'Etudes Sci. \\textbf{44} (1974), 5--77.",
           "identifiers": {},
-          "urls": [],
+          "urls": [
+            "https://www.numdam.org/item/10.1007/BF02685881.pdf"
+          ],
           "local_sources": [],
           "uses": [
             {
@@ -852932,14 +853245,24 @@
               "locator": "bibitem DeligneHodgeIII (line 3047)",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF3, (8.1.19–20), (8.2.4)(i), (8.3.1–3), (8.3.8–9) and proof, MF1, Construction (10.1.3.1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MIXED-FLAG-RELATIVE-HODGE",
+                "ARITH-MIXED-HODGE-FLAG-PERIODS",
+                "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS"
+              ]
             }
           ],
-          "verification": "citation_only",
+          "verification": "source_read",
           "resource_type": "paper",
           "citation_aliases": [
             "DeligneHodgeIII"
           ],
-          "verification_basis": "Bibliographic context inventoried from pinned primary draft; this imported citation has not acquired source-proof verification."
+          "verification_basis": "For mixed flags inspected the weight spectral sequence, nonnegative types, relative cone and its exact sequence and the exponential pullback lattice. The existing EIT bibliography use remains context only."
         },
         {
           "id": "EXT-EIT-KZ-BIB-DELIGNEMILNE-D8B96BA9",
@@ -963676,6 +963999,16 @@
                 "ARITH-HODGE-FLAG-ORBIT",
                 "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
               ]
+            },
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF2, 7.4 and 7.11–12 on orbit quotients, 14.32 and 14.36–37 on unipotent groups, 17.10, 17.15–16, 17.49 and 25.1 on tori and parabolics",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MIXED-FLAG-UNIPOTENT-EXPONENTIAL",
+                "EXT-PERIOD-PARABOLIC-QUOTIENT",
+                "ARITH-MIXED-FLAG-INVARIANTS"
+              ]
             }
           ]
         },
@@ -963736,6 +964069,17 @@
               "nodes": [
                 "EXT-GOEL-PAIR-COMPARISON-TORSOR",
                 "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ]
+            },
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF3 and Comparison hypothesis and scope, Theorem 5.2(4), pp. 20–21 including disjoint unions with test pairs",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+                "ARITH-MIXED-HODGE-FLAG-PERIODS",
+                "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+                "ARITH-JOINT-ELLIPTIC-FLAGS"
               ]
             }
           ]
@@ -964115,6 +964459,117 @@
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA",
                 "ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MIXED-FLAG-ANDRE",
+          "title": "Mumford–Tate groups of mixed Hodge structures and the theorem of the fixed part",
+          "citation": "Y. André, Compositio Math. 82 (1992), 1–24.",
+          "urls": [
+            "https://www.numdam.org/article/CM_1992__82_1_1_0.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the description via the subcategory generated by a structure, the pure quotient, its kernel and connectedness. No mixed invariant tensor criterion is needed.",
+          "uses": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF2–MF4, §2, Lemma 2(b,c), proof and Tannakian setup",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MIXED-FLAG-MUMFORD-TATE",
+                "ARITH-MIXED-FLAG-INVARIANTS",
+                "ARITH-MIXED-HODGE-FLAG-PERIODS",
+                "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+                "ARITH-JOINT-ELLIPTIC-FLAGS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MIXED-FLAG-BBKT",
+          "title": "Definability of mixed period maps",
+          "citation": "B. Bakker, Y. Brunebarbe, B. Klingler and J. Tsimerman, §6.1, pp. 11–12.",
+          "urls": [
+            "https://benjamin-bakker.github.io/mixed.definability.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the convention for the Deligne torus, the weight morphism and the reductive quotient under graded polarizability.",
+          "uses": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF2, §6.1 on the two Deligne grading coordinates in the complex group",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MIXED-FLAG-MUMFORD-TATE",
+                "ARITH-MIXED-FLAG-INVARIANTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MIXED-FLAG-HMS",
+          "title": "Periods and Nori Motives",
+          "citation": "A. Huber and S. Müller-Stach, Springer (2017), annotated version of July 1, 2025.",
+          "urls": [
+            "https://home.mathematik.uni-freiburg.de/arithgeom/preprints/buch-errata/buch-errata.pdf"
+          ],
+          "resource_type": "book",
+          "verification": "source_read",
+          "verification_basis": "Read the reduction to very good pairs, correction to the affine bundle step and the effective comparisons. Checked the cited Čech argument separately. Annotated PDF SHA-256 6d08014f21a616abb4ba7e177effad4d15e4a215b0f234ce3a4605c20a02b731.",
+          "uses": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF3, Theorems 11.4.2 and 12.2.1, correction p. 266 and Proposition 12.1.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MIXED-FLAG-RELATIVE-PERIODS",
+                "ARITH-MIXED-HODGE-FLAG-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MIXED-FLAG-BRION",
+          "title": "Epimorphic subgroups of algebraic groups",
+          "citation": "M. Brion, arXiv:1605.07769v3.",
+          "urls": [
+            "https://arxiv.org/pdf/1605.07769"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the equivalence between affine epimorphicity and constant global functions. The special stabilizer and polynomial ring are computed directly in MF2.",
+          "uses": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF2, Theorem 1 on constant regular functions on affine group quotients",
+              "role": "context",
+              "nodes": [
+                "ARITH-MIXED-FLAG-INVARIANTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MIXED-FLAG-BERTOLIN",
+          "title": "Third kind elliptic integrals and 1-motives",
+          "citation": "C. Bertolin, arXiv:1905.07247v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1905.07247"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the elliptic path and period list and the scope of the group dimension and period conjecture statements. The relative Mumford–Tate group is computed directly in MF1.",
+          "uses": [
+            {
+              "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+              "locator": "MF1, Proposition 2.3, Corollary 3.7 and Theorem 4.1 on elliptic one-motives",
+              "role": "context",
+              "nodes": [
+                "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS"
               ]
             }
           ]
@@ -1327456,6 +1327911,82 @@
               "title": "Theorem PR5 (smooth projective flags, conditional on M).",
               "nodes": [
                 "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/MIXED_HODGE_FLAGS.md",
+          "sha256": "16a857c1c358521b680dcd693c836f9b367335aaa98d47cd65bcb0aea6bf22d0",
+          "role": "proof",
+          "claims": [
+            "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+            "ARITH-MIXED-FLAG-INVARIANTS",
+            "ARITH-MIXED-HODGE-FLAG-PERIODS",
+            "ARITH-JOINT-ELLIPTIC-FLAGS",
+            "ARITH-NUMERICAL-FLAG-PRESENTATIONS"
+          ],
+          "dependencies": [
+            "EXT-MIXED-FLAG-MUMFORD-TATE",
+            "EXT-MIXED-FLAG-RELATIVE-HODGE",
+            "EXT-MIXED-FLAG-RELATIVE-PERIODS",
+            "EXT-PERIOD-PARABOLIC-QUOTIENT",
+            "EXT-MIXED-FLAG-UNIPOTENT-EXPONENTIAL",
+            "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MIXED-HODGE-FLAGS"
+          ],
+          "explanation": "The mixed flag invariant ring and its conditional numerical interpretation for geometric comparisons, including elliptic and Tate logarithms.",
+          "statements": [
+            {
+              "locator": "Theorem MF1 (elliptic logarithms, conditional on M).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem MF1 (elliptic logarithms, conditional on M).",
+              "nodes": [
+                "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma MF2 (mixed flag stabilizers and their invariants).",
+              "kind": "lemma",
+              "line": 55,
+              "title": "Lemma MF2 (mixed flag stabilizers and their invariants).",
+              "nodes": [
+                "ARITH-MIXED-FLAG-INVARIANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem MF3 (mixed flags, conditional on M).",
+              "kind": "theorem",
+              "line": 159,
+              "title": "Theorem MF3 (mixed flags, conditional on M).",
+              "nodes": [
+                "ARITH-MIXED-HODGE-FLAG-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MF4 (joint fields, conditional on M).",
+              "kind": "corollary",
+              "line": 339,
+              "title": "Corollary MF4 (joint fields, conditional on M).",
+              "nodes": [
+                "ARITH-JOINT-ELLIPTIC-FLAGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition MF5 (rational presentations, conditional on M).",
+              "kind": "proposition",
+              "line": 402,
+              "title": "Proposition MF5 (rational presentations, conditional on M).",
+              "nodes": [
+                "ARITH-NUMERICAL-FLAG-PRESENTATIONS"
               ],
               "mapping_kind": "exact-statement"
             }

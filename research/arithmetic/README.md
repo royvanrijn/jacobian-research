@@ -3450,6 +3450,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Extended periods algebraic over projective comparison coordinates | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
 | No transcendental extended periods algebraic over Zheng top-line ratios | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
 | The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
+| Normalized elliptic logarithms and the punctured projective plane | Internal result | conditional | [Source](MIXED_HODGE_FLAGS.md) |
+| The three period intersections for mixed Hodge flags | Internal result | conditional | [Source](MIXED_HODGE_FLAGS.md) |
+| Normalized elliptic logarithms over all smooth projective Hodge flags | Internal result | conditional | [Source](MIXED_HODGE_FLAGS.md) |
 | Cubic elliptic maps on the octic with four extra branches | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | All-degree classification of the sextic neighbours of Long’s full characters | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | Exact full three-Selmer dimensions for twists by three-adic units | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
@@ -3467,7 +3470,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A split-prime character paired with a locally cubical virtual unit | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
 | The mean full three-Selmer size is 58/9 for the twists of y²=x³+16 | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
 
-**Computed obligations:** 319 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 320 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3735,6 +3738,7 @@ Scope limits:
 - With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
 - The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
 - For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
+- Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 
 Tracked obligations (computed states):
 
@@ -3974,6 +3978,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, the common prime obstruction and simultaneous lifting from the enlarged direction orbit.](HECKE_KUMMER_BOUNDARY.md) — VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY
 - **verification / open:** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](HECKE_ODD_ISOGENY_SELMER.md) — VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER
 - **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
+- **verification / open:** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](MIXED_HODGE_FLAGS.md) — VERIFY-ARITH-MIXED-HODGE-FLAGS
 - **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC
 - **verification / open:** [Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — VERIFY-ARITH-SERRE-MARKED
 - **mathematical / open:** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH
