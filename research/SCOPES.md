@@ -117520,6 +117520,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal GCC 13.3.0 integer replay. Finite population only.
 
+### ARITH-LEAST-ELLIPTIC-DEGREE
+
+[Least elliptic degree and the geometric endomorphism discriminant](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md)
+
+**Exact scope:** On any geometrically nonsimple principally polarized abelian surface over a number field, the least elliptic polarization degree n satisfies n² ≤ the absolute left regular trace discriminant of the geometric endomorphism ring, including isotypic surfaces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using the cited inputs. No local replay of the external Lean project, independent review or priority assessment.
+
+### ARITH-SPLIT-PENCIL-INTERSECTIONS
+
+[Counting elliptic covers on a pencil of binary sextics](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md)
+
+**Exact scope:** Fix any five distinct algebraic points on the projective line. At most 3N⁴ geometric sixth points off the fixed set yield a genus-two double cover with an elliptic map of degree at most N.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using the cited inputs. No local replay of the external Lean project, independent review or priority assessment.
+
+### ARITH-UNIFORM-SPLIT-SPECIALIZATION
+
+[Uniform effective count of split genus-two specializations](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md)
+
+**Exact scope:** For five fixed Galois-stable branches over a number field K of degree e, at most 3(aed)^(2a) moving points of degree at most d over K off the five-set give a geometrically nonsimple Jacobian, with a = ack(6,11). Conjugates count separately. Elimination gives a terminating enumeration independent of any a priori height cutoff.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using the cited inputs. No local replay of the external Lean project, independent review or priority assessment.
+
+### ARITH-LONG-GEOMETRIC-NEIGHBOURS
+
+[Rational branch changes retaining a geometric Long factor](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md)
+
+**Exact scope:** Across the 52 single marks, a different rational branch gives a geometric factor isogenous to Long’s E precisely in the three LT6 rows and their reflections, with arbitrary scalar. Multiplicity one and optimal geometric degrees 2, 2, 3. No classification of other isogeny classes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and SageMath 10.9 replay, including the LT8 unit checker. No independent replay, formal verification or external review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -118249,6 +118305,7 @@ Tracked obligations from the catalogue:
 | SRC-PRIMITIVE-NORM-BOUNDED-CLASSIFICATIONS | claim | proved / partial | Complete exact integer scans certify the primitive self-sum classifications for 2<=N<=1000000. There are no locally admissible exceptions for D=-8 or -11. For -7 exceptions are {7,77,203}; for -19 {4,76,380}; for -43,-67,-163 the retained complete bounded lists have respectively 18,38,129 exceptions with maxima3182,9246,161696. Each listed absence is an actual finite nonrepresentation certificate; completeness of the exception lists is asserted only through the scan bound. The unrestricted -7, -8, -11, -19, -43, -67 and -163 identities are proved separately. | [arithmetic/PRIMITIVE_NORM_EXACT_CLASSIFICATIONS.md](arithmetic/PRIMITIVE_NORM_EXACT_CLASSIFICATIONS.md): Coverage argument and exact finite result; [arithmetic/verify_primitive_norm_exact_sumsets.py](arithmetic/verify_primitive_norm_exact_sumsets.py): Complete lattice enumeration, bitset witness sweep and all-summand residual check; [arithmetic/primitive_norm_exact_sumset_checks.json](arithmetic/primitive_norm_exact_sumset_checks.json): Full seven scans and exact bounded exception lists |
 | SRC-PRIMITIVE-NORM-LOCAL-STRUCTURE | claim | proved / partial | For two fixed nondegenerate integral binary forms of discriminants D1,D2, separate pair-primitive Zp solubility is decided by congruences modulo p^(2 max(vp D1,vp D2)+1) at p dividing 2D1D2; all other primes are automatic. Positive local coordinate densities have a uniform fixed-form lower bound and explicit good-prime formulas. Self-sum local criteria are 16 not dividing N for D=-8; 49 not dividing N for -7; N even and p^2 not dividing N for D=-p,p=11,19,43,67,163; and N mod8 in {2,3,4,6,7} for x^2+5y^2. The exact whole-prime-power oriented-ideal criterion is included. For x^2+5y^2 class-group constraints are genus-type and individual primitive norm membership obeys its local-global criterion; D=-23,n=2 is an individual norm counterexample. These are not exact global additive classifications. The local densities stabilize exactly at the stated finite level, with lower bound p^(-2t_p-3), and all -8/-11 ramified factors are explicit. Higher additive statements are registered separately. | [arithmetic/PRIMITIVE_NORM_LOCAL_STRUCTURE.md](arithmetic/PRIMITIVE_NORM_LOCAL_STRUCTURE.md): Sections1-4: PL1-PL4 and PL3D, exact density stabilization, ramified factors and ideal-class criterion |
 | VERIFY-ARITH-HALL-CUBIC-FIELD-AND-PADE-APPLICATIONS | gap | open / partial | Audit the local field-index, effective first-height, occupied-branch, and other scoped estimates in the retained Hall note, including the exact hypotheses of the imported cubic-field, Thue, and Padé theorems. A uniform power bound for the first Hall height remains open. | [arithmetic/HALL_CUBIC_FIELDS_AND_PADE.md](arithmetic/HALL_CUBIC_FIELDS_AND_PADE.md): Field discriminant and the generator index through Pointwise bounds for sparse normalized index forms |
+| VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION | gap | open / partial | Independently verify the regular metric factors, imported Humbert degrees, elimination, LT8 unit completeness and the graph and trace exclusions. | [arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md): Replay and scope |
 | ARITH-ABC-CUBIC-ADJOINT-DIAGONAL-RADICAL-PRODUCT | claim | proved / complete | For the fixed cubic adjoint of Tate twist 1, multiply diagonal factors for all p>=5 other than 7 and all coefficient places above p. The product is a rational number with half-log -log rad(abc)+O(log c/log(log c+2)), uniformly. Exact correction exponents at multiplicative primes are twice v_p(2v_p(abc)) at primes where the cubic character is trivial. | [arithmetic/ABC_CUBIC_ADJOINT_DIAGONAL_FACTORS.md](arithmetic/ABC_CUBIC_ADJOINT_DIAGONAL_FACTORS.md): The remaining finite size estimate, equation (DT3) |
 | ARITH-ABC-EUCLIDEAN-TWISTS-RANK-HEIGHT | claim | proved / partial | Over the fixed imaginary quadratic CM field, the endomorphism of prime degree has rational kernel. The unramified Kummer bound gives rank at most 2 omega(\|ABC\|)+O(1). Bounded-degree scaling to a fixed elliptic curve gives a positive uniform height for nontorsion points; packing bounds the number of points of logarithmic canonical height O(log X). | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): Uniform rank and point bounds for the two twist families |
 | ARITH-ABC-HIGH-ENTROPY-FEW-PRIME-TRANSFER-SCOPE | claim | proved / partial | The rare radical count bounds values with at least eta log n/log log n distinct primes by n^(1/3-eta+o) in balanced boxes, so entropy-saturated complete marginals can be restricted to a few-prime range after the ordered limits. Bloom's sum-product disjunction does not constrain sparse additive matchings with large sum and product sets. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): Scope of the few-prime sum-product approach |

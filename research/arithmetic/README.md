@@ -3457,6 +3457,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Generic three-ranks two and zero on Li’s sextic and its double | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
 | A marked Hermitian orbit reduction for the mixed cubic moment | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
 | Exact cubic multiplicities at D and 8D through one hundred million | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
+| Least elliptic degree and the geometric endomorphism discriminant | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
+| Counting elliptic covers on a pencil of binary sextics | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
+| Uniform effective count of split genus-two specializations | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
+| Rational branch changes retaining a geometric Long factor | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
 
 **Computed obligations:** 318 unresolved; 103 resolved within their exact scope.
 

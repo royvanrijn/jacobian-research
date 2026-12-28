@@ -173028,6 +173028,104 @@
               "locator": "Exact finite test"
             }
           ]
+        },
+        {
+          "id": "ARITH-LEAST-ELLIPTIC-DEGREE",
+          "title": "Least elliptic degree and the geometric endomorphism discriminant",
+          "state": "proved",
+          "scope": "On any geometrically nonsimple principally polarized abelian surface over a number field, the least elliptic polarization degree n satisfies n² ≤ the absolute left regular trace discriminant of the geometric endomorphism ring, including isotypic surfaces.",
+          "canonical_source": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+              "locator": "Lemma S2, The least elliptic degree"
+            }
+          ],
+          "verification_note": "Internal written proof using the cited inputs. No local replay of the external Lean project, independent review or priority assessment."
+        },
+        {
+          "id": "ARITH-SPLIT-PENCIL-INTERSECTIONS",
+          "title": "Counting elliptic covers on a pencil of binary sextics",
+          "state": "proved",
+          "scope": "Fix any five distinct algebraic points on the projective line. At most 3N⁴ geometric sixth points off the fixed set yield a genus-two double cover with an elliptic map of degree at most N.",
+          "canonical_source": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+              "locator": "Proposition S3, From the lattice to the parameter line"
+            }
+          ],
+          "verification_note": "Internal written proof using the cited inputs. No local replay of the external Lean project, independent review or priority assessment."
+        },
+        {
+          "id": "ARITH-UNIFORM-SPLIT-SPECIALIZATION",
+          "title": "Uniform effective count of split genus-two specializations",
+          "state": "proved",
+          "scope": "For five fixed Galois-stable branches over a number field K of degree e, at most 3(aed)^(2a) moving points of degree at most d over K off the five-set give a geometrically nonsimple Jacobian, with a = ack(6,11). Conjugates count separately. Elimination gives a terminating enumeration independent of any a priori height cutoff.",
+          "canonical_source": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+              "locator": "Theorem S1, (1) and proof including (3)"
+            }
+          ],
+          "verification_note": "Internal written proof using the cited inputs. No local replay of the external Lean project, independent review or priority assessment."
+        },
+        {
+          "id": "ARITH-LONG-GEOMETRIC-NEIGHBOURS",
+          "title": "Rational branch changes retaining a geometric Long factor",
+          "state": "proved",
+          "scope": "Across the 52 single marks, a different rational branch gives a geometric factor isogenous to Long’s E precisely in the three LT6 rows and their reflections, with arbitrary scalar. Multiplicity one and optimal geometric degrees 2, 2, 3. No classification of other isogeny classes.",
+          "canonical_source": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "checker": "arithmetic/verify_long_specialization_sieve.py",
+          "artifact_hash": "sha256:f9b30b0e8be8d2d64ef0f1b01556bac27b654cce01698a1880c8a0f2ffbe2904",
+          "evidence": [
+            "arithmetic/verify_long_specialization_sieve.py"
+          ],
+          "proof_type": "Written proof and exact SageMath computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+              "locator": "Theorem S4, A finite test for Long’s eight targets"
+            }
+          ],
+          "verification_note": "Internal proof and SageMath 10.9 replay, including the LT8 unit checker. No independent replay, formal verification or external review."
         }
       ],
       "open_questions": [
@@ -532292,6 +532390,126 @@
         ],
         "gap_kind": "verification",
         "next_action": "Check the two GP scripts and two C++ programs separately from the written arguments and the imported preprint statements."
+      },
+      {
+        "id": "EXT-ARITH-EEHK-SPLIT-FINITENESS",
+        "title": "Finiteness in the one moving branch family over a number field",
+        "scope": "For a fixed squarefree quartic over a number field only finitely many rational parameters over that field give geometrically nonsimple Jacobians. Used only after a finite extension to put a branch at infinity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+            "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+            "locator": "S3, nonvanishing via Ellenberg–Elsholtz–Hall–Kowalski Theorem 9"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SHASKA-SPLIT-WEIGHTS",
+        "title": "Weighted degrees of the primitive genus-two elliptic cover loci",
+        "scope": "The smooth primitive degree-n locus is cut out by a weighted Igusa polynomial of weight 30 at n=2 and the divisor sum in S3 for n at least three. Imported from Shaska v1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+            "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+            "locator": "S3, Shaska §2.3, Theorem 5.5 and Corollary 5.6"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+        "title": "Principal polarizations on tori and the Jacobian lattice",
+        "scope": "Unimodular Riemann forms for principally polarized tori, integral first homology of the Abel–Jacobi map and the intersection polarization.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+            "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+            "locator": "S2 and before S3, Milne I §2 and III §§2, 6"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SPLIT-NODAL-TATE",
+        "title": "The graph term in semistable reduction of Jacobians",
+        "scope": "For a semistable curve a loop in the dual graph contributes a Frobenius eigenvalue of weight zero on the rational Tate module. Good elliptic reduction gives weight one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+            "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+            "locator": "S4, Five simultaneous avoidance conditions, Dokchitser–Dokchitser–Morgan Theorem 1.5 and (1.2) and Milne II Theorem 1.1"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-LONG-GEOMETRIC-NEIGHBOURS",
+        "title": "Unit and trace tests for geometric squares among Long neighbours",
+        "scope": "One quadratic pair and all five avoidance tests on 26 positive marks, 279 distinct changes by mark and their first Frobenius exclusions through 23. The original points serve as positive controls.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/verify_long_specialization_sieve.py",
+            "sha256": "f9b30b0e8be8d2d64ef0f1b01556bac27b654cce01698a1880c8a0f2ffbe2904",
+            "locator": "candidates, allows_square and main"
+          },
+          {
+            "path": "arithmetic/verify_long_branch_units.py",
+            "sha256": "cf12c5af6439ba30dde65a8d98ca3fc54cdb26d1acf148f4f4a40d59aadca2b9",
+            "locator": "quad_units and smooth"
+          },
+          {
+            "path": "arithmetic/verify_long_twist_obstructions.py",
+            "sha256": "27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+            "locator": "Models, changes of variables and finite field routines"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION",
+        "title": "Audit the uniform split specialization argument and the geometric Long sieve",
+        "scope": "Independently verify the regular metric factors, imported Humbert degrees, elimination, LT8 unit completeness and the graph and trace exclusions.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+            "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+            "locator": "Replay and scope"
+          }
+        ],
+        "next_action": "Check the isotypic column estimate and Shaska formula against the primary sources, then independently replay the all-degree unit calculation and the 279 exclusions."
       }
     ],
     "implications": [
@@ -825005,6 +825223,73 @@
           "sha256": "2bf6319e1209a23afda0deef1a35bb71151a3835ce43aa2a421b725e7b287622",
           "locator": "Equation (2) at k=1 and the first margin"
         }
+      },
+      {
+        "id": "RULE-ARITH-LEAST-ELLIPTIC-DEGREE",
+        "premises": [
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI"
+        ],
+        "conclusion": "ARITH-LEAST-ELLIPTIC-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+          "locator": "Lemma S2, The least elliptic degree"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SPLIT-PENCIL-INTERSECTIONS",
+        "premises": [
+          "EXT-ARITH-SHASKA-SPLIT-WEIGHTS",
+          "EXT-ARITH-EEHK-SPLIT-FINITENESS",
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES"
+        ],
+        "conclusion": "ARITH-SPLIT-PENCIL-INTERSECTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+          "locator": "Proposition S3, From the lattice to the parameter line"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIFORM-SPLIT-SPECIALIZATION",
+        "premises": [
+          "ARITH-LEAST-ELLIPTIC-DEGREE",
+          "ARITH-SPLIT-PENCIL-INTERSECTIONS",
+          "EXT-K3-REGULAR-GEOMETRIC-END"
+        ],
+        "conclusion": "ARITH-UNIFORM-SPLIT-SPECIALIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+          "locator": "Theorem S1, (1) and proof including (3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-GEOMETRIC-NEIGHBOURS",
+        "premises": [
+          "ARITH-LONG-SEXTIC-NEIGHBOURS",
+          "ARITH-LONG-FOUR-SEXTIC-MAPS",
+          "EXT-ARITH-SPLIT-NODAL-TATE",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "SRC-ARITH-LONG-GEOMETRIC-NEIGHBOURS"
+        ],
+        "conclusion": "ARITH-LONG-GEOMETRIC-NEIGHBOURS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+          "locator": "Theorem S4, A finite test for Long’s eight targets"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -886911,6 +887196,19 @@
               "nodes": [
                 "EXT-ARITH-MILNE-MORDELL-WEIL",
                 "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "locator": "S2–S4, I §2, III §§2 and 6, II Theorem 1.1 and III Theorem 11.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+                "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+                "EXT-ARITH-SPLIT-NODAL-TATE",
+                "ARITH-LEAST-ELLIPTIC-DEGREE",
+                "ARITH-SPLIT-PENCIL-INTERSECTIONS",
+                "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
               ]
             }
           ],
@@ -957296,6 +957594,15 @@
                 "ARITH-K3-HODGE-ORDER",
                 "ARITH-K3-LOCAL-DERIVED-DEPTH"
               ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "locator": "Proof of S1, UniformEndRings, geometric branch and traceDiscr",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-REGULAR-GEOMETRIC-END",
+                "ARITH-UNIFORM-SPLIT-SPECIALIZATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960249,6 +960556,15 @@
                 "ARITH-SERRE-THREE-MARKS",
                 "ARITH-SERRE-MARKED-CUBIC-INERTIA",
                 "ARITH-SERRE-MARKED-FAMILIES"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "locator": "S4, Theorem 1.5 and (1.2) for the nodal reduction",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPLIT-NODAL-TATE",
+                "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
               ]
             }
           ]
@@ -963240,6 +963556,59 @@
                 "CERT-ARITH-LI-SEXTIC",
                 "ARITH-HECKE-LI-SEXTIC-THREE-RANKS",
                 "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-EEHK-SPLIT-SPECIALIZATION",
+          "title": "Non-simple abelian varieties in a family: geometric and analytic approaches",
+          "citation": "Jordan S. Ellenberg, Christian Elsholtz, Chris Hall and Emmanuel Kowalski, arXiv:0804.2166v1.",
+          "urls": [
+            "https://arxiv.org/pdf/0804.2166#page=2",
+            "https://arxiv.org/pdf/0804.2166#page=6"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked Question 1 and Theorem 9 for a fixed even-degree polynomial over a number field.",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "locator": "S1, Question 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNIFORM-SPLIT-SPECIALIZATION"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "locator": "S3, Theorem 9 for nonvanishing",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EEHK-SPLIT-FINITENESS",
+                "ARITH-SPLIT-PENCIL-INTERSECTIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SHASKA-SPLIT-WEIGHTS",
+          "title": "Degrees of Genus-Two Split-Jacobian Loci and Humbert-Form Reconstruction",
+          "citation": "T. Shaska, arXiv:2608.16426v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2608.16426#page=12"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the primitive subcover convention, smooth Igusa locus and weight formula including the separate degree-two case.",
+          "uses": [
+            {
+              "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+              "locator": "S3, Definition 2.1, §2.3, Theorem 5.5 and Corollary 5.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SHASKA-SPLIT-WEIGHTS",
+                "ARITH-SPLIT-PENCIL-INTERSECTIONS"
               ]
             }
           ]
@@ -1326836,6 +1327205,91 @@
           "gaps": [],
           "explanation": "Local real first moments and class-field count",
           "statements": []
+        },
+        {
+          "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
+          "sha256": "33090a24a92b91615006774c301869a2253aa8c9090b8dde9d61b60875cd1163",
+          "role": "proof",
+          "claims": [
+            "ARITH-UNIFORM-SPLIT-SPECIALIZATION",
+            "ARITH-LEAST-ELLIPTIC-DEGREE",
+            "ARITH-SPLIT-PENCIL-INTERSECTIONS",
+            "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
+          ],
+          "dependencies": [
+            "EXT-K3-REGULAR-GEOMETRIC-END",
+            "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+            "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+            "EXT-ARITH-EEHK-SPLIT-FINITENESS",
+            "EXT-ARITH-SHASKA-SPLIT-WEIGHTS",
+            "EXT-ARITH-SPLIT-NODAL-TATE",
+            "ARITH-LONG-SEXTIC-NEIGHBOURS",
+            "ARITH-LONG-FOUR-SEXTIC-MAPS",
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "SRC-ARITH-LONG-GEOMETRIC-NEIGHBOURS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem S1 (Uniform specialization).** Let \\(f\\in\\mathbb Q[x]\\) be",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem S1 (Uniform specialization).** Let \\(f\\in\\mathbb Q[x]\\) be",
+              "nodes": [
+                "ARITH-UNIFORM-SPLIT-SPECIALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma S2 (A column estimate).** Let \\((A,\\lambda)\\) be a geometrically",
+              "kind": "lemma",
+              "line": 34,
+              "title": "Lemma S2 (A column estimate).** Let \\((A,\\lambda)\\) be a geometrically",
+              "nodes": [
+                "ARITH-LEAST-ELLIPTIC-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S3 (Intersections through degree \\(N\\)).** For a fixed",
+              "kind": "proposition",
+              "line": 152,
+              "title": "Proposition S3 (Intersections through degree \\(N\\)).** For a fixed",
+              "nodes": [
+                "ARITH-SPLIT-PENCIL-INTERSECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S4 (Geometric Long factors).** For \\(u\\in\\mathbb P^1(\\mathbb Q)\\),",
+              "kind": "theorem",
+              "line": 251,
+              "title": "Theorem S4 (Geometric Long factors).** For \\(u\\in\\mathbb P^1(\\mathbb Q)\\),",
+              "nodes": [
+                "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Regular discriminant, primitive elliptic degrees, weighted intersection count and the separate unit and trace argument for geometric Long factors."
+        },
+        {
+          "path": "arithmetic/verify_long_specialization_sieve.py",
+          "sha256": "f9b30b0e8be8d2d64ef0f1b01556bac27b654cce01698a1880c8a0f2ffbe2904",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-LONG-GEOMETRIC-NEIGHBOURS",
+            "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
+          ],
+          "dependencies": [
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "SRC-ARITH-LONG-SEXTIC-NEIGHBOURS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "One quadratic pair and all five avoidance tests on 26 positive marks, 279 distinct changes by mark and their first Frobenius exclusions through 23. The original points serve as positive controls."
         }
       ]
     },

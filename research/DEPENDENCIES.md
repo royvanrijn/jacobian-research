@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22953 claim/source nodes, 18376 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 841; proved: 21822.
+The graph contains 22963 claim/source nodes, 18380 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 842; proved: 21831.
 
-The complete endpoint inventory contains 1040 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1041 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 205 | 84 | 2 | 119 | 34 | 32 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 520 | 143 | 2 | 375 | 57 | 204 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 521 | 143 | 2 | 376 | 58 | 205 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1040 | 302 | 29 | 709 | 145 | 370 |
+| **Distinct endpoints** | 1041 | 302 | 29 | 710 | 146 | 371 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -12860,6 +12860,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-LI-SEXTIC-THREE-RANKS](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | partial | none in declared routes |
 | [ARITH-QUADRATIC-MIXED-CUBIC-MARKS](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) | proved | partial | none in declared routes |
 | [ARITH-QUADRATIC-MIXED-CUBIC-CENSUS](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) | proved | partial | none in declared routes |
+| [ARITH-LEAST-ELLIPTIC-DEGREE](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
+| [ARITH-SPLIT-PENCIL-INTERSECTIONS](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
+| [ARITH-UNIFORM-SPLIT-SPECIALIZATION](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-GEOMETRIC-NEIGHBOURS](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -13125,6 +13129,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-SERRE-TENSOR-TESTS | verification | open | partial | Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence. | VERIFY-ARITH-SERRE-TENSOR-TESTS (open) |
 | VERIFY-ARITH-THREE-SELMER-DOUBLING | verification | open | partial | Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent. | VERIFY-ARITH-THREE-SELMER-DOUBLING (open) |
 | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ | verification | open | partial | Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates. | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ (open) |
+| VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION | verification | open | partial | Independently verify the regular metric factors, imported Humbert degrees, elimination, LT8 unit completeness and the graph and trace exclusions. | VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION (open) |
 | VERIFY-ARITH-ZHENG-INTEGRAL | verification | open | partial | Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit. | VERIFY-ARITH-ZHENG-INTEGRAL (open) |
 | VERIFY-ARITH-ZHENG-MIXED | verification | open | partial | Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption. | VERIFY-ARITH-ZHENG-MIXED (open) |
 | VERIFY-ARITH-ZHENG-PERIODS | verification | open | partial | Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks. | VERIFY-ARITH-ZHENG-PERIODS (open) |
@@ -13823,7 +13828,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8134 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8144 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
