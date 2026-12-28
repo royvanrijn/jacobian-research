@@ -173551,6 +173551,102 @@
           ]
         },
         {
+          "id": "ARITH-ELLIPTIC-NOMES-AND-POINT",
+          "title": "Joint independence of the nomes and multiplicative coordinates of one elliptic point",
+          "state": "proved",
+          "scope": "Under (M) and (S), for one non-CM E over k = Qbar, an algebraic non-torsion point P, an oriented period basis and any one lift of P, set T = 2πi, τ = ω₂/ω₁ and λ = z_P/ω₁. The indexed family exp(−T/(τ+n)), exp(Tλ/(τ+n)) for n in Z is algebraically independent over the algebraic closure of the fraction field of ordinary periods.",
+          "canonical_source": "arithmetic/FLAG_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written deduction from MF1 and Long–Le Blanc Theorem 8.2. Their later Corollary 6.3 already counts the nome subfamily under its inputs. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+              "locator": "FE1, (1)–(3), logarithms divided by T and the two independent numerators at each pole"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-FLAG-EXPONENTIAL-RANK",
+          "title": "Transcendence degrees of exponentials of algebraic functions of mixed flags",
+          "state": "proved",
+          "scope": "Under (M) and (S) take D from geometric whole Hodge steps as in MF3 or a directed union of joint tuples, T = 2πi, F = acl(Frac(P)), L all logarithms of nonzero algebraic numbers and K_D = D ∩ (L/T). For finite z in acl(D(T)), trdeg over F of the exponentials is the rational rank modulo T K_D. For z_i = f_i + T g_i with f_i,g_i in acl(D) it is the rational rank of (f_i,g_i mod K_D). Every MF4 compositum has K_D = Q.",
+          "canonical_source": "arithmetic/FLAG_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written conditional implication. All arguments lie in the base F of Long–Le Blanc Theorem 8.2. Its external hypotheses and the comparison orbit input are retained. Independent review is pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+              "locator": "FE2, (4)–(7), Kummer enlargement, transcendence of the Tate period and the MF4 specialization"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-FLAG-KUMMER-LOGARITHMS",
+          "title": "A dimension test for normalized logarithms in a geometric flag field",
+          "state": "proved",
+          "scope": "Under (M), for a finite MF3 flag tuple with orbit X and field D, the rational space K_D of logarithms of nonzero algebraic numbers divided by 2πi in D lies in the evaluated regular ring of X. Its dimension modulo Q is at most the dimension of that ring. A given normalized logarithm belongs exactly when adjoining its Kummer line leaves the orbit dimension unchanged, with the endpoint 1 automatic.",
+          "canonical_source": "arithmetic/FLAG_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof under the comparison assumption alone. No algorithm to enumerate the endpoints or independent review is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+              "locator": "FE3, (8)–(9), joint genericity and the diagonal pullback and row pushout of Kummer extensions"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ELLIPTIC-MARKED-POLES",
+          "title": "The pole count for all oriented bases with several marked elliptic points",
+          "state": "proved",
+          "scope": "Under (M) and (S) take one non-CM elliptic curve over Qbar and finitely many algebraic points of rank r modulo torsion, with fixed lifts. For any finite set of SL₂(Z) changes of period basis with p distinct fractional linear poles including infinity when present, all nomes and all listed multiplicative point coordinates have joint transcendence degree (1+r)p over acl(Frac(P)). Adjoining e adds one.",
+          "canonical_source": "arithmetic/FLAG_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written conditional extension of the distinct pole argument. Includes repeated poles, changes of lift and torsion. Independent review is pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+              "locator": "FE4, (10), joint relative rows, dependent points, residues and the pole at infinity"
+            }
+          ]
+        },
+        {
           "id": "ARITH-LONG-CUBIC-INCIDENCE",
           "title": "Cubic elliptic maps on the octic with four extra branches",
           "state": "proved",
@@ -175835,6 +175931,12 @@
           "source": "arithmetic/MIXED_HODGE_FLAGS.md"
         },
         {
+          "node": "VERIFY-ARITH-FLAG-EXPONENTIALS",
+          "kind": "verification",
+          "question": "Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.",
+          "source": "arithmetic/FLAG_EXPONENTIALS.md"
+        },
+        {
           "node": "GAP-ARITH-SERRE-MARKED-CUBIC",
           "kind": "mathematical",
           "question": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.",
@@ -176180,6 +176282,7 @@
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging gives a mixed cubic limsup at most 1/36 at odd D and 8D using the cited preprint inputs. Equality, unbounded gaps and independent review remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
+        "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
         "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Four sections and positive sign occur in each row. Rank six remains open."
@@ -176604,6 +176707,7 @@
         "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
         "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
         "VERIFY-ARITH-MIXED-HODGE-FLAGS",
+        "VERIFY-ARITH-FLAG-EXPONENTIALS",
         "GAP-ARITH-SERRE-MARKED-CUBIC",
         "VERIFY-ARITH-SERRE-MARKED",
         "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
@@ -533813,6 +533917,43 @@
         "next_action": "Check the descent of the Hodge subquotients, determinant localization, relative period comparison with its correction, and the abelianization test over the algebraic closure. Audit the torsor hypothesis separately."
       },
       {
+        "id": "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS",
+        "title": "Relative exponential rank over all ordinary periods under the inputs of Long–Le Blanc",
+        "scope": "(S) Long–Le Blanc 2612.01535v1 Theorem 8.2, pp. 19–20, with §2(i)–(ii) in their stated settings, [28, Theorem 7.3] and [29, Lemma 3.1] in their December 11 editions. For F = acl(Frac(P)) and finite complex z with each z_i algebraic over F(exp z), the transcendence degree of exp z over F equals the rational rank of z modulo all logarithms of nonzero algebraic numbers. The external inputs remain assumed.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "unverified",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/FLAG_EXPONENTIALS.md",
+            "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+            "locator": "Assumptions and the two families, (S) and (2)"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-FLAG-EXPONENTIALS",
+        "title": "Review the mixed flag exponential rank and marked pole count",
+        "scope": "Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/FLAG_EXPONENTIALS.md",
+            "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+            "locator": "FE1–FE4, (1)–(10)"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the finite tuple field condition, the separation of T after adjoining each Kummer line, and the rational submodules for the joint extension arguments. Review the two preprint inputs separately."
+      },
+      {
         "id": "ARITH-NUMERICAL-FLAG-PRESENTATIONS",
         "title": "A presentation criterion for arbitrary numerical flags",
         "scope": "Under (M), for any finite tuple of flags with k-locus Z and field D of within-step ratios, acl(D) ∩ Frac(P) = D and acl(D) ∩ P* = k together are equivalent to a rational presentation on a finite comparison torsor with geometrically integral generic fibre after every finite enlargement and a pole on the original torsor for each pulled-back nonconstant element of k(Z). This need not be decidable for abstract flags.",
@@ -827945,6 +828086,88 @@
         ]
       },
       {
+        "id": "RULE-ARITH-ELLIPTIC-NOMES-AND-POINT",
+        "premises": [
+          "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+          "EXT-MIXED-FLAG-RELATIVE-PERIODS"
+        ],
+        "conclusion": "ARITH-ELLIPTIC-NOMES-AND-POINT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FLAG_EXPONENTIALS.md",
+          "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+          "locator": "FE1, (1)–(3), logarithms divided by T and the two independent numerators at each pole"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+          "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-FLAG-EXPONENTIAL-RANK",
+        "premises": [
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "ARITH-JOINT-ELLIPTIC-FLAGS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE",
+          "EXT-MIXED-FLAG-RELATIVE-PERIODS"
+        ],
+        "conclusion": "ARITH-FLAG-EXPONENTIAL-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FLAG_EXPONENTIALS.md",
+          "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+          "locator": "FE2, (4)–(7), Kummer enlargement, transcendence of the Tate period and the MF4 specialization"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+          "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-FLAG-KUMMER-LOGARITHMS",
+        "premises": [
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE",
+          "EXT-MIXED-FLAG-RELATIVE-PERIODS"
+        ],
+        "conclusion": "ARITH-FLAG-KUMMER-LOGARITHMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FLAG_EXPONENTIALS.md",
+          "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+          "locator": "FE3, (8)–(9), joint genericity and the diagonal pullback and row pushout of Kummer extensions"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-ELLIPTIC-MARKED-POLES",
+        "premises": [
+          "ARITH-FLAG-EXPONENTIAL-RANK",
+          "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "ARITH-JOINT-ELLIPTIC-FLAGS",
+          "EXT-MIXED-FLAG-MUMFORD-TATE",
+          "EXT-MIXED-FLAG-RELATIVE-HODGE"
+        ],
+        "conclusion": "ARITH-ELLIPTIC-MARKED-POLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FLAG_EXPONENTIALS.md",
+          "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+          "locator": "FE4, (10), joint relative rows, dependent points, residues and the pole at infinity"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+          "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS"
+        ]
+      },
+      {
         "id": "RULE-ARITH-NUMERICAL-FLAG-PRESENTATIONS",
         "premises": [
           "ARITH-MIXED-HODGE-FLAG-PERIODS",
@@ -966924,6 +967147,18 @@
                 "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
                 "ARITH-JOINT-ELLIPTIC-FLAGS"
               ]
+            },
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "locator": "(M), Theorem 5.2(4), pp. 20–21 including Kummer and test pairs",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+                "ARITH-ELLIPTIC-NOMES-AND-POINT",
+                "ARITH-FLAG-EXPONENTIAL-RANK",
+                "ARITH-FLAG-KUMMER-LOGARITHMS",
+                "ARITH-ELLIPTIC-MARKED-POLES"
+              ]
             }
           ]
         },
@@ -967858,6 +968093,74 @@
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
                 "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-LLB-ORDINARY-PERIOD-EXPONENTIALS",
+          "title": "A relative Schanuel theorem over fields of periods",
+          "citation": "C. D. Long and A.-A. Le Blanc, Hexagon 2612.01535v1, December 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01535v1#page=19",
+            "https://hexagonmath.org/pdf/2612.01535v1#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the field and all-branches convention, §2(i)–(ii), the hypotheses and proof of Theorem 8.2, including the reduction to independent endpoints, winding line and corrected jets. External estimates remain assumed. PDF SHA-256 2c6b8ae935f11654849718caacd26deb725b5f4285cd4329253a3ccadcef59ea.",
+          "uses": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "locator": "FE1–FE2 and FE4, (S) and (2), §1, §2(i)–(ii), Theorem 8.2 pp. 19–20 with [28, Theorem 7.3] and [29, Lemma 3.1]",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS",
+                "ARITH-ELLIPTIC-NOMES-AND-POINT",
+                "ARITH-FLAG-EXPONENTIAL-RANK",
+                "ARITH-ELLIPTIC-MARKED-POLES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-GOEL-ONE-NOME",
+          "title": "Nesterenko’s (2001) Four-of-Five Conjecture Is True, and in Fact Five of Six with π",
+          "citation": "D. Goel, Hexagon 2612.01582v1, December 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01582v1#page=15"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1.1 and the specialization in Corollary 5.3 for one algebraic curve with one oriented period basis. Comparison only. PDF SHA-256 571fb74a4c5af3bee6e9c62b4384858cdcca75326ebdb7e5677f2b5d0991878e.",
+          "uses": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "locator": "Comparison following FE1, Corollary 5.3 p. 15 on one nome with four periods and quasi-periods",
+              "role": "context",
+              "nodes": [
+                "ARITH-ELLIPTIC-NOMES-AND-POINT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-LLB-REPEATED-ISOGENY-NOMES",
+          "title": "Relative Schanuel for several elliptic curves",
+          "citation": "C. D. Long and A.-A. Le Blanc, Hexagon 2612.01619v1, December 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01619v1#page=10"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Corollaries 6.2–6.3 and their hypotheses and partial fractions proof, including affine maps. The pure nome subfamily with e is covered under those inputs. The marked point coordinates require a separate argument. PDF SHA-256 ca4f43a9445da6fe68eea3d5986f7a4242b5e281cfcab73e2d1da7eab4fac835.",
+          "uses": [
+            {
+              "path": "arithmetic/FLAG_EXPONENTIALS.md",
+              "locator": "Comparison following FE1 and the pole count of FE4, Corollaries 6.2–6.3 pp. 10–11",
+              "role": "context",
+              "nodes": [
+                "ARITH-ELLIPTIC-NOMES-AND-POINT",
+                "ARITH-ELLIPTIC-MARKED-POLES"
               ]
             }
           ]
@@ -1331581,6 +1331884,73 @@
               "title": "Proposition MF5 (rational presentations, conditional on M).",
               "nodes": [
                 "ARITH-NUMERICAL-FLAG-PRESENTATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/FLAG_EXPONENTIALS.md",
+          "sha256": "4d4dbc890690e5dd82eac31f6c423b5e2eb5b4b0d39490e70c9b823df6441a0b",
+          "role": "proof",
+          "claims": [
+            "ARITH-ELLIPTIC-NOMES-AND-POINT",
+            "ARITH-FLAG-EXPONENTIAL-RANK",
+            "ARITH-FLAG-KUMMER-LOGARITHMS",
+            "ARITH-ELLIPTIC-MARKED-POLES"
+          ],
+          "dependencies": [
+            "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS",
+            "ARITH-MIXED-HODGE-FLAG-PERIODS",
+            "ARITH-JOINT-ELLIPTIC-FLAGS",
+            "EXT-MIXED-FLAG-MUMFORD-TATE",
+            "EXT-MIXED-FLAG-RELATIVE-PERIODS",
+            "EXT-MIXED-FLAG-RELATIVE-HODGE",
+            "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+            "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-FLAG-EXPONENTIALS"
+          ],
+          "explanation": "Conditional rank formulas for exponential values at geometric flags, the normalized logarithm correction and the elliptic pole count with marked points.",
+          "statements": [
+            {
+              "locator": "Theorem FE1 (one curve and one point, conditional on M and S).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem FE1 (one curve and one point, conditional on M and S).",
+              "nodes": [
+                "ARITH-ELLIPTIC-NOMES-AND-POINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem FE2 (flag exponentials, conditional on M and S).",
+              "kind": "theorem",
+              "line": 126,
+              "title": "Theorem FE2 (flag exponentials, conditional on M and S).",
+              "nodes": [
+                "ARITH-FLAG-EXPONENTIAL-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition FE3 (normalized logarithms in a flag field, conditional on M).",
+              "kind": "proposition",
+              "line": 194,
+              "title": "Proposition FE3 (normalized logarithms in a flag field, conditional on M).",
+              "nodes": [
+                "ARITH-FLAG-KUMMER-LOGARITHMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary FE4 (all oriented bases, conditional on M and S).",
+              "kind": "corollary",
+              "line": 244,
+              "title": "Corollary FE4 (all oriented bases, conditional on M and S).",
+              "nodes": [
+                "ARITH-ELLIPTIC-MARKED-POLES"
               ],
               "mapping_kind": "exact-statement"
             }

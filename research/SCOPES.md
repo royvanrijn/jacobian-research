@@ -68630,7 +68630,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 326 open; 103 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 327 open; 103 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69163,6 +69163,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
+
+**Authored scope assessment:** With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.
 
 **Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 
@@ -117794,6 +117796,70 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional written argument by projections of the joint radical and finite support. No independent review.
 
+### ARITH-ELLIPTIC-NOMES-AND-POINT
+
+[Joint independence of the nomes and multiplicative coordinates of one elliptic point](arithmetic/FLAG_EXPONENTIALS.md)
+
+**Exact scope:** Under (M) and (S), for one non-CM E over k = Qbar, an algebraic non-torsion point P, an oriented period basis and any one lift of P, set T = 2πi, τ = ω₂/ω₁ and λ = z_P/ω₁. The indexed family exp(−T/(τ+n)), exp(Tλ/(τ+n)) for n in Z is algebraically independent over the algebraic closure of the fraction field of ordinary periods.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR; EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS.
+
+**Verification limits:** Conditional written deduction from MF1 and Long–Le Blanc Theorem 8.2. Their later Corollary 6.3 already counts the nome subfamily under its inputs. No independent review.
+
+### ARITH-FLAG-EXPONENTIAL-RANK
+
+[Transcendence degrees of exponentials of algebraic functions of mixed flags](arithmetic/FLAG_EXPONENTIALS.md)
+
+**Exact scope:** Under (M) and (S) take D from geometric whole Hodge steps as in MF3 or a directed union of joint tuples, T = 2πi, F = acl(Frac(P)), L all logarithms of nonzero algebraic numbers and K_D = D ∩ (L/T). For finite z in acl(D(T)), trdeg over F of the exponentials is the rational rank modulo T K_D. For z_i = f_i + T g_i with f_i,g_i in acl(D) it is the rational rank of (f_i,g_i mod K_D). Every MF4 compositum has K_D = Q.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR; EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS.
+
+**Verification limits:** Written conditional implication. All arguments lie in the base F of Long–Le Blanc Theorem 8.2. Its external hypotheses and the comparison orbit input are retained. Independent review is pending.
+
+### ARITH-FLAG-KUMMER-LOGARITHMS
+
+[A dimension test for normalized logarithms in a geometric flag field](arithmetic/FLAG_EXPONENTIALS.md)
+
+**Exact scope:** Under (M), for a finite MF3 flag tuple with orbit X and field D, the rational space K_D of logarithms of nonzero algebraic numbers divided by 2πi in D lies in the evaluated regular ring of X. Its dimension modulo Q is at most the dimension of that ring. A given normalized logarithm belongs exactly when adjoining its Kummer line leaves the orbit dimension unchanged, with the endpoint 1 automatic.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR.
+
+**Verification limits:** Internal written proof under the comparison assumption alone. No algorithm to enumerate the endpoints or independent review is claimed.
+
+### ARITH-ELLIPTIC-MARKED-POLES
+
+[The pole count for all oriented bases with several marked elliptic points](arithmetic/FLAG_EXPONENTIALS.md)
+
+**Exact scope:** Under (M) and (S) take one non-CM elliptic curve over Qbar and finitely many algebraic points of rank r modulo torsion, with fixed lifts. For any finite set of SL₂(Z) changes of period basis with p distinct fractional linear poles including infinity when present, all nomes and all listed multiplicative point coordinates have joint transcendence degree (1+r)p over acl(Frac(P)). Adjoining e adds one.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR; EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS.
+
+**Verification limits:** Written conditional extension of the distinct pole argument. Includes repeated poles, changes of lift and torsion. Independent review is pending.
+
 ### ARITH-LONG-CUBIC-INCIDENCE
 
 [Cubic elliptic maps on the octic with four extra branches](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
@@ -121666,6 +121732,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER** (verification; open): Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS** (verification; open): Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS** (verification; open): Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.
+- **VERIFY-ARITH-FLAG-EXPONENTIALS** (verification; open): Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.
 - **GAP-ARITH-SERRE-MARKED-CUBIC** (mathematical; open): Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.
 - **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; proved / discharged): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
@@ -121921,6 +121988,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER — verification; open.** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS — verification; open.** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](arithmetic/PROJECTIVE_PERIOD_RATIOS.md)
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS — verification; open.** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](arithmetic/MIXED_HODGE_FLAGS.md)
+- **VERIFY-ARITH-FLAG-EXPONENTIALS — verification; open.** [Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.](arithmetic/FLAG_EXPONENTIALS.md)
 - **GAP-ARITH-SERRE-MARKED-CUBIC — mathematical; open.** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)

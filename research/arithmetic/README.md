@@ -3473,6 +3473,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Normalized elliptic logarithms and the punctured projective plane | Internal result | conditional | [Source](MIXED_HODGE_FLAGS.md) |
 | The three period intersections for mixed Hodge flags | Internal result | conditional | [Source](MIXED_HODGE_FLAGS.md) |
 | Normalized elliptic logarithms over all smooth projective Hodge flags | Internal result | conditional | [Source](MIXED_HODGE_FLAGS.md) |
+| Joint independence of the nomes and multiplicative coordinates of one elliptic point | Internal result | conditional | [Source](FLAG_EXPONENTIALS.md) |
+| Transcendence degrees of exponentials of algebraic functions of mixed flags | Internal result | conditional | [Source](FLAG_EXPONENTIALS.md) |
+| A dimension test for normalized logarithms in a geometric flag field | Internal result | conditional | [Source](FLAG_EXPONENTIALS.md) |
+| The pole count for all oriented bases with several marked elliptic points | Internal result | conditional | [Source](FLAG_EXPONENTIALS.md) |
 | Cubic elliptic maps on the octic with four extra branches | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | All-degree classification of the sextic neighbours of Long’s full characters | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | Exact full three-Selmer dimensions for twists by three-adic units | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
@@ -3504,7 +3508,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Low-degree obstruction for Long’s genus pattern (2,2,3,3) | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | Positive-rank parameters with four sections in all three rows | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 
-**Computed obligations:** 328 unresolved; 105 resolved within their exact scope.
+**Computed obligations:** 329 unresolved; 105 resolved within their exact scope.
 
 
 Scope limits:
@@ -3775,6 +3779,7 @@ Scope limits:
 - The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging gives a mixed cubic limsup at most 1/36 at odd D and 8D using the cited preprint inputs. Equality, unbounded gaps and independent review remain open.
 - For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 - Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
+- With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.
 - For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 - For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 - In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Four sections and positive sign occur in each row. Rank six remains open.
@@ -4019,6 +4024,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](HECKE_ODD_ISOGENY_SELMER.md) — VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER
 - **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
 - **verification / open:** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](MIXED_HODGE_FLAGS.md) — VERIFY-ARITH-MIXED-HODGE-FLAGS
+- **verification / open:** [Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.](FLAG_EXPONENTIALS.md) — VERIFY-ARITH-FLAG-EXPONENTIALS
 - **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC
 - **verification / open:** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — VERIFY-ARITH-SERRE-MARKED
 - **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
