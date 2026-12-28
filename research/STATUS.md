@@ -4654,7 +4654,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 348 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 351 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8262,6 +8262,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Augmented estimate with joint period loss, conditional](arithmetic/HECKE_WATKINS_INERT.md) | proved | conditional | For one dyadic factor under the finite étale hypotheses and FM, (6) gives l_i ≥ s−δ+h+t+Σ_Q m_q+Σ_R(m_p+a(p)−1) ≥ s+ω(N)−1−ν. The signed all-new quotient already gives length at least s. |
 | [Étale Watkins estimate via Allen for ramified dyadic images, conditional](arithmetic/HECKE_WATKINS_INERT.md) | proved | conditional | In the setting of (1), if every dyadic residual plane is ramified at two, the same inequality follows via Allen Theorem 3.2. For (6) ramification of the chosen factor suffices, including local image of order four. |
 | [Full residual images and polarization types of the inert level-334 pair](arithmetic/HECKE_WATKINS_INERT.md) | proved | proved | The new orbits 334B and 334D with signs as specified in DK have common residual system of image SL₂(F₄), field Q(√5), polarization types (4,20) and (12,132), and m_f=80 and 1584. Each full length is two. Neither admits the equivariant adjoint section. |
+| [Simultaneous rank-two twists and local density at the split prime 12373](arithmetic/HECKE_KUMMER_TWISTS.md) | proved | proved | For the pair of conductors 431 and 228442499, infinitely many common quadratic twists have both rational ranks at least two. On each unit class at 12373 infinitely many also give density on both elliptic groups. The Kummer surface has individual local density there, including both ramified classes. Uses the accepted low-corank converse at two. The parameter is elliptic. |
+| [A parameter criterion for individual local density at large primes](arithmetic/HECKE_KUMMER_TWISTS.md) | proved | proved | For the 431 surface at each sufficiently large good prime, the elliptic parameter suffices if its rational image has reduction index at most √log p and contains the first formal group in its closure. Over the full finite parameter curve both reductions can be generated simultaneously on each non-anomalous row. A primitive hyperelliptic pair as specified would give individual density at every sufficiently large prime. Its existence and uniform parameter control remain open. |
 
 Tracked obligations (computed states):
 
@@ -8536,6 +8538,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](arithmetic/HECKE_THETA_HIGHER_RANK.md) — VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS
 - **mathematical / open:** [Watkins divisibility at a nonmaximal inert quadratic order.](arithmetic/HECKE_WATKINS_INERT.md) — GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL
 - **verification / open:** [Review the inert Watkins argument and the two modularity routes.](arithmetic/HECKE_WATKINS_INERT.md) — VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS
+- **mathematical / open:** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](arithmetic/HECKE_KUMMER_TWISTS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL
+- **mathematical / open:** [Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.](arithmetic/HECKE_KUMMER_TWISTS.md) — GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR
+- **verification / open:** [Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.](arithmetic/HECKE_KUMMER_TWISTS.md) — VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO
 
 ## Combinatorics
 
