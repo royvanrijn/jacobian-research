@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23019 claim/source nodes, 18408 implication rules and 153 documented equivalence components. conditional: 245; falsified: 50; open: 848; proved: 21876.
+The graph contains 23023 claim/source nodes, 18412 implication rules and 153 documented equivalence components. conditional: 245; falsified: 50; open: 848; proved: 21880.
 
 The complete endpoint inventory contains 1047 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9409,7 +9409,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 
-**Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
+**Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
 
@@ -12820,6 +12820,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SERRE-MARKED-CUBIC-INERTIA](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-CUBIC-RANGES](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-FAMILIES](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MARKED-SUPPORT-ORBIT](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MARKED-SUPPORT-TEST](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MARKED-FOUR-LINES](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MARKED-SUPPORT-FAMILIES](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-INDIVIDUAL](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-GROUPS](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-CYCLES](arithmetic/ZHENG_MIXED.md) | conditional | partial | EXT-ZHENG-MIXED-CHOW (open) |
@@ -13161,7 +13165,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS | verification | open | partial | Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed prime-path quadratic 3-torsion moment bounds. | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS (open) |
 | VERIFY-ARITH-SERRE-ADELIC | verification | open | partial | Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem. | VERIFY-ARITH-SERRE-ADELIC (open) |
 | VERIFY-ARITH-SERRE-FROBENIUS | verification | open | partial | Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree. | VERIFY-ARITH-SERRE-FROBENIUS (open) |
-| VERIFY-ARITH-SERRE-MARKED | verification | open | partial | Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument. | VERIFY-ARITH-SERRE-MARKED (open) |
+| VERIFY-ARITH-SERRE-MARKED | verification | open | partial | Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests. | VERIFY-ARITH-SERRE-MARKED (open) |
 | VERIFY-ARITH-SERRE-TENSOR | verification | open | partial | Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives. | VERIFY-ARITH-SERRE-TENSOR (open) |
 | VERIFY-ARITH-SERRE-TENSOR-TESTS | verification | open | partial | Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence. | VERIFY-ARITH-SERRE-TENSOR-TESTS (open) |
 | VERIFY-ARITH-THREE-SELMER-AVERAGES | verification | open | partial | Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. | VERIFY-ARITH-THREE-SELMER-AVERAGES (open) |
@@ -13866,7 +13870,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8200 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8204 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

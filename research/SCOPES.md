@@ -69128,7 +69128,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 
-**Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
+**Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
 
@@ -116818,6 +116818,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 exact finite checks and written argument.
 
+### ARITH-SERRE-MARKED-SUPPORT-ORBIT
+
+[A single free inertia orbit in the characteristic-zero three-torsion divisor](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+
+**Exact scope:** For a genus-three hyperelliptic curve with a rational Weierstrass mark, every nonzero three-torsion class has a unique effective degree-three representative relative to that mark. At additive q>7 with potential smooth curve reduction, the support of an inertia-fixed class specializes bijectively to a free orbit of the same cubic inertia quotient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review.
+
+### ARITH-SERRE-MARKED-SUPPORT-TEST
+
+[Uniformity from reducible support or absence of common cubic ramification](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+
+**Exact scope:** Over Q with one rational Weierstrass mark, rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7, each additive q is totally ramified with field discriminant exponent two in every support cubic. The Jacobian becomes everywhere semistable over each such field. Reducible support or no common totally ramified prime q>7 gives semistability over Q and, with full Mumford–Tate group and the inputs of the alternative, uniform full residual image. An exceptional projective field remains of the same group and becomes everywhere unramified at finite places over each support field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review.
+
+### ARITH-SERRE-MARKED-FOUR-LINES
+
+[The four support completions from a single elliptic quotient](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+
+**Exact scope:** With the rational mark and two independent rational three-torsion classes at an additive q>7 with potential smooth curve reduction, q is 1 mod 3 and all four cyclic ramified cubics have radicals q^h times unit lifts of the four division abscissae of one elliptic quotient, for common h prime to three. Local field multiplicities must be 2+2 at 13 and 2+1+1 at 19.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 exact finite checks and written argument.
+
+### ARITH-SERRE-MARKED-SUPPORT-FAMILIES
+
+[Infinite one-mark families with reducible support and with four independent splitting fields](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+
+**Exact scope:** Full Mumford–Tate genus-three Jacobians over Q with exactly one rational Weierstrass mark. Infinitely many geometric classes have rational three-rank one with reducible support and everywhere semistable reduction. Two more infinite families have rational three-rank two and joint splitting group S₃⁴. One has no common odd discriminant prime, the other has arbitrarily many additive primes, all greater than seven with potential smooth curve reduction and total ramification in all four cubics. These are ramification examples only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 exact finite checks and written argument.
+
 ### ARITH-ZHENG-MIXED-INDIVIDUAL
 
 [Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65](arithmetic/ZHENG_MIXED.md)
@@ -121355,7 +121411,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS** (verification; open): Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS** (verification; open): Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.
 - **GAP-ARITH-SERRE-MARKED-CUBIC** (mathematical; open): Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.
-- **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.
+- **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; open): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING** (verification; open): Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.
@@ -121605,7 +121661,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS — verification; open.** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](arithmetic/PROJECTIVE_PERIOD_RATIOS.md)
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS — verification; open.** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](arithmetic/MIXED_HODGE_FLAGS.md)
 - **GAP-ARITH-SERRE-MARKED-CUBIC — mathematical; open.** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
-- **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+- **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH — mathematical; open.** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
