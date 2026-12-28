@@ -3123,6 +3123,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous modular visibility on every eligible twist of 431a in arbitrary rank | Internal result | proved | [Source](HECKE_ARBITRARY_RANK_VISIBILITY.md) |
 | Two pairs of raising primes on the rank-one twist by 9517, conditional on strong BSD | Internal result | conditional | [Source](HECKE_ARBITRARY_RANK_VISIBILITY.md) |
 | One modular quotient for the entire primary Sha at a good ordinary prime | Internal result | proved | [Source](HECKE_ORDINARY_VISIBILITY.md) |
+| One modular quotient for the full primary Sha at every odd good supersingular prime | Internal result | proved | [Source](HECKE_SUPERSINGULAR_VISIBILITY.md) |
 | The two missing ray-field directions at 433 and one level for the twist by −7 | Internal result | proved | [Source](HECKE_ORDINARY_VISIBILITY.md) |
 | Modular degree, cotangent space and Wiles defect | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
@@ -3345,7 +3346,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A uniform cycle multiple for Hodge isometries between linked square quartics | Internal result | proved | [Source](ZHENG_INTEGRAL_POWERS.md) |
 | One exceptional prime set for arbitrary mixed products of square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
 
-**Computed obligations:** 293 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 294 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3594,6 +3595,7 @@ Scope limits:
 - Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.
 - In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 - For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
+- At every odd good supersingular prime the same semistable family and twists have one quotient killing the full primary Sha with r+n auxiliary primes when nonzero, under the same finiteness input. A finite-flat equation over the signed order commutes with all finite coefficient quotients. The primes can vary with the requested elliptic depth.
 - The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 - With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.
 - On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
@@ -3806,6 +3808,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
 - **verification / open:** [Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.](HECKE_ARBITRARY_RANK_VISIBILITY.md) — VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY
 - **verification / open:** [Audit the inertia argument and full ray intersection at 433, saturation of the two Tate lattice images under further cuts, the original-prime precision loss, ordinary comparison and full-exponent pairing for every coefficient prime. Independently replay the two descents and four local rows.](HECKE_ORDINARY_VISIBILITY.md) — VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY
+- **verification / open:** [Independently audit the odd supersingular image, finite-flat descent and length argument over a nonmaximal order, the single row under division, parity per completion and the shared cofactor and graph argument at unequal exponents.](HECKE_SUPERSINGULAR_VISIBILITY.md) — VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY
 - **verification / open:** [Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.](ABELIAN_SURFACE_ADELIC_IMAGE.md) — VERIFY-ARITH-SERRE-ADELIC
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY

@@ -27,6 +27,12 @@ the sign of the discriminant, the residual action at two or the parity of
 the individual multiplicative valuations, beyond the stated hypotheses.
 At odd \(p\) no residual ramification at the primes of \(N\) is imposed.
 
+The [supersingular theorem](HECKE_SUPERSINGULAR_VISIBILITY.md)
+gives the same bound at every odd good supersingular prime. In
+the division-field and signed specialization lemmas below, for odd
+\(p\) it suffices to assume good reduction and full residual image.
+Ordinarity enters the parity and local arguments after raising.
+
 ## Inputs and comparison
 
 As in the [431 argument](HECKE_ARBITRARY_RANK_VISIBILITY.md#inputs-and-scope)
