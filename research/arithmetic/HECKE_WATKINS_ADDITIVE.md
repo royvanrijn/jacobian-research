@@ -149,7 +149,7 @@ Its trace varies by the [matrix-basis and monic mark argument](HECKE_WATKINS_SEM
 Begin with \(P\cup A\cup U\) in FM §§6–7. The modular form of
 \(F\) gives the **cuspidal seed** of FM §7.4 even with CM. Its
 base change stays cuspidal by regularity (FM Lemma 4.6). There
-is also a **target** in FM Theorem 5.1, used in Lemmas 7.4–5.
+is also a **target** in the localized propagation theorem, FM Theorem 5.1.
 After Lemma 2.2 that target is assumed not virtually solvable.
 The following choice works for either transitive residual image.
 
@@ -175,19 +175,17 @@ not change any equation count or the final Hecke level. See also
 [Lemma 11.1 of the standalone paper](../../unpublished/watkins/main.tex).
 We use no family assertion of Theorem 7.1 for a vertical component.
 
-Specifically, choose the fields in Proposition 6.1 and §7.2 with
-(39). The residue stays absolutely irreducible, with no auxiliary
-lines. Proposition 4.4 gives seed dimension at least \(1+2d_A\)
-over the first field of degree \(d_A\). Imposing characteristic two
-and one residual Frobenius trace per allowed odd place leaves dimension
-greater than \(d_A\), since their number is bounded independently of
-the degree. Lemmas 3.8–9 and the selection in §7.4 give the required
-**non-virtually-solvable curve** with finite images at those places.
-After restriction, Lemmas 7.4–5 propagate to every component through
-the transverse residual fibre, including our family with marks
-forgotten. Thus after further solvable totally real base change split
-at 2 the trace is supported on completed forms of fixed tame level.
-It stays nonconstant by the monic trace-of-a-power identity.
+For \(S_3\) take the [single cyclic field and unmarked
+calculation](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support).
+The residue stays absolutely irreducible. With \(u\) allowed
+odd places and degree \(d>u+2\), the completed framed chart
+has at least \(2d+2\) more variables than equations. Each
+successive intersection leaves trace dimension at least
+\(2d-2-u>d\) after the odd Frobenius cuts. Hence FM Theorem 5.1
+propagates support to our curve, with the original marks forgotten.
+After further solvable totally real base change split at 2 the trace
+is supported on completed forms of fixed tame level. It stays
+nonconstant by the monic trace-of-a-power identity.
 
 The exclusions there are local at 2. In the signed case the central
 pseudo is constant and FM Proposition 4.2 gives a contradiction.

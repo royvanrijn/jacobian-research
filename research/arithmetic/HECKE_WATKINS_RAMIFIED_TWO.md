@@ -266,11 +266,11 @@ the mark is determined by the matrices and in the supersingular
 case there is no mark. Apply the argument
 [getting into completed forms](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
 using \(V_2(E)\) for the modular seed, all bad primes of \(E\)
-in the allowed set, and the same FM §§6–7. The seed is
+in the allowed set, and the cyclic field of FM §6.1. The seed is
 non-virtually-solvable by multiplicative inertia. The residual
-image is absolutely irreducible, so again there are no marks
-in FM's transverse chart. The argument through Lemmas 7.4–5,
-including the starting curve supplied by FM §7.4, makes this
+image remains absolutely irreducible, so there are no marks
+in the auxiliary chart. The intersection count and FM Theorem
+5.1 in the linked argument make this
 family pro-modular after restriction to a totally real solvable
 extension \(F\) of even degree split completely at 2. The trace
 stays nonconstant as in that proof. Use the completed forms at

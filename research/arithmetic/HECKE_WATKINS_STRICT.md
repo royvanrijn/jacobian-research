@@ -163,8 +163,8 @@ enlarging the allowed set only for propagation before choosing
 the fields. Its residual module is identical, and it has infinite
 unipotent inertia even when \(E\) has CM. More explicitly, on a nonconstant vertical
 curve the monic signs alone cannot vary, so traces vary by the
-matrix basis argument. FM Proposition 6.1(2), §7.4 and Lemmas
-7.4–5 give support on completed forms after solvable totally real
+matrix basis argument. The unmarked intersection count and FM
+Theorem 5.1 give support on completed forms after solvable totally real
 base change split at 2. Use FM Proposition 4.2 for constant dyadic
 pseudo, the [scalar-block exclusion](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
 for a varying unramified pair, and the

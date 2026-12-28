@@ -352,6 +352,53 @@ theorem conjugationRows (B C X : Matrix (Fin 2) (Fin 2) A)
 
 
 end Quaternionic
+section Support
+open Matrix
+variable {R : Type*} [CommRing R]
+
+/-- At a matrix with separated eigenvalues, any class fixed by conjugation
+modulo scalars is a multiple of the class of E₁₁. Clear the inverse first. -/
+theorem fixedClass (X : Matrix (Fin 2) (Fin 2) R) (a b c : R)
+    (sep : IsUnit (a - b))
+    (h : !![a, 0; 0, b] * X - X * !![a, 0; 0, b] =
+      c • !![a, 0; 0, b]) :
+    X = Matrix.scalar (Fin 2) (X 1 1) + (X 0 0 - X 1 1) • !![1, 0; 0, 0] := by
+  have h₁ := congrArg (fun M => M 0 1) h
+  have h₂ := congrArg (fun M => M 1 0) h
+  simp [Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h₁ h₂
+  have u : X 0 1 = 0 := by
+    apply sep.mul_right_cancel
+    linear_combination h₁
+  have v : X 1 0 = 0 := by
+    apply sep.mul_right_cancel
+    linear_combination -h₂
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [Matrix.scalar, u, v]
+
+/-- Preservation of a moving complementary line in the slope chart.
+In particular its upper entry vanishes when the diagonal is scalar. -/
+theorem markedLine (a b d s l : R)
+    (h : !![a, b; 0, d] *ᵥ ![s, 1] = l • ![s, 1]) :
+    b = (d - a) * s := by
+  have ht := congrFun h 0
+  have hb := congrFun h 1
+  simp [mulVec, dotProduct, Fin.sum_univ_two] at ht hb
+  linear_combination ht - s * hb
+
+/-- Count (C) and the two strict margins for crossing an intersection.
+The cohomological, connectedness and dimension bounds are hypotheses. -/
+theorem crossingCount (d m u inv rel n h red tr : ℤ)
+    (hd : 2*m+u+2 < d) (hi : inv ≤ 1)
+    (hr : 3*(1-d-m) + 3*d - 3*m - inv ≤ rel)
+    (hn : 2*d + (1+6-2)*m + rel ≤ n) (hc : n-1 ≤ h)
+    (hb : (m = 0 ∧ red ≤ d+u+3) ∨ (u+2 < m ∧ red ≤ 2*d-3*m+u+3+m))
+    (ht : h-3-m-u ≤ tr) :
+    2*d-m+2 ≤ n ∧ red < h ∧ d < tr := by
+  omega
+
+end Support
+
+
 section Homology
 
 variable {H V : Type*} [AddCommGroup H] [AddCommGroup V]
@@ -391,6 +438,9 @@ theorem projectorDenominator (B : H →ₗ[ℤ] H) (p : H →ₗ[ℤ] V) (i : V 
 end Homology
 
 
+#print axioms fixedClass
+#print axioms markedLine
+#print axioms crossingCount
 #print axioms cornerTrace
 #print axioms offDiagonalZero
 #print axioms coneScaling

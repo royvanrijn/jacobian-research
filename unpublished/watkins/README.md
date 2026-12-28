@@ -45,7 +45,11 @@ The converse in the signed disk calculation now follows from density. Use a sing
 
 The argument in Section 10 needs only the residue of the invariant function \((\operatorname{tr}G)^2/4\) for \(G=B,BC\). It avoids constructing a compact module of rank four at conductor exponent five. The exponent-three calculation still uses Section 6, and the multiplicity comparison uses Lemma 9.1.
 
-The seed and target in Lemma 11.1 play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) preserves two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Theorem 7.1 of the Fontaine–Mazur preprint needs a characteristic-zero point. The proof uses the propagation statements in Lemmas 7.4 and 7.5 directly on the characteristic-two curve.
+The seed and target in Lemma 11.1 play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) preserves two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Theorem 7.1 of the Fontaine–Mazur preprint needs a characteristic-zero point. Theorem 5.1 is the propagation input. It applies to a whole irreducible closed trace image once that image contains a suitable supported curve.
+
+For \(S_3\) one totally real cyclic field suffices before propagation. For \(C_3\) the proof uses the fields and strict Selmer bound (26) of FM Proposition 6.1. In both layers it imposes the same set of allowed rational odd primes, including the auxiliary conductors. In particular every required odd place upstairs lies over one of the seed cuts.
+
+Section 11 derives the component argument directly. Write \(d\) for the field degree, \(m\) for the number of auxiliary dyadic lines and \(u\) for the number of allowed odd places. The local upper triangular deformation problem has six tangent coordinates, at most two obstruction equations and one moving line. This gives five per mark, including the unreduced diagonal equations. Reusing the global count from Section 2 gives at least \(2d-m+2\) more variables than equations. [Connectedness](https://stacks.math.columbia.edu/tag/0ECR) gives successive intersections of dimension at least \(2d-m+1\). Forgetting the frame, forgetting the lines and cutting the odd traces leave dimension at least \(2d-2m-2-u>d\). This is where the proof finds the next supported curve. At distinct residual characters, scaling an extension cocycle and varying the complementary lines joins both orientations through one split point. The proof uses the strategy of FM §7 and avoids invoking its Lemmas 7.3–7.5.
 
 The principal series in Section 9 uses two elementary Hom counts. Run the finite check with
 
@@ -157,13 +161,15 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [twenty Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, two steps for (P), four steps of (Q3)–(Q4), six matrix calculations for (Q5) and (Q7) and the two final counts given their numerical premises.
+The [twenty-three Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, two steps for (P), four steps of (Q3)–(Q4), six matrix calculations for (Q5) and (Q7), three steps in Section 11, two projector identities and the two final counts given their numerical premises.
 
 For (P) Lean proves the compressed trace identity in a possibly noncommutative algebra and the vanishing of opposite off-diagonal products given the diagonal character identities. The representation theory and the construction of the projectors are outside those proofs.
 
 For (Q3)–(Q4) Lean checks the action of scaling on homogeneous degrees, convergence of successive digits, equality of two closed specializations and divisibility by four given the residue identity. The cone parametrization, the vertical DVRs, the digit step and the proof that the quotient is a domain are geometric inputs.
 
 For (Q5) the proofs give the square and centrality formulas modulo four and the full trace implication from the matrix relation \(B^2FC=CF\), the two inertia traces, determinant and unit hypotheses. The Galois argument establishing the relation remains a written proof. For (Q7) the three coordinate tests distinguish all conjugations modulo scalars under the stated unit hypotheses. Two further lemmas prove the projector identity and its exact denominator criterion from the integral maps, image, adjoint and primitivity hypotheses. They do not construct modular homology.
+
+In Section 11 the formal checks identify the fixed matrix classes modulo scalars in the eigenbasis and compute the exact condition on a moving complementary line. The inequality check takes the cohomology, connectedness and dimension bounds as hypotheses.
 
 The proofs use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
 
@@ -174,7 +180,7 @@ LEAN_PATH=$(printf '%s:' "$pkgs"/*/.lake/build/lib/lean) lean +leanprover/lean4:
 
 ## Review priorities
 
-1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially propagation from the transverse seed by Lemmas 7.4 and 7.5 and survival of the spherical coinvariant fibre.
+1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially (26) in the cyclic case, the application of Theorem 5.1 to closed trace images and survival of the spherical coinvariant fibre.
 2. Review the compact type and cycle arguments in Sections 6–10, the second integral division in Section 10, and the canonical class at the elliptic projector in Section 3.
 3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review Tang's input separately and arrange an independent replay of the finite comparison.
 

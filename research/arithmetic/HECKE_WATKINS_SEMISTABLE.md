@@ -300,18 +300,14 @@ would have a unique invariant line, globally stable by normality.
 The seed in FM §7.4 only needs a cuspidal lift with the required
 residue. Multiplicative reduction at 2 is allowed.
 
-Choose the fields of FM Proposition 6.1 and §7.2 with (39).
-The residue remains absolutely irreducible, so there are no marks
-in FM's transverse scheme. Forget our extra roots. Over the first
-field of degree \(d_A\), the seed component of FM Proposition 4.4
-has dimension at least \(1+2d_A\). Imposing characteristic two and
-residual Frobenius traces at the bounded number of allowed odd places
-leaves dimension greater than \(d_A\). FM Lemmas 3.8–9 and the curve
-selection in §7.4 supply a pro-modular, non-virtually-solvable curve
-with finite images at those places. Restrict it to the second field
-and take a stable lattice as in §7.4. By FM Lemmas 7.4–5 all components
-through the transverse residual fibre have potentially pro-modular
-trace image. Our characteristic-two family restricted to this field
+Use the single field of FM §6.1 in the linked proof. With degree
+\(d\) and \(u\) allowed odd places take \(d>u+2\). The residue
+remains absolutely irreducible. Forget our extra roots. The
+seed trace image has dimension at least \(2d-u\) after cutting
+by two and prescribing the odd Frobenius traces. The corresponding
+bound at each intersection in the framed scheme is \(2d-2-u\),
+still greater than \(d\). Thus the curve selection and FM Theorem
+5.1 apply throughout. Our characteristic-two family restricted to this field
 lies in that scheme. Thus after a further solvable totally real
 extension its traces occur on the support of completed forms at a
 fixed tame level. We use the component argument because the given

@@ -500,14 +500,14 @@ The CM nonsplitting hypothesis above fails after every base change
 when \(D<0,\ D\equiv1\bmod8\). Here is a different finiteness
 argument. It uses results of the October 2026 preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
-abbreviated FM, in particular Propositions 4.1–2 and 6.1 and
-Lemmas 7.4–5. We take those results as inputs. We have not
+abbreviated FM, in particular Propositions 4.1–2 and 4.4 and
+Theorem 5.1. We take those results as inputs. We have not
 independently verified the preprint's patching argument.
 
 The following distinction matters. FM Theorem 1.1 gives modularity
 of characteristic-zero points. Its Theorem 7.1 on families through
 such a point does not directly apply to a possible vertical
-component. We use **the special-fibre component result** in its proof.
+component. We use **localized propagation** at successive intersections.
 For another approach to the ordinary step see
 [Dieulefait, Proposition 8.8](https://hexagonmath.org/pdf/2611.00067v1#page=18).
 That proposition uses generic residual blocks. Here the local
@@ -542,29 +542,40 @@ multiplicative inertia contains a nontrivial unipotent of infinite
 order. A solvable connected algebraic monodromy group containing
 such a unipotent would have a unique invariant line, hence a
 globally invariant line by normality. Include all bad primes of
-the curve in the allowed set. Use the abelian totally real fields
-\(A_0\subset F_0\) of FM Proposition 6.1 with the size inequalities
-(39) there. The residue remains absolutely irreducible, so there
-are **no marks in FM's auxiliary scheme** \(Y\) of §7.3. The marks
-of our deformation problem can be forgotten here.
+the curve in the allowed set. Use the cyclic totally real field
+\(F_0\) of FM §6.1, split at two and totally ramified at one new
+odd prime. The allowed odd primes are inert, so their number \(u\)
+does not grow with \(d=[F_0:\mathbb Q]\). Take \(d>u+2\). The field
+is disjoint from the residual field. Forget our local marks.
+The seed construction of FM §7.4 (base change, transfer and
+Proposition 4.4) gives a completed Hecke component of dimension
+at least \(1+2d\). Cutting by two and the residual Frobenius
+trace at each allowed odd place leaves dimension at least
+\(2d-u>d\). By FM Lemmas 3.8–9 there is a supported curve
+with non-virtually-solvable generic image and finite images at
+the allowed odd places.
 
-For precision, in this situation there is a starting curve for
-FM Lemma 7.4. By the seed construction of FM §7.4 over \(A_0\)
-(base change, transfer and Proposition 4.4), the residual system
-occurs on a completed Hecke component of dimension at least
-\(1+2[A_0:\mathbb Q]\) with the specified determinant. Intersect
-with the special fibre and prescribe the residual Frobenius
-trace at each allowed odd place. The number of these places is
-bounded independently of the degree. This leaves dimension
-strictly greater than \([A_0:\mathbb Q]\). Lemmas 3.8–9 and the
-curve choice in §7.4 give a non-virtually-solvable pro-modular
-curve with finite local images there. On restriction to \(F_0\)
-it still has these properties by Lemma 4.6 and finite index.
-It lies in a transverse chart, since every residual point is
-transverse in this case. Indeed a stable lattice gives a framed
-point, and the residual fibre is a single conjugacy orbit.
-By Lemmas 7.4–5 **every** component of \(Y\) through our residual
-point has potentially pro-modular trace image.
+Here is the unmarked argument of
+[Lemma 11.1](../../unpublished/watkins/main.tex) in brief.
+Use the unrestricted fixed-determinant framed representation
+scheme in characteristic two. Its residual fibre is a single
+conjugacy orbit, so the two curves can be framed at the same
+residual point. In the completion each real place contributes
+two variables net of equations. The global count relative to
+the real places contributes at least two more since an element
+with distinct eigenvalues fixes just one dimension modulo
+scalars. By [connectedness](https://stacks.math.columbia.edu/tag/0ECR),
+components can be joined through intersections of dimension at
+least \(2d+1\). Every representation here is absolutely
+irreducible by the residue. Contract to the finite-type scheme
+before forgetting the frame. The trace image loses at most
+three dimensions, leaving at least \(2d-2-u>d\) after cutting
+the odd Frobenius traces. Thus we can choose another such curve
+in the closed trace image of each intersection. FM Theorem 5.1
+applied first to the component containing the seed and then to
+each successive closed irreducible trace image gives potential
+pro-modularity throughout. Contraction of minimal primes along
+completion gives the component images on the original scheme.
 
 Apply this to the given characteristic-two family restricted to
 \(F_0\), which defines a point of the same framed scheme over

@@ -115,8 +115,9 @@ One use of the Fontaine--Mazur preprint at 2
 \cite{r2846} (FM) needs care. Its Theorem 7.1 on families
 requires a characteristic-zero point. For our characteristic-two
 curve we derive the support statement in Lemma~\ref{vertical}
-from the seed dimension in FM Proposition 4.4 and the propagation
-criteria in FM Lemmas 7.4 and 7.5. We give an auxiliary elliptic curve with the same
+from FM Theorem 5.1. The count of Section~\ref{global} will
+show that successive components meet in large enough dimension
+to apply that theorem. We give an auxiliary elliptic curve with the same
 two-division and multiplicative reduction to meet the hypothesis
 on the target in FM \S2.2, including when our curve has CM.
 This distinction matters even for modular elliptic curves. The
@@ -4223,15 +4224,17 @@ adjunction gives the claimed valuation \(-3\).
 \(\square\)
 
 \section{Why the invariant ring is finite}\label{finite}
-\subsection{The component argument}
+\subsection{From one supported curve to another}
 Return to the curve \(F\) being deformed. The obstruction to
 finiteness would be a curve in characteristic two. It might have
 no characteristic-zero point of the kind required by the family
 assertion in Theorem 7.1 of FM~\cite{r2846} (6 October 2026).
-We give the deduction from the numbered results of FM, following
-the seed construction of its \S7.4. Here support refers to
-containment of the closed trace image, with fixed determinant.
-Only a set-theoretic containment is needed.
+Our argument follows the strategy of FM \S7. First find one
+curve in the support. Then, at every intersection to be crossed,
+find a new curve to which FM Theorem 5.1 applies. We will
+count equations directly to justify this passage. Support means
+set-theoretic containment of the closed trace image, with
+determinant fixed.
 
 \begin{lemma}\label{vertical}
 For a characteristic-two curve in our problem with varying trace,
@@ -4323,29 +4326,64 @@ curve of representations to a larger Galois group. The enlargement
 is confined to this support argument and changes neither the
 deformation equations nor the level used to measure \(m_E\).
 
-\paragraph{The support supplied by FM.}
-Use the fields \(\Q\subset A\subset B\) of FM Proposition 6.1
-(\(B\) is called \(F\) there). They are totally real abelian
-two-extensions split at two. Only in the cyclic cubic case with
-trivial restriction at two do we mark places. Then mark the
-\(m=[B:A]\) places above the distinguished dyadic place \(v_0\)
-of \(A\). Otherwise put \(m=0\). For \(L=A,B\) let \(d_L\)
-be its degree and \(u_L\) the number of allowed finite nondyadic
-places. The latter are uniformly bounded. Choose both degrees
-as large as needed in FM \S7.4, in particular satisfying (39),
-\[
- d_B>u_B+4,\qquad 2d_B-2m-4-u_B>d_B,
- \qquad m>u_B+4\quad\text{if marked}.
-\]
-In the scheme \(Y\) of FM \S7.3 one frames the representations
-in characteristic two and adds an invariant local line at each
-mark. A residual point is transverse if no marked line is globally
-invariant, even geometrically.
+\paragraph{The fields and the charts.}
+Let \(\Sigma\) be the resulting set of odd primes. We use
+totally real abelian two-extensions \(\Q\subseteq A\subseteq B\)
+split completely at two. Write \(d_L=[L:\Q]\) and \(u_L\)
+for the number of allowed odd places of \(L=A,B\).
+Put \(d=d_B,\ u=u_B\). We can make \(d_A\) arbitrarily large
+with \(u_A,u\) bounded.
 
-We claim that \emph{every component through a transverse
-residual point} has potentially pro-modular trace image, meaning
-that after an allowed further extension its trace image lies in
-the completed Hecke support. Here is the full implication.
+For \(S_3\) one field suffices. As in FM \S6.1 choose \(n\)
+large and an odd prime \(\ell\) outside \(\Sigma\) splitting completely
+in \(\Q(\zeta_{2^{n+1}},2^{1/2^n})\), with each prime in
+\(\Sigma\) a nonsquare modulo \(\ell\). Chebotarev applies since
+every nontrivial product of the indicated square roots
+generates a quadratic field ramified at an odd prime. The
+splitting field above is unramified there.
+Take \(A=B\) of degree \(2^n\) in \(\Q(\zeta_\ell)\). In the
+cyclic quotient, \(-1\) and 2 are trivial and each allowed
+odd prime is a generator. Thus \(u=|\Sigma|\). The field is
+disjoint from the residual field by total ramification at \(\ell\).
+There is no need to allow ramification at \(\ell\) for the restricted
+representations.
+
+For \(C_3\) use FM Proposition 6.1 for the two distinct
+characters of the residue. Their ratio \(\alpha\) has order
+three. In both fields take \emph{all} places over
+\(\Sigma\) and over the auxiliary conductor primes
+\(r_1,\dots,r_t\) of FM \S6.4, pp.~48--49. These are the
+sets counted in FM \S6.5. Thus the allowed odd places of
+\(B\) are exactly those over the allowed odd places of \(A\). If \(\alpha\) is trivial
+at two, mark the \(m=[B:A]\) places over the distinguished
+dyadic place \(v_0\) of \(A\). In all other cases, including
+\(S_3\), take \(m=0\). Choose
+\[
+           d>2m+u+2,\qquad m>u+2\quad\text{if marked}.
+\]
+This is possible since \(m/d=1/d_A\) when marked.
+
+Use the finite-type scheme \(Y\) of framed representations
+over the characteristic-two global pseudo-ring of \(B\)
+with this residual semisimplification and determinant one,
+adjoining a local invariant line at each mark (FM Proposition
+3.1). We forget the original local conditions. A point above
+the closed pseudo is transverse if no marked line is globally
+invariant, even over an algebraic closure. At such a point the
+residual matrices at a mark are the identity. Indeed a global
+invariant line and the marked line are distinct, and the two
+local characters are trivial.
+
+We will pass from a single supported curve to our curve in
+\(Y\). The propagation input is FM Theorem 5.1. In our setting
+it says that an irreducible closed trace locus over \(B\)
+is potentially pro-modular if it contains a potentially
+pro-modular curve with non-virtually-solvable generic image
+and finite images at the allowed odd places. Here
+\emph{potentially} permits further solvable totally real base
+change split at two. A curve in the
+trace image of an intersection will let us apply the theorem
+to the next component.
 
 \paragraph{Producing one curve in the support.}
 Base change the weight-two form of \(F\) to \(A\) and transfer
@@ -4371,7 +4409,8 @@ It is a closed trace locus by FM Proposition 4.1(4), of
 dimension at least \(1+2d_A\) by FM Proposition 4.4.
 
 Impose characteristic two and the residual Frobenius trace
-at each allowed odd place. When marked, impose the constant
+at every allowed odd place of \(A\), including those over
+the auxiliary conductors. When marked, impose the constant
 residual pseudo at \(v_0\) as well. This last condition costs
 at most \(r_0\) equations, the number of generators of the
 fixed local pseudo-ring for \(\Q_2\) over the coefficient ring.
@@ -4403,9 +4442,9 @@ odd places by FM Lemma 3.9, since its determinant is trivial.
 \paragraph{Putting both curves in charts.}
 Call this auxiliary curve the seed curve. We show that both it
 and the curve of the lemma pass through transverse points of
-\(Y\) after restriction to \(B\). Without marks take a stable lattice. With marks we must check
-transversality. The seed representation over \(A\) is absolutely
-irreducible by construction. Our original generic representation
+\(Y\) after restriction to \(B\). Without marks take a stable lattice.
+Suppose there are marks. The seed is absolutely irreducible over \(A\)
+by construction. Our original generic representation
 also stays absolutely irreducible over \(A\).
 Indeed a unique invariant line would descend by normality, and
 three such lines would give scalar restriction despite the two
@@ -4414,31 +4453,175 @@ transitively would force trace zero on a quadratic coset containing
 elements of nonzero residual trace, by disjointness from the cubic
 field.
 
-The seed has constant scalar pseudo at \(v_0\). For our curve
+At \(v_0\) the seed has constant scalar pseudo. For our curve
 the local pseudo is an unramified pair, possibly varying. In
 either case a local invariant line exists after finite coefficient
 extension, by semisimplification, even for coincident roots. A nonzero vector on this line generates a lattice
 under \(G_A\) by compactness and irreducibility. Its reduction
 is nonzero and belongs to no globally invariant line, since its
-orbit spans the reduction. Restriction to \(B\) preserves the
-distinct characters and all nonsplit residual extensions by
-FM Proposition 6.1(3),(5). It thus introduces no new global
-invariant line. By normality every transported line above
-\(v_0\) is transverse.
+orbit spans the reduction. Restriction to \(B\) introduces no new
+invariant line. The order-three ratio stays nontrivial on
+a subgroup of two-power index, so restriction on extension
+classes is injective by inflation--restriction. Thus nonsplit
+extensions stay nonsplit and the split pair stays distinct.
+Normality now gives transversality at every transported line
+above \(v_0\).
 
-\paragraph{Propagation.}
-The seed remains a curve on restriction by the monic trace
-identity below, remains in the support by FM Lemma 4.6 and
-retains the two properties required to start FM Lemma 7.4.
-Indeed virtual solvability passes back across a finite extension
-and finite local images remain finite. That lemma gives potential
-pro-modularity for every component through its transverse point.
-FM Lemma 7.5 then gives the claim for every transverse chart.
-In particular the component containing our curve has supported
-trace image after base change. Neither finiteness of the odd
-local images nor the virtual-solvability test was required of
-our own curve for this last step. A common field and tame level
-exist by FM Lemmas 7.5 and 4.6.
+\paragraph{How large are the intersections?}
+Here is a short variant of FM \S7.3 for our two cases.
+Keep the local rings with their nilpotents. At any transverse
+residual point over a finite field \(k\), the completed chart
+has a presentation over \(k\) with
+\[
+             \#\text{variables}-\#\text{equations}
+                         \ \ge\ 2d-m+2 .                         \tag{C}
+\]
+Indeed each real place contributes two by the involution
+calculation. At a mark move the line by one slope and work
+in the adapted basis. The determinant-one upper triangular
+group is smooth with two-dimensional Lie algebra, a trivial
+residual module. Kummer theory gives \(h^1(\Q_2,k)=3\), hence
+six tangent coordinates. Local duality gives \(h^2(\Q_2,k)=1\),
+hence at most two relations. Explicitly, lift the upper triangular matrices
+with determinant one across the small extension of
+Section~\ref{global}. Their multiplication errors give the
+two obstruction classes. If these vanish, correction by a
+cochain gives the lift, so the same test on the relation
+space applies. Thus each mark contributes at least
+\(1+6-2=5\).
+
+Over these local rings take \(T\) to consist of the real
+places and the marks. Put \(D_0=\operatorname{ad}^0\bar\rho\)
+for the actual residual matrices. With one global frame,
+the relative variable count minus the relation count is at least
+\[
+ 3(1-d-m)-\chi_{\rm glob}(D_0)+\sum_T\chi_v(D_0)
+                 -h^0(D_0^\vee(1))\ \ge\ 2-6m.
+\]
+Use the two obstruction tests of Section~\ref{global}
+with the lines included in the local data. Poitou--Tate
+bounds the cokernel dimension on \(H^2\) by \(h^0(D_0^\vee(1))\),
+even after projecting to \(T\). The Euler
+difference contributes \(3d-3m\) by
+\cite[I.2.8, I.4.10, I.5.1]{r387}. The real terms cancel.
+The trace pairing identifies \(D_0^\vee(1)\) with matrices
+modulo scalars. A residual element with distinct eigenvalues
+fixes only the diagonal line in this quotient. This proves (C).
+
+By connectedness \cite[Tag 0ECR]{Conn}, components of this
+completion can be joined through intersections of dimension
+at least
+\[
+                         h=2d-m+1.
+\]
+Indeed the ambient power series ring is a complete local
+domain and the cohomological dimension of the ideal is at
+most the number of equations by the \v Cech complex. Every component has dimension at least \(h+1\) by the
+height theorem. A partition into two groups meeting in
+dimension less than \(h\) would therefore disconnect the
+spectrum on removing their intersection, contrary to the
+cited bound.
+
+The reducible locus has dimension less than \(h\). It is empty
+for \(S_3\). For \(C_3\) choose an element with distinct
+residual roots. Its two eigenlines lift by Hensel. Requiring either
+one to be globally invariant gives two closed tests covering
+geometric reducibility. Fix the global line in an adapted
+basis, allowing one parameter for its position. The two
+diagonal characters with fixed product cost at most one
+dimension by abelian Leopoldt as in FM Lemma 3.8. With these
+characters fixed, an infinitesimal upper extension is a
+cocycle for \(\alpha\) or \(\alpha^{-1}\). At a mark its
+restriction vanishes. Indeed an upper triangular matrix
+with diagonal \(a,d'\) and upper entry \(b\) preserves the
+moving line \([s:1]\) exactly when \(b=(d'-a)s\). Both
+diagonal entries are fixed at one in this test. Thus its class lies in the group
+with zero local conditions at the marks and full conditions
+at the other allowed places. Add one coboundary and \(m\)
+line parameters. By FM Proposition 6.1, (26), we obtain
+\[
+ \begin{array}{ll}
+ d+u+3<h & (m=0),\\
+ 2d-3m+u+3+m<h & (m>0).
+ \end{array}
+\]
+Here the tangent bound with fixed characters bounds the number
+of relative generators by complete Nakayama. Only the dimension
+of the character base enters.
+
+\paragraph{Crossing an intersection.}
+Take an irreducible piece of dimension at least \(h\) of
+a successive intersection. It is generically absolutely
+irreducible. Its closed trace image has dimension at least
+\(h-3-m\). To see this, contract its formal prime to the
+finite-type local chart before computing dimensions, as in
+FM Lemma 3.2. Completion preserves the dimension of this
+contracted quotient and surjects onto the formal piece.
+Over the fraction field of the trace image the geometric
+fibre has dimension at most \(3+m\). The representation is
+unique up to a three-dimensional orbit by the matrix-basis
+argument, and each line costs at most one. The dimension
+inequality for a finite-type algebra gives the claim.
+
+Prescribe the residual Frobenius traces at the \(u\) allowed
+odd places in this closed trace image. We still have dimension
+at least
+\[
+                       h-3-m-u=2d-2m-2-u>d.
+\]
+As for the seed, FM Lemmas 3.8 and 3.9 therefore give a curve
+with the two required image properties. If the preceding
+component has potentially pro-modular trace image, this curve
+is potentially pro-modular, since its trace lies in both
+closed images. Apply FM Theorem 5.1 to the next closed
+irreducible trace image. This step takes place in the
+unrestricted pseudo-ring, so no lift of the new curve with
+prescribed marked lines is needed.
+
+This proves propagation among components through any one
+transverse point of \(Y\). Indeed completion is faithfully
+flat, so every minimal prime of the local ring is covered
+by a minimal prime of its completion. By going down, minimal
+primes also contract to minimal primes. Contraction to the
+pseudo-ring is unchanged. Thus the
+closed trace images in this argument are exactly those of
+the corresponding components of \(Y\).
+
+\paragraph{Joining the two points.}
+The seed stays a curve on restriction to \(B\), by the monic
+trace identity below. It remains supported by FM Lemma 4.6.
+Finite index preserves the identity component of algebraic
+monodromy. At every allowed odd place of \(B\) the local image
+is a subgroup of a finite image by our choice of places. Apply
+FM Theorem 5.1 to the closed trace image of a component
+containing it.
+
+For \(S_3\) the two residual points differ only by a change
+of frame, so we can take them equal. For \(C_3\) we can join
+each to the same split point inside an irreducible family of
+transverse residual points. Put the representation in upper
+triangular form and multiply its extension cocycle by \(t\).
+At the marks the matrices stay scalar. Vary \(t\) and the
+marked lines together in
+\(\mathbf A^1\times(\mathbf P^1)^m\), removing the closed
+conditions that a marked line be globally invariant. This
+open set contains the given point and the split point with
+all lines \([1:1]\). The two orders of the characters give
+the same split point after swapping axes. Allowing all frames
+amounts to taking the product with \(\mathrm{GL}_2\).
+These are algebraic families since the residual matrices factor
+through a finite group and scaling the cocycle preserves the
+group law and the pseudo. Each irreducible image lies in one
+component, and the common split point is transverse. We can
+therefore propagate first at the seed, then at the split point,
+then at our point. Finite coefficient extensions to choose the
+frames and lines are harmless by FM Proposition 4.1.
+
+The component containing our curve now has potentially
+pro-modular trace image. We need no finiteness of the odd
+local images of our curve. Only finitely many steps were used,
+so FM Lemma 4.6 permits a common Galois extension and one
+deeper tame level.
 \end{proof}
 
 Restriction keeps a varying trace nonconstant since the trace
@@ -5780,6 +5963,9 @@ given the geometric inputs. For (Q5) they check the square and
 centrality formulas and deduce the trace implication from (Q4),
 \(\det B=-1\), invertibility of \(C_{12}\) and \(B^2FC=CF\).
 For (Q7) they verify the three coordinate tests modulo scalars.
+In Section~\ref{finite} they check the fixed class calculation
+in an eigenbasis, the moving line test and the inequalities
+from (C) under the stated dimension bounds.
 For Section~\ref{examples} they give \(m_E B=D\,i p\) and the
 denominator criterion under the stated lattice hypotheses.
 The Galois relation, construction of modular homology, deformation
@@ -5801,6 +5987,9 @@ correspondence between Barsotti--Tate groups and Kisin modules when
 \(p=2\)}}, Theorem 2.2.1.
 \bibitem{r387} J. S. Milne,
 \href{https://www.jmilne.org/math/Books/ADTnot.pdf}{\emph{Arithmetic Duality Theorems}}.
+\bibitem{Conn} The Stacks Project Authors,
+\href{https://stacks.math.columbia.edu/tag/0ECR}{\emph{Application to connectedness}},
+Lemma 52.14.1, Tag 0ECR.
 \bibitem{r1679} James Newton and Jack A. Thorne, arXiv 1912.11265v3,
 \href{https://arxiv.org/abs/1912.11265v3}{\emph{Adjoint Selmer groups of automorphic Galois representations of unitary type}}.
 \bibitem{r1724} Amod Agashe, Kenneth Ribet and William Stein,

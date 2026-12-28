@@ -221,15 +221,16 @@ local class field theory (the wild parts have odd order and the
 tame abelian inertia quotient is finite). By Kronecker–Weber
 they would be constant.
 
-For clarity, use [FM, Proposition 6.1 and §§7.2–4](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
+For clarity, use [FM, Theorem 5.1 and Proposition 6.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
 with the modular seed \(F\), in the **marked** case. As in the
 [additive comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 use the seed side of §7.4, imposing also the constant local pseudo
 at the distinguished place of the first field, as in FM. This
-costs a bounded number of equations. The seed curve enters a
-transverse chart and Lemmas 7.4–5 give potential pro-modularity
-on every component through every transverse residual point.
-Our curve enters such a chart directly. It stays absolutely
+costs a bounded number of equations. In both layers allow
+all places over the initial odd set and the auxiliary conductors
+of FM §6.4. The seed cuts therefore give finite images at
+every allowed odd place upstairs. The seed curve enters a
+transverse chart. Our curve enters such a chart directly. It stays absolutely
 irreducible on the first abelian two-extension. Otherwise an
 invariant line and its translates give a global line, an invariant
 pair permuted transitively, or scalar restriction. The last is
@@ -244,10 +245,45 @@ and compactness bounds it in a lattice. In the lattice generated
 by this orbit the vector is primitive, since otherwise the whole
 orbit would reduce to zero. Its reduction generates the residual
 representation, so the marked line misses every globally invariant
-residual line. By Proposition 6.1(3),(5) this persists
-under restriction, and transporting the line gives all marked
-lines as in §7.4. This uses no assertion of FM Theorem 7.1 for a
-vertical component. After the further base change the trace
+residual line. The ratio of order three stays nontrivial on a
+subgroup of two-power index, so restriction is injective on
+extension classes. Thus this persists under restriction, and
+transporting the line gives all marked lines as in §7.4.
+
+Here is the dimension check from
+[Lemma 11.1](../../unpublished/watkins/main.tex). Write \(d,m,u\)
+for the degree of the second field, number of marks and number
+of allowed odd places there. Take \(d>2m+u+2,\ m>u+2\) when
+marked. The residual action is trivial at a mark because a
+global line and its transverse local line split that restriction.
+Moving the marked line and lifting the determinant-one upper
+triangular matrices gives one slope and six tangent parameters
+with at most two obstruction equations by local duality. The
+relative global count over the real and marked places gives
+at least \(2-6m\) more generators than relations by the two
+obstruction tests and the distinct eigenvalues. Thus the
+completed chart has a presentation with net count at least
+\(2d+5m+2-6m=2d-m+2\). By [connectedness](https://stacks.math.columbia.edu/tag/0ECR)
+the intersections needed have dimension at least \(2d-m+1\).
+
+In the reducible locus, fix the diagonal characters and the
+global line. A moving transverse line at a mark forces the
+upper extension to vanish locally in the relative tangent.
+The strict Selmer bound (26) of FM Proposition 6.1, one
+coboundary, the character dimension at most one by abelian
+Leopoldt and \(1+m\) line parameters give at most
+\(2d-2m+u+3<2d-m+1\). Without marks use \(d+u+3<2d+1\).
+Thus the generic point of each chosen intersection is
+absolutely irreducible. Forgetting the frame, the lines
+and then imposing the \(u\) odd traces leaves dimension at
+least \(2d-2m-2-u>d\) on the closed trace image. This gives
+the curves required to iterate FM Theorem 5.1. The two
+orientations of a residual extension meet at the split point
+by scaling the cocycle to zero and letting the marked lines
+vary in the transverse open set. This uses no family assertion
+of FM Theorem 7.1 for a vertical component.
+
+After the further base change the trace
 still varies by the monic trace-of-powers identity. The dyadic
 pseudo is unramified in characteristic two. The
 [scalar-block exclusion](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
@@ -603,8 +639,8 @@ zero. It has relative dimension four as required. Use the same
 two global slice equations. The equation count (C2) is unchanged.
 There are no FM marks since the local character ratio is nontrivial.
 The [unmarked propagation and distinct-character exclusion](HECKE_WATKINS_TAME_TWO.md#global-comparison-and-twisting)
-apply directly, using the connected split residual fibre of FM
-Lemma 7.5 for distinct characters. Reducible special-fibre curves
+apply with the count above for \(m=0\) and \(d>u+2\). The
+extension families still meet at the split point. Reducible special-fibre curves
 are constant by the unramified dyadic pseudo as before.
 
 There are **no reducible characteristic-zero points**, by the
