@@ -430,58 +430,50 @@ square-zero factors. Thus \(J^3=0\). At \(s=0\) the quotient
 itself is the dual numbers, with \((Z-1)^2=0\).
 \(\square\)
 
-**Why the cube is necessary.**
-At scalar residue one really has
-\[
- H/sH\simeq k_0[\Delta],\qquad
- \Delta=\mathbf Q_2^\times/\mathbf Q_2^{\times2}.
-\]
-Thus \(n_B n_C\) survives at the closed point. In fact
-\(J^2\) has basis \(n_B n_C,F n_B n_C\) over \(k_0\).
-These span by the word calculation and \(sJ^2=0\),
-and are independent in the group algebra.
+**What remains at the scalar point.**
+Put \(\Delta=\mathbf Q_2^\times/\mathbf Q_2^{\times2}\) and
+\(\Lambda=k_0[\Delta]\), with \(G\) acting by determinant.
+The eight square classes explain both the cube in (K)
+and the missing character in the global comparison.
 
-Here is a direct check of the isomorphism using the ordinary
-inductions above. We already have a surjection from the group
-algebra. For the reverse map take \(O'=O[\pi]\) with \(\pi^3=2\),
-\(u=1+\pi\), and \(\Lambda=O'[\Delta]\). Twist the compact
-dual of the induction lattice for \(u^{-1},u\), extended
-to \(\Lambda\), by the tautological quadratic character of
-the determinant. Call the result \(W\). The central character
-is still trivial.
+Act on columns \([x:1]\) and by inverse pullback on
+functions. Dualizing locally constant functions on the
+projective line gives \(0\to \mathcal S\to I\to k_0\to0\), with \(\mathcal S\) the Steinberg dual.
+For \(L=\mathrm{SL}_2(\mathbf Q_2)\),
+\(\operatorname{End}_L(\mathcal S)=k_0\) and \(I^L=0\).
+Indeed the indicator of \(\mathbf Z_2\) generates modulo constants.
+Translations and scaling by powers of four give all balls
+of even depth, and subdivision gives the rest. Upper translations
+by \(\mathbf Z_2\) and lower unipotents with entry in \(2\mathbf Z_2\)
+fix just its line. Each fixes a point, so invariance modulo
+constants implies actual invariance, and the two orbits are \(\mathbf Z_2\)
+and its complement. This proves the endomorphism assertion.
+An invariant functional vanishes on the indicator by subdivision
+into four translates of \(4\mathbf Z_2\), hence on all balls and
+by \(x\mapsto-1/x\) also on the complementary indicator.
 
-The right \(E'\)-module \(\operatorname{Hom}(P',W)\) is free
-of rank one over \(\Lambda\). Indeed \(W\) is flat over
-\(\Lambda\) by torsion freeness of the original lattice dual
-over \(O'\). At the residue field its reduction is dual to
-the smooth induction of the trivial pair by the compact
-picture. It has just one Steinberg factor. For any finitely presented
-\(\Lambda\)-module \(D\), projectivity applied to a presentation gives
-\[
- \operatorname{Hom}(P',W)\otimes_\Lambda D
-              \simeq \operatorname{Hom}(P',W\otimes_\Lambda D).
-\]
-The right side is exact in \(D\). For finite-length \(D\) it has length
-\(\operatorname{length}(D)\) by the residue calculation.
-Lifting one generator therefore gives an isomorphism modulo
-every power of the maximal ideal, hence in the limit.
+The diagonal module \(W=\mathcal S\otimes_{k_0}\Lambda\) has eight
+factors \(\mathcal S\) by the augmentation filtration, but just one
+in its cosocle. Indeed a map to \(\mathcal S\) amounts by the
+endomorphism assertion to a translation-invariant functional
+on \(\Lambda\). Thus \(P'\) surjects onto \(W\). The multiples
+of this map identify \(\operatorname{Hom}(P',W)\) with \(\Lambda\)
+by faithfulness and the dimension count from projectivity.
+Each multiple lifts
+through the surjection by projectivity. Thus precomposition
+gives \((E')^{\rm op}\twoheadrightarrow\Lambda\).
+By (CH) each Galois element acts by a unit of augmentation
+one, whose square is one. Hence all pseudo-traces vanish.
+We have
+\(\Lambda\twoheadrightarrow(H/sH)^{\rm op}\twoheadrightarrow\Lambda\),
+the first map by the exponent-two calculation. Thus \(J^2\)
+has basis \(n_B n_C,F n_B n_C\) over \(k_0\). They span by
+(K) and the word calculation and are independent modulo \(s\).
 
-By (CH) we get a Galois character \(z\) over \(\Lambda\).
-Apply the displayed isomorphism to \(D=O'_\delta\) for each
-sign \(\delta:\Delta\to\{\pm1\}\). By coefficient adjunction
-and PT Proposition 6.9(1) the trace specializes to that
-of the twisted induction.
-Hence \(z_\delta\) is one of
-\(\delta\mu_u^{-1},\delta\chi\mu_u\), by the trace identity
-and independence of characters in characteristic zero.
-The choice is the same at all eight signs. Indeed the evaluations
-of \(z(F)\) agree modulo \(2O'\), while
-\(v_2(u-u^{-1})=2/3\).
-Evaluation at all signs is injective on \(\Lambda\) by character
-orthogonality after inverting two. Thus \(z\bmod\pi\) is the
-tautological character into \(k_0[\Delta]\). Its associated
-trace \(z+z^{-1}\) vanishes there, so the action factors through
-\((H/sH)^{\rm op}\) and gives the required reverse map.
+Any natural endomorphism of the identity on the block killing \(W\) kills \(I\otimes_{k_0}\Lambda\).
+Indeed its image is a quotient of \(\Lambda\), hence fixed
+by \(L\), and the middle term has no such vectors.
+It therefore kills the quotient \(\Lambda\) as well.
 
 Now let \(M\) denote the sign module for cubic inertia, or
 one of the two modules \(C_\eta\) of [the edge calculation (E)](HECKE_WATKINS_WILD_TWO.md#a-signed-compact-calculation-at-conductor-eight). All we use
@@ -871,21 +863,23 @@ ordinary tensors after diagonal restriction. This calculation
 uses no flatness of the diagonal map.
 
 **The missing character.**
-Let \(e_v\) select \(P'\) inside \(P_v\). Only at scalar
-residue is this different from 1. In that case the quotient
-of \(\bar E_v\) by \(\bar E_v e_v\bar E_v\) is finite-dimensional
-over \(k_0\). Indeed any finite quotient of its regular right
-module corresponds to a compact object with only trivial
-composition factors by PT \S4.1. It is trivial on
+Let \(e_v\) select \(P'\) inside \(P_v\). We claim
+\[
+                         s\in U_v e_v U_v .
+\]
+Only scalar residue needs proof. Any finite-length right
+module over the quotient corresponds to a compact object
+having only trivial factors by PT \S4.1. It is trivial on
 \(\mathrm{SL}_2(\mathbf Q_2)\) by perfectness and the unipotent
-filtration. With trivial central character it thus factors by
-determinant through \(\mathbf Q_2^\times/\mathbf Q_2^{\times2}\).
-Its cosocle has multiplicity at most one by cyclicity and
-the basic generator. Nakayama over this finite two-group algebra
-bounds its length by eight. The ideal is closed by finiteness
-over \(R_v\), so the bound passes to the limit. The local
-maximal ideal acts nilpotently on the quotient.
-Consequently \(e_v\) is full in \(U_v[1/s]\).
+filtration. Thus it is a module over \(\Lambda\) of
+the compact calculation, by determinant and trivial central character.
+The reduced central trace of Frobenius kills the module \(W=\mathcal S\otimes_{k_0}\Lambda\) by the
+comparison on \(\bar P'\) above, since \(W\) is a quotient
+of that projective. It therefore kills the regular module
+\(\Lambda\) by the exact sequence with \(I\), hence every
+such object. Its value on the disk is \(s\). Applying this to
+the quotient modulo each power of \(s\) proves the claim by
+separatedness, since \(U_v\) is finite over \(A\).
 
 Put \(e=\bigotimes_v e_v\). By the comparison above and
 the spherical quotient lemma,

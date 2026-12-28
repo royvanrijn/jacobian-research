@@ -117576,7 +117576,7 @@ Tracked obligations from the catalogue:
 
 [Spherical coinvariants over the full characteristic-two trace disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
 
-**Exact scope:** On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two.
+**Exact scope:** On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117584,7 +117584,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the projective block and the spherical calculation. The eight quadratic twists establish sharpness separately. The global application only uses the nilpotence bound. Lean checks the matrix kernel and ideal identities with the stated hypotheses.
+**Verification limits:** Uses the projective block and the spherical calculation. The Steinberg dual tensored with the regular representation of the square classes proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient before inversion. Lean checks the matrix kernel and ideal identities with the stated hypotheses.
 
 ### ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS
 
