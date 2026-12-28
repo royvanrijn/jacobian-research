@@ -462,6 +462,136 @@ def false_witness_rate():
     assert gamma-k*ch-Q(".56")*log_bounds(Q(8, 7))[1] > Q(".036")
 
 
+def exchange_rates():
+    # Equations (60)–(64), with outward bounds for irrational constants.
+    cl, ch = log_bounds(Q(2))
+    rl, rh = sqrt_bounds(Q(1, 2))
+    width = Q(".99998")
+    s = Q(".4223")
+    g = width*Q(63, 64)/3
+    # Matrices on the quotient by the common line. Count the nonzero
+    # directions in the simultaneous kernel, without rank formulas.
+    for b, expected in enumerate(({15: 1}, {15: 1, 7: 15}, {15: 1, 7: 45, 3: 210})):
+        counts = {}
+        for rows in product(range(16), repeat=b):
+            served = sum(all((v & x).bit_count() % 2 == 0 for x in rows)
+                         for v in range(1, 16))
+            counts[served] = counts.get(served, 0)+1
+        assert counts == expected
+
+    def rates(u, r, c, side):
+        xi = Q(1, 3)+u/16+u*u/384
+        nu = u/16+u*u/128
+        assert ch*(xi+nu) < 1
+
+        def saving(h):
+            return 1-1/exp_bounds(8*c/15)[side]**h
+
+        a, b, d = (saving(h) for h in (15, 7, 3))
+        star = a/3+u*(a+15*b)/64+u*u*(a+45*b+210*d)/(24*256)
+        total = Q(0)
+        costs = []
+        for i, (p, b) in enumerate(zip((1, 2, 4), (Q(1, 4), Q(1, 2), r))):
+            inc = 3*xi/4**(i+1)+nu*p*(1-b)
+            assert inc < Q(".59")
+            total += width*inc
+            costs.append(total)
+        return costs, star
+
+    def intensity(u, r):
+        return Q(1, 3)+u*Q(1, 2**(r+1))+u*u*Q(1, 6*4**r)
+
+    for (ul, uh), guess, start in [(exp_bounds(Q(1)), Q("1.1792884"), Q("1.184")),
+                                   (sqrt_bounds(Q(8)), Q("1.2216872"), Q("1.227"))]:
+        lo, fl = rates(ul, rh, cl, 0)
+        hi, fh = rates(uh, rl, ch, 1)
+        assert guess < lo[2] < hi[2] < guess+Q(1, 10**7)
+        assert start < fl < fh < start+Q(".001")
+        il = [intensity(ul, i) for i in range(7)]
+        ih = [intensity(uh, i) for i in range(7)]
+        zl = 1-1/exp_bounds(8*cl/3)[0]
+        zh = 1-1/exp_bounds(8*ch/3)[1]
+        assert 3*zl*il[2]-3*zh**2*ih[4]+zl**3*il[6] > fh
+        z = Q(3, 4)
+        assert (4*z*il[2]-3*z*z*(ih[3]+ih[4])
+                +z**3*(il[4]+3*il[5])-z**4*ih[5]) > fh
+        assert min(ul/2, ul/4+ul**2/8)*Q(".9999") > fh
+        assert min(2*cl, width*fl, 6*cl*s, 4*cl*s+g,
+                   3*cl*s+lo[0], 2*cl*s+lo[1]) > hi[2]
+        # Check the largest increment allowed for geometric failure.
+        assert (hi[0] < width*Q(".59")
+                and all(hi[i]-lo[i-1] < width*Q(".59") for i in (1, 2)))
+
+    # Critical-tilt flag count with a common row and seven single-plane marks.
+    def flag(u, r):
+        xi = Q(1, 3)+u/16+u*u/384
+        nu = u/16+u*u/128
+        factors = (Q(1, 4), Q(1, 2), r)
+        depths = [width*(xi/64+nu*b) for b in factors]
+        marked = sum(p*b for p, b in zip((1, 2, 4), factors))
+
+        def ratio(b):
+            rows = 2**b-1
+            return 1+Q(1, 8**b)*(Q(1, 64)+rows*marked-1-7*rows)
+        t = u/2*(1-width+width*ratio(1))+u**2/3*(1-width+width*ratio(2))
+        return depths, t
+
+    zl, tl = flag(ul, rl)
+    zh, th = flag(uh, rh)
+    assert Q("2.98") < tl < th < Q("2.99")
+    assert (ul/2+Q(8, 3)-Q("2.99"))/2 > Q(".54")
+    assert max(zh) < Q(".18") and lo[2] > 2*ch*sum(zh)
+    assert Q(".54")*3*cl-hi[2]+cl*sum(zl) > Q(".14")
+
+
+def finite_drop_pairs():
+    # Odd paths with arbitrarily repeated dimensions, truncated after
+    # six steps. Use a constant continuation, including permanent survivors.
+    def paths(n, steps):
+        if not steps:
+            yield (n,)
+            return
+        for r in range(1, n+1, 2):
+            for rest in paths(r, steps-1):
+                yield (n,)+rest
+
+    def sign(path, k):
+        a = 0
+        for i, n in enumerate(path[:-1]):
+            a += (n-1)//2
+            if a >= k:
+                if a == k and n == 3:
+                    form = int(path[i+1] == 1)
+                    return Q(sum((-1)**((w & form).bit_count()) for w in range(1, 8)), 7)
+                return 1-Q(8, 7)*(a == k and path[i+1] == 1)
+            if path[i+1] == 1:
+                return 0
+        assert a >= k
+
+    for n in range(1, 10, 2):
+        for path in paths(n, 6):
+            drop = sum((x-1)//2 for x in path) if path[-1] == 1 else None
+            delta = [sign(path, k-1)-sign(path, k) for k in range(2, 7)]
+            total = 8*(drop == 1)
+            for k, diff in enumerate(delta, 2):
+                assert 7*diff == 8*(drop == k)-(drop == k-1)
+                total += 7*8**(k-1)*diff
+                assert total == 8**k*(drop == k)
+            if drop is None:
+                assert not any(delta)
+
+    # Count ordered pairs in unequal fibres directly. In the first fibre
+    # the signed difference cancels even with positive finite mass.
+    fibres = [[3]*8+[4, None], [None, 4, 4], [None, None]]
+    mass = sum(map(len, fibres))
+    pairs = square = Q(0)
+    for fibre in fibres:
+        values = [Q(8*(h == 4)-(h == 3), 7) for h in fibre]
+        pairs += sum(a*b for a, b in product(values, repeat=2))/(len(fibre)*mass)
+        square += Q(len(fibre), mass)*(sum(values)/len(fibre))**2
+    assert pairs == square == Q(256, 49*3*mass)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
@@ -474,8 +604,11 @@ if __name__ == "__main__":
     permanent_survivor()
     two_height_matrices()
     wider_range()
+    exchange_rates()
+    finite_drop_pairs()
     print("PASS rational rate brackets, plane cutoffs and mixed terms through 4, "
           "odd nullities through 31 and conditional orders through 36, "
           "marked classes through height 5, false-witness rate, "
           "seven plane tests, joint rates, flag profile, D=6041, "
-          "two-height matrices, wider test rates and critical cut")
+          "two-height matrices, wider test rates and critical cut, "
+          "pair rates, plane covers, finite drops and exchanged fibres")

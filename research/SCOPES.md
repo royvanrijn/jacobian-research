@@ -69054,7 +69054,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.
 
-**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.4223L, H half the two-primary Sha length, or on paths reaching one by depth d. Under exp(T) weighting on 𝒜, the conditional two-height survival probability is asymptotic to 1/64 below 0.4083545… L. The capped moment reaches 0.4146859… L. The unrestricted law remains open.
+**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.4223L, H half the two-primary Sha length, or on paths reaching one by depth d. Under exp(T) weighting on 𝒜, the conditional two-height survival probability is asymptotic to 1/64 below 0.4083545… L. The capped moment reaches 0.4146859… L. For two completions sharing the exterior, (61) bounds joint late survival, and (65) eliminates infinite paths from the signed differences. The weighted estimate (67) and unrestricted law remain open.
 
 **Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
 
@@ -114635,6 +114635,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof by descent of differences, global reciprocity, smoothed ideal sums and joint plane shortages. Finite checks cover basis lifts modulo four, primitive characters, hyperbolic pairs and rational bounds on both tilted rates. They do not verify descent, cancellation or the full tail.
+
+### ARITH-HECKE-DERIVATIVE-EXCHANGED-PAIRS
+
+[Pairs of twists after the last plane test at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. At θ=1 or θ_* under the pair law before (60), sample the exterior under exp(θT) weighting and take conditionally independent completions sharing the box, first space and primes outside the selected block. Require odd T and on each twist either H⁺≥0.4223L or a three-space surviving through its last plane test (54). The joint probability is at most exp(−A₃L+o(L)) with A₃ given by (60). This includes finite, mixed and infinite pairs. At n₁=3 at most two primes are exchanged. The difference (65) of adjacent primitive averages removes infinite paths exactly. Its weighted second moment (67) suffices for (17) but remains open. The exponent in (61) is sharp at θ_* for the stated conditional test information.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument using a weight missing a detecting prime in (24), conditional squaring and a covering argument for unavailable planes. The checker bounds the two rates and counts common-line marks, finite drops and sample fibres. It does not check the character estimates, the arithmetic pair distribution or (67).
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 

@@ -22,7 +22,11 @@ proves one-step control below \(0.2974419\ldots L\) and extends
 the cutoff in (3) to \(H\le0.3066L\). [Descending differences
 at the late primes](#consecutive-lifts-and-a-wider-range-for-the-prime-test)
 gives the two-height law through \((0.4083545\ldots-\epsilon)L\)
-and the critical cut \(H\le0.4223L\).
+and the critical cut \(H\le0.4223L\). A [second average over exchanged
+primes](#exchanging-primes-and-separating-finite-drops) bounds
+pairs of late survivors, including pairs of infinite paths.
+The signed difference (65) removes infinite paths exactly.
+Its stronger weighted estimate (67) remains open.
 
 ## Family and statement
 
@@ -2474,6 +2478,504 @@ laws, yet adds mass at least
 \(8^{-k_*}\). This exceeds \(W_v\) exponentially. Even perfect
 comparison throughout (54) needs new information on later lifts.
 
+## Exchanging primes and separating finite drops
+
+A second average is possible. One of the detecting primes can be
+required to lie in a small block. Then a weight depending on
+**everything outside the block** is a proper face in the proof
+of (24). This gives a bound for two actual late survivors, even
+when neither has another test available. There is a distinction
+between this bound and cancellation at the next height. We give
+an estimate that would suffice for the latter, using a difference
+that kills every infinite path before averaging.
+
+We use the same height and local conventions as in (10)–(11).
+[Smith I, Theorems 4.18 and 6.2](https://arxiv.org/pdf/2207.05674v2#page=42)
+compare paths on ready grid classes and test a character under
+(6.2), respectively. The former error is absolute and the latter
+height restriction on a path of threes is recalled before (24).
+Neither estimate gives the conditional second moment below.
+
+### The pair distribution
+
+Use \(\theta=1\) or \(\theta_*\). Sample a twist under
+\(\mathbb P_\theta\), including the place choices for the
+refined boxes. Keep the box, the actual first space in inertia
+coordinates and the primes with their places outside the following
+block \(I\). Call this information \(\mathscr E\). Given
+\(\mathscr E\), draw two independent completions \(D,D'\) from
+the conditional distribution. Thus both twists have the original
+marginal, the same \(T\) and first space, and the same primes
+outside \(I\). Write \(\mathbb P_\theta^{(2)}\) for this law.
+It weights the exterior by its original mass, without a second
+factor for the number of completions.
+
+* On odd \(3\le n_1\le 2\sqrt L\) use the largest working integer
+  \(B\) for (54) if \(B\ge3\delta L\). From positions with
+  \(y\ge B\) choose at most \(n_1-1\) positions whose coordinate
+  rows on \(F_1\) have rank at least \(n_1-1\). Choose greedily
+  in a fixed order. In particular **two exchanged primes suffice
+  at dimension three**, and one suffices if a chosen position
+  alone has rank two.
+* Otherwise take just the largest moving position. Use singleton
+  fibres on the geometric exclusions following (11)
+  (small \(D\), boundary boxes, repeated intervals and excessive
+  prime count), choosing their total probability \(O(e^{-20L})\).
+  Freeze below \(\delta L\) for this definition. For estimates
+  take \(\tau<\delta\) as in (11), allowing more primes to move.
+  On each complete finer-grid product all the original subboxes
+  are complete. The extra primes are outside the block and
+  recorded individually in \(\mathscr E\). Thus the pair law
+  stays fixed as \(\tau\) decreases. The extra exclusions for
+  the estimates cost \(O(e^{-20L})\) in either marginal.
+
+The probability of \(D=D'\) is \(O(e^{-20L})\). Indeed, on
+retained boxes the largest position has \(y\ge L-O(\log L)\)
+by the lower product and upper prime-count bounds. For each
+possible block and first space, fix the outside positions.
+In the original product distribution the sum of the masses of
+completions in this cell times their conditional probabilities
+of a match is at most the largest original atom of the block
+distribution. Here one sums over places above the same rational
+primes, of bounded multiplicity per position. This bound follows
+from \(\sum a_i^2/\sum a_i\le\max a_i\) for the block masses
+in the cell. It is at most
+\(\exp(O(L^2)-\exp(\delta L))\) by the
+[prime list sizes](HECKE_VALUATION_TRANSITION.md#the-tilted-path-estimate).
+There are at most \(\exp(O(L^2))\) choices of block and space
+per box. This argument also bounds the chance of any specified
+exchanged position remaining unchanged, grouping atoms by that
+prime alone.
+
+Use the depths \(R'_g(W)\) of (57). On odd paths put
+\[
+ \mathcal L=\{\exists W\subset F_1,\ \dim W=3,\
+                        W\subset F_{R'_3(W)+1}\},\qquad
+ \mathcal T=\mathcal L\ \cup\ \{H^+\ge0.4223L\}.
+\]
+Thus \(\mathcal L\) asks for a three-space still present after
+its last plane test, allowing depth zero. It includes every
+infinite survivor since the decreasing spaces stabilize. All
+events in this section involving \(H^+\) or \(\mathcal T\)
+require odd \(T\). Set
+\[
+ A_m=D_*\left[\xi_\theta(1-4^{-m})+
+     \nu_\theta\sum_{g=1}^m p_g(1-4^{-1/p_g})\right]\quad(1\le m\le3).
+                                                                    \tag{60}
+\]
+
+**Theorem (Pairs after the last plane test).**
+For the actual twists,
+\[
+ \mathbb P_\theta^{(2)}(D,D'\in\mathcal T)
+   =\mathbb E_\theta[\mathbb P_\theta(\mathcal T\mid\mathscr E)^2]
+   \le \exp(-A_3 L+o(L)).                                         \tag{61}
+\]
+Here \(A_3=1.1792884\ldots\) at unit tilt and
+\(1.2216872\ldots\) at the critical tilt. The bound includes
+two infinite survivors, two finite survivors and mixed pairs.
+For **any** \(\mathcal B\subset\mathcal T\) and
+\(a>0\), its single-twist mass on exteriors with conditional
+\(\mathcal T\)-probability at least \(e^{-aL}\) is at most
+\(\exp(-(A_3-a)L+o(L))\), by multiplying (61) by \(e^{aL}\).
+At unit tilt this saves exponentially over the error scale in
+(50) for every \(a<A_3-K_3(1)\). It rules out a concentration
+of that size on exteriors rich in late survivors.
+
+### A test with the exterior fixed in the mean
+
+On the first branch of the block choice, let \(w\ne0\) be a
+test in (54) at step \(k\), on a specified history through
+\(F_k\). This allows any wedge for the three-cycle test and
+a plane wedge otherwise. Contracting \(w\) with some row at
+a position \(p\in I\) gives a nonzero vector. Otherwise \(w\)
+belongs to the exterior square of the common kernel of those
+rows, which has dimension at most one. After deleting \(p\)
+the late rows still span \(F_1^\vee\). Hence there is a second
+position \(q\ne p\) detecting the contraction. We can use
+\(B\) for every test since increasing a working cutoff only
+enlarges the early range.
+
+Write \(f\) for the tested sign extended by zero off the
+specifications. Then
+\[
+ \mathbb E_\theta\left|\mathbb E_\theta(f\mid\mathscr E)\right|
+ \ll e^{-L^4}.                                                   \tag{62}
+\]
+Indeed multiply by any function of \(\mathscr E\) of modulus
+at most one. With box and first space specified, extend the
+weight to all choices of the other primes by zero where necessary.
+It misses \(p\), even though it may depend on \(q\) and every
+early prime. After duplicating the early primes it is still a
+separate weight on the \(q\)-side of (55)–(56). The diagonal
+bounds and the original normalization do not change. Take the
+sign of the conditional mean for the weight. This proves (62)
+without dividing the error by a fibre mass. The doubly
+exponential saving of (24) still permits summation over the
+specifications. This applies to a testable character in (53)
+against **any** bounded function of the other completion,
+even its eventual corank, by conditioning that function on
+\(\mathscr E\).
+
+All the following conditional inequalities allow additive
+errors of negligible total \(L^1\) norm on these boxes. Indeed
+we use only (62), linear summation, and upper bounds by
+nonnegative quantities, with at most \(\exp(L^{O(1)})\) terms
+and factors as in (24). When bounding a conditional probability
+by \(Q\ge0\) plus an error, truncate \(Q\) at one before
+squaring, so the extra \(L^1\) cost is at most twice the
+original error. We discard \(n_1>2\sqrt L\) in probability.
+On full row rank the uniform alternating radical has tail
+\(O(2^{-\binom{\lfloor2\sqrt L\rfloor}{2}})\) by the finite
+nullity formula used in (14). Its rate \(2c\), the
+no-transposition rate \(u/2\) and the row failure rate \(\rho\) all exceed \(A_3\) for both tilts, allowing the
+\(O(\tau)\) losses. The comparison discards these errors when
+averaging bounded functions of boxes and first spaces. No
+replacement matrix is part of the conditioning in (62).
+
+### Squaring the shortage weights
+
+For odd \(T\) put \(\mathcal Q_m=\max_W 2^{-\sum_{g\le m}R'_g(W)}\)
+over three-spaces in \(F_1\), with empty maximum zero.
+If \(n_1\ge5\), use the following three types of collections
+\(\mathcal P\) of planes in \(F_1\). Disjoint means zero intersection.
+
+1. Three pairwise disjoint planes.
+2. Three distinct planes meeting each other in lines, and a
+   fourth plane disjoint from each of the three.
+3. All fifteen planes containing a fixed line in a five-space.
+
+Set \(d_\dagger=\min_{\mathcal P}\max_{P\in\mathcal P}r(P)\).
+In particular \(d_\dagger\ge d_0\). Put
+\(f(h)=1-2^{-8h/15}\) and
+\[
+ V_\theta=\tfrac13 f(15)+
+ \tfrac u4\,\frac{f(15)+15f(7)}{16}
+ +\tfrac{u^2}{24}\,\frac{f(15)+45f(7)+210f(3)}{256}.
+\]
+We need the following estimates, all restricted to odd \(T\).
+\[
+ \begin{split}
+ \mathbb E_\theta \mathcal Q_m^2 &\le e^{-A_mL+o(L)},\\
+ \mathbb E_\theta[1_{n_1\ge3}8^{-2d_0}]&\le e^{-G L+o(L)},
+                       \qquad G=D_*(1-1/64)/3,\\
+ \mathbb E_\theta[1_{n_1\ge5}16^{-2d_\dagger}]&\le e^{-A' L+o(L)},
+                     \qquad A'=D_*V_\theta>A_3 .
+ \end{split}                                                       \tag{63}
+\]
+
+For the first line repeat the count in (57), now charging
+\(2c/p_g\) per plane. There is still just **one** common row
+process. Its saving on the full interval is \(1-4^{-m}\)
+times its intensity. The single-plane savings give the other
+terms of (60). For the second line charge \(2\ell\) on
+three-cycles. For the last line mark a minimizing collection
+failing at \(d_\dagger+1\), and charge \(w=8c/|\mathcal P|\)
+per plane. An ordered basis of the span and the late witness
+use at most seven independent vectors, so the tuple cost in
+(26) is \(O(2^{7d_o})\), again only \(O(\tau L)+o(L)\)
+in the logarithm.
+
+Here are the savings per unit length with full intervals. For
+a collection of size \(l\) write \(z=1-2^{-8/l}\). If a
+prime serves \(h\) planes its saving factor is \(1-(1-z)^h\).
+The intensity for serving a specified nonempty subcollection
+of span dimension \(r\) is
+\[
+                    I(r)=1/3+(u/2)2^{-r}+(u^2/6)4^{-r}.
+\]
+Expand the factor by inclusion-exclusion.
+
+* For type 1 the saving is at least
+  \(3zI(2)-3z^2I(4)+z^3I(6)\), since the three planes
+  span at most six dimensions.
+* For type 2 it is at least
+  \[
+  4zI(2)-3z^2(I(3)+I(4))+z^3(I(4)+3I(5))-z^4I(5).
+  \]
+  The first three span at most four dimensions. Each other
+  triple spans at most five. If the total span has dimension
+  at least five this proves the bound. Otherwise all triples
+  span at most four, and replacing \(I(5)\) by \(I(4)\)
+  throughout increases the expression.
+* For type 3 a prime with \(b\) rows must first vanish on
+  the common line, of probability \(2^{-b}\). Then its rows
+  on the quotient give a uniform \(b\)-by-four binary matrix.
+  Rank \(r\) serves \(2^{4-r}-1\) planes. At \(b=1\) the rank
+  counts are \(1,15\), and at \(b=2\) they are \(1,45,210\).
+  This gives exactly \(V_\theta\). In particular all fifteen
+  eligibility events share the constraint on the common line.
+
+The first two lower bounds exceed \(V_\theta\) at both tilts.
+At \(1,\theta_*\) respectively \(V_\theta\) lies in
+\((1.184,1.185)\), \((1.227,1.228)\).
+
+For all these counts restoring the left endpoints costs at most
+the witness charges, since \(c(\xi_\theta+\nu_\theta)<1\).
+For \(B\ge10\delta L\) a group lost to the geometric constraint
+in the first count pays at least \(B-3\delta L-O(1)\) from
+the depth weight, covering its increment (below \(0.59\) per
+unit length). In the next two counts the corresponding factors
+on \(B-3\delta L\) are \(3\) and \(4\). Each saving
+per unit length is less than \(\rho\), and even
+\(\min(\rho,u/2)(1-10\delta)>A'/D_*\) at both tilts.
+The late witness alone therefore suffices below \(10\delta L\),
+including when the block choice falls back for lack of a
+working cutoff. Sum over the polynomially many witnesses and
+let \(\tau\) decrease as in (57). This proves (63).
+
+For a fixed \(W\) to survive through its last test, at each step
+it must stay in the radical. While it is still present use the
+same subgroups of its seven characters as in (44), applied to
+the restriction to \(W\), whatever the ambient dimension.
+By (62) the conditional probability is at most
+\(2^{-\sum_g R'_g(W)}\) up to the summed errors. There are at
+most \(2^{3n_1}=e^{o(L)}\) choices on the retained spaces.
+Squaring and using (63) proves (61) for \(\mathcal L\).
+
+### Large order including late entry to three
+
+Take \(j=\lceil0.4223L\rceil\). We detail the other event in
+(61) since a path can accumulate order while still above three.
+Through \(d_\dagger\), in every current space of dimension
+\(n\ge5\) there is a nonzero vector \(v\) on **no** unavailable
+plane of that space. To prove this, suppose the unavailable
+planes cover it. If they all meet pairwise they lie in a
+three-space or have a common line. Indeed for two meeting
+planes, any plane meeting both but missing their common line
+is in their span. A plane outside the span meeting both must
+contain the line and cannot meet this third plane. A cover
+with a common line includes every plane through it, hence
+type 3. Otherwise choose disjoint unavailable planes \(P,Q\).
+Absent type 1, all others meet at least one of them. A plane
+meeting both is in \(P+Q\). At least sixteen vectors are
+outside \(P+Q\), with at most two of them in each covering
+plane meeting just one of \(P,Q\). Thus at least four such
+planes are disjoint from the same one of \(P,Q\). They meet
+pairwise in the absence of type 1, giving type 2. Each case
+contradicts the definition of \(d_\dagger\).
+
+Now \(r=n\) forces \(v\) into the radical, an event with mass
+bounded above by that of the vector test. The test has probability
+\(2^{1-n}\) in conditional history mass by (28) for this one
+vector. Thus a step staying at \(n\) contracts by at least a
+factor of sixteen and costs at most one with weight \(4^{a(n)}\).
+For a strict drop we can afford an absolute constant. Indeed
+a maximal pairwise disjoint subcollection of unavailable planes
+has size at most two. Every unavailable plane contains one of
+their at most six nonzero vectors. There are \(2^{n-1}-1\)
+planes through each. Hence, with \(M\) unavailable planes,
+\[
+ \mathbb E X(r)\le 2^{-n}(X(n)+6M)\le 19\cdot 2^{-n} X(n).
+\]
+Here \(6M\le36(2^{n-1}-1)=18 X(n)\). This bounds the weighted
+transition with terminal factor \(X(r)\) on strict drops to
+\(r\ge3\) by a constant times \(X(n)\). For a last drop to
+one use \(4^{a(n)}\le X(n)\). There are at most \(2\sqrt L\)
+strict drops and only \(e^{o(L)}\) choices of their times
+and dimensions through \(O(L)\) steps. Multiplying the
+bounds on each dimension history therefore costs \(e^{o(L)}\)
+even if we charge sixteen extra at each strict drop to restore
+the unweighted contraction. The initial \(X(n_1)\) costs
+\(e^{o(L)}\) too.
+
+It follows that paths still above three at \(d_\dagger+1\)
+have conditional probability at most \(e^{o(L)}16^{-d_\dagger}\)
+on \(n_1\ge5\). Their square is covered by (63).
+Through \(d_0\) we have full comparison by (62).
+In particular the prefix \(8^{H_{d_0}}\) moment is \(e^{o(L)}\),
+and the \(4^{H_{d_0}}\) moment with terminal weight
+\(X(n_{d_0+1})1_{n_{d_0+1}\ge5}\) is at most
+\(e^{o(L)}8^{-d_0}\), by the argument before (59).
+
+If already at three take \(a=d_0\). Otherwise for paths above
+three take the first \(a>d_0\) with \(n_{a+1}\le3\), up to
+\(d_\dagger\). For each such \(a>d_0\) the conditional \(4^{H_a}\)
+moment on these paths is at most
+\[
+                 e^{o(L)}8^{-d_0}.                               \tag{64}
+\]
+The last step costs a constant by \(4^{a(n)}\le X(n)\).
+Among paths with \(H^+\ge j\), drops to one by these stopping times, entries to
+three with \(H_a\ge j-1\), and continuations with all three
+depths available through \(a+j-1-H_a\) when \(H_a<j-1\),
+cost together at most
+\(e^{o(L)}(8^{-j}+4^{-j}8^{-d_0})\). For the continuations
+use (44), taking \(8^{-(j-1-H_a)}\) or its upper bound with
+base four.
+
+For the remaining entries take \(m\ge1\) expired depths as
+after (59). The multiplier is bounded by
+\[
+  2^{-(3-m)(j-1)}\,2^{(3-m)H_a+ma}\,\mathcal Q_m.
+\]
+At \(a=d_0\) pay the middle term with the base-eight moment.
+Otherwise \(H_a\ge2a\) bounds it by \(4^{H_a}2^{(2-m)a}\).
+Using (64) leaves at most \(2^{j/2}\) for \(m=1\) and
+one for the other two values. In total the upper bound for
+the conditional tail, apart from the errors, is \(e^{o(L)}\)
+times
+\[
+ 1_{n_1\ge5}16^{-d_\dagger}+8^{-j}+4^{-j}8^{-d_0}
+ +2^{-3j/2}\mathcal Q_1+2^{-j}\mathcal Q_2+\mathcal Q_3
+\]
+on \(n_1\ge3\), omitting the first term at three. Squaring
+costs at most six times the sum of squares. With \(s=0.4223\)
+the needed margins at both tilts are
+\[
+ \min\{6cs,\ 4cs+G,\ 3cs+A_1,\ 2cs+A_2,\ A'\}>A_3 .
+\]
+This proves (61) by (63) and the union bound on conditional
+probabilities.
+
+### A pair statistic with zero contribution from infinite paths
+
+At \(n_1=3\) let \(Z_k^\circ\) be the mean of the seven signs
+in (53) at final height \(k\), zero after the drop. Equivalently
+use the primitive average with \(i=k-1,b=2\) for \(k\ge3\),
+extended by zero off its starting event. Write
+\(S_k^\circ=1_{H^+\ge k}\), \(d_k^\circ=1_{H^+=k}\).
+Counting the four negative characters on a nonzero form gives
+\[
+ Z_k^\circ=S_k^\circ-\tfrac87 d_k^\circ,\qquad
+ \Delta_k^\circ=Z_{k-1}^\circ-Z_k^\circ
+              =\tfrac17(8d_k^\circ-d_{k-1}^\circ),\quad k\ge2.     \tag{65}
+\]
+In particular a permanent survivor contributes one to **each**
+primitive average and zero to their difference. An arbitrarily
+late finite drop contributes \(8/7\) at its height and \(-1/7\)
+one height later. The cancellation holds separately on either
+member of a pair, without estimating the corank distribution or
+taking a limit in \(X\).
+
+For all odd paths define \(Z_k^\circ\) by the first equality
+of (65). This still has a finite computation. Stop at the first
+\(i\) with \(H_i\ge k\) or \(n_{i+1}=1\), where \(H_i\) is the
+accumulated order through step \(i\). Use zero for a stop below
+\(k\), one for an overshoot, and
+\(1-(8/7)1_{n_{i+1}=1}\) at equality. If the crossing is at
+three with equality this is the seven-sign average on \(F_i\).
+At larger dimensions it includes the full radical-line test.
+There is no assertion that a single plane measures that drop.
+
+Let \(J_0=\lfloor0.4223L\rfloor\). For \(k>J_0\) set
+\[
+ U_k=\{T\ {\rm odd},\,j_T\ge k\},\qquad
+ E_k=\mathbb E_{\theta_*}^{(2)}
+       [1_{U_k}\Delta_k^\circ(D)\Delta_k^\circ(D')]
+     =\mathbb E_{\theta_*}
+       [1_{U_k}\,\mathbb E_{\theta_*}(\Delta_k^\circ\mid\mathscr E)^2].
+\]
+We get a bound even beyond the last available test.
+\[
+                 0\le E_k\le \exp(-A_3L+o(L))
+                           \qquad(k>J_0).                          \tag{66}
+\]
+Indeed both twists must have finite order at least \(k-1\),
+so (61) applies directly from \(k=J_0+2\). For \(k=J_0+1\)
+use (61) with \(j=J_0\), valid by the same strict margins.
+Likewise
+the bound holds for the second moment of the conditional mean
+of \(Z_k^\circ-1_{H^+=\infty}\) at \(k>J_0\).
+The unmodified pair of primitive averages has the same upper
+bound in absolute value but retains infinite survivors.
+
+A sufficient **open** estimate for (17) at \(y_1\) is
+\[
+                    \sum_{J_0<k\le C}64^k E_k\le e^{o(L)}.         \tag{67}
+\]
+One can omit pairs with \(D=D'\) in the left side since
+\(64^C e^{-20L}=o(1)\). For just the \(n_1=3\) part of (17)
+one can insert that common indicator in \(E_k\).
+To see the implication,
+iterate (65) to obtain, for \(j=j_T>J_0\),
+\[
+ 8^j d_j^\circ
+   =8^{J_0}d_{J_0}^\circ+
+        \tfrac78\sum_{J_0<k\le j}8^k\Delta_k^\circ .              \tag{68}
+\]
+The initial term on these fibres is exponentially negligible.
+Indeed \(T\le v-2J_0\). Changing from \(\theta_*\) to
+\(\theta=1.016\) and using (50) costs at most
+\[
+ e^{\Delta_\theta L+2\theta J_0+o(L)}
+       (8^{-J_0}+e^{-K_3(\theta)L})=o(1)
+\]
+by the margins after (59). For the sum, \(U_k\) is exterior
+measurable, so its contribution in absolute mean after taking
+the conditional means is at most
+\[
+ \left(\sum_{k>J_0}\mathbb P_{\theta_*}(U_k)\right)^{1/2}
+ \left(\sum_{k>J_0}64^k E_k\right)^{1/2}.
+\]
+The first factor is exponentially small by (10) and a fixed
+negative shift of tilt, since \(T\le (x_*-2s+o(1))L\) with
+\(s=0.4223\). All sums stop by \(C\). For this upper bound
+we dropped the restriction to \(U\). Together with (3) on the
+cut this proves sufficiency. A direct estimate in (68) can use
+cancellation across exteriors and heights, so we do not claim
+necessity of (67).
+
+### Why the second moment bound still leaves a gap
+
+The discrepancy in scales in (66)–(67) is real for these test
+means. Use the actual first spaces and boxes at \(\theta_*\).
+On \(n_1=3\) repeat the flag construction of (47) on the whole
+interval \([\delta L,(1-\delta)L]\), with thresholds
+\[
+ t_g=D_*\left(\xi_{\theta_*}/64+
+           \nu_{\theta_*}4^{-1/p_g}\right),\qquad t=\sum_g t_g.
+\]
+Multiply the all-zero intensity by \(1/64\) and the intensities
+of single-plane marks in group \(g\) by \(4^{-1/p_g}\).
+Require the individual upper counts \(\lfloor t_g L\rfloor\).
+The proof of (47), with unchanged transpositions in the top
+interval, gives an exterior event of mass at least
+\(\exp(-(A_3-2ct)L+o(L))\). In fact the common charge is
+\(6c\) and the single charges are \(2c/p_g\), giving the
+subtracted term \(2ct\) in the factorial count. We can include
+\(2.98<T/L<2.99\) in the event. To check this, put
+\[
+ M_b=1-8^{-b}(1+7(2^b-1))+
+      8^{-b}\left(1/64+(2^b-1)\sum_g p_g4^{-1/p_g}\right).
+\]
+The limiting target for \(T/L\) in that count, as \(\tau\)
+decreases, is
+\((u/2)(1-D_*+D_*M_1)+(u^2/3)(1-D_*+D_*M_2)\)
+with \(u=\sqrt8\), strictly inside the indicated interval.
+
+Select a witnessing flag from the exterior data. Use the
+uniform annihilator choices after (47) with these thresholds.
+All available tests have zero mean on their histories, even
+given the exterior. Indeed a plane in group \(g\) has depth
+at most \(\lfloor t_g L\rfloor\), and every available character
+is outside the forced subspace. Once past the last threshold
+the surviving conditional mass is \(2^{-tL+O(1)}\).
+Here \(t_3<0.18\) and \(j_T/L>0.54\) eventually. Continue
+that mass either forever or to a drop precisely at \(j_T\).
+Use independent abstract path draws given the prime and first
+data, and fresh uniform forms off the event. These are models
+for the test means. They make no assertion about the actual
+completions.
+
+The squared survivor probability on this event alone has
+integral at least \(\exp(-A_3L+o(L))\) in either model. In the
+finite version the same lower bound holds for
+\(\sum_{k>J_0}E_k\) by (65) at \(k=j_T\), while this part
+contributes zero there in the infinite version. In the finite
+version the contribution to (17) is at least
+\[
+          \exp\big((0.54\ell-A_3+ct)L+o(L)\big),
+                   \qquad 0.54\ell-A_3+ct>0.14 .
+\]
+Thus the pair estimate is sharp in exponential rate for the
+available conditional tests. A bound for the signed differences
+on the remaining fibres, or another input distinguishing the
+two continuations at the scale of (17), is still needed. The
+arithmetic content of (61) is a restriction on how often two
+such survivors can share an exterior. Taking its square root
+does not improve the single-twist bound (50).
+
 ## Evidence and limits
 
 These are internal written deductions. The only derivative input
@@ -2501,6 +3003,11 @@ the reversal in (55), the smoothing and powers of the field
 degree in (56), and the loss of one plane before (59).
 The relative law of lift matrices includes averaging the basis
 lifts. The zero-matrix assertion is independent of those choices.
+
+For (60)–(68) check especially the exterior weight in (62),
+the covering argument for unavailable planes, the conditional moment at entry
+to three and the common first-space cost in the last flag count.
+The sufficient estimate (67) remains open.
 
 From the repository root with Python 3.12.3 and PARI/GP 2.15.4 the
 following internal checks passed.
@@ -2536,5 +3043,10 @@ arithmetic, and verifies the points, prime factors and residue
 tests for 6041. It also checks the two-step image on single hyperbolic pairs,
 the 512 basis lifts for each of eight low digits modulo four,
 the primitive characters, both tilts in (48) and (57), the flag
-margin and the critical cut. These checks do not test the Galois argument,
-equidistribution, the asymptotics or the missing moment.
+margin and the critical cut. It brackets both pair rates, the margins in (63)–(64)
+and the critical flag costs. It checks (65) and (68) on odd
+paths starting through dimension nine with six steps and constant
+continuation, and checks conditional squaring on three unequal
+fibres. These checks do not test the Galois argument, the actual
+pair distribution, equidistribution, the asymptotics or the
+missing moment.
