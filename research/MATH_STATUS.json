@@ -175485,6 +175485,102 @@
           "verification_note": "Uses the B6 transfer of the preprint’s §8 proof with a different repetition count. No numerical evaluation, listing procedure for transcendental targets or independent review."
         },
         {
+          "id": "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+          "title": "Every fixed abelian threefold occurs densely in every genus g≥3",
+          "state": "proved",
+          "scope": "For every complex abelian threefold A and g≥3, transverse rational symplectic Hodge injections occur analytically densely among real ones over varying smooth curves. Clearing denominators gives surjections J(C)→A and unramified generating curve maps birational onto their images after every isogeny. The curves and maps can descend to any algebraically closed subfield of definition of A.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "locator": "TQ2, fixed graph equations, approximation, tangent directions and descent"
+            }
+          ],
+          "verification_note": "Written local proof independent of mixed finiteness. Disconnected kernels are allowed. No bound on degrees or priority claim."
+        },
+        {
+          "id": "ARITH-CERESA-QUOTIENT-DEFECT",
+          "title": "A relation on threefold projections forces a strict mixed dimension drop",
+          "state": "proved",
+          "scope": "For m smooth genus-g curves, g≥3, all admitting a given complex abelian threefold A as quotient, any nonzero tuple of rational Hodge maps from their primitive cubes to T_A annihilating the Ceresa tuple forces d(x)≤m(N_{g−3}+b_g)−1. With A marked the drop is at least half the dimension of T_A.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "locator": "TQ5, (5)–(7) and the marked calculation"
+            }
+          ],
+          "verification_note": "Pointwise argument before mixed finiteness. It counts the common flag only once and keeps all m complements."
+        },
+        {
+          "id": "ARITH-CERESA-QUOTIENT-INDEPENDENCE",
+          "title": "Uniform independence for arbitrary threefold quotients under mixed finiteness",
+          "state": "proved",
+          "scope": "Assuming (F), for g≥3 and m≥1 one proper algebraic subset of M_g^m works for every complex abelian threefold A and all surjections J(C_i)→A. Outside it evaluation of the direct sum of Hodge maps into T_A on the primitive Ceresa tuple is injective. The pushed cycles are independent in Griff²(A) over Q.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "locator": "TQ5, (5)–(7) and descent of the exceptional set"
+            }
+          ],
+          "verification_note": "Conditional on the unmarked point estimate, without a separate assumption for constant targets or varying quotient maps."
+        },
+        {
+          "id": "ARITH-CERESA-QUOTIENT-SEQUENCES",
+          "title": "Dense independent sequences of pushed Ceresa classes under mixed finiteness",
+          "state": "proved",
+          "scope": "Under (F) for all powers, on every fixed complex abelian threefold and in every fixed genus g≥3, prescribe countably many nonempty analytic opens and choose distinct curves, one in each, giving independent Ceresa classes in Griff²(A) over Q for any one quotient per curve. The chosen maps can have the geometry and descent of TQ2.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "locator": "TQ6, Cartesian powers of the locus landing in a finite-dimensional span"
+            }
+          ],
+          "verification_note": "Conditional existence and infinite rank in each genus. No effective construction of the exceptional set."
+        },
+        {
           "id": "ARITH-HECKE-THREE-PRIMARY-MIXED",
           "title": "The mixed Cassels–Tate block for every negative twist in the inert progression",
           "state": "proved",
@@ -177276,6 +177372,12 @@
           "source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md"
         },
         {
+          "node": "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
+          "kind": "verification",
+          "question": "Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).",
+          "source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md"
+        },
+        {
           "node": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
           "kind": "mathematical",
           "question": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
@@ -177568,6 +177670,7 @@
         "For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
+        "On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.",
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.",
         "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399."
       ],
@@ -178009,6 +178112,7 @@
         "GAP-ARITH-LONG-TWO-BRANCH-SIX",
         "VERIFY-ARITH-LONG-TWO-BRANCHES",
         "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
+        "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS"
@@ -536664,6 +536768,137 @@
         "next_action": "Check PQ1–PQ5 including the B6 transfer for 2g+1 tuples. Compare priority separately from theorem validity."
       },
       {
+        "id": "SRC-ARITH-THREEFOLD-TRIGONAL-NET",
+        "title": "Canonical multiplication on a net of forms",
+        "scope": "For a general complex genus-g curve and three-plane W of canonical forms, g≥3, multiplication (W⊗H⁰(K))/∧²W → H⁰(2K) is an isomorphism. The plane map is base point free and birational onto its image.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "TQ1, trigonal evaluation bundle and pair incidence"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-CERESA-THREEFOLD-PROJECTION",
+        "title": "The level-three quotient for any target threefold",
+        "scope": "For any complex abelian threefold A the quotient T_A of H₃(A)(−1) by its full level-one part is simple and has half-dimension at least 1+t_A for the H¹ flag-orbit dimension t_A. A surjection J(C)→A induces a surjection from the primitive cube to T_A detecting the projected Ceresa pushforward modulo algebraic equivalence.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "TQ3, (2)–(3), functoriality and determinant line"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-CERESA-JOHNSON",
+        "title": "Torelli translations span the primitive cube",
+        "scope": "In genus g≥3 the action on the primitive Ceresa normal function on the Torelli subgroup is twice Johnson’s map, whose image spans the rational primitive third exterior power modulo the polarization copy.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "TQ4, Hain arXiv:alg-geom/9207001v1, Theorem 5.1 and Proposition 6.3"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-CERESA-VARIATION",
+        "title": "Admissible Ceresa extension on curve moduli",
+        "scope": "In genus g≥3 on a full level cover of level at least three, the primitive Ceresa Abel–Jacobi class is an admissible normal function with coefficient the polarized primitive third cube twisted by two, using the image lattice modulo torsion.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "The mixed input and the generic dimension, Kerr–Tayou v2, introduction and §4.1"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-CERESA-FLAG-DIMENSIONS",
+        "title": "Pure and translation contributions to the flag orbit",
+        "scope": "On m copies of a full level cover of complex genus-g moduli the Ceresa extensions, H¹ and Tate line have generic flag dimension m(N_g+b_g), with 2b_g=binom(2g,3)−2g. At points a surjective Hodge relation kills the corresponding projection of the translation kernel.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "TQ4, (4), real splittings and the generic group normalized by monodromy"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-CERESA-POINT-EXCEPTION",
+        "title": "Point exception for the joint Ceresa variation",
+        "scope": "On each unmarked product X of full level covers used in TQ4, points with Tannakian flag dimension d(x)<d(X)−dim X lie in a proper closed algebraic subset, including zero period dimension.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "(F), Goel Hexagon 2612.09311v1, §8.1 (3) and Theorem 5.2, also He–Jian 2612.05830v1, Theorem 1.1(1) on the geometric cover"
+          }
+        ],
+        "assumptions": [
+          "Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension"
+        ],
+        "assessment": "Isolated preprint input. The upstream comparison arguments have not been independently audited."
+      },
+      {
+        "id": "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
+        "title": "Review threefold density and the mixed point exception",
+        "scope": "Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "locator": "Scope and review"
+          }
+        ],
+        "next_action": "Audit TQ1–TQ6 separately from the comparison arguments in the preprints invoked for (F)."
+      },
+      {
         "id": "ARITH-QUADRATIC-INERT-CONDUCTOR",
         "title": "Weighted inert graph count at the conductor",
         "scope": "For any unramified quadratic extension at p>3, a self-adjoint isotropic pencil with nonzero discriminant of valuation 2e or 2e+1, e≥1, content exponent k and level exponent t=0,1 has normalized multiplicity at most C(1+e)^3 p^b with b as in (23). At (e,k)=(2,1),(3,1),(4,2) the exponent pairs for t=0,1 are (0,2),(0,2),(2,2).",
@@ -831431,6 +831666,80 @@
         }
       },
       {
+        "id": "RULE-ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+        "premises": [
+          "SRC-ARITH-THREEFOLD-TRIGONAL-NET"
+        ],
+        "conclusion": "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "locator": "TQ2, fixed graph equations, approximation, tangent directions and descent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CERESA-FLAG-DIMENSIONS",
+        "premises": [
+          "EXT-ARITH-CERESA-JOHNSON",
+          "EXT-ARITH-CERESA-VARIATION"
+        ],
+        "conclusion": "ARITH-CERESA-FLAG-DIMENSIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "locator": "TQ4, (4), real splittings and the generic group normalized by monodromy"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CERESA-QUOTIENT-DEFECT",
+        "premises": [
+          "SRC-ARITH-CERESA-THREEFOLD-PROJECTION",
+          "ARITH-CERESA-FLAG-DIMENSIONS"
+        ],
+        "conclusion": "ARITH-CERESA-QUOTIENT-DEFECT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "locator": "TQ5, (5)–(7) and the marked calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CERESA-QUOTIENT-INDEPENDENCE",
+        "premises": [
+          "ARITH-CERESA-QUOTIENT-DEFECT",
+          "EXT-ARITH-CERESA-POINT-EXCEPTION"
+        ],
+        "conclusion": "ARITH-CERESA-QUOTIENT-INDEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "locator": "TQ5, (5)–(7) and descent of the exceptional set"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CERESA-QUOTIENT-SEQUENCES",
+        "premises": [
+          "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+          "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
+        ],
+        "conclusion": "ARITH-CERESA-QUOTIENT-SEQUENCES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "locator": "TQ6, Cartesian powers of the locus landing in a finite-dimensional span"
+        }
+      },
+      {
         "id": "RULE-THREE-PRIMARY-MIXED",
         "premises": [
           "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
@@ -971417,7 +971726,8 @@
           "citation": "O. de Gaay Fortman, November 13, 2021, Condition 1.1 and Theorem 1.5.",
           "urls": [
             "https://www.math.ens.psl.eu/~odegaay/realabelianvarieties.pdf#page=2",
-            "https://arxiv.org/pdf/2008.12976#page=2"
+            "https://arxiv.org/pdf/2008.12976#page=2",
+            "https://arxiv.org/pdf/2008.12976#page=12"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -971437,6 +971747,136 @@
               "role": "context",
               "nodes": [
                 "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "After TQ1, §6.2 equation (20) attributing exactness to Colombo–Pirola for smooth curves",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-THREEFOLD-TRIGONAL-NET"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-COMPLEMENTARY",
+          "title": "On the likelihood of likely intersections",
+          "citation": "G. Baldi, G. Binyamini, C. Daw and D. Urbanik, arXiv:2612.07478v1, Theorem 1.3 and Corollary 1.7.",
+          "urls": [
+            "https://arxiv.org/pdf/2612.07478#page=7"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Compared complementary special subvarieties and rational conjugacy of Mumford–Tate groups with fixing the target flag.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "After TQ2, special intersections versus fixed targets",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-THREEFOLD-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-JOHNSON",
+          "title": "Completions of mapping class groups and the cycle C − C⁻",
+          "citation": "R. M. Hain, arXiv:alg-geom/9207001v1, Theorem 5.1 and Proposition 6.3.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9207001#page=16",
+            "https://arxiv.org/pdf/alg-geom/9207001#page=19"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the unpointed primitive quotient, rational surjectivity and factor two on the Torelli subgroup.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "TQ4, the independent translation factors",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CERESA-JOHNSON",
+                "ARITH-CERESA-FLAG-DIMENSIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-NORMAL",
+          "title": "On the torsion locus of the Ceresa normal function",
+          "citation": "M. Kerr and S. Tayou, arXiv:2406.19366v2, introduction and §4.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2406.19366#page=14"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the primitive coefficient and admissible normal function on level moduli. The countability theorem is not used.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "Before (F), the joint variation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CERESA-VARIATION",
+                "ARITH-CERESA-FLAG-DIMENSIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-GOEL",
+          "title": "The Mixed Hodge Zilber–Pink Conjecture Proven, Disproving a Published Density Test",
+          "citation": "D. Goel, Hexagon 2612.09311v1, author version 4, December 27, 2026. Theorem 5.2, §8.1 (3), Lemma 8.2 and §§8.3–8.4.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.09311v1#page=18",
+            "https://hexagonmath.org/pdf/2612.09311v1#page=13",
+            "https://hexagonmath.org/pdf/2612.09311v1#page=19",
+            "https://hexagonmath.org/pdf/2612.09311v1#page=20",
+            "https://doi.org/10.5281/zenodo.25679703"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the base defect convention, point-exception deduction, construction of the variation, primitive coefficient and isogeny argument. Finiteness remains an explicit input.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "TQ3 and TQ5, comparison with Lemma 8.2 and Theorem 8.1(1)",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-CERESA-THREEFOLD-PROJECTION",
+                "ARITH-CERESA-QUOTIENT-DEFECT"
+              ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "(F), Theorem 5.2 and §8.1 (3) for the system of §8.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CERESA-POINT-EXCEPTION",
+                "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-GEOMETRIC",
+          "title": "The Strong Zilber–Pink Conjecture for Geometric Variations of Mixed Hodge Structure",
+          "citation": "K. He and W. Jian, Hexagon 2612.05830v1, Theorem 1.1(1).",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.05830v1#page=4"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Compared geometric origin and the sum over base-defect optima in the geometric case. This alternative shares upstream dependencies.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "After (F), geometric system via localization on a multisection cover",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CERESA-POINT-EXCEPTION"
               ]
             }
           ]
@@ -1337228,6 +1337668,91 @@
             }
           ],
           "explanation": "Prescribed Hodge frames, denominator estimates, generating maps on every surface, marked exceptions and recursive bounds."
+        },
+        {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "role": "proof",
+          "claims": [
+            "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+            "ARITH-CERESA-QUOTIENT-DEFECT",
+            "ARITH-CERESA-QUOTIENT-INDEPENDENCE",
+            "ARITH-CERESA-QUOTIENT-SEQUENCES"
+          ],
+          "dependencies": [
+            "SRC-ARITH-THREEFOLD-TRIGONAL-NET",
+            "SRC-ARITH-CERESA-THREEFOLD-PROJECTION",
+            "EXT-ARITH-CERESA-JOHNSON",
+            "EXT-ARITH-CERESA-VARIATION",
+            "ARITH-CERESA-FLAG-DIMENSIONS",
+            "EXT-ARITH-CERESA-POINT-EXCEPTION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-THREEFOLD-QUOTIENTS"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma TQ1 (Multiplication).** For a general pair of a genus-\\(g\\)",
+              "kind": "lemma",
+              "line": 30,
+              "title": "Lemma TQ1 (Multiplication).** For a general pair of a genus-\\(g\\)",
+              "nodes": [
+                "SRC-ARITH-THREEFOLD-TRIGONAL-NET"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem TQ2 (Every threefold in every genus).** Fix a polarization",
+              "kind": "theorem",
+              "line": 98,
+              "title": "Theorem TQ2 (Every threefold in every genus).** Fix a polarization",
+              "nodes": [
+                "ARITH-PRESCRIBED-THREEFOLD-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma TQ3 (Projection and dimension).** Each quotient \\(q:J(C)\\to A\\)",
+              "kind": "lemma",
+              "line": 208,
+              "title": "Lemma TQ3 (Projection and dimension).** Each quotient \\(q:J(C)\\to A\\)",
+              "nodes": [
+                "SRC-ARITH-CERESA-THREEFOLD-PROJECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma TQ4 (Mixed flag dimensions).** At a point let \\(s\\) be the",
+              "kind": "lemma",
+              "line": 307,
+              "title": "Lemma TQ4 (Mixed flag dimensions).** At a point let \\(s\\) be the",
+              "nodes": [
+                "ARITH-CERESA-FLAG-DIMENSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem TQ5 (Uniform exception, assuming (F)).** There is a proper",
+              "kind": "theorem",
+              "line": 367,
+              "title": "Theorem TQ5 (Uniform exception, assuming (F)).** There is a proper",
+              "nodes": [
+                "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary TQ6 (Dense independent sequences, assuming (F) for all powers).",
+              "kind": "corollary",
+              "line": 438,
+              "title": "Corollary TQ6 (Dense independent sequences, assuming (F) for all powers).",
+              "nodes": [
+                "ARITH-CERESA-QUOTIENT-SEQUENCES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Trigonal multiplication and fixed-map approximation, the mixed dimension drop, and independence subject to the unmarked point estimate (F)."
         },
         {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",

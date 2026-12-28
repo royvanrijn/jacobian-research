@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 332 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 333 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69205,6 +69205,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
 
 **Authored scope assessment:** A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
+
+**Authored scope assessment:** On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.
 
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.
 
@@ -118730,6 +118732,66 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the B6 transfer of the preprint’s §8 proof with a different repetition count. No numerical evaluation, listing procedure for transcendental targets or independent review.
 
+### ARITH-PRESCRIBED-THREEFOLD-DENSITY
+
+[Every fixed abelian threefold occurs densely in every genus g≥3](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** For every complex abelian threefold A and g≥3, transverse rational symplectic Hodge injections occur analytically densely among real ones over varying smooth curves. Clearing denominators gives surjections J(C)→A and unramified generating curve maps birational onto their images after every isogeny. The curves and maps can descend to any algebraically closed subfield of definition of A.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written local proof independent of mixed finiteness. Disconnected kernels are allowed. No bound on degrees or priority claim.
+
+### ARITH-CERESA-QUOTIENT-DEFECT
+
+[A relation on threefold projections forces a strict mixed dimension drop](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** For m smooth genus-g curves, g≥3, all admitting a given complex abelian threefold A as quotient, any nonzero tuple of rational Hodge maps from their primitive cubes to T_A annihilating the Ceresa tuple forces d(x)≤m(N_{g−3}+b_g)−1. With A marked the drop is at least half the dimension of T_A.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Pointwise argument before mixed finiteness. It counts the common flag only once and keeps all m complements.
+
+### ARITH-CERESA-QUOTIENT-INDEPENDENCE
+
+[Uniform independence for arbitrary threefold quotients under mixed finiteness](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** Assuming (F), for g≥3 and m≥1 one proper algebraic subset of M_g^m works for every complex abelian threefold A and all surjections J(C_i)→A. Outside it evaluation of the direct sum of Hodge maps into T_A on the primitive Ceresa tuple is injective. The pushed cycles are independent in Griff²(A) over Q.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open).
+
+**Conditional assumptions:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension.
+
+**Verification limits:** Conditional on the unmarked point estimate, without a separate assumption for constant targets or varying quotient maps.
+
+### ARITH-CERESA-QUOTIENT-SEQUENCES
+
+[Dense independent sequences of pushed Ceresa classes under mixed finiteness](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** Under (F) for all powers, on every fixed complex abelian threefold and in every fixed genus g≥3, prescribe countably many nonempty analytic opens and choose distinct curves, one in each, giving independent Ceresa classes in Griff²(A) over Q for any one quotient per curve. The chosen maps can have the geometry and descent of TQ2.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open).
+
+**Conditional assumptions:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension.
+
+**Verification limits:** Conditional existence and infinite rank in each genus. No effective construction of the exceptional set.
+
 ### ARITH-HECKE-THREE-PRIMARY-MIXED
 
 [The mixed Cassels–Tate block for every negative twist in the inert progression](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
@@ -119689,6 +119751,7 @@ Tracked obligations from the catalogue:
 | ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA | claim | proved / partial | For reduced u/w in (0,1), d is the product of primes of valuation one in u(w-u)w. The least square-full representative has gcd d^2. The least counts at each squarefree product W and d\|W have error O_epsilon(W^epsilon U^(1/4) log(2U)) for height U>=1. Their coefficients sum by d to b_d with all moments below 1/2 finite. Toggling cube factors gives C=sum_d b_d K_d and F(r)=sum_d b_d r/sqrt(m_(d,r))=C+O(r^(-1/3)) for the r-th multiplier square-full outside d. | [arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md](arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md): Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C |
 | ARITH-SQUAREFULL-CONIC-INVERSION | claim | proved / partial | For squarefree W the primitive-entry count on a fixed conic is the sum of the signed transformed primitive counts at X/l^2 over all l supported on W. The term l=1 alone has coefficient p_y times the product of 1-1/p over p dividing W. Positivity and the fixed-conic limit give liminf P(X)/sqrt(X) >= c_BVV without the disputed step. In the published article the inversion is on p. 209 before applying (3–1), the series is (2–2) and the lower bound is Theorem 1.2. | [../results/square-full-sums-and-triples/main.tex](../results/square-full-sums-and-triples/main.tex): Sections 4.1–4.3 and 5.1, equation (8) and the inversion for J; [arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md): Primitive entries and primitive roots |
 | ARITH-SQUAREFULL-LEAST-TYPE-COEFFICIENTS | claim | proved / partial | For a fixed least vector with product W and entry gcd d^2, d\|W, the coefficient is pi/(8 W^(3/2)) times the product of the reduced primitive congruence densities with the extra unit tests. Restricting to d=1 gives the primitive series. Summing over d gives B and weighting by the squarefree multiplier sum gives C. The finite comparisons do not give certified errors for the full constants. At each fixed least product cutoff W<=T, Q_T(X)=C_T sqrt(X)+O_T(X^(1/3)) unconditionally. No uniformity in T or sign conclusion for D is asserted. | [../results/square-full-sums-and-triples/main.tex](../results/square-full-sums-and-triples/main.tex): Sections 4.1–4.3, Lemma 5.2, Section 7 and Appendices A.3 and B; [arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md): Numerical comparisons, including Finite heights and the apparent second term |
+| ARITH-CERESA-FLAG-DIMENSIONS | claim | proved / partial | On m copies of a full level cover of complex genus-g moduli the Ceresa extensions, H¹ and Tate line have generic flag dimension m(N_g+b_g), with 2b_g=binom(2g,3)−2g. At points a surjective Hodge relation kills the corresponding projection of the translation kernel. | [arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md): TQ4, (4), real splittings and the generic group normalized by monodromy |
 | EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE | claim | proved / partial | For each fixed d and each epsilon>0, the number of degree-d fields of absolute discriminant D is O_(d,epsilon)(D^epsilon), also counting embedded fields. | [arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf](arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf): Conjecture 1.4 and Corollary 1.8; [arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md](arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md): Source and verification scope, Fields (F) with m=D |
 | ARITH-GENUS-THREE-RANK-ZERO-SHA-THREE-FOUR-FIXTURE | claim | proved / partial | The HG13 octic at s=8 twisted by d=57 is smooth and has Jacobian degree-eight isogenous to E-prime squared times F. Both distinct elliptic factors have mwrank-certified rank zero with rank databases disabled. The dual-three-isogeny global ratio is nine, from local factors three at 59 and 113 and one elsewhere; its rational kernels vanish. Cassels formula gives at least two elementary Sha directions on each repeated factor, so (Z/3)^4 is contained in Sha(J)[3]. This individual fixture does not use Smith or the asymptotic normal-order argument. | [arithmetic/GENUS_THREE_RANK_ZERO_THREE_SHA.md](arithmetic/GENUS_THREE_RANK_ZERO_THREE_SHA.md): Exact fixture and verification scope; [arithmetic/verify_genus_three_rank_zero_three_sha.py](arithmetic/verify_genus_three_rank_zero_three_sha.py): s=8,d=57 fixture; exact mwrank upper bounds zero and global ratio nine |
 | ARITH-SERRE-RESIDUAL-SPLITTING | claim | proved / partial | In every dimension g over fields of degree ≤b and p>D_{2g}(b), X[p] is semisimple and its commutant equals End_L(X)/p, also after scalar extension. | [arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md](arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md): Lemma (Residual splitting and lifting). |
@@ -122350,6 +122413,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
 - **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS** (verification; open): Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.
+- **VERIFY-ARITH-THREEFOLD-QUOTIENTS** (verification; open): Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY** (mathematical; open): For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE** (verification; open): Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.
 - **VERIFY-ARITH-HECKE-TATE-TWISTS** (verification; open): Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.
@@ -122610,6 +122674,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)
+- **VERIFY-ARITH-THREEFOLD-QUOTIENTS — verification; open.** [Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY — mathematical; open.** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE — verification; open.** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md)
 - **VERIFY-ARITH-HECKE-TATE-TWISTS — verification; open.** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
