@@ -1,8 +1,8 @@
 # Simultaneous modular visibility at a good supersingular prime
 
-**Theorem (One quotient at an odd supersingular prime).**
-Let \(E/\mathbb Q\) be semistable of conductor \(N\), let \(p\) be an
-odd prime of good supersingular reduction, and let \(d\) be an odd
+**Theorem (One quotient at a good supersingular prime).**
+Let \(E/\mathbb Q\) be semistable of conductor \(N\), let \(p\) be a
+prime of good supersingular reduction, and let \(d\) be an odd
 fundamental discriminant prime to \(Np\), allowing \(1\). Put
 \[
   D=E^{(d)},\qquad r=\operatorname{rank}D(\mathbb Q),\qquad
@@ -19,31 +19,48 @@ killing all of \(X\) in \(H^1(\mathbb Q,C)\). For \(X\ne0\) one may take
 \(v_p(q+1-a_q(E))\) above any prescribed bound. Each partner uses
 the same \(r\) primes and just one of the other \(n\). For \(X=0\)
 take \(Q=\varnothing\) and \(C=D\). No extra image or bad-prime
-ramification hypothesis is needed. This includes \(p=3\).
+ramification hypothesis is needed. This includes \(p=2,3\).
+
+Together with the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md)
+this covers every good prime with full residual image in this family.
+The [conclusion for several primes](#all-good-primes-with-full-residual-image)
+uses one copy of \(D\).
 
 The key point is an integral equation for the finite local condition.
 Over the signed Hecke order the two local cohomology coordinates can
 be chosen so that the second vanishes exactly on the finite-flat
-classes, even after any finite coefficient quotient. This gives
+classes, even for arbitrary finite-length coefficient modules. This gives
 zero precision loss at \(p\). The argument uses good reduction of
 the partner and residual local vanishing. Its characteristic-zero
-constituents need no prescribed slope.
+constituents need no prescribed slope. At two, inertia rules out
+both étale and multiplicative factors in the coefficient modules.
+This is what allows Raynaud's boundary result to replace unrestricted
+uniqueness. Parity can be tested at an odd prime because the rank
+of a newform variety over its coefficient field is independent of
+the completion.
 
 ## Inputs and comparison
 
 As in the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md#inputs-and-comparison),
 we use [OpenAI, December 25, Theorem 1.1](sources/openai-sha-finiteness-2026-12-25.pdf).
-It suffices that \(X\) be finite and that the rational finite Selmer
-classes on the selected partner components come from points. Finiteness
-of the partner varieties' \(p\)-primary Sha implies the latter by
-Kummer theory. The proof may be read as an implication from these
-assumptions. The local argument is independent of them. This is an
+More precisely, assume \(X\) finite. For \(X\ne0\) also assume
+finiteness of the \(\ell\)-primary Sha of \(D\) and of the twisted
+newform varieties used below at an odd prime \(\ell\). For odd \(p\)
+take \(\ell=p\). For \(p=2\) one may take any auxiliary odd prime,
+for instance one away from all the levels after choosing the partners.
+At this prime only equality of the relevant rational finite Selmer
+spaces with the images of points is needed. The dyadic case does
+not require a further finiteness assumption at two for the partners.
+The theorem can thus be read conditionally on these assumptions. The local argument is independent of them. This is an
 internal proof without independent validation of the finiteness
 preprint, external review or a priority claim.
 
 [Jetchev–Stein, Conjecture 7.1.1](https://wstein.org/papers/vishigher/jetchev-stein-vishigher.pdf#page=19)
 asks for an inclusion killing a given class. Here \(h=0\), with a
-modular quotient as ambient variety. [Tamiozzo, Corollary 4.1.2 and
+modular quotient as ambient variety. Their Proposition 7.2.1
+already gives individual visibility for elliptic classes of order
+two or three.
+[Tamiozzo, Corollary 4.1.2 and
 its proof](https://arxiv.org/pdf/2402.07317#page=13) already cover
 supersingular \(p>3\) for the group killed by \(p\) on a non-CM curve
 of squarefree conductor with surjective image, residual ramification
@@ -64,7 +81,12 @@ since the residue field is \(\mathbb F_p\). Thus the representation
 is irreducible and \(U=D[p]\) has no local invariants at \(p\), since
 the twist is unramified there.
 
-By [Serre, Proposition 17](sources/serre-1972-galois-torsion.pdf#page=25)
+At \(p=2\) this already gives full image. The Cartan is \(C_3\)
+and its normalizer is \(\mathrm{GL}_2(\mathbb F_2)=S_3\). In
+particular the sign character is unramified at two and nontrivial
+on Frobenius.
+
+Now suppose \(p\) is odd. By [Serre, Proposition 17](sources/serre-1972-galois-torsion.pdf#page=25)
 the global image is full or lies in a Cartan normalizer, the Borel
 case being excluded. The exception at five concerns a split Cartan.
 Indeed a generator of \(C_0\) has projective order \(p+1\), whereas
@@ -78,12 +100,14 @@ or unipotent of \(p\)-power order by semistability, so this quadratic
 character is everywhere unramified at finite primes, impossible over
 \(\mathbb Q\). This proves full image.
 
-Consequently the odd-prime [division-field lemma](HECKE_ORDINARY_VISIBILITY.md#restriction-to-division-fields)
+We can therefore use the [division-field lemma](HECKE_ORDINARY_VISIBILITY.md#restriction-to-division-fields)
 and [signed weak specialization](HECKE_ORDINARY_VISIBILITY.md#simultaneous-raising-on-tate-lattices)
-apply. The first uses the central scalar, disjoint twist and complex
-conjugation. The second uses the away trace algebra, both old roots
-and the two saturated lattice images. Neither step uses a unit
-eigenvalue of \(T_p\).
+for every \(p\). At two the quadratic resolvent must ramify at some
+odd \(\ell\mid N\), giving primitive multiplicative inertia there.
+Its square and conjugates control restriction to every division
+depth as in that lemma. The raising argument uses a cyclic residual
+Frobenius at each added prime, the away trace algebra and the two
+saturated lattice images. It needs no unit eigenvalue of \(T_p\).
 
 For each raising set \(W\) write \(R\) for the resulting local signed
 order, \(\mathfrak m\) for its maximal ideal, \(\kappa=\mathbb F_p\)
@@ -127,18 +151,43 @@ condition. The second coordinate is given on cocycles by a single
 the same coefficients acting on each \(L\).
 
 **Proof.**
-We first establish the finite-flat functoriality needed for (1).
-By [Raynaud, §2.1, Theorem 3.3.3 and Corollary 3.3.6](sources/raynaud-group-schemes-1974.pdf)
-finite flat commutative \(p\)-power models here are unique, generic
-maps extend uniquely and kernels and cokernels are flat, since
-\(1<p-1\). Subgroups are obtained by schematic closure and quotients
-by the flat quotient. This gives exact models for short exact
-sequences of generic modules admitting models. In particular
-\(T/p^sT\) has a model as a direct summand of \(B_W[p^s]\).
-Every \(T_L\) is a quotient of a finite sum of these for \(s\)
-large enough. The \(R\)-actions and the maps between models follow
-by uniqueness. All schemes here are over \(\mathcal O\), with the
-order acting on coefficients.
+Consider generic modules admitting finite flat commutative models
+and filtered by copies of \(U\). This class is closed under finite
+sums and subquotients. Indeed \(U\) is simple locally, and schematic
+closure of a subgroup followed by the fppf quotient supplies models
+of the subgroup and quotient by [Raynaud, §2.1](sources/raynaud-group-schemes-1974.pdf#page=20).
+In particular take the closure of \(T/p^sT\) inside
+\(\mathcal B_W[p^s]\), where \(\mathcal B_W\) is the good model.
+The generic inclusion exists by the Tate direct summand, and the
+filtration follows from \(R\)-freeness and a composition series of
+\(R/p^s R\). Every \(T_L\) is a quotient of a finite sum of these
+for large \(s\).
+
+For odd \(p\), [Raynaud, Theorem 3.3.3 and Corollary 3.3.6](sources/raynaud-group-schemes-1974.pdf#page=29)
+give uniqueness and extension of maps since \(1<p-1\).
+For \(p=2\) every model in this class is **biconnected**. In fact
+a nonzero étale quotient would have unramified generic fibre.
+A nonzero multiplicative type subgroup would have a nonzero
+unramified Cartier dual. Both are impossible since all composition
+factors of the generic fibre and of its Cartier dual are \(U\)
+by the Weil pairing, and \(C_3\) acts without fixed vectors on
+\(U\). Over the henselian base the connected component is thus
+the whole model, with zero multiplicative part.
+
+At \(e=p-1=1\), [Raynaud, Remark 3.3.5](sources/raynaud-group-schemes-1974.pdf#page=29)
+says that the canonical map from the maximal to the minimal model
+induces an isomorphism on biconnected components. Here that is the
+whole map. Every model lies between these two in the order of
+[§2.2, especially Corollary 2.2.3](sources/raynaud-group-schemes-1974.pdf#page=22),
+so the model with specified generic fibre is unique. For a generic
+map take the closure of its graph in the product. Projection to
+the source is an isomorphism by this uniqueness, giving the desired
+extension. Flatness of the source gives uniqueness of the map.
+Finally the closure of a generic kernel and the flat quotient by
+it are the unique models of the kernel and image. The latter is
+also the closure of the image in the target. This proves exactness
+for short exact sequences in the class. In particular all \(R\)-actions
+and coefficient maps extend and respect composition.
 
 For a finite flat group, restriction on \(H^1_{\rm fppf}\) to the
 generic fibre is injective. A generically trivial torsor has a section
@@ -193,8 +242,15 @@ image in \(H^1(K,T_p B_W)\) is rationally Kummer by
 [Bloch–Kato, §3 and Example 3.11](sources/bloch-kato-tamagawa-1990.pdf).
 The completed local Kummer image is saturated by the inverse limit
 of the Kummer sequences, since the quotient embeds in the torsion-free
-\(T_p H^1(K,B_W)\). Reduce this integral Kummer class and project
-by the summand projector, which extends to the flat models.
+\(T_p H^1(K,B_W)\). Its reduction is flat for
+\(\mathcal B_W[p^s]\) by the good-reduction Kummer comparison.
+It maps to zero generically in the quotient by the closure of
+\(T/p^sT\), hence also integrally by the torsor argument. The flat
+cohomology sequence lifts it to the closure. Generically that lift
+is the original reduction, since the inclusion of the summand is
+split on generic modules. Thus we never need a finite-flat extension
+of the generic projector on all of \(B_W[p^s]\).
+
 In particular
 \[
            F(R)/pF(R)\ \hookrightarrow\ F(R/pR)
@@ -247,11 +303,24 @@ faithfully flat descent of the finite locally free algebras gives
 the required extension. On the generic fibre this gives the displayed
 action in a torsor trivialization. For \(T\) the condition is equivalent
 to these tests on all \(R/p^k R\) by (1) and separatedness.
-The generic transition maps extend uniquely by Raynaud, so the
-models at successive depths are compatible. In particular reduction
-of the middle term by the image of \(p^k\) at depth \(k+1\)
-gives the model at depth \(k\) by flatness of the quotient and
-uniqueness.
+
+The middle terms have a constant quotient, so at two the
+biconnected argument does not apply to them. To see compatibility,
+push the torsor at depth \(k+1\) forward along the reduction of
+the kernel to depth \(k\). The reduction of the given cocycle identifies
+the resulting generic torsor with the generic fibre of the torsor at
+depth \(k\). This isomorphism extends uniquely, since the sheaf of
+equivariant isomorphisms is a finite flat torsor, hence proper.
+Locally for the fppf topology choose a section upstairs and its
+corresponding section downstairs. In the resulting splittings
+reduce both coordinates. These maps descend since reduction
+intertwines the two shear actions. This uses that the extension
+is linear over the coefficient ring. A section over \(1\) gives a
+linear splitting by scalar multiplication. On the first coordinate
+the kernel is the image of \(p^k\) by exactness for coefficient modules,
+and on the constant coordinate this holds directly. Thus the
+quotient by \(p^k\) of the middle term at depth \(k+1\) is the
+middle term at depth \(k\), with the specified generic map.
 
 In particular \(F(R)\otimes_R L\to F(L)\) is an isomorphism even for
 nonflat coefficients. Along \(\theta\bmod p^k\), for **every** \(1\le k\le a\),
@@ -290,25 +359,45 @@ Mordell–Weil basis. Their residual classes form a basis of \(S_1\)
 by Kummer theory and the basis \(p^{h_i-1}y_i\) of \(X[p]\).
 There is no rational \(p\)-torsion.
 
-Set
+Put \(\lambda=v_p(2)\). With \(\omega(N)\) the number of prime
+divisors of \(N\), take
 \[
- f=\sum_{v\mid Nd}\log_p|D(\mathbb Q_v)[p^\infty]|,\qquad
- u=\sum_{\ell\mid N} v_p\big(v_\ell(\Delta_{\min}(E))\big),\qquad
- a=s_X+2f+H,\qquad A\ge a+u .                                    \tag{3}
+ \begin{aligned}
+ f&=\lambda+\sum_{v\mid Nd}\log_p|D(\mathbb Q_v)[p^\infty]|,\\
+ u&=\sum_{\ell\mid N} v_p\big(v_\ell(\Delta_{\min}(E))\big)
+           +\lambda(\omega(N)+r+1),\\
+ a&=s_X+2f+H,\qquad A\ge a+u .
+ \end{aligned}                                                    \tag{3}
 \]
+Here \(f\) includes a possible loss at infinity and \(u\) pays
+for all the original inertia entries and all sign projectors in
+the signed specialization, with \(|W|=r+1\).
 Increase \(A\) for the desired lower bound. Choose the [independent
 readings](HECKE_ORDINARY_VISIBILITY.md#restriction-to-division-fields)
 at division depth \(A\), one prime per column with unit reading there
 and zero on every other column at its own precision (points at \(a\)).
-In particular \(q\equiv-1,\ a_q(E)\equiv q+1\bmod p^A\) and
-\(\chi_d(q)=1\). Take the point primes \(\mathcal P\) and, for
-each \(i\), use \(W=\mathcal P\cup\{q_i\}\), where \(q_i\) reads
-\(t_i\). Put \(j=h_i\). At primes in \(W\), Frobenius has distinct residual
-eigenvalues \(1,-1\) and its characteristic polynomial factors as
-\((X-1)(X-q)\) through depth \(a\). Hence the unramified
-coinvariants are free lines. At depth \(j\) localization of \(S_j\)
-onto their product is surjective. At depth \(a\) the strict subgroup of \(S_a\), zero
-at \(W\), has order at most \(p^{s_X-j}\). Indeed \(|S_a|=p^{ar+s_X}\), the points
+We have \(\chi_d(q)=1\) and \(a_q(E)\equiv q+1\bmod p^A\).
+For odd \(p\) take \(q\equiv-1\bmod p^A\). At two use a lift
+of primitive unipotent inertia, so \(q\equiv1\bmod 2^A\) and
+\(\bar F_q\) is a transvection.
+
+Take the point primes \(\mathcal P\) and, for each \(i\), use
+\(W=\mathcal P\cup\{q_i\}\), where \(q_i\) reads \(t_i\).
+Put \(j=h_i\). For \(q\in W\) write \(F_q\) for the action of
+an arithmetic Frobenius lift. On \(D[p^k]\), \(k\le a\), its
+polynomial is \((X-1)(X-q)\). Both \(F_q-1\) and \(F_q-q\)
+have a unit entry, by distinct residual roots for odd \(p\)
+and the transvection at two. Each has determinant zero, so Smith
+reduction gives free lines for the kernel, image and cokernel.
+Cayley–Hamilton and equality of orders give
+\(\ker(F_q-q)=\operatorname{im}(F_q-1)\) even at the repeated
+root. The unramified coinvariants are free lines with reduction
+and inclusion given by the usual maps of precisions.
+
+At depth \(j\) localization of \(S_j\) onto their product is
+surjective. At depth \(a\) the strict subgroup of \(S_a\), zero
+at \(W\), has order at most \(p^{s_X-j}\). Indeed
+\(|S_a|=p^{ar+s_X}\), the points
 give all \(p^{ar}\) readings at \(\mathcal P\) and zero at \(q_i\),
 and inclusion of \(t_i\) multiplies its unit reading by \(p^{a-j}\)
 at \(q_i\), giving another factor \(p^j\).
@@ -316,26 +405,59 @@ at \(q_i\), giving another factor \(p^j\).
 ### Parity and the matrix
 
 Use the signed order and partner above for this \(W\), specializing
-to depth \(a\) by (3). Apply [Nekovář, Theorem 1.4(a), p. 1107](https://msp.org/ant/2013/7-5/ant-v7-n5-p.pdf#page=91)
-to the newform of \(D\) and to **each twisted partner newform**
-at each selected completion. The base \(\mathbb Q\) has odd degree,
-the forms are cuspidal of weight two with trivial character, and
-\(p\ne2\). The representation \(V_{\mathfrak p}(g)(1)\) in his
-geometric Frobenius convention is the covariant Tate constituent
-(the dual of \(V_{\mathfrak p}(g)\) by its determinant).
-The finite Selmer dimension over that completion has analytic parity,
-including for nonordinary forms. For \(D\) the sign is \((-1)^r\)
-by finiteness of \(X\). The original Steinberg signs agree, twisting
+to depth \(a\) by (3). We first show that each selected factor
+contains a nonzero rational Kummer class. Apply
+[Nekovář, Theorem 1.4(a), p. 1107](https://msp.org/ant/2013/7-5/ant-v7-n5-p.pdf#page=91)
+at the **odd** coefficient prime \(\ell\) of the finiteness input,
+to the newform of \(D\) and to every twisted partner newform \(g\).
+The base \(\mathbb Q\) has odd degree and the forms are cuspidal
+of weight two with trivial character. At a place \(\nu\mid\ell\)
+of the coefficient field \(K_g\), the representation \(V_\nu(g)(1)\)
+in the geometric Frobenius convention is the covariant Tate
+constituent (the dual of \(V_\nu(g)\) by its determinant).
+The finite Selmer dimension over \(K_{g,\nu}\) has analytic parity.
+
+For \(D\), Kummer theory and finiteness at \(\ell\) therefore give
+sign \((-1)^r\). The original Steinberg signs agree, twisting
 at \(d\) contributes the same factors, and each added split Steinberg
 prime contributes \(-1\) by \(U_q=1,\ \chi_d(q)=1\). Thus by the
 [twist sign formula](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
-the partner sign is \((-1)^{r+r+1}=-1\). Each selected factor has
-positive finite Selmer dimension.
+the partner sign is \((-1)^{r+r+1}=-1\).
+
+Write \(A_g\) for the twisted newform variety and
+\(P_g=A_g(\mathbb Q)\otimes_{\mathbb Z}\mathbb Q\).
+It is a \(K_g\)-vector space by the rational Hecke action.
+By [Darmon–Diamond–Taylor, Definition 1.44, Lemma 1.48 and (3.1.1)](sources/darmon-diamond-taylor-fermat.pdf),
+the rational Tate module splits according to
+\(K_g\otimes\mathbb Q_\ell=\prod_{\nu\mid\ell}K_{g,\nu}\).
+The Kummer map is equivariant for this action. Finiteness of
+\(\Sha(A_g/\mathbb Q)[\ell^\infty]\) identifies its rational
+finite Selmer space with \(P_g\otimes_{\mathbb Q}\mathbb Q_\ell\)
+by the Kummer sequences and the local finite comparison. Explicitly,
+scale a rational finite class to the Tate lattice. At each place
+the integral local Kummer image is saturated by the same inverse
+limit argument used for (1), so all reductions belong to the
+corresponding Selmer groups. Their images in the inverse limit
+of the Sha groups vanish by finiteness. Conversely points give
+finite classes. Taking the \(\nu\)-factor gives
+\[
+ \dim_{K_g}P_g
+ =\dim_{K_{g,\nu}} H^1_f(\mathbb Q,V_\nu(g)(1))
+ \equiv 1\pmod 2 .
+\]
+Consequently each \(P_g\otimes_{K_g}K_{g,\mathfrak p}\) for
+\(\mathfrak p\mid p\) is nonzero and injects by Kummer into
+the corresponding finite Selmer space. The isogeny defining
+\(B_W\) preserves these rational summands. In particular at two
+we transport the dimension of a space of points, without comparing
+Selmer groups at different primes or integral Hecke orders.
 
 Use the [normalized global cocycle matrix](HECKE_ORDINARY_VISIBILITY.md#local-losses-and-the-extra-equation)
 for ramification in \(\Sigma=\{p,\infty\}\cup\{v:v\mid Nd\}\cup W\),
-normalizing at an element acting residually by \(-1\). Replace the
-ordinary part of (5) there by our single row. The local equations are
+normalizing at an element acting residually by \(-I\) for odd \(p\)
+or of order three for \(p=2\). Its difference from the identity is
+invertible, so each cohomology class has a unique normalized cocycle.
+Replace the ordinary part of (5) there by our single row. The local equations are
 \[
  (F_q-q)z(g)=0\quad(g\in G_q,\ q\in W),\qquad
                      \lambda_p(z|_{G_K})=0.                       \tag{4}
@@ -352,16 +474,20 @@ local \(H^1\) vanishes by duality and the Euler characteristic as
 in the ordinary proof. At the added primes coboundaries satisfy (4)
 since the Steinberg quotient is trivial and the first line has
 Frobenius \(q\). Thus every \(m\)-row minor vanishes in \(R\) by
-parity and reducedness of \(R[1/p]\).
+the point subspaces just found, reducedness of \(R[1/p]\) and
+torsion-freeness of \(R\).
 
 ### Precision and one common quotient
 
 For the elliptic solutions at every \(k\le a\) the only possible
-losses off \(W\) are at \(v\mid Nd\). The local image modulo Kummer
-there has size bounded by \(|D(\mathbb Q_v)[p^\infty]|\) by local
-duality, so the combined size is at most \(p^f\) and dropping \(f\)
-digits kills these images. At \(p\) use (1), at infinity use oddness
-of \(p\), and elsewhere unramified classes are Kummer.
+losses off \(W\) are at \(v\mid Nd\) and at infinity. At a finite
+such \(v\) the local image modulo Kummer has size bounded by
+\(|D(\mathbb Q_v)[p^\infty]|\) by local duality. At infinity it
+embeds in \(H^1(\mathbb R,D)[p^k]\), of order at most \(p^\lambda\)
+by real duality and the component group bound of two. At \(p\)
+use (1), and elsewhere unramified classes are Kummer. Thus the
+combined size is at most \(p^f\), and dropping \(f\) digits kills
+these images since it multiplies Weil–Châtelet classes by \(p^f\).
 
 At \(q\in W\) the elliptic localization is zero if unramified, since
 \(\ker(F_q-q)=\operatorname{im}(F_q-1)\) on coefficients and (4)
@@ -379,9 +505,17 @@ Thus Smith reduction gives an \(m\)-row minor of valuation at most
 \(b\), necessarily using the extra row. The signed cofactors of its
 other rows give a vector in \(\ker M\) over \(R\) whose specialized
 minimum valuation is \(t\le b\), since applying the extra row
-recovers the minor up to sign. Its image in \(H^1(\mathbb Q,T_pB_W)\)
-is a completed rational Kummer class by the partner input and
-saturation of the global Kummer image.
+recovers the minor up to sign.
+
+On any field factor of \(R[1/p]\) where this vector is nonzero,
+some \((m-1)\)-row minor of \(M\) is nonzero. Since all \(m\)-row
+minors vanish, the kernel there is a line. It contains the nonzero
+point subspace just proved, hence consists of Kummer classes.
+On the other factors and the complement the vector is zero. Its
+image in \(H^1(\mathbb Q,T_pB_W)\) is therefore rationally Kummer.
+It lies in the completed point image by saturation, since
+the quotient embeds in the torsion-free \(T_pH^1(\mathbb Q,B_W)\).
+This is where positivity of point rank alone suffices.
 
 For clarity, the [full-exponent argument](HECKE_ORDINARY_VISIBILITY.md#cofactors-and-the-full-exponent)
 now applies without further loss. Divide the specialized vector by
@@ -419,8 +553,52 @@ The newform decomposition gives a surjection to the product up to
 isogeny at this common level. Clearing denominators and composing
 with the graph quotient gives the asserted surjection. ∎
 
-For a fixed \(D\) this also permits mixing these primes with those
-of the ordinary theorem in any finite list. Use disjoint raising
-sets by finite avoidance and form one graph with a single copy of
-\(D\). The argument gives a modular quotient and makes no claim of
-an inclusion into the primitive Jacobian.
+## All good primes with full residual image
+
+**Corollary (One quotient for a finite set of good primes).**
+Keep the semistable curve \(E\) and the coprime odd fundamental twist
+\(D=E^{(d)}\). Let \(S\) be a finite set of primes \(p\nmid Nd\)
+with full image on \(E[p]\). Equivalently one can require this on
+\(D[p]\). Assume the finiteness inputs of the two theorems.
+Put \(X_p=\Sha(D/\mathbb Q)[p^\infty]\) and
+\(n_p=\dim_{\mathbb F_p}X_p[p]\). A single inclusion of \(D\)
+into a quotient of \(J_0(Nd^2\prod_{p\in S}\prod_{q\in Q_p}q)\)
+kills \(\bigoplus_{p\in S}X_p\). The \(Q_p\) can be taken pairwise
+disjoint, empty for \(X_p=0\) and of size \(r+n_p\) otherwise,
+with the same finite avoidance and prescribed minimum depths.
+
+**Proof.**
+The full-image conditions agree trivially for \(d=1\).
+For \(d\ne1\) the twist field is disjoint from
+\(\mathbb Q(E[p])\) by ramification at any prime dividing \(d\).
+The twisted image is generated by the original image and \(-I\).
+If adjoining this scalar enlarged a proper image to the whole
+group, the original image would have index two and omit the scalar.
+For odd \(p\) an index-two subgroup of \(\mathrm{GL}_2(\mathbb F_p)\)
+contains \(\mathrm{SL}_2(\mathbb F_p)\), generated by elementary
+matrices of odd order, and so contains \(-I\). At two the twist is
+trivial on \(E[2]\).
+
+Use the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md) or the
+supersingular theorem at each \(p\), avoiding \(S\) and all previously
+chosen primes. Take the sum of all the torsion projections in
+one graph with a single copy of \(D\). Each partner has a different
+level, so the same newform decomposition and graph argument applies.
+For \(S=\varnothing\) use \(D\) itself. ∎
+
+For a fixed eligible \(D\) with finite Sha one may take the whole
+support if it satisfies these hypotheses. This proves the indicated
+cases of modular visibility in a quotient. The argument does not
+cover arbitrary residual images, coefficient primes of bad reduction
+or general modular abelian varieties. It gives no inclusion into
+the primitive Jacobian.
+
+For the elliptic cases still outside this argument, two uses of
+the hypotheses are worth distinguishing. A reducible \(E[p]\)
+loses both simplicity in the joint restriction argument and the
+four matrices spanning the residual matrix algebra in the raising
+step. At \(p\mid N\) the original inertia calculation for primes
+away from the coefficient prime no longer applies at \(p\).
+At \(p\mid Nd\) good reduction of the twisted partners is no
+longer available for the flat Kummer comparison. The auxiliary
+parity argument by itself addresses none of these issues.

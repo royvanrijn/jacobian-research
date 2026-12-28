@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22743 claim/source nodes, 18242 implication rules and 152 documented equivalence components. conditional: 222; falsified: 50; open: 815; proved: 21656.
+The graph contains 22745 claim/source nodes, 18243 implication rules and 152 documented equivalence components. conditional: 222; falsified: 50; open: 815; proved: 21658.
 
 The complete endpoint inventory contains 1015 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9362,7 +9362,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
-**Authored scope assessment:** At every odd good supersingular prime the same semistable family and twists have one quotient killing the full primary Sha with r+n auxiliary primes when nonzero, under the same finiteness input. A finite-flat equation over the signed order commutes with all finite coefficient quotients. The primes can vary with the requested elliptic depth.
+**Authored scope assessment:** At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. With the stated finiteness inputs one modular quotient kills the primary groups at any finite set of good full-image primes in this family, with r+n_p auxiliary primes per nonzero group.
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
@@ -12496,6 +12496,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-VISIBILITY-9517](arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md) | conditional | complete | OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
 | [ARITH-HECKE-ORDINARY-VISIBILITY](arithmetic/HECKE_ORDINARY_VISIBILITY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SUPERSINGULAR-VISIBILITY](arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-GOOD-PRIME-VISIBILITY](arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-VISIBILITY-433](arithmetic/HECKE_ORDINARY_VISIBILITY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-DEFECT-CHAIN](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-WATKINS-SCALAR-DESCENT](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
@@ -12943,7 +12944,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM | verification | open | partial | Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations. | VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM (open) |
 | VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH | verification | open | partial | Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. | VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH (open) |
 | VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY | verification | open | partial | Audit the inertia argument and full ray intersection at 433, saturation of the two Tate lattice images under further cuts, the original-prime precision loss, ordinary comparison and full-exponent pairing for every coefficient prime. Independently replay the two descents and four local rows. | VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY (open) |
-| VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY | verification | open | partial | Independently audit the odd supersingular image, finite-flat descent and length argument over a nonmaximal order, the single row under division, parity per completion and the shared cofactor and graph argument at unequal exponents. | VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY (open) |
+| VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY | verification | open | partial | Independently audit the supersingular image, dyadic resolvent, biconnected exactness, torsor descent, length argument and division over the signed order, odd-place rank transfer, cofactor and graph argument at unequal exponents and for multiple primes. | VERIFY-ARITH-HECKE-SUPERSINGULAR-VISIBILITY (open) |
 | VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS | verification | open | partial | Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded. | VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS (open) |
 | VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT | verification | open | partial | Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations. | VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT (open) |
 | VERIFY-ARITH-HECKE-WATKINS-ADDITIVE | verification | open | partial | Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. | VERIFY-ARITH-HECKE-WATKINS-ADDITIVE (open) |
@@ -13685,7 +13686,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7956 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7958 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

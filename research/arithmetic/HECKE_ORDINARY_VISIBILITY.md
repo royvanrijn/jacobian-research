@@ -28,10 +28,11 @@ the individual multiplicative valuations, beyond the stated hypotheses.
 At odd \(p\) no residual ramification at the primes of \(N\) is imposed.
 
 The [supersingular theorem](HECKE_SUPERSINGULAR_VISIBILITY.md)
-gives the same bound at every odd good supersingular prime. In
-the division-field and signed specialization lemmas below, for odd
-\(p\) it suffices to assume good reduction and full residual image.
-Ordinarity enters the parity and local arguments after raising.
+gives the same bound at every good supersingular prime, including
+two, with automatic full image. Both the division-field and signed
+specialization lemmas below assume only good reduction at \(p\) and
+full residual image, with the same semistability and twist hypotheses.
+The ordinary local condition and ordinary parity enter after raising.
 
 ## Inputs and comparison
 
@@ -114,15 +115,25 @@ the cocycle on the two orders of multiplication with this element
 shows that twice every cocycle is a coboundary. This proves injectivity
 by inflation–restriction.
 
-Suppose \(p=2\). There is a prime \(\ell\mid N\) with
-\(m_\ell=v_\ell(\Delta_{\min}(E))\) odd. Indeed otherwise
-the quadratic subfield of the residual \(S_3\) extension would be
-\(\mathbb Q(i)\), since the discriminant would be a negative square.
-By [Tate uniformization](sources/tate-nonarchimedean-uniformization.pdf)
-the residual field would be unramified at every odd prime. Ordinary
-inertia at two is upper unipotent on \(E[2]\), hence of order at most
-two. The cyclic cubic extension over \(\mathbb Q(i)\) would be
-everywhere unramified at finite primes, impossible by class number one.
+Suppose \(p=2\). We need an odd \(\ell\mid N\) with
+\(m_\ell=v_\ell(\Delta_{\min}(E))\) odd. Let \(F=\mathbb Q(E[2])\)
+and \(F_0=F^{A_3}\), the nontrivial quadratic resolvent. At an odd
+prime inertia acts trivially at good reduction and at multiplicative
+reduction acts by a transvection exactly when \(m_\ell\) is odd,
+by [Tate uniformization](sources/tate-nonarchimedean-uniformization.pdf).
+In particular these are exactly the odd primes ramified in \(F_0\).
+
+* In the supersingular case [Serre, Proposition 12(c,d)](sources/serre-1972-galois-torsion.pdf#page=18)
+  gives inertia \(C_3=A_3\) and decomposition group \(S_3\) at two.
+  Thus \(F_0\) is unramified at two. Its discriminant must have a
+  prime divisor, necessarily odd.
+* In the ordinary case, if all \(m_\ell\) were even, the minimal
+  discriminant would be a negative square since \(F_0\) is obtained
+  by adjoining its square root. Thus \(F_0=\mathbb Q(i)\). Inertia
+  at two is upper unipotent on \(E[2]\), hence of order at most two.
+  It meets \(A_3\) trivially. The cyclic cubic extension \(F/F_0\)
+  would be unramified at every finite prime, impossible by class
+  number one.
 
 At this \(\ell\) a tame generator has image \(T=1+m_\ell e_{12}\)
 in a suitable basis of \(T_2 E\). Indeed the Tate parameter has valuation
