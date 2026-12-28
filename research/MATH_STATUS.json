@@ -168211,6 +168211,150 @@
           ]
         },
         {
+          "id": "ARITH-K3-SIGNED-RESIDUES",
+          "title": "Signed point-count residues detect Hodge isomorphism for Picard-number-one K3 surfaces",
+          "state": "proved",
+          "scope": "For every finite tuple of projective K3 surfaces over Q of geometric Picard number one, B divisible by all bad primes and counts modulo p at p∤2B through L(7056,2B) compute the rational transcendental Hodge isomorphism partition, the embedded endomorphism fields and the unique quadratic character, including the trivial character, for each matched pair at every ℓ.",
+          "canonical_source": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using the sign on G_E, determinant descent in odd dimension and a finite-value test on two 21-dimensional lattices. No ERH or period hypothesis.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+              "locator": "Theorem 1 and The signed test, determinant extension and (2)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "largest input prime for the signed K3 Hodge partition",
+              "domain": "projective K3 tuples over Q of geometric Picard number one, residues at p∤2B",
+              "parameters": {
+                "B": "integer ≥1 divisible by every bad prime in the tuple, extra factors allowed"
+              },
+              "sense": "upper",
+              "expression": "(2^7057·2B)^(310·2^7057)",
+              "units": "rational prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-PROJECTIVE-ORBIT",
+          "title": "Shared factors of joint K3 period-line orbits",
+          "state": "proved",
+          "scope": "For projective K3 surfaces over Q the joint Hodge orbit of the top lines is a product over distinct active simple ideals. Nonisomorphic transcendental structures can share only a single projective line, with a common embedded maximal real field, in the real dimensions 3 or 4 and CM-field dimension 2 of Theorem 3. Two real threes or two unitary twos with the same CM field cannot share unless isomorphic.",
+          "canonical_source": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written group and descent argument including the two rulings, triality and the central character issue. This computes an orbit without a transcendence lower bound.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+              "locator": "The scalar case and Theorem 3, From the group to the orbit and Why the list is exhaustive."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-ACTIVE-FACTORS",
+          "title": "Arithmetic recovery of K3 projective orbit dimensions in all Picard ranks",
+          "state": "proved",
+          "scope": "For any finite tuple of projective K3 surfaces over Q, a common bad-prime multiple B and the residues at p∤2B through L(7744,2B) compute all endomorphism fields, rational Hodge isomorphism classes and incidences of active factors up to renaming. In particular every subtuple orbit dimension is computable without ERH.",
+          "canonical_source": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written algorithm. It can count over extensions on matching presentations found internally. No such input is required from the original tuple. No practical runtime or executed search is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+              "locator": "Theorem 4, Hodge equivalence and Counting the shared projective lines, (5)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "largest input prime for all K3 orbit factor incidences",
+              "domain": "arbitrary finite tuples of projective K3 surfaces over Q, residues at p∤2B",
+              "parameters": {
+                "B": "integer ≥1 divisible by every bad prime in the tuple, extra factors allowed"
+              },
+              "sense": "upper",
+              "expression": "(2^7745·2B)^(310·2^7745)",
+              "units": "rational prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-PERIOD-DEPENDENCE",
+          "title": "Transcendence degrees of K3 period ratios from finite prime counts under the joint orbit input",
+          "state": "proved",
+          "scope": "Assume (O) for the joint sum of twisted second cohomologies. For every subtuple of projective K3 surfaces over Q the compositum over Qbar of the holomorphic two-form ratio fields has transcendence degree the sum of dimensions of distinct active projective factors, computable from B and finite residues. For Picard number one this is 19s₁+5s₃+s₇ by degrees of the Hodge fields, hence 19s in the scalar case. The orbit dimension is an unconditional upper bound.",
+          "canonical_source": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written implication. Only joint persistence of polynomial relations is needed. The comparison estimates remain an assumption, separate from the arithmetic classification.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+              "locator": "Theorem 2, The scalar case and The comparison, equations (1) and (4)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-ORACLE-OBSTRUCTION",
+          "title": "An adaptive point-count oracle without bad-prime information cannot decide the K3 partition",
+          "state": "proved",
+          "scope": "Even on pairs of scalar Picard-number-one K3 surfaces over Q no deterministic algorithm with only exact prime counts and bad-prime symbols can halt on every pair and return the number of rational transcendental Hodge classes. The same holds for residues.",
+          "canonical_source": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written indistinguishability argument using contact-one inertia and ZQ1. Local replay of the ZQ1 checker at 5 and 7 does not check the inertia or the oracle argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+              "locator": "Proposition 5, squarefree sieve and finite coloring of the quartic progression."
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-RESIDUAL-RECOVERY",
           "title": "Bounded orbits in one residual module recover divisors and the field",
           "state": "proved",
@@ -174590,6 +174734,12 @@
           "source": "arithmetic/K3_MULTIPLICITY_ONE.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-PERIOD-DEPENDENCE",
+          "kind": "verification",
+          "question": "Independently check the determinant sign, the unitary centre and two rulings, simultaneous determinant rank, finite torus search and valuation-one quartic obstruction.",
+          "source": "arithmetic/K3_PERIOD_DEPENDENCE.md"
+        },
+        {
           "node": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
           "kind": "verification",
           "question": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
@@ -175073,6 +175223,7 @@
         "With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.",
         "For every projective K3 over Q, ordinarity bits recover the actual Hodge endomorphism field E and ordinary primes have density 1/[E:Q]. Counts modulo p also recover the Picard rank and determine the full transcendental representations. Exact counts recover the rational divisor module. Prime cutoffs are polynomial in 2B unconditionally and O(log²(2B)) under Dedekind ERH. Kummer pairs separate residues from divisor characters and exact counts from rational Picard forms.",
         "For projective K3 surfaces over Q the sharp agreement threshold for point counts modulo p is 39/40, unconditionally. Equality is characterized by the common degree-20 CM field and a quadratic period ratio over it. The character over this field need not extend to a quadratic character of G_Q.",
+        "K3 period ratios have conditional joint transcendence degree 19s in the scalar Picard-number-one case. In all ranks the active projective factors are computable from a common bad-prime multiple and finite residues. The arithmetic result is unconditional. Exact prime queries alone, even with bad-prime symbols, cannot always decide the partition.",
         "At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
@@ -175484,6 +175635,7 @@
         "VERIFY-ARITH-K3-TWO-SMALL-PRIMES",
         "VERIFY-ARITH-K3-POINT-COUNTS",
         "VERIFY-ARITH-K3-MULTIPLICITY-ONE",
+        "VERIFY-ARITH-K3-PERIOD-DEPENDENCE",
         "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
@@ -525998,6 +526150,90 @@
         "next_action": "Check the cross Hom in (6), the scalar in (7), the period line and the prime-by-prime sign test before checking the two coordinate changes."
       },
       {
+        "id": "ARITH-K3-CONNECTED-RANK",
+        "title": "Computing the rank of the connected joint K3 group",
+        "scope": "From the residues and common exclusion multiple in the K3 residue theorem compute the geometric rank of the joint connected group by testing all torus cocharacter spaces spanned by vectors with entries −1,0,1. The minimum passing dimension is exact.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+            "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+            "locator": "A finite rank test, from matching presentations to the symmetric test (6)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-QUARTIC-CONTACT-ONE",
+        "title": "Projective inertia of the quartic at contact one",
+        "scope": "For the Zheng quartic S(t) at p>7, v_p(t)=1 gives projective dyadic inertia of order 27 and v_p(1−t)=1 gives order 2, whereas p-integral t outside 0 and 1 modulo p gives good reduction.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+            "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+            "locator": "Why a bad-prime bound matters, valuation-one specialization at zero and one."
+          },
+          {
+            "path": "arithmetic/ZHENG_MIXED.md",
+            "sha256": "1fa70d96c8363d27384b1474c29d07527981c5458c8522aa4d56338fae403b7a",
+            "locator": "Geometric orders and Specialization and independence, the local order for contact v before specializing to indexing primes."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-KUMMER-RATIO-EXAMPLES",
+        "title": "Kummer examples of every exceptional K3 pair type",
+        "scope": "The five Kummer surfaces in the example realize the exceptional overlaps of Theorem 3 over Q with F=Q. The field identities are unconditional.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+            "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+            "locator": "Examples of all the exceptional pair types, product ratios and three elliptic centralizer rows."
+          },
+          {
+            "path": "arithmetic/K3_POINT_COUNTS.md",
+            "sha256": "3c1f4e23b01973c5a7fbe141c026925d0bda425fe0109413dbb338d49decbecc",
+            "locator": "Two different lattices, power centralizers, Kummer pullback and the rational divisor calculation."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-K3-PERIOD-DEPENDENCE",
+        "title": "Review the K3 period dependence classification",
+        "scope": "Independently check the determinant sign, the unitary centre and two rulings, simultaneous determinant rank, finite torus search and valuation-one quartic obstruction.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+            "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct equations (2)–(6), the descent of the intertwiner lines and the matching-presentation power test. Check the tame orders independently of the 5 and 7 replay. Keep the joint orbit input conditional."
+      },
+      {
         "id": "ARITH-K3-RESIDUAL-ROTATIONS",
         "title": "Both fixed-line types in the finite orthogonal commutator",
         "scope": "In any nondegenerate dimension-21 space at a prime ℓ>10⁶+10r, r≥1, either norm type occurs for a simple fixed line in Ω, with all other eigenvalue orders above 882 and trace outside any prescribed 45+2(r−1) values.",
@@ -820923,6 +821159,146 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-SIGNED-RESIDUES",
+        "premises": [
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "ARITH-K3-AGREEMENT-DENSITY",
+          "ARITH-K3-FINITE-VALUE-TEST",
+          "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+          "ARITH-K3-ORDINARY-BITS"
+        ],
+        "conclusion": "ARITH-K3-SIGNED-RESIDUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "Theorem 1 and The signed test, determinant extension and (2)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-PROJECTIVE-ORBIT",
+        "premises": [
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-SCALAR-HODGE-PRODUCT",
+          "EXT-PERIOD-PARABOLIC-QUOTIENT"
+        ],
+        "conclusion": "ARITH-K3-PROJECTIVE-ORBIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "The scalar case and Theorem 3, From the group to the orbit and Why the list is exhaustive."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-CONNECTED-RANK",
+        "premises": [
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-PERIOD-PARABOLIC-QUOTIENT",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-RESIDUE-COUNTS",
+          "ARITH-K3-FINITE-VALUE-TEST"
+        ],
+        "conclusion": "ARITH-K3-CONNECTED-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "A finite rank test, from matching presentations to the symmetric test (6)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ACTIVE-FACTORS",
+        "premises": [
+          "ARITH-K3-PROJECTIVE-ORBIT",
+          "ARITH-K3-CONNECTED-RANK",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "ARITH-K3-AGREEMENT-DENSITY",
+          "ARITH-K3-FINITE-VALUE-TEST",
+          "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+          "ARITH-K3-RESIDUE-COUNTS"
+        ],
+        "conclusion": "ARITH-K3-ACTIVE-FACTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "Theorem 4, Hodge equivalence and Counting the shared projective lines, (5)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-PERIOD-DEPENDENCE",
+        "premises": [
+          "ARITH-K3-SIGNED-RESIDUES",
+          "ARITH-K3-PROJECTIVE-ORBIT",
+          "ARITH-K3-ACTIVE-FACTORS",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-PERIOD-PARABOLIC-QUOTIENT"
+        ],
+        "conclusion": "ARITH-K3-PERIOD-DEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "Theorem 2, The scalar case and The comparison, equations (1) and (4)."
+        },
+        "assumptions": [
+          "EXT-ZHENG-PERIOD-ORBIT"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-K3-QUARTIC-CONTACT-ONE",
+        "premises": [
+          "EXT-ZHENG-TORUS-MONODROMY",
+          "EXT-ZHENG-PURITY"
+        ],
+        "conclusion": "ARITH-K3-QUARTIC-CONTACT-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "Why a bad-prime bound matters, valuation-one specialization at zero and one."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ORACLE-OBSTRUCTION",
+        "premises": [
+          "ARITH-K3-SIGNED-RESIDUES",
+          "ARITH-ZHENG-RANK-ONE",
+          "ARITH-K3-QUARTIC-CONTACT-ONE"
+        ],
+        "conclusion": "ARITH-K3-ORACLE-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "Proposition 5, squarefree sieve and finite coloring of the quartic progression."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-KUMMER-RATIO-EXAMPLES",
+        "premises": [
+          "ARITH-K3-PROJECTIVE-ORBIT"
+        ],
+        "conclusion": "ARITH-K3-KUMMER-RATIO-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "locator": "Examples of all the exceptional pair types, product ratios and three elliptic centralizer rows."
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-RESIDUE-DIVISORS",
         "premises": [
           "EXT-HECKE-KUMMER-GEOMETRY"
@@ -931568,6 +931944,15 @@
                 "ARITH-ZHENG-PERIOD-EXCLUSION",
                 "ARITH-HODGE-FLAG-ORBIT"
               ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "locator": "The comparison, Theorem 7.3 and §§5.3, 8.1 on the single joint twisted H² sum",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-PERIOD-ORBIT",
+                "ARITH-K3-PERIOD-DEPENDENCE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -961469,6 +961854,15 @@
                 "ARITH-ABELIAN-TORSION-ADELIC-COVER",
                 "ARITH-CM-TORSION-GROWTH"
               ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "locator": "Proof of Proposition 6.2, pp. 14–15, From the group to the orbit",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-MT",
+                "ARITH-K3-PROJECTIVE-ORBIT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -962249,6 +962643,18 @@
               "nodes": [
                 "EXT-K3-COMMELIN-MOTIVES",
                 "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "locator": "Theorem 10.3 and Remark 10.4(iii), The signed test and A finite rank test",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-COMMELIN-MOTIVES",
+                "ARITH-K3-SIGNED-RESIDUES",
+                "ARITH-K3-CONNECTED-RANK",
+                "ARITH-K3-ACTIVE-FACTORS",
+                "ARITH-K3-PERIOD-DEPENDENCE"
               ]
             }
           ],
@@ -963486,6 +963892,14 @@
                 "ARITH-ZHENG-PERIOD-FIELDS",
                 "ARITH-ZHENG-PERIOD-VALUES"
               ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "locator": "The comparison, Theorem 7.1 and Example 7.5 for individual ratio fields",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-PERIOD-DEPENDENCE"
+              ]
             }
           ]
         },
@@ -964570,6 +964984,27 @@
               "role": "context",
               "nodes": [
                 "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-ZYWINA-MONODROMY",
+          "title": "Determining monodromy groups of abelian varieties",
+          "citation": "D. Zywina, arXiv:2009.07441, Theorem 1.1 and §1.6.",
+          "urls": [
+            "https://arxiv.org/pdf/2009.07441"
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1.1, the almost-all splitting conditions and the probabilistic comparison in the introduction. Used only as context for the deterministic rank test.",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+              "locator": "A finite rank test, Theorem 1.1 and §1.6 on abelian varieties",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-CONNECTED-RANK"
               ]
             }
           ]
@@ -1323594,6 +1324029,73 @@
               "locator": "Corollary (Sharp threshold and classification).** Agreement on a set",
               "nodes": [
                 "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
+          "sha256": "8056e532cfc077c47cb4ec553797f117ef43b38a8221a7100282ce8b4512ec59",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-SIGNED-RESIDUES",
+            "ARITH-K3-PROJECTIVE-ORBIT",
+            "ARITH-K3-CONNECTED-RANK",
+            "ARITH-K3-ACTIVE-FACTORS",
+            "ARITH-K3-PERIOD-DEPENDENCE",
+            "ARITH-K3-QUARTIC-CONTACT-ONE",
+            "ARITH-K3-ORACLE-OBSTRUCTION",
+            "ARITH-K3-KUMMER-RATIO-EXAMPLES"
+          ],
+          "dependencies": [
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-FINITE-VALUE-TEST",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "ARITH-K3-ORDINARY-BITS",
+            "EXT-K3-BRAUER-MT",
+            "ARITH-K3-SCALAR-HODGE-PRODUCT",
+            "EXT-PERIOD-PARABOLIC-QUOTIENT",
+            "ARITH-K3-RESIDUE-COUNTS",
+            "EXT-ZHENG-TORUS-MONODROMY",
+            "EXT-ZHENG-PURITY",
+            "ARITH-ZHENG-RANK-ONE",
+            "EXT-ZHENG-PERIOD-ORBIT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-PERIOD-DEPENDENCE"
+          ],
+          "explanation": "Finite signed comparison, active ideal classification and rank algorithm, conditional orbit evaluation, Kummer examples and the obstruction without a ramification bound.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (arithmetic classification).",
+              "nodes": [
+                "ARITH-K3-SIGNED-RESIDUES"
+              ]
+            },
+            {
+              "locator": "Theorem 2 (conditional period formula).",
+              "nodes": [
+                "ARITH-K3-PERIOD-DEPENDENCE"
+              ]
+            },
+            {
+              "locator": "Theorem 3 (joint projective orbit).",
+              "nodes": [
+                "ARITH-K3-PROJECTIVE-ORBIT"
+              ]
+            },
+            {
+              "locator": "Theorem 4 (all Picard numbers, arithmetic).",
+              "nodes": [
+                "ARITH-K3-ACTIVE-FACTORS"
+              ]
+            },
+            {
+              "locator": "Proposition 5 (no unrestricted oracle algorithm).",
+              "nodes": [
+                "ARITH-K3-ORACLE-OBSTRUCTION"
               ]
             }
           ]
