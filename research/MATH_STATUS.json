@@ -165772,6 +165772,162 @@
           ]
         },
         {
+          "id": "ARITH-K3-UNIFORM-JOINT-IMAGE",
+          "title": "The joint image of rank-one K3 surfaces with a common spinor character",
+          "state": "proved",
+          "scope": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures. For r such surfaces over K with [K:Q]≤b, after the compositum of the spin fields the adelic image has bounded index in (3) depending only on b,r. The commutator contains all large-prime spinor kernels simultaneously and uniform congruence subgroups at the remaining primes. Exact splitting off a finite set is for a fixed tuple.",
+          "canonical_source": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Uses the dimension-1024 endomorphism-ring input without local replay. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "Theorem (Uniform joint image). Large primes, Fixed primes, Assembly and (3)–(4)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "index of the joint image over the spin field compositum in the group (3)",
+              "domain": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures, number field of degree at most b",
+              "parameters": {
+                "b": "absolute degree bound",
+                "r": "tuple length"
+              },
+              "sense": "upper",
+              "expression": "O_{b,r}(1) with existential small-prime depths",
+              "units": "group index"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-MIXED-BRAUER-GROWTH",
+          "title": "Simultaneous Brauer growth for arbitrary fixed K3 tuples",
+          "state": "proved",
+          "scope": "For fixed projective K3 surfaces over a number field, log M(D) for the maximum product of invariant geometric Brauer orders over a common extension of degree ≤D equals βx + βλx/log x + O(x/(log x)²), x=log D. In (8) β maximizes dimension divided by image dimension over isotypic sums. Among maximizers λ maximizes log of the geometric kernel component count on the maximal Hodge cover divided by image dimension. No product hypothesis.",
+          "canonical_source": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The fixed-tuple argument uses Commelin and Cadoret–Moonen and needs no uniform endomorphism input. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "Theorem (Mixed growth). Equations (7)–(10) and Optimizing the mixed coefficient."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "simultaneous geometric Brauer correction for a fixed tuple",
+              "domain": "fixed nonempty tuple of projective K3 surfaces over a number field, common extension degree ≤D",
+              "parameters": {
+                "U": "nonzero sum of full geometric isotypic components",
+                "d_U": "dimension of the image on U",
+                "h_U": "number of geometric kernel components on the maximal cover"
+              },
+              "sense": "exact",
+              "expression": "β max_{dim U=β d_U} (log h_U)/d_U, β=max_U (dim U)/d_U",
+              "units": "coefficient of log D / log log D in log M(D)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-SIMULTANEOUS-BRAUER",
+          "title": "A spinor correction to simultaneous Brauer growth in rank one",
+          "state": "proved",
+          "scope": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures. For a fixed tuple, with x=log D the maximum over a common extension of degree ≤D has log M(D)=x/10+((r−1)log 2/(2100r))x/log x+O(x/(log x)²). The pair coefficient is log 2/4200. Formula (2) gives bounded multiplicative error.",
+          "canonical_source": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The fixed-tuple argument uses Commelin and Cadoret–Moonen and needs no uniform endomorphism input. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "Theorem (Rank-one growth). Equations (1)–(2), (5)–(6) and the diagonal cover at the end of The image for a fixed tuple."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "simultaneous rank-one geometric Brauer correction",
+              "domain": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures, fixed r-tuple over a number field with a common extension of degree ≤D",
+              "parameters": {
+                "r": "positive tuple length"
+              },
+              "sense": "exact",
+              "expression": "(r−1) log 2 / (2100r)",
+              "units": "coefficient of log D / log log D in log M(D)"
+            },
+            {
+              "quantity": "simultaneous rank-one geometric Brauer correction",
+              "domain": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures, fixed r-tuple over a number field with a common extension of degree ≤D, r=2",
+              "parameters": {},
+              "sense": "exact",
+              "expression": "log 2 / 4200",
+              "units": "coefficient of log D / log log D in log M(D)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-SIMULTANEOUS-BRAUER-UNIFORM",
+          "title": "Uniform simultaneous Brauer growth over bounded ground-field degree",
+          "state": "proved",
+          "scope": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures. The two-sided estimate (2) for common extensions of degree ≤D holds uniformly in all such tuples over fields of degree ≤b with constants depending only on b and r. This also gives uniformity in (1).",
+          "canonical_source": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Uses the dimension-1024 endomorphism-ring input without local replay. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "Uniform assertion of Theorem (Rank-one growth). Equations (1)–(6)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "uniform simultaneous rank-one geometric Brauer correction",
+              "domain": "Geometric rank one, End_Hdg(T_Q)=Q and pairwise nonisomorphic rational transcendental Hodge structures, [K:Q]≤b, common extension of degree ≤D",
+              "parameters": {
+                "r": "positive tuple length",
+                "b": "absolute degree bound"
+              },
+              "sense": "exact",
+              "expression": "(r−1) log 2 / (2100r)",
+              "units": "coefficient of log D / log log D in log M(D)"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-FREY-MAZUR",
           "title": "K3 recognition from a single residual representation or Frobenius traces",
           "state": "proved",
@@ -168965,6 +169121,12 @@
           "source": "arithmetic/K3_BRAUER_GROWTH.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER",
+          "kind": "verification",
+          "question": "Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.",
+          "source": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
           "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The nonzero diagonal now admits full precision at 61, 8689, infinity and an infinite set starting with 19 and 9491. Can the extra places have positive density or density one? Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.",
@@ -169346,6 +169508,7 @@
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
         "For a fixed K3 the maximum of the invariant geometric Brauer order through extension degree D has a leading constant. The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.",
+        "For r pairwise Hodge-nonisomorphic rank-one K3 surfaces with scalar endomorphisms, the coefficient of log D / log log D after (log D)/10 in the simultaneous log maximum is (r−1) log 2 / (2100r). Only the uniform version uses the dimension-1024 input. For arbitrary fixed tuples the joint Hodge group and its maximal cover determine both coefficients.",
         "For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.",
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
         "The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.",
@@ -169717,6 +169880,7 @@
         "VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT",
         "VERIFY-ARITH-K3-UNIFORM-BRAUER",
         "VERIFY-ARITH-K3-BRAUER-GROWTH",
+        "VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER",
         "GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS",
         "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -518504,6 +518668,211 @@
         "next_action": "Check the proof at each residue and flag layer, then the absolute Hodge argument for all components and the limiting constants in (9)–(10)."
       },
       {
+        "id": "EXT-K3-STEINBERG-B10",
+        "title": "Automorphisms of the simple group of type B₁₀ over a prime field",
+        "scope": "Steinberg §§2–3, (3.2)–(3.6). For B₁₀ over an odd prime field the diagonal quotient has order two, with no field or graph automorphisms.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Large primes, automorphisms and centralizer."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-COMMELIN-MOTIVES",
+        "title": "Mumford–Tate for sums of K3 motives",
+        "scope": "Commelin, Algebraic Geometry 6 (2019), Theorem 10.3 and Remark 10.4(iii). Over a finitely generated subfield of C the abelian motives satisfying Mumford–Tate form a Tannakian subcategory containing the K3 motives.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "The image for a fixed tuple, direct sums of twisted second cohomologies."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-CADORET-KRET-ADJOINT",
+        "title": "Galois genericity and the adjoint point",
+        "scope": "Cadoret–Kret, Proposition 6.1.1 and Theorem A. For Shimura data with generic Mumford–Tate group both local and adelic genericity are equivalent to the corresponding condition on the adjoint point. For data of abelian type local genericity at one prime implies adelic genericity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "The image for a fixed tuple, the adjoint datum and the return to the cover."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+        "title": "Maximal covers, period towers and Galois genericity",
+        "scope": "Cadoret–Moonen, author version. The Galois span of the Hodge cocharacter class defines the maximal connected isogeny. For a maximal datum of abelian type with generic Mumford–Tate group at neat level the tower image is open and local Galois genericity at one prime implies adelic genericity. The tower is functorial and realizes the primitive K3 actions. Rational Mumford–Tate gives local openness in §1.2 after field adjustment.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+            "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+            "locator": "§§1.2, 2.2–2.3, 2.8, 3.1–3.2, Corollary 3.7(iii), Theorem 4.3, Proposition 6.2 and §§6.4–6.6 in the author version."
+          },
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Equation (7) and The image for a fixed tuple."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-SCALAR-HODGE-PRODUCT",
+        "title": "The Hodge product for unrelated rank-one K3 structures",
+        "scope": "For a finite tuple of pairwise nonisomorphic rational transcendental K3 structures of dimension 21 with scalar endomorphisms, the twisted joint Mumford–Tate group is the product of the special orthogonal groups.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Fixed primes, first paragraph and innerness for B₁₀."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-JOINT-ADELIC-COVER",
+        "title": "Fixed joint image from the maximal Shimura cover",
+        "scope": "For any fixed finite tuple of projective K3 surfaces over a number field, after finite extension the image on the twisted transcendental sum is the projection of a compact open of the maximal Hodge cover. This gives independent projected integral groups outside finitely many places.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Proposition (Adelic comparison). Identity-coset lifts and local and adelic openness."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-ALL-MINIMIZERS",
+        "title": "Every minimizing subspace is isotypic by summands",
+        "scope": "On the joint twisted transcendental space of a fixed K3 tuple the minimal Lie restriction rank per dimension is 1/β of (8). All complex minimizers are sums of whole isotypic components, including all multiplicities.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Lemma (Equality in the slope bound). Polarization and intersections in the annihilator ideal."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-MIXED-FLAG-COST",
+        "title": "Flag costs with exact component savings",
+        "scope": "For the projected image of the maximal cover, each nonoptimal first layer costs at least the subgroup order to 1/β outside a finite set. Optimal first layers save at most h_U up to 1+O(1/ℓ), attained on full levels at completely split primes. The finitely many excluded primes have bounded loss.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Counting the first layer, (9)–(10) and the logarithmic fixed-prime argument."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-BRAUER-PRODUCT-FORMULA",
+        "title": "The orthogonal and unitary correction for product groups",
+        "scope": "For a product joint Mumford–Tate group use (11) on the tied blocks. A unique winning surface gives the single-surface two-sided order. In a tied orthogonal and unitary pair the coefficient is (12) with the intersection of the distinguished real fields.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Corollary (Product formula). Equations (11) and (12), parity and the coset graph."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-PRIMORIAL-BUDGET",
+        "title": "The degree budget for full and partial rank-one torsion",
+        "scope": "For the equal-spinor model (3), the optimal product through degree D is comparable to D^(1/10) 2^((r−1)n_r(D)/10). Constants depend only on r, the threshold and a discriminant bound. The comparison tolerates a bounded index and base extension.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Cost of a common field, (5)–(6) and the elementary prime estimates."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER",
+        "title": "Review the joint K3 image and simultaneous growth",
+        "scope": "Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the Goursat and spin arguments, verify lifting the product point to the maximal datum, then test the polarization argument for every minimizer and the projected component count in (9)–(12)."
+      },
+      {
         "id": "EXT-K3-ABSOLUTE-HODGE",
         "title": "Absolute Hodge morphisms on K3 cohomology",
         "scope": "Madapusi Pera v3, §§1.1–1.4 and Proposition 4.6(3). Over an algebraically closed characteristic-zero field in C, primitive K3 cohomology belongs to the category generated by abelian motives for absolute Hodge cycles. Betti realization there is fully faithful and conjugation agrees with the étale realizations.",
@@ -808088,6 +808457,162 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-SCALAR-HODGE-PRODUCT",
+        "premises": [
+          "EXT-K3-BRAUER-MT"
+        ],
+        "conclusion": "ARITH-K3-SCALAR-HODGE-PRODUCT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Fixed primes, first paragraph and innerness for B₁₀."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-UNIFORM-JOINT-IMAGE",
+        "premises": [
+          "ARITH-K3-SCALAR-HODGE-PRODUCT",
+          "EXT-K3-STEINBERG-B10",
+          "ARITH-K3-UNIFORM-IMAGE",
+          "ARITH-K3-FREY-MAZUR",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "ARITH-K3-SPIN-NORM",
+          "ARITH-K3-UNIFORM-BRAUER",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT"
+        ],
+        "conclusion": "ARITH-K3-UNIFORM-JOINT-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Theorem (Uniform joint image). Large primes, Fixed primes, Assembly and (3)–(4)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-JOINT-ADELIC-COVER",
+        "premises": [
+          "EXT-K3-BRAUER-MT",
+          "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-K3-CADORET-KRET-ADJOINT",
+          "EXT-ARITH-K3-PERIOD-AND-SPIN"
+        ],
+        "conclusion": "ARITH-K3-JOINT-ADELIC-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Proposition (Adelic comparison). Identity-coset lifts and local and adelic openness."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-MIXED-FLAG-COST",
+        "premises": [
+          "ARITH-K3-ALL-MINIMIZERS",
+          "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+          "EXT-ARITH-K3-KUMMER-DUALITY"
+        ],
+        "conclusion": "ARITH-K3-MIXED-FLAG-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Counting the first layer, (9)–(10) and the logarithmic fixed-prime argument."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-MIXED-BRAUER-GROWTH",
+        "premises": [
+          "ARITH-K3-JOINT-ADELIC-COVER",
+          "ARITH-K3-ALL-MINIMIZERS",
+          "ARITH-K3-MIXED-FLAG-COST",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-K3-KUMMER-DUALITY"
+        ],
+        "conclusion": "ARITH-K3-MIXED-BRAUER-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Theorem (Mixed growth). Equations (7)–(10) and Optimizing the mixed coefficient."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-PRODUCT-FORMULA",
+        "premises": [
+          "ARITH-K3-MIXED-BRAUER-GROWTH",
+          "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-BRAUER-GROWTH",
+          "ARITH-K3-BRAUER-GROWTH-FLAGS"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-PRODUCT-FORMULA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Corollary (Product formula). Equations (11) and (12), parity and the coset graph."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-PRIMORIAL-BUDGET",
+        "premises": [
+          "EXT-ARITH-K3-KUMMER-DUALITY",
+          "ARITH-K3-BRAUER-GROWTH-FLAGS",
+          "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+          "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+        ],
+        "conclusion": "ARITH-K3-PRIMORIAL-BUDGET",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Cost of a common field, (5)–(6) and the elementary prime estimates."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SIMULTANEOUS-BRAUER",
+        "premises": [
+          "ARITH-K3-SCALAR-HODGE-PRODUCT",
+          "ARITH-K3-JOINT-ADELIC-COVER",
+          "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+          "ARITH-K3-PRIMORIAL-BUDGET"
+        ],
+        "conclusion": "ARITH-K3-SIMULTANEOUS-BRAUER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Theorem (Rank-one growth). Equations (1)–(2), (5)–(6) and the diagonal cover at the end of The image for a fixed tuple."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SIMULTANEOUS-BRAUER-UNIFORM",
+        "premises": [
+          "ARITH-K3-UNIFORM-JOINT-IMAGE",
+          "ARITH-K3-PRIMORIAL-BUDGET",
+          "ARITH-K3-UNIFORM-BRAUER"
+        ],
+        "conclusion": "ARITH-K3-SIMULTANEOUS-BRAUER-UNIFORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "locator": "Uniform assertion of Theorem (Rank-one growth). Equations (1)–(6)."
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-BRAUER-GROWTH-FLAGS",
         "premises": [
           "ARITH-K3-BRAUER-GROWTH-RANKS"
@@ -846788,6 +847313,15 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-K3-FREY-MAZUR"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "Optimizing the mixed coefficient, identity class of the finite Galois splitting field",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-K3-MIXED-BRAUER-GROWTH"
               ]
             }
           ],
@@ -940841,6 +941375,15 @@
                 "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
                 "ARITH-K3-BRAUER-GROWTH"
               ]
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "All minimizing subspaces and Counting the first layer, comparison to §§2.6, 3.1–3.2 and Proposition 5.7",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-ALL-MINIMIZERS",
+                "ARITH-K3-MIXED-FLAG-COST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -941285,6 +941828,15 @@
               "nodes": [
                 "ARITH-K3-SPIN-NORM",
                 "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "The image for a fixed tuple, §3.1 and Lemma 3.6 on each primitive spin Hodge lift",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-PERIOD-AND-SPIN",
+                "ARITH-K3-JOINT-ADELIC-COVER"
               ]
             }
           ],
@@ -943186,6 +943738,14 @@
                 "ARITH-SERRE-TENSOR-INERTIA"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "Uniform joint image, adaptation of Theorem B and §§6.1–6.4 to special orthogonal groups and spin intertwiners",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-UNIFORM-JOINT-IMAGE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -943226,10 +943786,21 @@
                 "EXT-ARITH-SERRE-CM-OPEN"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "The image for a fixed tuple, (7), the maximal cover, point lifts, and the two cocharacter calculations in (11)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+                "ARITH-K3-JOINT-ADELIC-COVER",
+                "ARITH-K3-SCALAR-HODGE-PRODUCT",
+                "ARITH-K3-BRAUER-PRODUCT-FORMULA"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here.",
+          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here. For tuples checked §§1.2, 2.2–2.3, 2.8, 3.1–3.2, 3.5–3.7, Theorem 4.3 and §§6.4–6.6 in the retained author version. The joint point on the maximal cover and its projected image are deductions here.",
           "local_sources": [
             {
               "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
@@ -943694,6 +944265,73 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-K3-CADORET-KRET-ADJOINT",
+          "title": "Galois-generic points on Shimura varieties",
+          "citation": "Anna Cadoret and Arno Kret, Algebra & Number Theory 10 (2016), Theorem A and Proposition 6.1.1.",
+          "urls": [
+            "https://msp.org/ant/2016/10-9/ant-v10-n9-p02-s.pdf#page=19"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "The image for a fixed tuple, adjoint point and return to the maximal datum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-CADORET-KRET-ADJOINT",
+                "ARITH-K3-JOINT-ADELIC-COVER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the generic group convention in §4, the equivalence (1) and (3) and its proof on p. 1911, and the Hodge and abelian type cases of §6.3. Apply Theorem A only to the adjoint datum. Inspected PDF SHA-256 709d3670cf02e4c6703a338643115ada9b7206cafa07fea4b81964df64958f08."
+        },
+        {
+          "id": "REF-K3-STEINBERG-AUTOMORPHISMS",
+          "title": "Automorphisms of finite linear groups",
+          "citation": "Robert Steinberg, Canadian Journal of Mathematics 12 (1960), 606–615, §§2–3, 5–6.",
+          "urls": [
+            "https://doi.org/10.4153/CJM-1960-054-6"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "Large primes, (3.2)–(3.6) for untwisted B₁₀ over the prime field",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-STEINBERG-B10",
+                "ARITH-K3-UNIFORM-JOINT-IMAGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the identification, classification statement, diagonal index, graph exceptions and normalization argument for normal types on pp. 607–613. Inspected PDF SHA-256 08c198776cfce234e3282ef37fc368b40aca33df3e880b967003c44a33ebfe4b."
+        },
+        {
+          "id": "REF-K3-COMMELIN-MOTIVES",
+          "title": "The Mumford–Tate conjecture for products of abelian varieties",
+          "citation": "Johan Commelin, Algebraic Geometry 6 (2019), 650–677, Theorem 10.3 and Remark 10.4(iii).",
+          "urls": [
+            "https://content.algebraicgeometry.nl/2019-6/2019-6-028.pdf#page=26",
+            "https://doi.org/10.14231/AG-2019-028"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "locator": "The image for a fixed tuple, twisted second cohomology and direct sums",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-COMMELIN-MOTIVES",
+                "ARITH-K3-JOINT-ADELIC-COVER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the pairwise comparison in §9, the direct-sum argument via Lemmas 10.1–10.2 and Theorem 10.3, and the K3 example in Remark 10.4. The application uses the abelian-motive version. Inspected PDF SHA-256 21166c73179fab3aa187cf8d20a64ff015de7cb8d108d93a4e7ad3378794e6ff."
         }
       ],
       "internal_citations": [
@@ -954893,6 +955531,73 @@
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
               "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
               "locator": "The local calculation and From the local invariant to a global obstruction"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-K3-SIMULTANEOUS-BRAUER",
+          "title": "The joint Hodge cover and the saving at a prime",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-UNIFORM-JOINT-IMAGE",
+            "ARITH-K3-JOINT-ADELIC-COVER",
+            "ARITH-K3-ALL-MINIMIZERS",
+            "ARITH-K3-MIXED-FLAG-COST",
+            "ARITH-K3-SIMULTANEOUS-BRAUER",
+            "ARITH-K3-MIXED-BRAUER-GROWTH",
+            "ARITH-K3-BRAUER-PRODUCT-FORMULA"
+          ],
+          "application": "Apply the tower theorem to the lifted joint period point. Use the polarization to control every equality case of the restriction rank and count the components in its kernel. A separate bounded-degree route uses residual recognition and the joint spin limit.",
+          "inspection_scope": "Compared the product theorem for motives, maximality, tower functoriality and the K3 period argument. Checked the finite-group automorphism hypotheses, the abelian surface template and the scope of the isotypic minimum in Proposition 3.5.",
+          "novelty_limit": "These references give rational comparison, machinery for adelic images, or stabilizer methods. No priority determination for the simultaneous correction.",
+          "remaining_obligation": "Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.",
+          "references": [
+            {
+              "paper_id": "REF-K3-CADORET-MOONEN-ADELIC",
+              "locator": "§§2.2–2.3, 2.8, 3.2, Corollary 3.7(iii), Theorem 4.3 and §§6.4–6.6",
+              "statement": "Maximal isogeny, tower openness and local-to-adelic genericity with the K3 period comparison."
+            },
+            {
+              "paper_id": "REF-K3-CADORET-KRET-ADJOINT",
+              "locator": "Proposition 6.1.1, Theorem A and §6.3",
+              "statement": "Adelic and local Galois genericity can each be tested on the adjoint datum. Theorem A applies to the latter via its Hodge type cover."
+            },
+            {
+              "paper_id": "REF-K3-COMMELIN-MOTIVES",
+              "locator": "Theorem 10.3 and Remark 10.4(iii)",
+              "statement": "Direct sums in the abelian-motive category satisfying Mumford–Tate, including K3 motives."
+            },
+            {
+              "paper_id": "REF-LV-GOEL-SERRE-SURFACES",
+              "locator": "Theorem B, §§6.1–6.4",
+              "statement": "Uniform tuple theorem for geometrically nonisogenous abelian surfaces with scalar geometric endomorphisms."
+            },
+            {
+              "paper_id": "REF-K3-STEINBERG-AUTOMORPHISMS",
+              "locator": "§§2–3, 5–6",
+              "statement": "Inner, diagonal, field and graph automorphisms, with the diagonal index calculation."
+            },
+            {
+              "paper_id": "REF-K3-GROWTH-LLZ",
+              "locator": "Lemmas 3.2–3.3, Proposition 3.5 and Proposition 5.7",
+              "statement": "Stabilizer slopes, the maximal minimizing space and fixed-prime estimates."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+              "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+              "locator": "§§1.2, 2.2–2.3, 2.8, 3.1–3.2, Corollary 3.7(iii), Theorem 4.3, Proposition 6.2 and §§6.4–6.6 in the author version."
+            },
+            {
+              "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
+              "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
+              "locator": "§§2.6, 3.1–3.2 and Proposition 5.7"
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "Large primes through Assembly, The image for a fixed tuple, and (7)–(12)."
             }
           ]
         }
@@ -1300179,6 +1300884,111 @@
               "title": "Corollary (Bounded ground-field degree).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+          "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-UNIFORM-JOINT-IMAGE",
+            "ARITH-K3-SIMULTANEOUS-BRAUER",
+            "ARITH-K3-SIMULTANEOUS-BRAUER-UNIFORM",
+            "ARITH-K3-MIXED-BRAUER-GROWTH",
+            "ARITH-K3-SCALAR-HODGE-PRODUCT",
+            "ARITH-K3-JOINT-ADELIC-COVER",
+            "ARITH-K3-ALL-MINIMIZERS",
+            "ARITH-K3-MIXED-FLAG-COST",
+            "ARITH-K3-PRIMORIAL-BUDGET",
+            "ARITH-K3-BRAUER-PRODUCT-FORMULA"
+          ],
+          "dependencies": [
+            "ARITH-K3-FREY-MAZUR",
+            "ARITH-K3-UNIFORM-IMAGE",
+            "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+            "ARITH-K3-SPIN-NORM",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-K3-BRAUER-MT",
+            "EXT-ARITH-K3-KUMMER-DUALITY",
+            "EXT-K3-STEINBERG-B10",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-K3-MAXIMAL-SHIMURA-IMAGE",
+            "EXT-K3-CADORET-KRET-ADJOINT",
+            "EXT-ARITH-K3-PERIOD-AND-SPIN",
+            "ARITH-K3-BRAUER-GROWTH",
+            "ARITH-K3-BRAUER-GROWTH-FLAGS",
+            "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER"
+          ],
+          "explanation": "Uniform joint image via residual recognition and limiting spin modules. Fixed-tuple maximal cover, all minimizing subspaces, arbitrary torsion flags and degree optimization with orthogonal and unitary examples.",
+          "statements": [
+            {
+              "locator": "Theorem (Rank-one growth).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (Rank-one growth).",
+              "nodes": [
+                "ARITH-K3-SIMULTANEOUS-BRAUER",
+                "ARITH-K3-SIMULTANEOUS-BRAUER-UNIFORM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform joint image).",
+              "kind": "theorem",
+              "line": 62,
+              "title": "Theorem (Uniform joint image).",
+              "nodes": [
+                "ARITH-K3-UNIFORM-JOINT-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Mixed growth).",
+              "kind": "theorem",
+              "line": 369,
+              "title": "Theorem (Mixed growth).",
+              "nodes": [
+                "ARITH-K3-MIXED-BRAUER-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Adelic comparison).",
+              "kind": "proposition",
+              "line": 391,
+              "title": "Proposition (Adelic comparison).",
+              "nodes": [
+                "ARITH-K3-JOINT-ADELIC-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Equality in the slope bound).",
+              "kind": "lemma",
+              "line": 491,
+              "title": "Lemma (Equality in the slope bound).",
+              "nodes": [
+                "ARITH-K3-ALL-MINIMIZERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Product formula).",
+              "kind": "corollary",
+              "line": 725,
+              "title": "Corollary (Product formula).",
+              "nodes": [
+                "ARITH-K3-BRAUER-PRODUCT-FORMULA"
               ],
               "mapping_kind": "exact-statement"
             }

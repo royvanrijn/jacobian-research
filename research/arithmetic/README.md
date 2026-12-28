@@ -3234,6 +3234,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Sharp asymptotic growth of geometric Brauer invariants of a fixed K3 surface | Internal result | proved | [Source](K3_BRAUER_GROWTH.md) |
 | The same growth exponents for the arithmetic transcendental quotient | Internal result | proved | [Source](K3_BRAUER_GROWTH.md) |
 | Uniform degree exponent 1/10 for Hodge-generic rank-one K3 surfaces | Internal result | proved | [Source](K3_BRAUER_GROWTH.md) |
+| The joint image of rank-one K3 surfaces with a common spinor character | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
+| Simultaneous Brauer growth for arbitrary fixed K3 tuples | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
+| A spinor correction to simultaneous Brauer growth in rank one | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
+| Uniform simultaneous Brauer growth over bounded ground-field degree | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
 | K3 recognition from a single residual representation or Frobenius traces | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | Two limits on the pairing in K3 congruences | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | A polynomial count of K3 Hodge partners and congruent K-forms | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
@@ -3302,7 +3306,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An explicit infinite sequence of pairwise Hodge-unrelated quartics | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
 | Conditional Hodge and Tate conjectures for products of the certified quartics | Internal result | conditional | [Source](ZHENG_QUARTIC.md) |
 
-**Computed obligations:** 280 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 281 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3531,6 +3535,7 @@ Scope limits:
 - For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.
 - All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 - For a fixed K3 the maximum of the invariant geometric Brauer order through extension degree D has a leading constant. The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.
+- For r pairwise Hodge-nonisomorphic rank-one K3 surfaces with scalar endomorphisms, the coefficient of log D / log log D after (log D)/10 in the simultaneous log maximum is (r−1) log 2 / (2100r). Only the uniform version uses the dimension-1024 input. For arbitrary fixed tuples the joint Hodge group and its maximal cover determine both coefficients.
 - For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.
 - For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.
 - The K3 isogeny count uses geometric classes over all model fields of degree ≤ D together. It covers all rational Hodge isomorphisms on the transcendental parts. The small isogeny is between abelian varieties and need not realize the given similarity.
@@ -3728,6 +3733,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](HECKE_UNIFORM_KUMMER_EXPONENT.md) — VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT
 - **verification / open:** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](UNIFORM_K3_BRAUER.md) — VERIFY-ARITH-K3-UNIFORM-BRAUER
 - **verification / open:** [Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.](K3_BRAUER_GROWTH.md) — VERIFY-ARITH-K3-BRAUER-GROWTH
+- **verification / open:** [Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.](K3_SIMULTANEOUS_BRAUER_GROWTH.md) — VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER
 - **mathematical / open:** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The nonzero diagonal now admits full precision at 61, 8689, infinity and an infinite set starting with 19 and 9491. Can the extra places have positive density or density one? Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.](HECKE_KUMMER_INFINITE.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
 - **verification / open:** [Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.](HECKE_KUMMER_19.md) — VERIFY-ARITH-HECKE-KUMMER-431-19
