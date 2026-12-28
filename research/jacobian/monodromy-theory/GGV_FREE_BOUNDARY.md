@@ -13,8 +13,11 @@ The following restrictions apply to a solution with \(k\ne0\).
 
 * [Descending from infinity](#descending-from-the-leading-coefficient)
   determines \(A\) for each \(u\) and leading root. For \(d\ge10\),
-  \(u\) must have an index strictly between \((d+1)/3\) and \(d\).
-  The borderline case gives a nonzero resultant in \(d\).
+  the [largest index](#a-bound-from-the-largest-intermediate-index)
+  \(m<d\) present in \(u\) satisfies \(m/d\ge2/5\), strictly for
+  \(b=a\). If \(a=n=0\) then \(m/d\ge3/7\). The second step has a
+  [limit at every derivative order](#why-more-derivatives-alone-do-not-continue-the-second-step)
+  for general boundary values.
 * At 3, for \(3\mid j\), a nonzero constant requires \(a\ne0\)
   and \(b\) close to **\(2a\)**. This also holds for \(j\equiv1\bmod3\)
   if \(n=0\).
@@ -97,9 +100,7 @@ Let \(d\ge10\), \(h=\lfloor(d+1)/3\rfloor\). For any solution of
            k\ne0 \quad\Longrightarrow\quad
            u_i\ne0\ \text{for some } h<i<d .
 \]
-This holds for both leading roots and arbitrary \(a,b,n\). At
-\(d=80+96s\) it requires an index from \(28+32s\) through \(79+96s\).
-The index \((d+1)/3\) suggested by the dyadic cubic is too low by
+This holds for both leading roots and arbitrary \(a,b,n\). The index \((d+1)/3\) suggested by the dyadic cubic is too low by
 itself, even allowing **every** coefficient below it.
 
 *Proof.* Make \(u\) monic. Write \(t=1/\alpha-1\), so
@@ -277,6 +278,404 @@ The resultant uses the forced gap in \(u\). For general support the
 row of offset \(4g\) also contains products of other coefficients.
 The same univariate polynomial cannot be read off that row without
 eliminating them.
+
+## A bound from the largest intermediate index
+
+**Theorem (two fifths and a second step).**
+Let \(d\ge10\) and \(k\ne0\) in (40)–(41), in characteristic zero.
+For either leading root put \(m=\max\{i<d:u_i\ne0\}\). Then
+\[
+  \boxed{\quad 5m\ge2d,\qquad
+    5m>2d\ \text{if }b=a,\qquad
+    7m\ge3d\ \text{if }a=n=0.\quad}                              \tag{66}
+\]
+Also \(5m=2d+1\) requires \(n\ne0\). For example \(d=80\) now
+requires \(m\ge32\), or \(m\ge33\) at the strict boundary.
+
+When the cubic term can be absorbed in \(A\), the first step
+introduces two polynomials \(f,Y\). A differential combination
+of them cancels the first power of \(1/V\), where \(V\) is monic of
+degree \(d\). For \(5m\le2d+1\) the second power gives
+**exactly** degree \(5m-2d\) regardless of the lower support.
+A second combination cancels two powers when \(a=n=0\). The next
+proposition identifies an obstruction to making this second
+cancellation universal.
+
+For comparison, (7) on p. 3 of the 12 December 2026 draft
+[Reading the Jacobian equation from both ends](https://www.davidazofeifa.com/blog/the-jacobian-conjecture-for-n-2/abel-coefficients.pdf?v=86719E8A901B1BD1CC972A49)
+requires both \(2d-2,2d-1\) in the semigroup of gaps in the strict
+model, by the weights of the descending pivots. For example, take
+\(d=18\) with positive intermediate indices two through seven.
+The gaps \(11,12\) give \(34,35\), yet \(7/18<2/5\). No support
+criterion or sufficiency assertion from that draft is used here.
+
+### Two small polynomials
+
+*Proof.* By the [first descent](#descending-from-the-leading-coefficient)
+we can assume
+\[
+             (d+1)/3<m<d/2,\qquad p=3m-d\ge2 .
+\]
+Keep \(u\) monic and \(3t^2=4d\). Use fresh letters in this proof.
+Put
+\[
+ \begin{gathered}
+ H=3t(t+1),\quad c=3t(t+2)/2,\quad h=3(3t+2)(t+1)-c,\quad
+ e=6(t+1)^2,\\
+ M=(2nx-3a^2)/4,\qquad L=(a^3-anx+\ell x^2)/4,\\
+ K=(3a^4-4a^2nx+2a\ell x^2+n^2x^2-4kx^3)/16 .
+ \end{gathered}
+\]
+Choose \(V,W,R\) by
+\[
+  u=V+W+a/2,\qquad (D-d)V=H W,\qquad
+                   (1+t)A=V^2+R+M .
+\]
+Solving gives \(V_i=H[x^i](u-a/2)/(H-d+i)\) with \(H-d=3d+3t>0\).
+Thus \(V-x^d\) has degree at most \(m\), \(V_1=W_1=0\),
+and \(\deg W=m\). We have \(\deg R\le2m\). Indeed, through
+offset \(d\) only the linear terms in (58) can occur, since
+\(2(d-m)>d\). At offset \(d\) replace \(u_0\) by \(b-a/2\)
+to include the term in \(a\). These rows give exactly the coefficients
+of \(V^2/(1+t)\). For \(d<q<2(d-m)\) there is no contribution
+by the weights after (59), since \(2(d-m)<2d-1\).
+
+Define polynomials \(f,Y\) and auxiliary expressions \(P,Q\) by
+\[
+\begin{aligned}
+ DR+cR&=(h+c)W^2+\big((h+c)/3-c-D\big)M+e f,\\
+ P&=W^3-WR-L,\qquad Y=Vf-P,\\
+ Q&=R^2/4-3RW^2/2+W^4/4-MW^2-LW-K .
+\end{aligned}
+\]
+Substitution in (40) gives \(\mathcal E/12=VY-Q+(R+M)f\). Hence
+\[
+              Vf=P+Y,\qquad VY=Q-(R+M)f .                       \tag{67}
+\]
+Initially \(\deg f\le2m\), so the second equation gives
+\(\deg Y\le4m-d\), and the first gives \(\deg f\le p\).
+In particular the coefficient of degree \(2m\) in \(R\) is
+\((h+c)W_m^2/(c+2m)\). Here \(c>0\) at both roots.
+
+### Cancellation at infinity
+
+Use the formal variable \(z=1/V\) at infinity. Solving (67) gives
+\[
+ f=\frac{zP+z^2Q}{1+z^2(R+M)},\qquad Y=zQ-z(R+M)f,\qquad
+                      Dz=-dz-HWz^2 .                             \tag{68}
+\]
+These expansions are valid since \(2m<2d\). The derivation uses the
+displayed equation for \(DR\), with \(f\) expanded by (68).
+
+Assign weights \(1,2,2,3,4,-1\) to \(W,R,M,L,K,z\) respectively,
+preserved by \(D\). Then \(f,Y\) have weights \(2,3\).
+For a polynomial expression of weight \(j\) in these jets the
+coefficient of \(z^r\) has degree at most \((j+r)m\) in \(x\).
+A factor from \(M,L,K\), including derivatives, saves at least
+\(2m-1,3m-2,4m-3\) respectively. After multiplication by \(z^r\)
+the bound decreases by \(rd\), so higher powers eventually have
+arbitrarily negative degree. All degree estimates refer to the
+Laurent expansion after substitution. A nonzero polynomial cannot
+have negative degree there.
+
+For a polynomial \(T(i,j)\) write \(T(D_1,D_2+d)(W,f)\) for
+the bilinear operation replacing \(i^r j^s\) by
+\((D^rW)(D+d)^s f\). Set
+\[
+\begin{aligned}
+ T(i,j)&=(i+j-2h)(4i-j-h/2)+4(h+c)(i-j-c),\\
+ G&=(D+d-2h)(D+d+2c)Y-T(D_1,D_2+d)(W,f).
+\end{aligned}                                                     \tag{69}
+\]
+This is a polynomial of weight three. At \(M=L=K=0\), its
+coefficient of \(z\) vanishes identically in the formal jets.
+Here and below setting the parameters to zero only selects the
+part without those factors in (68).
+
+For explicit verification let \(D_0\) advance the \(W\) jets and
+send \(R\) to \((h+c)W^2-cR\). With the parameters dropped start
+the first two coefficients of \(f,Y\) at \((P,Q),(Q,-RP)\).
+For each derivative replace a pair \((B,C)\) by
+\[
+   \left((D_0-d)B,\ (D_0-2d)C+eP\,\partial_R B-HWB\right).        \tag{70}
+\]
+For the first coefficient (69) reduces to
+\((D_0-2h)(D_0+2c)Q-T(D_1,D_2)(W,P)=0\), by expansion,
+where both slots now use \(D_0\). One can find \(T\) by matching
+the coefficients of \(R,W,DW,D^2W\) with a general quadratic
+in \(i,j\).
+For the second use (70) twice, then substitute
+\(D^i W=m^i,\ R=(h+c)/(c+2m)\) to extract the top coefficient
+with \(W_m\) removed. The result is
+\[
+ \frac{27(t+1)C(m,t)}{16(4m+3t^2+6t)^2},                        \tag{71}
+\]
+where
+\[
+ \begin{aligned}
+ C={}&-(1664t+1216)m^3\\
+   &+(3744t^3+6704t^2+6912t+2944)m^2\\
+   &-(10872t^5+41028t^4+67072t^3+56064t^2+24960t+5056)m\\
+   &+3294t^7+14841t^6+34512t^5+53064t^4\\
+   &\hspace{12mm}+55584t^3+36816t^2+13824t+2304 .
+ \end{aligned}
+\]
+For \(m\le2d/5\) substitute \(m=d(2-q)/5\), \(d=3t^2/4\).
+The resulting polynomial has positive nonzero coefficients in \(q,t\)
+and a positive constant. Substitution of \(t=-3-s\) instead gives
+negative nonzero coefficients in \(q,s\) and a negative constant.
+Thus (71) never vanishes in this range. For \(m=(2d+1)/5\)
+the same sign test uses \(m=(3t^2+2)/10\) and \(t=\pm(3+s)\).
+
+The first power contributes at most \(2m+1-d\), strictly below
+\(5m-2d\) since \(p\ge2\). Powers from the third on contribute
+at most \(6m-3d\). Thus for \(5m\le2d+1\) we have
+\[
+                   \deg G=5m-2d                                  \tag{72}
+\]
+with leading coefficient (71) times \(W_m^5\). This proves the
+first inequality of (66).
+
+### The first two Taylor coefficients
+
+Since \(V_1=W_1=0\) and \(R_1=(t+1/2)n\), we have \(f_1=tn/4\)
+and \(Y_1=V_0 f_1+W_0R_1-an/4\). Thus
+\[
+ [x]G=(1+d-2h)(1+d+2c)Y_1-T(0,d+1)W_0 f_1 .
+\]
+It vanishes if \(n=0\), excluding \(5m=2d+1\) then. If \(5m=2d\),
+\(G\) must be a nonzero constant. In particular \(a,b\) cannot
+both vanish, since then \(V_0=W_0=R_0=f_0=Y_0=0\).
+At \(b=a\), (41) forces \(n\ne0\), and the linear coefficient is
+\[
+ -\frac{an}{64(3t+4)}
+  (135t^6-1314t^5-8880t^4-17856t^3-15808t^2-6112t-704).
+\]
+The parenthesis is positive at \(t=-3-s\) for \(s\ge0\) by
+expansion. This also excludes an irrational positive root by
+conjugation. A rational \(t\) must be integral by \(3t^2=4d\),
+and \(5\mid d\) forces \(5\mid t\), impossible modulo five.
+This proves the strict inequality.
+
+### A second cancellation and its limit
+
+Write \(W^{[i]}=D^i W\) and likewise for the other jets. Use the
+following 33 differential monomials of weight four, with nonnegative
+indices of total at most three in each product.
+\[
+ R f^{[i]},\qquad W^{[j]}Y^{[i]},\qquad
+ W^{[j]}W^{[l]}f^{[i]}\ (j\le l),\qquad
+ f^{[i]}f^{[j]}\ (j\le i).
+                                                                    \tag{73}
+\]
+The two cancellation conditions are linear. At \(M=L=K=0\),
+form a matrix whose columns are the coefficients of \(z,z^2\)
+of (73) by (70), in the independent variables
+\(R,W,W^{[1]},W^{[2]},W^{[3]}\). A product of two \(f\) jets
+uses just the two first coefficients multiplied together in the
+\(z^2\) row. There is a unique linear combination \(J_*\)
+cancelling both powers with coefficient one on \(W^2 f^{[3]}\).
+
+Here are the exact matrix certificate and evaluation, implemented in
+[differential_descent](verify_ggv_free_boundary.py). Order the 39
+nonempty rows lexicographically by the exponents of \(z\) and then
+the five displayed variables. Delete rows \(21,25,26,28,32,34,35\)
+numbered from zero and the column \(W^2 f^{[3]}\). Up to sign the
+determinant is
+\[
+           1255242384360(t+1)^{16}(3t+2)(21t+10).
+\]
+Solve on these rows with right side minus the deleted column.
+The coefficients are polynomials in \(t\) over the rationals and
+substitution gives zero on all 39 rows. This checks existence and
+uniqueness for both leading roots. The coefficients on
+\(Rf,WY,W^2f,f^2\), the only terms contributing at zero, are
+respectively
+\[
+\begin{aligned}
+ &-3t(3t+4)(3339t^4+8856t^3+8650t^2+3760t+640)/8,\\
+ &-3t(15291t^5+65271t^4+112236t^3+97364t^2+42688t+7680)/8,\\
+ &3(12933t^6+52515t^5+85578t^4+70794t^3+30526t^2+6064t+320)/2,\\
+ &3(t+1)(10557t^5+32121t^4+37632t^3+21352t^2+5788t+560)/2 .
+\end{aligned}
+\]
+This is an exact calculation over \(\mathbb Q(t)\), independent of
+the degree of the input polynomials.
+
+Now take \(a=n=0\). Then \(M=0\) and \(b\ne0\) by (41).
+At zero substitute \(V_0=Hb/(H-d),\ W_0=b-V_0,\ R_0=(1+t)b^2-V_0^2\)
+and use the defining formulas for \(f,Y\). This gives
+\[
+\begin{aligned}
+ J_*(0)&=\frac{3b^4t^4}{16(t+1)(3t+4)^4}\big(
+ 21870t^9+149202t^8+404937t^7+503439t^6+129774t^5\\
+ &\hspace{35mm}-425456t^4-588000t^3-351312t^2-106144t-13440\big).
+\end{aligned}
+\]
+The parenthesis has all positive coefficients at \(t=3+s\) and all
+negative at \(t=-3-s\), hence \(J_*\ne0\).
+
+On the other hand (68) and the two cancellations give
+\[
+ \deg J_*\le\max(2m+2-d,\ 3m+2-2d,\ 7m-3d).
+\]
+Indeed each of the first two powers must now contain \(L\) or
+\(K\) or one of their derivatives, saving at least \(3m-2\).
+If \(7m<3d\) and \(d\ge14\), every entry is negative, impossible.
+For \(10\le d<14\), (43) below forces \(3\mid d\) since
+\(a=n=0\). At \(d=12\) the only candidate \(m=5\) has
+\(5m=2d+1\), already excluded. This proves (66). \(\square\)
+
+## Why more derivatives alone do not continue the second step
+
+Keep \(d\ge10,\ 3t^2=4d\) and characteristic zero. The obstruction
+persists at **every finite derivative order**.
+Keep the four types in (73), remove the cap on total order, and
+allow \(M f^{[i]}\) as well. Take \(M\) to be one independent
+monomial with \(DM=jM\), for either \(j=0,1\). These cover the
+constant and linear parts separately. Work with scalar coefficients
+over any such field containing \(t\), and combine
+identical monomials. Consider the following sufficient tests
+for removing the large terms in the weight-four estimate.
+\[
+ [z]_{M=L=K=0}=0,\qquad [z^2]_{M=L=K=0}=0,\qquad
+                  [zM]_{L=K=0}=0.                               \tag{74}
+\]
+They are identities in \(R,W,DW,\ldots\) using (68). The last test
+matters because a factor of \(M\) in the first power still allows
+degree \(3m+j-d\). The first two tests alone would suffice for
+the degree estimate with \(M=0\).
+
+**Proposition (no universal weight-four cancellation).**
+The only finite linear combination above passing (74) is zero.
+In particular, changing the coefficients with \(m,d\) or allowing
+higher derivatives in (73) does not give the same degree argument
+for general boundary data. The tests impose identities before
+specializing the jets to an actual solution. This distinction
+leaves room for an argument using other equations on those jets.
+
+*Proof.* First take the combination \(J_*\) itself. In the first
+coefficient let \(B,C\) denote the part independent of \(M\)
+and the coefficient of \(M\), respectively, with \(L=K=0\).
+Start \(C\) for \(f,Y\) at \(0,-W^2\). Differentiation replaces
+\(C\) by
+\[
+ (D_0+j-d)C+\big((h+c)/3-c-j\big)\partial_R B .
+\]
+In \(J_*\) this gives coefficient **20** on \((DW)^3\) and no
+\(D^3W\) term. A correction from \(M D^i f\) contributes
+\((D_0-d)^i P\) with \(L=0\). For the largest \(i\ge3\) used,
+the coefficient on \(D^i W\) is \(3W^2-R\), so its multiplier
+would have to vanish. Terms with \(i<3\) cannot supply \((DW)^3\).
+Together with uniqueness in (73) this proves the claim through
+order three. Corrections alone are independent by their highest
+jets, including \(P\ne0\) at order zero.
+
+### Highest derivative terms
+
+Suppose now that the largest total order is \(N>3\). Grade the
+independent jets \(W^{[i]}\) by \(i\), with \(R\) of grade zero.
+For grade \(N\) in (74), derivatives act only on the \(W\) jets.
+Indeed (68) and the \(DR\) equation introduce no derivatives of
+\(W\) when differentiating \(z,M,R\). Denote this highest-grade
+derivation by \(\partial\). Write the order-\(N\) combination as
+\[
+ A_* R D^N f+B(W,Y)+C(W,W,f)+E(f,f)+F_* M D^N f .
+\]
+Here \(B,C,E\) are multilinear differential operators with
+homogeneous symbols of degree \(N\), symmetric in repeated slots.
+For example \(B(x,y)=\sum b_{il}x^iy^l\) denotes
+\(\sum b_{il}D^iW D^lY\). To read the symbols of products,
+substitute \(W=\sum u_i\) with \(\partial u_i=x_i u_i\) and
+compare the coefficient of the product of distinct \(u_i\).
+This gives the average over the assignments of the \(x_i\) to
+the slots, after dividing by the factorial of the number of inputs.
+
+In the last test of (74) we get
+\[
+             F_*\partial^N(W^3-RW)-B(W,W^2)=0
+\]
+where the operators now use \(\partial\). Thus \(F_*=0\).
+Writing \(S=x_1+x_2+x_3\) gives
+\(\sum_i B(x_i,S-x_i)=0\). For fixed \(S\) the polynomial in
+one argument is affine, by differentiating in \(x_1,x_2\) with
+\(x_3=S-x_1-x_2\). Thus \(B(x,y)=b_*(2x-y)(x+y)^{N-1}\).
+In the first test use \(P,Q\) from (68) at zero parameters.
+The coefficient of \(R^2\) gives \(b_*=2A_*\), and the other
+two coefficients give
+\[
+ C(W,W,W)=A_*\partial^N W^3,\qquad
+ C(W,W,W^3)=\tfrac15 A_*\partial^N W^5 .
+\]
+They have the unique symmetric-in-the-first-two-slots solution
+\[
+                  C(x,y,u)=A_*(2x+2y-u)(x+y+u)^{N-1}.
+\]
+Substitution proves existence. For uniqueness take the difference
+of two symbols and call its restriction to \(u=S-x-y\) the
+polynomial \(g(x,y)\). On both triples and quintuples with sum
+\(S\), the sum of \(g(x_i,x_l)\) over unordered pairs vanishes.
+Appending two zeros to a triple makes the sum of \(g(x_i,0)\)
+constant, so \(g(x,0)\) is affine. The triple and quintuple
+with only one nonzero entry force \(g(0,0)=g(S,0)=0\).
+Work over the rational function field in \(S\), so \(g(x,0)=0\).
+
+On the quintuple apply
+\((\partial_{x_1}-\partial_{x_2})(\partial_{x_3}-\partial_{x_4})\),
+which preserves the sum. The fifth entry leaves the first four
+free. The mixed derivative \(g_{xy}\) has zero rectangular
+difference, so it is a sum of a function of \(x\) and one of \(y\)
+(set the second and fourth arguments to zero). By symmetry and
+the boundary just proved, integration gives
+\(g(x,y)=xG_0(y)+yG_0(x)\) with \(G_0(0)=0\). The pair sum is now
+\(\sum_i(S-x_i)G_0(x_i)=0\). Again \((S-x)G_0(x)\) is affine.
+It vanishes at zero and at \(S\), proving uniqueness.
+
+Consequently the highest terms other than \(E\) are those of
+\(A_* D^{N-1}U\), where
+\[
+ U=R Df+4(DW)Y-2W DY+4W(DW)f-W^2Df .
+\]
+At grade one in the first two tests \(U\) vanishes, by substituting
+\((P,Q),(Q,-RP)\) for the two pairs in (70) and holding \(R\)
+fixed under \(\partial\). Thus the second test at grade \(N\)
+leaves \(E(P,P)=0\). Its \(R^2\) coefficient \(E(W,W)=0\)
+forces the symmetric symbol \(E\) to be zero.
+
+### The next derivative terms
+
+Subtract \(A_*D^{N-1}U\). In the parameter-free tests derivatives
+of \(R\) can be removed using \(DR=(h+c)W^2-cR+ef\).
+Every term where this is used has total order at most \(N-1\)
+and remains in the four types (73). We test the coefficient of
+the **single** jet \(W^{[N-1]}\), with all other positive jets
+zero. For the subtracted expression this coefficient is just
+\(A_*\partial_W\) of the pair of coefficients of \(U\) computed
+by (70). Indeed that pair has grade zero, and all \(N-1\)
+derivatives must hit the same \(W\).
+
+For a pair of coefficients of the single jet, take in its first
+entry the coefficients on \(W^4,RW^2,R^2\), and in its second
+those on \(W^5,RW^3,R^2W\), in that order. The linear functional
+with row
+\[
+                        (3,-11,-21,16,12,0)
+\]
+kills the contribution from every remaining term. To verify this,
+multiply pairs by a scalar componentwise and use
+\(P_*=P,\ Q_*=Q\) at zero parameters. The only possible pairs are
+\[
+\begin{gathered}
+ R\partial_W(P_* , Q_*),\quad (Q_*,-RP_*),\quad
+ W\partial_W(Q_*,-RP_*),\\
+ W(P_*,Q_*),\quad W^2\partial_W(P_*,Q_*),\quad
+ (0,P_*\partial_W P_*).
+\end{gathered}
+\]
+All derivatives must be on one factor to contribute. In contrast
+the same functional on \(\partial_W\) of the pair of \(U\) gives
+\(1620(t+1)^2\) by (70). Hence \(A_*=0\), contradicting the
+presence of an order-\(N\) term. \(\square\)
 
 ## The exceptional ratio at three
 
@@ -700,8 +1099,10 @@ descent theorem and avoid (51) at every dyadic place. For example,
 the leading term might first attain the norm strictly after
 \(\nu=\epsilon o\), or the scaled boundary values could be too
 large. The argument at three makes no assumption that \(n\)
-disappears in this degree class. A further elimination would have
-to control the contributions of indices \(h<i<d\) in (58)–(63).
+disappears in this degree class. For \(2/5\le m/d<1/2\) it remains to use (67)
+on actual polynomial jets or find a cancellation outside (74).
+At \(m/d\ge1/2\) the quadratic terms can already reach offset
+\(d\) in the construction of \(V\).
 For \(n=0\), (51) is unavailable and (43) still permits the
 boundary ratio near two. These polynomial tests alone do not
 exclude any geometric sheet label.
@@ -714,8 +1115,12 @@ From the repository root with Python 3.12.3 and SymPy 1.14.0 run
 
 The [symbolic checks](verify_ggv_free_boundary.py) cover the jets,
 (42), the pivots, cubic factorization, sparse residual and resultant,
-the two decompositions of (40), the fourth row, both balance
-equations and the additional precision in (64). A tied degree-80
+the change of variables (67), (69)–(72), the linear jet, the
+rank minor and all cancellation rows of (73), the constant term,
+the correction in (74), and both evaluations of the single-jet
+functional. They also cover the two parity decompositions of (40),
+the fourth row, both balance equations and the additional precision
+in (64). A tied degree-80
 example passes (56)–(57) and fails (65) in degree 214. The sign
-induction, degree and valuation arguments are written proofs.
+induction, degree, symbol and valuation arguments are written proofs.
 All checks are internal.

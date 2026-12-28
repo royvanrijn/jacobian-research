@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2991 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2992 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-318 scoped comparisons name 864 DAG nodes, including 376 of 8309 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+318 scoped comparisons name 864 DAG nodes, including 376 of 8310 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2513,6 +2513,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Rationally almost periodic sequences, polynomial multiple recurrence and symbolic dynamics](https://arxiv.org/abs/1611.08392) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BUDGET-PATTERNS |
 | [Ray class groups and governing fields](https://pmb.centre-mersenne.org/item/10.5802/pmb.a-56.pdf) | paper | source_read | not retained; citation/application boundary recorded | 7 uses; ARITH-D5-QUINTIC-RAY-RECIPROCAL-SPLITTING-PATTERNS, ARITH-D5-QUINTIC-SELMER-COMPATIBLE-AND-INCOMPATIBLE-FAMILIES, ARITH-INERT-PRIME-SELMER-EXACT-CHARACTER-GROWTH, ARITH-MORDELL-INERT-PRIME-EXACT-CUBIC-RAY-SELMER, ARITH-TWISTED-DIHEDRAL-COMPOSITA-MOMENT-TRANSFER, EXT-ARITH-NARROW-RING-CLASS-ARTIN-AND-UNIT-KERNEL, EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL, EXT-ARITH-RING-CLASS-FIELD-ARTIN |
 | [Reading OpenAI’s proof of the extended Riemann hypothesis](https://hexagonmath.org/pdf/2612.01637v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-FULL-JET-PROJECTION-OBSTRUCTION |
+| [Reading the Jacobian equation from both ends](https://www.davidazofeifa.com/blog/the-jacobian-conjecture-for-n-2/abel-coefficients.pdf?v=86719E8A901B1BD1CC972A49) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-GGV-LARGEST-INDEX |
 | [Real Algebraic Sets](https://perso.univ-rennes1.fr/michel.coste/polyens/RASroot.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-SEMIALGEBRAIC-GRAPH-AND-PUISEUX-ENDS, PIS-THREE-CELL-CONNECTED-ALGEBRAIC-END-RIGIDITY |
 | [Real forms of some Gizatullin surfaces and Koras-Russell threefolds](https://algebra.dmi.unibas.ch/bot/publmat.pdf) | paper | source_read | [foundations/extended-geometry/quadric_orbit_sources/blanc_bot_poloni2023.pdf](foundations/extended-geometry/quadric_orbit_sources/blanc_bot_poloni2023.pdf) :: Theorems3.5-3.6 printed860-862; Lemma3.9 printed863-864 | 1 uses; HOD-CLASSICAL-QUADRATIC-AUT-GENERATION, HOD-REDUCED-ALL-AUT-WORDS, SRC-HOPF-QUADRATIC-AUTOMORPHISM-GENERATION-BBP2023 |
 | [Real homotopy theory of semi-algebraic sets](https://arxiv.org/abs/0806.0476v3) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |

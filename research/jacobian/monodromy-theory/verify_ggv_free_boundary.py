@@ -131,6 +131,171 @@ def descent():
                     - 8639*d0**3-2562*d0**2+1827*d0-64), "resultant")
 
 
+def differential_descent():
+    """Formal jets in z=1/V. The certificate uses only the first two powers."""
+    from sympy import Matrix, cancel
+    from sympy.polys.matrices import DomainMatrix
+
+    d = 3*t**2/4
+    c = 3*t*(t+2)/2
+    h = 3*(3*t+2)*(t+1)-c
+    H = 3*t*(t+1)
+    e = 6*(t+1)**2
+    V, W, R, F, ell, k = symbols("V W R F ell k")
+    M = (2*n*x-3*a**2)/4
+    L = (a**3-a*n*x+ell*x**2)/4
+    K = (3*a**4-4*a**2*n*x+2*a*ell*x**2+n**2*x**2-4*k*x**3)/16
+    B = ((h+c)/3-c)*M-x*diff(M, x)
+    A = (V**2+R+M)/(t+1)
+    u = V+W+a/2
+    DA = (2*V*(d*V+H*W)+(h+c)*W**2-c*R+B+e*F+x*diff(M, x))/(t+1)
+    P = W**3-W*R-L
+    Q = R**2/4-3*R*W**2/2+W**4/4-M*W**2-L*W-K
+    zero(cancel(equation(A, u, DA, n, ell, k)
+                - 12*(V*(V*F-P)-Q+(R+M)*F)), "quadratic in V")
+
+    # Drop M,L,K for the largest weights. Keep the two z coefficients
+    # as a pair so that differentiating a jet never requires division.
+    W1, W2, W3 = symbols("W1 W2 W3")
+    jets = W, W1, W2, W3
+    P, Q = (p.subs({a: 0, n: 0, ell: 0, k: 0}) for p in (P, Q))
+
+    def D0(p):
+        return (sum(diff(p, i)*j for i, j in zip(jets, jets[1:]))
+                + diff(p, R)*((h+c)*W**2-c*R))
+
+    def advance(pair):
+        p, q = pair
+        return (expand(D0(p)-d*p),
+                expand(D0(q)-2*d*q+e*P*diff(p, R)-H*W*p))
+
+    f, y = [(P, Q)], [(Q, -R*P)]
+    for _ in range(3):
+        f.append(advance(f[-1]))
+        y.append(advance(y[-1]))
+
+    def G(ff, yy):
+        p, q, r = ff[:3]
+        dp, ddp = q+d*p, r+2*d*q+d**2*p
+        T = (4*W2*p+3*W1*dp-W*ddp
+             + (4*c-9*h/2)*W1*p-(4*c+5*h/2)*W*dp
+             + (h**2-4*c*(h+c))*W*p)
+        return yy[2]+2*(d+c-h)*yy[1]+(d-2*h)*(d+2*c)*yy[0]-T
+
+    G1, G2 = (G([i[j] for i in f], [i[j] for i in y]) for j in (0, 1))
+    zero(G1, "G first power")
+    m, s, q = symbols("m s q")
+    lead = {W: 1, W1: m, W2: m**2, W3: m**3, R: (c+h)/(c+2*m)}
+    divisor = 27*(t+1)/(16*(4*m+3*t**2+6*t)**2)
+    cubic = cancel(G2.subs(lead)/divisor)
+    if Poly(cubic, m, t).degree_list() != (3, 7):
+        raise ArithmeticError("unexpected obstruction degrees")
+
+    def signs(p, expected, *variables):
+        poly = Poly(p, *variables)
+        if expected*poly.TC() <= 0 or any(expected*i <= 0 for i in poly.coeffs()):
+            raise ArithmeticError("failed coefficient sign check")
+
+    shifted = cubic.subs(m, d*(2-q)/5)
+    signs(shifted, 1, t, q)
+    signs(shifted.subs(t, -3-s), -1, s, q)
+
+    near = cubic.subs(m, (3*t**2+2)/10)
+    signs(near.subs(t, s+3), 1, s)
+    signs(near.subs(t, -3-s), -1, s)
+
+    # At zero the linear jets W_1 and V_1 vanish. G[1] is linear in n.
+    V0 = H*(b-a/2)/(H-d)
+    W0 = b-a/2-V0
+    M0 = M.subs(x, 0)
+    R0 = (1+t)*b*(b-2*a)-V0**2-M0
+    f0 = (c*R0-(h+c)*W0**2-B.subs(x, 0))/e
+    y0 = V0*f0-W0**3+W0*R0+a**3/4
+    R1 = (1+t)*n-n/2
+    f1 = ((1+c)*R1-expand(B).coeff(x, 1))/e
+    y1 = V0*f1+W0*R1-a*n/4
+    low = {W: W0, W1: 0, W2: 0}
+    linear = cancel(G([f1]*3, [y1]*3).subs(low))
+    polynomial = 135*t**6-1314*t**5-8880*t**4-17856*t**3-15808*t**2-6112*t-704
+    zero(cancel(linear.subs(b, a)+a*n*polynomial/(64*(3*t+4))), "strict linear jet")
+    zero(cancel(linear.subs(n, 0)), "linear jet with n zero")
+    signs(polynomial.subs(t, -3-s), 1, s)
+
+    # Make the 33 columns as actual formal differential monomials.
+    fs, ys = symbols("f0:4"), symbols("y0:4")
+    columns = []
+    for i in range(4):
+        columns.append(R*fs[i])
+        for j in range(4-i):
+            columns.append(jets[j]*ys[i])
+            columns.extend(jets[j]*jets[l]*fs[i] for l in range(j, 4-i-j))
+        columns.extend(fs[i]*fs[j] for j in range(min(i, 3-i)+1))
+
+    values = {var: z*p+z**2*q for var, (p, q) in zip(fs+ys, f+y)}
+
+    def coefficients(p):
+        return Poly(p.xreplace(values), z, R, *jets).as_dict()
+
+    cols = list(map(coefficients, columns))
+    rows = sorted(r for r in set().union(*cols) if r[0] in (1, 2))
+    mat = Matrix([[col.get(r, 0) for col in cols] for r in rows])
+    if mat.shape != (39, 33):
+        raise ArithmeticError("unexpected cancellation matrix")
+    j = columns.index(W**2*fs[3])
+    square = mat[[i for i in range(39) if i not in (21, 25, 26, 28, 32, 34, 35)], :]
+    rhs = -square[:, j]
+    square.col_del(j)
+    matrix = DomainMatrix.from_Matrix(square)
+    zero(matrix.det().as_expr()-1255242384360*(t+1)**16*(3*t+2)*(21*t+10),
+         "rank minor")
+    num, den = matrix.solve_den(DomainMatrix.from_Matrix(rhs))
+    vector = [cancel(i/den.as_expr()) for i in num.to_Matrix()]
+    for entry in vector:
+        Poly(entry, t, domain="QQ")
+    vector.insert(j, 1)
+    for i, val in enumerate(mat*Matrix(vector)):
+        zero(val, f"cancellation row {i}")
+    test = sum(p*i for p, i in zip(columns, vector))
+    at_zero = {R: R0, W: W0, W1: 0, W2: 0, W3: 0, fs[0]: f0, ys[0]: y0,
+               **dict.fromkeys(fs[1:]+ys[1:], 0)}
+    value = test.xreplace(at_zero).subs(a, 0)
+    nonzero = cancel(value*16*(t+1)*(3*t+4)**4/(3*b**4*t**4))
+    if Poly(nonzero, t).degree() != 9:
+        raise ArithmeticError("unexpected constant polynomial")
+    signs(nonzero.subs(t, 3+s), 1, s)
+    signs(nonzero.subs(t, -3-s), -1, s)
+
+    # Linear perturbation by M, with DM=j*M on each monomial.
+    j = symbols("j")
+    perturbation = ((h+c)/3-c-j)
+    first = {}
+    for variables, pairs, change in [(fs, f, 0), (ys, y, -W**2)]:
+        for i in range(4):
+            first[variables[i]] = change
+            change = expand(D0(change)+(j-d)*change+perturbation*diff(pairs[i][0], R))
+    correction = expand(sum(diff(test, v).subs(dict.fromkeys(fs+ys, 0))*first[v]
+                            for v in fs+ys))
+    zero(correction.coeff(W1, 3)-20, "missing cubic correction")
+    zero(diff(correction, W3), "third derivative in the correction")
+
+    # Arbitrary-order proof. At highest grade the two input pairs
+    # depend only on W and R. At the next grade use (70) for U.
+    def separator(pair):
+        a0, a1 = (Poly(p, W, R) for p in pair)
+        return (3*a0.nth(4, 0)-11*a0.nth(2, 1)-21*a0.nth(0, 2)
+                + 16*a1.nth(5, 0)+12*a1.nth(3, 1))
+
+    for i, pair in enumerate([(R*diff(p, W) for p in f[0]), y[0],
+                              (W*diff(p, W) for p in y[0]), (W*p for p in f[0]),
+                              (W**2*diff(p, W) for p in f[0]), (0, P*diff(P, W))]):
+        zero(separator(pair), f"single jet pair {i}")
+    U = [expand((R-W**2)*f[1][i]+4*W1*y[0][i]-2*W*y[1][i]+4*W*W1*f[0][i])
+         for i in range(2)]
+    for p in U:
+        zero(diff(p, W1), "highest jet of U")
+    zero(separator(diff(p, W) for p in U)-1620*(t+1)**2, "next grade of U")
+
+
 def index_two():
     y = symbols("y")
     P = (x*y**3+(4*x**3+14)*y**2+(16*x**5/3+32*x**2)*y
@@ -223,6 +388,7 @@ def dyadic():
 if __name__ == "__main__":
     jets()
     descent()
+    differential_descent()
     index_two()
     dyadic()
-    print("GGV jets, cubic descent, resultant, parity and lifted balance checks passed.")
+    print("GGV jets, cubic and differential descents, rank, resultant, parity and lifted balance checks passed.")
