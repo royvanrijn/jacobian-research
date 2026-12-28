@@ -174755,6 +174755,165 @@
             }
           ],
           "verification_note": "Uses the B6 transfer of the preprint’s §8 proof with a different repetition count. No numerical evaluation, listing procedure for transcendental targets or independent review."
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "title": "The mixed Cassels–Tate block for every negative twist in the inert progression",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The two r(t)-dimensional summands have alternating pairing with zero first diagonal and mixed block x(𝔟)+y(𝔞/(c)), with a/c³ a local ninth power at three.",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Extends the stable-line calculation without the Gu–Li basis or a rank assumption on the first ideal pairing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "locator": "Proposition (Uniform mixed pairing).** With entries in units of"
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "locator": "Pairing conventions and the basis, stable line and mixed block through (3), before specialization of evaluations"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+          "title": "Order-nine elements of the real quadratic tame kernel detect the mixed radical",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. For A=K₂(O_L)[3^∞] with L of discriminant −3t, the right kernel of the mixed block on Y≃A[3] identifies with 3A[9]. The order of A has the valuation of L(−1,χ_{−3t}).",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses finite-module duality and Wiles in Weibel VI.8.7, with VI.8.2. No audit of the main conjecture proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "locator": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-TEST",
+          "title": "An exact special-value test for rank zero and three-primary Sha of order nine",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Rank zero with Sha[3^∞]=C₃² iff v₃(L(−1,χ_{−3t}))=1. For the simultaneous rank-one double with trivial three-primary Sha impose exactly r(−6t)=0, using the accepted converse on the double.",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "No finiteness hypothesis on the first curve. No positive density for the valuation test is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "locator": "Theorem (Exact primary test).** On this whole progression,"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-POOL",
+          "title": "A ninth for the three simultaneous class-rank restrictions",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. Lower relative density at least 1/9 for (r(t),r(−3t),r(−6t))=(1,0,0).",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Reflected rank bound of Bhargava Corollary 30 and the doubled marginal only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "locator": "Proposition (Starting pool).** The lower proportion with"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Lower density for class ranks (1,0,0) at t, −3t, −6t",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16",
+              "sense": "lower",
+              "expression": "1/9"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-COUNT",
+          "title": "Two sufficient averages for the simultaneous complete primary groups",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). It is positive if the limsup mean cosine over cubic fields is below 1/2 or the limsup mean number of exact order-nine elements of K₂ of the reflected field is below 3/2.",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Only the implications are proved. The signed and order-nine estimates remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "locator": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
+          "title": "Cancellation and matched local data for the mixed pairing",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior.",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/three_primary_twists.gp",
+          "artifact_hash": "sha256:7dda87971a01d0b84c6d95c11976248bc7193d4fda20a857126f28942d80e0ca",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/three_primary_twists.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4, five certified triples with literal inputs, the two finite formulas and direct symbols at 31. No extrapolation.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+              "locator": "What the local data at three determine, equation (5) and the five controls"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -176269,6 +176428,12 @@
           "kind": "verification",
           "question": "Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.",
           "source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md"
+        },
+        {
+          "node": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+          "kind": "mathematical",
+          "question": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
+          "source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md"
         }
       ],
       "scope_notes": [
@@ -176542,7 +176707,8 @@
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
         "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
-        "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink."
+        "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
+        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 1/9. Positive density after excluding lifts is open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -176979,7 +177145,8 @@
         "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
         "GAP-ARITH-LONG-TWO-BRANCH-SIX",
         "VERIFY-ARITH-LONG-TWO-BRANCHES",
-        "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS"
+        "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
+        "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -535315,6 +535482,61 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-WILES-REAL-THREE-K2",
+        "title": "The odd special-value formula at −1 and the second étale cohomology group",
+        "scope": "For a totally real quadratic L, ℓ=3 and twist two, H² of O_L[1/3] with Z₃(2) coefficients is the three-primary part of K₂(O_L). H¹ and H² are finite and v₃(ζ_L(−1)) is the difference of their lengths, H² minus H¹. Wiles Theorem 1.6 as stated in Weibel VI.8.7 with VI.8.2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/weibel-kbook-vi.pdf",
+            "sha256": "efca16d77ed598735aa4e819be48d10d35bec0cf1b4138548f94f67922d40cd1",
+            "locator": "Chapter VI, §8, Theorem 8.2 and proof, Theorem 8.7 (Wiles), pp. 47–49"
+          }
+        ]
+      },
+      {
+        "id": "CERT-ARITH-HECKE-THREE-PRIMARY",
+        "title": "Five quadratic triples and the cancelling symbols at 31",
+        "scope": "For n=31,139,199,1399,5827 certify the three class groups, the positive fundamental unit modulo 27 and both finite sums. Check the corrected cube at 31 and the opposite contributions of the primes 2 and 23.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/three_primary_twists.gp",
+            "sha256": "7dda87971a01d0b84c6d95c11976248bc7193d4fda20a857126f28942d80e0ca",
+            "locator": "field, check_row, check_cancel and the five literal inputs in run"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+        "title": "Positive density for the simultaneous complete three-primary groups",
+        "scope": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+            "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+            "locator": "Open question (Positive density).** Prove positive lower density"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Bound the limsup of the mean cosine over cubic fields below 1/2, or the mean of the signed pairing sum W below 1/2. Fixed local data through 27 alone do not decide the scalar."
       }
     ],
     "implications": [
@@ -829251,6 +829473,108 @@
           "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
           "locator": "PQ5, projection retaining the mark and application of the B6 construction"
         }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-MIXED",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-MIXED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "locator": "The mixed block on the whole progression, (3)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-KERNEL",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-WILES-REAL-THREE-K2",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "locator": "Why the second Tate twist detects lifts, (4)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-EXACT",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "locator": "Proof of the exact primary test and finite formula (1)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-POOL",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-POOL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "locator": "Starting pool, reflected moments and the doubled exception"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-COUNT",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-TEST",
+          "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "locator": "Density and a signed cubic count, (6) and (7)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-EXAMPLES",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-TEST",
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "CERT-ARITH-HECKE-THREE-PRIMARY",
+          "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "locator": "What the local data at three determine and Exact controls and scope"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -862930,6 +863254,16 @@
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
                 "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
                 "ARITH-QUADRATIC-FIXED-MULTIPLIER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "III §3 and V §§1, 3 via the ideal evaluation and unit formulas",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-HECKE-THREE-PRIMARY-MIXED",
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
               ]
             }
           ],
@@ -924517,6 +924851,15 @@
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-GU-LI-TWISTS-RANKS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Theorem 1.1 at p=3, corank one on the double",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-THREE-PRIMARY-TEST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -949839,6 +950182,16 @@
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-CONSECUTIVE-LIFTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+                "ARITH-HECKE-THREE-PRIMARY-MIXED",
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968053,6 +968406,26 @@
                 "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
                 "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Corollaries 29 and 30 and their proofs, pp. 55–57",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+                "ARITH-HECKE-THREE-PRIMARY-POOL",
+                "ARITH-HECKE-THREE-PRIMARY-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Theorems 4 and 6, Proposition 8 and §16.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+                "ARITH-HECKE-THREE-PRIMARY-COUNT",
+                "ARITH-HECKE-THREE-PRIMARY-EXAMPLES"
+              ]
             }
           ]
         },
@@ -968840,6 +969213,83 @@
               "role": "context",
               "nodes": [
                 "ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIBEL-KBOOK-VI",
+          "title": "The higher K-theory of fields",
+          "citation": "Charles Weibel, The K-book, Chapter VI, author PDF, §8.",
+          "urls": [
+            "https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.VI.pdf"
+          ],
+          "resource_type": "book",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/weibel-kbook-vi.pdf",
+              "sha256": "efca16d77ed598735aa4e819be48d10d35bec0cf1b4138548f94f67922d40cd1",
+              "locator": "Chapter VI, §8, Theorem 8.2 and proof, Theorem 8.7 (Wiles), pp. 47–49"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Chapter VI, §8, Theorem 8.2 and proof, Theorem 8.7 (Wiles), pp. 47–49",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-WILES-REAL-THREE-K2",
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WILES-TOTALLY-REAL-1990",
+          "title": "The Iwasawa conjecture for totally real fields",
+          "citation": "Andrew Wiles, Annals of Mathematics 131 (1990), 493–540, Theorem 1.6 as stated in Weibel VI.8.7.",
+          "urls": [
+            "https://doi.org/10.2307/1971468"
+          ],
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Theorem 1.6, via the statement in Weibel VI.8.7",
+              "role": "context",
+              "nodes": [
+                "EXT-ARITH-WILES-REAL-THREE-K2",
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-JORDAN-KLAGSBRUN-POONEN-SKINNER-ZAYTMAN",
+          "title": "Statistics of K-groups modulo p for the ring of integers of a varying quadratic number field",
+          "citation": "Bruce Jordan, Zev Klagsbrun, Bjorn Poonen, Christopher Skinner and Yevgeny Zaytman, Tunisian J. Math. 2 (2020), 287–307, corrected author text of August 2025.",
+          "urls": [
+            "https://math.mit.edu/~poonen/papers/Kheuristic.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/jordan-klagsbrun-poonen-skinner-zaytman-kheuristic.pdf",
+              "sha256": "7c195cf1f6d4b4fa086678a85df0e3e2c5a4c41950894664f965580ce85898a7",
+              "locator": "Corrected author version of 17 August 2025, Theorems 1.2 and 9.4 and §9, pp. 2 and 13–16"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Corrected author version of 17 August 2025, Theorems 1.2 and 9.4 and §9, pp. 2 and 13–16",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-COUNT"
               ]
             }
           ]
@@ -1333661,6 +1334111,121 @@
             }
           ],
           "explanation": "Prescribed Hodge frames, denominator estimates, generating maps on every surface, marked exceptions and recursive bounds."
+        },
+        {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "90f2007c8d6434e2565fdeef22ee17bc86a69d4bf0e5bd5c765feeab6462df7b",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-THREE-PRIMARY-TEST",
+            "ARITH-HECKE-THREE-PRIMARY-MIXED",
+            "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+            "ARITH-HECKE-THREE-PRIMARY-POOL",
+            "ARITH-HECKE-THREE-PRIMARY-COUNT",
+            "ARITH-HECKE-THREE-PRIMARY-EXAMPLES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-ARITH-WILES-REAL-THREE-K2",
+            "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+            "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+            "CERT-ARITH-HECKE-THREE-PRIMARY"
+          ],
+          "gaps": [
+            "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"
+          ],
+          "explanation": "Uniform ideal evaluations, étale lifting obstruction, special-value test, finite controls, starting pool and signed counting criteria.",
+          "statements": [
+            {
+              "locator": "Theorem (Exact primary test).** On this whole progression,",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Exact primary test).** On this whole progression,",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Uniform mixed pairing).** With entries in units of",
+              "kind": "proposition",
+              "line": 66,
+              "title": "Proposition (Uniform mixed pairing).** With entries in units of",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-MIXED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)",
+              "kind": "lemma",
+              "line": 130,
+              "title": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Starting pool).** The lower proportion with",
+              "kind": "proposition",
+              "line": 328,
+              "title": "Proposition (Starting pool).** The lower proportion with",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-POOL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number",
+              "kind": "proposition",
+              "line": 338,
+              "title": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Positive density).** Prove positive lower density",
+              "kind": "open question",
+              "line": 397,
+              "title": "Open question (Positive density).** Prove positive lower density",
+              "nodes": [
+                "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/weibel-kbook-vi.pdf",
+          "sha256": "efca16d77ed598735aa4e819be48d10d35bec0cf1b4138548f94f67922d40cd1",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-WILES-REAL-THREE-K2"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Chapter VI, §8, Theorem 8.2 and proof, Theorem 8.7 (Wiles), pp. 47–49"
+        },
+        {
+          "path": "arithmetic/sources/jordan-klagsbrun-poonen-skinner-zaytman-kheuristic.pdf",
+          "sha256": "7c195cf1f6d4b4fa086678a85df0e3e2c5a4c41950894664f965580ce85898a7",
+          "role": "imported-source",
+          "claims": [
+            "ARITH-HECKE-THREE-PRIMARY-COUNT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Corrected author version of 17 August 2025, Theorems 1.2 and 9.4 and §9, pp. 2 and 13–16"
         }
       ]
     },

@@ -3515,8 +3515,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Hyperelliptic maps birational after every isogeny | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
 | Uniform exceptional cover for prescribed abelian quotients | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
 | Recursive bound with a whole solution as the fixed mark | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
+| The mixed Cassels–Tate block for every negative twist in the inert progression | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| Order-nine elements of the real quadratic tame kernel detect the mixed radical | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| An exact special-value test for rank zero and three-primary Sha of order nine | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| A ninth for the three simultaneous class-rank restrictions | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| Two sufficient averages for the simultaneous complete primary groups | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| Cancellation and matched local data for the mixed pairing | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 
-**Computed obligations:** 329 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 330 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3792,6 +3798,7 @@ Scope limits:
 - For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 - In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
 - A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
+- For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 1/9. Positive density after excluding lifts is open.
 
 Tracked obligations (computed states):
 
@@ -4047,5 +4054,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
+- **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

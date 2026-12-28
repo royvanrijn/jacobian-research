@@ -4652,7 +4652,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 329 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 330 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8163,6 +8163,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Hyperelliptic maps birational after every isogeny](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | For every complex abelian surface and every g≥2 a dense set in hyperelliptic moduli admits a generating unramified map equivariant for negation, birational onto its image after every target isogeny. Curves and maps can be taken over any algebraically closed subfield of C defining the surface. |
 | [Uniform exceptional cover for prescribed abelian quotients](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | For any fixed complex abelian target of dimension 1≤a≤g and g≥2, put c=ag−binom(a,2) and d=min(r,2g−1) for 1≤r≤2g+2 moving branches. For d<c the quotient locus lies in a proper closed algebraic subset of uniformly bounded total Segre degree. For d=c outside such a subset the normalized solutions are countable and dense with full symplectic derived Mumford–Tate group on any nonzero complement and no common simple factor between complement and target. |
 | [Recursive bound with a whole solution as the fixed mark](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | For the cover in PQ4 the total degree can be bounded recursively from g and r alone. One solution serves as mark and the common section uses 2g moving tuples plus the marked tuple, before taking fibres. |
+| [The mixed Cassels–Tate block for every negative twist in the inert progression](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. The two r(t)-dimensional summands have alternating pairing with zero first diagonal and mixed block x(𝔟)+y(𝔞/(c)), with a/c³ a local ninth power at three. |
+| [Order-nine elements of the real quadratic tame kernel detect the mixed radical](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. For A=K₂(O_L)[3^∞] with L of discriminant −3t, the right kernel of the mixed block on Y≃A[3] identifies with 3A[9]. The order of A has the valuation of L(−1,χ_{−3t}). |
+| [An exact special-value test for rank zero and three-primary Sha of order nine](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. Rank zero with Sha[3^∞]=C₃² iff v₃(L(−1,χ_{−3t}))=1. For the simultaneous rank-one double with trivial three-primary Sha impose exactly r(−6t)=0, using the accepted converse on the double. |
+| [A ninth for the three simultaneous class-rank restrictions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. Lower relative density at least 1/9 for (r(t),r(−3t),r(−6t))=(1,0,0). |
+| [Two sufficient averages for the simultaneous complete primary groups](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). It is positive if the limsup mean cosine over cubic fields is below 1/2 or the limsup mean number of exact order-nine elements of K₂ of the reflected field is below 3/2. |
+| [Cancellation and matched local data for the mixed pairing](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. |
 
 Tracked obligations (computed states):
 
@@ -8418,6 +8424,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
+- **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 
 ## Combinatorics
 
