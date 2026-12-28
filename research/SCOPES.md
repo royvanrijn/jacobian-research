@@ -117572,6 +117572,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The norm from vertex invariants is bijective onto unoriented edge invariants by a finite-length pushout. The scalar block uses the Steinberg corner.
 
+### ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT
+
+[Spherical coinvariants over the full characteristic-two trace disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the projective block and the spherical calculation. The eight quadratic twists establish sharpness separately. The global application only uses the nilpotence bound. Lean checks the matrix kernel and ideal identities with the stated hypotheses.
+
 ### ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS
 
 [Trace disks for both Weil extensions of the exceptional type](arithmetic/HECKE_WATKINS_WILD_TWO.md)
