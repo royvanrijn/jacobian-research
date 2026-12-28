@@ -4640,7 +4640,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 302 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 303 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8017,6 +8017,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Joint periods of the mixed Zheng family with the conductor-431 curve under the orbit bound](arithmetic/ZHENG_PERIODS.md) | proved | conditional | Assuming OpenAI Theorem 7.3, for r distinct primes in ZM2 the full comparison field of the paired quartics and cubic fourfolds over the algebraic numbers has transcendence degree 441r+1 with the common Tate period, or 441r+4 with E=[1,−1,1,−9,−8]. The twisted primitive field alone has transcendence degree 441r. |
 | [Normalized hypergeometric comparison matrices for both Zheng pencils](arithmetic/ZHENG_PERIODS.md) | proved | proved | For each algebraic 0<t<1, (1)–(2) give the full twisted primitive comparison up to algebraic bases. The top residue and its first N−1 derivatives give the columns. Formula (6) gives the vanishing cycle translates up to one common algebraic factor. This calculation does not require the period-orbit assumption. |
 | [Explicit period ratios and independent hypergeometric values under the orbit bound](arithmetic/ZHENG_PERIODS.md) | proved | conditional | Assuming OpenAI Theorem 7.3 for the indicated systems, each ratio prescription gives 39r independent numbers for r distinct ZM2 pairs. The triangular derivative list gives a basis of transcendence of size 441r for the twisted field. The unscaled shifted hypergeometric values are independent even over all positive rational Gamma values by adjoining Fermat curves. |
+| [A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For a smooth projective geometrically connected curve of genus g=2 or 3 over Q with Jacobian Q-isogenous to E^g, E:y²=x(x−120)(x+8), a Q-involution has genus-one quotient. The quotient need not have a specified rational point. |
+| [A rank-five ceiling and rigidity for Long’s four characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For E:y²=x(x−120)(x+8) and a biquadratic cover of the rational line over Q defined by disjoint branch pairs, assume the four twist characters are geometrically nonconstant of genera at most two. The generic Q-rank is at most five. In genera 2,1,2,1 equality forces Long’s family and sign −1. With four sextics and two full contributions a rational parameter requires rank at most four. |
+| [Uniqueness of the hyperelliptic cube and a genus-one base change obstruction](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For the same E:y²=x(x−120)(x+8), a genus-three hyperelliptic curve over Q with Jacobian Q-isogenous to E³ is Q-isomorphic to Long’s octic C_D. For every four-point quadratic cover C_G of its line meeting the branch set in two points, E^(D) has generic rank at most five over Q(C_G). Equality forces Long’s family and sign if C_DG has a rational elliptic involution. |
 
 Tracked obligations (computed states):
 
@@ -8247,6 +8250,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md) — VERIFY-ARITH-ZHENG-MIXED
 - **verification / open:** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md) — VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM
 - **verification / open:** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md) — VERIFY-ARITH-ZHENG-PERIODS
+- **mathematical / open:** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) — GOAL-ARITH-LONG-INFINITE-RANK-SIX
 
 ## Combinatorics
 

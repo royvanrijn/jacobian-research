@@ -68473,7 +68473,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 300 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 301 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68984,6 +68984,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
 **Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.
+
+**Authored scope assessment:** For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -116305,6 +116307,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Exact internal interval checks for the two first series at p=11. The derivative projection and coefficient-field argument are written proofs.
 
+### ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT
+
+[A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For a smooth projective geometrically connected curve of genus g=2 or 3 over Q with Jacobian Q-isogenous to E^g, E:y²=x(x−120)(x+8), a Q-involution has genus-one quotient. The quotient need not have a specified rational point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
+
+### ARITH-LONG-FOUR-CHARACTER-CEILING
+
+[A rank-five ceiling and rigidity for Long’s four characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For E:y²=x(x−120)(x+8) and a biquadratic cover of the rational line over Q defined by disjoint branch pairs, assume the four twist characters are geometrically nonconstant of genera at most two. The generic Q-rank is at most five. In genera 2,1,2,1 equality forces Long’s family and sign −1. With four sextics and two full contributions a rational parameter requires rank at most four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
+
+### ARITH-LONG-OCTIC-RIGIDITY
+
+[Uniqueness of the hyperelliptic cube and a genus-one base change obstruction](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For the same E:y²=x(x−120)(x+8), a genus-three hyperelliptic curve over Q with Jacobian Q-isogenous to E³ is Q-isomorphic to Long’s octic C_D. For every four-point quadratic cover C_G of its line meeting the branch set in two points, E^(D) has generic rank at most five over Q(C_G). Equality forces Long’s family and sign if C_DG has a rational elliptic involution.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -119721,6 +119765,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
 - **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.
+- **GOAL-ARITH-LONG-INFINITE-RANK-SIX** (mathematical; open): Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.
 
 Tracked obligations from the catalogue:
 
@@ -119951,6 +119996,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM — verification; open.** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md)
 - **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)
+- **GOAL-ARITH-LONG-INFINITE-RANK-SIX — mathematical; open.** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
 
 ## Combinatorics
 

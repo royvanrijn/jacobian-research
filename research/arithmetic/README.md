@@ -3381,8 +3381,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Joint periods of the mixed Zheng family with the conductor-431 curve under the orbit bound | Internal result | conditional | [Source](ZHENG_PERIODS.md) |
 | Normalized hypergeometric comparison matrices for both Zheng pencils | Internal result | proved | [Source](ZHENG_PERIODS.md) |
 | Explicit period ratios and independent hypergeometric values under the orbit bound | Internal result | conditional | [Source](ZHENG_PERIODS.md) |
+| A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
+| A rank-five ceiling and rigidity for Long’s four characters | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
+| Uniqueness of the hyperelliptic cube and a genus-one base change obstruction | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 
-**Computed obligations:** 302 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 303 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3642,6 +3645,7 @@ Scope limits:
 - With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.
 - At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 - Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.
+- For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations.
 
 Tracked obligations (computed states):
 
@@ -3872,5 +3876,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](ZHENG_MIXED.md) — VERIFY-ARITH-ZHENG-MIXED
 - **verification / open:** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](HECKE_KUMMER_UNIFORM.md) — VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM
 - **verification / open:** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](ZHENG_PERIODS.md) — VERIFY-ARITH-ZHENG-PERIODS
+- **mathematical / open:** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](LONG_TWIST_OBSTRUCTIONS.md) — GOAL-ARITH-LONG-INFINITE-RANK-SIX
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

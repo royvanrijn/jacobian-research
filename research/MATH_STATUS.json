@@ -170748,6 +170748,60 @@
               "locator": "ZP3, Projection to independent coordinates and Ordinary series without Gamma factors"
             }
           ]
+        },
+        {
+          "id": "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+          "title": "A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve",
+          "state": "proved",
+          "scope": "For a smooth projective geometrically connected curve of genus g=2 or 3 over Q with Jacobian Q-isogenous to E^g, E:y²=x(x−120)(x+8), a Q-involution has genus-one quotient. The quotient need not have a specified rational point.",
+          "canonical_source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_long_twist_obstructions.py",
+          "artifact_hash": "sha256:27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a smooth projective geometrically connected curve of genus g=2 or 3 over Q with Jacobian Q-isogenous to E^g, E:y²=x(x−120)(x+8), a Q-involution has genus-one quotient. The quotient need not have a specified rational point.",
+          "verification_note": "Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending."
+        },
+        {
+          "id": "ARITH-LONG-FOUR-CHARACTER-CEILING",
+          "title": "A rank-five ceiling and rigidity for Long’s four characters",
+          "state": "proved",
+          "scope": "For E:y²=x(x−120)(x+8) and a biquadratic cover of the rational line over Q defined by disjoint branch pairs, assume the four twist characters are geometrically nonconstant of genera at most two. The generic Q-rank is at most five. In genera 2,1,2,1 equality forces Long’s family and sign −1. With four sextics and two full contributions a rational parameter requires rank at most four.",
+          "canonical_source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_long_twist_obstructions.py",
+          "artifact_hash": "sha256:27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For E:y²=x(x−120)(x+8) and a biquadratic cover of the rational line over Q defined by disjoint branch pairs, assume the four twist characters are geometrically nonconstant of genera at most two. The generic Q-rank is at most five. In genera 2,1,2,1 equality forces Long’s family and sign −1. With four sextics and two full contributions a rational parameter requires rank at most four.",
+          "verification_note": "Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending."
+        },
+        {
+          "id": "ARITH-LONG-OCTIC-RIGIDITY",
+          "title": "Uniqueness of the hyperelliptic cube and a genus-one base change obstruction",
+          "state": "proved",
+          "scope": "For the same E:y²=x(x−120)(x+8), a genus-three hyperelliptic curve over Q with Jacobian Q-isogenous to E³ is Q-isomorphic to Long’s octic C_D. For every four-point quadratic cover C_G of its line meeting the branch set in two points, E^(D) has generic rank at most five over Q(C_G). Equality forces Long’s family and sign if C_DG has a rational elliptic involution.",
+          "canonical_source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "evidence": [],
+          "checker": "arithmetic/verify_long_twist_obstructions.py",
+          "artifact_hash": "sha256:27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For the same E:y²=x(x−120)(x+8), a genus-three hyperelliptic curve over Q with Jacobian Q-isogenous to E³ is Q-isomorphic to Long’s octic C_D. For every four-point quadratic cover C_G of its line meeting the branch set in two points, E^(D) has generic rank at most five over Q(C_G). Equality forces Long’s family and sign if C_DG has a rational elliptic involution.",
+          "verification_note": "Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending."
         }
       ],
       "open_questions": [
@@ -172112,6 +172166,12 @@
           "kind": "verification",
           "question": "Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.",
           "source": "arithmetic/ZHENG_PERIODS.md"
+        },
+        {
+          "node": "GOAL-ARITH-LONG-INFINITE-RANK-SIX",
+          "kind": "mathematical",
+          "question": "Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.",
+          "source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md"
         }
       ],
       "scope_notes": [
@@ -172369,7 +172429,8 @@
         "The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.",
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
-        "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric."
+        "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.",
+        "For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -172775,7 +172836,8 @@
         "VERIFY-ARITH-SERRE-FROBENIUS",
         "VERIFY-ARITH-ZHENG-MIXED",
         "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM",
-        "VERIFY-ARITH-ZHENG-PERIODS"
+        "VERIFY-ARITH-ZHENG-PERIODS",
+        "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -527897,6 +527959,103 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the analytic branch coefficient against the tube residue, then audit the projection on isotropic lines and the group fixing the Fermat periods. Keep the period-orbit input conditional pending separate verification."
+      },
+      {
+        "id": "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES",
+        "title": "Mazur’s list of possible rational prime isogeny degrees",
+        "scope": "A rational prime-degree isogeny of an elliptic curve over Q has degree in {2,3,5,7,11,13,17,19,37,43,67,163}.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/mazur-rational-isogenies-1978.pdf",
+            "sha256": "f3da9ef0d3d184225c4799951897be7b90d8b25050c5d508b69aeff70fd2ead3",
+            "locator": "Theorem 1 pp. 129–130 and Theorem 7.1 pp. 153–155"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LONG-FIVE-TWISTS",
+        "title": "Long’s rank-five example and negative root number",
+        "scope": "For the displayed H,A,B of Long over Q the parameter cover has positive rank, the generic rank is five, the octic has Jacobian isogenous to E³ and every rational parameter gives sign −1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/long-quadratic-twists-2612.01930v1.pdf",
+            "sha256": "84cc0854bbcb7fee5d2c66afa727fa5d18d054fb9253a235bb20b7d723d0fe59",
+            "locator": "§§2–3, Propositions 2 and 3, pp. 1–5"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+        "title": "Pointed Jacobian maps and point counts from Frobenius",
+        "scope": "For a smooth projective curve with base point the pointed Jacobian map is universal for pointed maps to abelian varieties. Over F_q the smooth curve point count is q+1 minus the Jacobian Frobenius trace.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "Chapter III Proposition 6.1 and Theorem 11.1 with proofs"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+        "title": "Finite checks for the small quotient and branch restrictions",
+        "scope": "Exact isogeny graph, binary row and reduced form enumeration, 38 sextic models, branch matches, signed point-count obstructions and descent substitutions for the fixed E.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/verify_long_twist_obstructions.py",
+            "sha256": "27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+            "locator": "All assertions and deterministic input generation"
+          },
+          {
+            "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+            "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+            "locator": "Finite lattice calculation, full list, character square and octic tests"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-LONG-INFINITE-RANK-SIX",
+        "title": "Infinitely many twists of Long’s curve of rank at least six",
+        "topic": "arithmetic",
+        "scope": "Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.",
+        "kind": "goal",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "For G with four branch points disjoint from D, test for an E³ factor of the genus-five Jacobian of C_DG and a positive-rank cover. For parity also examine nonbielliptic second octics.",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+            "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+            "locator": "Replay and remaining work"
+          }
+        ]
       }
     ],
     "implications": [
@@ -818641,6 +818800,58 @@
         "assumptions": [
           "EXT-ZHENG-PERIOD-ORBIT"
         ]
+      },
+      {
+        "id": "RULE-ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+        "premises": [
+          "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS"
+        ],
+        "conclusion": "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "locator": "Lemma LT3, isogeny data and polarization lattice"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-FOUR-CHARACTER-CEILING",
+        "premises": [
+          "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "EXT-ARITH-LONG-FIVE-TWISTS",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+          "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+        ],
+        "conclusion": "ARITH-LONG-FOUR-CHARACTER-CEILING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "locator": "Theorem LT1, the full list and the character square"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-OCTIC-RIGIDITY",
+        "premises": [
+          "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+          "ARITH-LONG-FOUR-CHARACTER-CEILING",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY"
+        ],
+        "conclusion": "ARITH-LONG-OCTIC-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "locator": "Theorem LT2, the genus-three curve and quadratic base changes"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -850340,6 +850551,14 @@
                 "EXT-ARITH-MILNE-BOUNDED-FIELD-KUMMER",
                 "ARITH-ABC-FIXED-ABELIAN-POINTS-BOUNDED-DEGREE"
               ]
+            },
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "Proposition 16.8 and Remark 16.9",
+              "role": "context",
+              "nodes": [
+                "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -880322,6 +880541,15 @@
                 "ARITH-SERRE-FROBENIUS-ORDERS"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "I.10.1, III.6.1 and III.11.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+                "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY"
+              ]
             }
           ],
           "resource_type": "book",
@@ -911890,6 +912118,14 @@
                 "ARITH-GENUS-THREE-HLP-UNBOUNDED-THREE-ISOGENY-RATIO",
                 "ARITH-GENUS-THREE-RANK-ZERO-UNBOUNDED-THREE-SHA",
                 "ARITH-GENUS-THREE-RANK-ZERO-SHA-THREE-FOUR-FIXTURE"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "Propositions 3 and 4",
+              "role": "context",
+              "nodes": [
+                "ARITH-LONG-FOUR-CHARACTER-CEILING"
               ]
             }
           ],
@@ -955038,6 +955274,87 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-LONG-QUADRATIC-TWISTS",
+          "title": "Infinitely many quadratic twists of rank at least five for a fixed elliptic curve",
+          "citation": "Christopher D. Long, Hexagon 2612.01930v1, 13 December 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01930v1"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "§§2–6 including Propositions 2 and 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LONG-FIVE-TWISTS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected §§2–6 including Propositions 2 and 3.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/long-quadratic-twists-2612.01930v1.pdf",
+              "sha256": "84cc0854bbcb7fee5d2c66afa727fa5d18d054fb9253a235bb20b7d723d0fe59",
+              "locator": "§§2–6 including Propositions 2 and 3"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAZUR-RATIONAL-ISOGENIES",
+          "title": "Rational isogenies of prime degree",
+          "citation": "Barry Mazur, Inventiones mathematicae 44 (1978), 129–162.",
+          "urls": [
+            "https://www.math.columbia.edu/~goldfeld/Mazur-Goldfeld1978.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "Theorem 1 and §7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1 and §7.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/mazur-rational-isogenies-1978.pdf",
+              "sha256": "f3da9ef0d3d184225c4799951897be7b90d8b25050c5d508b69aeff70fd2ead3",
+              "locator": "Theorem 1 and §7"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PPVW-FIXED-TWIST-HEURISTIC",
+          "title": "A heuristic for boundedness of ranks of elliptic curves",
+          "citation": "Park, Poonen, Voight and Wood, arXiv:1602.01431, §8.3.",
+          "urls": [
+            "https://arxiv.org/pdf/1602.01431#page=22"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+              "locator": "§8.3, first table and the definition of rank bound",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected §8.3, first table and the definition of rank bound.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1316419,6 +1316736,99 @@
           ],
           "explanation": "Finite rational checks of the Euler vectors, cancelled lists, two series intervals and non-CM test. No numerical inference of independence.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
+          "sha256": "19998de02207c2ad0e1a3a89429d44b43d4db33d988e91181848d829b4e3b52a",
+          "role": "proof",
+          "claims": [
+            "ARITH-LONG-FOUR-CHARACTER-CEILING",
+            "ARITH-LONG-OCTIC-RIGIDITY",
+            "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT"
+          ],
+          "dependencies": [
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES",
+            "EXT-ARITH-LONG-FIVE-TWISTS",
+            "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+            "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem LT1 (four characters).** Let \\(A,B\\) have disjoint two-point",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem LT1 (four characters).** Let \\(A,B\\) have disjoint two-point",
+              "nodes": [
+                "ARITH-LONG-FOUR-CHARACTER-CEILING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LT2 (the octic).** A genus-three hyperelliptic curve over",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem LT2 (the octic).** A genus-three hyperelliptic curve over",
+              "nodes": [
+                "ARITH-LONG-OCTIC-RIGIDITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma LT3 (small elliptic quotient).** If \\(g=2,3\\) and a smooth",
+              "kind": "lemma",
+              "line": 83,
+              "title": "Lemma LT3 (small elliptic quotient).** If \\(g=2,3\\) and a smooth",
+              "nodes": [
+                "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Written quotient and rigidity arguments, finite reductions, parity scope and open specialization problem."
+        },
+        {
+          "path": "arithmetic/verify_long_twist_obstructions.py",
+          "sha256": "27035cd17b9dc18a4eab2da741c645eea0bd294b5c72f8e9eba2342a507093ce",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "ARITH-LONG-FOUR-CHARACTER-CEILING",
+            "ARITH-LONG-OCTIC-RIGIDITY",
+            "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact lattice, sextic, projectivity, Frobenius and local tests."
+        },
+        {
+          "path": "arithmetic/sources/long-quadratic-twists-2612.01930v1.pdf",
+          "sha256": "84cc0854bbcb7fee5d2c66afa727fa5d18d054fb9253a235bb20b7d723d0fe59",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-LONG-FIVE-TWISTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Fixed parameter cover, character contributions, specialization and root number."
+        },
+        {
+          "path": "arithmetic/sources/mazur-rational-isogenies-1978.pdf",
+          "sha256": "f3da9ef0d3d184225c4799951897be7b90d8b25050c5d508b69aeff70fd2ead3",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exhaustive list for the odd isogeny exclusions."
         }
       ]
     },
