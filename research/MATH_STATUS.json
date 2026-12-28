@@ -184806,6 +184806,23 @@
           "dependency_coverage": "partial",
           "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
           "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-COLLAPSE-OBSTRUCTION",
+          "title": "Obstruction to descent of the collapse table",
+          "state": "partial",
+          "scope": "For the singleton choice game on P(R) in N, no internally well-ordered subtable of the external collapse decisions covering all first responses belongs to N. An internal finite decision table on P(R) and a countably closed labelled order both exist. In general an internally well-orderable dense subset of the order in Proposition 4 would yield an internal ordinary win.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
         }
       ],
       "open_questions": [
@@ -184837,7 +184854,8 @@
       "scope_notes": [
         "The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.",
         "The transfer uses two fixed games and no generic elementarity. It gives an implication, with no strict separation in strength claimed.",
-        "On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question."
+        "On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question.",
+        "The well-ordered collapse decisions need not belong to N. A construction using other internal states remains possible."
       ],
       "gap_ids": [
         "GAP-SET-CANONICAL-INTERNAL-TA",
@@ -527430,7 +527448,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "Inputs and comparison, Reading the payoff after a collapse"
           }
         ]
@@ -527449,7 +527467,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "A small table that works in every matched extension, factor and tail arguments"
           }
         ]
@@ -527468,7 +527486,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "Theorem 8 and Open question. Internal determinacy"
           }
         ]
@@ -528535,7 +528553,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "Inputs and comparison, What real determinacy supplies"
           }
         ]
@@ -528554,7 +528572,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "Proposition 7 and Theorem 8, requirement 1"
           }
         ]
@@ -528569,11 +528587,11 @@
         "origin": "internal",
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
-        "next_action": "Seek an internal table as in Lemma 5 with a surjection from some C_eta. The collapse name in V and its countable traces alone give no such table.",
+        "next_action": "Seek the table of Lemma 5 using a larger canonical alphabet. Proposition 8.1 rules out retaining well-ordered collapse indices in general, even for first responses.",
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "Lemma 5 and Theorem 8, requirement 2"
           }
         ]
@@ -528592,7 +528610,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
             "locator": "Propositions 9 and 10 and Open question. Internal determinacy"
           }
         ]
@@ -818761,7 +818779,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Theorem 1 parts 1–2, equation (1), uniformity, Lemma 2 and Playing in the ground universe"
         }
       },
@@ -818777,7 +818795,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Theorem 1 part 3, Complementing trees on the original alphabet"
         }
       },
@@ -818791,7 +818809,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Corollary 3. Lipschitz comparison inside the model"
         }
       },
@@ -818805,7 +818823,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Proposition 4. An internal test for the missing strategy"
         }
       },
@@ -819568,7 +819586,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Lemma 5, Theorem 6, Proposition 7 and Corollary 7.1"
         }
       },
@@ -819584,7 +819602,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Proposition 7, Theorem 8 and the partial table construction following it"
         }
       },
@@ -819600,7 +819618,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Proposition 9 and Alphabets covered by real moves"
         }
       },
@@ -819615,7 +819633,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Proposition 10 and the digit choice counterexample to (4)"
         }
       },
@@ -819631,8 +819649,24 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Theorem 8, sufficiency using Theorem 6 twice"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-COLLAPSE-OBSTRUCTION",
+        "premises": [
+          "SET-CANONICAL-EXTERNAL-DETERMINACY",
+          "SET-CANONICAL-STRATEGY-EXTENSION",
+          "SET-CANONICAL-TWO-SELECTIONS"
+        ],
+        "conclusion": "SET-CANONICAL-COLLAPSE-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
+          "locator": "Proposition 8.1 and the dense subset argument following it"
         }
       }
     ],
@@ -1317115,7 +1317149,7 @@
         },
         {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "role": "proof",
           "claims": [
             "SET-CANONICAL-EXTERNAL-DETERMINACY",
@@ -1317125,7 +1317159,8 @@
             "SET-CANONICAL-TWO-SELECTIONS",
             "SET-CANONICAL-TA-CRITERION",
             "SET-CANONICAL-REAL-PARAMETERS",
-            "SET-CANONICAL-FRONT-SELECTION"
+            "SET-CANONICAL-FRONT-SELECTION",
+            "SET-CANONICAL-COLLAPSE-OBSTRUCTION"
           ],
           "dependencies": [
             "EXT-SET-CANONICAL-MODEL",
@@ -1317154,7 +1317189,7 @@
             {
               "locator": "Lemma 2. Simultaneous correctness for all local plays",
               "kind": "lemma",
-              "line": 215,
+              "line": 216,
               "title": "Lemma 2. Simultaneous correctness for all local plays",
               "nodes": [
                 "SET-CANONICAL-EXTERNAL-DETERMINACY"
@@ -1317164,7 +1317199,7 @@
             {
               "locator": "Corollary 3. Lipschitz comparison inside the model",
               "kind": "corollary",
-              "line": 337,
+              "line": 338,
               "title": "Corollary 3. Lipschitz comparison inside the model",
               "nodes": [
                 "SET-CANONICAL-LOCAL-LIPSCHITZ"
@@ -1317174,7 +1317209,7 @@
             {
               "locator": "Proposition 4. An internal test for the missing strategy",
               "kind": "proposition",
-              "line": 388,
+              "line": 389,
               "title": "Proposition 4. An internal test for the missing strategy",
               "nodes": [
                 "SET-CANONICAL-STRATEGY-EXTENSION"
@@ -1317184,7 +1317219,7 @@
             {
               "locator": "Lemma 5. Reading decisions from finite words",
               "kind": "lemma",
-              "line": 500,
+              "line": 501,
               "title": "Lemma 5. Reading decisions from finite words",
               "nodes": [
                 "SET-CANONICAL-TWO-SELECTIONS",
@@ -1317195,7 +1317230,7 @@
             {
               "locator": "Theorem 6. Transfer using only two selections",
               "kind": "theorem",
-              "line": 540,
+              "line": 541,
               "title": "Theorem 6. Transfer using only two selections",
               "nodes": [
                 "SET-CANONICAL-TWO-SELECTIONS"
@@ -1317205,7 +1317240,7 @@
             {
               "locator": "Proposition 7. The club test by countable substructures",
               "kind": "proposition",
-              "line": 650,
+              "line": 651,
               "title": "Proposition 7. The club test by countable substructures",
               "nodes": [
                 "SET-CANONICAL-TA-CRITERION",
@@ -1317216,7 +1317251,7 @@
             {
               "locator": "Corollary 7.1. Fixed alphabet version of the transfer",
               "kind": "corollary",
-              "line": 685,
+              "line": 686,
               "title": "Corollary 7.1. Fixed alphabet version of the transfer",
               "nodes": [
                 "SET-CANONICAL-TWO-SELECTIONS"
@@ -1317226,7 +1317261,7 @@
             {
               "locator": "Theorem 8. An exact criterion on canonical ordinal codes",
               "kind": "theorem",
-              "line": 749,
+              "line": 750,
               "title": "Theorem 8. An exact criterion on canonical ordinal codes",
               "nodes": [
                 "SET-CANONICAL-TA-CRITERION",
@@ -1317236,9 +1317271,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition 8.1. The collapse table need not descend",
+              "kind": "proposition",
+              "line": 806,
+              "title": "Proposition 8.1. The collapse table need not descend",
+              "nodes": [
+                "SET-CANONICAL-COLLAPSE-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition 9. Two selections on the original alphabet",
               "kind": "proposition",
-              "line": 815,
+              "line": 868,
               "title": "Proposition 9. Two selections on the original alphabet",
               "nodes": [
                 "SET-CANONICAL-REAL-PARAMETERS"
@@ -1317248,7 +1317293,7 @@
             {
               "locator": "Proposition 10. Selection with different real relations after a stopping time",
               "kind": "proposition",
-              "line": 864,
+              "line": 917,
               "title": "Proposition 10. Selection with different real relations after a stopping time",
               "nodes": [
                 "SET-CANONICAL-FRONT-SELECTION",
@@ -1317259,7 +1317304,7 @@
             {
               "locator": "Open question. Internal determinacy",
               "kind": "open question",
-              "line": 949,
+              "line": 1002,
               "title": "Open question. Internal determinacy",
               "nodes": [
                 "GAP-SET-CANONICAL-INTERNAL-TA",

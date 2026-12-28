@@ -16,6 +16,7 @@ Games of length omega with move set and payoff in the Berkeley canonical model N
 | An exact criterion on canonical ordinal codes | Partial result | conditional | [Source](CANONICAL_MODEL_GAMES.md) |
 | Two selections for payoffs with a common real coding | Partial result | conditional | [Source](CANONICAL_MODEL_GAMES.md) |
 | Different real relations after a stopping time | Partial result | conditional | [Source](CANONICAL_MODEL_GAMES.md) |
+| Obstruction to descent of the collapse table | Partial result | conditional | [Source](CANONICAL_MODEL_GAMES.md) |
 
 **Computed obligations:** 4 unresolved; 0 resolved within their exact scope.
 
@@ -25,6 +26,7 @@ Scope limits:
 - The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.
 - The transfer uses two fixed games and no generic elementarity. It gives an implication, with no strict separation in strength claimed.
 - On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question.
+- The well-ordered collapse decisions need not belong to N. A construction using other internal states remains possible.
 
 Tracked obligations (computed states):
 

@@ -34,7 +34,8 @@ requirements. The first is selection of ordinary winning strategy
 codes on countable restrictions, allowed to depend on enumerations.
 The second is internal realization of club sets. Full elementarity
 of the generic ultrapower is unnecessary for this implication.
-Propositions 9 and 10 give selection results on
+Proposition 8.1 rules out direct descent of the well-ordered collapse
+table in general. Propositions 9 and 10 give selection results on
 \(\mathcal P(\mathbb R)^N\). The general requirements remain open.
 
 The distinction already matters in a two-move example. Let I name a
@@ -535,8 +536,8 @@ every \(y\) also contains a lift of that output and satisfies the
 defining comeagerness assertion. Diagonalize these statements over
 \(t\) and lifts of \(s\) as well. Thus comeagerly many enumerations
 meet the decision sets for all local histories. Off a further countable
-union of meager sets, all those decisions agree with the selected strategy. This proves the
-claim about \(B_T\). \(\square\)
+union of meager sets, all those decisions agree with the selected
+strategy. This proves the claim about \(B_T\). \(\square\)
 
 ### Theorem 6. Transfer using only two selections
 
@@ -803,6 +804,58 @@ name and operations generating a subclub were chosen in \(V\).
 Even their individual countable traces, when in \(N\), do not
 supply an internal family with the needed closure.
 
+### Proposition 8.1. The collapse table need not descend
+
+Even on \(X=\mathcal P(\mathbb R)^N\), the decisions in Lemma 2
+cannot in general be put in \(N\) with their well-ordered condition
+indices. In fact there is a game for which this already fails for
+the first responses. Yet this game has both a table as in Lemma 5
+on \(X\) and a countably closed system as in Proposition 4 in \(N\).
+
+**Proof.** Let I open with \(D\in X\). II wins automatically if
+\(D=\varnothing\), and otherwise must respond with \(\{r\}\) for
+some \(r\in D\). Later moves do not matter. There is an external
+ordinary win for II and an internal nondeterministic win allowing
+all the indicated replies.
+
+Take the collapse table \(R\) of Lemma 2. Every decision
+\(R(q,\langle D\rangle,a)\) for nonempty \(D\) gives a singleton
+\(a\) of the required kind. Indeed, take a good countable \(Z\)
+containing \(p,q,D,a\), closed also under the dense set extension
+operations of the ground universe proof. Starting with \(p,q\),
+meet all the prescribed dense sets inside \(Z\). Local correctness
+at the history \(\langle D\rangle\) gives the assertion. This
+argument applies to every such decision, since the club may be
+intersected with the club containing any given finite list.
+
+If those first decisions were in \(N\) indexed by a well-order
+in \(N\), take the first index deciding a response at each nonempty
+\(D\). Density ensures existence and functionality ensures a unique
+answer. Taking its unique member gives the forbidden choice function
+of the opening example. In particular coding the finite collapse
+conditions by ordinals in \(V\) cannot put that relation in \(N\).
+Even a well-ordered subtable covering every opening would suffice
+for the contradiction.
+
+For Lemma 5 use the first singleton of a member of \(D\) seen in the
+auxiliary word, with the empty set as default for the empty opening
+and for later moves. Decisions are dense by appending one letter.
+For almost every \(y\), every nonempty \(D\in y\) has such a
+singleton in \(y\), by fineness for fixed \(D\) and then normality.
+Almost every \(y\) also contains the default. Thus every enumeration
+of such a \(y\) works. For Proposition 4 take all countable partial
+tables obeying the first-response rule, ordered by extension. They
+are externally completable by choice, have dense decisions, and
+are closed under increasing unions of length \(\omega\). \(\square\)
+
+More generally, any system in Proposition 4 with an internally
+well-orderable dense subset yields an ordinary strategy in \(N\).
+Start with the least member and always take the least member below
+the current condition deciding the next history. The lower bound
+argument of Proposition 4 applies verbatim. Thus the obstruction
+also rules out that extra condition on a replacement order. It
+leaves open constructions using other internal state sets.
+
 ## What real determinacy supplies
 
 Use here the full \(\mathrm{AD}_{\mathbb R}\) conclusion of Corollary
@@ -949,11 +1002,12 @@ Cantor rules out such a surjection for the whole power set of the reals.
 
 ## Open question. Internal determinacy
 
-Do both requirements of Theorem 8 hold? The club problem is to obtain (3) for general members of \(U_{C_\eta}\)
+Do both requirements of Theorem 8 hold? The club problem is to obtain
+(3) for general members of \(U_{C_\eta}\)
 beyond the real-surjective case. For selection, seek the table of
 Lemma 5 in \(N\), possibly on a larger canonical alphabet. For
 \(\mathcal P(\mathbb R)^N\) the stronger question asks for the
-identity alphabet and arbitrary payoffs, beyond (4). Neither the
-matched stationary tower representation nor the common real coding
-argument above settles these tasks. No bounded-state version of
+identity alphabet and arbitrary payoffs, beyond (4). Proposition 8.1 excludes direct
+descent of the collapse table in general. Extracting a replacement
+with internal states from the tower remains open. No bounded-state version of
 general TA, novelty claim or independent proof review is asserted.

@@ -126381,6 +126381,8 @@ The transfer uses two fixed games and no generic elementarity. It gives an impli
 
 On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question.
 
+The well-ordered collapse decisions need not belong to N. A construction using other internal states remains possible.
+
 ### SET-CANONICAL-EXTERNAL-DETERMINACY
 
 [External determinacy and the club measure](set-theory/CANONICAL_MODEL_GAMES.md)
@@ -126498,6 +126500,22 @@ On the power set of the reals the selection results cover common real parameters
 [Different real relations after a stopping time](set-theory/CANONICAL_MODEL_GAMES.md)
 
 **Exact scope:** On X=P(R) in N, selection on the original alphabet holds if each tail after a front has (4) with possibly different real relations and a joint parameter map. With F_X=U_X these games have internal wins. The digit choice game precludes even the almost-everywhere common coding (4) for all these games.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-COLLAPSE-OBSTRUCTION
+
+[Obstruction to descent of the collapse table](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** For the singleton choice game on P(R) in N, no internally well-ordered subtable of the external collapse decisions covering all first responses belongs to N. An internal finite decision table on P(R) and a countably closed labelled order both exist. In general an internally well-orderable dense subset of the order in Proposition 4 would yield an internal ordinary win.
 
 **Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
 
