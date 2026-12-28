@@ -53,8 +53,8 @@ twists of positive rank on both sides. Only the finitely many
 places constrained in the open impose conditions on those points.
 One may take closures of
 the indicated regions. This gives unrestricted precision on a
-proportion tending to one of the residue disks. The assertion with
-every \(Y_p\) replaced by \(X(\mathbb Q_p)\) remains open.
+proportion tending to one of the residue disks. Using Dedekind ERH, [the boundary theorem](HECKE_KUMMER_BOUNDARY.md)
+replaces every \(Y_p\) by \(X(\mathbb Q_p)\) after a density-zero deletion.
 
 The key simplification is to intersect the original directions
 with their translate. This simultaneously gives three-cycles and
@@ -761,8 +761,8 @@ a full factor at each prime of positive-density subfamilies and
 simultaneous full factors under a bound on the shared parts of
 the orders. One orientation of one-origin targets can be prescribed
 simultaneously without that bound. The bound still forces density
-zero for an infinite list. Arbitrary simultaneous targets on one
-positive-density set remain open.
+zero for an infinite list. The [boundary theorem](HECKE_KUMMER_BOUNDARY.md)
+uses Dedekind ERH to remove that bound on sets of the same densities.
 The separate problem at primes with rational two-torsion includes supplying the
 ordinary disks used in the graph argument and controlling the
 other exceptional lines. At the old places the two opposite

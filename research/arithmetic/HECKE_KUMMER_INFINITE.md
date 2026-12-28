@@ -563,9 +563,10 @@ In particular the many choices at each stage do not give a
 positive-density simultaneous set. Such a proof must allow recurring
 divisors on the same elliptic factor or use different operations.
 For density one, three-cycle primes alone also miss two thirds of
-the primes by the common \(S_3\) action. Approximation on a
-positive-density or density-one set, the remaining zero diagonal
-and full Brauer–Manin density are open here.
+the primes by the common \(S_3\) action. Using Dedekind ERH the
+[boundary theorem](HECKE_KUMMER_BOUNDARY.md) gives positive-density
+sets allowing recurring divisors. Density one, the remaining zero
+diagonal and full Brauer–Manin density are open.
 
 ## Exact inputs
 

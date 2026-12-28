@@ -41,9 +41,10 @@ at any finite selection of larger primes in \(S_i^*\).
 
 Thus the same fixed divisors may recur indefinitely. The size of the
 list is unrestricted, but (1) costs density zero for an infinite list,
-as proved below. Simultaneous full factors on a single positive-density
-set remain open. The [one-sided boundary result](#an-unconditional-simultaneous-boundary-case)
-applies on the entire positive-density sets without (1).
+as proved below. The [one-sided boundary result](#an-unconditional-simultaneous-boundary-case)
+applies on the entire positive-density sets without (1). Using Dedekind
+ERH, the [boundary argument](HECKE_KUMMER_BOUNDARY.md) gives simultaneous
+full factors on subsets of the same positive densities.
 
 Two different escape arguments are useful. The first uses just
 translations and units. The second proves the full-factor theorem
@@ -293,9 +294,9 @@ component. But
                        =o(h p^{-2\eta-o(1)}).
 \]
 This is impossible. The argument works in either starting copy
-by the inverse formula. It does not bound the density of primes
-with these four small invariant factors, or show transitivity for
-\(T\) and units in the original copy alone.
+by the inverse formula. [Duke's theorem applied to fixed twists](HECKE_KUMMER_BOUNDARY.md#the-four-invariant-factors)
+supplies all four bounds outside density zero using Dedekind ERH.
+Transitivity for \(T\) and units in the original copy alone does not follow.
 
 ## Allowing nonunits
 
@@ -589,10 +590,10 @@ conjugators preserve the orientation and the central direction
 action with residues 1 on the elliptic groups fixes both curves.
 If the surviving reduction is outside \(\ell B(\mathbb F_q)\),
 a subsequent scalar divisible by \(\ell\) on that side has no
-preimage there. What remains is to handle arbitrary simultaneous
-targets, including both boundary orientations, without reserving
-so much of the orders at the next prime. This is a limitation of
-the construction and gives no obstruction to rational points.
+preimage there. The [two boundary actions](HECKE_KUMMER_BOUNDARY.md#whole-disks-and-opposite-orientations)
+avoid this limitation using Dedekind ERH. They enter through an
+axis using the active characteristic, which is invertible on
+all earlier groups, then move the survivor by units.
 
 ## Evidence and scope
 
