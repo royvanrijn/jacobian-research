@@ -4632,7 +4632,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 292 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 293 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7968,6 +7968,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Independent alternating actions on five Kummer sign quotients](arithmetic/HECKE_KUMMER_PERMUTATIONS.md) | proved | proved | At 19, 53, 59, 227 and 503, unit multipliers and the matched-root translation and inverse give independent alternating groups on the quotients of the cores by the remaining sign. The kernel contains independent even sign flips. This excludes the one-origin curves and axis directions. |
 | [Five simultaneous full factors with shared orders on the nonzero diagonal](arithmetic/HECKE_KUMMER_PERMUTATIONS.md) | proved | proved | At 61 and 8689 with invariant one half, infinity and 19, 53, 59, 227, 503, 9491, with infinitely many further factors by a new continuation of the prime sieve, rational chart points on infinitely many distinct positive-rank common twists meet every basic open. The set still has density zero. |
 | [The zero regions with full factors at 53, 227 and 503](arithmetic/HECKE_KUMMER_PERMUTATIONS.md) | proved | proved | On the simultaneous zero regions, including the additional ramified cases with square twist at 61, also approximate at 53, 227 and 503 with full precision and at infinity on infinitely many distinct common twists of positive rank on both sides. Does not include extra binary prescriptions. |
+| [The exact odd-prime obstruction on every power of S(−3) and the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | proved | For rational square-cover fibres with full primitive SO, including m² ≡ 4 mod 35, at every odd ℓ the integral Tate cycle cokernels over any fixed number field on all powers have common annihilator equal to the attainable volume coefficient ideal on the 21st power. The same holds for Betti Hodge classes over Z[1/2]. Below 21 factors there is no obstruction. The residual finite-group invariants can be strictly larger. |
+| [Uniform integral Hodge and Tate classes on all powers of the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | conditional | Assuming algebraicity of the geometric generic volume (D), one M>0 kills all Hodge cycle cokernels over Z[1/2] and all odd-adic Tate cycle cokernels for every power of every rational square-cover fibre with full primitive SO. Cycles over Q suffice even over number fields. The prime support of 2M works for S(−3) and the entire certified square subfamily. |
+| [A uniform cycle multiple for Hodge isometries between linked square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | proved | For linked rational square-cover fibres with full primitive SO, the primitive rational Hodge isometries exist. One positive integer B makes each Bf the primitive block of an integral correspondence over Q, uniformly over pairs. |
+| [One exceptional prime set for arbitrary mixed products of square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | conditional | Under (D) all finite products of rational square-cover fibres with full primitive SO, including repetitions, have Hodge cycle surjectivity over Z[1/(2MB)] and integral Tate surjectivity at every ℓ not dividing 2MB, over every number field using cycles over Q. For unrelated distinct members the support of 2M suffices. |
 
 Tracked obligations (computed states):
 
@@ -8188,6 +8192,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [How can the remaining cyclic cubic class directions be controlled?](arithmetic/HECKE_WATKINS_ADDITIVE.md) — GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE
 - **verification / open:** [Independently review the Watkins extensions and exact scope of their inputs.](arithmetic/HECKE_WATKINS_ADDITIVE.md) — VERIFY-ARITH-HECKE-WATKINS-ADDITIVE
 - **verification / open:** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md) — VERIFY-ARITH-HECKE-KUMMER-431-SHARED
+- **verification / open:** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md) — VERIFY-ARITH-ZHENG-INTEGRAL
 
 ## Combinatorics
 

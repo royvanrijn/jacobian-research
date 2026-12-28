@@ -3340,8 +3340,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent alternating actions on five Kummer sign quotients | Internal result | proved | [Source](HECKE_KUMMER_PERMUTATIONS.md) |
 | Five simultaneous full factors with shared orders on the nonzero diagonal | Internal result | proved | [Source](HECKE_KUMMER_PERMUTATIONS.md) |
 | The zero regions with full factors at 53, 227 and 503 | Internal result | proved | [Source](HECKE_KUMMER_PERMUTATIONS.md) |
+| The exact odd-prime obstruction on every power of S(−3) and the square quartics | Internal result | proved | [Source](ZHENG_INTEGRAL_POWERS.md) |
+| Uniform integral Hodge and Tate classes on all powers of the square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
+| A uniform cycle multiple for Hodge isometries between linked square quartics | Internal result | proved | [Source](ZHENG_INTEGRAL_POWERS.md) |
+| One exceptional prime set for arbitrary mixed products of square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
 
-**Computed obligations:** 292 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 293 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3592,6 +3596,7 @@ Scope limits:
 - For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 - The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 - With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.
+- On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
 Tracked obligations (computed states):
 
@@ -3812,5 +3817,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [How can the remaining cyclic cubic class directions be controlled?](HECKE_WATKINS_ADDITIVE.md) — GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE
 - **verification / open:** [Independently review the Watkins extensions and exact scope of their inputs.](HECKE_WATKINS_ADDITIVE.md) — VERIFY-ARITH-HECKE-WATKINS-ADDITIVE
 - **verification / open:** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](HECKE_KUMMER_ZERO.md) — VERIFY-ARITH-HECKE-KUMMER-431-SHARED
+- **verification / open:** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](ZHENG_INTEGRAL_POWERS.md) — VERIFY-ARITH-ZHENG-INTEGRAL
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

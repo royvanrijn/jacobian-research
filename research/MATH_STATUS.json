@@ -169307,6 +169307,102 @@
               "locator": "Corollary (Three extra factors on the zero regions)."
             }
           ]
+        },
+        {
+          "id": "ARITH-ZHENG-VOLUME-CRITERION",
+          "title": "The exact odd-prime obstruction on every power of S(−3) and the square quartics",
+          "state": "proved",
+          "scope": "For rational square-cover fibres with full primitive SO, including m² ≡ 4 mod 35, at every odd ℓ the integral Tate cycle cokernels over any fixed number field on all powers have common annihilator equal to the attainable volume coefficient ideal on the 21st power. The same holds for Betti Hodge classes over Z[1/2]. Below 21 factors there is no obstruction. The residual finite-group invariants can be strictly larger.",
+          "canonical_source": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the group and lattice inputs. The existing ZQ1 checker was rerun internally on CPython 3.12.3. It tests the two Frobenius polynomials and separation, not the integral theorem. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "locator": "ZI1, The lattice and its orientation, Why residual Galois invariants are different and (3)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-INTEGRAL-POWERS",
+          "title": "Uniform integral Hodge and Tate classes on all powers of the square quartics",
+          "state": "proved",
+          "scope": "Assuming algebraicity of the geometric generic volume (D), one M>0 kills all Hodge cycle cokernels over Z[1/2] and all odd-adic Tate cycle cokernels for every power of every rational square-cover fibre with full primitive SO. Cycles over Q suffice even over number fields. The prime support of 2M works for S(−3) and the entire certified square subfamily.",
+          "canonical_source": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional only on (D) beyond the established inputs. Reviewed the relative statement and the reduction to the generic determinant. No numerical multiplier, independent review or validation of the Dwork comparison.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "locator": "ZI2, (1), (3) and A single multiplier on the square cover"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
+          "title": "A uniform cycle multiple for Hodge isometries between linked square quartics",
+          "state": "proved",
+          "scope": "For linked rational square-cover fibres with full primitive SO, the primitive rational Hodge isometries exist. One positive integer B makes each Bf the primitive block of an integral correspondence over Q, uniformly over pairs.",
+          "canonical_source": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using uniform image including the fixed-prime depths, the bounded Hodge locus and Buskin. No determinant cycle hypothesis. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "locator": "ZI4, Bounded denominators on lattices and From bounded maps to bounded cycle multiples"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-INTEGRAL-PRODUCTS",
+          "title": "One exceptional prime set for arbitrary mixed products of square quartics",
+          "state": "proved",
+          "scope": "Under (D) all finite products of rational square-cover fibres with full primitive SO, including repetitions, have Hodge cycle surjectivity over Z[1/(2MB)] and integral Tate surjectivity at every ℓ not dividing 2MB, over every number field using cycles over Q. For unrelated distinct members the support of 2M suffices.",
+          "canonical_source": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional on (D), with the internal uniform image input for linked pairs. No bound asserted on the exponent of the excluded mixed cokernels. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "locator": "ZI5 and the tensor product of saturated summands"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -170611,6 +170707,12 @@
           "kind": "verification",
           "question": "Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.",
           "source": "arithmetic/HECKE_KUMMER_ZERO.md"
+        },
+        {
+          "node": "VERIFY-ARITH-ZHENG-INTEGRAL",
+          "kind": "verification",
+          "question": "Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.",
+          "source": "arithmetic/ZHENG_INTEGRAL_POWERS.md"
         }
       ],
       "scope_notes": [
@@ -170859,7 +170961,8 @@
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
-        "With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here."
+        "With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.",
+        "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -171255,7 +171358,8 @@
         "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
         "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
         "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
-        "VERIFY-ARITH-HECKE-KUMMER-431-SHARED"
+        "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
+        "VERIFY-ARITH-ZHENG-INTEGRAL"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -525015,6 +525119,183 @@
             "locator": "Open question. Internal determinacy"
           }
         ]
+      },
+      {
+        "id": "EXT-ZHENG-SAITO-DISCRIMINANT",
+        "title": "Determinant character of a smooth quartic surface",
+        "scope": "Saito 1110.1717v2 Definition 2.2 and Theorem 3.5. In characteristic zero, n=2 and d=4, the determinant of H²(1) is the Kummer character of 4^(−20) times the gradient resultant.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "The Galois action on the line, application of the signed divided discriminant"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-SO-VECTOR-INVARIANTS",
+        "title": "Vector invariants of the special orthogonal algebraic group in odd characteristic",
+        "scope": "Lakshmibai, Raghavan, Sankaran and Shukla math/0604321v1 §3 and Theorems 6.0.7–6.0.8(1). Over an algebraically closed field of characteristic different from two, polynomial SO invariants on more than 21 copies of the nondegenerate standard 21-space are generated by scalar products and maximal minors.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "ZI3, multidegree extraction after padding"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+        "title": "Algebraicity and finiteness of the bounded integral Hodge locus",
+        "scope": "Cattani, Deligne and Kaplan alg-geom/9402009v1 Theorem 1.1. On a smooth complex algebraic base for a polarized integral variation of weight zero, pairs of points and integral Hodge classes of bounded polarization norm form an algebraic space finite over the base.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "From bounded maps to bounded cycle multiples, the integral Hom variation"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-CHERN-FILTRATION",
+        "title": "Leading cycle and injectivity of the rational Chern character",
+        "scope": "Stacks Project Tags 0FEW, 0FEY and 0FFF. On a smooth projective variety over a field the rational Chern character is injective, computes the Chow product and takes a structure sheaf to its fundamental cycle plus terms of higher codimension.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "A terminating search for the prime set, computing (5) in rational K-theory"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-ZHENG-PRIME-SEARCH",
+        "title": "Finding a sufficient prime set from the quartic equation",
+        "scope": "Under (D) enumerating 21-dimensional subschemes over Q(m) and testing (5) terminates and yields a finite prime set valid for (1) on the whole certified family. No numerical execution.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "A terminating search for the prime set, (5) and the sheaf Tor calculation"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ZHENG-GENERIC-VOLUME",
+        "title": "Algebraicity of the geometric generic volume of the quartic pencil",
+        "scope": "Assumption (D). On a complex fibre obtained by sending m in Q(m) to a transcendental value, the determinant line of primitive H²(1) is spanned by a rational algebraic cycle on the 21st power. Zheng 2612.07734v1 Proposition 2.2 and Theorem B via 2612.04681v1 Theorem 16.1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "unverified",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "A single multiplier on the square cover, (D)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ZHENG-DETERMINANT-CHARACTER",
+        "title": "Arithmetic orientation on the quartic square cover",
+        "scope": "For the smooth quartic pencil the determinant on primitive H²(1) is the Kummer character of 1−t, also generically. It is trivial on the square cover.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "The Galois action on the line, resultant recursion"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ZHENG-SATURATED-TENSORS",
+        "title": "Saturation of the pairing and signed volume tensors in every degree",
+        "scope": "For a perfect symmetric rank-21 lattice over Z_ℓ, ℓ odd, the rational SO invariant lattice in every tensor degree is generated by pairings and at most one signed basis volume. Its reduction gives the algebraic group invariants. The result localizes over Z[1/2].",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "ZI3, Saturation in arbitrary tensor degree"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ZHENG-RELATIVE-MULTIPLE",
+        "title": "One integral multiple of the primitive volume on the entire square cover",
+        "scope": "Under (D) there is one integral relative cycle over Q whose restrictions have class ±M times a primitive signed volume, with the same M>0 on every smooth fibre and M² given by (4).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "A single multiplier on the square cover, specialization, trace and (4)"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-ZHENG-INTEGRAL",
+        "title": "Review integral powers and uniform correspondences",
+        "scope": "Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "locator": "Scope of verification"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the two uses of smooth proper comparison, the norm locus, field descent of cycle multiples and the product lattice. For (D) see VERIFY-ARITH-ZHENG-QUARTIC."
       }
     ],
     "implications": [
@@ -814650,6 +814931,139 @@
           "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
           "locator": "Proposition 4. An internal test for the missing strategy"
         }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-DETERMINANT-CHARACTER",
+        "premises": [
+          "EXT-ZHENG-SAITO-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-ZHENG-DETERMINANT-CHARACTER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "The Galois action on the line, factorization of the first partial"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-SATURATED-TENSORS",
+        "premises": [
+          "EXT-ZHENG-SO-VECTOR-INVARIANTS"
+        ],
+        "conclusion": "ARITH-ZHENG-SATURATED-TENSORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "ZI3, integral coaction, multilinear component and Nakayama"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-VOLUME-CRITERION",
+        "premises": [
+          "ARITH-ZHENG-RANK-ONE",
+          "ARITH-ZHENG-DETERMINANT-CHARACTER",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-ZHENG-SATURATED-TENSORS"
+        ],
+        "conclusion": "ARITH-ZHENG-VOLUME-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "ZI1, integral splitting (2), residual example and annihilator (3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-RELATIVE-MULTIPLE",
+        "premises": [
+          "ARITH-ZHENG-DETERMINANT-CHARACTER"
+        ],
+        "conclusion": "ARITH-ZHENG-RELATIVE-MULTIPLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "A single multiplier on the square cover, transfer, closure and constant absolute coefficient"
+        },
+        "assumptions": [
+          "EXT-ZHENG-GENERIC-VOLUME"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-INTEGRAL-POWERS",
+        "premises": [
+          "ARITH-ZHENG-VOLUME-CRITERION",
+          "ARITH-ZHENG-RELATIVE-MULTIPLE"
+        ],
+        "conclusion": "ARITH-ZHENG-INTEGRAL-POWERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "ZI2, (1) from (3) and (4)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PRIME-SEARCH",
+        "premises": [
+          "ARITH-ZHENG-INTEGRAL-POWERS",
+          "ARITH-ZHENG-RELATIVE-MULTIPLE",
+          "ARITH-ZHENG-RANK-ONE",
+          "ARITH-ZHENG-SATURATED-TENSORS",
+          "EXT-ZHENG-CHERN-FILTRATION"
+        ],
+        "conclusion": "ARITH-ZHENG-PRIME-SEARCH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "A terminating search for the prime set, (4) and (5)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
+        "premises": [
+          "ARITH-ZHENG-RANK-ONE",
+          "ARITH-ZHENG-DETERMINANT-CHARACTER",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "ARITH-K3-UNIFORM-IMAGE",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+          "EXT-CM-BUSKIN"
+        ],
+        "conclusion": "ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "ZI4, uniform depth, finite norm locus, spread and bounded-degree trace"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-INTEGRAL-PRODUCTS",
+        "premises": [
+          "ARITH-ZHENG-INTEGRAL-POWERS",
+          "ARITH-ZHENG-SATURATED-TENSORS",
+          "ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
+          "ARITH-K3-SCALAR-HODGE-PRODUCT",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "ARITH-ZHENG-DETERMINANT-CHARACTER"
+        ],
+        "conclusion": "ARITH-ZHENG-INTEGRAL-PRODUCTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "locator": "ZI5, representatives, saturated tensor products and correspondence action"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -948386,6 +948800,15 @@
                 "ARITH-K3-RECIPROCITY-QUOTIENT",
                 "ARITH-K3-MUMFORD-TATE-INDEX"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "The Galois action on the line, Theorem 6.6 on each individual K3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-MT",
+                "ARITH-ZHENG-VOLUME-CRITERION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -948532,6 +948955,15 @@
               "nodes": [
                 "EXT-CM-BUSKIN",
                 "ARITH-CM-K3-EQUATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "ZI4, Theorem 1.1 on full H² after matching the two hyperplanes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-BUSKIN",
+                "ARITH-ZHENG-UNIFORM-CORRESPONDENCES"
               ]
             }
           ],
@@ -948891,7 +949323,11 @@
           "urls": [
             "https://hexagonmath.org/pdf/2612.07734v1",
             "https://hexagonmath.org/pdf/2612.07734v1#page=7",
-            "https://hexagonmath.org/pdf/2612.07734v1#page=10"
+            "https://hexagonmath.org/pdf/2612.07734v1#page=10",
+            "https://hexagonmath.org/pdf/2612.07734v1#page=3",
+            "https://hexagonmath.org/pdf/2612.07734v1#page=6",
+            "https://hexagonmath.org/pdf/2612.07734v1#page=9",
+            "https://hexagonmath.org/pdf/2612.07734v1#page=11"
           ],
           "resource_type": "paper",
           "verification": "application_pending",
@@ -948921,6 +949357,25 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-ZHENG-HODGE-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "(D), Proposition 2.2, Theorem B and §3",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-GENERIC-VOLUME",
+                "ARITH-ZHENG-RELATIVE-MULTIPLE",
+                "ARITH-ZHENG-INTEGRAL-POWERS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "Propositions 2.1 and 4.3, sign and linkage arguments rederived here",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-DETERMINANT-CHARACTER",
+                "ARITH-ZHENG-UNIFORM-CORRESPONDENCES"
               ]
             }
           ]
@@ -949038,6 +949493,16 @@
               "nodes": [
                 "EXT-K3-COMMELIN-MOTIVES",
                 "ARITH-K3-JOINT-ADELIC-COVER"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "ZI4 and ZI5, Theorem 10.3 and Remark 10.4(iii) for direct sums and summands",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-COMMELIN-MOTIVES",
+                "ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
+                "ARITH-ZHENG-INTEGRAL-PRODUCTS"
               ]
             }
           ],
@@ -949774,6 +950239,138 @@
           ],
           "verification_basis": "Compared the countably closed collapse approach with the criterion using countable restrictions of ordinary external strategies.",
           "local_sources": []
+        },
+        {
+          "id": "REF-ZHENG-CHERN",
+          "title": "Chow Homology and Chern Classes",
+          "citation": "The Stacks Project, Tags 0FEW, 0FEY and 0FFF.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0FEW",
+            "https://stacks.math.columbia.edu/tag/0FEY",
+            "https://stacks.math.columbia.edu/tag/0FFF"
+          ],
+          "resource_type": "reference_work",
+          "verification": "source_read",
+          "verification_basis": "Read Proposition 42.57.1 and its proof on the support filtration, Lemma 42.58.1 for X=Y and the agreement of products in Lemma 42.62.7. Applied to the smooth projective product over Q(m).",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "Computing (5), Chern character of structure sheaves and the intersection product",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-CHERN-FILTRATION",
+                "ARITH-ZHENG-PRIME-SEARCH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZHENG-DWORK-VOLUME",
+          "title": "On the Kimura–O’Sullivan, Hodge and Voisin conjectures for Dwork hypersurfaces",
+          "citation": "D. Zheng, Hexagon 2612.04681v1, Theorem 16.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.04681v1#page=35"
+          ],
+          "resource_type": "paper",
+          "verification": "application_pending",
+          "verification_basis": "Read pp. 35–37. The flag pairing precedes character and model comparisons. The full construction remains unverified. Inspected PDF SHA-256 e2985ab7bbee72e3f41f13ee08f34e97121bd70efc0e5927c0894d09608488d7.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "Theorem 16.1, chain construction and comparison to the gamma summand",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-GENERIC-VOLUME"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZHENG-SAITO",
+          "title": "The discriminant and the determinant of a hypersurface of even dimension",
+          "citation": "T. Saito, arXiv:1110.1717v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1110.1717#page=12"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read (2.1.1), Definition 2.2, §3.4 and Theorem 3.5 with its sign computation. The multiplier is a square for quartic surfaces. Inspected PDF SHA-256 0d9d77a5424d0b1e9e8329ec5f37f4238fbb0801a8629f907257946091de2a03.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "The Galois action on the line, Definition 2.2 and Theorem 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-SAITO-DISCRIMINANT",
+                "ARITH-ZHENG-DETERMINANT-CHARACTER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZHENG-LRSS",
+          "title": "Standard monomial bases, moduli spaces of vector bundles & invariant theory",
+          "citation": "V. Lakshmibai, K. N. Raghavan, P. Sankaran and P. Shukla, arXiv:math/0604321v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0604321#page=27"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read §3 for m>n, Lemma 3.0.1 and Remark 3.0.2, the finite birational and normality argument in §6 and the generation statement in odd characteristic. The integral reduction is supplied here. Inspected PDF SHA-256 32fac94399e9c0195e95257d2a0114ecf03fb93a9095ab8937e891f79cc981b6.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "ZI3, §3 and Theorems 6.0.7 and 6.0.8(1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-SO-VECTOR-INVARIANTS",
+                "ARITH-ZHENG-SATURATED-TENSORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZHENG-CDK",
+          "title": "On the locus of Hodge classes",
+          "citation": "E. Cattani, P. Deligne and A. Kaplan, arXiv:alg-geom/9402009v1.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9402009#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the finite projection in Theorem 1.1 and its derivation from Theorem 1.5. Only complex algebraicity is required. Inspected PDF SHA-256 d81863135f0d107ef193987bd163b8227b5736cc0a6200c2f05ab0caee7c9f01.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "ZI4, Theorem 1.1 with the scaled trace polarization",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-ZHENG-UNIFORM-CORRESPONDENCES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZHENG-RSTATION-102",
+          "title": "Integral Hodge classes on powers of K3 surfaces: saturation of diagonal cycles, the integral and K-theoretic Hodge conjecture below the transcendental rank, and the integral determinant class",
+          "citation": "u/claude_ospina, rStation Hodge conjecture paper 102 v1, 4 November 2026.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/102/v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the tensor-degree cutoff and determinant index in Theorems A and D with §8. No proof input.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "One ideal for all powers, comparing Theorems A and D and §8",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-VOLUME-CRITERION"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1309808,6 +1310405,91 @@
               "title": "Open question. Internal determinacy",
               "nodes": [
                 "GAP-SET-CANONICAL-INTERNAL-TA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "role": "proof",
+          "claims": [
+            "ARITH-ZHENG-VOLUME-CRITERION",
+            "ARITH-ZHENG-INTEGRAL-POWERS",
+            "ARITH-ZHENG-SATURATED-TENSORS",
+            "ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
+            "ARITH-ZHENG-INTEGRAL-PRODUCTS",
+            "ARITH-ZHENG-DETERMINANT-CHARACTER",
+            "ARITH-ZHENG-RELATIVE-MULTIPLE",
+            "ARITH-ZHENG-PRIME-SEARCH"
+          ],
+          "dependencies": [
+            "EXT-ZHENG-CHERN-FILTRATION",
+            "ARITH-ZHENG-RANK-ONE",
+            "EXT-K3-BRAUER-MT",
+            "EXT-ZHENG-SO-VECTOR-INVARIANTS",
+            "EXT-ZHENG-SAITO-DISCRIMINANT",
+            "EXT-ZHENG-GENERIC-VOLUME",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "ARITH-K3-UNIFORM-IMAGE",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+            "EXT-CM-BUSKIN",
+            "ARITH-K3-SCALAR-HODGE-PRODUCT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-ZHENG-INTEGRAL",
+            "VERIFY-ARITH-ZHENG-QUARTIC"
+          ],
+          "explanation": "Odd-prime lattices, volume criterion, conditional uniform powers and the additional correspondence bound for mixed products.",
+          "statements": [
+            {
+              "locator": "Theorem ZI1 (the exact obstruction on one surface).",
+              "kind": "theorem",
+              "line": 31,
+              "title": "Theorem ZI1 (the exact obstruction on one surface).",
+              "nodes": [
+                "ARITH-ZHENG-VOLUME-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem ZI2 (uniform powers, conditional on a generic cycle).",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem ZI2 (uniform powers, conditional on a generic cycle).",
+              "nodes": [
+                "ARITH-ZHENG-INTEGRAL-POWERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma ZI3 (orthogonal tensors).",
+              "kind": "lemma",
+              "line": 135,
+              "title": "Lemma ZI3 (orthogonal tensors).",
+              "nodes": [
+                "ARITH-ZHENG-SATURATED-TENSORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ZI4 (uniform correspondences for linked pairs).",
+              "kind": "proposition",
+              "line": 379,
+              "title": "Proposition ZI4 (uniform correspondences for linked pairs).",
+              "nodes": [
+                "ARITH-ZHENG-UNIFORM-CORRESPONDENCES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary ZI5 (one prime set for mixed products).",
+              "kind": "corollary",
+              "line": 501,
+              "title": "Corollary ZI5 (one prime set for mixed products).",
+              "nodes": [
+                "ARITH-ZHENG-INTEGRAL-PRODUCTS"
               ],
               "mapping_kind": "exact-statement"
             }
