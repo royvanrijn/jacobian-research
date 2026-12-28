@@ -88252,6 +88252,84 @@
           ]
         },
         {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL",
+          "title": "Uniform exclusion between all subcritical digit ties for the binary cubic",
+          "scope": "For (x+y)^3+(x+y)(a x+b y) over C with three zero factorial moments starting at m>=1, put N=m+1 and d=[Q(a,b):Q]. For any prime p>=173 dividing j=N,N+1 or N+2, if s=min(v_p(a),v_p(b)) at a place above p satisfies 0<s<1/(p-1), then s=sum_{i=1}^h p^(-i) for some h>=2 with v_p(j)<=h and p^h dividing the local ramification index. No degree cutoff. At the fixed point simultaneous ties can have unbounded evaluation loss even when log_p(3j)<=p/12. The example concerns the columns only.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+          "proof_type": "written",
+          "checker": "factorial/image-rigidity/binary_cubic_uniform_carries.py",
+          "artifact_hash": "sha256:27ab1954427a144ff6dba31eb66dc39ef06a8287ff1a8ba75adc92fc78f0ec6e",
+          "evidence": [
+            "factorial/image-rigidity/binary_cubic_uniform_carries.py"
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal written argument. CPython 3.12.3 finite controls passed on 3918 rows, 1200 truncated offset polynomials and four fixed point products. These do not check lifting or unrestricted exclusion.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+              "sha256": "45524986d84470857c704d84a6ebe56b8963d3bd776a01b14e4718aa518be3a4",
+              "locator": "Theorem 20 (Below the fixed point)."
+            },
+            {
+              "path": "factorial/image-rigidity/binary_cubic_uniform_carries.py",
+              "sha256": "27ab1954427a144ff6dba31eb66dc39ef06a8287ff1a8ba75adc92fc78f0ec6e",
+              "locator": "Finite digit table, truncated offset comparison and leading product controls only."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME",
+          "title": "Quadratic logarithmic degree obstruction and a nearby prime for binary cubic triples",
+          "scope": "For (x+y)^3+(x+y)(a x+b y) over C with three zero factorial moments starting at m>=1, put N=m+1 and d=[Q(a,b):Q]. Along any sequence with U=log N tending to infinity, (1/4-o(1))U^2<=d<=(96+o(1))N/U^2. For sufficiently large such N there is an offset L comparable to sqrt(d) with a prime p dividing N+L exactly once, p at least a fixed positive multiple of U sqrt(d), and a place with two nonunits. At any such place for this prime, 1/(p-1)<=s<=(1+o(1))/p. Above the fixed point a tie in (63) is necessary. Neither eventual nor all-start exclusion is asserted.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+          "proof_type": "written",
+          "checker": "factorial/image-rigidity/binary_cubic_uniform_carries.py",
+          "artifact_hash": "sha256:27ab1954427a144ff6dba31eb66dc39ef06a8287ff1a8ba75adc92fc78f0ec6e",
+          "evidence": [
+            "factorial/image-rigidity/binary_cubic_uniform_carries.py"
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal written argument. CPython 3.12.3 finite controls passed on 3918 rows, 1200 truncated offset polynomials and four fixed point products. These do not check lifting or unrestricted exclusion.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+              "sha256": "45524986d84470857c704d84a6ebe56b8963d3bd776a01b14e4718aa518be3a4",
+              "locator": "Theorem 21 (Degree bounds and a nearby simple prime)."
+            },
+            {
+              "path": "factorial/image-rigidity/binary_cubic_uniform_carries.py",
+              "sha256": "27ab1954427a144ff6dba31eb66dc39ef06a8287ff1a8ba75adc92fc78f0ec6e",
+              "locator": "Finite digit table, truncated offset comparison and leading product controls only."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "lower",
+              "expression": "(1/4-o(1))U^2",
+              "units": "field degree",
+              "domain": "Along any sequence of binary cubic triples at m=N-1 with U=log N tending to infinity."
+            },
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "upper",
+              "expression": "(96+o(1))N/U^2",
+              "units": "field degree",
+              "domain": "Along any sequence of binary cubic triples at m=N-1 with U=log N tending to infinity."
+            }
+          ]
+        },
+        {
           "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
           "title": "A binary cubic triple forces field degree at least (2-o(1)) log N",
           "scope": "For (x+y)^3+(x+y)(a x+b y) with three zero factorial moments over C starting at m, write N=m+1 and d=[Q(a,b):Q]. For integer t>=128001, H_t=2^(2^(3*2^(50t))), U=log N>=H_t, B=log(3(N+2)), V=log(U/3), Y_2=2(1-64000/t)U/(1+0.2/V^2), d>F_t(N)=Y_2-7-10B/V. In particular d>=(2-o(1))log N. For each integer D_0>=1 no triple with d<=D_0 occurs for m>=3^max(H_128001,2D_0)-1.",
@@ -88796,7 +88874,7 @@
         "The product-phase cube values in all dimensions n>=2 and at all nonzero algebraic scales are jointly independent over the compact polynomial line and triangle field. The unit square at scale -1 gives gamma+E1(1). Separating gamma and pi over the field generated by e and that sum remains open. Mixed multiplicative differences of noncompact exponential tails reduce to compact boxes. Unmodified values through depth N on a rank rho group require at most N+rho deletions for independence, with no identified exceptional list.",
         "The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.",
         "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.",
-        "With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. At every sufficiently large surviving cubic start each j=N,N+1,N+2 has all prime factors at most (3j)^(1/3). For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values."
+        "With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree lies between (1/4-o(1))(log N)^2 and (96+o(1))N/(log N)^2. There is also an explicit cutoff at every fixed degree cap. Below 1/(p-1), two nonunits at a prime p>=173 dividing a degree require an exact digit tie of depth at least two. At every sufficiently large surviving cubic start each j=N,N+1,N+2 has all prime factors at most (3j)^(1/3). For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values."
       ],
       "gap_ids": [
         "FACTORIAL-GENERAL-FC",
@@ -826897,6 +826975,39 @@
         }
       },
       {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL",
+        "premises": [
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR",
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-CUBE-ROOT"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+          "sha256": "45524986d84470857c704d84a6ebe56b8963d3bd776a01b14e4718aa518be3a4",
+          "locator": "Theorem 20 (Below the fixed point)."
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME",
+        "premises": [
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL",
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET",
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
+          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "EXT-FACTORIAL-DUSART-THETA-AND-PI"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+          "sha256": "45524986d84470857c704d84a6ebe56b8963d3bd776a01b14e4718aa518be3a4",
+          "locator": "Theorem 21 (Degree bounds and a nearby simple prime)."
+        }
+      },
+      {
         "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
         "premises": [
           "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RADICAL",
@@ -909376,6 +909487,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-CUBE-ROOT"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+              "locator": "The scalar comparison, Lemmas 2.6 and 2.9 of math/0406307v1 on the single row.",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL"
               ]
             },
             {
@@ -1331969,6 +1332088,47 @@
           "explanation": "Two factorial floors, simultaneous divided differences and lifting at the two critical scales, with the exact elimination for the resonance."
         },
         {
+          "path": "factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md",
+          "sha256": "45524986d84470857c704d84a6ebe56b8963d3bd776a01b14e4718aa518be3a4",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME"
+          ],
+          "dependencies": [
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-CUBE-ROOT",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-OFFSET",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE",
+            "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+            "EXT-FACTORIAL-DUSART-THETA-AND-PI"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem 20 (Below the fixed point).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem 20 (Below the fixed point).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 21 (Degree bounds and a nearby simple prime).",
+              "kind": "theorem",
+              "line": 241,
+              "title": "Theorem 21 (Degree bounds and a nearby simple prime).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Uniform digit recursion, simultaneous cancellations, interval radical and nearby prime restrictions. The full uniform exclusion remains open."
+        },
+        {
           "path": "factorial/image-rigidity/binary_cubic_two_levels.py",
           "sha256": "e615e88af1aef207f43e492446bd207b2421d1b2242629e9ca6406848879e4ee",
           "role": "evidence",
@@ -1331979,6 +1332139,19 @@
           "gaps": [],
           "statements": [],
           "explanation": "Small-prime controls of the coefficient blocks and the two reduced polynomials. Finite corroboration only."
+        },
+        {
+          "path": "factorial/image-rigidity/binary_cubic_uniform_carries.py",
+          "sha256": "27ab1954427a144ff6dba31eb66dc39ef06a8287ff1a8ba75adc92fc78f0ec6e",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite controls only. No lifting check."
         },
         {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",

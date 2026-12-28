@@ -44740,7 +44740,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
-**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree must be at least (2-o(1))log N, with an explicit cutoff at every fixed degree cap. At every sufficiently large surviving cubic start each j=N,N+1,N+2 has all prime factors at most (3j)^(1/3). For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. Writing N=m+1, the field degree lies between (1/4-o(1))(log N)^2 and (96+o(1))N/(log N)^2. There is also an explicit cutoff at every fixed degree cap. Below 1/(p-1), two nonunits at a prime p>=173 dividing a degree require an exact digit tie of depth at least two. At every sufficiently large surviving cubic start each j=N,N+1,N+2 has all prime factors at most (3j)^(1/3). For each fixed 0<c<1/sqrt(2), offsets 3<=L<=c sqrt(log N) with N+L=Kp and prime p>6(L+K) exclude triples eventually without either resultant test. The general upper window depends on n, D and the number of distinct coefficient values.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -60699,6 +60699,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written two-level valuation and lifting argument with the finite coefficient elimination at (51) run in PARI/GP 2.15.4. The Python 3.12.3 checker only tests the block formulas at small primes (2680 digit pairs, 2980440 coefficients). The unit alternative uses Theorem 14. The global threshold uses Theorem 15.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-UNIFORM-SUBCRITICAL
+
+[Uniform exclusion between all subcritical digit ties for the binary cubic](factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) over C with three zero factorial moments starting at m>=1, put N=m+1 and d=[Q(a,b):Q]. For any prime p>=173 dividing j=N,N+1 or N+2, if s=min(v_p(a),v_p(b)) at a place above p satisfies 0<s<1/(p-1), then s=sum_{i=1}^h p^(-i) for some h>=2 with v_p(j)<=h and p^h dividing the local ramification index. No degree cutoff. At the fixed point simultaneous ties can have unbounded evaluation loss even when log_p(3j)<=p/12. The example concerns the columns only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. CPython 3.12.3 finite controls passed on 3918 rows, 1200 truncated offset polynomials and four fixed point products. These do not check lifting or unrestricted exclusion.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-NEARBY-PRIME
+
+[Quadratic logarithmic degree obstruction and a nearby prime for binary cubic triples](factorial/image-rigidity/BINARY_CUBIC_UNIFORM_CARRIES.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y) over C with three zero factorial moments starting at m>=1, put N=m+1 and d=[Q(a,b):Q]. Along any sequence with U=log N tending to infinity, (1/4-o(1))U^2<=d<=(96+o(1))N/U^2. For sufficiently large such N there is an offset L comparable to sqrt(d) with a prime p dividing N+L exactly once, p at least a fixed positive multiple of U sqrt(d), and a place with two nonunits. At any such place for this prime, 1/(p-1)<=s<=(1+o(1))/p. Above the fixed point a tie in (63) is necessary. Neither eventual nor all-start exclusion is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. CPython 3.12.3 finite controls passed on 3918 rows, 1200 truncated offset polynomials and four fixed point products. These do not check lifting or unrestricted exclusion.
 
 ### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOG-DEGREE
 
