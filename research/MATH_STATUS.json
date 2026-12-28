@@ -87669,7 +87669,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Proposition 1, cofactor basis and resultant on a fixed line"
             }
           ]
@@ -87693,7 +87693,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 2, top forms and limiting homogeneous resultant"
             }
           ]
@@ -87717,7 +87717,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Proposition 3, centered power sums in (4)"
             }
           ]
@@ -87741,7 +87741,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 4, primitivity, distinct values on Bessel roots and the two-node recurrence"
             }
           ],
@@ -87774,7 +87774,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 5 through the second radial correction at (5)"
             }
           ]
@@ -87798,7 +87798,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 7 (Moving pairs and the three-moment window)."
             }
           ]
@@ -87822,7 +87822,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 8 (Localization at linear size)."
             }
           ]
@@ -87846,7 +87846,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 9 (Prime in the three degrees)."
             }
           ],
@@ -87881,7 +87881,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 10 (Finite cubic range)."
             },
             {
@@ -87897,6 +87897,72 @@
               "value": 2,
               "units": "orders",
               "domain": "Over all complex a,b for (x+y)^3+(x+y)(a x+b y), the maximum run is two at each m=1..10000 and at each m>=1 for which at least one of m+1,m+2,m+3 is prime. The exclusion of triples transfers to characteristic zero."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
+          "title": "Two primes bound the field degree and exclude binary cubic triples",
+          "scope": "For (x+y)^3+(x+y)(a x+b y), N=m+1, N+L=Kp with integers L>=4, K>=1 prime to 3 and prime p>6(L+K), the resultants E_L and J_K of Proposition 12 are nonzero. If p does not divide their product, a triple of zeros at m forces [Q(a,b):Q]<=(4L+3)^2. A prime q>=7 dividing N+1 and satisfying (20) then excludes all triples over characteristic zero.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "proof_type": "written",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written proof using the length of the unit intersection, the two sums in (25) at valuation 1/p, a 3-adic Taylor expansion for J_K, and a second valuation at q. Does not require Frobenius to fix a collision.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
+              "locator": "Proposition 12 (Two-prime criterion)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of Q(a,b) for a binary cubic triple",
+              "sense": "upper",
+              "expression": "(4L+3)^2",
+              "units": "field degree",
+              "domain": "Triple at m with m+1+L=Kp, L>=4, K>=1 prime to three, prime p>6(L+K) not dividing E_L J_K of Proposition 12."
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY",
+          "title": "A sharp three-moment window for the binary cubic at almost every start",
+          "scope": "For (x+y)^3+(x+y)(a x+b y), at most O(X/(log X)^(1/50)) positive starts m<=X admit any complex a,b with three consecutive zero factorial moments. At every other start the maximum over complex coefficients is exactly two. Exclusion transfers to characteristic zero. The exceptional set need not be nonempty.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "proof_type": "written",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written proof using Proposition 12, elementary prime sums and Matomäki and Radziwiłł, Theorem 1, applied to two real multiplicative indicators with a moving smoothness cutoff. No assumption on primes in every short interval.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
+              "locator": "Theorem 11 (Density one for the binary cubic)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Number of binary cubic starts admitting a triple",
+              "sense": "upper",
+              "expression": "O(X/(log X)^(1/50))",
+              "units": "starts",
+              "domain": "Positive m<=X, as X tends to infinity, allowing arbitrary complex a,b at each start for (x+y)^3+(x+y)(a x+b y)."
             }
           ]
         },
@@ -87919,7 +87985,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-              "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+              "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
               "locator": "Theorem 6, equations (6) to (10) and the polynomial solution obstruction"
             }
           ],
@@ -88379,7 +88445,7 @@
         "The product-phase cube values in all dimensions n>=2 and at all nonzero algebraic scales are jointly independent over the compact polynomial line and triangle field. The unit square at scale -1 gives gamma+E1(1). Separating gamma and pi over the field generated by e and that sum remains open. Mixed multiplicative differences of noncompact exponential tails reduce to compact boxes. Unmodified values through depth N on a rank rho group require at most N+rho deletions for independence, with no identified exceptional list.",
         "The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.",
         "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.",
-        "With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values."
+        "With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values."
       ],
       "gap_ids": [
         "FACTORIAL-GENERAL-FC",
@@ -526116,7 +526182,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+            "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
             "locator": "Equations (1) and (2) and the monomial coefficient argument in Proposition 1"
           }
         ]
@@ -526139,7 +526205,7 @@
           },
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+            "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
             "locator": "Theorem 10, certificate criterion and replay instructions"
           }
         ]
@@ -526157,7 +526223,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+            "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
             "locator": "Equation (3) and its coefficient proof"
           }
         ]
@@ -526175,11 +526241,30 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+            "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
             "locator": "Separation for the binary quadratic, irreducibility of Z_N"
           }
         ],
         "citation": "M. Filaseta and O. Trifonov, The irreducibility of the Bessel polynomials, J. reine angew. Math. 550 (2002), theorem in the introduction and Section 2."
+      },
+      {
+        "id": "EXT-MATOMAKI-RADZIWILL-REAL-SHORT-MEANS",
+        "title": "Uniform short means of bounded real multiplicative functions",
+        "scope": "Matomäki and Radziwiłł, Theorem 1. Uniformly for multiplicative f taking values in [-1,1], 2<=h<=X and fixed delta>0, the means with divisors h and X on [x,x+h] and [X,2X] differ by at most delta+O(log log h/log h), except at O_delta(X((log h)^(1/3) h^(-delta/25)+(log X)^(-1/50))) integers x in [X,2X]. The function and h may depend on X.",
+        "topic": "factorial",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/matomaki-radziwill-2016-annals.pdf",
+            "sha256": "7e8c60df09683c4eb762d521e583cdabef70b5366bc98953159e471ebb02496a",
+            "locator": "Theorem 1 and uniformity statement on pp. 1015–1016, proof in Section 9, especially (27)–(28), and the smooth indicator in Section 11.1"
+          }
+        ],
+        "citation": "K. Matomäki and M. Radziwiłł, Multiplicative functions in short intervals, Annals of Mathematics 183 (2016), 1015–1056, Theorem 1."
       },
       {
         "id": "EXT-NAGURA-THREE-HALVES-INTERVAL",
@@ -526194,7 +526279,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+            "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
             "locator": "Separation for the binary quadratic, choice of p in the primitivity argument"
           }
         ],
@@ -526215,11 +526300,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-            "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+            "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
             "locator": "Remaining question"
           }
         ],
-        "next_action": "For the binary cubic study starts above 10000 with m+1,m+2,m+3 all composite. Use the two-column transfer near the scaled Laguerre zero set, including the endpoints, or establish uniform arithmetic exclusion. Theorem 7 covers the square-root transition and Theorem 8 forces both nodes to have linear size along any escaping sequence of triples."
+        "next_action": "For the binary cubic study starts above 10000 with m+1,m+2,m+3 all composite and no certificate from Proposition 12. Theorem 11 bounds the number left through X by O(X/(log X)^(1/50)). Use the two-column transfer near the scaled Laguerre zero set, including the endpoints, or establish uniform arithmetic exclusion. Theorem 7 covers the square-root transition and Theorem 8 forces both nodes to have linear size along any escaping sequence of triples."
       },
       {
         "id": "EXT-HODGE-LATTICE-UNIQUENESS",
@@ -817283,7 +817368,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "The first three orders, formal change of variable in (3)"
         }
       },
@@ -817298,7 +817383,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Proposition 1, cofactor basis and resultant on a fixed line"
         }
       },
@@ -817312,7 +817397,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 2, top forms and limiting homogeneous resultant"
         }
       },
@@ -817327,7 +817412,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Proposition 3, centered power sums in (4)"
         }
       },
@@ -817344,7 +817429,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 4, primitivity, distinct values on Bessel roots and the two-node recurrence"
         }
       },
@@ -817358,7 +817443,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 5 through the second radial correction at (5)"
         }
       },
@@ -817372,7 +817457,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 7 (Moving pairs and the three-moment window)."
         }
       },
@@ -817387,7 +817472,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 8 (Localization at linear size)."
         }
       },
@@ -817402,7 +817487,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 9 (Prime in the three degrees)."
         }
       },
@@ -817419,8 +817504,39 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 10 (Finite cubic range)."
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
+        "premises": [
+          "SRC-FACTORIAL-FLAT-TOP-DIVIDED-DIFFERENCE",
+          "FACTORIAL-FLAT-TOP-GROUP-FIBRES"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
+          "locator": "Proposition 12 (Two-prime criterion)."
+        }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY",
+        "premises": [
+          "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
+          "FACTORIAL-FLAT-TOP-GROUP-FIBRES",
+          "EXT-MATOMAKI-RADZIWILL-REAL-SHORT-MEANS"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
+          "locator": "Theorem 11 (Density one for the binary cubic)."
         }
       },
       {
@@ -817434,7 +817550,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "locator": "Theorem 6, equations (6) to (10) and the polynomial solution obstruction"
         }
       },
@@ -841046,6 +841162,15 @@
               "locator": "cached_primary_sources[13]",
               "role": "mathematical_input",
               "nodes": []
+            },
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
+              "locator": "Theorem 11, Counting the starts. Theorem 1 for the indicator of integers prime to three and its restriction to X^(4/5)-smooth integers.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MATOMAKI-RADZIWILL-REAL-SHORT-MEANS",
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -841054,7 +841179,7 @@
           "inventory_notes": [
             "Source-read status inherits the explicitly scoped retained internal ledger; this inventory performs no new mathematical proof audit."
           ],
-          "retained_review_scope": "Published Annals183(2016)1015-1056. Theorem1 pp1015-1016 and immediate uniformity statement checked: real bounded multiplicative f; h,delta,f may vary uniformly; exceptional estimate retains the (log h)^(1/3) factor. Applied to X-dependent smooth indicators with fixed H first. Deep proof imported, not independently reconstructed; PDF authoritative, text a local pypdf extraction. Quantitative application uses H=floor(X^(1/8)),delta1/4 and Y=sqrt(2mX): uniform h and f permit both dependencies, giving first exception power799/800 and the published log exponent1/50.",
+          "retained_review_scope": "Published Annals183(2016)1015-1056. Theorem1 pp1015-1016 and immediate uniformity statement checked: real bounded multiplicative f; h,delta,f may vary uniformly; exceptional estimate retains the (log h)^(1/3) factor. Applied to X-dependent smooth indicators with fixed H first. Deep proof imported, not independently reconstructed; PDF authoritative, text a local pypdf extraction. Quantitative application uses H=floor(X^(1/8)),delta1/4 and Y=sqrt(2mX): uniform h and f permit both dependencies, giving first exception power799/800 and the published log exponent1/50. For the binary cubic, checked the uniform estimate, Section 9 reduction and Section 11.1 indicator example. The two functions are bounded, real, multiplicative and allowed to vary with X. The proof uses fixed delta and h=floor(exp((log X)^(1/4))).",
           "id": "EXT-PAPER-MULTIPLICATIVE-FUNCTIONS-IN-SHORT-INTERVALS",
           "title_status": "source_title",
           "verification_basis": "Retained scoped source ledger"
@@ -1065081,7 +1065206,8 @@
             "BINOMIAL-INITIAL-BOUNDARY",
             "BINOMIAL-ARITHMETIC-STARTS",
             "GAP-THREE-HURWITZ-CERTIFICATES",
-            "AUXILIARY-RIORDAN-TRANSFER"
+            "AUXILIARY-RIORDAN-TRANSFER",
+            "EXT-MATOMAKI-RADZIWILL-REAL-SHORT-MEANS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1315033,7 +1315159,7 @@
         },
         {
           "path": "factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md",
-          "sha256": "975efe8ee84323161ed7c9bf9c9ac5315d98b99f15dd8e9c24786da7acb4df31",
+          "sha256": "f7641a0e912c52eefbf2121bffce5ecd295cf025c677c649ddfa23aff0fcb47b",
           "role": "proof",
           "claims": [
             "FACTORIAL-FLAT-TOP-RANK-ONE-INTERPOLATION",
@@ -1315048,12 +1315174,15 @@
             "FACTORIAL-FLAT-TOP-BINARY-CUBIC-LOCALIZATION",
             "FACTORIAL-FLAT-TOP-BINARY-CUBIC-PRIME",
             "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RANGE",
-            "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-CHECKS"
+            "SRC-FACTORIAL-FLAT-TOP-BINARY-CUBIC-CHECKS",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES",
+            "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY"
           ],
           "dependencies": [
             "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS",
             "EXT-FILASETA-TRIFONOV-BESSEL-IRREDUCIBILITY",
-            "EXT-NAGURA-THREE-HALVES-INTERVAL"
+            "EXT-NAGURA-THREE-HALVES-INTERVAL",
+            "EXT-MATOMAKI-RADZIWILL-REAL-SHORT-MEANS"
           ],
           "gaps": [
             "GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW"
@@ -1315158,9 +1315287,29 @@
                 "FACTORIAL-FLAT-TOP-BINARY-CUBIC-RANGE"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 11 (Density one for the binary cubic).",
+              "kind": "theorem",
+              "line": 983,
+              "title": "Theorem 11 (Density one for the binary cubic).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 12 (Two-prime criterion).",
+              "kind": "proposition",
+              "line": 1026,
+              "title": "Proposition 12 (Two-prime criterion).",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "The divided difference, finite fibres, sharp initial and binary cases, moving roots and explicit general window use different arguments. The one-coordinate theorem supplies the specialization for generic directions. Theorems 7 to 10 separate the moving-pair region, necessary cubic localization, prime family and finite test."
+          "explanation": "The divided difference, finite fibres, sharp initial and binary cases, moving roots and explicit general window use different arguments. The one-coordinate theorem supplies the specialization for generic directions. Theorems 7 to 10 separate the moving-pair region, necessary cubic localization, prime family and finite test. Proposition 12 bounds the field degree using the unit intersection and excludes triples with a second prime. Theorem 11 counts the remaining starts."
         },
         {
           "path": "factorial/image-rigidity/flat_top_binary_cubic_triples.py",

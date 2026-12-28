@@ -44682,7 +44682,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
-**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values.
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. At D>=3 the binary moving-pair classification excludes triples up to a small multiple of D m for large m. For the binary cubic the maximum is two through start 10000 and whenever m+1, m+2 or m+3 is prime. It is also two at almost every start, with O(X/(log X)^(1/50)) possible exceptions through X by the two-prime criterion and short multiplicative averages. Any sequence of cubic triples with increasing starts requires two nodes of linear size, one approaching the scaled Laguerre zero set. The general upper window depends on n, D and the number of distinct coefficient values.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -60543,6 +60543,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal exact run under CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. All controls, 25 direct and 9975 shortened tests passed. The infinite prime case uses a separate proof. No assurance beyond internal checking.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES
+
+[Two primes bound the field degree and exclude binary cubic triples](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y), N=m+1, N+L=Kp with integers L>=4, K>=1 prime to 3 and prime p>6(L+K), the resultants E_L and J_K of Proposition 12 are nonzero. If p does not divide their product, a triple of zeros at m forces [Q(a,b):Q]<=(4L+3)^2. A prime q>=7 dividing N+1 and satisfying (20) then excludes all triples over characteristic zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the length of the unit intersection, the two sums in (25) at valuation 1/p, a 3-adic Taylor expansion for J_K, and a second valuation at q. Does not require Frobenius to fix a collision.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY
+
+[A sharp three-moment window for the binary cubic at almost every start](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y), at most O(X/(log X)^(1/50)) positive starts m<=X admit any complex a,b with three consecutive zero factorial moments. At every other start the maximum over complex coefficients is exactly two. Exclusion transfers to characteristic zero. The exceptional set need not be nonempty.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Proposition 12, elementary prime sums and Matomäki and Radziwiłł, Theorem 1, applied to two real multiplicative indicators with a moving smoothness cutoff. No assumption on primes in every short interval.
 
 ### FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW
 

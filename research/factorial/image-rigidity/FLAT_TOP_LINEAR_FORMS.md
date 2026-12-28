@@ -32,10 +32,10 @@ Here are the distinctions that matter for longer runs.
   classification extends through separations of order \(\sqrt m\)
   up to a small multiple of \(m\) in the scaled variables. Throughout
   this range triples are eventually excluded.
-* For the binary cubic the maximum is two through start 10000 and
-  whenever any of \(m+1,m+2,m+3\) is prime. Along any sequence of
-  triples with growing starts, both nodes would have linear size and
-  one would approach the scaled Laguerre zero set.
+* For the binary cubic the maximum is two at [almost every start](#the-sharp-cubic-window-at-almost-every-start),
+  through start 10000 and whenever any of \(m+1,m+2,m+3\) is prime.
+  In any sequence of triples with growing starts, both nodes would
+  have linear size and one would approach the scaled Laguerre zeros.
 * In every dimension an explicit window works for arbitrary coefficients.
   If \(s\) counts the distinct values among **all** \(a_i\), including zero
   when present, its length is \(n+s+(D-1)s^2\), improved to \(n+s\)
@@ -982,13 +982,388 @@ The internal run passed all controls and certified 25 direct and 9975
 shortened cases. The largest successful \(\ell\) used was 39.
 No general existence of a successful prime is asserted.
 
+## The sharp cubic window at almost every start
+
+**Theorem 11 (Density one for the binary cubic).**
+For \(S=x+y,\ f=S^3+S(ax+by)\), the number of positive integers
+\(m\le X\) for which **some** complex \(a,b\) give
+\(\Lambda(f^m)=\Lambda(f^{m+1})=\Lambda(f^{m+2})=0\) is
+\[
+                         O\big(X/(\log X)^{1/50}\big).
+\]
+Outside this exceptional set the maximum run at \(m\) is exactly two,
+by Theorem 2. The exceptional set allows the coefficients to vary
+with the start. The exclusion transfers to every characteristic-zero field.
+
+The idea is to use the **size** of the collision correspondence in
+Theorem 10. For instance, with \(2N+\ell=kp\), at distinct units with
+\(A_i(x)A_i(y)\ne0\) a collision gives
+\[
+ (A_i(y)/A_i(x))^2(x/y)^{3\ell}=((x/y)^k)^p.
+\]
+Frobenius can send \((x,y)\) to a different pair. We can allow
+collisions and bound the degree of the field of a hypothetical triple
+by the length of a finite intersection. A second prime forces a larger
+degree. This lets us use large prime **factors** of integers near \(N\).
+Varying the multiplier introduces one extra valuation to analyze.
+
+### A criterion with two primes
+
+Write \(N=m+1\) and take
+\[
+ N+L=Kp,\qquad L\ge4,\quad K\ge1,\quad 3\nmid K,\quad
+ p\text{ prime},\quad p>6(L+K).
+\]
+This is the even case \(\ell=2L,\ k=2K\) of the row shortening.
+Define the monic polynomials
+\[
+ H_l(w)=\sum_{b=0}^{2l}\binom{2l}b(l)_b w^{2l-b},\qquad
+ G_K(T)=\sum_{a=0}^{K-1}(-1)^a\binom{K-1}a(2K)_a T^{K-1-a}.
+\]
+For a primitive cube root \(\zeta\) put
+\[
+ E_L=\operatorname{Res}(H_L,H_{L-1}),\qquad
+ J_K=\operatorname{Norm}_{\mathbb Q(\zeta)/\mathbb Q}
+       \operatorname{Res}_T(G_K(T),G_K(\zeta T)),\qquad J_1=1.
+\]
+
+**Proposition 12 (Two-prime criterion).**
+Under the hypotheses above, \(E_L J_K\ne0\). If \(p\nmid E_L J_K\),
+every triple at this start satisfies
+\[
+ [\mathbb Q(a,b):\mathbb Q]\le D_L=(4L+3)^2.                       \tag{19}
+\]
+Consequently a prime \(q\ge7\) dividing \(N+1\) with
+\[
+ D_L\left(\frac1{q-1}+\frac{\log_q(3N)}{q-4}\right)<1              \tag{20}
+\]
+excludes all triples.
+
+To prove the implication from (19), suppose there is a triple.
+The nodes are algebraic integers by Theorem 2 and the leading-power
+argument of Theorem 9. Modulo \(q\) the last two rows
+\(Z_{N+1},Z_{N+2}\) become \(w^{N+1}, w^{N+1}(w+2)\).
+Indeed the first rising factorial starts at a multiple of \(q\).
+In the second row the binomial vanishes for \(2\le j<q\)
+and the rising factorial vanishes for \(j\ge q\).
+These reductions exclude every possibility except
+two zeros, including on the diagonal. Indeed the divided difference of
+the second minus \(b+2\) times that of the first gives \(a^{N+1}\),
+and we can interchange the nodes. In a field of degree at most \(D_L\)
+both valuations must therefore be at least \(1/D_L\), with \(v_q(q)=1\),
+since the local ramification index is at most the field degree.
+
+Write \(c_e=[w^e]Z_N\). For \(2\le e\le N\),
+\[
+ \frac{c_e}{c_1}=\frac{\binom Ne}{N\prod_{h=2}^e(3N-h)}.
+\]
+Since \(3N\equiv-3\pmod q\), the denominator is a unit for \(e<q-3\). Thereafter its valuation
+is at most \((e-1)/(q-1)+\log_q(3N)\) by counting multiples of
+successive prime powers. By (20), \(c_1\) alone has minimum valuation
+in the divided difference of \(Z_N\), a contradiction.
+
+### Nonvanishing of the two resultants
+
+Use \(H_{n,s}=\sum_j\binom nj(s)_j w^{n-j}\) in this paragraph,
+so \(H_l=H_{2l,l}\) and \(G_K(T)=(-1)^{K-1}H_{K-1,2K}(-T)\).
+The coefficient recurrence gives
+\[
+ wH''+(1-n-s-w)H'+nH=0.                                         \tag{21}
+\]
+For positive integral \(s\) the constant is nonzero and the roots are
+simple in characteristic zero, by (21). The same holds modulo a prime
+larger than \(n+s\), since a multiple root of multiplicity \(j\le n\)
+away from zero would give a nonzero leading term from \(H''\).
+
+Take \(n=2L-2,\ s=L-1,\ H=H_{n,s}\) and \(I_j=\mathbb E(X+w)^{n+j}\)
+for \(X\) gamma of shape \(s\) and rate one. Then \(I_0=H\),
+\(I_1=(w+s+n)H-wH'\), and integration by parts gives
+\[
+ I_2=(w+s+n+1)I_1-w(n+1)H,\qquad
+ sH_L=(s+n+2)I_2-w(n+2)I_1 .
+\]
+Thus at a zero of \(H\) the last expression equals
+\(-wH'(w)(sw+(s+n+2)(s+n+1))\).
+The even moment \(H\) is strictly positive on the real axis. This
+proves \(E_L\ne0\).
+
+For \(J_K\) work at 3 with \(H=H_{K-1,2K}\), \(n=K-1,\ \sigma=3K-1\).
+Modulo 3 the polynomial is \(w^n\) for \(K\equiv1\pmod3\) and
+\(w^{n-1}(w+1)\) for \(K\equiv2\pmod3\), directly from the first
+three coefficients and \(3\mid(2K)_3\). Thus at most one root is
+a unit. At any other root \(\alpha\) set
+\(h_j=\alpha^{j-1}H^{(j)}(\alpha)/H'(\alpha)\).
+Here \(h_0=0,\ h_1=1\), and (21) gives
+\[
+ h_{j+2}=(\sigma-1-j+\alpha)h_{j+1}-(n-j)\alpha h_j .
+\]
+All are integral at 3 and \(h_j\) has positive valuation for \(j\ge3\),
+since \(\sigma-2\equiv0\pmod3\). In
+\[
+ \frac{H(\zeta\alpha)}{\alpha H'(\alpha)}
+      =\sum_{j=1}^n h_j(\zeta-1)^j/j!
+\]
+the first term has valuation \(1/2\), the second if present at least
+one, and every later term strictly more than \(1/2\) since
+\(v_3(j!)\le(j-1)/2\). Hence rotation by \(\zeta\) cannot take a root
+to a root. This proves \(J_K\ne0\). The Sylvester determinants give
+\[
+ \log |E_L|\ll L^2\log(2L),\qquad \log |J_K|\ll K^2\log(2K),          \tag{22}
+\]
+as the matrices have linear size and the logarithms of the maximum
+entry moduli are \(O(L\log(2L))\) and \(O(K\log(2K))\), respectively.
+
+For example \(m=10013\) has all three degrees composite. Take
+\(N=10014,\ L=4,\ K=2,\ p=5009\), and \(N+1=5q\) with \(q=2003\).
+Trial division through 70 suffices for both primes. Here \(G_2=T-4\)
+has no pair of roots related by a primitive cube root modulo \(p\).
+The calculation with \(I_2\) above shows that a common root of
+\(H_4,H_3\) modulo \(p\) would be \(-110/3\equiv1633\), whereas
+\(H_3(1633)\equiv4421\). Finally \(D_4=361\) and \(3N<q^2\), so
+the left side of (20) is less than \(3\cdot361/(q-4)<1\).
+
+### Counting the unit collisions with multiplicity
+
+Suppose \(p\nmid E_L J_K\). For \(l=L,L-1,L-2\), the row
+\(Z_{Kp-l}\) reduces to \(w^{Kp-3l}H_l(w)\) modulo \(p\). Indeed
+only \(j\le2l\) survive and
+\(\binom{-l}j(-2l)_j=\binom{2l}j(l)_j\).
+Set \(A_i(w)=w^{3i}H_{L-i}(w)\) for \(0\le i\le2\). The degrees are
+\(2L+i\), all are monic, and \(A_0,A_1\) are coprime since
+\(p\nmid E_L H_L(0)\). A single zero residue together with a unit
+is therefore impossible.
+
+On the torus \(xy\ne0\) the ideal of the three reduced divided differences
+contains
+\[
+ F_j(x,y)=\frac{A_2(x)A_j(y)-A_j(x)A_2(y)}{x-y},\qquad j=0,1.         \tag{23}
+\]
+Indeed combine the divided differences with coefficients \(A_j(y)\)
+and \(-A_2(y)\) and divide by \(x^{Kp-3L}\). This holds on the
+diagonal as a polynomial identity after clearing the unit.
+
+The leading coefficients in \(x\) of the two polynomials (23), both
+of \(x\)-degree \(2L+1\), are \(A_0(y),A_1(y)\). Homogenize (23)
+in \(y\) to degree \(d=2L+1\) and take the resultant in \(y\).
+By the Sylvester determinant its coefficient at \(x^{2d^2}\) is
+the resultant of \(A_0,A_1\) homogenized to that same degree.
+It is nonzero, including at infinity since \(A_1\) is monic of degree
+\(2L+1\). There is no common vertical line \(x=c\) either, since the
+leading coefficients in \(y\) are \(A_0(x),A_1(x)\). Hence the
+intersection is finite, of length at most \((4L+3)^2\) by Bézout
+using the total degrees.
+
+It remains to show that **every** reduction of the pair consists of
+units. Once this is done, let \(R=\mathbb Z_p[a,b]\) inside
+\(\mathbb Q_p\otimes_{\mathbb Q}\mathbb Q(a,b)\), using the diagonal
+images of \(a,b\). This is finite free of rank
+\([\mathbb Q(a,b):\mathbb Q]\) by integrality and torsion freeness.
+The norms of both nodes are \(p\)-units, so both are invertible in
+\(R\) by their characteristic polynomials. Thus \(R/pR\) is a quotient
+of the algebra on the torus cut out by (23). Its dimension gives
+(19), even if distinct conjugates coalesce.
+
+### Excluding two nonunit nodes
+
+Take any embedding into \(\overline{\mathbb Q}_p\) and suppose
+\(s=\min(v_p(a),v_p(b))>0\). For the row \(Z_{Kp-l}\), write
+\(j=ip+r,\ 0\le r<p\). Its coefficient at \(e=Kp-l-j\)
+has valuation
+\[
+                     i+[r>2l]+[r>p-l].                        \tag{24}
+\]
+The rising product gives the first two terms by counting multiples
+of \(p\), and the binomial gives the last by borrowing. All factorial
+arguments are below \(p^2\).
+
+In the divided difference, omit \(e=0\) and minimize (24) plus
+\((e-1)s\). Within each block \(i\), the best exponent with
+\(r\le2l\) is \((K-i)p-3l\). For \(r>2l\) and \(i<K-1\)
+the exponent is greater than the next block's best exponent and the
+valuation is at least that of the latter. In the last block the
+remaining candidate is exponent one of valuation \(K\).
+Hence for \(s<1/p\) the unique minimum is \(Kp-3l\). In the first
+two rows these exponents differ by three and are coprime because
+\(3\nmid Kp\). Their divided differences cannot both vanish after
+scaling the nodes to minimum valuation zero. For \(s>1/p\) the
+competition is between \(p-3l\) and one, with threshold
+\(1/(p-3l-1)\). Above the last row's threshold exponent one wins
+there. Up to and including that threshold the first two rows have
+unique minima \(p-3L,p-3L+3\), again coprime.
+
+#### The tie at \(s=1/p\)
+
+Choose \(\rho^p=p\) and put \(u=a/\rho,\ v=b/\rho\), with \(u\)
+a unit after interchange. Write \(O(\rho^r)\) for valuation at least
+\(r/p\), coefficientwise for polynomial errors. In particular the
+same error bound holds after taking a divided difference at integral
+nodes, however close they are. Set
+\[
+ \begin{aligned}
+ B(T)&=T G_K(T), & C(T)&=B'(T)-3K G_K(T),\\
+ d_l&=(-1)^l(2l)!/(3l)!, &
+ g_l(w)&=\sum_{h=0}^{p-3l-1}\frac{(l)_h w^h}{h!(3l+1)_h}.
+ \end{aligned}
+\]
+The roots of \(B\) modulo \(p\) are simple by (21) and \(G_K(0)\ne0\).
+At them \(C\) is nonzero, since \(C(0)=(1-3K)G_K(0)\) and at
+nonzero roots \(C=B'\).
+
+The two parts of the scaled row are given by
+\[
+ \frac{\rho^{3l}}{p^K}Z_{Kp-l}(\rho z)
+  = B(z^p)z^{-3l}H_l(\rho z)
+    +\rho^{3l}d_l C(z^p)g_l(\rho z)+O(\rho^p).                    \tag{25}
+\]
+The displayed negative power cancels against \(z^p\). To check (25),
+put \(b_i=(-1)^i\binom{K-1}i(2K)_i\). For \(r\le2l\) the scaled
+power of \(\rho\) is \(2l-r\). The unit part of the coefficient
+reduces to \(b_i\binom{2l}{r}(l)_{r}\) by Lucas' theorem and the
+product \(-1\) of nonzero residues in a full block. For
+\(2l<r\le p-l\) put \(h=p-l-r\). The scaled power is \(3l+h\).
+The binomial reduces to \(\binom{K-1}i\binom{-l}h\), and the
+rising product divided by \(p^{i+1}\) reduces to
+\[
+ (-1)^i(2K)_{i+1}(2l)!(p-3l-h-1)! .
+\]
+Using \((p-1-t)!\equiv(-1)^{t+1}/t!\) gives the coefficient
+\(-(2K+i)b_i\,d_l(l)_h/(h!(3l+1)_h)\). Here \(-(2K+i)b_i\)
+is the coefficient of \(T^{K-1-i}\) in \(C\). The other terms
+have scaled power at least \(p\) by (24), as do all errors from
+reducing unit parts. This proves (25).
+
+Write \(\Delta=[u,v]\) for divided differences and set
+\[
+ W(z)=B(z^p)z^{-3L}H_L(\rho z),\qquad
+ F_i^*(z)=z^{3i}H_{L-i}(\rho z)/H_L(\rho z)\quad(i=1,2),\qquad
+ V_l(z)=C(z^p)g_l(\rho z).
+\]
+After cancelling \(z^{3L}\) in \(W\), all denominators are units
+at integral nodes. Each left side of (25) has zero divided difference,
+since \([u,v]Z_{Kp-l}(\rho z)=\rho[a,b]Z_{Kp-l}\).
+The first equation gives \(\Delta W=O(\rho^{3L})\).
+Using \(\Delta(W F_i^*)=W(u)\Delta F_i^*+F_i^*(v)\Delta W\),
+the other two give
+\[
+ W(u)\Delta F_i^*+\rho^{3(L-i)}d_{L-i}\Delta V_{L-i}
+      =O(\rho^{3L}) \qquad(i=1,2).                                \tag{26}
+\]
+
+If \(\Delta F_1^*\) is not a unit then \(\bar v/\bar u\) is a
+primitive cube root, since \(F_1^*\) reduces to a unit times \(z^3\)
+and \(p>3\). In this case at least one of the two divided differences
+of \(F_i^*\) has valuation at most \(1/p\). Indeed, normalize \(F_i^*\)
+by its leading scalar \(H_{L-i}(0)/H_L(0)\), calling the result \(U_i\).
+Put \(c_l=H_l'(0)/H_l(0)=2l/(3l-1)\). Then
+\[
+ U_2-U_1^2=(c_{L-2}-2c_{L-1}+c_L)\rho z^7+O(\rho^2).
+\]
+The coefficient in parentheses is
+\(12/((3L-7)(3L-4)(3L-1))\), a unit, and \(\Delta(z^7)\) is
+a unit for this residue ratio. The assertion follows by taking
+divided differences. Now (26) gives \(W(u)=O(\rho^{3L-7})\)
+and the same for \(W(v)\). Both \(\bar u^p,\bar v^p\) would be
+nonzero roots of \(G_K\) differing by a primitive cube root factor.
+This contradicts \(p\nmid J_K\).
+
+Thus \(\Delta F_1^*\) is a unit. From (26) first with \(i=1\)
+and then \(i=2\) we obtain
+\[
+ W(u),W(v)=O(\rho^{3L-3}),\qquad \Delta V_{L-2}=O(\rho^3).          \tag{27}
+\]
+To see the contradiction even for very close nodes, write
+\(B(z^p)=W(z)z^{3L}/H_L(\rho z)\). Both values and the divided
+difference of \(B(z^p)\) are \(O(\rho^{3L-3})\). In particular
+\(C(u^p),C(v^p)\) are units. Put \(l=L-2\). We have
+\[
+ \Delta V_l=C(u^p)\big(\rho\,l/(3l+1)+O(\rho^2)\big)
+                   + g_l(\rho v)\Delta(C(z^p)).
+\]
+If \(\bar u=\bar v\), the divided difference of \(B\) at \(u^p,v^p\)
+is a unit by simplicity. The chain rule for divided differences
+first gives \(\Delta(z^p)=O(\rho^{3L-3})\) and then
+\(\Delta(C(z^p))=O(\rho^{3L-3})\).
+
+If \(\bar u\ne\bar v\), (27) forces \(C(u^p),C(v^p)\) to have
+equal residues. Each of \(u^p,v^p\) differs by \(O(\rho^{3L-3})\)
+from the simple root of \(B\) lifting its residue, by Hensel's lemma.
+These lifts lie in a common unramified extension of \(\mathbb Q_p\).
+The \(C\)-values of the lifts thus agree modulo \(p\), so again
+\(\Delta(C(z^p))=O(\rho^{3L-3})\) since \(u-v\) is a unit.
+In both cases \(\Delta V_l\) has valuation exactly \(1/p\),
+contradicting (27). This proves Proposition 12.
+
+### Counting the starts
+
+Work with integral \(X\le N\le2X\) for large \(X\). Put
+\[
+ H=\lfloor\exp((\log X)^{1/4})\rfloor,\quad Y=X^{4/5}.
+\]
+We seek \(4\le L\le H\) for which \(N+L\) is prime to three and
+has a prime factor \(p>Y\). The indicator of these integers is
+the difference of the two real multiplicative functions
+\[
+ 1_{3\nmid n},\qquad 1_{3\nmid n}\,1_{P^+(n)\le Y},
+\]
+where \(P^+\) is the largest prime factor and \(P^+(1)=1\).
+
+Their long means on \([X,2X]\) differ by at least an absolute
+constant \(c>0\). Indeed primes \(Y<p\le X^{9/10}\) give disjoint
+sets of multiples there, each with \(\gg X/p\) multiples prime to
+three. To see that \(\sum_{p\le t}\log p/p=\log t+O(1)\), expand
+\(\log(\lfloor t\rfloor!)=t\log t+O(t)\). The terms from prime powers of
+exponent at least two are \(O(t)\) by convergence of
+\(\sum_{n\ge2}\log n/(n(n-1))\), and replacing the first powers'
+floors costs \(O(t)\) since \(\sum_{p\le t}\log p=O(t)\).
+The latter bound follows by summing
+\(\sum_{r<p\le2r}\log p\le\log\binom{2r}r\) over dyadic blocks.
+The difference at the two cutoffs proves the required lower bound
+on \(\sum 1/p\).
+
+Apply [Matomäki and Radziwiłł, Theorem 1, pp. 1015–1016](sources/matomaki-radziwill-2016-annals.pdf)
+to both functions with \(h=H\) and fixed \(0<\delta<c/4\).
+The theorem is uniform in the bounded real multiplicative function,
+including the moving cutoff \(Y\). For each, the mean on
+\([N,N+H]\) with divisor \(H\) differs from its long mean by at most
+\(\delta+O(\log\log H/\log H)\) outside
+\[
+ O_\delta\left(X\left((\log H)^{1/3}H^{-\delta/25}
+                             +(\log X)^{-1/50}\right)\right)
+\]
+integer starts. Thus outside \(O(X/(\log X)^{1/50})\) starts there
+are \(\gg H\) choices, even after dropping the first four offsets.
+
+Here \(K=(N+L)/p\le3X^{1/5}\), so \(p>6(L+K)\) for large \(X\).
+The number of starts having even one candidate with \(p\mid E_L J_K\)
+is, by (22), at most
+\[
+ \sum_{4\le L\le H}\sum_{K\le3X^{1/5}}
+       \frac{\log|E_L J_K|}{\log Y}\ll X^{3/5+o(1)} .
+\]
+Indeed \(L,K,p\) determine \(N\). This estimate uses no independence
+of prime factors at different offsets.
+
+Finally almost every \(N+1\) has a prime factor \(q>H^3\). The
+logarithm of the part supported on primes up to \(H^3\), summed over
+the interval, is bounded by
+\[
+ \sum_{\substack{q\le H^3\\q\ {\rm prime}}}\sum_{j\ge1}
+          \frac{3X\log q}{q^j}\ll X\log H .
+\]
+Thus only \(O(X\log H/\log X)\) starts lack such a prime.
+For \(q>H^3\) the left side of (20) is \(O((1+\log X)/H)=o(1)\).
+Proposition 12 now gives the claimed dyadic estimate. Summing dyadically
+and shifting from \(N\) to \(m=N-1\) proves Theorem 11.
+
 ## Remaining question
 
 For \(r\) nonempty independently weighted groups and any unused
 coordinates, can \(r+1\) consecutive moments vanish? The finite
 test in Theorem 2 depends on the start and the multiplicities.
-For the binary cubic, the remaining starts exceed 10000 with
-\(m+1,m+2,m+3\) all composite. For an unbounded sequence, (15)
+For the binary cubic, the remaining starts form a set of density zero.
+They exceed 10000, have \(m+1,m+2,m+3\) all composite and admit no
+certificate from Proposition 12. Failure of that criterion alone gives
+no triple. For an unbounded sequence, (15)
 leaves the region near the scaled Laguerre zeros. The next analytic
 step is to compare both columns of the transfer matrix there, retaining
 both oscillating contributions and the transition at the endpoints.
