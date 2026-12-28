@@ -3248,6 +3248,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The same growth exponents for the arithmetic transcendental quotient | Internal result | proved | [Source](K3_BRAUER_GROWTH.md) |
 | Uniform degree exponent 1/10 for Hodge-generic rank-one K3 surfaces | Internal result | proved | [Source](K3_BRAUER_GROWTH.md) |
 | The joint image of rank-one K3 surfaces with a common spinor character | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
+| Torsion growth in the Cadoret–Moonen CM family | Internal result | proved | [Source](ABELIAN_TORSION_GROWTH.md) |
+| Second-order torsion growth under Mumford–Tate | Internal result | conditional | [Source](ABELIAN_TORSION_GROWTH.md) |
 | Simultaneous Brauer growth for arbitrary fixed K3 tuples | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
 | A spinor correction to simultaneous Brauer growth in rank one | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
 | Uniform simultaneous Brauer growth over bounded ground-field degree | Internal result | proved | [Source](K3_SIMULTANEOUS_BRAUER_GROWTH.md) |
@@ -3350,7 +3352,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A uniform cycle multiple for Hodge isometries between linked square quartics | Internal result | proved | [Source](ZHENG_INTEGRAL_POWERS.md) |
 | One exceptional prime set for arbitrary mixed products of square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
 
-**Computed obligations:** 295 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 296 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3604,6 +3606,7 @@ Scope limits:
 - With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.
 - On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 - For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
+- The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
 Tracked obligations (computed states):
 
@@ -3827,5 +3830,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the Watkins extensions and exact scope of their inputs.](HECKE_WATKINS_ADDITIVE.md) — VERIFY-ARITH-HECKE-WATKINS-ADDITIVE
 - **verification / open:** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](HECKE_KUMMER_ZERO.md) — VERIFY-ARITH-HECKE-KUMMER-431-SHARED
 - **verification / open:** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](ZHENG_INTEGRAL_POWERS.md) — VERIFY-ARITH-ZHENG-INTEGRAL
+- **verification / open:** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](ABELIAN_TORSION_GROWTH.md) — VERIFY-ARITH-ABELIAN-TORSION-GROWTH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

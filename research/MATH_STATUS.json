@@ -166360,6 +166360,98 @@
           ]
         },
         {
+          "id": "ARITH-CM-TORSION-GROWTH",
+          "title": "Torsion growth in the Cadoret–Moonen CM family",
+          "state": "proved",
+          "scope": "Fixed number-field model of the Cadoret–Moonen Example 5.6 CM type, g ≥ 3. With x=log D, log T_B(D)=2gx/(g+1)+2g log(g−2)x/((g+1)² log x)+O(x/(log x)²). For g=4 the coefficient is 8 log 2/25 and T_B(D) ≍ (D 2^n(D) log log D)^(8/5), with the prime prefix in (2). A separate product with a dominant CM elliptic power has zero component correction despite full index two.",
+          "canonical_source": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Unconditional internal written proof via the common idèle action. The bounds allow fixed adelic index losses. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+              "locator": "The CM example, (1)–(2), the common field, (8)–(12), A sharp comparison for the fourfold and the product example."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "CM torsion correction",
+              "domain": "Fixed number-field model of the Cadoret–Moonen Example 5.6 CM type, g ≥ 3",
+              "parameters": {
+                "D": "degree bound tending to infinity"
+              },
+              "sense": "exact",
+              "expression": "2g log(g−2)/(g+1)²",
+              "units": "coefficient of log D / log log D in log T(D)"
+            },
+            {
+              "quantity": "CM fourfold torsion correction",
+              "domain": "Fixed number-field model of the Cadoret–Moonen Example 5.6 CM type, g ≥ 3, g=4",
+              "parameters": {
+                "D": "degree bound tending to infinity"
+              },
+              "sense": "exact",
+              "expression": "8 log 2/25",
+              "units": "coefficient of log D / log log D in log T(D)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ABELIAN-TORSION-GROWTH",
+          "title": "Second-order torsion growth under Mumford–Tate",
+          "state": "proved",
+          "scope": "Fixed nonzero abelian variety over a number field satisfying rational Mumford–Tate at one prime. For x=log D, log T_A(D)=βx+βλx/log x+O(x/(log x)²). Among full geometric isotypic sums maximizing β=dim U/d_U, λ maximizes log h_U/d_U on the maximal Hodge cover. For a geometric power of a simple variety positivity is equivalent to failure of Hodge maximality. At λ=0, T_A(D) ≍ D^β (log log D)^(βκ) with κ≥1 from (11).",
+          "canonical_source": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof of an implication only. Rational Mumford–Tate is a hypothesis. No reliance on a proposed proof in full generality. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+              "locator": "The general law, (3)–(4), Geometrically isotypic varieties and When the component correction vanishes, (11)–(12)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Torsion correction from the maximal Hodge cover",
+              "domain": "Fixed nonzero abelian variety over a number field satisfying rational Mumford–Tate at one prime",
+              "parameters": {
+                "D": "degree bound tending to infinity"
+              },
+              "sense": "exact",
+              "expression": "β max_{U in O} log(h_U)/d_U",
+              "units": "coefficient of log D / log log D in log T(D)"
+            },
+            {
+              "quantity": "Residual logarithmic exponent for torsion",
+              "domain": "Fixed nonzero abelian variety over a number field satisfying rational Mumford–Tate at one prime, λ=0",
+              "parameters": {
+                "D": "degree bound tending to infinity"
+              },
+              "sense": "exact",
+              "expression": "βκ, κ the Frobenius mean in (11)",
+              "units": "power of log log D multiplying D^β up to fixed factors"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-MIXED-BRAUER-GROWTH",
           "title": "Simultaneous Brauer growth for arbitrary fixed K3 tuples",
           "state": "proved",
@@ -170854,6 +170946,12 @@
           "kind": "verification",
           "question": "Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.",
           "source": "arithmetic/ZHENG_INTEGRAL_POWERS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-ABELIAN-TORSION-GROWTH",
+          "kind": "verification",
+          "question": "Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.",
+          "source": "arithmetic/ABELIAN_TORSION_GROWTH.md"
         }
       ],
       "scope_notes": [
@@ -171105,7 +171203,8 @@
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
         "With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.",
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
-        "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion."
+        "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
+        "The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -171504,7 +171603,8 @@
         "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
         "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
         "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
-        "VERIFY-ARITH-ZHENG-INTEGRAL"
+        "VERIFY-ARITH-ZHENG-INTEGRAL",
+        "VERIFY-ARITH-ABELIAN-TORSION-GROWTH"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -520821,6 +520921,169 @@
         "evidence_type": "written"
       },
       {
+        "id": "EXT-ABELIAN-TORSION-CM-RECIPROCITY",
+        "title": "CM type and reflex norm on unit idèles",
+        "scope": "Cadoret–Moonen Example 5.6 for g ≥ 3. Lombardo v2, Theorem 5.1 for absolutely simple CM varieties with endomorphisms defined over the base. On units the norm formula has one finite root-of-unity factor trivial at good places.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+            "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+            "locator": "Example 5.6, p. 13. CM type, simplicity for g ≥ 3 and the cocharacter computation."
+          },
+          {
+            "path": "arithmetic/sources/lombardo-cm-1506.04734v2.pdf",
+            "sha256": "57619f4c425903beb383ad8a29d0455d3b046a72166f090d2f312113b847f857",
+            "locator": "Definitions 2.9–2.10, §2.4, Theorem 5.1 and the unit argument before Proposition 5.2, pp. 8–10 and 15–16."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ABELIAN-TORSION-TOWER",
+        "title": "Maximal Shimura tower and the homology action",
+        "scope": "Cadoret–Moonen, §§1–3 and 5. The cocharacter lattice determines the maximal cover. At neat level the maximal tower with generic group has open image. Tower maps are functorial and the identity cosets at a polarized abelian point recover its Tate action. Rational Mumford–Tate gives local openness after finite extension.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+            "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+            "locator": "§§1.2, 2.2–2.3, 2.8 and 3.1–3.2, Corollary 3.7(iii), Proposition 5.2 and proof of Theorem 5.3."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ABELIAN-TORSION-ISOTYPIC",
+        "title": "Rational isotypic summands of homology",
+        "scope": "Le Fourn–Lombardo–Zywina v2, Lemmas 2.1–2.2. The Mumford–Tate group is reductive, the commutant is the rational endomorphism algebra over C, and the geometric simple powers give the rational isotypic decomposition.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
+            "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
+            "locator": "Theorem 1.1, Lemmas 2.1–2.2 and 3.2–3.3, Proposition 3.5, (3.2)–(3.3) and Proposition 3.7."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "HYP-ABELIAN-TORSION-MUMFORD-TATE",
+        "title": "Rational Mumford–Tate for the input abelian variety",
+        "scope": "For the given nonzero A/K over a number field, the connected rational monodromy group equals MT(H₁(A)) after scalar extension at one prime. Assumed only on the general route.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "unverified",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+            "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+            "locator": "Hypothesis of (3) and Scope and review."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABELIAN-TORSION-MINIMIZERS",
+        "title": "Optimal subspaces for symplectic similitudes on homology",
+        "scope": "On the homology of any fixed abelian variety in characteristic zero embedded in C, each nonstable complex minimizer is a line tensored with the multiplicity space in a standard GL₂ component. The pointwise inverse image on the maximal cover is connected.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+            "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+            "locator": "Lemma (All minimizing subspaces in weight one), (5)–(7), stable part and independent restrictions."
+          },
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Elementary Chebyshev estimates before Arbitrary fixed tuples, All minimizing subspaces and Counting the first layer through (10)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-ABELIAN-TORSION-ADELIC-COVER",
+        "title": "Projected adelic image for abelian homology",
+        "scope": "Under rational Mumford–Tate at one prime, after finite extension the full Tate action is the projection of a compact open of the maximal Hodge cover.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+            "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+            "locator": "Proposition (Adelic comparison for homology), lift, adjoint genericity and comparison of pointwise indices."
+          }
+        ],
+        "assumptions": [
+          "HYP-ABELIAN-TORSION-MUMFORD-TATE"
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-ABELIAN-TORSION-FLAG-COST",
+        "title": "Torsion costs in the projected product model",
+        "scope": "For fixed abelian homology with image commensurable with the independent projected integral groups, the component saving occurs once at optimal stable first layers, with the growth law (3) and the zero case (11). No assumption identifying an actual image is used to prove this model implication.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+            "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+            "locator": "From local costs to growth, (8)–(10), fixed primes, Spending the degree budget and (11)–(12)."
+          },
+          {
+            "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+            "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+            "locator": "Elementary Chebyshev estimates before Arbitrary fixed tuples, All minimizing subspaces and Counting the first layer through (10)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-ABELIAN-TORSION-GROWTH",
+        "title": "Review the second-order torsion law",
+        "scope": "Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+            "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+            "locator": "Scope and review."
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (6) on the annihilator ideal, the column decomposition, Frobenius descent and the replacement cost of omitted small primes in (2)."
+      },
+      {
         "id": "ARITH-K3-ALL-MINIMIZERS",
         "title": "Every minimizing subspace is isotypic by summands",
         "scope": "On the joint twisted transcendental space of a fixed K3 tuple the minimal Lie restriction rank per dimension is 1/β of (8). All complex minimizers are sums of whole isotypic components, including all multiplicities.",
@@ -812362,6 +812625,68 @@
         }
       },
       {
+        "id": "RULE-ARITH-ABELIAN-TORSION-ADELIC-COVER",
+        "premises": [
+          "EXT-ABELIAN-TORSION-TOWER",
+          "EXT-K3-CADORET-KRET-ADJOINT"
+        ],
+        "conclusion": "ARITH-ABELIAN-TORSION-ADELIC-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+          "locator": "Proposition (Adelic comparison for homology), lift, adjoint genericity and comparison of pointwise indices."
+        }
+      },
+      {
+        "id": "RULE-ARITH-ABELIAN-TORSION-FLAG-COST",
+        "premises": [
+          "ARITH-ABELIAN-TORSION-MINIMIZERS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-K3-BRAUER-MERTENS"
+        ],
+        "conclusion": "ARITH-ABELIAN-TORSION-FLAG-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+          "locator": "From local costs to growth, (8)–(10), fixed primes, Spending the degree budget and (11)–(12)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-CM-TORSION-GROWTH",
+        "premises": [
+          "EXT-ABELIAN-TORSION-CM-RECIPROCITY",
+          "ARITH-ABELIAN-TORSION-FLAG-COST"
+        ],
+        "conclusion": "ARITH-CM-TORSION-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+          "locator": "The CM example, (1)–(2), the common field, (8)–(12), A sharp comparison for the fourfold and the product example."
+        }
+      },
+      {
+        "id": "RULE-ARITH-ABELIAN-TORSION-GROWTH",
+        "premises": [
+          "ARITH-ABELIAN-TORSION-ADELIC-COVER",
+          "ARITH-ABELIAN-TORSION-FLAG-COST",
+          "EXT-ABELIAN-TORSION-ISOTYPIC"
+        ],
+        "conclusion": "ARITH-ABELIAN-TORSION-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+          "locator": "The general law, (3)–(4), Geometrically isotypic varieties and When the component correction vanishes, (11)–(12)."
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-MIXED-BRAUER-GROWTH",
         "premises": [
           "ARITH-K3-JOINT-ADELIC-COVER",
@@ -852257,6 +852582,15 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
                 "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "Spending the degree budget and (12), Theorem 3.1 and Fact 2.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-ABELIAN-TORSION-FLAG-COST"
               ]
             }
           ],
@@ -946850,6 +947184,16 @@
                 "EXT-K3-BRAUER-MERTENS",
                 "ARITH-K3-BRAUER-GROWTH-CONNECTED"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "Equation (12), degree-one prime ideals and trace sums.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-MERTENS",
+                "ARITH-ABELIAN-TORSION-FLAG-COST",
+                "ARITH-CM-TORSION-GROWTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -946919,10 +947263,28 @@
                 "ARITH-K3-ALL-MINIMIZERS",
                 "ARITH-K3-MIXED-FLAG-COST"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "Geometrically isotypic varieties, Lemmas 2.1–2.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABELIAN-TORSION-ISOTYPIC",
+                "ARITH-ABELIAN-TORSION-GROWTH"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "The general law and Equality in the slope bound, Theorem 1.1 and §3.",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABELIAN-TORSION-MINIMIZERS",
+                "ARITH-ABELIAN-TORSION-GROWTH"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected the pointwise slope, the maximal minimizing subspace argument, congruence filtration and fixed-prime proposition. The K3 argument proves the needed estimates directly.",
+          "verification_basis": "Inspected the pointwise slope, the maximal minimizing subspace argument, congruence filtration and fixed-prime proposition. The K3 argument proves the needed estimates directly. Inspected Lemmas 2.1–2.2, (3.2)–(3.3) and Proposition 3.7 for abelian homology. The classification of all equality spaces is proved separately.",
           "local_sources": [
             {
               "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
@@ -949495,10 +949857,21 @@
                 "EXT-K3-BRAUER-MT",
                 "ARITH-ZHENG-VOLUME-CRITERION"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "The CM example, Example 5.6. The general law and The projected adelic group, §§1–3 and 5.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABELIAN-TORSION-CM-RECIPROCITY",
+                "EXT-ABELIAN-TORSION-TOWER",
+                "ARITH-ABELIAN-TORSION-ADELIC-COVER",
+                "ARITH-CM-TORSION-GROWTH"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here. For tuples checked §§1.2, 2.2–2.3, 2.8, 3.1–3.2, 3.5–3.7, Theorem 4.3 and §§6.4–6.6 in the retained author version. The joint point on the maximal cover and its projected image are deductions here. Read the component quotient, reciprocity, Hodge maximality on the twisted lattice and the period tower. The finite list and bounded field argument are separate deductions.",
+          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here. For tuples checked §§1.2, 2.2–2.3, 2.8, 3.1–3.2, 3.5–3.7, Theorem 4.3 and §§6.4–6.6 in the retained author version. The joint point on the maximal cover and its projected image are deductions here. Read the component quotient, reciprocity, Hodge maximality on the twisted lattice and the period tower. The finite list and bounded field argument are separate deductions. For homology checked Proposition 5.2, proof of Theorem 5.3 and Example 5.6 for g ≥ 3. The lifted point argument and exact index on the independent image are separate deductions.",
           "local_sources": [
             {
               "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
@@ -950134,6 +950507,15 @@
               "nodes": [
                 "EXT-K3-CADORET-KRET-ADJOINT",
                 "ARITH-K3-JOINT-ADELIC-COVER"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "The projected adelic group, Proposition 6.1.1 and Theorem A.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-CADORET-KRET-ADJOINT",
+                "ARITH-ABELIAN-TORSION-ADELIC-COVER"
               ]
             }
           ],
@@ -951054,6 +951436,56 @@
               "role": "context",
               "nodes": [
                 "ARITH-ZHENG-VOLUME-CRITERION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ABELIAN-TORSION-LOMBARDO-CM",
+          "title": "Galois representations attached to abelian varieties of CM type",
+          "citation": "Davide Lombardo, arXiv:1506.04734v2, §§2 and 5.",
+          "urls": [
+            "https://arxiv.org/pdf/1506.04734v2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the character convention, components, index divisibility, simultaneous idèle formula and finite unit restriction. The exact product comparison is deduced in the proof.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/lombardo-cm-1506.04734v2.pdf",
+              "sha256": "57619f4c425903beb383ad8a29d0455d3b046a72166f090d2f312113b847f857",
+              "locator": "Definitions 2.9–2.10, §2.4, Theorem 5.1 and the unit argument before Proposition 5.2, pp. 8–10 and 15–16."
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "The two components and the common field, and the product example.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABELIAN-TORSION-CM-RECIPROCITY",
+                "ARITH-CM-TORSION-GROWTH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ABELIAN-TORSION-MT-CONTEXT",
+          "title": "The Mumford–Tate conjecture for abelian varieties",
+          "citation": "OpenAI, December 9, 2026, Theorem 1.1.",
+          "urls": [
+            "https://mathcommunity.github.io/oai-math-revised/papers/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf#page=1"
+          ],
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "verification_basis": "Inspected the stated equality of connected groups, without verifying the proof. Context only.",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "locator": "Scope and review, general hypothesis.",
+              "role": "context",
+              "nodes": [
+                "HYP-ABELIAN-TORSION-MUMFORD-TATE"
               ]
             }
           ]
@@ -962589,6 +963021,76 @@
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
               "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
               "locator": "From polynomial divisibility to a geometric factor"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ABELIAN-TORSION-GROWTH",
+          "title": "From the stabilizer slope and CM index to the second term",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-CM-TORSION-GROWTH",
+            "ARITH-ABELIAN-TORSION-GROWTH",
+            "ARITH-ABELIAN-TORSION-ADELIC-COVER",
+            "ARITH-ABELIAN-TORSION-MINIMIZERS",
+            "ARITH-ABELIAN-TORSION-FLAG-COST"
+          ],
+          "application": "Use joint unit reciprocity in the example, lift the general point to the maximal tower and classify all equality spaces before counting kernel components.",
+          "inspection_scope": "Checked the exact CM type and cocharacter index, the unit formula across primes, hypotheses on maximality and genericity, and the maximal minimizing-space argument.",
+          "novelty_limit": "The power exponent and index mechanism have primary antecedents. The quoted index bounds and maximal minimizer alone do not compute the second coefficient. No priority claim.",
+          "remaining_obligation": "Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.",
+          "references": [
+            {
+              "paper_id": "REF-K3-CADORET-MOONEN-ADELIC",
+              "locator": "§§2–3, 5.2–5.3, Example 5.6",
+              "statement": "Maximal tower and the CM lattice of index g−2."
+            },
+            {
+              "paper_id": "REF-ABELIAN-TORSION-LOMBARDO-CM",
+              "locator": "Definitions 2.9–2.10, Theorems 1.3 and 5.1",
+              "statement": "Reflex norm, local index bounds and the idèle formula."
+            },
+            {
+              "paper_id": "REF-K3-GROWTH-LLZ",
+              "locator": "Theorem 1.1, Lemmas 2.1–2.2 and §3",
+              "statement": "Optimal exponent and the largest minimizing subspace."
+            },
+            {
+              "paper_id": "REF-K3-CADORET-KRET-ADJOINT",
+              "locator": "Proposition 6.1.1 and Theorem A",
+              "statement": "Genericity passes to and from the adjoint point."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+              "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+              "locator": "Example 5.6, p. 13. CM type, simplicity for g ≥ 3 and the cocharacter computation."
+            },
+            {
+              "path": "arithmetic/sources/lombardo-cm-1506.04734v2.pdf",
+              "sha256": "57619f4c425903beb383ad8a29d0455d3b046a72166f090d2f312113b847f857",
+              "locator": "Definitions 2.9–2.10, §2.4, Theorem 5.1 and the unit argument before Proposition 5.2, pp. 8–10 and 15–16."
+            },
+            {
+              "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+              "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+              "locator": "§§1.2, 2.2–2.3, 2.8 and 3.1–3.2, Corollary 3.7(iii), Proposition 5.2 and proof of Theorem 5.3."
+            },
+            {
+              "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
+              "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
+              "locator": "Theorem 1.1, Lemmas 2.1–2.2 and 3.2–3.3, Proposition 3.5, (3.2)–(3.3) and Proposition 3.7."
+            },
+            {
+              "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
+              "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
+              "locator": "Elementary Chebyshev estimates before Arbitrary fixed tuples, All minimizing subspaces and Counting the first layer through (10)."
+            },
+            {
+              "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+              "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+              "locator": "The general law, (3)–(4), Geometrically isotypic varieties and When the component correction vanishes, (11)–(12)."
             }
           ]
         }
@@ -1308220,6 +1308722,98 @@
           ]
         },
         {
+          "path": "arithmetic/ABELIAN_TORSION_GROWTH.md",
+          "sha256": "3cee1db24be0687cb4caa29dfb4c7a25bb4f66588e9d057b42027218cd4a3c9a",
+          "role": "proof",
+          "claims": [
+            "ARITH-CM-TORSION-GROWTH",
+            "ARITH-ABELIAN-TORSION-GROWTH",
+            "ARITH-ABELIAN-TORSION-ADELIC-COVER",
+            "ARITH-ABELIAN-TORSION-MINIMIZERS",
+            "ARITH-ABELIAN-TORSION-FLAG-COST"
+          ],
+          "dependencies": [
+            "EXT-ABELIAN-TORSION-CM-RECIPROCITY",
+            "EXT-ABELIAN-TORSION-TOWER",
+            "EXT-ABELIAN-TORSION-ISOTYPIC",
+            "HYP-ABELIAN-TORSION-MUMFORD-TATE",
+            "EXT-K3-CADORET-KRET-ADJOINT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-K3-BRAUER-MERTENS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-ABELIAN-TORSION-GROWTH"
+          ],
+          "explanation": "CM unit reciprocity, the maximal homology cover, equality for similitudes, exact first-layer losses, degree allocation and Frobenius trace sums.",
+          "statements": [
+            {
+              "locator": "Theorem (Torsion in the Cadoret–Moonen family).",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (Torsion in the Cadoret–Moonen family).",
+              "nodes": [
+                "ARITH-CM-TORSION-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Torsion growth under Mumford–Tate).",
+              "kind": "theorem",
+              "line": 149,
+              "title": "Theorem (Torsion growth under Mumford–Tate).",
+              "nodes": [
+                "ARITH-ABELIAN-TORSION-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Adelic comparison for homology).",
+              "kind": "proposition",
+              "line": 191,
+              "title": "Proposition (Adelic comparison for homology).",
+              "nodes": [
+                "ARITH-ABELIAN-TORSION-ADELIC-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (All minimizing subspaces in weight one).",
+              "kind": "lemma",
+              "line": 239,
+              "title": "Lemma (All minimizing subspaces in weight one).",
+              "nodes": [
+                "ARITH-ABELIAN-TORSION-MINIMIZERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (The remaining logarithmic factor).",
+              "kind": "corollary",
+              "line": 586,
+              "title": "Corollary (The remaining logarithmic factor).",
+              "nodes": [
+                "ARITH-ABELIAN-TORSION-GROWTH",
+                "ARITH-ABELIAN-TORSION-FLAG-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/lombardo-cm-1506.04734v2.pdf",
+          "sha256": "57619f4c425903beb383ad8a29d0455d3b046a72166f090d2f312113b847f857",
+          "role": "reference",
+          "claims": [
+            "EXT-ABELIAN-TORSION-CM-RECIPROCITY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-ABELIAN-TORSION-GROWTH"
+          ],
+          "explanation": "Lombardo v2. Reflex norm on characters, geometric kernel components and the simultaneous unit formula in Theorem 5.1.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md",
           "sha256": "482b2c0304323e5c66bf907b731142d9908172ac2c6c3d6f37f3583a2e20e029",
           "role": "proof",
@@ -1308330,13 +1308924,15 @@
           "role": "reference",
           "claims": [
             "EXT-K3-BRAUER-MT",
-            "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+            "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+            "EXT-ABELIAN-TORSION-TOWER",
+            "EXT-ABELIAN-TORSION-CM-RECIPROCITY"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-K3-BRAUER-GROWTH"
           ],
-          "explanation": "Anna Cadoret and Ben Moonen, author PDF with both root systems in Proposition 6.2. Proof of Proposition 6.2, pp. 14–15 and Theorem 6.6, pp. 16–17. Used for the fixed-surface argument.",
+          "explanation": "Anna Cadoret and Ben Moonen, author PDF with both root systems in Proposition 6.2. Proof of Proposition 6.2, pp. 14–15 and Theorem 6.6, pp. 16–17. Used for the fixed-surface argument. For abelian homology see §§2–3, Proposition 5.2, proof of Theorem 5.3 and Example 5.6.",
           "statements": []
         },
         {
@@ -1308373,12 +1308969,14 @@
           "path": "arithmetic/sources/le-fourn-lombardo-zywina-2208.02345v2.pdf",
           "sha256": "c2dddf0f5a6ea389efd2eb7014038802c65e7f2fb3879594523be41bcb52e62b",
           "role": "reference",
-          "claims": [],
+          "claims": [
+            "EXT-ABELIAN-TORSION-ISOTYPIC"
+          ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-K3-BRAUER-GROWTH"
           ],
-          "explanation": "Samuel Le Fourn, Davide Lombardo and David Zywina, arXiv:2208.02345v2. Theorem 1.1, §1.1, Proposition 3.5, §4.1 and Proposition 5.7. Method comparison only.",
+          "explanation": "Samuel Le Fourn, Davide Lombardo and David Zywina, arXiv:2208.02345v2. Theorem 1.1, §1.1, Proposition 3.5, §4.1 and Proposition 5.7. Method comparison for K3. Lemmas 2.1–2.2 for abelian homology.",
           "statements": []
         },
         {
