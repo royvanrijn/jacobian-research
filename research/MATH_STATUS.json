@@ -175567,6 +175567,85 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "title": "Scalar Selmer reduction at every positive even Tate twist",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. For h≥2 even and m=3ʲ, the dual group with full condition at three and character χ_dνʰ is A_h[m] for A_h=K_{2h−2}(O_L)[3^∞] of order 3^{v₃(L(1−h,χ_d))}. Its reduction to three has image (m/3)A_h[m].",
+          "canonical_source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses Wiles as stated in Weibel VI.8.7 and the comparison in VI.8.2. The identification concerns scalar coefficients.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+              "locator": "Scalar characters and their Selmer groups, (2)–(3)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TATE-EXPONENT-NINE",
+          "title": "The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. For r(t)=1, rank zero with Sha[3^∞]≃C₉² iff v₃(L(−13,χ_d))=2. The images in three-Selmer from 9 and 27 are full exactly at valuations ≥2 and ≥3 respectively, zero otherwise. On the whole progression the equivalent K-group condition is K₂₆(O_L)[3^∞]≃C₉.",
+          "canonical_source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses naturality on the strict pullback and quotient. No rank converse, finiteness assumption or numerical Gu–Li input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+              "locator": "Theorem (Exact exponent nine), comparisons (4)–(6), proof of (1) and the cyclic K₂₆ criterion"
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+              "locator": "The stable line and the mixed block and What replaces a line at 27, representation before specialization and scalar sequence (7)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TATE-BREAK-81",
+          "title": "An exponent-nine example and the failure of every compatible scalar test at 81",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. At −3559 the group is C₉² in rank zero. Both −31 and −1399 have rank two. At −1399 all positive even h ≡ 14 mod 18 give v₃(L(1−h,χ_d))=3 despite full lifting to 81. No fixed positive even h gives a uniform full-image test at 81 by valuation ≥4 when r(t)=1.",
+          "canonical_source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/tate_fourteen_twists.gp",
+          "artifact_hash": "sha256:b79107848f1208e65ef93f48f7f03b938a6a730ee2cf67d7e024146e8ce391c9",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/tate_fourteen_twists.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4, three certified class groups, exact Bernoulli sums and good reductions for the two rank-two examples. Higher-weight conclusions use finite coefficient periodicity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+              "locator": "The break at 81 and Exact replay, including the example at −3559"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS",
           "title": "All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface",
           "state": "proved",
@@ -177124,6 +177203,12 @@
           "kind": "verification",
           "question": "Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.",
           "source": "arithmetic/HECKE_KUMMER_TRACE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-TATE-TWISTS",
+          "kind": "verification",
+          "question": "Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.",
+          "source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md"
         }
       ],
       "scope_notes": [
@@ -177400,7 +177485,8 @@
         "For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
-        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open."
+        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.",
+        "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -177840,7 +177926,8 @@
         "VERIFY-ARITH-LONG-TWO-BRANCHES",
         "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
-        "VERIFY-ARITH-HECKE-KUMMER-431-TRACE"
+        "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
+        "VERIFY-ARITH-HECKE-TATE-TWISTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -536544,6 +536631,60 @@
         ]
       },
       {
+        "id": "EXT-ARITH-WILES-REAL-THREE-EVEN",
+        "title": "Odd-primary K-groups and zeta values for even Tate twists at three",
+        "scope": "Over Q and a totally real quadratic L, for every even h≥2 and ℓ=3, H² of the integers with 3 inverted and Z₃(h) coefficients identifies with the three-primary part of K_{2h−2} of the integers. H¹ and H² are finite and v₃(ζ(1−h)) is the length of H² minus the length of H¹, for the zeta function of the respective field.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/weibel-kbook-vi.pdf",
+            "sha256": "efca16d77ed598735aa4e819be48d10d35bec0cf1b4138548f94f67922d40cd1",
+            "locator": "Chapter VI, Theorem 8.2 with proof and Theorem 8.7 (Wiles), pp. 47–49, odd prime 3 and positive even twists"
+          }
+        ]
+      },
+      {
+        "id": "CERT-ARITH-HECKE-TATE-TWISTS",
+        "title": "Three class groups and special-value tables with two pairs of rational points",
+        "scope": "For −31, −1399 and −3559 certify the imaginary class group and the Bernoulli evaluations at the listed weights. Check the first two pairs of rational points and the reductions at 7 and 79.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/tate_fourteen_twists.gp",
+            "sha256": "b79107848f1208e65ef93f48f7f03b938a6a730ee2cf67d7e024146e8ce391c9",
+            "locator": "special, check_values, check_points and literal inputs in run"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-TATE-TWISTS",
+        "title": "Review the fourteenth Tate twist and the break at 81",
+        "scope": "Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+            "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+            "locator": "Equations (1)–(6), The break at 81 and Exact replay"
+          }
+        ],
+        "gap_kind": "verification"
+      },
+      {
         "id": "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
         "title": "Signed pairing estimate for the complete three-primary groups",
         "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|. Is the limsup of the mean of W in (7) strictly below 1, equivalently that of the number of elements of exact order nine in K₂ of the real mirror strictly below 2?",
@@ -831270,6 +831411,58 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-TATE-SCALAR-REDUCTION",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-WILES-REAL-THREE-EVEN"
+        ],
+        "conclusion": "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "locator": "Scalar characters and their Selmer groups, (2)–(3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TATE-EXPONENT-NINE",
+        "premises": [
+          "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT"
+        ],
+        "conclusion": "ARITH-HECKE-TATE-EXPONENT-NINE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "locator": "Theorem (Exact exponent nine), comparisons (4)–(6), proof of (1) and the cyclic K₂₆ criterion"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TATE-BREAK-81",
+        "premises": [
+          "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "ARITH-HECKE-TATE-EXPONENT-NINE",
+          "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "CERT-ARITH-HECKE-TATE-TWISTS"
+        ],
+        "conclusion": "ARITH-HECKE-TATE-BREAK-81",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "locator": "The break at 81 and Exact replay, including the example at −3559"
+        }
+      },
+      {
         "id": "RULE-ARITH-HECKE-KUMMER-431-MULTISECTION",
         "premises": [
           "SRC-HECKE-KUMMER-431-TRACE",
@@ -865111,6 +865304,16 @@
                 "ARITH-HECKE-THREE-PRIMARY-MIXED",
                 "ARITH-HECKE-THREE-PRIMARY-KERNEL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "locator": "V §§1, 3, ray characters of Q unramified off three",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+                "ARITH-HECKE-TATE-BREAK-81"
+              ]
             }
           ],
           "verification": "source_read",
@@ -865711,6 +865914,15 @@
                 "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
                 "ARITH-GU-LI-TWISTS-RANKS",
                 "ARITH-GU-LI-ISOGENY-EXPONENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "locator": "I §6 p. 81, alternation for the rational origin polarization",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+                "ARITH-HECKE-TATE-EXPONENT-NINE"
               ]
             }
           ],
@@ -952140,6 +952352,16 @@
                 "ARITH-HECKE-THREE-PRIMARY-MIXED",
                 "ARITH-HECKE-THREE-PRIMARY-KERNEL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "locator": "Exactness (1.9), Theorem 1.3 and Example 1.4, kernels and naturality for (2) and (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+                "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+                "ARITH-HECKE-TATE-EXPONENT-NINE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -971421,6 +971643,15 @@
                 "EXT-ARITH-WILES-REAL-THREE-K2",
                 "ARITH-HECKE-THREE-PRIMARY-KERNEL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "locator": "Chapter VI, Theorem 8.2 with proof and Theorem 8.7 (Wiles), pp. 47–49, odd prime 3 and positive even twists",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-WILES-REAL-THREE-EVEN",
+                "ARITH-HECKE-TATE-SCALAR-REDUCTION"
+              ]
             }
           ]
         },
@@ -971442,6 +971673,15 @@
               "nodes": [
                 "EXT-ARITH-WILES-REAL-THREE-K2",
                 "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "locator": "Theorem 1.6 in the form stated in Weibel VI.8.7",
+              "role": "context",
+              "nodes": [
+                "EXT-ARITH-WILES-REAL-THREE-EVEN",
+                "ARITH-HECKE-TATE-SCALAR-REDUCTION"
               ]
             }
           ]
@@ -1336872,6 +1337112,60 @@
               "title": "Open question (Positive density).** Prove positive lower density",
               "nodes": [
                 "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+          "sha256": "deb65c74ea62e8f47dad3308c4b1aca569f6d44b1de3ca4b2f24c522c0cf9f8c",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+            "ARITH-HECKE-TATE-EXPONENT-NINE",
+            "ARITH-HECKE-TATE-BREAK-81"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-ARITH-WILES-REAL-THREE-EVEN",
+            "CERT-ARITH-HECKE-TATE-TWISTS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-TATE-TWISTS"
+          ],
+          "explanation": "Scalar reduction, two Selmer images, exponent nine and failure at 81 with rational-point witnesses.",
+          "statements": [
+            {
+              "locator": "Theorem (Exact exponent nine).** If \\(r(t)=1\\), then",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem (Exact exponent nine).** If \\(r(t)=1\\), then",
+              "nodes": [
+                "ARITH-HECKE-TATE-EXPONENT-NINE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Scalar reduction).** For every such \\(h,m\\) there are compatible identifications",
+              "kind": "lemma",
+              "line": 80,
+              "title": "Lemma (Scalar reduction).** For every such \\(h,m\\) there are compatible identifications",
+              "nodes": [
+                "ARITH-HECKE-TATE-SCALAR-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Failure of scalar continuation).** At \\(t=-1399\\)",
+              "kind": "proposition",
+              "line": 256,
+              "title": "Proposition (Failure of scalar continuation).** At \\(t=-1399\\)",
+              "nodes": [
+                "ARITH-HECKE-TATE-BREAK-81"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -3539,9 +3539,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Lower density at least 2/9 for the three simultaneous class-rank restrictions | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Two sufficient averages for the simultaneous complete primary groups | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Cancellation and matched local data for the mixed pairing | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| Scalar Selmer reduction at every positive even Tate twist | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
+| The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
+| An exponent-nine example and the failure of every compatible scalar test at 81 | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface | Internal result | proved | [Source](HECKE_KUMMER_TRACE.md) |
 
-**Computed obligations:** 332 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 333 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3820,6 +3823,7 @@ Scope limits:
 - In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
 - A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
 - For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.
+- For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
 Tracked obligations (computed states):
 
@@ -4078,5 +4082,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
+- **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

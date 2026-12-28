@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 330 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 331 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69207,6 +69207,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
 
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.
+
+**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118770,6 +118772,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** PARI/GP 2.15.4, five certified triples with literal inputs, the two finite formulas and direct symbols at 31. No extrapolation.
 
+### ARITH-HECKE-TATE-SCALAR-REDUCTION
+
+[Scalar Selmer reduction at every positive even Tate twist](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. For h≥2 even and m=3ʲ, the dual group with full condition at three and character χ_dνʰ is A_h[m] for A_h=K_{2h−2}(O_L)[3^∞] of order 3^{v₃(L(1−h,χ_d))}. Its reduction to three has image (m/3)A_h[m].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Wiles as stated in Weibel VI.8.7 and the comparison in VI.8.2. The identification concerns scalar coefficients.
+
+### ARITH-HECKE-TATE-EXPONENT-NINE
+
+[The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. For r(t)=1, rank zero with Sha[3^∞]≃C₉² iff v₃(L(−13,χ_d))=2. The images in three-Selmer from 9 and 27 are full exactly at valuations ≥2 and ≥3 respectively, zero otherwise. On the whole progression the equivalent K-group condition is K₂₆(O_L)[3^∞]≃C₉.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses naturality on the strict pullback and quotient. No rank converse, finiteness assumption or numerical Gu–Li input.
+
+### ARITH-HECKE-TATE-BREAK-81
+
+[An exponent-nine example and the failure of every compatible scalar test at 81](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. At −3559 the group is C₉² in rank zero. Both −31 and −1399 have rank two. At −1399 all positive even h ≡ 14 mod 18 give v₃(L(1−h,χ_d))=3 despite full lifting to 81. No fixed positive even h gives a uniform full-image test at 81 by valuation ≥4 when r(t)=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4, three certified class groups, exact Bernoulli sums and good reductions for the two rank-two examples. Higher-weight conclusions use finite coefficient periodicity.
+
 ### ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS
 
 [All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface](arithmetic/HECKE_KUMMER_TRACE.md)
@@ -122265,6 +122309,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS** (verification; open): Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY** (mathematical; open): For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE** (verification; open): Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.
+- **VERIFY-ARITH-HECKE-TATE-TWISTS** (verification; open): Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.
 
 Tracked obligations from the catalogue:
 
@@ -122523,6 +122568,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY — mathematical; open.** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE — verification; open.** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md)
+- **VERIFY-ARITH-HECKE-TATE-TWISTS — verification; open.** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
 
 ## Combinatorics
 

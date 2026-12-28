@@ -4654,7 +4654,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 332 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 333 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8189,6 +8189,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Lower density at least 2/9 for the three simultaneous class-rank restrictions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. Lower relative density at least 2/9 for (r(t),r(−3t),r(−6t))=(1,0,0). |
 | [Two sufficient averages for the simultaneous complete primary groups](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). Positivity follows if the limsup mean cosine over cubic fields is below 3/4 or the limsup mean of W is below 1, the latter equivalent to a limsup mean below 2 for the number of exact order-nine elements of K₂ of the reflected field. The normalized cosine threshold is also 3/4 with the weight (H−G)/2 for the narrower outcome. |
 | [Cancellation and matched local data for the mixed pairing](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. |
+| [Scalar Selmer reduction at every positive even Tate twist](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. For h≥2 even and m=3ʲ, the dual group with full condition at three and character χ_dνʰ is A_h[m] for A_h=K_{2h−2}(O_L)[3^∞] of order 3^{v₃(L(1−h,χ_d))}. Its reduction to three has image (m/3)A_h[m]. |
+| [The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. For r(t)=1, rank zero with Sha[3^∞]≃C₉² iff v₃(L(−13,χ_d))=2. The images in three-Selmer from 9 and 27 are full exactly at valuations ≥2 and ≥3 respectively, zero otherwise. On the whole progression the equivalent K-group condition is K₂₆(O_L)[3^∞]≃C₉. |
+| [An exponent-nine example and the failure of every compatible scalar test at 81](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, d=−3t, L=Q(√d), E_t: y²=x³+16t³. At −3559 the group is C₉² in rank zero. Both −31 and −1399 have rank two. At −1399 all positive even h ≡ 14 mod 18 give v₃(L(1−h,χ_d))=3 despite full lifting to 81. No fixed positive even h gives a uniform full-image test at 81 by valuation ≥4 when r(t)=1. |
 | [All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface](arithmetic/HECKE_KUMMER_TRACE.md) | proved | proved | For conductors 431 and 228442499, every pair of ramified chart targets at 61 and 8689 admits simultaneous approximation at arbitrary precision, including both orders of finite–origin and origin–close. The same P₀ of positive natural density, full real factor and infinitely many common positive-rank twists are retained under the boundary theorem’s analytic inputs. The valuation-one gap and full Brauer–Manin density remain open. |
 
 Tracked obligations (computed states):
@@ -8448,6 +8451,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
+- **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS
 
 ## Combinatorics
 
