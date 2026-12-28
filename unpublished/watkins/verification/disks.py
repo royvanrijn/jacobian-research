@@ -51,10 +51,14 @@ def read_rows(live, cache):
     for row in batch_records(split, 1, 24, False, None):
         require(all_rows.setdefault(label(row), row) == row, label(row))
     require(len(all_rows) == 659, "union with split quaternionic examples")
+    branches = json.loads((HERE / "branches.json").read_text())
+    for row in batch_records(branches, 10, 58, False, None):
+        require(all_rows.setdefault(label(row), row) == row, label(row))
+    require(len(all_rows) == 717, "union with fixed branch examples")
     if cache is not None:
         cache.mkdir(exist_ok=True, parents=True)
         pinned = {label(r): r for r in records(cache) if label(r) in all_rows}
-        require(pinned == all_rows, "comparison of 659 labels with Cremona data")
+        require(pinned == all_rows, "comparison of 717 labels with Cremona data")
     return {tuple(row["ainvs"]): row for row in rows}
 
 

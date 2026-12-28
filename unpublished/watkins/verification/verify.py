@@ -572,7 +572,16 @@ def twist_checks(rows, out, emit_tex, witness, pair_names, small, quotients, all
         print("Twists CSV SHA256", hashlib.sha256(path.read_bytes()).hexdigest())
 
 
-def differential_checks(rows, out, small):
+def differential_checks(rows, out, small, online, live_batch):
+    batch = json.loads((HERE / "branches.json").read_text())
+    direct = batch_records(batch, 10, 58, online, live_batch)
+    if small:
+        rows = [dict(x) for x in direct]
+        attach(rows, gp(rows))
+        for x in rows:
+            check_image_and_allen(x)
+    matched = {}
+
     # Theorem 6.12(c) of CNS covers the other levels. For each remaining
     # transitive curve find the first odd good prime with odd trace.
     counts, wild = Counter(), Counter()
@@ -601,6 +610,8 @@ def differential_checks(rows, out, small):
                     for u in range(q) for v in range(q)
                 )
                 require((roots == 0) == (trace % 2 == 1), (x, q))
+                if label(x) == "5408.d1" and q == 3:
+                    require(trace == -2, x)
                 if trace % 2:
                     break
             else:
@@ -615,13 +626,20 @@ def differential_checks(rows, out, small):
                 )
                 require(fixed == {s*a*pow(b, -1, q) % q for s in (-1, 1)}, q)
             require(not gaussian or (image == "S3(i)" and fixed), x)
+            if gaussian:
+                matched[label(x)] = x
             counts[image, len(fixed)] += 1
             if x["e"] in (4, 8, 24):
                 wild[image, len(fixed)] += 1
             if x["lmfdb_label"] == "5408.d1":
                 require(x["ainvs"] == [0, 1, 0, -225, 1327] and D == -10816**2, x)
                 require((q, trace, x["e"]) == (5, 1, 8), x)
+                require({z for z in range(169) if (z*z + 1) % 169 == 0} == {70, 99}, x)
             writer.writerow([x["lmfdb_label"], N, image, x["e"], q, trace, len(fixed)])
+    require(set(matched) == set(map(label, direct)), "quadratic resolvent sample")
+    for x in direct:
+        require(all(matched[label(x)][k] == v for k, v in x.items()), label(x))
+    require(wild["S3(i)", 2] == 24, wild)
     print("Differential test", dict(counts), "SHA256", hashlib.sha256(path.read_bytes()).hexdigest())
     if not small:
         require(wild == {("S3(other)", 0): 1278, ("S3(other)", 2): 213,
@@ -661,7 +679,6 @@ def tables(rows, out, database, small, degree_jobs, online=False, live_batch=Non
         require(x["v"] >= x["bound"] >= basic(x) >= x["rank"], x)
         if x["allen"]:
             require(x["G"] == 6 and x["bound"] == allen(x), x)
-    differential_checks(rows, out, small)
     family = [x for x in rows if x["allen"]]
     separated = [x for x in family if x["s"] > x["rank"]]
     print(
@@ -850,6 +867,7 @@ def tables(rows, out, database, small, degree_jobs, online=False, live_batch=Non
     if degree_jobs:
         quotients = population_quotients(rows, degree_jobs, out)
     check_differences(out, rows, pair_rows, quotients, small, bool(degree_jobs), online, live_batch)
+    differential_checks(rows, out, small, online, live_batch)
     twist_checks(
         pair_rows if small else rows,
         out,
@@ -887,12 +905,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache", type=Path, help="directory for pinned input files and GP output")
     live = parser.add_mutually_exclusive_group()
-    live.add_argument("--live", action="store_true", help="recheck all ten LMFDB queries")
-    live.add_argument("--live-batch", type=int, choices=range(1, 11), help="recheck one query")
+    live.add_argument("--live", action="store_true", help="recheck all eleven LMFDB queries")
+    live.add_argument("--live-batch", type=int, choices=range(1, 12), help="recheck one query")
     parser.add_argument(
         "--sample",
         action="store_true",
-        help="recompute the examples and extrapolation table and test nine twist pairs and degree differences from 629 distinct LMFDB records",
+        help="recompute the examples and extrapolation table and test nine twist pairs and degree differences from 629 distinct LMFDB records, plus the 58 forced split primes",
     )
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument(

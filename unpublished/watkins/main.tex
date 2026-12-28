@@ -6099,13 +6099,15 @@ all curves in each isogeny class, with labels in the LMFDB convention
 \cite{data}. We join minimal equations, ranks, torsion orders,
 labels and modular degrees, checking equality of the keys and
 repeated equations. The source files are the data supplied for
-the LMFDB. We compared six fields directly with the LMFDB for 659
+the LMFDB. We compared six fields directly with the LMFDB for 717
 distinct curves. The 39 selected examples and the 456 exceptions to
 the extrapolation below overlap in three labels. Nine twist pairs
 add 18 curves. A check of all 120 numerical differences below
 adds another 119. The twelve curves in Section~\ref{compact}
 add nine more. The example following Lemma~\ref{fields}
 adds one. The 24 split quaternionic examples below add 20.
+The 58 curves requiring a split prime in the test below are
+all new to this list.
 
 For each curve in the full range we recompute conductor and
 torsion in PARI/GP. For every odd torsion order we perform a
@@ -6333,7 +6335,8 @@ The supplement gives the input hashes, code and the generated tables.
 The initial 629 records suffice for an offline replay of
 the local tests and descents on these curves, the second table,
 the nine illustrated pairs and the following list of differences.
-The split quaternionic table has its own 24 records.
+Separate batches of 24 and 58 records reproduce the split
+quaternionic table and the cases forcing both fixed lines.
 Testing completeness requires the full population.
 
 PARI's numerical \texttt{ellmoddegree} gives \(q=m/c^2\).

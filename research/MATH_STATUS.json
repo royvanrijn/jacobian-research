@@ -173197,7 +173197,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "fields (Lemma 11.2), the two layers and strict local conditions for the cyclic component argument"
             }
           ]
@@ -173472,7 +173472,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "spherical"
             }
           ]
@@ -173938,7 +173938,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "A parity test for both supercuspidal cases"
             }
           ]
@@ -174063,27 +174063,27 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "residue (Lemma 3.1), integral functional on the weight-zero Koszul complex"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "gain (Corollary 14.1), stronger transitive estimate after dyadic twisting"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
             }
           ]
@@ -979172,7 +979172,7 @@
           "verification": "source_read",
           "resource_type": "database",
           "title_status": "source_title",
-          "verification_basis": "Compared six fields at 659 distinct labels with the pinned Cremona data. Direct LMFDB records include the 456 failures of the extrapolation, eighteen twist examples, all 120 ratios different from one, the twelve models in the trace disk table, 1849.c1 following Lemma 11.2 and all 24 split quaternionic examples at exponents five and six. This is a finite comparison only.",
+          "verification_basis": "Compared six fields at 717 distinct labels with the pinned Cremona data. Direct LMFDB records include the 456 failures of the extrapolation, eighteen twist examples, all 120 ratios different from one, the twelve models in the trace disk table, 1849.c1 following Lemma 11.2, all 24 split quaternionic examples at exponents five and six and the 58 examples requiring a split prime in the differential test. This is a finite comparison only.",
           "uses": [
             {
               "path": "../unpublished/watkins/main.tex",
@@ -979181,7 +979181,8 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK",
                 "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
-                "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
+                "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM",
+                "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
               ]
             },
             {
@@ -991919,7 +991920,7 @@
           "proof_sources": [
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+              "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
             }
           ]
@@ -998134,7 +998135,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "907c007f95b419cf45fbeab801071ee671d98f3e2e336ffbc227efb94be806fd",
+          "sha256": "bb5ab7cc26137f4ac12f8b5174b6d11d37e7fde0991a6d1f904efb4491a264dc",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998148,7 +998149,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "95b0a4cce99adcb6f7d5df92845147301a71e1ca690390ca02402e20efc745e5",
+          "sha256": "d014247f6c55c869fdb4724e54c0d6e108738d6c59efdfd4139f03cfa5b11ccf",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998374,7 +998375,7 @@
         },
         {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "0d975ec1662949987ff8913b8a9aca9542f705787717b2eb5186929243a5f3db",
+          "sha256": "da687834f824bd3827c1ea24039bdff4476751a70726de4ed3c86ed4248e1076",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -998467,7 +998468,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "7c1a5d5f4ffaa22d39b42a429ddd012a5c23fa68bee940a3cbf4dc49d0d0add0",
+          "sha256": "bd67d8f8520027b10cdaf49ef5c74c63562b7e58fe7eb33217479b867e399f0b",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998508,6 +998509,20 @@
           "statements": []
         },
         {
+          "path": "../unpublished/watkins/verification/branches.json",
+          "sha256": "0d8c5f05956f75fdf0c797abb822346fc9e241dcad01907da99e9f36847c11d6",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Six LMFDB fields and one query for 58 transitive curves below conductor 30000 outside CNS Theorem 6.12(c) with quadratic resolvent Q(i). Finite tests of the prime choice only.",
+          "statements": []
+        },
+        {
           "path": "../unpublished/watkins/verification/differences.json",
           "sha256": "537ef75fb9f9dd830ac7e4042709791858184624aeb7eaebfa967fe0e5cd073a",
           "role": "evidence",
@@ -998538,7 +998553,7 @@
         },
         {
           "path": "../unpublished/watkins/verification/disks.py",
-          "sha256": "bdf324bf57478a52de3c1682a9fd7d276653b33644a9426eb9cfbee6e384e7c6",
+          "sha256": "8138de44cdbabdc5fccd1cf4892ebc7e93f14fdf4e9e8f4a292f632c8746cc98",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS",
@@ -998548,7 +998563,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Checks the twelve models, images, dyadic conductors and local root numbers, and joins the 659 distinct LMFDB records to the pinned data. No proof input.",
+          "explanation": "Checks the twelve models, images, dyadic conductors and local root numbers, and joins the 717 distinct LMFDB records to the pinned data. No proof input.",
           "statements": []
         },
         {
@@ -998750,7 +998765,7 @@
         },
         {
           "path": "../unpublished/watkins/verification/verify.py",
-          "sha256": "474053e0cc6660f92119536d6515290933ccd1444be497eff30cad068c1bd721",
+          "sha256": "8f319bb69baefc2ed245808c2c175722e20ff49bb70c752660b85dc33df82c79",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998759,7 +998774,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Finite comparison with Allen and the proposed bound on 199530 curves. Includes good primes for the Néron comparison on 2815 curves with possible wild stabilizers. Uses the pinned Cremona data, PARI/GP and the LMFDB extract. No proof dependency.",
+          "explanation": "Finite comparison with Allen and the proposed bound on 199530 curves. Checks prime choices for the Néron comparison on 2815 curves and replays the 58 cases requiring a split prime offline. Uses pinned Cremona data, PARI/GP and LMFDB extracts. No proof input.",
           "statements": []
         },
         {
@@ -998778,7 +998793,7 @@
         },
         {
           "path": "../unpublished/watkins/watkins.pdf",
-          "sha256": "2631eb91fef908a6fb33610495fdf909b88aa955bd988481062c21e111fc8c9c",
+          "sha256": "416b1ba36771a13994ff530d7033db8ad6de602f7d9f025299ab441b0aa1c67a",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
