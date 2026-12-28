@@ -1,0 +1,6 @@
+PARI [2, 15, 4], N=318, Sturm bound 108
+a5^2-a5-4=0, a7=1-a5, a2=a3=a53=1
+Hecke [rank, nonunit Smith factors, even and odd depths]
+full [51, [104, 4], [2, 3]], new [9, [4, 4], [2, 2]]
+cuspidal rank 102, f-rank 4, Smith factors [104, 104, 4, 4], depths [2, 3]
+polarization type [4, 104], m_f=416, v2=5

@@ -176533,6 +176533,153 @@
               "locator": "Theorem (Approximation at both exceptional primes)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-SURFACES",
+          "title": "Watkins divisibility for split modular surfaces and higher dimensions, conditional",
+          "scope": "Let A_f be the optimal weight-two trivial-character newform quotient at even squarefree N, of dimension d. Assume 2 splits completely in its coefficient field with pairwise distinct absolutely irreducible residual systems. With the specified FM inputs v₂(m_f) ≥ dim Sel₂(A_f)+d(ω(N)−1)−Σν_i ≥ rank A_f(Q), where ν_i indicates a₂=−1 and even projected dyadic monodromy. Includes simple real quadratic surfaces.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "proof_type": "written",
+          "verification_note": "Internal argument only. No fixed-sign R=T or complete intersection assumed. Neither nonsplit factors nor coincident systems are included.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+              "locator": "Theorem (Split Watkins bound with the stated modularity inputs)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-POLARIZATION",
+          "title": "The sum of the local congruence lengths on the polarization kernel",
+          "scope": "For 4 not dividing N, complete dyadic splitting and distinct residual systems, the i-th polarization kernel has group (Z/2^{l_i})², with l_i the full augmented Hecke length. Thus v₂(m_f)=Σl_i. Formula (3) gives the correction for a split quadratic coefficient field with a nonmaximal order at two.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "proof_type": "written",
+          "verification_note": "Integral idempotents and Česnavičius Theorem 5.15. No modularity lifting input or multiplicity-one assumption.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+              "locator": "Proposition (Separate integral lengths)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-TORIC-KUMMER",
+          "title": "Local period projection of a Kummer class on a modular quotient",
+          "scope": "Under the split hypotheses, at p exactly dividing the level the projected Kummer cocycle maps to an unramified bit on the period quotient, zero for positive sign a_p or odd projected monodromy. At odd p with odd projected monodromy the class is unramified.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "proof_type": "written",
+          "verification_note": "Proof by the period cocycle on integral lattices before 2-adic projection.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+              "locator": "Lemma (The quotient of a local Kummer class)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-AUGMENTED",
+          "title": "Augmented Selmer estimate at a single split prime, conditional",
+          "scope": "Under the even squarefree split hypotheses and the specified FM inputs, (4) gives l_i ≥ s_i+k+t−j−ν_i+Σ_Q m_p+Σ_R(m_p+a(p)−1) ≥ s_i+ω(N)−1−ν_i. Counts and valuations are computed separately in each projected lattice.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "proof_type": "written",
+          "verification_note": "The strict comparison uses the projected toric augmentation and common parameters for the odd cuts. The all-new order alone suffices for rank.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+              "locator": "Proposition (Augmented bound on one dyadic factor)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPLIT-RAMIFIED",
+          "title": "Split Watkins bound via Allen for systems ramified at two, conditional",
+          "scope": "Under the hypotheses of the split bound, if every residual system is ramified at two, (1) follows using Allen Theorem 3.2 in place of FM. The per-factor version (4) uses only ramification of that factor.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "proof_type": "written",
+          "verification_note": "Ordinary unramified quotient in a unit pivot chart. No use of the wild elliptic cases.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+              "locator": "Finiteness and modularity"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SURFACE-318",
+          "title": "Polarization type (4,104) and unequal augmented lengths at level 318",
+          "scope": "The unique level-318 new orbit with a₅²−a₅−4=0 has real quadratic field of discriminant 17, distinct S3 systems, full lengths (2,3) and new lengths (2,2), ordered by a₅ mod 2. Its polarization has type (4,104) and m_f=416.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Exact PARI/GP 2.15.4 comparison of the two orders and both signs of cohomology. Internal replay matched and interchanging the expected depths failed. The computation contains no rank assertion.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/watkins_surface_318.gp",
+          "artifact_hash": "sha256:1a35de4c7636cb26ca97e24423440e2c3fd483c2646c7334131a07891ddf5817",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/watkins_surface_318.gp",
+            "arithmetic/hecke-slice-profiles/data/watkins_surface_318.txt"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+              "locator": "A surface at level 318"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -178095,6 +178242,18 @@
           "kind": "verification",
           "question": "Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.",
           "source": "arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS",
+          "kind": "mathematical",
+          "question": "Coincident residual systems for split quadratic coefficients.",
+          "source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES",
+          "kind": "verification",
+          "question": "Review the split modular Watkins argument.",
+          "source": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md"
         }
       ],
       "scope_notes": [
@@ -178375,7 +178534,8 @@
         "On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.",
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.",
         "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.",
-        "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank."
+        "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.",
+        "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -178820,7 +178980,9 @@
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
         "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
         "GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL",
-        "VERIFY-ARITH-SERRE-UNMARKED"
+        "VERIFY-ARITH-SERRE-UNMARKED",
+        "GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS",
+        "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -532468,9 +532630,15 @@
             "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
             "sha256": "e8dc734936358ec00eb7658b8ddbe95f575bb679d3626e819edfa3f8413e4ae3",
             "locator": "Scope and remaining questions"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+            "sha256": "704bebe69eb2b57b254c6534124e81d0dafe851a371758295e2505722c6fe6ae",
+            "locator": "Limits"
           }
         ],
-        "next_action": "Check the integral relation count, old roots, dyadic sign chart and the five divided rows in the scalar case."
+        "next_action": "Check the integral relation count, old roots, dyadic sign chart and the five divided rows in the scalar case.",
+        "assessment": "A separate internal AI audit recovered the even squarefree S3 inequality conditional on the imports and identified a Saito citation scope issue with a replacement statement over Q. The wider review remains open."
       },
       {
         "id": "EXT-NL-K3-MODULI",
@@ -538480,6 +538648,259 @@
         "endpoint_role": "source_audit",
         "evidence_type": "verification_obligation",
         "next_action": "Replay the independent signs and quartic tests, then verify the local lift formula and the case split with return moduli at the other prime."
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-LOCAL-DEGREE",
+        "title": "Local modular degree versus congruence number",
+        "scope": "Česnavičius, arXiv:1703.02951v3, §5.1, Lemma 5.5, Definition 5.6, Proposition 5.8, Corollary 5.9, Proposition 5.13 and Theorem 5.15. For optimal newform quotients with p² not dividing the level the local degree equals the local congruence number times the Lie cokernel order. The latter factor is one at a DVR of the eigenvalue order.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cesnavicius-manin-semistable.pdf",
+            "sha256": "61cde659ac3089225539b58bfdf0082cb63ce39d1ca8bd7f8952b424e7132b6c",
+            "locator": "§5, pp. 19–23, especially (5.8.1) and Theorem 5.15"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-TORIC-PERIODS",
+        "title": "Periods of exact-level newform quotients",
+        "scope": "Dummigan–Krishnamoorthy (2013), Lemmas 3.1–3.4 and 4.1. At p exactly dividing the level the optimal newform quotient and its dual are purely toric, the character action is the unramified sign a_p, and the period sequence induces the component and Tate module descriptions. At the split maximal dyadic order each projected toric and period lattice has rank one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Toric periods and local points"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+        "title": "Classical compatibility over the rational field",
+        "scope": "T. Saito, Automorphic forms and ℓ-adic representations 4, Theorem 1. In odd field degree, including Q, parallel weight two cuspidal local parameters agree with the Frobenius-semisimplified Weil–Deligne representations, including monodromy at the coefficient prime.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "From the full Hecke order to the augmented ring"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-FM-UNMARKED",
+        "title": "Unmarked characteristic-two propagation over a totally real abelian field",
+        "scope": "FM, 6 October 2026, revision 4eaee875, §§6.1 and 7.2–7.4, (39) and Lemmas 7.3–7.4. With absolutely irreducible restriction, no marks, even degree D>u+4 and 2 completely split, a potentially pro-modular curve with non-virtually-solvable generic image and finite images at the u allowed odd places suffices to propagate across components at the common residual point.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Finiteness and modularity"
+          }
+        ],
+        "assumptions": [
+          "FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof."
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-ALLEN-ORDINARY",
+        "title": "Ordinary deformation finiteness for ramified dyadic residue",
+        "scope": "P. B. Allen, Powers of 2 in the modular degree via 2-adic R = T, Lemma 2.2 and Theorem 3.2, applied with F=Q, T={2,∞}, trivial finite determinant character, absolutely irreducible residue, ramified order-two image at 2 and a weight-zero ordinary cuspidal lift. The deformation ring is finite and all coefficient points are modular.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Finiteness and modularity"
+          }
+        ],
+        "assumptions": [
+          "Allen, Theorem 3.2, ordinary finiteness and modularity for ramified order-two dyadic image."
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-SURFACE-LATTICES",
+        "title": "Integral Hecke generators and the weight-two symbol lattice",
+        "scope": "Agashe–Stein, Sturm appendix, and PARI/GP modular symbol conventions. The T_n through the Sturm bound span the weight-two order. In degree zero coefficients mslattice on the cuspidal symbols computes the integral parabolic cohomology lattice with the intersection form from mspetersson.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/agashe-stein-hecke-generation-sturm.pdf",
+            "sha256": "f7df801420028dc94f895e7778efd053751446d32bba6d593d3e7e6e6e065b94",
+            "locator": "Theorem and coefficient duality"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "A surface at level 318"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SPLIT-SURFACES",
+        "title": "Marked comparison and determinant estimate for a split rank-two summand",
+        "scope": "The written relative presentation, trace generation, old roots, Selmer directions and defect calculation on one projected lattice. The ordinary and general modularity inputs are separate premises.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Presentation"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Finiteness and modularity"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "From the full Hecke order to the augmented ring"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Counting the Selmer directions"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Defect and odd cuts"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "e8dc734936358ec00eb7658b8ddbe95f575bb679d3626e819edfa3f8413e4ae3",
+            "locator": "The signed dyadic condition"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "e8dc734936358ec00eb7658b8ddbe95f575bb679d3626e819edfa3f8413e4ae3",
+            "locator": "The comparison with the full Hecke order"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "e8dc734936358ec00eb7658b8ddbe95f575bb679d3626e819edfa3f8413e4ae3",
+            "locator": "The five dyadic rows"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "432975d12508beb22a349e039229a3ee3ed1a0374796b2090dd3d2118c7b9fca",
+            "locator": "Finiteness and the integral comparison"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "432975d12508beb22a349e039229a3ee3ed1a0374796b2090dd3d2118c7b9fca",
+            "locator": "Defect of a determinantal presentation"
+          },
+          {
+            "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+            "sha256": "ee7c63dcfdd29c584c1d444bdd6142d39c824dda02ca0266232f82ebac8484a0",
+            "locator": "The local factor with the Frobenius root"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
+            "locator": "The exact formula"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SURFACE-318",
+        "title": "Two integral computations for the level-318 orbit",
+        "scope": "PARI/GP 2.15.4, exact full and new dual coefficient lattices through n=108, integral cuspidal symbols of both signs, saturation, restricted alternating form, Smith quotients and projected exponents for X²−X−4 at T_5.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/watkins_surface_318.gp",
+            "sha256": "1a35de4c7636cb26ca97e24423440e2c3fd483c2646c7334131a07891ddf5817",
+            "locator": "splitdata, heckedata and verify318"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/watkins_surface_318.txt",
+            "sha256": "060e4eb3130452b7b619f49468af964a7ad289e638fc375cadbb577f2e40b55b",
+            "locator": "Retained output"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS",
+        "kind": "gap",
+        "topic": "arithmetic",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "title": "Coincident residual systems for split quadratic coefficients",
+        "scope": "Recover Watkins divisibility for split real quadratic newform quotients with coincident absolutely irreducible residual systems at even squarefree level. Formula (3) leaves an internal loss h+g before the Lie correction.",
+        "gap_kind": "mathematical",
+        "next_action": "Compare integral Selmer lattices across the index of the eigenvalue order and quantify how much of h+g the Lie cokernel and stronger local estimates supply.",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Scope of verification"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES",
+        "kind": "gap",
+        "topic": "arithmetic",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "title": "Review the split modular Watkins argument",
+        "scope": "Independently verify the local projected Kummer and monodromy argument, the strict parameter comparison at each embedding and the use of FM or Allen.",
+        "gap_kind": "verification",
+        "next_action": "Check in particular the valuation of the nonsplit period cocycle at 2, the unmarked propagation hypotheses and the five divided rows.",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Scope of verification"
+          }
+        ]
       }
     ],
     "implications": [
@@ -833788,6 +834209,109 @@
           "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
           "locator": "Theorem (Approximation at both exceptional primes)."
         }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-SURFACES",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SPLIT-POLARIZATION",
+          "ARITH-HECKE-WATKINS-SPLIT-AUGMENTED"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-SURFACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "locator": "Theorem (Split Watkins bound with the stated modularity inputs)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-POLARIZATION",
+        "premises": [
+          "EXT-HECKE-WATKINS-LOCAL-DEGREE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-POLARIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "locator": "Proposition (Separate integral lengths)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-TORIC-KUMMER",
+        "premises": [
+          "EXT-HECKE-WATKINS-TORIC-PERIODS"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-TORIC-KUMMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "locator": "Lemma (The quotient of a local Kummer class)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-AUGMENTED",
+        "premises": [
+          "SRC-HECKE-WATKINS-SPLIT-SURFACES",
+          "ARITH-HECKE-WATKINS-TORIC-KUMMER",
+          "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+          "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "EXT-HECKE-WATKINS-FM-UNMARKED",
+          "EXT-HECKE-WATKINS-FM-PROPAGATION"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-AUGMENTED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "locator": "Proposition (Augmented bound on one dyadic factor)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPLIT-RAMIFIED",
+        "premises": [
+          "SRC-HECKE-WATKINS-SPLIT-SURFACES",
+          "ARITH-HECKE-WATKINS-TORIC-KUMMER",
+          "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+          "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "ARITH-HECKE-WATKINS-SPLIT-POLARIZATION",
+          "EXT-HECKE-WATKINS-ALLEN-ORDINARY"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SPLIT-RAMIFIED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "locator": "Finiteness and modularity"
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SURFACE-318",
+        "premises": [
+          "SRC-HECKE-WATKINS-SURFACE-318",
+          "EXT-HECKE-WATKINS-SURFACE-LATTICES",
+          "EXT-HECKE-WATKINS-TORIC-PERIODS"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SURFACE-318",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "locator": "A surface at level 318"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -868158,6 +868682,14 @@
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "The augmented deformation ring",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ],
@@ -920552,7 +921084,9 @@
             "https://arxiv.org/abs/1912.11265",
             "https://arxiv.org/pdf/1912.11265#page=2",
             "https://arxiv.org/pdf/1912.11265#page=41",
-            "https://arxiv.org/abs/1912.11265v3"
+            "https://arxiv.org/abs/1912.11265v3",
+            "https://arxiv.org/pdf/1912.11265v3#page=2",
+            "https://arxiv.org/pdf/1912.11265v3#page=41"
           ],
           "local_sources": [],
           "uses": [
@@ -920647,6 +921181,22 @@
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "From the full Hecke order to the augmented ring",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GENERIC-ADJOINT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "The integral direction and the odd cuts",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ],
@@ -922565,6 +923115,14 @@
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "The integral direction and the odd cuts",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ]
@@ -924559,6 +925117,14 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "The integral polarization comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-LOCAL-DEGREE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -925792,6 +926358,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-WATKINS-11321-DEFECT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "A surface at level 318",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SURFACE-LATTICES"
               ]
             }
           ]
@@ -948548,13 +949122,14 @@
           "citation": "The PARI Group, GP/PARI documentation for mspathgens, mseval, mseisenstein and mshecke. Computation with PARI/GP 2.15.4.",
           "identifiers": {},
           "urls": [
-            "https://pari.math.u-bordeaux.fr/dochtml/html/Modular_symbols.html#mspathgens"
+            "https://pari.math.u-bordeaux.fr/dochtml/html/Modular_symbols.html#mspathgens",
+            "https://pari.math.u-bordeaux.fr/dochtml/html-stable/Modular_symbols.html#mslattice"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "documentation",
           "title_status": "source_title",
-          "verification_basis": "Checked the descriptions of the path generators, evaluations, Eisenstein space and Hecke action. Correct implementation is assumed.",
+          "verification_basis": "Checked the descriptions of the path generators, evaluations, Eisenstein space and Hecke action. Correct implementation is assumed. For the surface calculation checked mslattice on the cuspidal subspace and the weight-two intersection product in mspetersson.",
           "uses": [
             {
               "path": "arithmetic/HECKE_SLICE_PROFILES.md",
@@ -948581,6 +949156,14 @@
               "nodes": [
                 "CERT-HECKE-RADO-SYMBOLS",
                 "ARITH-HECKE-RADO-EXAMPLES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "A surface at level 318",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SURFACE-LATTICES"
               ]
             }
           ]
@@ -950573,6 +951156,14 @@
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "Scope of the local compatibility citation",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ],
@@ -956255,12 +956846,13 @@
           "citation": "Patrick B. Allen, manuscript, §4 and Theorem 4.3.",
           "urls": [
             "https://patrick-allen.github.io/research/watkins.pdf",
-            "https://patrick-allen.github.io/research/watkins.pdf#page=2"
+            "https://patrick-allen.github.io/research/watkins.pdf#page=2",
+            "https://patrick-allen.github.io/research/watkins.pdf#page=10"
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read assumptions (1)-(3) at the start of §4 and the precise comparison in Theorem 4.3. The local residual image has order two and is très ramifiée. Theorem 4.3 identifies flat local complete intersections. In the prime family of I.1 and in P9 the residual local image is trivial.",
+          "verification_basis": "Read assumptions (1)-(3) at the start of §4 and the precise comparison in Theorem 4.3. The local residual image has order two and is très ramifiée. Theorem 4.3 identifies flat local complete intersections. In the prime family of I.1 and in P9 the residual local image is trivial. For split modular quotients also checked Lemma 2.2, the hypotheses of §3 and Theorem 3.2(1)–(2) with T={2,∞}. The latter requires ramified dyadic image of order two. PDF SHA-256 3a88257d4762d3df2c02c2a0cd6d47a22ba815798477d47135262ffb21f09d97.",
           "uses": [
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/bibliography.tex",
@@ -956373,6 +956965,22 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "Finiteness and modularity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-ALLEN-ORDINARY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "Reconstructing the exponent",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ]
@@ -969377,6 +969985,22 @@
                 "ARITH-HECKE-WATKINS-RANK",
                 "EXT-HECKE-WATKINS-FM-MARKED-CUBIC"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "Finiteness and modularity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-UNMARKED"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "The characteristic-two curve",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -969416,6 +970040,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-CONNECTEDNESS",
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "The characteristic-two curve",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ],
@@ -969788,6 +970420,14 @@
                 "EXT-HECKE-WATKINS-TANG-RANK",
                 "ARITH-HECKE-WATKINS-RANK"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "Limits",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -969819,6 +970459,22 @@
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "Finiteness and modularity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "The integral direction and the odd cuts",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
             }
           ],
@@ -974955,6 +975611,91 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-HECKE-DUMMIGAN-KRISHNAMOORTHY-2013",
+          "title": "Powers of 2 in modular degrees of modular abelian varieties",
+          "citation": "Neil Dummigan and Srilakshmi Krishnamoorthy, Journal of Number Theory 133 (2013), 501–522, DOI 10.1016/j.jnt.2012.08.024.",
+          "urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0022314X12002703"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "Toric periods and local points",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-TORIC-PERIODS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "Theorem (Split Watkins bound with the stated modularity inputs).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-SURFACES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the hypotheses on p. 503, the toric and Galois sequences of §§3–4, §5 on the polarization and Hypothesis 12.1, Theorem 12.2 and Corollary 12.3 with the fixed-sign comparison. Only the toric and Galois inputs are needed.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-SAITO-LUMINY",
+          "title": "Automorphic forms and ℓ-adic representations 4",
+          "citation": "Takeshi Saito, Luminy notes, Theorem 1, pp. 1–2.",
+          "urls": [
+            "https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+              "locator": "From the full Hecke order to the augmented ring",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SAITO-CLASSICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "Scope of the local compatibility citation",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The statement at all finite places covers parallel weight two over Q, without the even-degree qualification. It retains monodromy under Frobenius semisimplification. These notes sketch the proof.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-EMERTON-CLASSICAL-2006",
+          "title": "A Local-Global Compatibility Conjecture in the p-adic Langlands Programme for GL₂/Q",
+          "citation": "Matthew Emerton, Pure and Applied Mathematics Quarterly 2 (2006), 279–393, §§2.1–2.5.",
+          "urls": [
+            "https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf#page=14"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+              "locator": "Scope of the local compatibility citation",
+              "role": "context",
+              "nodes": [
+                "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The separate internal elliptic audit checked the classical normalization of geometric Frobenius in (4), Theorem 2.3.1 and §2.5.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1341626,6 +1342367,107 @@
             "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
           ],
           "explanation": "Basis and sum quartics with expected alternating forms for four individual twists.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+          "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-SPLIT-SURFACES",
+            "ARITH-HECKE-WATKINS-SPLIT-POLARIZATION",
+            "ARITH-HECKE-WATKINS-TORIC-KUMMER",
+            "ARITH-HECKE-WATKINS-SPLIT-AUGMENTED",
+            "ARITH-HECKE-WATKINS-SPLIT-RAMIFIED",
+            "ARITH-HECKE-WATKINS-SURFACE-318",
+            "SRC-HECKE-WATKINS-SPLIT-SURFACES",
+            "SRC-HECKE-WATKINS-SURFACE-318",
+            "EXT-HECKE-WATKINS-TORIC-PERIODS",
+            "EXT-HECKE-WATKINS-LOCAL-DEGREE",
+            "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+            "EXT-HECKE-WATKINS-SURFACE-LATTICES",
+            "EXT-HECKE-WATKINS-ALLEN-ORDINARY",
+            "EXT-HECKE-WATKINS-FM-UNMARKED"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+            "ARITH-HECKE-WATKINS-SIGNED-TWO",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS",
+            "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES"
+          ],
+          "explanation": "Integral polarization comparison, toric Kummer lemma, conditional split Watkins estimate and exact level-318 comparison.",
+          "statements": [
+            {
+              "locator": "Theorem (Split Watkins bound with the stated modularity inputs).",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (Split Watkins bound with the stated modularity inputs).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-SURFACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Separate integral lengths).",
+              "kind": "proposition",
+              "line": 67,
+              "title": "Proposition (Separate integral lengths).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-POLARIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (The quotient of a local Kummer class).",
+              "kind": "lemma",
+              "line": 204,
+              "title": "Lemma (The quotient of a local Kummer class).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TORIC-KUMMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Augmented bound on one dyadic factor).",
+              "kind": "proposition",
+              "line": 256,
+              "title": "Proposition (Augmented bound on one dyadic factor).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SPLIT-AUGMENTED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_ELLIPTIC_AUDIT.md",
+          "sha256": "704bebe69eb2b57b254c6534124e81d0dafe851a371758295e2505722c6fe6ae",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+          ],
+          "explanation": "Separate internal check of the even elliptic S3 proof and compatibility citation. Reviewed versions and limits are in the audit. No assurance change.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/watkins_surface_318.txt",
+          "sha256": "060e4eb3130452b7b619f49468af964a7ad289e638fc375cadbb577f2e40b55b",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-WATKINS-SURFACE-318"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact output for level 318 from watkins_surface_318.gp.",
           "statements": []
         }
       ]

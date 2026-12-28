@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 335 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 337 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69215,6 +69215,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
 **Authored scope assessment:** For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
+
+**Authored scope assessment:** For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -119260,6 +119262,96 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 and Python 3.12.3 checks of four Selmer bases and radicals, local characters, explicit points, all 112 labels, unit actions, exits and 96 affine types. The local lifting and coordination arguments are written. No independent review or replay.
 
+### ARITH-HECKE-WATKINS-SPLIT-SURFACES
+
+[Watkins divisibility for split modular surfaces and higher dimensions, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+
+**Exact scope:** Let A_f be the optimal weight-two trivial-character newform quotient at even squarefree N, of dimension d. Assume 2 splits completely in its coefficient field with pairwise distinct absolutely irreducible residual systems. With the specified FM inputs v₂(m_f) ≥ dim Sel₂(A_f)+d(ω(N)−1)−Σν_i ≥ rank A_f(Q), where ν_i indicates a₂=−1 and even projected dyadic monodromy. Includes simple real quadratic surfaces.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof. (open).
+
+**Conditional assumptions:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof..
+
+**Verification limits:** Internal argument only. No fixed-sign R=T or complete intersection assumed. Neither nonsplit factors nor coincident systems are included.
+
+### ARITH-HECKE-WATKINS-SPLIT-POLARIZATION
+
+[The sum of the local congruence lengths on the polarization kernel](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+
+**Exact scope:** For 4 not dividing N, complete dyadic splitting and distinct residual systems, the i-th polarization kernel has group (Z/2^{l_i})², with l_i the full augmented Hecke length. Thus v₂(m_f)=Σl_i. Formula (3) gives the correction for a split quadratic coefficient field with a nonmaximal order at two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integral idempotents and Česnavičius Theorem 5.15. No modularity lifting input or multiplicity-one assumption.
+
+### ARITH-HECKE-WATKINS-TORIC-KUMMER
+
+[Local period projection of a Kummer class on a modular quotient](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+
+**Exact scope:** Under the split hypotheses, at p exactly dividing the level the projected Kummer cocycle maps to an unramified bit on the period quotient, zero for positive sign a_p or odd projected monodromy. At odd p with odd projected monodromy the class is unramified.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Proof by the period cocycle on integral lattices before 2-adic projection.
+
+### ARITH-HECKE-WATKINS-SPLIT-AUGMENTED
+
+[Augmented Selmer estimate at a single split prime, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+
+**Exact scope:** Under the even squarefree split hypotheses and the specified FM inputs, (4) gives l_i ≥ s_i+k+t−j−ν_i+Σ_Q m_p+Σ_R(m_p+a(p)−1) ≥ s_i+ω(N)−1−ν_i. Counts and valuations are computed separately in each projected lattice.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof. (open).
+
+**Conditional assumptions:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof..
+
+**Verification limits:** The strict comparison uses the projected toric augmentation and common parameters for the odd cuts. The all-new order alone suffices for rank.
+
+### ARITH-HECKE-WATKINS-SPLIT-RAMIFIED
+
+[Split Watkins bound via Allen for systems ramified at two, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+
+**Exact scope:** Under the hypotheses of the split bound, if every residual system is ramified at two, (1) follows using Allen Theorem 3.2 in place of FM. The per-factor version (4) uses only ramification of that factor.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Allen, Theorem 3.2, ordinary finiteness and modularity for ramified order-two dyadic image. (open).
+
+**Conditional assumptions:** Allen, Theorem 3.2, ordinary finiteness and modularity for ramified order-two dyadic image..
+
+**Verification limits:** Ordinary unramified quotient in a unit pivot chart. No use of the wild elliptic cases.
+
+### ARITH-HECKE-WATKINS-SURFACE-318
+
+[Polarization type (4,104) and unequal augmented lengths at level 318](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+
+**Exact scope:** The unique level-318 new orbit with a₅²−a₅−4=0 has real quadratic field of discriminant 17, distinct S3 systems, full lengths (2,3) and new lengths (2,2), ordered by a₅ mod 2. Its polarization has type (4,104) and m_f=416.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact PARI/GP 2.15.4 comparison of the two orders and both signs of cohomology. Internal replay matched and interchanging the expected depths failed. The computation contains no rank assertion.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -122751,6 +122843,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-FOUR** (verification; open): Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.
 - **GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL** (mathematical; open): For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.
 - **VERIFY-ARITH-SERRE-UNMARKED** (verification; open): Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.
+- **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS** (mathematical; open): Recover Watkins divisibility for split real quadratic newform quotients with coincident absolutely irreducible residual systems at even squarefree level. Formula (3) leaves an internal loss h+g before the Lie correction.
+- **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES** (verification; open): Independently verify the local projected Kummer and monodromy argument, the strict parameter comparison at each embedding and the use of FM or Allen.
 
 Tracked obligations from the catalogue:
 
@@ -123014,6 +123108,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-FOUR — verification; open.** [Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.](arithmetic/HECKE_KUMMER_FOUR.md)
 - **GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL — mathematical; open.** [For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md)
 - **VERIFY-ARITH-SERRE-UNMARKED — verification; open.** [Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md)
+- **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS — mathematical; open.** [Coincident residual systems for split quadratic coefficients.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
+- **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES — verification; open.** [Review the split modular Watkins argument.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 
 ## Combinatorics
 

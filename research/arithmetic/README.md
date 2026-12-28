@@ -3573,8 +3573,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface | Internal result | proved | [Source](HECKE_KUMMER_TRACE.md) |
 | Prescribing the first generator modulo four on the valuation-one region | Internal result | proved | [Source](HECKE_KUMMER_FOUR.md) |
 | Brauer–Manin-compatible approximation at 61, 8689 and infinity | Internal result | proved | [Source](HECKE_KUMMER_FOUR.md) |
+| Watkins divisibility for split modular surfaces and higher dimensions, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
+| The sum of the local congruence lengths on the polarization kernel | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
+| Local period projection of a Kummer class on a modular quotient | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
+| Augmented Selmer estimate at a single split prime, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
+| Split Watkins bound via Allen for systems ramified at two, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
+| Polarization type (4,104) and unequal augmented lengths at level 318 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 
-**Computed obligations:** 337 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 339 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3857,6 +3863,7 @@ Scope limits:
 - For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.
 - For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 - For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
+- For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 
 Tracked obligations (computed states):
 
@@ -4120,5 +4127,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.](HECKE_KUMMER_FOUR.md) — VERIFY-ARITH-HECKE-KUMMER-431-FOUR
 - **mathematical / open:** [For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.](ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) — GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL
 - **verification / open:** [Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.](ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) — VERIFY-ARITH-SERRE-UNMARKED
+- **mathematical / open:** [Coincident residual systems for split quadratic coefficients.](HECKE_WATKINS_SPLIT_SURFACES.md) — GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS
+- **verification / open:** [Review the split modular Watkins argument.](HECKE_WATKINS_SPLIT_SURFACES.md) — VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

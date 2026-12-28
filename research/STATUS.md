@@ -4654,7 +4654,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 337 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 339 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8223,6 +8223,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface](arithmetic/HECKE_KUMMER_TRACE.md) | proved | proved | For conductors 431 and 228442499, every pair of ramified chart targets at 61 and 8689 admits simultaneous approximation at arbitrary precision, including both orders of finite–origin and origin–close. The same P₀ of positive natural density, full real factor and infinitely many common positive-rank twists are retained under the boundary theorem’s analytic inputs. The unit cases require a separate argument. |
 | [Prescribing the first generator modulo four on the valuation-one region](arithmetic/HECKE_KUMMER_FOUR.md) | proved | proved | For conductors 431 and 228442499 with nonsquare units at 61 and 8689 and fixed local data at 2, 431 and infinity of odd–odd parity, a positive natural density subset has both ranks one with the prescribed generators. At each exceptional prime prescribe jT + 2εG modulo four independently for either bit j and ε, and either valuation-one binary class on the second side. This uses the accepted Selmer converse at two. |
 | [Brauer–Manin-compatible approximation at 61, 8689 and infinity](arithmetic/HECKE_KUMMER_FOUR.md) | proved | proved | For the Kummer surface of conductors 431 and 228442499, every product open at 61, 8689 and infinity meeting the equal-invariant locus contains rational chart points on infinitely many distinct common twists of positive rank on both sides. This uses the accepted low-corank converse at two for four individual twists. Simultaneous control at arbitrary further places remains open. |
+| [Watkins divisibility for split modular surfaces and higher dimensions, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | conditional | Let A_f be the optimal weight-two trivial-character newform quotient at even squarefree N, of dimension d. Assume 2 splits completely in its coefficient field with pairwise distinct absolutely irreducible residual systems. With the specified FM inputs v₂(m_f) ≥ dim Sel₂(A_f)+d(ω(N)−1)−Σν_i ≥ rank A_f(Q), where ν_i indicates a₂=−1 and even projected dyadic monodromy. Includes simple real quadratic surfaces. |
+| [The sum of the local congruence lengths on the polarization kernel](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | proved | For 4 not dividing N, complete dyadic splitting and distinct residual systems, the i-th polarization kernel has group (Z/2^{l_i})², with l_i the full augmented Hecke length. Thus v₂(m_f)=Σl_i. Formula (3) gives the correction for a split quadratic coefficient field with a nonmaximal order at two. |
+| [Local period projection of a Kummer class on a modular quotient](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | proved | Under the split hypotheses, at p exactly dividing the level the projected Kummer cocycle maps to an unramified bit on the period quotient, zero for positive sign a_p or odd projected monodromy. At odd p with odd projected monodromy the class is unramified. |
+| [Augmented Selmer estimate at a single split prime, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | conditional | Under the even squarefree split hypotheses and the specified FM inputs, (4) gives l_i ≥ s_i+k+t−j−ν_i+Σ_Q m_p+Σ_R(m_p+a(p)−1) ≥ s_i+ω(N)−1−ν_i. Counts and valuations are computed separately in each projected lattice. |
+| [Split Watkins bound via Allen for systems ramified at two, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | conditional | Under the hypotheses of the split bound, if every residual system is ramified at two, (1) follows using Allen Theorem 3.2 in place of FM. The per-factor version (4) uses only ramification of that factor. |
+| [Polarization type (4,104) and unequal augmented lengths at level 318](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | proved | The unique level-318 new orbit with a₅²−a₅−4=0 has real quadratic field of discriminant 17, distinct S3 systems, full lengths (2,3) and new lengths (2,2), ordered by a₅ mod 2. Its polarization has type (4,104) and m_f=416. |
 
 Tracked obligations (computed states):
 
@@ -8486,6 +8492,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.](arithmetic/HECKE_KUMMER_FOUR.md) — VERIFY-ARITH-HECKE-KUMMER-431-FOUR
 - **mathematical / open:** [For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis.](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) — GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL
 - **verification / open:** [Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks.](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) — VERIFY-ARITH-SERRE-UNMARKED
+- **mathematical / open:** [Coincident residual systems for split quadratic coefficients.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) — GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS
+- **verification / open:** [Review the split modular Watkins argument.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) — VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES
 
 ## Combinatorics
 
