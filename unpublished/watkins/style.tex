@@ -1,0 +1,122 @@
+\usepackage[T1]{fontenc}
+\usepackage[hmargin=34.5mm,top=28mm,bottom=26mm,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+% Palatino text and math throughout; the standard calligraphic alphabet.
+\usepackage{pxfonts}
+\renewcommand{\rmdefault}{pplx}
+\DeclareMathAlphabet{\mathcal}{OMS}{cmsy}{m}{n}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-5.5>cmsy5 <5.5-6.5>cmsy6 <6.5-7.5>cmsy7 <7.5-8.5>cmsy8 <8.5-9.5>cmsy9 <9.5->cmsy10}{}
+% Keep binary and relation spaces visible on the shorter lines.
+\AtBeginDocument{\medmuskip=4mu plus 2mu minus 1.5mu
+  \thickmuskip=5mu plus 4mu minus 1mu}
+\usepackage{microtype,booktabs,xcolor}
+\linespread{1.035}
+
+\usepackage[bookmarksnumbered,bookmarksopen,bookmarksopenlevel=1,
+hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
+\definecolor{ink}{gray}{0}
+\definecolor{copper}{gray}{.34}
+\pdfmapfile{=Raleway.map}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127}
+\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5> rsfs5 <6.5-8> rsfs7 <8-> rsfs10}{}
+\definecolor{accent}{HTML}{6C342A}
+\newtheoremstyle{book}{10pt plus 2pt minus 1pt}{9pt plus 2pt minus 1pt}{\itshape}{}{\normalfont\scshape}{.}{.66em}{\textcolor{accent}{\thmname{#1}\thmnumber{ #2}}\thmnote{ {\normalfont(#3)}}}
+\theoremstyle{book}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=5000
+\clubpenalty=5000
+\setlength{\headheight}{15pt}
+% A journal title page and running heads, with the folio at the outer edge.
+\newcommand{\subtitle}[1]{\def\papersubtitle{#1}}
+\newcommand{\runningtitle}[1]{\def\papermark{#1}}
+\makeatletter
+% Headings and folios use the text face.
+\newcommand{\classicface}{\normalfont}
+\newcommand{\raleway}[2][m]{\normalfont\fontfamily{Raleway-LF}\fontseries{#1}\fontsize{#2}{11}\selectfont}
+\newcommand{\caps}[2][95]{\textls[#1]{\MakeUppercase{#2}}}
+\newcommand{\Folio}{\classicface\fontsize{9}{11}\selectfont\thepage}
+\def\ps@papers{%
+  \def\@oddhead{\raleway{7.8}%
+    \ifodd\c@page
+      \hfil\caps[112]{\papermark}\hfil\llap{\Folio}%
+    \else
+      \rlap{\Folio}\hfil\caps[130]{\@author}\hfil
+    \fi}%
+  \let\@evenhead\@oddhead
+  \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\pagestyle{papers}
+\newcommand{\openerline}[1]{\hbox to\linewidth{\hfil\smash{#1}\hfil}}
+\newcommand{\displaytitle}[1]{{\raleway[l]{14.15}\caps[93]{#1}}}
+\renewcommand{\maketitle}{%
+  \thispagestyle{plain}
+  \vspace*{1pt}%
+  {\centering
+   % Centre one or two title lines between a fixed series line and byline.
+   \vbox{\offinterlineskip
+     \kern10.378pt
+     \openerline{\color[gray]{.265}\raleway{7.95}\caps[116]{Modular forms and elliptic curves}}%
+     \ifdefined\papersubtitle
+       \kern26.8pt\openerline{\displaytitle{\@title}}%
+       \kern19.3pt\openerline{\classicface\itshape\fontsize{10.95}{13.5}\selectfont\papersubtitle}%
+       \kern23.65pt
+     \else
+       \vbox to 64pt{\vfil\centering\raleway[l]{14.15}%
+         \baselineskip=19.7pt\lineskiplimit=0pt\caps[93]{\@title}\par\vfil}%
+       \kern5.75pt
+     \fi
+     \openerline{\raleway{8.3}\caps[132]{\@author}}}\par
+   \vspace{3pt}\rule{26pt}{.40pt}\par}
+  \vspace{16pt}}
+\renewenvironment{abstract}
+  {\small\list{}{\leftmargin=1em\rightmargin=\leftmargin
+     \topsep=0pt\partopsep=0pt\parsep=0pt}%
+   \item\relax\textsc{Abstract.}\enspace\ignorespaces}
+  {\endlist}
+\newenvironment{readingguide}
+  {\medskip\small\leftskip=1em\rightskip=1em\noindent\emph{Reading guide.}\space\ignorespaces}
+  {\par\clearpage}
+
+% Small capitals distinguish the section divisions from numbered results.
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{1}
+\renewcommand{\@seccntformat}[1]{\csname the#1\endcsname.\enspace}
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-3.4ex plus -.5ex minus -.2ex}{1.6ex plus .1ex}%
+  {\centering\classicface\fontsize{12}{16}\selectfont\scshape}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-2.85ex plus -.4ex minus -.2ex}{1.1ex}%
+  {\classicface\fontsize{10.95}{13.5}\selectfont\bfseries}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}%
+  {-2.2ex plus -.5ex minus -.2ex}{.8ex plus .2ex}%
+  {\normalfont\normalsize\itshape}}
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}%
+  {1.8ex plus .4ex minus .2ex}{-.65em}%
+  {\normalfont\normalsize\itshape}}
+% Align the section labels and page numbers independently.
+\renewcommand{\l@section}[2]{%
+  \par\begingroup\leftskip=2.9em\rightskip=1.8em\parfillskip=-\rightskip
+  \parindent=0pt\interlinepenalty\@M
+  \def\numberline##1{\llap{\makebox[2.9em][l]{##1}}}%
+  \leavevmode #1\nobreak\hfil\nobreak\hb@xt@1.8em{\hfil #2}\par\endgroup}
+\renewcommand{\tableofcontents}{%
+  \par\addvspace{19pt}\centerline{\classicface\scshape Contents}\nobreak\vspace{10pt}
+  \noindent\hspace*{1em}\begin{minipage}{\dimexpr\linewidth-2em\relax}
+    \small\setlength{\parskip}{2.7pt}\@starttoc{toc}%
+  \end{minipage}\par\vspace{14pt}%
+  \noindent\hspace*{1em}\textcolor[gray]{.56}{\rule{\dimexpr\linewidth-2em\relax}{.34pt}}\par\vspace{2pt}}
+\setlength{\parindent}{1.4em}
+\AtBeginDocument{%
+  \let\baseNormal\normalsize
+  \renewcommand{\normalsize}{\baseNormal\fontsize{10.62}{13.5}\selectfont}%
+  \normalsize}
+\makeatother
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\curve}[3]{\href{https://www.lmfdb.org/EllipticCurve/Q/#1/#2/#3}{#1.#2#3}}

@@ -1,0 +1,59 @@
+{
+  "title": "Modular degree and two-Selmer groups",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "A proposed conditional proof of Watkins's divisibility, with a refined Selmer estimate for transitive two-division, a comparison with Patrick Allen and reproducible tables for conductors below 30,000.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-28",
+  "source": "main.tex",
+  "pdf": "watkins.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=watkins main.tex",
+  "abstract": "Let \\(m\\) be the least modular degree of an elliptic curve over the rationals. We give a conditional proof that, in the absence of rational two-torsion, the valuation of \\(m\\) at two is at least the dimension of the two-Selmer group. The argument uses a canonical differential on a local deformation space to construct an integral functional on the full Hecke algebra. It includes cyclic cubic two-division and wild reduction at two. We specify the modularity, support and local compatibility inputs. Together with Tang's theorem for rational two-torsion the bound implies Watkins's rank divisibility under these inputs. Tables for conductors below thirty thousand compare the rank and Selmer bounds with Allen's theorem.",
+  "abstract_source": "main.tex",
+  "abstract_format": "latex",
+  "checksums": "SHA256SUMS.txt",
+  "verification": {
+    "scope": "Internal review of a conditional proof. No priority claim or claim of unconditional resolution. The rational two-torsion branch uses Tang v1. The transitive branch uses the modularity and propagation, deformation, local correspondence, adjoint and integral comparison results specified in the article. The dependency catalogue has partial coverage.",
+    "comparisons": "Compared Allen's Theorem 1.2, Theorem 4.3, Corollaries 4.4–4.5 and Lemma 5.9. Checked the specialization b = ω(N) − 1 and δ₂ = 1. Compared Tang v1 Theorem 1.1 and the twist and lifting arguments. Examined FM Proposition 6.1 and Sections 7.2–7.4, Kisin Theorem 1.2.2, Tung Corollary 8.0.2 and the cited local and differential comparison statements. These checks do not certify the imported results.",
+    "logic": "Traced the strict and cyclic relation counts, two distinct losses in the cyclic cofactor formula, saturated dyadic conormal, extra sign, transvection pairing test and twist increment. Reviewed the canonical cocycle and orbit comparison, characteristic-two component argument and both stages of the differential comparison. Specialist verification remains necessary.",
+    "blind_reader": {
+      "reviewer": "Isolated AI reader, internal",
+      "context": "Compiled PDF only, in two successive readings of the same article. No source, repository history or surrounding research conversation.",
+      "editions": [
+        "c67ccd1165a785ef63db29ce9a4e7ae21029f6f47da1e1d04533bf8308eaa4a0",
+        "2638be82dd0fb4b7237f1f4a18110f2c57538b91226c6dbbb6d315116ad1dc34"
+      ],
+      "contribution": "The conditional exponent s + b − 1 + δ₂ for both transitive images, including the wild dyadic cases.",
+      "mechanism": "Tangent counts and a local canonical class control one integral functional at the elliptic projector. An integral differential then gives modular-degree divisibility.",
+      "hardest": "The second integral division at split quaternionic points, Section 10, using the generator adjustment, cycle comparison and adjunction.",
+      "limits": "The reading tested what the PDF communicates. The reader did not verify the cited results, inspect code or replay computations.",
+      "obstacles": "The first reading singled out the characteristic-two support premise. The revised Lemma 11.1 derives the needed propagation using FM Lemmas 7.4–7.5. Checking all hypotheses of that use and of the spherical fibre calculation remains a priority.",
+      "changes": "Clarified the theorem inputs, roadmap, toric test before and after the dyadic loss, sign convention, display labels and version locators. Added the proof of Lemma 11.1. After the second reading corrected the return line at the adjacent lattice, restricted the adjoint claim to the pure modular representations and separated the terminating multiple-root disks. Simplified the unramified transvection count and included the determinant proof and its Lean check."
+    },
+    "computation": {
+      "command": "python3 verification/verify.py CACHE --jobs 4 --rows CACHE/curves.csv",
+      "software": "Python 3.12.3, PARI/GP 2.15.4",
+      "revision": "JohnCremona/ecdata 6fedd3ab463a70e52061ebc0b04832ad19fd2e01",
+      "sample": "All 199530 records in the first three conductor blocks, including every member of each isogeny class. The nine input hashes are in verification/verify.py.",
+      "row_sha256": "bed622a7efc73f93f4e34685aecad63938d2c18788383dff57ff61c05a7ad745",
+      "outcome": "487 rank equalities. On the 98882 transitive rows, 384 Selmer equalities and 7097 refined equalities. All 15672 Allen rows meet his exponent. All 456 failures of its unrestricted extrapolation have conductor exponent two and deficit one. No violation of the applicable tests.",
+      "checks": "Reran downloads and GP computation in an empty cache. Checked integer subdivision against GP on additive transitive rows. All four generated files reproduce byte for byte. Six live LMFDB fields and numerical PARI degree quotients agree for the 39 selected examples.",
+      "limits": "Uses recorded degrees and ranks. Only the selected examples were queried directly from LMFDB. These finite checks supply no premise of the general proof."
+    },
+    "lean": "Lean 4.34.1 with mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 checked detOfRank, maximalMinor, inverseBranches, cone, strictCount and cyclicCount. The axiom report lists at most propext, Classical.choice and Quot.sound. No formalization of the deformation or modularity results.",
+    "rendering": "Inspected the rendered page overview and individual pages including the opening and tables. No box warnings, unresolved citations or references in the final build. An isolated build from the two main sources and two generated table files produced identical PDF bytes.",
+    "limits": "Unpublished. No external review, independent replay or formal verification of the full theorem.",
+    "external_review": false,
+    "formal_verification": false,
+    "independent_replay": false
+  },
+  "next_steps": [
+    "Check the precise applicability of FM Lemmas 7.4–7.5 and the nonvanishing of the spherical tensor fibre in Section 11.",
+    "Obtain specialist review of the dual complex, signed type calculations, quaternionic second division and variable principal series.",
+    "Audit the CM adjoint argument and the Hecke action on the differential quotient, and verify Tang's rational two-torsion input separately.",
+    "Arrange an independent replay of the finite tables and a human author review of all mathematical dependencies."
+  ]
+}

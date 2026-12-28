@@ -173692,6 +173692,16 @@
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
               "sha256": "481c14e317035f0afd7e1c3331bad59efaa5941eaa191197522d8afa2a548a38",
               "locator": "Corollary (Watkins with the stated inputs)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "13e6231c2936c9761efba2fa128b8fb13f864f13aaa298a7f2a429757a812884",
+              "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "13e6231c2936c9761efba2fa128b8fb13f864f13aaa298a7f2a429757a812884",
+              "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             }
           ]
         },
@@ -859144,6 +859154,14 @@
               "nodes": [
                 "EXT-TWO-ISOGENY-DESCENT-KERNEL-MAPS"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem Du",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -867363,6 +867381,14 @@
               "nodes": [
                 "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
                 "ARITH-HECKE-TATE-EXPONENT-NINE"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r387",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -919719,7 +919745,8 @@
             "https://arxiv.org/pdf/1912.11265v3",
             "https://arxiv.org/abs/1912.11265",
             "https://arxiv.org/pdf/1912.11265#page=2",
-            "https://arxiv.org/pdf/1912.11265#page=41"
+            "https://arxiv.org/pdf/1912.11265#page=41",
+            "https://arxiv.org/abs/1912.11265v3"
           ],
           "local_sources": [],
           "uses": [
@@ -919806,6 +919833,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-GENERIC-ADJOINT"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r1679",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -920550,7 +920585,8 @@
           "citation": "John Cremona, Elliptic Curve Data, modular-symbol tables and optimality convention.",
           "identifiers": {},
           "urls": [
-            "https://johncremona.github.io/ecdata/"
+            "https://johncremona.github.io/ecdata/",
+            "https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01"
           ],
           "local_sources": [],
           "resource_type": "dataset",
@@ -920580,6 +920616,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SCALAR-SELMER-PAIR"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem data first three conductor blocks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ]
@@ -921241,6 +921285,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-PRINCIPAL-NEWVECTOR"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem Cas",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ]
         },
@@ -921715,6 +921767,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r1724",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ]
@@ -922644,6 +922704,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-TATE-STEPS"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r1746",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ]
@@ -923693,6 +923761,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-TWIST-NORMS"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r1756",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -923826,6 +923902,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-CUSP-LATTICE"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r1757 Proposition 5.14 and Section 6",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -930909,7 +930994,9 @@
           "title": "PARI/GP elliptic curves function catalogue",
           "citation": "PARI/GP Development Group, official elliptic curves function catalogue, ellrank.",
           "urls": [
-            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank"
+            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank",
+            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html",
+            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree"
           ],
           "identifiers": {},
           "local_sources": [
@@ -931076,6 +931163,14 @@
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-433",
                 "SRC-HECKE-VISIBILITY-433"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem pari ellrank and ellmoddegree",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ]
@@ -949346,6 +949441,14 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-TAME-TWO"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2418",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "local_sources": [
@@ -949435,6 +949538,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-GEOMETRIC-BM"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2419 Theorem 5.1.1 and Corollary 8.0.2",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-WILD-S3",
+                "ARITH-HECKE-WATKINS-CYCLIC-BOUND"
               ]
             }
           ],
@@ -949574,6 +949686,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-SAITO-COMPATIBILITY"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2420",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -950396,6 +950516,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-HILBERT-LIU"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem Liu5",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -952396,6 +952524,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-KATO-CM"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2468 Theorem 14.2(1) and Section 15",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -955349,6 +955485,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-WILD-S3"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2487 Theorems 1.2 and 4.3, Corollaries 4.4–4.5, Lemma 5.9",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ]
@@ -962945,6 +963089,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-TWIST-NORMS"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2675",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ]
         },
@@ -968335,6 +968487,16 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-FM-PROPAGATION"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2846 Theorem 1.1, Proposition 6.1 and Lemmas 7.4–7.5",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-PROPAGATION",
+                "ARITH-HECKE-WATKINS-RANK",
+                "EXT-HECKE-WATKINS-FM-MARKED-CUBIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968391,6 +968553,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-CENTRAL-FIBRES"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2847",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968430,7 +968600,8 @@
           "urls": [
             "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7",
             "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=6",
-            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=8"
+            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=8",
+            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -968499,6 +968670,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-PRINCIPAL-NEWVECTOR"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2849",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968511,7 +968690,8 @@
           "citation": "Pierre Colmez, Astérisque 330, 2010, Theorem 0.20.",
           "urls": [
             "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=17",
-            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=85"
+            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=85",
+            "https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -968530,6 +968710,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TAME-TWO"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2850",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -968570,6 +968758,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2851",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968585,7 +968781,8 @@
             "https://hexagonmath.org/pdf/2611.00285v1#page=1",
             "https://hexagonmath.org/pdf/2611.00285v1#page=3",
             "https://hexagonmath.org/pdf/2611.00285v1#page=25",
-            "https://hexagonmath.org/pdf/2611.00285v1#page=10"
+            "https://hexagonmath.org/pdf/2611.00285v1#page=10",
+            "https://hexagonmath.org/pdf/2611.00285v1"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -968645,6 +968842,15 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-TANG-RANK"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2852 Theorem 1.1, Section 2 and Proposition 5.4",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-HECKE-WATKINS-TANG-RANK",
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -968656,7 +968862,8 @@
           "title": "CMI Summer School Notes on p-adic Hodge Theory",
           "citation": "Olivier Brinon and Brian Conrad, preliminary version, Lemma 8.3.9 and Examples 9.2.8–9.",
           "urls": [
-            "https://math.stanford.edu/~conrad/papers/notes#page=125"
+            "https://math.stanford.edu/~conrad/papers/notes#page=125",
+            "https://math.stanford.edu/~conrad/papers/notes"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -968667,6 +968874,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2853",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -970755,7 +970970,8 @@
           "urls": [
             "https://jvoight.github.io/articles/inertial-types-042325.pdf#page=3",
             "https://jvoight.github.io/articles/inertial-types-042325.pdf#page=24",
-            "https://jvoight.github.io/articles/inertial-types-042325.pdf#page=27"
+            "https://jvoight.github.io/articles/inertial-types-042325.pdf#page=27",
+            "https://jvoight.github.io/articles/inertial-types-042325.pdf"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -970798,6 +971014,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-INERTIAL-TYPES"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2908",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -971329,7 +971553,8 @@
           "title": "Two-primary algebraic K-theory of rings of integers in number fields",
           "citation": "John Rognes and Charles Weibel, Theorems 4.9 and 4.10.",
           "urls": [
-            "https://sites.math.rutgers.edu/~weibel/archive/papers-dir/RognesWeibel.pdf#page=22"
+            "https://sites.math.rutgers.edu/~weibel/archive/papers-dir/RognesWeibel.pdf#page=22",
+            "https://sites.math.rutgers.edu/~weibel/archive/papers-dir/RognesWeibel.pdf"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -971340,6 +971565,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-STRICT-MINUS-ONE"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r2941",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CYCLIC-BOUND"
               ]
             }
           ],
@@ -971520,7 +971753,8 @@
           "title": "Counting locally supercuspidal newforms",
           "citation": "Andrew Knightly, arXiv:2310.17047, §5.2 and Proposition 5.3.",
           "urls": [
-            "https://arxiv.org/pdf/2310.17047#page=36"
+            "https://arxiv.org/pdf/2310.17047#page=36",
+            "https://arxiv.org/abs/2310.17047"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -971531,6 +971765,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-SIMPLE-SUPERCUSPIDAL"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem Kn",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -973520,7 +973762,8 @@
           "resource_type": "paper",
           "identifiers": {},
           "urls": [
-            "https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf#page=7"
+            "https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf#page=7",
+            "https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf"
           ],
           "local_sources": [],
           "uses": [
@@ -973538,6 +973781,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-COMPACT-TYPES"
+              ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r3017",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
               ]
             }
           ],
@@ -973551,7 +973802,8 @@
           "resource_type": "paper",
           "identifiers": {},
           "urls": [
-            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8"
+            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8",
+            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf"
           ],
           "local_sources": [],
           "uses": [
@@ -973570,10 +973822,86 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-COMPACT-TYPES"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem r3018",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Theorems 3.3, 3.5 and 3.6 and the odd case on page 8 identify the normalizer representation by the upper unipotent characters of conductor 2 or 4."
+        },
+        {
+          "id": "REF-HECKE-WATKINS-2002",
+          "title": "Computing the Modular Degree of an Elliptic Curve",
+          "citation": "Mark Watkins, Experimental Mathematics 11 (2002), 487–502, Conjecture 4.1.",
+          "urls": [
+            "https://emis.muni.cz/journals/EM/expmath/volumes/11/11.4/pp487_502.pdf#page=12"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the rank divisibility in Conjecture 4.1 on p. 498.",
+          "uses": [
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem Wat",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-CDT-DENOMINATORS",
+          "title": "The unbounded denominators conjecture",
+          "citation": "Frank Calegari, Vesselin Dimitrov and Yunqing Tang, arXiv:2109.09040v4, Theorem 1.0.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2109.09040v4#page=2",
+            "https://arxiv.org/abs/2109.09040v4"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Theorem 1.0.1 on a holomorphic modular function of integral weight on a finite-index subgroup with integral fractional power series. The application clears poles of two functions before this step.",
+          "uses": [
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem CDT",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-LMFDB-CURVEDATA",
+          "title": "Elliptic curves over the rationals",
+          "citation": "The LMFDB Collaboration, ec_curvedata, query of 28 December 2026.",
+          "urls": [
+            "https://www.lmfdb.org/api/ec_curvedata/",
+            "https://www.lmfdb.org/EllipticCurve/Q/#1/#2/#3"
+          ],
+          "verification": "source_read",
+          "resource_type": "database",
+          "title_status": "source_title",
+          "verification_basis": "Compared six fields at 39 labels. The curve URL uses the three parameters of the LaTeX link macro. Only the API extract is a data check.",
+          "uses": [
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem data first three conductor blocks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -985662,6 +985990,39 @@
               "locator": "Smith II v2, Notation 2.1, Definitions 2.2, 2.4, Theorem 2.6, Case 2.13, Theorem 2.14, §3.1 Example 3.3, §§9–10"
             }
           ]
+        },
+        {
+          "id": "REVIEW-ARITH-WATKINS-ALLEN",
+          "title": "Watkins divisibility and Allen’s modular-degree exponent",
+          "nodes": [
+            "ARITH-HECKE-WATKINS-RANK",
+            "ARITH-HECKE-WATKINS-WILD-S3",
+            "ARITH-HECKE-WATKINS-CYCLIC-BOUND"
+          ],
+          "relation": "comparison_only",
+          "application": "For curves in Allen’s family, b = ω(N) − 1 and δ₂ = 1. Outside it the proposed conditional inequality uses the odd scalar depths, the toric tests and a local canonical class.",
+          "inspection_scope": "Compared the hypotheses and exponent of Allen 1.2, the complete intersection comparison in 4.3, the deductions 4.4–4.5 and the strict equivalence loss in Lemma 5.9. Checked the division into transitive and rational two-torsion against Tang 1.1.",
+          "novelty_limit": "Allen proves the matching exponent on his family without the additional inputs used here. Tang supplies the rational two-torsion branch. The finite comparison concerns the stated data only.",
+          "remaining_obligation": "Review the dual complex, FM propagation, wild volumes, differential comparison and imported theorems independently.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-ALLEN-WATKINS",
+              "locator": "Theorem 1.2",
+              "statement": "The Selmer dimension plus ω(N) − 1 is a lower bound when 2 exactly divides N, rational two-torsion vanishes and every multiplicative prime has odd discriminant valuation."
+            },
+            {
+              "paper_id": "REF-HECKE-TANG-WATKINS-2611-00285",
+              "locator": "Theorem 1.1",
+              "statement": "The rank divisibility holds for rational elliptic curves with a rational point of order two."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "13e6231c2936c9761efba2fa128b8fb13f864f13aaa298a7f2a429757a812884",
+              "locator": "Theorem 1.1, Sections 2–3 and 14–15"
+            }
+          ]
         }
       ]
     },
@@ -991818,15 +992179,261 @@
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
             "ARITH-GREENBERG-CUBIC-DENSITY",
             "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
-            "ARITH-K3-MULTIPLICITY-ONE"
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "ARITH-HECKE-WATKINS-RANK"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "ce515b206137b638b641a6f290eb789d8fcbc98805d3286cfa496afd5bb4c637",
+          "sha256": "cb2f90cec49fb098b37e537c0bb4ed6086d559e737b7d5a6fb54b5e79405f8ec",
           "unmapped_statements": []
+        },
+        {
+          "path": "../unpublished/watkins/README.md",
+          "sha256": "a3cec3bf0ff9dc0e2352d984de92029abbaa705c9ac9e2fd4cae15917495957a",
+          "role": "documentation",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Scope, comparison with Allen, finite checks, data provenance and reproduction commands.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/SHA256SUMS.txt",
+          "sha256": "c11f09fcb91fc22fcf4524c29f2d60c1e46f7a3053e8a4d57b1f963ac9062a90",
+          "role": "documentation",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Digests for the article, example rows, Lean lemmas and table generator.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/lean/Watkins.lean",
+          "sha256": "b357e0f769366dab2924103e359d265df9298604979afac189a6a4b15e82f3c4",
+          "role": "formal-support",
+          "claims": [
+            "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
+            "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
+            "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
+            "ARITH-HECKE-WATKINS-WILD-S3"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Six auxiliary results on minors, nilpotence and counts. No formal proof of the global theorem.",
+          "statements": [
+            {
+              "locator": "detOfRank",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL"
+              ]
+            },
+            {
+              "locator": "maximalMinor",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL"
+              ]
+            },
+            {
+              "locator": "inverseBranches",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
+              ]
+            },
+            {
+              "locator": "cone",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL"
+              ]
+            },
+            {
+              "locator": "strictCount",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-WILD-S3"
+              ]
+            },
+            {
+              "locator": "cyclicCount",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CYCLIC-BOUND"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/watkins/main.tex",
+          "sha256": "13e6231c2936c9761efba2fa128b8fb13f864f13aaa298a7f2a429757a812884",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK",
+            "ARITH-HECKE-WATKINS-WILD-S3",
+            "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
+            "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
+            "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
+          ],
+          "dependencies": [
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-TANG-RANK",
+            "EXT-HECKE-WATKINS-GEOMETRIC-BM",
+            "EXT-HECKE-WATKINS-KATO-CM",
+            "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+            "EXT-HECKE-WATKINS-CUSP-LATTICE",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-SAITO-COMPATIBILITY",
+            "EXT-HECKE-WATKINS-FM-MARKED-CUBIC"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Conditional Selmer bound, retaining the odd cone depths in both transitive cases, and rank corollary with Tang. Includes the comparison with Allen and the argument from FM Lemmas 7.4 and 7.5.",
+          "statements": [
+            {
+              "locator": "main",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK",
+                "ARITH-HECKE-WATKINS-WILD-S3",
+                "ARITH-HECKE-WATKINS-CYCLIC-BOUND"
+              ]
+            },
+            {
+              "locator": "corollary@84",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "locator": "vertical",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RANK",
+                "EXT-HECKE-WATKINS-FM-PROPAGATION",
+                "EXT-HECKE-WATKINS-FM-MARKED-CUBIC"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/watkins/metadata.json",
+          "sha256": "d4331d082480e4aabeadb24e4242d63118af050dc2cf342c7654b8b3610d888e",
+          "role": "documentation",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Verification scope and isolated PDF readings for the conditional paper.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/style.tex",
+          "sha256": "d85003697254cbd10f122fae956ca31d20a35c2916374557cbe2afaf5589bbe0",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Typesetting and LMFDB links for the conditional proof.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/verification/families.tex",
+          "sha256": "2a67db427287dc2fab66eb00012e95ab1ce0674966ed7ffc9ab3227d4b0b5a46",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Family comparison of rank, Selmer and refined exponents.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/verification/selected.json",
+          "sha256": "735e1f935617ec42c75db8ae18a410e48c5dc1cb796481c0a4f9f030d33ea481",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Six LMFDB fields for 39 examples, including the query URL and time.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/verification/verify.py",
+          "sha256": "3a6f65689f50b0410c1f49c01fd4e8c12a4ecbcdd6386bb9a3108f231640f260",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Finite comparison with Allen and the proposed bound on 199530 curves. Uses the pinned Cremona data, PARI/GP and the LMFDB extract. No proof dependency.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/verification/wild.tex",
+          "sha256": "0118c53aba0ad0e8118b7fee6b53d2b58f2fa83ef814476e3c5035a1018f99ee",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-WATKINS-WILD-S3"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Dyadic defect table for the transitive symmetric case, including ramified quadratic examples.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/watkins/watkins.pdf",
+          "sha256": "506e668f4df2c16aaeb1764f8ed1a146192507bd3ee838d71075c44fb455968b",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-WATKINS-RANK",
+            "ARITH-HECKE-WATKINS-WILD-S3",
+            "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
+            "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
+            "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
+          ],
+          "dependencies": [
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-TANG-RANK",
+            "EXT-HECKE-WATKINS-GEOMETRIC-BM",
+            "EXT-HECKE-WATKINS-KATO-CM",
+            "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+            "EXT-HECKE-WATKINS-CUSP-LATTICE",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-SAITO-COMPATIBILITY",
+            "EXT-HECKE-WATKINS-FM-MARKED-CUBIC"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+          ],
+          "explanation": "Standalone conditional article and finite comparison at conductors below 30000.",
+          "statements": []
         },
         {
           "path": "../unpublished/k3-multiplicity-one/README.md",

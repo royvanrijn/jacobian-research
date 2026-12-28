@@ -1,0 +1,131 @@
+import Mathlib.Algebra.CharP.Lemmas
+import Mathlib.LinearAlgebra.Matrix.Rank
+
+/-! Algebraic steps in "Modular degree and two-Selmer groups".
+The geometric and deformation-theoretic premises are not formalized. -/
+set_option autoImplicit false
+namespace Watkins
+
+section Minors
+open Matrix
+variable {O k m n : Type*} [CommRing O] [Field k]
+  [Fintype m] [DecidableEq m] [Fintype n]
+  (π : O →+* k) (p : O)
+  (surj : Function.Surjective π)
+  (div : ∀ a, π a = 0 → p ∣ a)
+  (units : ∀ a, π a ≠ 0 → IsUnit a)
+
+include surj div units in
+/-- Reduce a square matrix to rank normal form over the residue field and
+lift both changes of basis. The last rows each give one factor of p. -/
+theorem detOfRank (A : Matrix m m O) :
+    p ^ (Fintype.card m - (A.map π).rank) ∣ A.det := by
+  classical
+  let M := A.map π
+  obtain ⟨V, U, e, hV, hU, h⟩ := M.exists_rank_normal_form
+  have lift (B : Matrix m m k) (hb : IsUnit B) :
+      ∃ L : Matrix m m O, π.mapMatrix L = B ∧ IsUnit L.det := by
+    choose f hf using surj
+    have eq : π.mapMatrix (B.map f) = B := by ext; simp [hf]
+    refine ⟨B.map f, eq, units _ ?_⟩
+    rw [π.map_det, eq]
+    exact ((Matrix.isUnit_iff_isUnit_det B).mp hb).ne_zero
+  obtain ⟨L, hl, hL⟩ := lift V hV
+  obtain ⟨R, hr, hR⟩ := lift U hU
+  let N := L * A * R
+  have hN : π.mapMatrix N = (fromBlocks 1 0 0 0).submatrix e e := by
+    rw [show N = L * A * R from rfl, map_mul, map_mul, hl, hr]
+    exact h
+  let d : Fin M.rank ⊕ Fin (Fintype.card m - M.rank) → O :=
+    Sum.elim (fun _ => 1) (fun _ => p)
+  have he (i j : m) : d (e i) ∣ N i j := by
+    cases hi : e i with
+    | inl a => exact one_dvd _
+    | inr b =>
+      apply div
+      change π.mapMatrix N i j = 0
+      rw [hN, submatrix_apply, hi]
+      cases e j <;> simp
+  choose B hB using he
+  have factor : N = Matrix.of (fun i j => d (e i) * B i j) := by
+    ext i j
+    exact hB i j
+  have hp : (∏ i, d (e i)) = p ^ (Fintype.card m - M.rank) := by
+    rw [e.prod_comp d, Fintype.prod_sum_type]
+    simp [d]
+  have dvd : p ^ (Fintype.card m - M.rank) ∣ N.det := by
+    have hf : N.det = (∏ i, d (e i)) * (Matrix.of B).det := by
+      rw [factor]
+      exact Matrix.det_mul_column (fun i => d (e i)) (Matrix.of B)
+    rw [hf, hp]
+    exact dvd_mul_right _ _
+  rw [show N = L * A * R from rfl, det_mul, det_mul, hR.dvd_mul_right,
+    hL.dvd_mul_left] at dvd
+  exact dvd
+
+include surj div units in
+/-- For any maximal minor of a rectangular Jacobian, only the number of
+extra columns is lost from the nullity over the residue field. -/
+theorem maximalMinor (A : Matrix m n O) (cols : m → n)
+    (wide : Fintype.card m ≤ Fintype.card n) :
+    p ^ (Module.finrank k (LinearMap.ker (A.map π).mulVecLin) -
+      (Fintype.card n - Fintype.card m)) ∣ (A.submatrix id cols).det := by
+  apply dvd_trans _ (detOfRank π p surj div units (A.submatrix id cols))
+  apply pow_dvd_pow
+  have h := (A.map π).rank_submatrix_le id cols
+  have ht := (A.map π).mulVecLin.finrank_range_add_finrank_ker
+  rw [Module.finrank_pi] at ht
+  change (A.map π).rank + _ = _ at ht
+  change _ ≤ Fintype.card m - ((A.map π).submatrix id cols).rank
+  omega
+
+end Minors
+
+/-- Two inverse branches on the characteristic-two differential quotient. -/
+theorem inverseBranches {A : Type*} [Ring A] [CharP A 2]
+    (U V : A) (uv : U * V = 1) (vu : V * U = 1)
+    (k : ℕ) (h : U ^ (2 ^ k) = 1) :
+    (U + V) ^ (2 ^ k) = 0 := by
+  have hc : Commute U V := uv.trans vu.symm
+  have hv : V ^ (2 ^ k) = 1 := by
+    have h' := hc.mul_pow (2 ^ k)
+    rw [uv, one_pow, h, one_mul] at h'
+    exact h'.symm
+  rw [add_pow_char_pow_of_commute _ _ hc, h, hv]
+  simpa only [Nat.cast_ofNat, one_add_one_eq_two] using (CharP.cast_eq_zero A 2)
+
+/-- The cofactor accounting for a cone with l columns. -/
+theorem cone (l depth : ℤ) :
+    (l - 1) * depth - (l - 2) * depth = depth := by
+  rw [← sub_mul]
+  have h : l - 1 - (l - 2) = 1 := by omega
+  rw [h, one_mul]
+
+/-- Assemble the strict estimate from binary nullity, the local
+canonical form, the sign, the twist increment and odd characters. -/
+theorem strictCount (s loss j k r u t depths c g h extra nullity base target : ℤ)
+    (ht : j ≤ t) (hd : r ≤ depths) (hk : 1 ≤ k + u)
+    (hn : s - loss - j + (k+r+u+2) + (t+r) - 1 - 3*r - c ≤ nullity)
+    (hm : nullity + depths + g + h ≤ base)
+    (hl : c - g - h + extra ≤ 2) (he : 0 ≤ extra)
+    (hw : base + loss ≤ target) :
+    s ≤ target ∧ s + (k+u+t-j+(depths-r)) - 1 + extra ≤ target := by
+  omega
+
+/-- In the cyclic case two losses occur, one for the extra column
+and one for the orbit. The real class contributes one dimension. -/
+theorem cyclicCount (s loss d r u depths c g h nullity base target : ℤ)
+    (hu : 1 ≤ u) (hd : r ≤ depths) (hr : s - loss + 1 ≤ d)
+    (hn : d + (r+u+2) + r - 3*r - c ≤ nullity)
+    (hm : (nullity - 1) + depths + g + h - 1 ≤ base)
+    (hl : c - g - h ≤ 2) (hw : base + loss ≤ target) :
+    s ≤ target ∧ s + u - 1 + (depths-r) ≤ target := by
+  omega
+
+#print axioms detOfRank
+#print axioms maximalMinor
+#print axioms inverseBranches
+#print axioms cone
+#print axioms strictCount
+#print axioms cyclicCount
+end Watkins
