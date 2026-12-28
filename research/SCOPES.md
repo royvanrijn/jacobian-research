@@ -68985,7 +68985,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 the first exceptional family with local three-cycle is treated except for the small budget in (K). At conductor 88 the fixed-extension test fails by one. Independent review remains open.
+**Authored scope assessment:** With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 with a local three-cycle at e=24 and n₂=3,4,6 the two-sign comparison gives s(E)+β−δ, recovering the loss at 88. For split 2 the five wild triples have pointwise lattice orders, and e=24 has saturated costs 3 to 5. The integral conormal index is open. Independent review remains open.
 
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
@@ -116733,11 +116733,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Counterexample to a local sufficient test and to determination from the common compact multiplicities. Watkins divisibility itself is not contradicted.
 
-### ARITH-HECKE-WATKINS-THREE-CYCLE-BLOCKS
+### ARITH-HECKE-WATKINS-ONE-STEP-PARITY
 
-[Watkins bounds for inert cyclic cubic image and exceptional three-cycle blocks](arithmetic/HECKE_WATKINS_WILD_TWO.md)
+[Rank and parity under a one-step Watkins bound](arithmetic/HECKE_WATKINS_WILD_TWO.md)
 
-**Exact scope:** With the stated inputs, cyclic cubic image with 2 inert gives v₂(m_E)≥s(E)+u−1 for u all odd additive primes. For global S3, e=24, n₂=3,4,6 and a local three-cycle the bound is s(E)+β−1−δ with δ the first case of (K).
+**Exact scope:** For E/Q with E(Q)[2]=0 and d=v₂(m_E)≥s(E)−1, failure of rank divisibility is equivalent to Sha[2]=0 and d=s(E)−1. It would require (−1)^d=−w(E). Nontrivial finite two-primary Sha gives d≥rank+1.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -116745,7 +116745,77 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal argument using FM propagation, fixed dyadic comparison, the invariant functional for cyclic image and the adjoint vanishing input. For S3, δ=β=1 can lose one.
+**Verification limits:** Kummer alone gives the failure criterion. Alternation on the reduced group and Selmer parity give the sign test without assuming finiteness.
+
+### ARITH-HECKE-WATKINS-HALF-DIFFERENCE
+
+[An extra factor of two from a half-difference at the cusps](arithmetic/HECKE_WATKINS_WILD_TWO.md)
+
+**Exact scope:** At N=2^n M with n≥2 and odd M>1, let D₊ be the augmented quotient of (8) and D₋ a finite flat Hecke quotient with distinct unramified quadratic twist at two. An isomorphism modulo 2 respecting all odd-index operators gives v₂(m_E)≥e(D₊)+1−ε.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses (3.2.1) and the uniform local estimates in the proof of CNS Theorem 4.6 in the coefficient pairing of (8). No integral sign projector is assumed.
+
+### ARITH-HECKE-WATKINS-OPPOSITE-SIGNS
+
+[Congruent full Hecke quotients for opposite exceptional Weil extensions](arithmetic/HECKE_WATKINS_WILD_TWO.md)
+
+**Exact scope:** For global S3, e=24, n₂=3,4,6 and a local three-cycle, the two full fixed-extension problems give finite flat Hecke quotients with the same reduction, matching all odd-index Hecke operators. The second sign needs no elliptic augmentation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the same preprint inputs and balanced presentation for both signs. The PARI/GP check through index 24 at 88 only illustrates the coefficient congruence.
+
+### ARITH-HECKE-WATKINS-SPLIT-LATTICES
+
+[Stable lattices and integral matrix orders at split wild elliptic points](arithmetic/HECKE_WATKINS_WILD_TWO.md)
+
+**Exact scope:** At split two in the five remaining wild triples the stable tree has four or six vertices over Z₂. The order is (O). At e=24 the unramified disk leaf is at distance one for t=2 and two for t=3. For t=2 and uv=5 or 7 mod 8 there are two candidates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Pointwise statement with unramified coefficient extension. The reduction of the disk does not choose between the two unramified leaves. Formula (F) gives the saturated conjugations.
+
+### ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-COST
+
+[Saturated tangent cost at split exceptional elliptic points](arithmetic/HECKE_WATKINS_WILD_TWO.md)
+
+**Exact scope:** For G₂=1, e=24 and n₂=3,4,6 the fixed-extension tangent projects to (S). The cost c is 3 or 4 for k=0 and is 5,4 for t=2,3 respectively at k=1. The integral conormal index γ is undetermined.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The scaled trace arc and saturated conjugations give the tangent. The Python control checks the Kummer quotient on 64 models given (S). No integral family presentation or global split result follows.
+
+### ARITH-HECKE-WATKINS-THREE-CYCLE-BLOCKS
+
+[Watkins bounds for inert cyclic cubic image and exceptional three-cycle blocks](arithmetic/HECKE_WATKINS_WILD_TWO.md)
+
+**Exact scope:** With the stated inputs, cyclic cubic image with 2 inert gives v₂(m_E)≥s(E)+u−1 for u all odd additive primes. For global S3, e=24, n₂=3,4,6 and a local three-cycle the bound is s(E)+β−δ with δ the first case of (K). This includes δ=β=1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The full S3 quotients match in characteristic two. The half-difference gains one power after the fixed-sign determinant bound. The cyclic argument still uses one sign and its invariant functional. FM and generic comparison inputs retain their previous scope.
 
 ### ARITH-HECKE-KUMMER-431-SHARED-PARTS
 
@@ -120350,9 +120420,9 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
 - **GAP-ARITH-SERRE-ONE-ADDITIVE** (mathematical; open): Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS** (verification; open): Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.
-- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO** (mathematical; open): For global S3 treat e=4,8 and e=24 at n₂=7 or scalar residual semisimplification, and β=1 in the first case of (K) at n₂=3.
+- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO** (mathematical; open): For global S3 treat e=4,8 and e=24 at n₂=7 or with scalar residual semisimplification. The exceptional local three-cycle cases include β=1 in (K) by the two-sign comparison.
 - **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE** (mathematical; open): Cyclic cubic image beyond (7a) with split 2 and (e,n₂) in {(8,5),(8,6),(24,3),(24,4),(24,6)}. All inert types are treated internally.
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences.
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations.
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.
@@ -120586,9 +120656,9 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI — verification; open.** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md)
 - **GAP-ARITH-SERRE-ONE-ADDITIVE — mathematical; open.** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS — verification; open.** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO — mathematical; open.** [How can one handle the remaining wild S3 blocks and the small budget in (K)?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO — mathematical; open.** [How can one handle the remaining wild S3 blocks with scalar residual semisimplification or dyadic defect 4 or 8?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE — mathematical; open.** [Can Watkins be proved beyond (7a) for the five remaining split cyclic cubic triples?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the Watkins extensions, including the signed edge calculation and invariant functional.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the Watkins extensions, including the two-sign cusp comparison, invariant functional and split tangent calculation.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
 - **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.](arithmetic/ABELIAN_TORSION_GROWTH.md)

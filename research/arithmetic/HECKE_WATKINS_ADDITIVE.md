@@ -862,18 +862,22 @@ are obtained.
 
 * The [exact local triples and exceptional bounds](HECKE_WATKINS_WILD_TWO.md)
   leave orders 4 and 8 for global \(S_3\), and order 24 at exponent
-  7 or with scalar residual semisimplification. For local \(S_3\)
-  at exponent 3 also treat the first line of (K) when \(\beta=1\).
-  The fixed-extension test fails already at conductor 88. Varying
-  local parameters require integral control at the cusps.
+  7 or with scalar residual semisimplification. At exponent three
+  the local fixed-extension test fails already at conductor 88.
+  The [two-sign cusp comparison](HECKE_WATKINS_WILD_TWO.md#pairing-the-two-weil-extensions)
+  recovers that factor for global \(S_3\) with a local three-cycle.
 * For cyclic image the [invariant argument](HECKE_WATKINS_CYCLIC.md)
   and its [inert extension](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
   leave only split 2 at \((8,5),(8,6),(24,3),(24,4),(24,6)\)
-  beyond (7a). An integral top functional, a tangent estimate for
-  the framed chart and a compatible degree comparison are needed.
+  beyond (7a). The [split lattice classification](HECKE_WATKINS_WILD_TWO.md#stable-lattices-at-split-two)
+  is pointwise and gives the saturated cost at \(e=24\). The framed
+  family, integral top functional and degree comparison remain to
+  be established, as does the full tangent calculation at \(e=8\).
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
   argument and the cusp calculation. For the extensions also
   audit the sign and edge modules, lattice variation, saturated lines,
   marked propagation and integral residue on the elliptic projector.
+  Check the opposite-sign flatness and reduction, half-difference
+  at every cusp and split elliptic orders separately.
   No formal verification or independent replay is claimed.
