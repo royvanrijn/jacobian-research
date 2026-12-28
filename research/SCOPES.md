@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 344 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 346 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69223,6 +69223,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
 
 **Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.
+
+**Authored scope assessment:** At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -119730,6 +119732,110 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Exact PARI/GP 2.15.4 comparison of the two orders and both signs of cohomology. Internal replay matched and interchanging the expected depths failed. The computation contains no rank assertion.
 
+### ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS
+
+[Watkins divisibility at inert primes and for finite étale dyadic orders, conditional](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** At even squarefree N for an optimal weight-two trivial-character newform quotient with finite étale dyadic eigenvalue order and absolutely irreducible planes, the stated FM inputs give v₂(m_f) ≥ dim_F₂ Sel₂(A)+d(ω(N)−1)−Σ f_i ν_i ≥ rank A(Q). Here f_i is the residue degree and ν_i indicates negative sign a₂ and even projected monodromy. For a real quadratic field inert at 2 a nonbinary good trace suffices.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof. (open).
+
+**Conditional assumptions:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof..
+
+**Verification limits:** Internal conditional argument. No maximality conclusion from inertness alone. Review of the modularity and integral arguments remains open.
+
+### ARITH-HECKE-WATKINS-ETALE-POLARIZATION
+
+[Residue degree weighting of the polarization length](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** For the finite étale order in the theorem the valuation v₂(m_f) is the sum of f_i l_i over dyadic primes. An inert quadratic orbit has one full augmented length with weight two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integral coefficient lift, rational orbit intersection and Česnavičius Theorem 5.15.
+
+### ARITH-HECKE-WATKINS-GLOBAL-LIFTING
+
+[Lifting squared Selmer classes through the trace-zero adjoint](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** For each plane V over k in the étale coefficient setting, the connecting obstruction on the entire squared Selmer space vanishes in H²(G_Q,S,k). Its inverse image in H¹(G_Q,S,ad⁰V) has dimension s+ω(N)+1 over k.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Odd and real local obstructions vanish, reciprocity kills the dyadic obstruction and the remaining localization kernel is zero. No modularity lifting input.
+
+### ARITH-HECKE-WATKINS-RESTRICTED-TANGENT
+
+[Simultaneous marked tangent lifts over finite fields of characteristic two](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** In the étale coefficient setting each squared Selmer class with period projection zero at Q and 2 lifts to the marked conditions before strict conjugacy. The indicated strict tangent subspace has dimension at least s−δ+h+t+2r+2[c₂=0] over k. Here δ is the joint period rank, h,t,r count the three odd local types.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Scalar corrections at the odd transvections and at two, with one possible strict loss. Dual squaring and the local dimension formula give a second derivation of the bound.
+
+### ARITH-HECKE-WATKINS-ETALE-AUGMENTED
+
+[Augmented estimate with joint period loss, conditional](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** For one dyadic factor under the finite étale hypotheses and FM, (6) gives l_i ≥ s−δ+h+t+Σ_Q m_q+Σ_R(m_p+a(p)−1) ≥ s+ω(N)−1−ν. The signed all-new quotient already gives length at least s.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof. (open).
+
+**Conditional assumptions:** FM (6 October 2026), Theorems 1.1 and 5.1 and the completed-form and unmarked propagation inputs specified in the split proof..
+
+**Verification limits:** Uses the relative presentation also when the dual invariant term vanishes. The divided rows use upper triangular directions at scalar two.
+
+### ARITH-HECKE-WATKINS-ETALE-RAMIFIED
+
+[Étale Watkins estimate via Allen for ramified dyadic images, conditional](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** In the setting of (1), if every dyadic residual plane is ramified at two, the same inequality follows via Allen Theorem 3.2. For (6) ramification of the chosen factor suffices, including local image of order four.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Allen, Theorem 3.2 over the indicated totally real multiquadratic field, for ordinary deformations with ramified order-two local image. (open).
+
+**Conditional assumptions:** Allen, Theorem 3.2 over the indicated totally real multiquadratic field, for ordinary deformations with ramified order-two local image..
+
+**Verification limits:** Base change restricts the local image to an order-two inertia subgroup while preserving global irreducibility. The direct application over Q requires ramified image of order two.
+
+### ARITH-HECKE-WATKINS-SURFACES-334
+
+[Full residual images and polarization types of the inert level-334 pair](arithmetic/HECKE_WATKINS_INERT.md)
+
+**Exact scope:** The new orbits 334B and 334D with signs as specified in DK have common residual system of image SL₂(F₄), field Q(√5), polarization types (4,20) and (12,132), and m_f=80 and 1584. Each full length is two. Neither admits the equivariant adjoint section.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact internal replay and two rejection tests. No computation of ranks, component groups or Selmer dimensions. The separate conditional Selmer corollary for B uses the dyadic component order reported by DK.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -123235,6 +123341,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY** (verification; open): Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.
 - **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.
 - **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.
+- **GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL** (mathematical; open): At even squarefree level with 2 inert in the real quadratic coefficient field, address dyadic eigenvalue orders Z₂+2^a W(F₄), a>0, with absolutely irreducible residual representation.
+- **VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS** (verification; open): Independently verify the lifting, both restricted tangent counts, the integral comparison over an unramified DVR and the applications of FM and Allen.
 
 Tracked obligations from the catalogue:
 
@@ -123507,6 +123615,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY — verification; open.** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](arithmetic/HECKE_KUMMER_DENSITY.md)
 - **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 - **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+- **GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL — mathematical; open.** [Watkins divisibility at a nonmaximal inert quadratic order.](arithmetic/HECKE_WATKINS_INERT.md)
+- **VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS — verification; open.** [Review the inert Watkins argument and the two modularity routes.](arithmetic/HECKE_WATKINS_INERT.md)
 
 ## Combinatorics
 

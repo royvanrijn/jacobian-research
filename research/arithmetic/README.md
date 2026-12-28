@@ -3605,8 +3605,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Augmented Selmer estimate at a single split prime, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 | Split Watkins bound via Allen for systems ramified at two, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 | Polarization type (4,104) and unequal augmented lengths at level 318 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
+| Watkins divisibility at inert primes and for finite étale dyadic orders, conditional | Internal result | conditional | [Source](HECKE_WATKINS_INERT.md) |
+| Residue degree weighting of the polarization length | Internal result | proved | [Source](HECKE_WATKINS_INERT.md) |
+| Lifting squared Selmer classes through the trace-zero adjoint | Internal result | proved | [Source](HECKE_WATKINS_INERT.md) |
+| Simultaneous marked tangent lifts over finite fields of characteristic two | Internal result | proved | [Source](HECKE_WATKINS_INERT.md) |
+| Augmented estimate with joint period loss, conditional | Internal result | conditional | [Source](HECKE_WATKINS_INERT.md) |
+| Étale Watkins estimate via Allen for ramified dyadic images, conditional | Internal result | conditional | [Source](HECKE_WATKINS_INERT.md) |
+| Full residual images and polarization types of the inert level-334 pair | Internal result | proved | [Source](HECKE_WATKINS_INERT.md) |
 
-**Computed obligations:** 346 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 348 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3893,6 +3900,7 @@ Scope limits:
 - For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 - The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
 - At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.
+- At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
 
 Tracked obligations (computed states):
 
@@ -4165,5 +4173,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](HECKE_KUMMER_DENSITY.md) — VERIFY-ARITH-HECKE-KUMMER-431-DENSITY
 - **mathematical / open:** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.](HECKE_THETA_HIGHER_RANK.md) — GAP-ARITH-HECKE-THETA-HIGHER-SIGNED
 - **verification / open:** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](HECKE_THETA_HIGHER_RANK.md) — VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS
+- **mathematical / open:** [Watkins divisibility at a nonmaximal inert quadratic order.](HECKE_WATKINS_INERT.md) — GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL
+- **verification / open:** [Review the inert Watkins argument and the two modularity routes.](HECKE_WATKINS_INERT.md) — VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

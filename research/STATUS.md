@@ -4654,7 +4654,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 346 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 348 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8255,6 +8255,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Augmented Selmer estimate at a single split prime, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | conditional | Under the even squarefree split hypotheses and the specified FM inputs, (4) gives l_i ≥ s_i+k+t−j−ν_i+Σ_Q m_p+Σ_R(m_p+a(p)−1) ≥ s_i+ω(N)−1−ν_i. Counts and valuations are computed separately in each projected lattice. |
 | [Split Watkins bound via Allen for systems ramified at two, conditional](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | conditional | Under the hypotheses of the split bound, if every residual system is ramified at two, (1) follows using Allen Theorem 3.2 in place of FM. The per-factor version (4) uses only ramification of that factor. |
 | [Polarization type (4,104) and unequal augmented lengths at level 318](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md) | proved | proved | The unique level-318 new orbit with a₅²−a₅−4=0 has real quadratic field of discriminant 17, distinct S3 systems, full lengths (2,3) and new lengths (2,2), ordered by a₅ mod 2. Its polarization has type (4,104) and m_f=416. |
+| [Watkins divisibility at inert primes and for finite étale dyadic orders, conditional](arithmetic/HECKE_WATKINS_INERT.md) | proved | conditional | At even squarefree N for an optimal weight-two trivial-character newform quotient with finite étale dyadic eigenvalue order and absolutely irreducible planes, the stated FM inputs give v₂(m_f) ≥ dim_F₂ Sel₂(A)+d(ω(N)−1)−Σ f_i ν_i ≥ rank A(Q). Here f_i is the residue degree and ν_i indicates negative sign a₂ and even projected monodromy. For a real quadratic field inert at 2 a nonbinary good trace suffices. |
+| [Residue degree weighting of the polarization length](arithmetic/HECKE_WATKINS_INERT.md) | proved | proved | For the finite étale order in the theorem the valuation v₂(m_f) is the sum of f_i l_i over dyadic primes. An inert quadratic orbit has one full augmented length with weight two. |
+| [Lifting squared Selmer classes through the trace-zero adjoint](arithmetic/HECKE_WATKINS_INERT.md) | proved | proved | For each plane V over k in the étale coefficient setting, the connecting obstruction on the entire squared Selmer space vanishes in H²(G_Q,S,k). Its inverse image in H¹(G_Q,S,ad⁰V) has dimension s+ω(N)+1 over k. |
+| [Simultaneous marked tangent lifts over finite fields of characteristic two](arithmetic/HECKE_WATKINS_INERT.md) | proved | proved | In the étale coefficient setting each squared Selmer class with period projection zero at Q and 2 lifts to the marked conditions before strict conjugacy. The indicated strict tangent subspace has dimension at least s−δ+h+t+2r+2[c₂=0] over k. Here δ is the joint period rank, h,t,r count the three odd local types. |
+| [Augmented estimate with joint period loss, conditional](arithmetic/HECKE_WATKINS_INERT.md) | proved | conditional | For one dyadic factor under the finite étale hypotheses and FM, (6) gives l_i ≥ s−δ+h+t+Σ_Q m_q+Σ_R(m_p+a(p)−1) ≥ s+ω(N)−1−ν. The signed all-new quotient already gives length at least s. |
+| [Étale Watkins estimate via Allen for ramified dyadic images, conditional](arithmetic/HECKE_WATKINS_INERT.md) | proved | conditional | In the setting of (1), if every dyadic residual plane is ramified at two, the same inequality follows via Allen Theorem 3.2. For (6) ramification of the chosen factor suffices, including local image of order four. |
+| [Full residual images and polarization types of the inert level-334 pair](arithmetic/HECKE_WATKINS_INERT.md) | proved | proved | The new orbits 334B and 334D with signs as specified in DK have common residual system of image SL₂(F₄), field Q(√5), polarization types (4,20) and (12,132), and m_f=80 and 1584. Each full length is two. Neither admits the equivariant adjoint section. |
 
 Tracked obligations (computed states):
 
@@ -8527,6 +8534,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](arithmetic/HECKE_KUMMER_DENSITY.md) — VERIFY-ARITH-HECKE-KUMMER-431-DENSITY
 - **mathematical / open:** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.](arithmetic/HECKE_THETA_HIGHER_RANK.md) — GAP-ARITH-HECKE-THETA-HIGHER-SIGNED
 - **verification / open:** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](arithmetic/HECKE_THETA_HIGHER_RANK.md) — VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS
+- **mathematical / open:** [Watkins divisibility at a nonmaximal inert quadratic order.](arithmetic/HECKE_WATKINS_INERT.md) — GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL
+- **verification / open:** [Review the inert Watkins argument and the two modularity routes.](arithmetic/HECKE_WATKINS_INERT.md) — VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS
 
 ## Combinatorics
 

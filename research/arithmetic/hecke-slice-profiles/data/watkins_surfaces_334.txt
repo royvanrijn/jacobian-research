@@ -1,0 +1,7 @@
+PARI [2, 15, 4], N=334, Sturm bound 84
+334B: a2=-1, minpoly(a3)=x^2 + x - 1, a7 in [1,a3]=[-1, -2]
+334D: a2=1, minpoly(a3)=x^2 + 3*x + 1, a7 in [1,a3]=[-3, 0]
+Common reduction through n=84 with a3 matched
+Hecke [rank, nonunit Smith factors B and D]: full [41, [[20, 4], [132, 12]]], new [13, [[4, 4], [4, 4]]]
+334B: a167=-1, cuspidal ranks [82, 4], Smith [20, 20, 4, 4], m=80, v2=4
+334D: a167=1, cuspidal ranks [82, 4], Smith [132, 132, 12, 12], m=1584, v2=4

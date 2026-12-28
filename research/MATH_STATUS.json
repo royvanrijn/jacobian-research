@@ -177437,6 +177437,177 @@
               "locator": "A surface at level 318"
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS",
+          "title": "Watkins divisibility at inert primes and for finite étale dyadic orders, conditional",
+          "scope": "At even squarefree N for an optimal weight-two trivial-character newform quotient with finite étale dyadic eigenvalue order and absolutely irreducible planes, the stated FM inputs give v₂(m_f) ≥ dim_F₂ Sel₂(A)+d(ω(N)−1)−Σ f_i ν_i ≥ rank A(Q). Here f_i is the residue degree and ν_i indicates negative sign a₂ and even projected monodromy. For a real quadratic field inert at 2 a nonbinary good trace suffices.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written",
+          "verification_note": "Internal conditional argument. No maximality conclusion from inertness alone. Review of the modularity and integral arguments remains open.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "Theorem (Étale coefficient bound with modularity inputs)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-ETALE-POLARIZATION",
+          "title": "Residue degree weighting of the polarization length",
+          "scope": "For the finite étale order in the theorem the valuation v₂(m_f) is the sum of f_i l_i over dyadic primes. An inert quadratic orbit has one full augmented length with weight two.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written",
+          "verification_note": "Integral coefficient lift, rational orbit intersection and Česnavičius Theorem 5.15.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "Proposition (Residue degree weighting)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-GLOBAL-LIFTING",
+          "title": "Lifting squared Selmer classes through the trace-zero adjoint",
+          "scope": "For each plane V over k in the étale coefficient setting, the connecting obstruction on the entire squared Selmer space vanishes in H²(G_Q,S,k). Its inverse image in H¹(G_Q,S,ad⁰V) has dimension s+ω(N)+1 over k.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written",
+          "verification_note": "Odd and real local obstructions vanish, reciprocity kills the dyadic obstruction and the remaining localization kernel is zero. No modularity lifting input.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "Lemma (Global lifting)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT",
+          "title": "Simultaneous marked tangent lifts over finite fields of characteristic two",
+          "scope": "In the étale coefficient setting each squared Selmer class with period projection zero at Q and 2 lifts to the marked conditions before strict conjugacy. The indicated strict tangent subspace has dimension at least s−δ+h+t+2r+2[c₂=0] over k. Here δ is the joint period rank, h,t,r count the three odd local types.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written",
+          "verification_note": "Scalar corrections at the odd transvections and at two, with one possible strict loss. Dual squaring and the local dimension formula give a second derivation of the bound.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "Proposition (Restricted tangent estimate)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-ETALE-AUGMENTED",
+          "title": "Augmented estimate with joint period loss, conditional",
+          "scope": "For one dyadic factor under the finite étale hypotheses and FM, (6) gives l_i ≥ s−δ+h+t+Σ_Q m_q+Σ_R(m_p+a(p)−1) ≥ s+ω(N)−1−ν. The signed all-new quotient already gives length at least s.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written",
+          "verification_note": "Uses the relative presentation also when the dual invariant term vanishes. The divided rows use upper triangular directions at scalar two.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "Proposition (Augmented estimate with joint period loss)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-ETALE-RAMIFIED",
+          "title": "Étale Watkins estimate via Allen for ramified dyadic images, conditional",
+          "scope": "In the setting of (1), if every dyadic residual plane is ramified at two, the same inequality follows via Allen Theorem 3.2. For (6) ramification of the chosen factor suffices, including local image of order four.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written",
+          "verification_note": "Base change restricts the local image to an order-two inertia subgroup while preserving global irreducibility. The direct application over Q requires ramified image of order two.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "Two modularity routes"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SURFACES-334",
+          "title": "Full residual images and polarization types of the inert level-334 pair",
+          "scope": "The new orbits 334B and 334D with signs as specified in DK have common residual system of image SL₂(F₄), field Q(√5), polarization types (4,20) and (12,132), and m_f=80 and 1584. Each full length is two. Neither admits the equivariant adjoint section.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_INERT.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Exact internal replay and two rejection tests. No computation of ranks, component groups or Selmer dimensions. The separate conditional Selmer corollary for B uses the dyadic component order reported by DK.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/watkins_surfaces_334.gp",
+          "artifact_hash": "sha256:a7808de1bef0f632e1f1b59f97896be974fff3fb5c82143cddf8013da632fd6e",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/watkins_surfaces_334.gp",
+            "arithmetic/hecke-slice-profiles/data/watkins_surfaces_334.txt"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+              "locator": "The two level-334 controls"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -179053,6 +179224,18 @@
           "kind": "verification",
           "question": "Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.",
           "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL",
+          "kind": "mathematical",
+          "question": "Watkins divisibility at a nonmaximal inert quadratic order.",
+          "source": "arithmetic/HECKE_WATKINS_INERT.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS",
+          "kind": "verification",
+          "question": "Review the inert Watkins argument and the two modularity routes.",
+          "source": "arithmetic/HECKE_WATKINS_INERT.md"
         }
       ],
       "scope_notes": [
@@ -179337,7 +179520,8 @@
         "In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).",
         "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
         "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.",
-        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81."
+        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.",
+        "At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -179791,7 +179975,9 @@
         "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES",
         "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY",
         "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
-        "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS"
+        "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
+        "GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL",
+        "VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -540413,6 +540599,210 @@
         "endpoint_role": "source_audit",
         "evidence_type": "verification_obligation",
         "next_action": "Check the conjugate bounds, zero determinants and character counts, then audit the two orders of induction and replay the division and conic tests."
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-ADJOINT-DUALITY",
+        "title": "Local and global duality for the adjoint calculation",
+        "scope": "Milne, Arithmetic Duality Theorems, second edition, I.2.3, I.2.8, I.4.10 and I.5.1. For a finite G_Q,S-module killed by 2 with 2 and infinity in finite S, the degree-two localization kernel is dual to the degree-one kernel for the Tate dual, and its cokernel is dual to the global dual invariants. Orthogonal localization in degree one and the truncated Euler characteristics give (5).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-arithmetic-duality-2006.pdf",
+            "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+            "locator": "I.2.3, I.2.8, I.4.10(a)–(b), I.5.1"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-ALLEN-BASE-CHANGE",
+        "title": "Ordinary finiteness after restricting the ramified dyadic image",
+        "scope": "Allen, Powers of 2 in the modular degree via 2-adic R = T, §3 and Theorem 3.2(1)–(2) with Lemmas 2.2 and 2.5. Over the totally real field F use the real and dyadic conditions only, ramified residual image of order two at each dyadic place, absolutely irreducible restriction, trivial finite determinant character and an ordinary weight-zero cuspidal lift. The ring is finite and its coefficient points are modular.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Two modularity routes"
+          }
+        ],
+        "assumptions": [
+          "Allen, Theorem 3.2 over the indicated totally real multiquadratic field, for ordinary deformations with ramified order-two local image."
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-SOLUBLE-DESCENT",
+        "title": "Cuspidal weight-two base change and descent at 2",
+        "scope": "Thorne, Automorphy of some residually dihedral Galois representations, §2 and Lemma 7.1(1)–(2), pp. 39–40. Weight-two cuspidal base change and descent over soluble totally real extensions for representations remaining irreducible on restriction, with local compatibility in geometric convention.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Two modularity routes"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-ETALE-PERIODS",
+        "title": "Local planes, period projections and odd ramification over unramified coefficients",
+        "scope": "The projected period and cocharacter lattices are rank one. The local Kummer projection to the period line is unramified, zero for positive sign or a unit valuation coordinate. At least one odd prime has ramified residual image by the toric local discriminant bound and the small dihedral case.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Lengths and periods"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "An odd ramified prime"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-ETALE-COMPARISON",
+        "title": "Marked integral presentation over an unramified coefficient ring",
+        "scope": "Written adaptation of the relative equation count with dual invariant dimension zero or one, the generic Hecke comparison with old roots, the depth-one dyadic cone and nonprincipal odd cuts. The modularity routes and tangent estimate are separate inputs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "The global equations"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Two modularity routes"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Integral comparison and defects"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "74cebcebf8a2828b51a59557912ada1b9657c1bf5699fb40d47b557d0cc273e4",
+            "locator": "The signed dyadic condition"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SEMISTABLE.md",
+            "sha256": "74cebcebf8a2828b51a59557912ada1b9657c1bf5699fb40d47b557d0cc273e4",
+            "locator": "The five dyadic rows"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "Presentation"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
+            "sha256": "1cfb332fa23481a1e2da5b7a4463a68f82572cbdb78a64eaf528232758a1fd38",
+            "locator": "From the full Hecke order to the augmented ring"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_LOCAL_DEFECT.md",
+            "sha256": "432975d12508beb22a349e039229a3ee3ed1a0374796b2090dd3d2118c7b9fca",
+            "locator": "Finiteness and the integral comparison"
+          },
+          {
+            "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+            "sha256": "ee7c63dcfdd29c584c1d444bdd6142d39c824dda02ca0266232f82ebac8484a0",
+            "locator": "The local factor with the Frobenius root"
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_SPLIT_PRIMES.md",
+            "sha256": "41e1e0581a509ef51305fbb2a991e2abceef05b71fef648fea0099bc0ce4c236",
+            "locator": "The exact formula"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-WATKINS-SURFACES-334",
+        "title": "Integral order and cuspidal lattices for the two inert controls",
+        "scope": "Exact PARI/GP 2.15.4, level 334, all coefficients through n=84 in the new orbits, full and new dual lattices, saturated sums on T₃+T₁₁ and the full cuspidal intersection pairing.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/watkins_surfaces_334.gp",
+            "sha256": "a7808de1bef0f632e1f1b59f97896be974fff3fb5c82143cddf8013da632fd6e",
+            "locator": "orbit334, order334, systems334 and verify334"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/watkins_surfaces_334.txt",
+            "sha256": "5ee4bd6eaf9f5b595334d815fd6f578e88b22729077d5ba74dcca97e49e048ba",
+            "locator": "Retained output"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL",
+        "kind": "gap",
+        "topic": "arithmetic",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "title": "Watkins divisibility at a nonmaximal inert quadratic order",
+        "scope": "At even squarefree level with 2 inert in the real quadratic coefficient field, address dyadic eigenvalue orders Z₂+2^a W(F₄), a>0, with absolutely irreducible residual representation.",
+        "gap_kind": "mathematical",
+        "next_action": "Compare the integral Selmer and congruence lattices under normalization. Quantify the index loss and the Lie cokernel before applying the rank-two bound.",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Scope of verification"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS",
+        "kind": "gap",
+        "topic": "arithmetic",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "title": "Review the inert Watkins argument and the two modularity routes",
+        "scope": "Independently verify the lifting, both restricted tangent counts, the integral comparison over an unramified DVR and the applications of FM and Allen.",
+        "gap_kind": "verification",
+        "next_action": "Check the scalar corrections and the adjoint dual invariant cancellation, the five divided rows, and ramified restriction to the multiquadratic field and descent.",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_INERT.md",
+            "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+            "locator": "Scope of verification"
+          }
+        ]
       }
     ],
     "implications": [
@@ -836404,6 +836794,130 @@
           "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
           "locator": "Theorem (Simultaneous approximation at density one)."
         }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-ETALE-COEFFICIENTS",
+        "premises": [
+          "ARITH-HECKE-WATKINS-ETALE-POLARIZATION",
+          "ARITH-HECKE-WATKINS-ETALE-AUGMENTED"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "Theorem (Étale coefficient bound with modularity inputs)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-ETALE-POLARIZATION",
+        "premises": [
+          "EXT-HECKE-WATKINS-LOCAL-DEGREE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-ETALE-POLARIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "Proposition (Residue degree weighting)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-GLOBAL-LIFTING",
+        "premises": [
+          "SRC-HECKE-WATKINS-ETALE-PERIODS",
+          "EXT-HECKE-WATKINS-TORIC-PERIODS",
+          "EXT-HECKE-WATKINS-ADJOINT-DUALITY"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-GLOBAL-LIFTING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "Lemma (Global lifting)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-RESTRICTED-TANGENT",
+        "premises": [
+          "ARITH-HECKE-WATKINS-GLOBAL-LIFTING",
+          "EXT-HECKE-WATKINS-ADJOINT-DUALITY",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "Proposition (Restricted tangent estimate)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-ETALE-AUGMENTED",
+        "premises": [
+          "SRC-HECKE-WATKINS-ETALE-COMPARISON",
+          "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT",
+          "EXT-HECKE-WATKINS-ADJOINT-DUALITY",
+          "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+          "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "EXT-HECKE-WATKINS-FM-UNMARKED",
+          "EXT-HECKE-WATKINS-FM-PROPAGATION"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-ETALE-AUGMENTED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "Proposition (Augmented estimate with joint period loss)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-ETALE-RAMIFIED",
+        "premises": [
+          "SRC-HECKE-WATKINS-ETALE-COMPARISON",
+          "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT",
+          "EXT-HECKE-WATKINS-ADJOINT-DUALITY",
+          "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+          "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+          "EXT-HECKE-GENERIC-ADJOINT",
+          "ARITH-HECKE-WATKINS-SIGNED-TWO",
+          "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+          "ARITH-HECKE-WATKINS-ETALE-POLARIZATION",
+          "EXT-HECKE-WATKINS-ALLEN-BASE-CHANGE",
+          "EXT-HECKE-WATKINS-SOLUBLE-DESCENT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-ETALE-RAMIFIED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "Two modularity routes"
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SURFACES-334",
+        "premises": [
+          "SRC-HECKE-WATKINS-SURFACES-334",
+          "EXT-HECKE-WATKINS-SURFACE-LATTICES",
+          "ARITH-HECKE-WATKINS-ETALE-POLARIZATION"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SURFACES-334",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "locator": "The two level-334 controls"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -870800,6 +871314,22 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-GLOBAL-DUALITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Lemma (Global lifting).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-ADJOINT-DUALITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Dual squaring check",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-ADJOINT-DUALITY"
               ]
             }
           ],
@@ -923353,6 +923883,14 @@
               "nodes": [
                 "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Integral comparison and defects",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GENERIC-ADJOINT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -927280,6 +927818,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-LOCAL-DEGREE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Lengths and periods",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-LOCAL-DEGREE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -928518,6 +929064,14 @@
             {
               "path": "arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md",
               "locator": "A surface at level 318",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SURFACE-LATTICES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "The two level-334 controls",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-SURFACE-LATTICES"
@@ -951322,6 +951876,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-SURFACE-LATTICES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "The two level-334 controls",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SURFACE-LATTICES"
+              ]
             }
           ]
         },
@@ -958987,7 +959549,7 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read assumptions (1)-(3) at the start of §4 and the precise comparison in Theorem 4.3. The local residual image has order two and is très ramifiée. Theorem 4.3 identifies flat local complete intersections. In the prime family of I.1 and in P9 the residual local image is trivial. For split modular quotients also checked Lemma 2.2, the hypotheses of §3 and Theorem 3.2(1)–(2) with T={2,∞}. The latter requires ramified dyadic image of order two. PDF SHA-256 3a88257d4762d3df2c02c2a0cd6d47a22ba815798477d47135262ffb21f09d97.",
+          "verification_basis": "Read assumptions (1)-(3) at the start of §4 and the precise comparison in Theorem 4.3. The local residual image has order two and is très ramifiée. Theorem 4.3 identifies flat local complete intersections. In the prime family of I.1 and in P9 the residual local image is trivial. For split modular quotients also checked Lemma 2.2, the hypotheses of §3 and Theorem 3.2(1)–(2) with T={2,∞}. The latter requires ramified dyadic image of order two. PDF SHA-256 3a88257d4762d3df2c02c2a0cd6d47a22ba815798477d47135262ffb21f09d97. The ramified coefficient extension uses §3 over a totally real field only after arranging ramified order-two local image at every dyadic place.",
           "uses": [
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/bibliography.tex",
@@ -959116,6 +959678,14 @@
               "role": "context",
               "nodes": [
                 "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Two modularity routes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-ALLEN-BASE-CHANGE"
               ]
             }
           ]
@@ -972079,10 +972649,18 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-SOLUBLE-BASE-CHANGE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Two modularity routes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SOLUBLE-DESCENT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the weight-two soluble totally real base change statement with irreducibility upon restriction and its deduction from Langlands. Only part (1) is used.",
+          "verification_basis": "Read the weight-two soluble totally real base change statement with irreducibility upon restriction and its deduction from Langlands. Only part (1) is used. For ramified residue also checked the geometric normalization and local parameters in §2 and the weight-two descent in Lemma 7.1(2).",
           "local_sources": []
         },
         {
@@ -972224,6 +972802,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CUBIC-FIELDS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Two modularity routes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-FM-UNMARKED"
               ]
             }
           ],
@@ -972701,6 +973287,14 @@
               "role": "context",
               "nodes": [
                 "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Two modularity routes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
               ]
             }
           ],
@@ -977965,10 +978559,42 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-SURFACES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Lengths and periods",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-TORIC-PERIODS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Statement",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Dual squaring check",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "The two level-334 controls",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SURFACES-334"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the hypotheses on p. 503, the toric and Galois sequences of §§3–4, §5 on the polarization and Hypothesis 12.1, Theorem 12.2 and Corollary 12.3 with the fixed-sign comparison. Only the toric and Galois inputs are needed.",
+          "verification_basis": "Read the hypotheses on p. 503, the toric and Galois sequences of §§3–4, §5 on the polarization and Hypothesis 12.1, Theorem 12.2 and Corollary 12.3 with the fixed-sign comparison. Only the toric and Galois inputs are needed. For the inert extension also checked Lemmas 6.2–3, Lemma 7.1, Proposition 7.2, Corollary 7.3 and §10 on the level-334 pair. The cited component orders there are reported computations, separate from the lattice replay.",
           "local_sources": []
         },
         {
@@ -978036,6 +978662,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
                 "ARITH-HECKE-WATKINS-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_INERT.md",
+              "locator": "Integral comparison and defects",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SAITO-CLASSICAL"
               ]
             }
           ],
@@ -1345838,6 +1346472,107 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_INERT.md",
+          "sha256": "3ad9dfd45731f69b0af7f8e7b28c619812442f2ced2c1671592e721988184453",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS",
+            "ARITH-HECKE-WATKINS-ETALE-POLARIZATION",
+            "ARITH-HECKE-WATKINS-GLOBAL-LIFTING",
+            "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT",
+            "ARITH-HECKE-WATKINS-ETALE-AUGMENTED",
+            "ARITH-HECKE-WATKINS-ETALE-RAMIFIED",
+            "ARITH-HECKE-WATKINS-SURFACES-334",
+            "SRC-HECKE-WATKINS-ETALE-COMPARISON",
+            "SRC-HECKE-WATKINS-SURFACES-334",
+            "SRC-HECKE-WATKINS-ETALE-PERIODS",
+            "EXT-HECKE-WATKINS-ADJOINT-DUALITY",
+            "EXT-HECKE-WATKINS-ALLEN-BASE-CHANGE",
+            "EXT-HECKE-WATKINS-SOLUBLE-DESCENT"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-WATKINS-DETERMINANTAL-CUT",
+            "ARITH-HECKE-WATKINS-SIGNED-TWO",
+            "EXT-HECKE-GENERIC-ADJOINT",
+            "EXT-HECKE-WATKINS-FM-PROPAGATION",
+            "EXT-HECKE-WATKINS-FM-UNMARKED",
+            "EXT-HECKE-WATKINS-LOCAL-DEGREE",
+            "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
+            "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER",
+            "EXT-HECKE-WATKINS-SURFACE-LATTICES",
+            "EXT-HECKE-WATKINS-TORIC-PERIODS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL",
+            "VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS"
+          ],
+          "explanation": "Poitou–Tate lifting, simultaneous scalar corrections and dual squaring for the étale Watkins bound. Covers the conditional integral comparison and exact level-334 controls.",
+          "statements": [
+            {
+              "locator": "Theorem (Étale coefficient bound with modularity inputs).",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Theorem (Étale coefficient bound with modularity inputs).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Residue degree weighting).",
+              "kind": "proposition",
+              "line": 92,
+              "title": "Proposition (Residue degree weighting).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ETALE-POLARIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Global lifting).",
+              "kind": "lemma",
+              "line": 204,
+              "title": "Lemma (Global lifting).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-GLOBAL-LIFTING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Restricted tangent estimate).",
+              "kind": "proposition",
+              "line": 262,
+              "title": "Proposition (Restricted tangent estimate).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-RESTRICTED-TANGENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Augmented estimate with joint period loss).",
+              "kind": "proposition",
+              "line": 404,
+              "title": "Proposition (Augmented estimate with joint period loss).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ETALE-AUGMENTED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/watkins_surfaces_334.txt",
+          "sha256": "5ee4bd6eaf9f5b595334d815fd6f578e88b22729077d5ba74dcca97e49e048ba",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-WATKINS-SURFACES-334"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact output for level 334 from watkins_surfaces_334.gp.",
+          "statements": []
         }
       ]
     },
