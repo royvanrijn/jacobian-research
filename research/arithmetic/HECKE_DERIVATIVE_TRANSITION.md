@@ -11,12 +11,15 @@ We compute the exact exponential cost of the undecided paths
 for the depth rule in the [central valuation proof](HECKE_VALUATION_TRANSITION.md).
 That cost gives a limitation even if the tested paths were known
 exactly under every Tamagawa tilt. A [separate test of one
-plane](#testing-one-plane-beyond-the-three-cycle-cutoff) more than
-doubles the proved cutoff to \(H\le0.272L\). The capped moment
+plane](#testing-one-plane-beyond-the-three-cycle-cutoff)
+extends the cutoff to \(H\le0.272L\). The capped moment
 (18) is still open at its stated cap. A [signed first moment](#counting-one-class-that-stops-lifting)
 isolates the final drop from three without prescribing the preceding
 forms. Counting every primitive class that fails to lift gives an
 exponentially large error even among the remaining paths.
+[Combining the seven tests](#successive-signed-moments-from-the-seven-planes)
+proves one-step control below \(0.2974419\ldots L\) and extends
+the cutoff in (3) to \(H\le0.3066L\).
 
 ## Family and statement
 
@@ -1546,6 +1549,374 @@ on untestable planes. Formula (33) also covers paths already
 at three just after the prefix. Paths still at five or more
 there require further control in (30).
 
+## Successive signed moments from the seven planes
+
+Write \(\mu_i=\mathbb E_1[1_{\mathcal A}M_i]\) for the event in
+(37). For \(b\ge1\) the proposed block bound is exactly
+\[
+ \mu_{i+b}\le(32/31)^b\mu_i
+ \quad\Longleftrightarrow\quad
+ \mathbb P_1(\mathcal A,H^+\ge i+b)
+ \le (4/31)^b\mathbb P_1(\mathcal A,H^+\ge i).                     \tag{40}
+\]
+Indeed \(M_i=6\cdot8^{i-1}1_{H^+\ge i}\) here. On a survivor
+there are six copies of each of seven characters. For a nonzero
+form precisely four characters are negative, so the sum of the
+42 signs is \(-6\), against \(42\) for the zero form. Thus the
+one-step bias is \((8p-1)/7\) for conditional survival probability
+\(p\). Products of signs at one height are again characters.
+Any gain from a block must control the probability of *consecutive
+zero forms*, with the survivor weights updated at each step.
+In fact the ratio \(\mu_{i+b}/\mu_i\), when defined, is \(8^b\) times
+the conditional probability of this event. Iterating (40)
+on a progression with fixed spacing \(b\) suffices for (37)
+since \(0\le M_{i+r}\le8^rM_i\) for \(0\le r<b\) on this stratum.
+
+We can continue after the first missing character. Five available
+characters always contain the three nonzero characters of a binary
+plane in the character group. This still gives two bits of control
+on the zero form. A single remaining character gives one. The
+cost of losing these bits must be counted jointly, since one
+prime can serve all seven tests.
+
+Use \(c,\delta\) from (19) and define
+\[
+ \xi=\tfrac13+\tfrac e{16}+\tfrac{e^2}{384},\qquad
+ \nu=\tfrac e{16}+\tfrac{e^2}{128},\qquad \xi+\nu=A .
+\]
+For \(g=1,2,3\) in order put \(p_g=2^{g-1}\), \(\beta_g>0\) and
+\[
+ \begin{split}
+ k_g&=\xi e^{-\sum_{l<g}\beta_l}(1-e^{-\beta_g})
+       +p_g\nu(1-e^{-\beta_g/p_g}),\qquad \beta_g+2ck_g=c,\\
+ \Gamma_m&=(1-2\delta)\sum_{g=1}^m k_g,\qquad
+ \alpha_0=\Gamma_3/\ell=0.2974419\ldots .                          \tag{41}
+ \end{split}
+\]
+Each equation is strictly increasing from zero to infinity in
+its new variable. The three rates are \(0.2324419\ldots\),
+\(0.4375703\ldots\), \(0.6185130\ldots\), respectively.
+
+**Theorem (Successive moments and the joint shortage).**
+For the actual twists, uniformly for \(0\le N<C\),
+\[
+ \left|\mu_{N+1}/6-\mathbb P_1(\mathcal A)\right|
+ \le\sum_{m=1}^3 \exp(mcN-\Gamma_m L+o(L)).                        \tag{42}
+\]
+For each fixed \(\epsilon>0\), (40) holds for all sufficiently
+large \(X\) whenever \(i+b-1\le(\alpha_0-\epsilon)L\).
+Even \(b=1\) works, with exponentially small absolute bias.
+On all odd paths, for \(1\le j\le C\),
+\[
+ \mathbb P_1(U,H^+\ge j)\le e^{o(L)}
+ \left(8^{-j}+e^{-\Gamma_3 L}\right).                               \tag{43}
+\]
+Consequently (37) holds with any integer cap up to
+\((\Gamma_3/\log B_0)L=0.3020536\ldots L\), with the same cap
+in both weights. The corresponding (18) holds even with \(H^+\)
+and no \(T\) restriction inside \(U\). Both conclusions in (3)
+hold with \(B=\{H\le0.3066L\}\) or its union with \(R\).
+The full range \(i+b\le C\) of (40) for some fixed \(b\) remains
+open. The threshold \(\alpha_0\) is sharp for deductions from
+the individual test means (24) and the given first-space law alone,
+in the sense proved below.
+
+### Three depths for one three-space
+
+Fix a three-space \(W\subseteq F_1\). Order its seven individual
+depths under (19) increasingly, with zero for an impossible test.
+Let \(R_1(W),R_2(W),R_3(W)\) be entries **one, three and seven**
+in this order. The largest working cutoff works for every
+feasible test, and feasibility persists downwards. Each depth is
+at least \(D_2\).
+
+Suppose \(F_{a+1}=W\) with \(a\le D_2\). For \(N\ge0\), the
+mass staying at three for \(N\) more steps is bounded by the
+starting mass times
+\[
+            2^{-\sum_{g=1}^3\min(N,R_g(W)-a)}.                    \tag{44}
+\]
+As in (28) this is a bound in mass on specified boxes, first
+spaces and histories, with negligible summed errors for \(O(L)\)
+steps. Indeed, the seven planes correspond to the seven nonzero
+elements of \(\bigwedge^2 W\) by wedging any ordered basis.
+Through \(R_1\), Fourier inversion gives the exact factor \(1/8\)
+up to the errors of (24). Through \(R_2\) at least five tests
+remain. Any five contain \(u,v,u+v\) with \(u,v\) independent,
+since a set with no such triple is disjoint from its translate
+by any member. The indicator that the form kills both \(u,v\)
+is the average of the trivial and three tested characters. It
+bounds the zero indicator from above. Through \(R_3\) average
+the trivial character and one tested character. Afterwards use one. Apply these inequalities
+on the history of zero forms since entry into \(W\), then iterate.
+No independence between steps is assumed.
+
+### Counting the three shortages together
+
+For \(1\le m\le3\) we claim
+\[
+ \mathbb E_1\left[1_{T\ {\rm odd}}
+  \max_{\substack{W\subseteq F_1\\\dim W=3}}
+       2^{-\sum_{g\le m}R_g(W)}\right]
+       \le \exp(-\Gamma_m L+o(L)),                                 \tag{45}
+\]
+with empty maximum zero. Use the first-matrix comparison of
+(26). The exclusions there have rates above \(\Gamma_3\), since
+\(e/2,\rho=e/4+e^2/8>\Gamma_3\) and \(\tau\) can be arbitrarily
+small. Write \(B\) for the largest working integer cutoff as in
+(12). Count an ordered basis of \(W\) and a vector witnessing
+projection failure at \(B+1\), allowing one deletion. The vector
+is one of seven combinations or is independent. As for (26),
+for \(a'=3,4\) independent vectors the radical probability in
+dimension \(n\) is \(2^{-a'n+a'(a'+1)/2}\) when \(n\ge a'\),
+and there are no such tuples otherwise. Bounding the tuple sum
+by unrestricted draws in all large coordinates costs
+\(O(2^{4d_o})\), hence \(O(\tau L)+o(L)\) in the exponent by
+(11). The late vanishing condition costs \(2^{-D(B+1)}\) up
+to polynomial factors. It uses disjoint positions from all early
+counts. Thus it contributes \(\rho(L-B)\) to the saving.
+At the top use any nonzero vector and zero late dimensions.
+If there is no working cutoff above \(\tau L\), take
+\(B=\lceil\tau L\rceil-1\) as in (12).
+
+Under the independent draws a prime gives \(b_p\) uniform binary
+rows of length three. All zero rows serve every plane. Nonzero
+rows spanning one line serve just its kernel plane. Rank two
+serves none. The respective probabilities for all planes and
+for a specified single plane are \(8^{-b_p}\) and
+\((2^{b_p}-1)8^{-b_p}\). Summing against \(1/3,e/2,e^2/6\)
+gives \(\xi,\nu\). These are the coefficients in the exponent
+of (11) after averaging over the rows.
+
+Sum over the orderings and \(h_g=R_g+1\) for \(g\le m\).
+If \(B<6\delta L\) the late saving alone suffices. Otherwise
+split the first \(2^m-1\) planes into consecutive groups of
+sizes \(1,2,4\) up to \(m\). All planes of group \(g\) fail
+at \(h_g\). For the initial groups with \(3ch_g+3\delta L\le B\),
+choose for each plane \(P\) a witness \(i_P\le h_g\) as in
+(27). Write \(w_g=\beta_g/p_g\). Majorize its shortage indicator
+by
+\[
+ \exp\{w_g(h_g-i_P-N_P)\},\qquad
+ N_P=\#\{\text{eligible positions in }
+ [\delta L+c i_P,B-2ch_g-\delta L]\}.
+\]
+There are only polynomially many choices. First compute the
+saving from the counts with all left endpoints extended to
+\(\delta L\). On a common row the weight is the exponential of
+minus the sum of the active \(\beta_g\). The right endpoints are
+nested, so telescoping \(1-e^{-\sum \beta_g}\) in group order and
+adding the single-plane contributions gives exactly
+\[
+                 \sum_g k_g(B-2ch_g-2\delta L)
+\]
+up to \(o(L)\), summed over the initial groups. Restoring one
+left endpoint loses at most \(c i_P A(1-e^{-w_g})\) since any
+other weights are at most one. This is covered by \(w_g i_P\)
+as \(cA<1\). Including the depth weight in (45), each such
+group therefore saves, up to \(O(1)\),
+\[
+ ch_g-\beta_g h_g+k_g(B-2ch_g-2\delta L)=k_g(B-2\delta L).
+\]
+Each remaining group already saves \(ch_g>(B-3\delta L)/3\),
+at least \(k_g(B-2\delta L)\) since \(k_g<1/4\) and \(B\ge6\delta L\).
+Add the late saving and use \(\rho>\sum k_g\). Letting \(\tau\)
+decrease to zero proves (45).
+
+### From the joint count to the moment
+
+On \(\mathcal A\) take \(W=F_1\), \(a=0\). Through \(N\le R_1\)
+the scaled survival in (42) agrees with starting mass up to the
+summed errors. If exactly \(m>0\) of the depths are below \(N\),
+(44) gives the upper multiplier \(2^{mN-\sum_{g\le m}R_g}\)
+after scaling by \(8^N\). This is at least one, so also bounds
+the absolute discrepancy. Equation (45) proves (42). The minimum
+of \(\Gamma_m/(mc)\) is at three, and
+\(\mathbb P_1(\mathcal A)\) is bounded below by (10) and the
+first law. This proves (40) in the stated range and the bias
+bound by (35).
+
+For (43), use the same truncation of \(n_1\) as in (28).
+First discard \(n_{D_2+1}\ge5\). While the dimension remains
+at least five, (28) contracts \(X(n)\) by at least 32 per step.
+The expectation of \(1_{T\ {\rm odd},\,n_1\ge5}32^{-D_2}\)
+is \(O(e^{-(\Gamma_3+\eta_0)L})\) for some \(\eta_0>0\).
+Indeed repeat (26) with shortage parameter 2 and depth cost
+\(5c\). Now \(K=A(1-e^{-2})\) satisfies \(5c>2+2cK\),
+\(2>cK\), and \((1-2\delta)K>\Gamma_3\). The geometric
+failure saves at least \((1-3\delta)\min(5/3,\rho)L\) before
+the old-coordinate loss. This proves the claimed discard after
+taking the first-dimension truncation sufficiently small.
+
+Paths in \(U\) reaching one by \(D_2\) contribute at most
+\(e^{o(L)}(8^{-j}+4^{-j}e^{-gL})\) by the proof of (22), with
+\(g\) from (2). For the others now left, take \(a=d\) if
+\(n_{d+1}=3\), otherwise take the first \(a>d\) with
+\(n_{a+1}=3\). Thus \(a\le D_2\). Put \(W=F_{a+1}\). Apply
+(44) with \(N=\max(0,j-1-H_a)\). This bounds the required
+survival even when \(H^+=\infty\).
+
+If \(a=d\), the prefix moment of \(8^{H_a}\) costs \(e^{o(L)}\)
+as in (22). If \(a>d\), the proof there through \(d\), followed
+by (28) up to \(a\), bounds the moment of \(4^{H_a}\) on these
+histories by \(e^{o(L)}8^{-d}2^{-(a-d)}\) times first-space
+mass, up to negligible summed errors. These estimates hold
+before averaging the first spaces, with \(e^{O(\epsilon L)}\)
+for a truncation \(n_1\le\epsilon L\) and then \(\epsilon\downarrow0\).
+When none of the three depths is below \(a+N\), use \(8^{-N}\)
+for \(a=d\) and \(4^{-N}\) otherwise. Averaging gives the same
+two terms as for paths reaching one by \(D_2\).
+
+If \(m\ge1\) depths are below \(a+N\), the multiplier in (44)
+is at most
+\[
+ 2^{-(3-m)(j-1)}\,2^{(3-m)H_a+ma}\,2^{-\sum_{g\le m}R_g(W)} .
+\]
+Since \(H_a\ge a\), the middle factor is at most \(8^{H_a}\)
+and also at most \(4^{H_a}2^a\). Thus either prefix estimate
+pays for it. Take the maximum in (45) before averaging. Sum
+over \(a\), and use \(g>\Gamma_1\). This gives an upper bound of
+\[
+ e^{o(L)}\left(8^{-j}+\sum_{m=1}^3
+              2^{-(3-m)j}e^{-\Gamma_m L}\right).
+\]
+Since \(\Gamma_m\ge m\Gamma_3/3\), each summand is bounded by
+the larger of \(8^{-j}\) and \(e^{-\Gamma_3 L}\). This proves (43).
+
+For the capped moment on \(\mathcal A\) sum (42) against
+\((B_0/8)^N\) using survival indicators. For (18) sum (43)
+against \(B_0^j\). In both estimates the limiting cap coefficient is
+\(\min_m\Gamma_m/(\log B_0-(3-m)c)=\Gamma_3/\log B_0\).
+For the point mass use (43) in place of (22) in the
+[point estimate](#consequences-for-the-missing-moment).
+With \(\Delta=I_*-x_*+\Lambda(1)\) the needed inequalities are
+\[
+ \Delta<(\ell-2)(x_*-y_1)/2,\qquad
+ \Delta+2(0.3066)<\Gamma_3.
+\]
+This proves the longer cut and restricts (17) at \(y_1\) to
+\(j_m>0.3066L\). The same restriction may be used in (36).
+
+### Sharpness for individual plane tests
+
+Keep the actual distribution of the prime boxes and first spaces.
+We construct abstract alternating continuations satisfying every
+available zero-mean test (24) exactly, even conditional on that
+data and each preceding history of positive mass. For every fixed
+\(b\ge1\) and \(N/L\to\alpha>\alpha_0\) with \(N+b<C\), the
+ratio \(\mu_{N+1+b}/\mu_{N+1}\) in this model tends to \(8^b\).
+In particular no fixed block can remove the obstruction using
+only those tests. This also makes the shorter cap coefficient
+\(\Gamma_3/\log B_0\) sharp for that information.
+
+Here is the first-space event needed for the construction.
+In the character group choose a flag
+\(0=V_0\subset V_1\subset V_2\subset V_3=\bigwedge^2 F_1\)
+with \(\dim V_g=g\) on \(n_1=3\). Group \(g\) consists of the
+\(p_g\) planes in \(V_g\setminus V_{g-1}\), using the wedge
+identification. Write \(D_*=1-2\delta\). Choose \(z_g\) in
+reverse order \(3,2,1\) by setting \(l_g=D_*-2cz_g\) and
+\[
+ z_g=\int_0^{l_g}
+ \left(\xi\exp\left(-\sum_{r:\,x\le l_r}\beta_r\right)
+                   +\nu e^{-w_g}\right)\,dx .                     \tag{46}
+\]
+Concretely, set \(l_4=0\). On \((l_{g+1},l_g]\) the common
+intensity is \(u_g=\xi e^{-\sum_{r\le g}\beta_r}\). If \(Z\)
+is its integrated mass already assigned up to \(l_{g+1}\),
+solve
+\[
+ z_g=\frac{Z-u_gl_{g+1}+(u_g+\nu e^{-w_g})D_*}
+            {1+2c(u_g+\nu e^{-w_g})}.
+\]
+The three \(z_g\) in increasing order are in
+\((0.220,0.221),(0.231,0.232),(0.239,0.240)\). This verifies
+the assumed nesting and \(z_3<\alpha_0\).
+
+With \(x=y(p)/L-\delta\), require for each plane of group \(g\)
+at most \(\lfloor z_g L\rfloor\) eligible primes in \([0,l_g]\).
+Even with the largest possible cutoff \(L\) its test then fails
+above \(\lfloor z_g L\rfloor\). The event inside \(\mathcal A\)
+that **some** flag meets these bounds has probability at least
+\[
+           \exp\left(-(\Gamma_3-c\textstyle\sum_g z_g)L+o(L)\right).
+                                                                    \tag{47}
+\]
+Indeed use the lower count for (23) with a uniform ordered basis
+of the three-space, hence a flag. Before conditioning the three
+draws on independence, mark each prime by its row pattern. Partition
+at the endpoints \(0,l_3,l_2,l_1\). On \(0\le x\le l_1\)
+multiply each tilted mean for all-zero rows by
+\(\exp(-\sum_{g:\,x\le l_g}\beta_g)\). For rows serving a single plane
+of group \(g\), multiply by \(e^{-w_g}\) on \([0,l_g]\). Leave
+all other means unchanged above the exclusion \(y(p)<\tau L\).
+Round counts down separately by type, interval and mark. Equation
+(46) gives the required upper counts. Adjust parity outside the
+intervals. Linearly many unmodified transpositions there give
+independence with probability \(1-o(1)\). Positive means for
+\(b_p>0\) have decreased with linear slack in \(T<y_1L\).
+
+For each type and interval the multinomial mark probabilities
+split its reciprocal factorial factor into one per mark as in
+(23). The final three-cycle is outside the intervals. A mean
+\(\lambda L\) changed by a factor \(e^{-t}\) costs
+\(\lambda(1-e^{-t}-te^{-t})L+o(L)\) in negative log probability.
+Summing the first two terms by nesting, and the last by (46),
+gives the rate
+\[
+ \sum_g k_g l_g-\sum_g \beta_g z_g
+     =\Gamma_3-c\sum_g z_g .
+\]
+As in (23), use the first-matrix comparison on the entire marked
+box event. The excluded bottom interval costs \(O(\tau L)\)
+in the exponent, and \(\tau\) can decrease to zero. This proves
+(47).
+
+Select one such flag on the event in (47). Use fresh uniform
+forms up to step \(\lfloor z_1L\rfloor\). At each subsequent
+step \(k\) still at three take a uniform form annihilating
+\(V_g\) for the largest \(g\) with \(k>\lfloor z_gL\rfloor\).
+Every tested character lies outside \(V_g\), so its mean is
+zero. This also respects the uniform prefix through \(d\).
+Off the event use fresh uniform forms, and at dimension one
+use the unique form. After the last threshold the conditional
+probability of having stayed at three is exactly
+\(2^{-\sum_g\lfloor z_g L\rfloor}\), unchanged at all later
+steps. One may force a drop after \(C\) without affecting any
+test. Thus for \(\alpha>\alpha_0\) this part of \(\mu_{N+1}\)
+is at least \(6\exp((\ell\alpha-\Gamma_3)L+o(L))\) and grows
+by \(8^b\) over the block. The complement contributes \(O(1)\).
+For a cap \(\lfloor\alpha L\rfloor\le C\) with
+\(\alpha>\Gamma_3/\log B_0\), these same paths give a capped
+moment at least \(\exp((\alpha\log B_0-\Gamma_3)L+o(L))\).
+This gives no counterexample for actual twists
+in the range of (37).
+
+### Why an upper limit on the height matters
+
+Without a height limit (40) is false even for actual twists.
+Take \(D=6041=7\cdot863\equiv1\bmod4\). For
+\(f(x)=4x^3-3x^2-34x-31\) the roots modulo 7 and 863 are
+respectively \(5\) and \(12,195,441\). Thus \(T=3\), and
+[the local injection (2)](HECKE_FIXED_LAMBDA_SHA.md#the-local-contributions)
+gives \(n_1\le3\). On \(Y^2=D^3 f(x/D)\) the points
+\[
+ (72492,36493681),\qquad (1922764,5325843119),\qquad
+ (30646,7297129)
+\]
+are independent modulo two. Indeed use the
+[cubic Kummer coordinates](HECKE_PRIME_PAIRING.md#the-plane-from-two-rational-points)
+\(x-D\alpha\) with \(f(\alpha)=0\), after dividing \(Y\) by two.
+At the simple roots \(D\alpha\equiv1,38,62\) modulo \(13,47,83\)
+respectively the three rows of nonsquare bits are \(010,001,100\).
+All entries are units. Hence these classes span the first space
+and lift to every height by Kummer. This twist belongs to
+\(\mathcal A\) for all sufficiently large \(X\). For fixed such
+\(X\) the family is finite, so eventually only paths staying at
+three forever contribute to \(\mu_i\), and the ratio is \(8^b\).
+The one twist has negligible mass against every \(8^{O(L)}\)
+weight as \(X\) grows.
+
 ## Evidence and limits
 
 These are internal written deductions. The only derivative input
@@ -1563,6 +1934,11 @@ The class identities (31)–(35) use only the lifting kernels and
 alternation. The removal of tested terms and the lower bound (39)
 use (24). For (39) check in particular the two different eligibility
 probabilities and the use of just one sign after the common depth.
+Equations (42)–(43) inherit (24) and the first-space comparison.
+Check in particular the common-row cost in (45), the prefix
+weight on late entry to three, and the simultaneous upper
+counts in (47). The sharpness statement concerns the specified
+test information. It leaves (37) open at its original cap.
 
 From the repository root with Python 3.12.3 and PARI/GP 2.15.4 the
 following internal checks passed.
@@ -1591,5 +1967,9 @@ three-space, a line with pairs of lengths \((1,3)\) or \((2,2)\),
 and a divisible three-space with a pair of length one. It compares
 the obstruction with explicit doubling, tests the signed counts,
 the difference formula, the discounted identity in dimension three
-and the margins in (39). These checks do not test the Galois
-argument, equidistribution, the asymptotics or the missing moment.
+and the margins in (39). It also enumerates the 42 wedges and all
+128 subsets of tests, checks the annihilator distributions and
+row counts, brackets (41), (46) and the new cutoffs with rational
+arithmetic, and verifies the points, prime factors and residue
+tests for 6041. These checks do not test the Galois argument,
+equidistribution, the asymptotics or the missing moment.

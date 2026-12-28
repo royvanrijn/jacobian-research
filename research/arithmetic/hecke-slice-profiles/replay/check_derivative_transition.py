@@ -94,6 +94,120 @@ def plane_constants(cl, ch, el, eh, xl, xh, il, ih, yh, gl):
     assert il-xh+(el-1)/2+(el**2-1)/6 > 0
     assert gap < min((3*cl-2)*(xl-yh)/2,
                      gl-(2-2*cl)*Q(".272"), lo-2*Q(".272"))
+    joint_rates(cl, ch, el, eh, gap, gl)
+
+
+def joint_rates(cl, ch, el, eh, gap, gl):
+    # (41) and the limiting caps. Each new root uses all preceding
+    # brackets, including their effect on the common rows.
+    def decay(x):
+        lo, hi = exp_bounds(x)
+        return 1-1/lo, 1-1/hi
+
+    common = [Q(1, 3) + e/16 + e**2/384 for e in (el, eh)]
+    vl, vh = [e/16 + e**2/128 for e in (el, eh)]
+    al, ah = common[0]+vl, common[1]+vh
+    delta = Q(".00001")
+    width = 1-2*delta
+    assert ch*ah < 1
+    brackets = [(".37090781184", ".37090781186"),
+                (".40877312093", ".40877312096"),
+                (".44230229166", ".44230229170")]
+    rates, profiles = [], []
+    total_l = total_h = Q(0)
+    for p, (l, h) in zip((1, 2, 4), brackets):
+        l, h = Q(l), Q(h)
+        ul, uh = common
+        kl = ul*decay(l)[0]+p*vl*decay(l/p)[0]
+        kh = uh*decay(h)[1]+p*vh*decay(h/p)[1]
+        assert l+2*ch*(uh*decay(l)[1]+p*vh*decay(l/p)[1]) < cl
+        assert h+2*cl*(ul*decay(h)[0]+p*vl*decay(h/p)[0]) > ch
+        assert 0 < kl < kh < Q(1, 4)
+        total_l += kl
+        total_h += kh
+        rates.append((width*total_l, width*total_h))
+        common = ul/exp_bounds(h)[1], uh/exp_bounds(l)[0]
+        profiles.append((*common, vl/exp_bounds(h/p)[1], vh/exp_bounds(l/p)[0]))
+
+    assert total_h < min(el/2, el/4+el**2/8)*(1-6*delta)
+    assert gl > rates[0][1]
+    lo, hi = rates[-1]
+    assert 5*cl > 2+2*ch*ah*decay(Q(2))[1]
+    assert width*al*decay(Q(2))[0] > hi
+    log_lo = 3*cl-log_bounds(Q(32, 31))[1]
+    log_hi = 3*ch-log_bounds(Q(32, 31))[0]
+    assert Q(".2974419") < lo/(3*ch) < hi/(3*cl) < Q(".2974420")
+    assert Q(".3020536") < lo/log_hi < hi/log_lo < Q(".3020537")
+    for m, (rate, upper) in enumerate(rates, 1):
+        bottom = Q([".2324419", ".4375703", ".6185130"][m-1])
+        assert bottom < rate < upper < bottom + Q(1, 10**7)
+        assert gap+(2-(3-m)*cl)*Q(".3066") < rate
+        if m < 3:
+            assert rate/(m*ch) > hi/(3*cl)
+            assert rate/(log_hi-(3-m)*cl) > hi/log_lo
+
+    # (46), proceeding from the shortest interval to the longest.
+    left_l = left_h = mass_l = mass_h = Q(0)
+    for (ul, uh, vl, vh), lower in zip(reversed(profiles), (239, 231, 220)):
+        zl = (mass_l + ul*(width-left_h) + vl*width)/(1+2*ch*(uh+vh))
+        zh = (mass_h + uh*(width-left_l) + vh*width)/(1+2*cl*(ul+vl))
+        assert Q(lower, 1000) < zl < zh < Q(lower+1, 1000)
+        right_l, right_h = width-2*ch*zh, width-2*cl*zl
+        assert left_h < right_l < right_h < width
+        mass_l += ul*(right_l-left_h)
+        mass_h += uh*(right_h-left_l)
+        left_l, left_h = right_l, right_h
+
+
+def plane_characters():
+    def sign(u, v):
+        return (-1)**((u & v).bit_count())
+
+    # Wedge coordinates of the 42 pairs of independent vectors.
+    def wedge(x, y):
+        return sum((((x >> a) & (y >> b) ^ (y >> a) & (x >> b)) & 1) << i
+                   for i, (a, b) in enumerate([(1, 2), (2, 0), (0, 1)]))
+
+    points = range(1, 8)
+    pairs = [wedge(x, y) for x in points for y in points if x != y]
+    assert all(pairs.count(u) == 6 for u in points)
+    for f in range(8):
+        assert sum(sign(u, f) for u in pairs) == (42 if f == 0 else -6)
+    for mask in range(128):
+        tests = {u for u in points if mask & (1 << (u-1))}
+        if len(tests) >= 5:
+            assert any(u ^ v in tests for u in tests for v in tests)
+    for g in range(4):
+        forms = [f for f in range(8) if f % (1 << g) == 0]
+        for u in points:
+            assert sum(sign(u, f) for f in forms) == (len(forms) if u < 2**g else 0)
+    for b in range(3):
+        kinds = []
+        for rows in product(range(8), repeat=b):
+            served = {u for u in points if all(r in (0, u) for r in rows)}
+            kinds.append(served)
+        assert kinds.count(set(points)) == 1
+        assert all(kinds.count({u}) == 2**b-1 for u in points)
+
+
+def permanent_survivor():
+    d = 6041
+    points = [(72492, 36493681), (1922764, 5325843119), (30646, 7297129)]
+
+    def cubic(x, twist):
+        return 4*x**3-3*twist*x**2-34*twist**2*x-31*twist**3
+
+    assert d == 7*863 and d % 4 == 1 and d % 431
+    for p in (7, 863, 13, 47, 83):
+        assert all(p % k for k in range(2, isqrt(p)+1))
+    for p, roots in [(7, [5]), (863, [12, 195, 441])]:
+        assert [x for x in range(p) if cubic(x, 1) % p == 0] == roots
+    assert all(y*y == cubic(x, d) for x, y in points)
+    for p, a, row in [(13, 1, "010"), (47, 38, "001"), (83, 62, "100")]:
+        assert cubic(a, d) % p == 0 and (12*a*a-6*d*a-34*d*d) % p
+        assert all((x-a) % p for x, y in points)
+        squares = {i*i % p for i in range(p)}
+        assert ''.join(str(int((x-a) % p not in squares)) for x, y in points) == row
 
 
 def mixed_terms():
@@ -254,6 +368,9 @@ if __name__ == "__main__":
     odd_chains()
     marked_classes()
     false_witness_rate()
+    plane_characters()
+    permanent_survivor()
     print("PASS rational rate brackets, plane cutoffs and mixed terms through 4, "
           "odd nullities through 31 and conditional orders through 36, "
-          "marked classes through height 5 and false-witness rate")
+          "marked classes through height 5, false-witness rate, "
+          "seven plane tests, joint rates, flag profile and D=6041")

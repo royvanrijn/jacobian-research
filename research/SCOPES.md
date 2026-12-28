@@ -68955,7 +68955,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.
 
-**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.272L, H half the two-primary Sha length, or on paths reaching one by depth d. Testing one plane at a time gives geometric survival from n₁=3 with absolute error exp(−0.549290… L+o(L)) under exp(T) weighting. The unrestricted law remains open.
+**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.3066L, H half the two-primary Sha length, or on paths reaching one by depth d. Combining the seven plane tests controls consecutive signed moments below 0.2974419… L and the capped moment through 0.3020536… L. The unrestricted law remains open.
 
 **Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
 
@@ -114482,6 +114482,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal lower count using the existing box and single-plane comparisons. Check the conditioned transposition rows and the use of one sign just after D₂. The checker verifies the row counts and rational margins only.
+
+### ARITH-HECKE-DERIVATIVE-SIGNED-BLOCKS
+
+[Successive signed Selmer moments from the seven planes at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Under exp(T) weighting, on 𝒜={n₁=3,T<y₁L}, (42) gives the block inequality (40) even for b=1 when i+b−1≤(Γ₃/log 8−ε)L for fixed ε>0, Γ₃=0.6185130… in (41). On U, (43) bounds survival by exp(o(L))(8^(−j)+exp(−Γ₃L)). Both (37) and the stronger (18) with H⁺ inside U hold through cap floor(Γ₃L/log(31/4)). The cut H≤0.3066L works in (3), also in union with R. The block and moment thresholds are sharp for abstract continuations respecting the individual plane tests. The original cap is open for actual twists. With no height limit D=6041 forces eventual block ratio 8^b at fixed large X.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using (24) on the zero history, a joint count on three- and four-tuples, and a nested flag for sharpness. Finite checks cover the signs, row counts, rates, flag intervals and the three Kummer images at 6041. No check of the asymptotic comparison or the remaining tail.
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 
