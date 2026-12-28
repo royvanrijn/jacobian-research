@@ -221,6 +221,30 @@ def differential_descent():
     zero(cancel(linear.subs(n, 0)), "linear jet with n zero")
     signs(polynomial.subs(t, -3-s), 1, s)
 
+    # The pure quintic and the first mixed power, before specializing W.
+    left, right = kernels(t, m, q)
+
+    def weighted(operator, expr):
+        return operator.subs(q, 0)*expr+diff(operator, q)*(5*m*expr-D0(expr))
+
+    zero(G2-weighted(left, W**5)-weighted(right, W*(R-W**2)**2), "quintic kernel")
+    for j in (0, 1):
+        perturb = (h+c)/3-c-j
+
+        def changes(pairs, start):
+            values = [start]
+            for i in range(2):
+                v0 = values[-1]
+                values.append(expand(D0(v0)+(j-d)*v0+perturb*diff(pairs[i][0], R)))
+            return values
+
+        u, v0 = mixed(t, j, q)
+        predicted = u.subs(q, 0)*W**2+diff(u, q).subs(q, 0)*2*W*W1-D0(2*W*W1)+v0*R
+        zero(G(changes(f, 0), changes(y, -W**2))-predicted, "mixed kernel")
+
+    constant = G([f0, 0, 0], [y0, 0, 0]).subs(low)
+    boundary_resultant(cancel(f0), cancel(constant), cancel(linear/n))
+
     # Make the 33 columns as actual formal differential monomials.
     fs, ys = symbols("f0:4"), symbols("y0:4")
     columns = []
@@ -294,6 +318,187 @@ def differential_descent():
     for p in U:
         zero(diff(p, W1), "highest jet of U")
     zero(separator(diff(p, W) for p in U)-1620*(t+1)**2, "next grade of U")
+
+
+def kernels(t, m, q):
+    """Quintic coefficients at deficit q from 5m."""
+    a5 = 9*(t+1)*((312*t+228)*(q-5*m)+450*t**3+375*t**2+800*t+560)/80
+    b5 = 3*(t+1)*((72*t+44)*(q-5*m)+126*t**3+165*t**2+288*t+144)/16
+    return a5-b5, b5
+
+
+def mixed(t, j, s):
+    """Coefficient on W^2 and R at x^s in the z M_j term."""
+    return ((6*j**2+j*(9*t**2+22*t-8)+216*t**4+741*t**3+882*t**2+420*t+72
+             + s*(2*j+33*t**2+52*t+28))/4-s**2,
+            -(3*t**2+4*t+4-2*j)*(33*t**2+54*t+24-2*j)/8)
+
+
+def strip(t, m, rows, shift, N, B, slope, linear=False):
+    """Solve the quintic rows. Return normalized W and cubic coefficients.
+
+    Each entry in rows is (slot, deficit). Ordinarily they agree. For
+    linear response the slots 3,4,5 stand for p-1,p,p+1, with products
+    of two late entries discarded and purely early products omitted there.
+    """
+    one = t**0
+    c = 3*t*(t+2)/2
+    g = c+2*m
+    hpc = 3*(3*t+2)*(t+1)
+    rho = hpc/g
+    kappa = rho-1
+    w, square, rem, fourth, pair, cubic = ([] for _ in range(6))
+    for i, q in rows:
+        def product(v, u):
+            return sum(v[l]*u[i-l] for l in range(i+1)
+                       if not linear or i < 3 or l >= 3 or i-l >= 3)
+
+        def evaluate(value):
+            w[i] = value
+            square[i] = product(w, w)
+            rem[i] = (hpc/(g-q)-1)*square[i]
+            fourth[i] = product(square, square)
+            pair[i] = product(rem, rem)
+            cubic[i] = -product(w, rem)
+            return left*product(w, fourth)+right*product(w, pair)
+
+        left, right = kernels(t, m, q)
+        for v in (w, square, rem, fourth, pair, cubic):
+            v.append(0*one)
+        if i == 0:
+            leading = evaluate(one)
+            continue
+        constant = row = evaluate(0*one)
+        if i == 1 and slope:
+            row += leading
+        for j, scale in ((1, N), (0, -3*B/4)):
+            l = i-shift+j
+            if l >= 0 and scale:
+                u, v = mixed(t, j, 2*m-l)
+                row += scale*(u*square[l]+v*(rem[l]+square[l]))
+        pivot = 5*left+right*kappa*(kappa+4*(hpc/(g-q)-1))
+        if not pivot:
+            raise ArithmeticError("zero quintic pivot")
+        solved = evaluate(-row/pivot)
+        if solved+row-constant:
+            raise ArithmeticError("quintic row did not cancel")
+    return w, cubic
+
+
+def finite_strips():
+    from sympy import GF, primerange, sqrt_mod
+    # Equality at p=3, then the linear G cases below |t|=24.
+    for p, r in [(3, 0)]+[(i, 1) for i in range(3, 87)]:
+        m, d = 2*p-r, 5*p-3*r
+        prime, roots = next((l, roots) for l in primerange(1000003, 1001000)
+                            if (roots := sqrt_mod(4*d*pow(3, -1, l), l, all_roots=True)))
+        if len(roots) != 2 or roots[0] == roots[1]:
+            raise ArithmeticError("need two distinct leading roots")
+        for root in roots:
+            t = GF(prime)(root)
+
+            def solve(N, B):
+                last = p+2 if r else 2*p
+                return strip(t, m, enumerate(range(last+1)), p, N, B, r)[1]
+
+            if not r:
+                if not solve(0*t, t**0)[2*p]:
+                    raise ArithmeticError("equality cubic")
+                continue
+            base = solve(0*t, 0*t)
+            unit = solve(t**0, 0*t)
+            N = base[p-1]/(t/2+base[p-1]-unit[p-1])
+            v, w = solve(N, 0*t), solve(N, t**0)
+            if v[p-1] != t*N/2:
+                raise ArithmeticError("failed linear boundary equation")
+            if not (v[p+1]*w[p+2]-v[p+2]*w[p+1]):
+                raise ArithmeticError(f"affine cubic rows at p={p}, t={root} mod {prime}")
+
+
+def large_strips():
+    from sympy import QQ
+    from sympy.polys.fields import field
+    _, T = field("T", QQ)
+    p = (3*T**2+12)/20
+    m = 2*p-1
+
+    def response(N, B):
+        rows = enumerate((0, 1, 2, p-1, p, p+1))
+        return strip(T, m, rows, 4, N, B, True, linear=True)[1][3:]
+
+    alpha = response(T**0, 0*T)
+    beta = response(0*T, T**0)[1:]
+    for value, (low, high, scale) in zip(alpha+beta, [
+            (-1, 1, 4), (-1, 1, 8), (-1, 1, 8), (-16, -12, 100), (-1, 1, 900)]):
+        for v in (scale*value-low, high-scale*value):
+            check_signs(v.as_expr().subs(symbols("T"), t), 24, "linear response")
+
+
+def check_signs(value, shift, label):
+    """Both half-lines |t| >= shift. Test the numerator and denominator separately."""
+    from sympy import cancel
+    numerator, denominator = cancel(value).as_numer_denom()
+    for sign in (-1, 1):
+        direction = 1
+        for pol in (numerator, denominator):
+            coeffs = Poly(pol.subs(t, sign*(t+shift)), t).all_coeffs()
+            if coeffs[-1] == 0 or any(a*coeffs[-1] < 0 for a in coeffs):
+                raise ArithmeticError(f"unresolved sign for {label}, sign {sign}")
+            direction *= 1 if coeffs[-1] > 0 else -1
+        if direction != 1:
+            raise ArithmeticError(f"failed {label}")
+
+
+def strip_bounds():
+    from sympy import Rational
+    d = 3*t**2/4
+    for r in (0, 1):
+        m = (2*d+r)/5
+        p = 3*m-d
+        g = 3*t*(t+2)/2+2*m
+        rho = 3*(3*t+2)*(t+1)/g
+        kappa = rho-1
+
+        def data(q):
+            a5, b5 = kernels(t, m, q)
+            total = a5+b5*kappa**2
+            pivot = 5*a5+b5*kappa*(kappa+4*(rho*g/(g-q)-1))
+            return total, b5, pivot
+
+        # The pivot times g-q is quadratic in q. Bernstein coefficients on [0,m].
+        v0, vm, vh = [(g-q)*data(q)[2] for q in (0, m, m/2)]
+        for term in (v0, vm, 2*vh-(v0+vm)/2):
+            check_signs(term, 3, "quintic pivot")
+        u, v = mixed(t, 1, 2*m)
+        q = p-1
+        det = t*data(q)[2]/2 + (u+rho*v)*(3-rho-2*rho*g/(g-q))
+        check_signs(t*det, 3, "linear jet determinant")
+    # The remaining bounds concern r=1 only.
+    check_signs(kappa, 24, "cubic weight")
+    check_signs(Rational(1, 8)-rho*(p+1)/(kappa*(g-p-1)), 24, "multiplier")
+    for q in (0, p+1):
+        total, b5, _ = data(q)
+        for v in (total, b5, 3*total-2*b5*kappa**2):
+            check_signs(v, 24, "quintic weights")
+    check_signs(6*data(0)[0]-data(1)[2], 24, "initial cubic coefficient")
+
+
+def boundary_resultant(f0, g0, g1):
+    """The box in (83), parametrized by two positive variables."""
+    from sympy import resultant
+    X, Y, s = symbols("X Y s")
+    first = (f0.subs(a, 1)-X).as_numer_denom()[0]
+    second = (t*g0.subs(a, 1)+Y*g1.subs(a, 1)).as_numer_denom()[0]
+    res = Poly(resultant(first, second, b), t, X, Y)
+    nx, ny = res.degree(X), res.degree(Y)
+    box = Poly(sum(v*t**i*(-9-5*X)**j*(50*(1+X))**(nx-j)
+                   * (1-Y)**k*(4*(1+Y))**(ny-k)
+                   for (i, j, k), v in res.terms()), t, X, Y)
+    for sign in (-1, 1):
+        shift = Poly(sum(v*sign**i*(s+24)**i*X**j*Y**k
+                         for (i, j, k), v in box.terms()), s, X, Y)
+        if shift.TC() == 0 or any(v*shift.TC() < 0 for v in shift.coeffs()):
+            raise ArithmeticError("boundary resultant")
 
 
 def index_two():
@@ -389,6 +594,9 @@ if __name__ == "__main__":
     jets()
     descent()
     differential_descent()
+    strip_bounds()
+    large_strips()
+    finite_strips()
     index_two()
     dyadic()
-    print("GGV jets, cubic and differential descents, rank, resultant, parity and lifted balance checks passed.")
+    print("GGV jets, descents, rank, both extremal exclusions, parity and lifted balance checks passed.")

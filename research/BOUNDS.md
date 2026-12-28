@@ -821,8 +821,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | JAC-PLANE-TOTAL-DEGREE-174 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 175 |  |
 | JAC-PLANE-TOTAL-DEGREE-179 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 180 |  |
 | JAC-PLANE-TOTAL-DEGREE-185 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 186 |  |
-| JAC-PLANE-GGV-LARGEST-INDEX | proved | largest intermediate index m divided by d | Characteristic-zero (40)–(41), degrees 2d,d, d ≥ 10, k nonzero | lower: 2/5 |  |
-| JAC-PLANE-GGV-LARGEST-INDEX | proved | largest intermediate index m divided by d | Characteristic-zero (40)–(41), degrees 2d,d, d ≥ 10, k nonzero, b=a | lower: strictly greater than 2/5 |  |
+| JAC-PLANE-GGV-LARGEST-INDEX | proved | largest intermediate index m divided by d | Characteristic-zero (40)–(41), degrees 2d,d, d ≥ 10, k nonzero | lower: (2d+2)/(5d) |  |
 | JAC-PLANE-GGV-LARGEST-INDEX | proved | largest intermediate index m divided by d | Characteristic-zero (40)–(41), degrees 2d,d, d ≥ 10, k nonzero, a=n=0 | lower: 3/7 |  |
 | HESSIAN-FIRST-SOURCE-FIELD | proved | first-source-velocity-generator-count-over-full-target-normalization | actual complex plane Keller map in a generic monic source direction | upper: 2 |  |
 | HESSIAN-FIRST-SOURCE-FIELD | proved | first-source-derivative-generator-count-over-full-target-normalization | complex polynomial Keller map in n variables; {"n": "positive source dimension"} | upper: n^2 |  |

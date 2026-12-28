@@ -34285,7 +34285,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
-**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires a largest intermediate index m ≥ 2d/5 for d ≥ 10, strictly if b=a. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
+**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 
 ### JACOBIAN-MONODROMY
 
@@ -42467,7 +42467,7 @@ Tracked obligations from the catalogue:
 
 [The largest intermediate index in the cubic and quadratic chart](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
 
-**Exact scope:** For characteristic-zero (40)–(41) with degrees 2d,d, d ≥ 10 and k nonzero, the largest m < d with uₘ nonzero satisfies m/d ≥ 2/5 for both leading roots. The inequality is strict if b=a. Equality 5m=2d+1 requires n nonzero. If a=n=0 then m/d ≥ 3/7. No nonzero finite scalar combination of the four types (73) and M times derivatives of f passes all three formal tests (74), for DM=jM with j=0 or 1. This leaves other eliminations and eventual vanishing open.
+**Exact scope:** For characteristic-zero (40)–(41) with degrees 2d,d, d ≥ 10 and k nonzero, the largest m < d with uₘ nonzero satisfies 5m ≥ 2d+2 for both leading roots and arbitrary a,b,n. The Laurent coefficients of G and f exclude both 5m=2d and 5m=2d+1. If a=n=0 then m/d ≥ 3/7. No nonzero finite scalar combination of the four types (73) and M times derivatives of f passes all three formal tests (74), for DM=jM with j=0 or 1. Eventual vanishing remains open.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -42475,7 +42475,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 expansion of (67)–(72), coefficient signs, the rank minor and 39 cancellation equations, constant and linear jets, and the two derivative grades. The estimates, polarization and argument for all finite derivative orders are written proofs.
+**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of (67)–(74), both kernels in (76), the pivots, 170 modular nonvanishings, the uniform rational bounds and the boundary resultant. The Laurent cutoffs, induction (79), modular lifting of nonvanishing and all-order derivative obstruction have written proofs.
 
 ### Supporting statements and targets
 

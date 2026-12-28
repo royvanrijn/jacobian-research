@@ -14,8 +14,10 @@ The following restrictions apply to a solution with \(k\ne0\).
 * [Descending from infinity](#descending-from-the-leading-coefficient)
   determines \(A\) for each \(u\) and leading root. For \(d\ge10\),
   the [largest index](#a-bound-from-the-largest-intermediate-index)
-  \(m<d\) present in \(u\) satisfies \(m/d\ge2/5\), strictly for
-  \(b=a\). If \(a=n=0\) then \(m/d\ge3/7\). The second step has a
+  \(m<d\) present in \(u\) satisfies
+  [\(5m\ge2d+2\)](#excluding-the-two-extremal-indices) by comparing
+  the Laurent tails of two polynomials with their boundary values.
+  If \(a=n=0\) then \(m/d\ge3/7\). The second cancellation has a
   [limit at every derivative order](#why-more-derivatives-alone-do-not-continue-the-second-step)
   for general boundary values.
 * At 3, for \(3\mid j\), a nonzero constant requires \(a\ne0\)
@@ -289,8 +291,9 @@ For either leading root put \(m=\max\{i<d:u_i\ne0\}\). Then
     5m>2d\ \text{if }b=a,\qquad
     7m\ge3d\ \text{if }a=n=0.\quad}                              \tag{66}
 \]
-Also \(5m=2d+1\) requires \(n\ne0\). For example \(d=80\) now
-requires \(m\ge32\), or \(m\ge33\) at the strict boundary.
+This first comparison also shows that \(5m=2d+1\) requires
+\(n\ne0\). The [two extremal cases](#excluding-the-two-extremal-indices)
+are excluded below by retaining the negative coefficients.
 
 When the cubic term can be absorbed in \(A\), the first step
 introduces two polynomials \(f,Y\). A differential combination
@@ -302,7 +305,7 @@ proposition identifies an obstruction to making this second
 cancellation universal.
 
 For comparison, (7) on p. 3 of the 12 December 2026 draft
-[Reading the Jacobian equation from both ends](https://www.davidazofeifa.com/blog/the-jacobian-conjecture-for-n-2/abel-coefficients.pdf?v=86719E8A901B1BD1CC972A49)
+[Reading the Jacobian equation from both ends](https://www.davidazofeifa.com/blog/the-jacobian-conjecture-for-n-2/abel-coefficients.pdf?v=897D073F9A25FF41113020DE)
 requires both \(2d-2,2d-1\) in the semigroup of gaps in the strict
 model, by the weights of the descending pivots. For example, take
 \(d=18\) with positive intermediate indices two through seven.
@@ -676,6 +679,352 @@ All derivatives must be on one factor to contribute. In contrast
 the same functional on \(\partial_W\) of the pair of \(U\) gives
 \(1620(t+1)^2\) by (70). Hence \(A_*=0\), contradicting the
 presence of an order-\(N\) term. \(\square\)
+
+## Excluding the two extremal indices
+
+**Theorem (exclusion of both extremal indices).**
+For every characteristic-zero solution of (40)–(41) with \(d\ge10\)
+and \(k\ne0\), for either leading root and arbitrary \(a,b,n\),
+\[
+                         \boxed{5m\ge 2d+2}.                     \tag{75}
+\]
+The bound \(7m\ge3d\) at \(a=n=0\) still applies. In particular
+\(d=80+96s\) requires \(m\ge\lceil(162+192s)/5\rceil\).
+The equalities \(5m=2d,2d+1\) could occur arithmetically only at
+\(s\equiv0,2\bmod5\), respectively. Both are excluded, including
+\(m=32\) at \(d=80\). No place or radius condition enters (75).
+
+The key is to read **negative** Laurent coefficients of the polynomials
+\(G,f\) in (67)–(69). At equality \(G\) is constant. Its vanishing
+tail forces a gap, and the linear jet of \(f\) extends the gap through
+the first possible contribution from \(n\). One step above equality
+\(G\) is linear. Without the two boundary terms the same tail forces
+a series whose cubic coefficients have a sign and a lower bound on
+consecutive ratios. Restoring those terms gives bounds incompatible
+with the values of \(G,f\) at zero.
+
+### Two simultaneous coefficient equations
+
+*Proof.* By (66) take \(\eta=5m-2d\in\{0,1\}\). Write
+\[
+ p=3m-d,\quad m=2p-\eta,\quad d=5p-3\eta,\quad
+ g=c+2m,\quad \rho=(h+c)/g,\quad \kappa=\rho-1 .
+\]
+Thus \(p\ge2\) for equality and \(p\ge3\) for \(\eta=1\).
+Use the monic normalization and letters of (67). With \(y=1/x\) set
+\[
+ U=W_m,\quad W=Ux^m w(y),\quad w(0)=1,\qquad
+ N=n/(2U^3),\quad B=a^2/U^3 .
+\]
+Write \([i]\) for \([y^i]\), with negative subscripts zero. Define
+\[
+ S=w^2,\qquad R_i^*=\frac{h+c}{g-i}S_i,\qquad
+ T=R^*-S,\qquad F=-wT ,
+\]
+using only the coefficients needed below. Here \(R_i^*\) is the
+coefficient of \(R\) at \(2m-i\), divided by \(U^2\), through the
+range used, by the equation for \(DR\).
+
+For a deficit \(i\) put
+\[
+\begin{aligned}
+ b_i'&=\tfrac{3(t+1)}{16}
+  \big((72t+44)(i-5m)+126t^3+165t^2+288t+144\big),\\
+ a_i'&=\tfrac{9(t+1)}{80}
+  \big((312t+228)(i-5m)+450t^3+375t^2+800t+560\big)-b_i',\\
+ \Delta_i&=a_i'+b_i'\kappa^2 .
+\end{aligned}
+\]
+For \(j=0,1\) set \(C_{j,l}=0\) for \(l<0\), and otherwise
+\(C_{j,l}=u_j(2m-l)S_l+v_jR_l^*\), where
+\[
+\begin{aligned}
+ 4u_j(s)={}&6j^2+j(9t^2+22t-8)+216t^4+741t^3+882t^2+420t+72\\
+           &+s(2j+33t^2+52t+28)-4s^2,\\
+ 8v_j={}&-(3t^2+4t+4-2j)(33t^2+54t+24-2j).
+\end{aligned}
+\]
+The two coefficient identities on a solution are
+\[
+\begin{aligned}
+ \frac{[x^{\eta-i}]G}{U^5}
+   &= a_i'[i]w^5+b_i'[i](wT^2)
+      +N C_{1,i-p+1}-\tfrac34 B C_{0,i-p},\\
+ \frac{[x^{p-i}]f}{U^3}&=F_i .
+\end{aligned}                                                     \tag{76}
+\]
+They hold for \(0\le i\le m\) with \(i<3p-\eta-2\).
+In particular \(F_{p-1}=tN/2\) by the linear jet, and \(F_i=0\)
+for \(i>p\) in range.
+
+To verify (76), in \(G\) use the parameter-free second power of \(z\)
+and the terms linear in \(M\) in the first power. For the former,
+(70) gives exactly
+\[
+ a'_{5m-D_0}W^5+b'_{5m-D_0}\big(W(R-W^2)^2\big),
+\]
+where the affine polynomials act as operators. For the latter, the
+coefficient of \(zM_jx^j\), with \(M_j=[x^j]M\), is
+\(u_j(D_0)W^2+v_jR\). This follows by the perturbation rule after
+(74) starting at \(0,-W^2\). Both expansions are checked on
+independent jets. Replacing \(D_0\) by \(D\) in the first display
+costs at least \(2m-p=d-m\) indices by the \(DR\) equation.
+The same minimum loss applies to using \(R^*\), replacing \(1/V\)
+by \(x^{-d}\) in each retained power, or taking the next power in
+(68). In the second power a parameter costs at least \(2m-1\).
+In the first power \(M_jx^j\) costs \(p-j\) relative to \(5m-2d\),
+and \(L,K\) or two factors of \(M\) cost at least
+\(\eta+d-m-2=3p-\eta-2\). In \(f\) the only term needed is
+\(x^{-d}(W^3-WR)\). These losses justify the stated cutoff, since
+\(d-m=3p-2\eta\).
+
+### The forced support and the linear jet
+
+For \(i>0\) the coefficient of \(w_i\) in the first row and in
+\(F_i\), respectively, is
+\[
+ L_i=5a_i'+b_i'\kappa\big(\kappa+4((h+c)/(g-i)-1)\big),
+ \qquad P_i=3-\rho-2(h+c)/(g-i).
+\]
+In both cases
+\[
+ L_i>0\quad(0\le i\le m),\qquad
+ t\big(tL_{p-1}/2+C_{1,0}P_{p-1}\big)>0 .                       \tag{77}
+\]
+The signs refer to either real value of \(t\). Here and in the
+estimates below the [checker](verify_ggv_free_boundary.py) gives
+exact polynomial sign certificates. For (77) set \(d=3t^2/4\)
+and \(m=(2d+\eta)/5\). For the quadratic \(v(i)=(g-i)L_i\)
+test its three Bernstein coefficients
+\(v(0),\,2v(m/2)-(v(0)+v(m))/2,\,v(m)\).
+For each of these and the second expression in (77), cancel the
+fraction and substitute \(t=\pm(3+s)\). Numerator and denominator
+each have one coefficient sign, equal to each other, with nonzero
+constants. All original divisors are nonzero since \(c>0\).
+
+If \(G\) is a monomial, \(w_i=0\) for \(0<i<p-1\) by (76)–(77).
+The row at \(i=p-1>0\) then gives
+\[
+ L_{p-1}w_{p-1}+C_{1,0}N=0,\qquad P_{p-1}w_{p-1}=tN/2 .
+\]
+Thus \(N=w_{p-1}=0\). This rules out a monomial when \(\eta=1\)
+by (72) and the linear jet of \(G\).
+
+For \(\eta=0\) we must have a monomial. Now the only shift in (76)
+is \(p\), so induction forces all deficits through \(2p-1\) to be
+multiples of \(p\) whenever the coefficient is nonzero. Thus
+\(u\in \mathbb F[x^p]\) over the coefficient field \(\mathbb F\), by the diagonal
+change from \(u\) to \(W\). The descending pivots (58) give
+\(A\in \mathbb F[x^p]\) too. Indeed \(n=0\), \(p\mid d\), and neither
+\(\ell\) nor \(k\) enters through offset \(2d\).
+Unless \(p=3\), (41) now gives \(k=0\).
+
+At \(p=3,\eta=0\) we have \(B\ne0\) by the \(a=n=0\) part of
+(66). Row \(2p=6\) is available in (76). The coefficient
+\(F_6\) is a scalar times \(B^2\) since the only shift is three
+and the rows are triangular. The finite check below gives a nonzero
+scalar for both roots, contradicting \(F_6=0\).
+
+### The case of a linear polynomial
+
+Thus \(\eta=1\) and both coefficients of \(G\) are nonzero.
+Rescale \(x\) by \(-G(0)/[x]G\), keeping \(u\) monic as above.
+Indeed with scale \(s\) the new polynomial is \(s^{-3d}G(sx)\)
+by (69), so it is proportional to \(x-1\). Reuse the letters for these
+data. The left side of the first row in (76) is now
+\([i](\Delta_0(1-y))\), so \(w_1=-\Delta_0/L_1\).
+The recurrence fixes every entry in range once \(N,B\) are fixed.
+
+First suppose \(3\le p\le86\). Solve for \(N\) from
+\(F_{p-1}=tN/2\), which is linear with nonzero pivot by (77).
+Then \(F_{p+1},F_{p+2}\) are affine in \(B\), since a factor of
+\(B\) costs \(p\) indices and \(p+2<2p\). Both rows are in range
+even for \(p=3\). The determinant
+\[
+ F_{p+1}(0)F_{p+2}(1)-F_{p+2}(0)F_{p+1}(1)                      \tag{78}
+\]
+is nonzero for both roots at each of these 84 indices, so the two
+negative coefficients cannot both vanish.
+
+Here are the finite certificate details. For each \(d\), use the first
+prime in \([1000003,1001000)\) for which \(3t^2=4d\) has two
+roots, and evaluate (76) at both. Start at \(w_0=1\), set \(w_i=0\)
+temporarily and subtract the first-row residual divided by \(L_i\)
+to get \(w_i\). For (78) evaluate \(F_{p-1}\) at \(N=0,1\) with
+\(B=0\) to solve the linear equation. Recompute the rows with this
+same \(N\) at \(B=0,1\). For the equality case use \(N=0,B=1\)
+and a constant right side to obtain the scalar \(F_6\).
+All divisions succeed and all 170 tests are nonzero in
+[finite_strips](verify_ggv_free_boundary.py). This detects nonzero
+characteristic-zero values because these are fixed rational
+expressions in \(t\). The product of their two evaluations is
+rational and reduces to a nonzero product, including when both
+roots are rational. No reduction of a hypothetical solution is used.
+For example at \(d=12,t=4\) modulo \(1000003\), \(N=140345\)
+and the two columns in (78) are \((934877,10706)\) and
+\((153304,339111)\), giving determinant \(855571\).
+At \(d=15\) the two values of \(F_6\) for \(B=1\) are
+\(128201,630376\) at \(t=84825,915214\) modulo \(1000039\).
+
+### A sign estimate independent of the length
+
+It remains to consider \(p\ge87\), equivalently \(|t|\ge24\)
+in the linear case. First solve the first row of (76) with \(N=B=0\),
+keeping its prescribed right side. Denote the resulting cubic
+coefficients by \(F_i^\circ\). We claim
+\[
+ F_i^\circ>0\quad(1\le i\le p+1),\qquad
+ F_{i+1}^\circ\ge F_i^\circ/4\quad(2\le i\le p).                \tag{79}
+\]
+We work only through \(p+1\), in the real field generated by \(t\).
+Temporarily use \(w\) for this auxiliary series. Put
+\[
+ \Theta=y\,d/dy,\quad Z=1-w^3,\quad
+ \lambda_i=\frac{\rho}{\kappa}\frac{i}{g-i},\quad
+ J_i=\lambda_i[i](1-w^2),\quad H_*=wJ,\quad
+ K_i=\frac{b_i'\kappa^2}{\Delta_i}.
+\]
+In this range
+\[
+ \kappa>0,\quad \Delta_i>0,\quad 0<K_i<3/2,\quad
+ 0\le\lambda_i<1/8,\quad 6\Delta_0>L_1.
+\]
+For \(\Delta_i,b_i',3\Delta_i-2b_i'\kappa^2\) it suffices to check
+both endpoints by affinity, and for \(\lambda_i\) only the upper
+endpoint by monotonicity. The same coefficient sign test as in
+(77), now with \(t=\pm(24+s)\), verifies these inequalities.
+
+We have \(T=\kappa(w^2-J)\), so \(F_i^\circ=\kappa[i](Z+H_*)\)
+at positive indices. The first equation becomes, for \(i\ge2\),
+\[
+  0=[i]\left((1-Z)^{5/3}-2K_i(1-Z)J+K_i H_*^2/w\right).
+                                                                    \tag{80}
+\]
+We can read the sign of the last term from
+\[
+ (g-\Theta)H_*=\frac{2\rho}{3\kappa}\Theta Z
+                 +\tfrac13(\Theta Z)(1-Z)^{-2/3}J .
+\]
+Indeed \((g-\Theta)J=(\rho/\kappa)\Theta(1-w^2)\).
+Thus each coefficient of \(H_*\) is a polynomial with nonnegative
+coefficients in \(Z_1,Z_2,\ldots\), using \(g-i>0\) and the
+positive coefficients of \(1-(1-Z)^{2/3}\). The same holds for
+\(H_*^2/w=H_*^2(1-Z)^{-1/3}\), which has no linear term.
+
+The nonlinear terms of \(-(1-Z)J\) are also nonnegative.
+Write \(1-(1-Z)^{2/3}=\sum_{l\ge1}c_l Z^l\).
+For \(l\ge2\) and \(i_1+\cdots+i_l=i\) with all \(i_j>0\),
+the symmetrized coefficient in the ordered sum is
+\[
+ c_{l-1}\frac1l\sum_{j=1}^l\lambda_{i-i_j}-c_l\lambda_i .
+\]
+Convexity of \(v/(g-v)\) bounds the average divided by \(\lambda_i\)
+from below by
+\[
+ \frac{1-1/l}{1+i/(l(g-i))}
+ \ \ge\ 1-\frac{1+i/(g-i)}{l}
+ \ >\ 1-\frac{5}{3l}=\frac{c_l}{c_{l-1}},
+\]
+since \(i/(g-i)<1/8\). Finally all nonlinear coefficients of
+\((1-Z)^{5/3}\) are positive, starting with \(5/9\).
+Restoring the linear term in (80) therefore gives
+\[
+ (5/3+4K_i\lambda_i/3) Z_i\ \ge\ (5/9)[i]Z^2
+\]
+whenever the preceding coefficients are nonnegative.
+Since \(Z_1=3\Delta_0/L_1>1/2\) and the multiplier is at most \(23/12\),
+induction gives \(Z_2\ge Z_1/8\) and
+\(Z_{i+1}\ge Z_i/4\) for \(i\ge2\).
+Consequently consecutive positive-index coefficients of \(\Theta Z\)
+have ratio at least \(1/4\), including the step from one
+to two. Multiplication by a series with nonnegative coefficients
+preserves this lower ratio when the first factor has zero constant,
+by shifting its index in the convolution. The displayed equation for
+\(H_*\) and the increasing multipliers \(1/(g-i)\) give the same
+bound for \(H_*\). This proves (79).
+
+### Returning to the actual solution
+
+Through \(p+1\) the two shifts \(p-1,p\) in (76) can occur at
+most once. Thus for the actual cubic coefficients we have
+\[
+ \begin{aligned}
+ tN/2=F_{p-1}&=F_{p-1}^\circ+\alpha_0 N,\\
+ F_p&=F_p^\circ+\alpha_1 N+\beta_0 B,\\
+ 0=F_{p+1}&=F_{p+1}^\circ+\alpha_2 N+\beta_1 B ,
+ \end{aligned}                                                    \tag{81}
+\]
+with
+\[
+ |\alpha_0|<1/4,\quad |\alpha_1|,|\alpha_2|<1/8,\qquad
+ -16/100<\beta_0<-12/100,\quad |\beta_1|<1/900 .                \tag{82}
+\]
+Here is a short way to reproduce the rational functions in (82).
+Use (76) first at \(0,1,2\), then keep only the linear changes at
+\(p-1,p,p+1\) for \((N,B)=(1,0),(0,1)\) separately. In a product
+the change in slot \(p-1+j\) uses just one changed factor, with
+remaining indices summing to at most \(j\le2\). For the mixed
+terms use the unchanged series. Divide each residual by \(-L_i\)
+as before. This six-slot calculation is
+[large_strips](verify_ggv_free_boundary.py) with
+\(p=(3t^2+12)/20\). On subtracting each endpoint in the required
+direction, the numerator and denominator pass the coefficient
+sign test at \(t=\pm(24+s)\).
+
+Let \(E=F_{p+1}^\circ>0\). The first equation forces \(N\) into
+the real field generated by \(t\), with
+\[
+ |N|\le16E/(|t|/2-1/4)<2E,\qquad |tN|<34E .
+\]
+The last equation forces \(\beta_1 B\) real and of magnitude
+greater than \(3E/4\). Thus \(B\) is real and \(|B|>675E\), in
+particular \(a\ne0\). This argument does not assume the original
+solution is real. Using \(F_p^\circ\le4E\) now gives
+\[
+ X=F_p/B,\qquad Y=2tN/B,\qquad
+             -9/50<X<-5/50,\quad |Y|<1/4 .                      \tag{83}
+\]
+Indeed \(|X-\beta_0|<(4+1/4)/675\).
+
+For the contradiction put \(b_*=b/a\). Define polynomials
+\(\phi(b_*),\gamma(b_*),\psi(b_*)\) by evaluating \(f(0),G(0),[x]G\)
+at \(a=1,b=b_*,n=1\) using (67) and (69). For this evaluation alone write
+\[
+\begin{gathered}
+ v_0=H(b_*-1/2)/(H-d),\quad \omega_0=b_*-1/2-v_0,\quad
+ r_0=(1+t)b_*(b_*-2)-v_0^2+3/4,\\
+ \phi=(cr_0-(h+c)\omega_0^2+3((h+c)/3-c)/4)/e,\\
+ y_0=v_0\phi-\omega_0^3+\omega_0r_0+1/4,\quad
+ y_1=v_0t/4+\omega_0(t+1/2)-1/4,\\
+ \gamma=(d-2h)(d+2c)y_0-T(0,d)\omega_0\phi,\\
+ \psi=(d+1-2h)(d+1+2c)y_1-T(0,d+1)\omega_0t/4 ,
+\end{gathered}
+\]
+where the two-argument \(T\) is the symbol of (69).
+The actual values are \(a^2\phi,a^3\gamma,an\psi\).
+Thus \(f(0)=U^3 F_p\) and \(G(0)+[x]G=0\) give the simultaneous
+equations
+\[
+                  \phi-X=0,\qquad t\gamma+Y\psi=0.              \tag{84}
+\]
+Their resultant in \(b_*\) is nonzero throughout (83), even
+allowing a complex common root. To check this, clear the denominators
+in \(t\), take the resultant and substitute
+\[
+ X=\frac{-9-5u}{50(1+u)},\qquad Y=\frac{1-v}{4(1+v)},\qquad
+ t=\pm(24+s).
+\]
+Here \(u,v>0,\ s\ge0\). Clearing the two positive denominators
+to the respective degrees gives a polynomial with nonzero constant
+and all nonzero coefficients of that sign for each choice of sign,
+as verified by [boundary_resultant](verify_ggv_free_boundary.py).
+The contradiction proves (75). \(\square\)
+
+The identities (76) use the termination of two Laurent tails.
+They do not solve the formal cancellation tests (74). For
+\(5m-2d\ge2\) the polynomial part of \(G\) allows further initial
+coefficients, so the one-parameter normalization leading to (80)
+no longer fixes the right side.
 
 ## The exceptional ratio at three
 
@@ -1094,13 +1443,14 @@ give \(Q\) of degree \(3a_{\rm family}-1>2\), outside the involution
 used to derive (40). Even for the quadratic chart it remains to
 exclude or construct polynomial solutions of (40)–(41) with
 \(k\delta\ne0\) for unbounded \(d\). For \(d=80+96s\) and \(n\ne0\), any remaining
-solution must have a higher intermediate coefficient as in the
-descent theorem and avoid (51) at every dyadic place. For example,
+solution must satisfy (75) and avoid (51) at every dyadic place. For example,
 the leading term might first attain the norm strictly after
 \(\nu=\epsilon o\), or the scaled boundary values could be too
 large. The argument at three makes no assumption that \(n\)
-disappears in this degree class. For \(2/5\le m/d<1/2\) it remains to use (67)
-on actual polynomial jets or find a cancellation outside (74).
+disappears in this degree class. Below \(m/d=1/2\) the next case is \(5m=2d+2\).
+Extending (76) to that case would allow a quadratic polynomial
+part in \(G\). A replacement for (79) would have to account for
+the extra coefficient.
 At \(m/d\ge1/2\) the quadratic terms can already reach offset
 \(d\) in the construction of \(V\).
 For \(n=0\), (51) is unavailable and (43) still permits the
@@ -1118,7 +1468,11 @@ The [symbolic checks](verify_ggv_free_boundary.py) cover the jets,
 the change of variables (67), (69)–(72), the linear jet, the
 rank minor and all cancellation rows of (73), the constant term,
 the correction in (74), and both evaluations of the single-jet
-functional. They also cover the two parity decompositions of (40),
+functional. For (75) they check the quintic and mixed terms of
+(76), pivots, 170 modular nonvanishings, the uniform rational
+bounds and the resultant (84). The Laurent cutoffs and the sign
+induction in (79) are written arguments. The checks also cover the
+two parity decompositions of (40),
 the fourth row, both balance equations and the additional precision
 in (64). A tied degree-80
 example passes (56)–(57) and fails (65) in degree 214. The sign
