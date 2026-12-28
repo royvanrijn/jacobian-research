@@ -10,7 +10,10 @@ it exhausts the mass at a given derivative valuation is **open**.
 We compute the exact exponential cost of the undecided paths
 for the depth rule in the [central valuation proof](HECKE_VALUATION_TRANSITION.md).
 That cost gives a limitation even if the tested paths were known
-exactly under every Tamagawa tilt.
+exactly under every Tamagawa tilt. A [separate test of one
+plane](#testing-one-plane-beyond-the-three-cycle-cutoff) more than
+doubles the proved cutoff to \(H\le0.272L\). The capped moment
+(18) is still open at its stated cap.
 
 ## Family and statement
 
@@ -606,6 +609,631 @@ prefix error. On \(R,d=0\) the weight is one. This argument
 does not control (18), where the relevant path may continue
 well beyond the last test.
 
+## Testing one plane beyond the three-cycle cutoff
+
+There is extra information about the paths in \(U\). For a test
+on two classes, an early twisting prime need only have **zero
+inertia on those two classes**. In particular a transposition
+prime works with probability \(1/4\) for two independent uniform
+rows of inertia data. We will count these primes jointly with
+projection failure. A plane is a two-dimensional
+subspace of the first space. In dimension three a nonzero
+alternating form has a line as radical. Keeping a plane in the
+radical therefore forces the whole form to vanish.
+
+Write \(F_i\) for the space of dimension \(n_i\) in the definition
+of \(Y\), \(B_i\) for its alternating lifting form, and \(V=E[2]\).
+Use \(c=\log 2\) and \(\delta=10^{-5}\). On odd paths with
+\(n_1\ge3\) define \(D_2\) as the greatest \(k\ge1\) for which
+one working integer \(b\le L\) as in (7) satisfies
+\[
+ b\ge 3ck+3\delta L,\qquad
+ ci+\delta L\le y(r_i)\le b-2ck-\delta L
+                         \quad(1\le i\le k),                       \tag{19}
+\]
+where **for every plane** in \(F_1\) there must be \(k\) distinct
+increasing positions \(r_i\) at which that plane has zero inertia.
+They may differ between planes. Take zero when none exists and
+put \(D_2=d\) if \(n_1=1\). Then \(D_2\ge d\). Define
+\[
+ A=\tfrac13+\tfrac e8+\tfrac{e^2}{96},\qquad
+ K_2=A(1-e^{-s_2}),\qquad s_2+2cK_2=\ell,\qquad
+ G_2=(1-2\delta)K_2=0.54929\ldots .                               \tag{20}
+\]
+The positive root is unique by monotonicity. On odd paths put
+\(H^+=\sum_{i\ge1}(n_i-1)/2\), allowing infinity.
+
+**Theorem (Plane survival and the longer cutoff).**
+Under \(\mathbb P_1\), for integer \(1\le j\le C\),
+\[
+\begin{aligned}
+ \mathbb P_1(n_1=3,H^+\ge j,\mathcal A)
+ &=8^{1-j}\mathbb P_1(n_1=3,\mathcal A)
+       +O(\exp(-G_2L+o(L))),                                      \tag{21}\\
+ \mathbb P_1(U,H^+\ge j)
+ &\le e^{o(L)}\left(8^{-j}+4^{-j}e^{-gL}+e^{-G_2L}\right).          \tag{22}
+\end{aligned}
+\]
+Here \(\mathcal A\) can be any condition on the original prime boxes
+and the marked first space, including the shortage used in (13).
+The errors are absolute, uniform in this range. The last error
+scale is sharp for the new **stopping event** in the sense that
+\[
+ \mathbb P_1(n_1=3,n_{D_2+1}=3,T<y_1L)=\exp(-G_2 L+o(L)).           \tag{23}
+\]
+Consequently (18) holds with \(C\) replaced by
+\(\lfloor0.268L\rfloor\), even with \(H^+\) and without the
+restrictions on \(T\) and \(\mathcal N_1\) inside \(U\).
+The full \(C\) in (18) works on \(n_{d+1}=3,\ n_{D_2+1}=1\).
+Both conclusions in (3) hold with \(B=\{H\le0.272L\}\) and
+also on adjoining \(R\) to this cut. The interpretation (1)
+continues to require the same strong BSD input.
+
+### A signed test with two marked classes
+
+We give details because a comparison of the earlier prefixes
+does not imply (21). The [joint test (7)](HECKE_JOINT_PRIMARY.md#a-restricted-simultaneous-grid-test)
+has a fixed list and fixed height. In [Smith I, Definition 4.19
+and Theorem 6.2](https://arxiv.org/pdf/2207.05674v2#page=42)
+the prefix has zero initial ramification up to torsion and (6.2)
+costs at least \(3k(k+3)\) on a path of threes against a constant
+times \(\log L\). A fixed third mixed moment of initial spaces,
+as in [the joint moment calculation (5)](HECKE_SELMER_INVERSE.md#mixed-moments),
+does not count the lifts. We instead retain actual cocycles
+representing lifts, impose their relations by character orthogonality
+and use the bilinear symbol estimate only at the two last primes.
+
+On a complete refined prime box as above fix the first space and
+a history of all forms before step \(k\). Take independent
+\(x,y\in F_k\) and suppose (19) holds for their plane with a
+working \(b\). We claim the mean of
+\[
+                  (-1)^{B_k(x,y)}                                 \tag{24}
+\]
+extended by zero off the specifications is \(O(e^{-L^4})\),
+normalized by the **original** set sizes. In fact we get a
+doubly exponential saving, enough to sum over \(\exp(L^{O(1)})\)
+histories and labels. Choose late \(p,q\) detecting \(x\wedge y\)
+as in [the two-prime test](HECKE_VALUATION_TRANSITION.md#detecting-a-test-at-two-arbitrary-positive-primes).
+Freeze all but \(r_1,\ldots,r_k,p,q\). Use one place per rational
+prime, splitting the bounded multiplicities of the initial lifts
+into separate lists if needed. All estimates before normalization
+use the original endpoints. Fix individual and pairwise labels
+giving the first matrix, all pairwise Legendre symbols and the
+local twist classes at \(2,431,\infty\). This is possible by
+[the relaxed matrix](HECKE_FIXED_LAMBDA_SHA.md#the-first-random-matrix):
+the internal bit at a split prime is a single-prime bit plus a
+sum of pairwise bits. The label indicators stay inside the sums.
+They do not require any loss inverse to their density.
+
+#### Encoding lifts on one free group
+
+Use \(S_0=\{2,431,\infty\}\). For each basis class of each
+prescribed \(F_i,\ 1\le i\le k\), take a \(2^i\)-Selmer lift
+and then a **global cocycle** lift one digit further, unramified
+off \(S_0\) and the chosen twist primes. At the top include \(x,y\)
+in the basis. Normalize by zero at a fixed element over a
+three-cycle. Its action minus one is invertible at every precision.
+
+Here are existence and multiplicity details. Local Kummer lifts
+exist, so the global obstruction is locally zero in \(H^2(\mathbb Q,V)\).
+By [Poitou–Tate, Morgan–Smith (3.6)](https://arxiv.org/pdf/2103.08530v3#page=13)
+its kernel is dual to everywhere locally trivial \(H^1\) for \(V\).
+Restriction to \(\mathbb Q(V)\) vanishes by Chebotarev, and
+\(H^1(S_3,V)=0\) by the normal three-subgroup. Remove extraneous
+odd good inertia by subtracting residual one-prime classes,
+available with any invariant inertia by base vanishing and
+[Mazur–Rubin, Lemma 3.2](https://arxiv.org/pdf/0904.3709#page=8).
+These same classes show that the dimension of global residual
+cohomology with the indicated ramification allowed is its fixed
+dimension for \(S_0\) plus \(T\). Thus every normalized lift at
+precision \(i\) has the same number of normalized global lifts
+at precision \(i+1\) on this box. The first lifting multiplicity
+for a prescribed element of \(F_i\) is
+\(2^{n_1+\cdots+n_{i-1}}\) by the [lifting rule](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex).
+Divide the count by these multiplicities for each basis element.
+Test all earlier forms in order, hence their radicals. On success
+the multiplicities are the specified ones, and on a failed history
+there is no contribution.
+
+One presentation must work **before** choosing the primes. Let
+\(S\) contain \(S_0\), all primes of the finite grid and all
+auxiliary places for the finitely many fields used below, including
+every possible choice of duplicated early primes. Use the quotient
+of \(G_{\mathbb Q,S}\) obtained by taking the maximal pro-two
+quotient over \(\mathbb Q(V)\). All the actions and cocycles here
+factor through it, by the semidirect product with the additive
+module, since the image over \(\mathbb Q(V)\) is a two-group at
+each finite precision. This includes the binary modules below.
+
+This quotient is generated by a bounded list and one tame inertia
+generator \(t_a\) at every \(a\in S\setminus S_0\), in the chosen
+places. Indeed include lifts of \(S_3\) and lifts of generators
+of the elementary abelian quotient over \(\mathbb Q(V)\) with
+ramification restricted to \(S_0\), of bounded dimension by
+Kummer theory. The conjugates of the added inertias and the
+latter lifts generate the full elementary abelian quotient:
+a binary character killing the inertias descends to the smaller
+one. Apply the maximal subgroup test in finite two-groups.
+Include the normalization element in the bounded list. This is
+the [free presentation argument](HECKE_ARBITRARY_RANK_VISIBILITY.md)
+with the extra inertias displayed.
+
+Map a free profinite group on this list onto the quotient.
+For a cocycle at precision \(i+1\), specify its values in
+\((\mathbb Z/2^{i+1})^2\) on the bounded list and the chosen
+twist positions, zero at **all other** inertia generators. The
+values are labels by position, fixed as the prime there varies.
+At each selected inertia the reduction modulo two is the
+prescribed first-space coordinate. On the free group these
+assignments always define a cocycle. Impose zero on relators.
+This also gives the required unramifiedness elsewhere, since
+there the action is unramified. Although the list of primes in
+\(S\) can be very large, there are only \(L^{O(1)}\) bits of
+assignments. For relators it suffices to impose finitely many
+equations, by finiteness of the grid and assignments, choosing
+a witness for each failure. Their number will not enter the bound.
+
+At every support place and at \(S_0\), record the restriction of
+the precision \(i\) cocycle, requiring it to represent a Kummer
+class. Choose an allowed lift of this local cocycle one digit
+further, once for each such record. One can match cocycles exactly
+by lifting a correcting coboundary. Use a tame generator and a
+Frobenius lift at good odd places. Wild inertia has zero image
+in the relevant two-group. At the fixed places a bounded list
+suffices by the same generator argument using finiteness of local
+square classes. Choose free words above the local generators
+once per prime, using \(t_a\) itself for tame inertia. The words
+at a prime are independent of every other choice. At a moving
+place both the local twist and the validity of the local records
+are single-prime conditions after the pairwise labels are given.
+All these records together still take \(L^{O(1)}\) bits.
+
+By [Morgan–Smith, Definition 3.2 and proof of Proposition 3.5](https://arxiv.org/pdf/2103.08530v3#page=14),
+the pairing is the sum of local Tate evaluations of the global
+minus the allowed local lift against the second residual input.
+There is no primitive term for a global cocycle lift. At every
+other place the unramified classes pair trivially. In generator
+coordinates the difference is a multiple of \(2^i\). Extend
+the binary linear functional on residual cocycles to their
+coordinate space. Using integer lifts \(\lambda\) of its coefficients,
+the local sign at a difference \(z\) is exactly
+\[
+                   \exp(2\pi\mathrm i\,\lambda z/2^{i+1}).
+\]
+The coefficients can be fixed in the local labels. At a good
+odd place the coefficient on Frobenius reads the Weil pairing
+against the second inertia value on unramified cocycles. At
+the early positions the top second input is locally zero:
+its inertia is zero and the ramified Kummer condition is
+transverse to the unramified one. Take the top functional zero
+there. Nothing of this kind is required of the other classes.
+
+#### Which terms can use every variable?
+
+Call a function of fewer than all \(k+2\) variables a function
+on a proper face. We will factor phases into functions of modulus
+at most one on such faces and one remaining phase. On a fixed
+word the free cocycle is a sum of acted-on generator values.
+Each action consists of a fixed matrix times a product of
+individual quadratic signs. Write each sign as \(1-2a\) with
+\(a\in\{0,1\}\). Modulo \(2^{i+1}\) at most \(i\) variables
+can enter from signs, and at most one more from the generator
+value, which at an inertia generator includes the indicator
+that the prime was selected. This argument for finite words
+applies simultaneously to profinite words by taking approximations
+in the finitely many finite semidirect products involved. Evaluating
+at the local word of a moving prime allows one further variable,
+the prime itself.
+
+In particular every relator value is an **additive** sum on proper
+faces, even at \(i=k\). So is every local equality imposed modulo
+\(2^i\), since that precision allows only \(i-1\) signs. All
+earlier pairing phases factor on proper faces too. Expand all
+equality indicators by normalized additive character sums. This
+costs one in total absolute coefficient per equality, regardless
+of the number of relators. Earlier pairing bits use the analogous
+binary expansion. We have thus eliminated the lifting conditions
+without assuming anything about how the successful subset varies.
+
+For (24) a term using all the variables at \(q\) must use
+the inertia generator of \(p\) and one sign from each early
+position. Indeed the only other possible generator values are
+at early positions, and those of the first input are even there.
+Terms at fixed places miss a variable, and the term at \(p\)
+has the reversed description. Only the Frobenius word is relevant,
+since the inertia word is the generator itself. In particular the
+mixed term has coefficient \(2^k\) and uses just residual values.
+This explains the need for zero inertia on both marked classes.
+
+Apply Cauchy–Schwarz successively duplicating the early variables
+in increasing order. At each step discard bounded factors missing
+that variable before squaring. Keep the labels of each \(r_i\)
+at \(p,q\) inside every duplication, so at the end the paired
+products are squares there. A proper face missing a late variable
+can be kept to the end as a separate weight. After the \(k\)
+duplications the only joint phase left is the mixed difference
+just described. No assertion that all vertices of a doubled
+box lift is used.
+
+#### Evaluating the mixed difference
+
+Off the diagonals write \(\chi_i\) for the additive binary
+character of \(r_i r_i'\), and set
+\[
+ M=V\otimes\mathbb F_2[C_2^k],\qquad
+ \Gamma=S_3\times C_2^k,\qquad n=|\Gamma|=6\cdot2^k .
+\]
+Use the regular action of the paired characters, with standard
+generators \(u_i\) of \(C_2^k\). Let \(P\) extract the coefficient
+of \(\prod_i(u_i-1)\) in the square-zero variables \(u_i-1\).
+On the free group take the \(M\)-cocycle \(f_p\) given by
+\(x_p\otimes1\) on \(t_p\), zero on all other generators. Then
+the contribution from \(p\) at \(q\) in the mixed difference is
+\[
+                  e_V(P f_p(\operatorname{Fr}_q),y_q).             \tag{25}
+\]
+Indeed an occurrence of \(t_p\) in the word with preceding word
+\(w\) contributes the residual action of \(w\) times
+\(\prod_i\chi_i(w)\) after differencing the \(k\) signs and
+dividing by \(2^k\) modulo two. For an inverse letter include
+that inverse in \(w\). This product is exactly the coefficient
+extracted from \(\prod_i(1+\chi_i(w)(u_i-1))\).
+Here \(P\) carries Frobenius coinvariants to residual
+coinvariants since all paired characters split at \(q\). The
+free word is fixed throughout, even when the cocycle on it has
+not been required to descend.
+Add (25) with \(p,q\) reversed.
+
+The free cocycle need not descend. To compare it to a genuine
+one use the [unpacking argument](HECKE_VALUATION_TRANSITION.md#accounting-for-the-field-and-the-square-roots)
+for the splitting field \(F'\) of \(\Gamma\), with an unpacking
+set \(\Sigma\) containing \(S_0\), the fixed initial unpacking
+set and the early pairs. It has \(O(nL^{O(1)})\) places and can
+avoid both late lists by [Smith I, proof of Proposition 3.12](https://arxiv.org/pdf/2207.05674v2#page=16).
+The dimension bound for the binary class group in that argument
+uses only the paired ramification, irrespective of residual type.
+The fields are independent by disjoint new ramification.
+
+Take a representative of Smith's ramification section at \(p\)
+on \(x_p\otimes1\), which is invariant there. Its pullback and
+\(f_p\) agree on every generator except possibly the bounded list
+and inertias in \(\Sigma\). Partition the \(p\)-list by the values
+on these exceptions, costing \(O(n^2 L^{O(1)})\) bits. **Within
+each part the difference is one fixed free cocycle**, since the
+action on \(M\) is now fixed. Its evaluation in (25) is a
+\(q\)-only weight. Do the same in reverse. This is why the
+presentation was chosen for the whole grid, including all
+auxiliary places, and why no bound on its total size is needed.
+
+Now partition by the two Smith classes, also within this bit
+bound by the square-class calculation for \(F'(\Sigma)\).
+By [Smith I, Propositions 3.16–17 and 3.22, (3.4)](https://arxiv.org/pdf/2207.05674v2#page=20),
+the symbol changes the two section evaluations by a residual
+map and its adjoint for each double coset, with a separate
+bit for each \(\gamma\in C_2^k\). Toggle all \(\gamma\) for a
+chosen residual representative \(h\). The group norm equals
+\(\prod_i(u_i-1)\), so (25) and its reverse together change by
+\[
+             e_V(hx_p,y_q)+e_V(hy_p,x_q).
+\]
+As in the [transposition calculation](HECKE_VALUATION_TRANSITION.md#detecting-a-test-at-two-arbitrary-positive-primes)
+these maps span all maps from invariants to coinvariants. Our
+choice of \(p,q\) gives a toggle changing the sign. Thus the
+uniform symbol sum is zero.
+
+By [Smith I, Theorem 5.2](https://arxiv.org/pdf/2207.05674v2#page=35)
+the log error before taking \(2^k\)-th roots is at most
+\[
+ L^{O(1)}(n^2+n e^{y(r_k)})-e^b/(3n+2).
+\]
+Here \(\log|\Delta_{F'}|\ll L^{O(1)} n e^{y(r_k)}\).
+The original lift lists use distinct primes in \(F'(\Sigma)\)
+and the late intervals are disjoint. Separate bounded complex
+weights are allowed by integration of subset indicators for
+their real and imaginary parts. The log cost includes all
+partitions and the original prime densities. The upper constraints
+in (19) absorb both positive terms with linear margins on the
+log scale. A diagonal at step \(i\) costs at most
+\(\exp(-e^{y(r_i)}/2)\) before \(i\) square roots, so the lower
+constraint absorbs it as well. This proves (24) with the claimed
+saving, including the sum over all original specifications.
+
+### Counting early positions for a plane
+
+We prove
+\[
+  \mathbb E_1[1_{n_1\ge3,\ T\ {\rm odd}}8^{-D_2}]
+                 \le \exp(-G_2L+o(L)).                             \tag{26}
+\]
+For the first matrix one can now retain boxes without moving
+three-cycles, provided there is a moving transposition. In the
+test of an internal split bit use the Legendre symbol against
+that transposition. Even if the cross block is tested too, its
+linear functional cannot cancel the Legendre character. In the
+double-coset formula the latter has all coefficients one, whereas
+the cross coefficients at \(1,a,a^2\) for a three-cycle \(a\)
+sum to zero because \(1+a+a^2=0\) on \(V\). The coefficients
+are constant on double cosets. Every other factor separates in
+these two primes. This proves the fresh alternating block estimate
+with the same errors by [the mixed-entry proof](HECKE_LAMBDA_TRANSITION.md#mixed-entries-and-the-large-block).
+The cost of no moving transposition is at most
+\(\exp(-(1-\alpha)eL/2+o(L))\) by (11). The rectangle argument is
+unchanged. Both this exclusion and row-rank failure have rates
+strictly above \(G_2\) for small \(\tau\).
+
+Set \(h=D_2+1\) and choose \(b\) as in the proof of (12),
+using \(\tau<\delta\). If \(b<3ch+3\delta L\), projection
+failure at \(b+1\) and \(8^{-D_2}\) save at least
+\((1-3\delta)\min(\ell/(3c),\rho)L-\eta L+o(L)\).
+Otherwise some plane fails the early test. For some \(i\le h\)
+it has at most \(h-i\) eligible positions in
+\[
+                  [ci+\delta L,\ b-2ch-\delta L].                 \tag{27}
+\]
+The greedy test used in (12) applies since the right endpoints
+agree and the left endpoints increase.
+
+Here is the simultaneous cost of these failures. On full row
+rank in the replacement model the large projection of the first
+space is the radical of a uniform alternating form on a subspace
+of dimension \(N\ge d_l-d_o\). Count an ordered basis of the
+offending plane and a nonzero vector witnessing late projection
+failure after deleting at most one position. At the top, with
+no late positions, any nonzero vector suffices. The last vector
+is either one of three combinations or gives a third independent
+vector. An independent tuple of length \(a\in\{2,3\}\) in the subspace
+is in the radical with probability \(2^{-aN+a(a+1)/2}\) by
+counting matrix entries. For the upper bound sum instead over
+all tuples in the full large coordinate space, including dependent
+tuples, with this same multiplier. Thus it suffices to take
+independent uniform **draws** there at a cost \(O(2^{3d_o})\).
+The specified nonzero linear combination vanishes at the late
+coordinates with probability at most \(4\cdot2^{-D(b+1)}\)
+for each deletion. Independently across the positions of (27),
+the first two draws both vanish with probability \(4^{-b_p}\).
+This is independent of the late test even when the witnessing
+vector is in the plane.
+
+Majorize the shortage by \(\exp(s_2(h-i-N_i))\) with \(N_i\)
+the eligible count. After averaging the draws, each prime in
+(27) has factor \(1-(1-e^{-s_2})4^{-b_p}\). Thus (11) gives
+exactly \(K_2\) per unit length in the saving. The old factor
+\(2^{3d_o}\) costs \(O(\tau L)\) in the logarithm. Including
+\(8^{-D_2}\), the lower bound for the saving up to
+\(O(\tau L)+o(L)\) is
+\[
+ \begin{aligned}
+ &\ell h+\rho(L-b)+K_2(b-2ch-ci-2\delta L)-s_2(h-i)\\
+ &\qquad=G_2 L+(\rho-K_2)(L-b)+(s_2-cK_2)i .
+ \end{aligned}
+\]
+Both remaining coefficients are positive. Sum over the polynomially
+many choices and let \(\tau\) decrease to zero. This proves (26).
+
+### Surviving vectors and the accumulated order
+
+Write \(X(n)=2^n-2\), \(a(n)=(n-1)/2\) for odd \(n\). On any
+specified history through \(F_i\) with \(i\le D_2\), test for
+\(v\ne0\) to be in the next radical by averaging the characters
+\((-1)^{B_i(v,w)}\) over \(w\in F_i\). Exactly two terms are
+trivial. Thus with \(n=n_i\), \(r=n_{i+1}\) the transition
+identities in mass are
+\[
+ \mathbb E[X(r)]=2^{-n} X(n),\qquad
+ 4^{a(n)}\mathbb E[X(r)]=X(n)/2.                                  \tag{28}
+\]
+The expectation notation means the preceding mass times the
+right hand side, up to the summed error of (24). It does not
+mean a relative estimate on a rare history. In particular the
+chance in mass of staying at three is \(1/8\). The aggregate
+errors remain negligible against any \(\exp(O(L^2))\) weights
+below, since the boxes have \(O(L)\) primes and steps. For first
+dimensions \(n_1>\epsilon L\) use the large-block argument in
+(14), now with the transposition variant, and discard them with
+any prescribed exponential saving on retained boxes. As before
+take \(\tau\) sufficiently small. In bounds with \(X(n_1)\)
+or \(8^{a(n_1)}\) one can thus pay \(\exp(O(\epsilon L))\) and
+finally send \(\epsilon\) to zero. For (21), (22) and (29) we discard boxes without a moving
+transposition in **probability**.
+
+For \(n_1=3\) the event \(H^+\ge j\) is exactly \(n_j=3\).
+Apply (28) for \(j-1\) steps when \(j-1\le D_2\). Otherwise
+both the predicted mass and the actual survival are bounded in
+mass by \(8^{-D_2}\) times starting mass, up to the same errors.
+This proves (21) by (26). In particular the averaged count of
+ordered independent residual pairs in \(F_j\) on this stratum is
+42 times the left side of (21). Each such pair has exactly
+\(2^{6(j-1)}\) ordered lifts to \(2^j\)-Selmer, since all
+dimensions through \(j\) then equal three. More generally (28) gives
+\[
+     \mathbb P_1(T\ {\rm odd},n_{D_2+1}>1)
+                       \le \exp(-G_2 L+o(L))                       \tag{29}
+\]
+by contraction by at least eight above one. The argument retains
+any original box and first-space conditions.
+
+For paths in \(U\) reaching one by \(D_2\), put
+\(H_d=\sum_{i\le d}a(n_i)\). If \(n_{d+1}=3\), the remaining
+duration has geometric survival in mass by (28). Hence the
+contribution to \(\mathbb P_1(H^+\ge j,U)\) here is at most
+\(O(8^{-j})\) times the prefix moment of \(8^{H_d}\).
+That moment is \(\exp(o(L))\) on retained boxes with the first
+dimension truncated. Indeed in the full alternating chain
+\(H_d\) is bounded by the eventual order, and estimate 1 in
+(14) bounds the weighted mass at each possible order by
+\(O(8^{a(n_1)})\). For the truncated prefix moment sum up to
+the deterministic \(O(L^2)\) bound for \(H_d\), using the
+geometric tail of the eventual order beyond that bound.
+The prefix comparison through \(d\) allows this weight.
+The same reasoning, summing over at most \(O(L)\) further
+durations with weight \(8\) per step, bounds the full \(8^{H^+}\)
+moment on this part by \(\exp(o(L))\) on the truncated boxes.
+For a capped moment one may discard larger first dimensions
+against the cap. For this full cap we also keep the boxes
+without a moving transposition. When a three-cycle moves the original large block
+works. Otherwise \(d=0\) and this part already requires \(n_1=3\),
+so no first-dimension estimate is needed. The test (24) itself
+requires neither type of moving prime. The initial geometric box
+exclusions can be made arbitrarily small against the cap.
+
+For \(n_{d+1}\ge5\) use a different estimate. In a uniform
+alternating transition from \(n\ge5\), the expected number of
+ordered independent triples in the radical is
+\(\prod_{i=0}^2(2^n-2^i)2^{-3n+6}\le64\). Consequently
+\[
+ 4^{a(n)}\mathbb E[X(r)1_{r\ge5}]
+ \le 4^{a(n)}\frac{64}{31\cdot28}\le X(n)/8 .
+\]
+Through \(d\) this gives a factor \(8^{-d}\) for the weighted
+moment with terminal factor \(X(n_{d+1})1_{n_{d+1}\ge5}\).
+Its average costs at most \(\exp(-gL+o(L))\) by the bound
+for \(\mathbb E_1[1_{T\ {\rm odd}}8^{-d}]\) in (12).
+Thereafter use the second identity of (28) up to the last step
+before reaching one. On that step \(4^{a(n)}\le X(n)\) for
+\(n\ge3\), so summing over the possible last steps costs a
+bounded geometric series. Markov's inequality at base four
+and (29) prove (22).
+
+### Sharpness of the plane stopping estimate
+
+To prove (23) put
+\[
+ a=A e^{-s_2},\qquad r=\frac{(1-2\delta)a}{1+2ca},\qquad
+ w=1-2\delta-2cr,\qquad r=aw.
+\]
+Use the interval \([\delta L,(1-\delta-2cr)L]\).
+Having only \(\lfloor rL\rfloor\) eligible primes there for
+even one plane forces \(D_2\le\lfloor rL\rfloor\).
+We detail the lower count to account for the randomness of the
+plane itself.
+
+First forbid all primes below \(\tau L\) in the \(y\) coordinate
+with \(0<\tau<\delta\). In the replacement model the entire first
+matrix is now uniform alternating up to the summed error on boxes with a
+transposition.
+For odd \(T\to\infty\), \(n_1=3\) has probability bounded below,
+and conditional on it the first space is uniform. Choose the
+first two members of a uniform basis there. They are two uniform
+draws in the ambient space conditioned on independence. Before
+this conditioning each prime of type \(b=0,1,2\) is eligible
+independently with probability \(p_b=4^{-b}\).
+
+Use the lower count of (13) with the following pools. Per unit
+length the three tilted means are
+\(\lambda_b=1/3,e/2,e^2/6\), respectively. Inside the interval
+take counts within \(O(1)\) of
+\[
+    wL\lambda_b p_b e^{-s_2},\qquad wL\lambda_b(1-p_b)
+\]
+for eligible and ineligible primes of each type. Round the
+eligible total to \(\lfloor rL\rfloor\) and omit empty pools.
+Outside the interval and above the lower cutoff take counts
+within \(O(1)\) of \((1-w-\tau)L\lambda_b\), leaving the marks
+free. Adjust the outside transposition count by at most one for
+parity. There are linearly many such transpositions. The two
+draws are independent as vectors with probability \(1-o(1)\)
+already on these unrestricted coordinates, so imposing linear
+independence loses no exponential factor. Also \(T<y_1 L\)
+with linear slack because the eligible positive means decreased.
+
+For clarity, the count is of twists **times** the probability
+of the indicated marks. Use primes up to \(X^{1/L^2}\), then
+one final three-cycle as in (13). For each interior type the
+ordinary reciprocal factor \(M^k/k!\) is multiplied by the
+binomial probability of the two marks, giving the product of
+the two factorial factors with masses \(Mp_b,M(1-p_b)\).
+The collision bound and final prime estimate are unchanged.
+By Stirling the cost under the tilt, divided by \(L\), is
+\[
+ \tau\sum_b\lambda_b+
+ w\sum_b\lambda_b p_b(1-e^{-s_2}-s_2 e^{-s_2})+o(1)
+ =\tau\sum_b\lambda_b+G_2-\ell r+o(1).
+\]
+The lower count can be used for the entire box event specified
+by the counts and first space, without imposing its auxiliary
+product bounds in the comparison. Existence of one suitable
+plane is at least as likely as success for the random pair.
+The replacement error is negligible. Staying at three through
+\(D_2\) costs at most \(\ell rL\) in negative log probability
+in the comparison by (28). Letting \(\tau\) decrease to zero
+gives (23), with (29) for the other direction.
+
+### Consequences for the missing moment
+
+For example, (21) retains exactly \(\lfloor rL\rfloor\) primes
+in (13) with \(r\) as in the original lower count. Under the
+unit tilt one can also retain \(T\) at the nearest odd integer
+to \(y_1L\). The joint starting mass with \(n_1=3\) is at least
+\(\exp(-(g-\ell r)L+o(L))\) by that count. Dividing (21) gives
+relative geometric survival through
+\(j\le ((G_2-g)/\ell+r-\epsilon)L\) for any fixed
+\(\epsilon>0\). This gives an averaged continuation conditional on the
+shortage that forced the earlier stop.
+
+Summing (22) against \(B_0^j\) up to \(0.268L\) gives the
+claimed capped moment because
+\[
+  0.268\log B_0<G_2,\qquad 0.268\log(B_0/4)<g .
+\]
+For the point mass use (22) directly. Write
+\(\Delta=I_*-x_*+\Lambda(1)\). A missing point with
+\(H=j\le0.272L\) and \(T<y_1L\) has
+\(j\ge (x_*-y_1)L/2+o(L)\).
+Undoing the unit tilt and dividing by \(W_v\) costs
+\(\exp(\Delta L+2j+o(L))\). Each of the three terms is
+exponentially negligible, since
+\[
+ \Delta<\min\left\{(\ell-2)(x_*-y_1)/2,\
+                 g-(2-\log4)0.272,\ G_2-2(0.272)\right\}.
+\]
+Sum over \(j\) and use (16) with \(y=y_1\) for the rest.
+On \(R\) the excluded part is negligible by tightness in (3).
+This proves the longer cut.
+
+In particular the remaining part of (17) can be restricted to
+\(j_m>0.272L\) and the union of
+\[
+ \{n_{D_2+1}>1\},\qquad
+ \{n_{d+1}\ge5,\ n_{D_2+1}=1\}.                                   \tag{30}
+\]
+Indeed the other part of \(U\) satisfies the full capped moment
+by the dimension-three argument above. Use \(y=y_1\) in (17).
+For \(n_1=3\) only the first event in (30) matters. The positive
+rate in (23) still leaves a large gap to (18) at \(C\).
+The six ordered bases of one binary plane test the same
+event. The fixed-height companion laws give no uniform error on
+the longer interval.
+
+### A limit even with perfect comparisons for each plane
+
+It would still be insufficient to make every test (24) exact
+at **every** height allowed by (19), even allowing different
+depths for the seven planes in a space of dimension three.
+In fact grant fresh uniform forms on every odd path through
+\[
+             k_0=\lfloor(1-3\delta)L/(3c)\rfloor .
+\]
+This covers all such tests by \(b\le L\). Keep the actual prime
+and first-space distribution. At the largest odd \(m<y_1L\),
+the unit tilt gives starting mass \(\gg L^{-1/2}\) with \(n_1=3\)
+by (10) and the first law. A fraction \(8^{-k_0}\) still have
+dimension three after all these steps. Continue just these paths
+to stay at three through \(n_C\), then drop to one. They are in
+\(U\) and alone give a lower bound for the left side of (18) of
+\[
+ \exp\big((2.05\log B_0-1+3\delta)L+o(L)\big).
+\]
+The same construction at the odd integer nearest \(5L/6\),
+now dropping after \(j_m\) instead of \(C\), gives point mass
+at least \(\exp(-(1-3\delta)L+o(L))\) under \(\mathbb P\),
+since \(j_m>k_0\) eventually. This is exponentially larger
+than \(W_v\). Both changes can be made in one abstract model.
+They preserve the ordered lift counts through the tested layers.
+They give no counterexample for twists. They show that a proof
+must control later lifts even if all the comparisons on (19)
+are granted without error.
+
 ## Evidence and limits
 
 These are internal written deductions. The only derivative input
@@ -614,9 +1242,11 @@ at commit 0364b3e06d1c3b91010358658966a9ae79491f15.
 Its normalization and the assembly on p. 7 were inspected. No
 external proof chain or formal development was replayed. The
 arithmetic estimates inherit the first-matrix and growing-field
-prefix arguments of the central proof. The main additional review
-points are the two-sided cost of the shortage in (13) and the
-first-dimension truncation before applying the inverse weight.
+prefix arguments of the central proof. For the longer cutoff,
+review especially the use of one presentation on the whole grid,
+the local phase at a moving prime,
+the passage from a free cocycle to a section in (25), and the
+joint count before (26). The proof of (21)–(30) is internal.
 
 From the repository root with Python 3.12.3 and PARI/GP 2.15.4 the
 following internal checks passed.
@@ -635,5 +1265,9 @@ series bounds. It also checks the odd nullity contraction through
 dimension 31 and conditional order probabilities through half-length
 36 by the bordering recurrence. In dimension three the probability
 of half-length \(j\ge1\) given that initial dimension is
-\(7\cdot8^{-j}\), including the final drop. These checks do not
-test equidistribution, the asymptotics or the missing moment.
+\(7\cdot8^{-j}\), including the final drop. The same checker brackets (20)
+and the two improved cutoffs, checks the weighted triple estimate
+through dimension 31, and tests scalar mixed differences through
+four early variables, including a failure with odd early inertia.
+These checks do not test the Galois argument, equidistribution,
+the asymptotics or the missing moment.

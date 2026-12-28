@@ -68911,7 +68911,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.
 
-**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.133L, H half the two-primary Sha length, or on paths reaching one by the tested depth. The undecided paths have exact exponential cost 0.2714474… and their contribution at V₁=v remains open.
+**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.272L, H half the two-primary Sha length, or on paths reaching one by depth d. Testing one plane at a time gives geometric survival from n₁=3 with absolute error exp(−0.549290… L+o(L)) under exp(T) weighting. The unrestricted law remains open.
 
 **Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
 
@@ -114262,6 +114262,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Keep the undecided paths above one forever or assign a drop from three to one after the tests. These completions concern information in the estimates, without claiming their arithmetic realization.
+
+### ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL
+
+[One-plane lifting tests and a longer derivative window at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On odd T, H⁺ sums (nᵢ−1)/2 allowing infinity. D₂ is the depth (19), testing zero inertia on each plane separately. Under exp(T) weighting, (21) gives geometric survival from n₁=3 through j≤ceil(2.05L) with absolute error exp(−G₂L+o(L)), retaining the original shortage. Stopping at n₁=n_(D₂+1)=3 with T<y₁L costs G₂=0.549290… from (20). On U, (22) gives (18) with cap floor(0.268L) even for H⁺ without a T cut. The original cap works on n_(d+1)=3 and n_(D₂+1)=1. At odd v with (v−x_* L)/σ_*→z finite, (3) holds with H≤0.272L or its union with R. The unrestricted law and full (18) remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit the free cocycle and section comparison (25), separation of local conditions, and simultaneous plane and projection count. Exact finite checks cover the constants, weighted contraction and mixed terms only.
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 

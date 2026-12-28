@@ -69,6 +69,61 @@ def constants():
     beta = (3*cl-log_bounds(Q(32, 31))[1])/2
     assert beta > 1
     assert rate_bounds(yl)[0]+beta*(xl-yh) > ih+Q(".0009")
+    plane_constants(cl, ch, el, eh, xl, xh, il, ih, yh, gl)
+
+
+def plane_constants(cl, ch, el, eh, xl, xh, il, ih, yh, gl):
+    # A and the increasing root equation in (20), without float rounding.
+    al = Q(1, 3) + el/8 + el**2/96
+    ah = Q(1, 3) + eh/8 + eh**2/96
+    sl, sh = Q("1.3179481410"), Q("1.3179481411")
+    kl = al*(1-1/exp_bounds(sl)[0])
+    kh = ah*(1-1/exp_bounds(sh)[1])
+    assert sl + 2*ch*ah*(1-1/exp_bounds(sl)[1]) < 3*cl
+    assert sh + 2*cl*al*(1-1/exp_bounds(sh)[0]) > 3*ch
+    assert sl > ch*kh and kh < el/4+el**2/8
+    delta = Q("0.00001")
+    lo, hi = (1-2*delta)*kl, (1-2*delta)*kh
+    assert Q(".5492903") < lo < hi < Q(".5492904")
+    assert hi < min((1-3*delta), el/2)
+    log_base = 3*ch-log_bounds(Q(32, 31))[0]
+    assert Q(".268")*log_base < lo
+    assert Q(".268")*(log_base-2*cl) < gl
+    gap = ih-xl+(eh-1)/2+(eh**2-1)/6
+    assert il-xh+(el-1)/2+(el**2-1)/6 > 0
+    assert gap < min((3*cl-2)*(xl-yh)/2,
+                     gl-(2-2*cl)*Q(".272"), lo-2*Q(".272"))
+
+
+def mixed_terms():
+    # One acted-on generator value at a local word. Coordinates are
+    # r_1,...,r_k,p,q. The last one selects the word. Extract the full
+    # mixed difference and compare with the regular-module coefficient.
+    for k in range(1, 5):
+        all_early = (1 << k)-1
+        p = 1 << k
+        q = 2*p
+        full = 2*q-1
+        for support in range(full+1):
+            # In F2[C_2^k], multiplication by u_i permutes the group basis.
+            # Only u_1 ... u_k has full coefficient in the (u_i-1) basis.
+            basis = 0
+            for i in range(k):
+                if support & (1 << i):
+                    basis ^= 1 << i
+            for source in [0, p, q] + [1 << i for i in range(k)]:
+                total = 0
+                for point in range(full+1):
+                    if point & q and (not source or point & source):
+                        sign = (-1)**((support & point).bit_count())
+                        total += sign * (-1)**point.bit_count()
+                value = 2 if source & all_early else 1
+                assert (total*value) % p == 0  # lower precision
+                expected = source == p and basis == all_early
+                assert (total*value) % (2*p) == p*expected
+                if source == 1 and support == (all_early ^ 1) | p:
+                    # An odd value at an early prime would spoil the test.
+                    assert total % (2*p) == p
 
 
 def odd_chains():
@@ -82,6 +137,11 @@ def odd_chains():
         assert sum(law.values()) == 1
         moment = sum((2**r-2)*mass for r, mass in law.items())
         assert moment == 1-Q(2, 2**size) <= Q(2**size-2, 8)
+        assert moment*4**((size-1)//2) == Q(2**size-2, 2)
+        if size >= 5:
+            large = sum((2**r-2)*mass for r, mass in law.items() if r >= 5)
+            assert large <= Q(64, 31*28)
+            assert large*4**((size-1)//2) <= Q(2**size-2, 8)
         if size == 1:
             continue
         k = (size-1)//2
@@ -103,6 +163,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
     constants()
+    mixed_terms()
     odd_chains()
-    print("PASS rational rate brackets, stopping and moment margins, "
+    print("PASS rational rate brackets, plane cutoffs and mixed terms through 4, "
           "odd nullities through 31 and conditional orders through 36")
