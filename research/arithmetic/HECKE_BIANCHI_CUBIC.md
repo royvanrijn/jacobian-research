@@ -33,9 +33,9 @@ the displayed comparison and preserving the data at \(2,31,431\).
 Their trace lists differ on the fourteen detectors by
 \(\lambda\) times the string
 \(\mathtt{00000110000011}\). In particular one can prescribe
-the Hecke trace at \(101_{38}\) as well, uniquely. We do not
-know whether this choice gives the Hecke traces on the other
-thirteen detectors. That equality would settle all four tests.
+the Hecke trace at \(101_{38}\) as well, uniquely. The
+[absolute comparison](HECKE_BIANCHI_RECIPROCITY.md) proves that
+this choice matches every good trace and that all four tests pass.
 
 ## How to separate the products
 
@@ -603,11 +603,10 @@ with the stated reductions and local data gives one of these
 lifts, and the fourteen readings determine it by strict
 uniqueness. This proves the theorem. \(\square\)
 
-The unresolved calculation is the **absolute** list of thirteen
-defects on \(D_*\), or equivalently on \(T/4T\), for the class
-with the Hecke traces. The rank calculation proves existence
-after changing traces. It gives no reason for the required change
-to be zero. In (1) the obstruction to using the same formula
+The [absolute calculation](HECKE_BIANCHI_RECIPROCITY.md) evaluates
+the thirteen defects for the Hecke traces on \(D_*\) and finds
+them all zero. The rank calculation alone proves existence only
+after allowing changes to the traces. In (1) the obstruction to using the same formula
 directly on \(D_*\) is explicit: \(2x^2=2y^2=q\ne0\).
 A binary choice of the degree-two coefficients there leaves
 an undetermined contribution on the line. In terms of the

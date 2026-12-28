@@ -12,10 +12,11 @@ and a quotient of dimension 24 at minus seven. At minus thirty-one
 lifts through the whole first torsion layer. A
 [mixed product](#the-first-two-torsion-layers-at-minus-thirty-one)
 in the second layer gives length 25. The
-[cubic corrections](HECKE_BIANCHI_CUBIC.md) give length 27 out of 28
-with all traces and length 28 with all exceptional data but possible
-changes to the good traces. The integral obstruction has length
-at most 11. The
+[cubic corrections](HECKE_BIANCHI_CUBIC.md) reduce the remaining
+test modulo four to one line. The
+[absolute calculation](HECKE_BIANCHI_RECIPROCITY.md) settles that line,
+giving a marked isomorphism of length 28 matching every good trace
+modulo four. The integral obstruction has length at most 10. The
 [linear correction matrix](#linear-corrections-for-every-small-step)
 tests further lifts given a reference with known local values.
 [Six explicit quotient rings](#six-small-quotients-for-the-integral-test)
@@ -1920,7 +1921,9 @@ the three-dimensional space with basis
 \(2ax,2ay,2a(b+u_1)\). The
 [cubic calculation](HECKE_BIANCHI_CUBIC.md#the-one-remaining-line)
 cuts this space down to the line of \(2x^2\) and checks the
-dyadic minors even on that line.
+dyadic minors even on that line. The
+[reciprocity calculation](HECKE_BIANCHI_RECIPROCITY.md) eliminates
+the line and confines the obstruction to \(4L\).
 Completing the second layer also requires the two directions of
 \(4L/J_2\). Neither the dimensions of the subsequent kernels nor
 the equality of mod-four lengths settles their local tests.
