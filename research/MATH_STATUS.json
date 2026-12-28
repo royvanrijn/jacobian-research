@@ -172471,7 +172471,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-              "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
               "locator": "Theorem (Simultaneous full factors at positive density)."
             }
           ]
@@ -172495,18 +172495,18 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-              "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
               "locator": "Proposition (Simultaneous small factors)."
             }
           ]
         },
         {
           "id": "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
-          "title": "A two-thirds bound for subgroup intersections on the genus-two boundary correspondence",
-          "scope": "For the genus-two normalization of the two elliptic double covers in (1), either choice of each twist and sufficiently large characteristic p, geometric subgroups of sizes at most h≤p^(3/5) have O(h^(2/3)) common preimages, uniformly.",
+          "title": "Asymmetric subgroup intersections on curves with two elliptic quotients",
+          "scope": "For a smooth projective curve over an algebraic closure of F_p of bounded genus with two elliptic maps of bounded positive degree, and an involution fixing one and negating the other, subgroups of sizes h₁,h₂ prime to p with h₁h₂≤p^(7/5) have O((h₁h₂)^(1/3)) common preimages. Includes the original genus-two bound and the fixed-line curves for T.",
           "canonical_source": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
           "proof_type": "written",
-          "verification_note": "Internal written proof. Existing GP checks for the graph and uniform templates were replayed. No independent review, formal verification or local replay of the imported ERH proof.",
+          "verification_note": "Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -172519,18 +172519,42 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-              "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
               "locator": "Lemma (Intermediate orders)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+          "title": "At most one large prime in each smaller invariant factor",
+          "scope": "Without Dedekind ERH, on both families outside density zero each m is a factor L^o(1) times at most one prime >x^0.1254, counted with multiplicity. Distinct such primes up to x^(1/4) dividing p−1 are separated by a ratio greater than L. Uses Liu v3 and the split-prime sum.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+              "locator": "One possible large prime per group"
             }
           ]
         },
         {
           "id": "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
           "title": "Transitivity on each Kummer origin curve by units in two presentations",
-          "scope": "On the two prime families after the density-zero deletions using Dedekind ERH, elliptic unit multipliers and their graph conjugates act transitively on the p+1 values of each origin curve, including its axis, even imposing 1 modulo the fixed old return modulus. This is a local transitivity assertion.",
+          "scope": "On both prime families after density-zero deletions, without Dedekind ERH, unit multipliers in the two presentations act transitively on the p+1 values of each origin curve including its axis, even imposing 1 modulo the old return modulus. Uses Liu v3 and Bhargava Proposition 9.",
           "canonical_source": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
           "proof_type": "written",
-          "verification_note": "Internal written proof. Existing GP checks for the graph and uniform templates were replayed. No independent review, formal verification or local replay of the imported ERH proof.",
+          "verification_note": "Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -172543,8 +172567,56 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-              "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
               "locator": "Proposition (Boundary permutations)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-POWER-CRITERION",
+          "title": "A fixed power suffices for simultaneous full factors at 431",
+          "scope": "For any fixed 0<θ<1/8, after a density-zero deletion from each S_i, all primes with the four m≤p^θ support simultaneous full factors with Y^i, the real place and infinitely many common positive-rank twists. No assertion on how many pass. Neither zero-free input is needed for this implication.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+              "locator": "Both boundaries and a common prime obstruction, four power criterion, (4)–(5) and Whole disks and opposite orientations"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-COMMON-PRIME",
+          "title": "Both Kummer boundaries simultaneously and a common prime obstruction in the core",
+          "scope": "Without Dedekind ERH, on fixed subsets of S_i of unchanged natural density, approximate all disks over the enlarged direction orbit and both complete origin curves simultaneously with Y^i, the real place and infinitely many common positive-rank twists. A missed core component requires p^(3/14)<ℓ<p^(1/4) prime dividing both smaller factors on the same unit twist. No density estimate for this common divisibility is claimed.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+              "locator": "Theorem (Both boundaries and a common prime obstruction)."
             }
           ]
         },
@@ -174352,9 +174424,15 @@
           "source": "arithmetic/HECKE_KUMMER_ESCAPE.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
+          "kind": "mathematical",
+          "question": "Without Dedekind ERH, do fixed subsets of both 431 templates of positive lower prime density support simultaneous full factors with the same old regions and infinitely many common positive-rank twists? Can both natural densities be retained?",
+          "source": "arithmetic/HECKE_KUMMER_BOUNDARY.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY",
           "kind": "verification",
-          "question": "Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.",
+          "question": "Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, the common prime obstruction and simultaneous lifting from the enlarged direction orbit.",
           "source": "arithmetic/HECKE_KUMMER_BOUNDARY.md"
         },
         {
@@ -175077,6 +175155,7 @@
         "VERIFY-ARITH-ZHENG-PERIODS",
         "GOAL-ARITH-LONG-INFINITE-RANK-SIX",
         "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE",
+        "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY",
         "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
         "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
@@ -526340,11 +526419,31 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-            "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+            "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
             "locator": "Scope and evidence"
           }
         ],
         "next_action": "Extend beyond the three-cycle families. At primes with rational two-torsion supply ordinary disks and control the other exceptional lines. At 61 and 8689 treat opposite ramified types and remaining unit products including 2G+T at valuation one."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
+        "title": "Full factors on positive-density sets without Dedekind ERH",
+        "scope": "Without Dedekind ERH, do fixed subsets of both 431 templates of positive lower prime density support simultaneous full factors with the same old regions and infinitely many common positive-rank twists? Can both natural densities be retained?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+            "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+            "locator": "What the predecessor sieve would suffice to prove and What can still fail in the core, (6)"
+          }
+        ],
+        "next_action": "Prove the factor-six upper bound (6) within each Frobenius class or the large-Q sieve with that class constraint. Alternatively force ℓ^(3−o(1)) triples with the stated L losses for a missed component. Unchanged densities require a separate argument."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -531598,15 +531697,51 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-            "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+            "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
             "locator": "The four invariant factors, Duke Theorem 1, pp. 2 and 4"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+        "title": "A smoothed upper bound summed over split prime division levels",
+        "scope": "Bhargava, Hexagon 2610.00699v1, Proposition 9 (17). For fixed rational elliptic curve and zero-free width 1/N common to all Dedekind zeta functions, N≥2, summing split-prime counts on (x,2x) over levels Y<ℓ≤z costs O_E(x/(Y log Y log x)+x^(1−1/N)z/log x) for Y≥3 and z≥2. This node is the implication.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+            "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+            "locator": "One possible large prime per group, Proposition 9 and Lemmas 7–8"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-LIU",
+        "title": "A zero-free half-plane of width greater than one eighth",
+        "scope": "Baiying Liu, Hexagon 2610.00655v3, Theorem 1.1, p. 4. Every number field has Dedekind zeta function with no nontrivial zeros in Re s>B_tw where B_tw<0.874059. Only the common half-plane is used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+            "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+            "locator": "One possible large prime per group, Theorem 1.1 and §25"
           }
         ]
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY",
         "title": "Review the positive-density Kummer approximation theorem",
-        "scope": "Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.",
+        "scope": "Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, the common prime obstruction and simultaneous lifting from the enlarged direction orbit.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -531617,11 +531752,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-            "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+            "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
             "locator": "Scope and evidence"
           }
         ],
-        "next_action": "Check the two cases of graph nonvanishing, all old return moduli and the preimages at earlier boundary disks. Verify the transferred inputs separately."
+        "next_action": "Audit both graph nonvanishing cases, (3)–(5), density-zero deletions and counting at one place. Check the two disk inductions and imported theorem applications separately."
       },
       {
         "id": "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
@@ -824309,23 +824444,15 @@
         "id": "RULE-ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
         "premises": [
           "ARITH-HECKE-KUMMER-431-FOUR-FACTORS",
-          "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
-          "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
-          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
-          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
-          "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
-          "SRC-HECKE-KUMMER-431-ESCAPE",
-          "SRC-HECKE-KUMMER-431-UNIFORM",
-          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
-          "SRC-HECKE-KUMMER-431-SWITCH"
+          "ARITH-HECKE-KUMMER-431-POWER-CRITERION"
         ],
         "conclusion": "ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-          "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
-          "locator": "Whole disks and opposite orientations, including restoration of a tail of cores"
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+          "locator": "The four invariant factors and the specialization with θ=1/10 after the disk inductions"
         }
       },
       {
@@ -824341,7 +824468,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-          "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
           "locator": "The four invariant factors, finite twist cover and upper density"
         }
       },
@@ -824356,14 +824483,14 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-          "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
-          "locator": "Two actions on one boundary line and A subgroup intersection bound on the correspondence"
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+          "locator": "A subgroup intersection bound on the correspondence, asymmetric (2), nonvanishing and multiplicity"
         }
       },
       {
         "id": "RULE-ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
         "premises": [
-          "ARITH-HECKE-KUMMER-431-FOUR-FACTORS",
+          "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
           "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
           "SRC-HECKE-KUMMER-431-ESCAPE",
           "SRC-HECKE-KUMMER-431-UNIFORM",
@@ -824377,8 +824504,80 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-          "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
-          "locator": "Transitivity on an origin curve, (3) and the short and intermediate orders"
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+          "locator": "Transitivity on an origin curve, (3)–(5) and the weighted pair count"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+        "premises": [
+          "EXT-HECKE-KUMMER-431-LIU",
+          "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+          "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "SRC-HECKE-KUMMER-431-UNIFORM"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+          "locator": "One possible large prime per group, finite twists, small part and separation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-POWER-CRITERION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-ARITHMETIC",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-TATE-FOUR",
+          "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-SWITCH"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-POWER-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+          "locator": "Power criterion via (4)–(5) in both cases, then Whole disks and opposite orientations"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-COMMON-PRIME",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
+          "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+          "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-ARITHMETIC",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-TATE-FOUR",
+          "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-SWITCH"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-COMMON-PRIME",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
+          "locator": "What can still fail in the core, rectangle and triple counts, and Whole disks and opposite orientations"
         }
       },
       {
@@ -869811,6 +870010,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-NATIVE-PRIME-GROWING-PROFILES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "locator": "Theorem 2, (1.10) for d≤√x, prime powers, pairs of primes and the 3/14 window",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+                "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+                "ARITH-HECKE-KUMMER-431-COMMON-PRIME"
               ]
             }
           ],
@@ -962455,6 +962664,81 @@
               "nodes": [
                 "EXT-HECKE-KUMMER-431-DUKE",
                 "ARITH-HECKE-KUMMER-431-FOUR-FACTORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-KUMMER-PRIMITIVE",
+          "title": "Rational points on elliptic curves that are primitive modulo a positive proportion of primes",
+          "citation": "Manjul Bhargava, Hexagon 2610.00294v1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2610.00294v1#page=8"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the marked replacement hypotheses and fixed character separation in §3.1. No Frobenius version inferred.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "locator": "Proposition 5, (13)–(14) and the progression step",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-KUMMER-CYCLIC",
+          "title": "Cyclic reductions of elliptic curves at a positive proportion of primes",
+          "citation": "Manjul Bhargava, Hexagon 2610.00699v1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2610.00699v1#page=5",
+            "https://hexagonmath.org/pdf/2610.00699v1#page=7"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Proposition 6 with (8)–(14), Lemmas 7–8 and the derivation of Proposition 9 (17). Only the split-prime bound is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "locator": "Proposition 9 (17), smoothed prime-ideal and division-field bounds",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-SPLIT-SUM",
+                "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "locator": "Proposition 6, fixed-progression comparison only",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
+                "ARITH-HECKE-KUMMER-431-POWER-CRITERION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-KUMMER-LIU",
+          "title": "An improved zero-free half-plane for Hecke L-functions over number fields and Quasi-Riemann Hypothesis",
+          "citation": "Baiying Liu, Hexagon 2610.00655v3, Theorem 1.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2610.00655v3#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the universal field quantifier and boundary on p. 4 and the final iteration and descent on p. 123. No replay of the proof.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+              "locator": "Theorem 1.1 and §25, common zero-free width 0.1258",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-LIU",
+                "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR"
               ]
             }
           ]
@@ -1325994,35 +1326278,42 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
-          "sha256": "6604eda114493d3e761b82a1ba0391f77a25735294b85d92bd80574fb5aa112a",
+          "sha256": "c2b2e09a381dac1eafc105a9fc3a77c60e5c6803eb12539bc942d6c67614bb5c",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY",
             "ARITH-HECKE-KUMMER-431-FOUR-FACTORS",
             "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
             "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY",
-            "EXT-HECKE-KUMMER-431-DUKE"
+            "ARITH-HECKE-KUMMER-431-LARGE-DIVISOR",
+            "ARITH-HECKE-KUMMER-431-POWER-CRITERION",
+            "ARITH-HECKE-KUMMER-431-COMMON-PRIME",
+            "EXT-HECKE-KUMMER-431-DUKE",
+            "EXT-HECKE-KUMMER-431-LIU",
+            "EXT-HECKE-KUMMER-431-SPLIT-SUM"
           ],
           "dependencies": [
-            "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
-            "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
-            "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
-            "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
-            "SRC-HECKE-KUMMER-431-ESCAPE",
-            "SRC-HECKE-KUMMER-431-UNIFORM",
-            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
-            "SRC-HECKE-KUMMER-431-SWITCH",
             "EXT-CM-OAI-DEDEKIND-ERH",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "SRC-HECKE-KUMMER-431-ARITHMETIC",
+            "SRC-HECKE-KUMMER-431-ESCAPE",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
             "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
-            "EXT-HECKE-KUMMER-431-TATE-FOUR"
+            "EXT-HECKE-KUMMER-431-TATE-FOUR",
+            "EXT-PRIME-BRUN-TITCHMARSH-INTERVAL",
+            "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+            "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+            "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "SRC-HECKE-KUMMER-431-SWITCH"
           ],
           "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
             "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
             "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY"
           ],
-          "explanation": "Four invariant factors by fixed twists, genus-two intersection bound, boundary transitivity and full simultaneous factors using the active characteristic.",
+          "explanation": "Four power bounds, all boundary disks, the common prime obstruction in the core and the separate specialization using Dedekind ERH.",
           "statements": [
             {
               "locator": "Theorem (Simultaneous full factors at positive density).",
@@ -1326035,9 +1326326,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Both boundaries and a common prime obstruction).",
+              "kind": "theorem",
+              "line": 29,
+              "title": "Theorem (Both boundaries and a common prime obstruction).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-COMMON-PRIME"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Simultaneous small factors).",
               "kind": "proposition",
-              "line": 35,
+              "line": 63,
               "title": "Proposition (Simultaneous small factors).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-FOUR-FACTORS"
@@ -1326047,7 +1326348,7 @@
             {
               "locator": "Lemma (Intermediate orders).",
               "kind": "lemma",
-              "line": 117,
+              "line": 232,
               "title": "Lemma (Intermediate orders).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION"
@@ -1326057,7 +1326358,7 @@
             {
               "locator": "Proposition (Boundary permutations).",
               "kind": "proposition",
-              "line": 240,
+              "line": 366,
               "title": "Proposition (Boundary permutations).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY"

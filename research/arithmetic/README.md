@@ -3435,8 +3435,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Reserving the shared parts of earlier orders still forces density zero | Internal result | proved | [Source](HECKE_KUMMER_ESCAPE.md) |
 | Simultaneous full 431 Kummer factors on positive-density prime sets | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
 | Four simultaneous small invariant factors on both unit twists | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
-| A two-thirds bound for subgroup intersections on the genus-two boundary correspondence | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
+| Asymmetric subgroup intersections on curves with two elliptic quotients | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
+| At most one large prime in each smaller invariant factor | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
 | Transitivity on each Kummer origin curve by units in two presentations | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
+| A fixed power suffices for simultaneous full factors at 431 | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
+| Both Kummer boundaries simultaneously and a common prime obstruction in the core | Internal result | proved | [Source](HECKE_KUMMER_BOUNDARY.md) |
 | Uniform loss for a prescribed torsion map of elliptic curves | Internal result | proved | [Source](HECKE_ODD_ISOGENY_SELMER.md) |
 | Uniform detection of odd-degree isogeny by Selmer near-companionship | Internal result | proved | [Source](HECKE_ODD_ISOGENY_SELMER.md) |
 | Last pairing variation after fixing the earlier Selmer layers | Internal result | proved | [Source](HECKE_ODD_ISOGENY_SELMER.md) |
@@ -3455,7 +3458,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A marked Hermitian orbit reduction for the mixed cubic moment | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
 | Exact cubic multiplicities at D and 8D through one hundred million | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
 
-**Computed obligations:** 317 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 318 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3957,7 +3960,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.](ZHENG_PERIODS.md) — VERIFY-ARITH-ZHENG-PERIODS
 - **mathematical / open:** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](LONG_TWIST_OBSTRUCTIONS.md) — GOAL-ARITH-LONG-INFINITE-RANK-SIX
 - **verification / open:** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](HECKE_KUMMER_ESCAPE.md) — VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE
-- **verification / open:** [Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.](HECKE_KUMMER_BOUNDARY.md) — VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY
+- **mathematical / open:** [Without Dedekind ERH, do fixed subsets of both 431 templates of positive lower prime density support simultaneous full factors with the same old regions and infinitely many common positive-rank twists? Can both natural densities be retained?](HECKE_KUMMER_BOUNDARY.md) — GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY
+- **verification / open:** [Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, the common prime obstruction and simultaneous lifting from the enlarged direction orbit.](HECKE_KUMMER_BOUNDARY.md) — VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY
 - **verification / open:** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](HECKE_ODD_ISOGENY_SELMER.md) — VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER
 - **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
 - **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC

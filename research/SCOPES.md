@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 315 open; 101 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 316 open; 101 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -117208,9 +117208,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION
 
-[A two-thirds bound for subgroup intersections on the genus-two boundary correspondence](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+[Asymmetric subgroup intersections on curves with two elliptic quotients](arithmetic/HECKE_KUMMER_BOUNDARY.md)
 
-**Exact scope:** For the genus-two normalization of the two elliptic double covers in (1), either choice of each twist and sufficiently large characteristic p, geometric subgroups of sizes at most h≤p^(3/5) have O(h^(2/3)) common preimages, uniformly.
+**Exact scope:** For a smooth projective curve over an algebraic closure of F_p of bounded genus with two elliptic maps of bounded positive degree, and an involution fixing one and negating the other, subgroups of sizes h₁,h₂ prime to p with h₁h₂≤p^(7/5) have O((h₁h₂)^(1/3)) common preimages. Includes the original genus-two bound and the fixed-line curves for T.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117218,13 +117218,27 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Existing GP checks for the graph and uniform templates were replayed. No independent review, formal verification or local replay of the imported ERH proof.
+**Verification limits:** Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.
+
+### ARITH-HECKE-KUMMER-431-LARGE-DIVISOR
+
+[At most one large prime in each smaller invariant factor](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+
+**Exact scope:** Without Dedekind ERH, on both families outside density zero each m is a factor L^o(1) times at most one prime >x^0.1254, counted with multiplicity. Distinct such primes up to x^(1/4) dividing p−1 are separated by a ratio greater than L. Uses Liu v3 and the split-prime sum.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.
 
 ### ARITH-HECKE-KUMMER-431-BOUNDARY-TRANSITIVITY
 
 [Transitivity on each Kummer origin curve by units in two presentations](arithmetic/HECKE_KUMMER_BOUNDARY.md)
 
-**Exact scope:** On the two prime families after the density-zero deletions using Dedekind ERH, elliptic unit multipliers and their graph conjugates act transitively on the p+1 values of each origin curve, including its axis, even imposing 1 modulo the fixed old return modulus. This is a local transitivity assertion.
+**Exact scope:** On both prime families after density-zero deletions, without Dedekind ERH, unit multipliers in the two presentations act transitively on the p+1 values of each origin curve including its axis, even imposing 1 modulo the old return modulus. Uses Liu v3 and Bhargava Proposition 9.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117232,7 +117246,35 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Existing GP checks for the graph and uniform templates were replayed. No independent review, formal verification or local replay of the imported ERH proof.
+**Verification limits:** Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.
+
+### ARITH-HECKE-KUMMER-431-POWER-CRITERION
+
+[A fixed power suffices for simultaneous full factors at 431](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+
+**Exact scope:** For any fixed 0<θ<1/8, after a density-zero deletion from each S_i, all primes with the four m≤p^θ support simultaneous full factors with Y^i, the real place and infinitely many common positive-rank twists. No assertion on how many pass. Neither zero-free input is needed for this implication.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.
+
+### ARITH-HECKE-KUMMER-431-COMMON-PRIME
+
+[Both Kummer boundaries simultaneously and a common prime obstruction in the core](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+
+**Exact scope:** Without Dedekind ERH, on fixed subsets of S_i of unchanged natural density, approximate all disks over the enlarged direction orbit and both complete origin curves simultaneously with Y^i, the real place and infinitely many common positive-rank twists. A missed core component requires p^(3/14)<ℓ<p^(1/4) prime dividing both smaller factors on the same unit twist. No density estimate for this common divisibility is claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Earlier GP checks concern the underlying formulas and templates. No independent review, formal verification or replay of the zero-free proof.
 
 ### ARITH-HECKE-UNIFORM-MARKED-LIFT
 
@@ -120917,7 +120959,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX** (mathematical; open): Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE** (verification; open): Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.
-- **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY** (verification; open): Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.
+- **GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY** (mathematical; open): Without Dedekind ERH, do fixed subsets of both 431 templates of positive lower prime density support simultaneous full factors with the same old regions and infinitely many common positive-rank twists? Can both natural densities be retained?
+- **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY** (verification; open): Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, the common prime obstruction and simultaneous lifting from the enlarged direction orbit.
 - **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER** (verification; open): Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS** (verification; open): Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.
 - **GAP-ARITH-SERRE-MARKED-CUBIC** (mathematical; open): Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.
@@ -121160,7 +121203,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX — mathematical; open.** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE — verification; open.** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](arithmetic/HECKE_KUMMER_ESCAPE.md)
-- **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY — verification; open.** [Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+- **GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY — mathematical; open.** [Without Dedekind ERH, do fixed subsets of both 431 templates of positive lower prime density support simultaneous full factors with the same old regions and infinitely many common positive-rank twists? Can both natural densities be retained?](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY — verification; open.** [Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, the common prime obstruction and simultaneous lifting from the enlarged direction orbit.](arithmetic/HECKE_KUMMER_BOUNDARY.md)
 - **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER — verification; open.** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS — verification; open.** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](arithmetic/PROJECTIVE_PERIOD_RATIOS.md)
 - **GAP-ARITH-SERRE-MARKED-CUBIC — mathematical; open.** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
