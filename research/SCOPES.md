@@ -68995,7 +68995,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
-**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.
+**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
@@ -116179,9 +116179,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-SERRE-SMOOTH-CURVE
 
-[Smooth genus-three fibres exclude order twelve and restrict order six](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+[Smooth genus-three fibres exclude orders five and twelve and restrict order six](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
 
-**Exact scope:** In the threefold tensor case at q>7 different from p, suppose A over Q_q is the Jacobian of a curve acquiring smooth reduction. For inertia orders m on U (semisimple part) and n on W, n=12 is impossible and n=6 requires m=4 with polynomial Φ₄Φ₁₂.
+**Exact scope:** In the threefold tensor case at q>7 different from p, suppose A over Q_q is the Jacobian of a curve acquiring smooth reduction. For inertia orders m on U (semisimple part) and n on W, 5 does not divide the full inertia order, n=12 is impossible and n=6 requires m=4 with polynomial Φ₄Φ₁₂.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -116189,7 +116189,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written equivariant specialization, quotient and cyclic cover argument. Internal CPython 3.12.3 checks of invariant dimensions, fixed points and orbit counts.
+**Verification limits:** Written equivariant specialization, quotient and cyclic cover argument. Internal CPython 3.12.3 checks of invariant dimensions, fixed points, short orbits and the order-five subgroup even at full order ten.
 
 ### ARITH-SERRE-SUPERSPECIAL
 
@@ -116232,6 +116232,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython 3.12.3 interval checks through 661. The global inputs and the ERH hypothesis are retained. The bound on p is ineffective.
+
+### ARITH-SERRE-THREE-TORSION-INERTIA
+
+[Three-torsion bounds orthogonal inertia by four for smooth genus-three reduction](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** In the large-p tensor case at q>7 different from p, assume A over Q_q is the Jacobian of a genus-three curve acquiring smooth proper reduction and inertia fixes a nonzero vector on A[3]. Then the inertia order n on W is at most four. If n=4 the order on U is one, with full inertia polynomial (X−1)²Φ₄².
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written specialization, characteristic polynomial and curve quotient arguments. Internal CPython 3.12.3 enumeration of rational tensor spectra through full order 30, orbits and values at one.
+
+### ARITH-SERRE-THREE-TORSION-257
+
+[Uniform threefold images below 257 with local three-torsion, without ERH](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** For full Mumford–Tate abelian threefolds over Q semistable outside at most one additive prime q<257, assume at any such q that A over Q_q is the Jacobian of a genus-three curve acquiring smooth proper reduction and A(Q_q)[3] is nonzero. The image on A[p] is GSp₆(F_p) for all sufficiently large p uniformly in A, with the global inputs of the threefold alternative.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 rational interval checks through 257 including the residue degree one weight at 241. The cutoff on p is ineffective.
+
+### ARITH-SERRE-THREE-TORSION-1303
+
+[Uniform threefold images below 1303 with local three-torsion, with Dedekind ERH](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** Assume Dedekind ERH. For full Mumford–Tate abelian threefolds over Q semistable outside at most one additive prime q<1303, assume at any such q that A over Q_q is the Jacobian of a genus-three curve acquiring smooth proper reduction and A(Q_q)[3] is nonzero. The image on A[p] is GSp₆(F_p) for all sufficiently large p uniformly in A, with the global inputs of the threefold alternative.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 rational interval checks through 1303 including the residue degree one weight at 1297. The cutoff on p is ineffective.
 
 ### ARITH-ZHENG-MIXED-INDIVIDUAL
 
@@ -118758,6 +118800,7 @@ Tracked obligations from the catalogue:
 | ARITH-K3-LABELLED-HODGE-TYPE | claim | proved / partial | Over one extension of bounded absolute degree the adelic action lies in M. At each p every block occurs separately with jumps (4) after choosing the embedding and a bounded semistable local extension. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): A common field and the labelled Hodge filtration, (4) |
 | ARITH-K3-SCALAR-SPIN-ALTERNATIVE | claim | proved / partial | For E=Q and transcendental ranks 3, 4 and 6 through 21 the local fullness steps also follow without local Hodge theory. The D₄ adjoint A₂ case identifies the two half-spins. In rank five principal A₁ preserves irreducibility on both spin and vectors. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): Proposition (Scalar-field alternative) and the example following the one active block lemma. |
 | ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-TOWERS | claim | proved / partial | On the LY2 and LY4 slices respectively ≫ X^(1/5) and ≫ X^(1/15) imaginary mirrors of absolute discriminant ≤X admit the infinite unramified pro-3 extensions of LY6 preserving full three-primary abelianization and splitting at 2,3 and 2,3,5,11 respectively. | [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Other discriminant and tower counts, LY6 and rescaling; [arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md](arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md): LY6, the two sets of Frobenius cuts |
+| ARITH-SERRE-THREE-TORSION-DESCENT | claim | proved / partial | In the sufficiently large-p tensor case at q=p over Q_p, a Jacobian of a genus-three curve acquiring smooth reduction with nonzero inertia-fixed three-torsion has inertia order on W at most four, via the auxiliary descent spectrum. | [arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md): Three-torsion and inertia, Inertia at the residual prime |
 | ARITH-SERRE-LOCAL-ESCAPE | claim | proved / partial | The good escaping polynomials occur over the individual prime fields. Any finite list of them admits simultaneous local tensor spectra in the same prime fields for infinitely many p, even with PSL₂ projection and compatible tame group data at 359 if 359 is omitted from the test set. No global existence. | [arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md): Local existence and its limit |
 | ARITH-SERRE-FIXED-WITNESS | claim | proved / partial | For fixed A/Q and finitely many candidate weight-two forms of trivial character, a common root on a density-one set for a fixed form forces a common geometric simple factor with its modular variety. Full Mumford–Tate precludes this and gives a simultaneous good witness and norm test with A-dependent parameters. | [arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md): From polynomial divisibility to a geometric factor |
 | ARITH-ERDOS937-QUARTER-POWER | claim | proved / complete | F_4(X) is O_epsilon(X^(1/4+epsilon)) and the unrestricted count for fixed k>=4 has error O_(k,epsilon)(X^(1/4+epsilon)) with the same two constants. AP-Lift uses projects 08 and 11. The companion route still assumes (E). Both use the joint radical estimate. | [arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md): Quarter-power refinement and (12) to (13); [../unpublished/powerful-progressions/refinement.tex](../unpublished/powerful-progressions/refinement.tex): thm:refine; [arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md): Alternative to (E) in Lemma 3.1, AP-Lift and its last paragraph |
@@ -118900,6 +118943,7 @@ Tracked obligations from the catalogue:
 | ARITH-K3-LOCAL-DERIVED-DEPTH | claim | proved / partial | At each fixed p the commutator over the common field contains a uniform level of the integral derived group, including for nonmaximal orders and p=2. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): Proposition (Uniform depth at one prime). |
 | ARITH-K3-RECIPROCITY-QUOTIENT | claim | proved / partial | For all K3 surfaces of bounded field degree, q(Γ) has uniformly bounded index in q(P), and P intersected with ker q contains the integral part of the simply connected image with uniformly bounded index. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): The abelian quotients at all primes together, (8) and the local norms |
 | ARITH-K3-RESIDUAL-DERIVED | claim | proved / partial | Above a degree-only cutoff the joint logarithm algebra is the full derived Lie algebra and the local closed commutator equals the image of the integral simply connected cover. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): Proposition (Full residual Lie algebra) through (7). |
+| ARITH-SERRE-SPLIT-FOUR | claim | proved / partial | For a threefold in the tensor case at q>7 with q=1 mod 12, p>64q⁴ and inertia order four on W, assume A over Q_q is a Jacobian of a genus-three curve acquiring smooth proper reduction with A(Q_q)[3] nonzero. Then the residue degree at q of the projective field cut out by τ is one. | [arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md): Split Frobenius at order four |
 | ARITH-SERRE-SQUARE-CLASSES-359 | claim | proved / partial | Under ERH, in the (359,12) case the prime-field tests exclude all sufficiently large residual primes in a set of natural density 193/256, including 1/256 beyond the modulo 24 exclusion. This does not exclude every residual prime. | [arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md): A further test in the prime field |
 | ARITH-MORDELL-ONE-PRIME-RATIONAL-POINT-CONSTRAINTS | claim | proved / partial | For MCT16 curves R=5 mod9, no finite rational point on E_R is integral at3. For all admissible R the rational torsion on both isogenous curves is zero, by reductions at11,17 and absence of2,3torsion. A nonsingular fixed block intersects the rational Kummer image only in zero; every nonzero rational Kummer class has nonzero q-coordinate. | [arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md](arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md): Lemma MCT17, dual Kummer cube at3, complete mod9 obstruction, torsion and fixed-block radical argument |
 | ARITH-D19-EXACT-PRIMITIVE-SUMSET | claim | proved / partial | For P={x^2+xy+5y^2>0:gcd(x,y)=1}, allowing signs and zero coordinates, P+P={N>=2:N even,361 does not divide N} minus{4,76,380}. The core exception20 is filled by1+19, and ramified targets transfer the core exceptions4,20 to76,380. Both summands are positive primitive values. | [arithmetic/PRIMITIVE_NORM_MINUS19_EXACT.md](arithmetic/PRIMITIVE_NORM_MINUS19_EXACT.md): TheoremM19 M19.2; final ramified transfer |
@@ -120030,7 +120074,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.
-- **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments and the descent to superspecial reduction.
+- **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
 - **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.
@@ -120262,7 +120306,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
 - **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.](arithmetic/ABELIAN_TORSION_GROWTH.md)
-- **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments and the descent to superspecial reduction.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+- **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
 - **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM — verification; open.** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md)
 - **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)

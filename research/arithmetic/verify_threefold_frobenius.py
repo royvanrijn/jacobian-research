@@ -1,5 +1,6 @@
 """Exact checks for ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md. Standard library."""
 
+from collections import Counter
 from dataclasses import dataclass
 from fractions import Fraction as Q
 from functools import cache
@@ -254,26 +255,52 @@ def curve_test(h, roots):
             return False
         orbits[d] = points // (h // d)
     if sum(orbits.values()) == 1:
-        assert h == 6 and orbits == {6: 0, 3: 1, 2: 0}
+        assert (h, orbits) in [(5, {5: 1}), (6, {6: 0, 3: 1, 2: 0})]
         return False
     return True
 
 
+@cache
+def phi_at_one(d):
+    # At X=1, (X^d-1)/(X-1) is d and is the product over nontrivial divisors.
+    if d == 1:
+        return 0
+    rest = prod(phi_at_one(e) for e in range(2, d) if d % e == 0)
+    assert d % rest == 0
+    return d // rest
+
+
+def inertia_at_one(orders):
+    result = 1
+    for d, count in Counter(orders).items():
+        degree = sum(gcd(j, d) == 1 for j in range(1, d+1))
+        assert count % degree == 0
+        result *= phi_at_one(d) ** (count // degree)
+    return result
+
+
 def check_geometry():
-    shapes, smooth = {}, set()
+    shapes, smooth, values = {}, set(), {}
+    assert [(g, f) for g in range(4) for f in range(5)
+            if 4 == 5*(2*g-2) + 4*f] == [(1, 1)]
     for h in range(1, 31):
         for x, y in product(range(h), repeat=2):
             m, n = h // gcd(h, x), h // gcd(h, y)
-            if n < 6 or gcd(h, x, y) != 1:
+            if n < 4 or gcd(h, x, y) != 1:
                 continue
             roots = spectrum(h, x, y)
             if not rational(h, roots):
                 continue
             orders = tuple(sorted(h // gcd(h, z) for z in roots.elements()))
             assert shapes.setdefault((m, n), orders) == orders
+            values[m, n] = inertia_at_one(orders)
+            if h % 5 == 0:
+                # The order-five subgroup sees the same single branch even at h=10.
+                restricted = Counter(z % 5 for z in roots.elements())
+                assert restricted[0] == 2 and not curve_test(5, restricted)
             if curve_test(h, roots):
                 smooth.add((m, n))
-            if n >= 7 or m == 4:
+            if n >= 7 or (m, n) == (4, 6):
                 assert len(roots) == 6 and all((-z) % h in roots and 2*z % h for z in roots)
                 # Odd inverse action modulo n (modulo 12 for n=6) inverts
                 # every label modulo the full inertia order, including h=14.
@@ -282,12 +309,68 @@ def check_geometry():
                     if (a+1) % modulus == 0:
                         assert (a+1) % h == 0
     assert shapes == {
+        (1, 4): (1, 1, 4, 4, 4, 4), (2, 4): (2, 2, 4, 4, 4, 4),
+        (3, 4): (3, 3, 12, 12, 12, 12), (4, 4): (1, 1, 2, 2, 4, 4),
+        (6, 4): (6, 6, 12, 12, 12, 12),
+        (5, 5): (1, 1, 5, 5, 5, 5), (10, 5): (2, 2, 10, 10, 10, 10),
         (1, 6): (1, 1, 6, 6, 6, 6), (2, 6): (2, 2, 3, 3, 3, 3),
         (3, 6): (2, 2, 3, 3, 6, 6), (4, 6): (4, 4, 12, 12, 12, 12),
         (6, 6): (1, 1, 3, 3, 6, 6), (7, 7): (7,)*6, (14, 7): (14,)*6,
         (4, 8): (4, 4, 8, 8, 8, 8), (4, 12): (3, 3, 4, 4, 6, 6)}
-    assert smooth == {(4, 6), (7, 7), (14, 7), (4, 8)}
-    print("order pairs with n >= 6 passing the curve tests:", sorted(smooth))
+    assert smooth == {(1, 4), (2, 4), (6, 4), (4, 6), (7, 7), (14, 7), (4, 8)}
+    assert [values[m, 4] for m in (1, 2, 3, 4, 6)] == [0, 16, 3, 0, 1]
+    assert [values[pair] for pair in [(7, 7), (14, 7), (4, 8), (4, 6)]] == [7, 1, 4, 2]
+    assert {pair for pair in smooth if values[pair] % 3 == 0} == {(1, 4)}
+    assert inertia_at_one((9,)*6) == 3
+    print("order pairs with n >= 4 passing the curve tests:", sorted(smooth))
+    print("with inertia-fixed three-torsion: (1, 4)")
+
+
+def check_split_four(q):
+    # q*t^2 = a^2*b and |b| = q imply |t|^2 = a^2. Enumerate all t
+    # on this circle, then require that the resulting b is integral.
+    assert q % 12 == 1
+    bound = isqrt(4*q)
+    for a in range(-bound, bound+1):
+        if (1+q-a) % 3:
+            continue
+        assert a != 0
+        traces = set()
+        for x in range(-abs(a), abs(a)+1):
+            y = isqrt(a*a-x*x)
+            if x*x+y*y != a*a:
+                continue
+            if q*(x*x-y*y) % (a*a) == 0 and 2*q*x*y % (a*a) == 0:
+                traces.update([(x, y), (x, -y)])
+        assert traces == {(a, 0), (-a, 0), (0, a), (0, -a)}
+
+
+def check_torsion_ranges():
+    for erh, threshold, lo, hi, first, last in [
+            (False, UNCONDITIONAL, "239.28", "239.29", 241, 257),
+            (True, ERH, "1290.66", "1290.67", 1297, 1303)]:
+        cutoff = threshold.scale(Q(4, 3))
+        assert (cutoff - log(Q(lo))).positive() and (log(Q(hi)) - cutoff).positive()
+        assert (threshold - log(last).scale(Q(2, 3))).positive()
+        pairs = [(q, n) for q, n in survivors(threshold, erh, False, bound=last) if n <= 4]
+        assert pairs == [(first, 4), (last, 4)]
+        check_split_four(first)
+        gap = log(first).scale(Q(3, 4)) - threshold
+        bonus = weight(first, 1, erh).scale(Q(1, 4))
+        if erh:
+            gap.between("0.00367", "0.00368")
+            bonus.between("0.10235", "0.10236")
+        else:
+            gap.between("0.00535", "0.00536")
+            bonus.between("0.02275", "0.02276")
+        assert (bonus - gap).positive()
+        # At 257 allow even maximal weight. At 1303 inverse action gives f=2.
+        assert last % 8 == (7 if erh else 1)
+        margin = log(last).scale(Q(3, 4)) - threshold
+        margin -= weight(last, 2 if erh else 1, erh).scale(Q(1, 4))
+        assert margin.lo > Q("0.00438" if erh else "0.03197")
+        print("three-torsion", "with ERH" if erh else "without ERH",
+              "first pairs before and after the ramified weight:", *pairs)
 
 
 def check_geometric_ranges(base):
@@ -351,3 +434,4 @@ if __name__ == "__main__":
     check_square_classes()
     check_geometry()
     check_ranges()
+    check_torsion_ranges()

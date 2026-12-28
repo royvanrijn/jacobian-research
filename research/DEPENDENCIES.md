@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22819 claim/source nodes, 18288 implication rules and 152 documented equivalence components. conditional: 230; falsified: 50; open: 823; proved: 21716.
+The graph contains 22824 claim/source nodes, 18293 implication rules and 152 documented equivalence components. conditional: 230; falsified: 50; open: 823; proved: 21721.
 
 The complete endpoint inventory contains 1023 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9381,7 +9381,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
-**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.
+**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
@@ -12758,6 +12758,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SERRE-SUPERSPECIAL](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-NO-SUPERSPECIAL-157](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-GEOMETRIC-RANGES](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-THREE-TORSION-INERTIA](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-THREE-TORSION-257](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-THREE-TORSION-1303](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-INDIVIDUAL](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-GROUPS](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-CYCLES](arithmetic/ZHENG_MIXED.md) | conditional | partial | EXT-ZHENG-MIXED-CHOW (open) |
@@ -13036,7 +13039,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION | verification | open | partial | Reconstruct E1-E3 unrestricted proof, cycle-label transport, mixed-braid generators, zero-offset normalization, equal-length quotient, identical3cycle exception, gcd block construction and actual alternating direct-product normal closure. Independently replay exact controls; current audit/replay is internal. | VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION (open) |
 | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS | verification | open | partial | Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed prime-path quadratic 3-torsion moment bounds. | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS (open) |
 | VERIFY-ARITH-SERRE-ADELIC | verification | open | partial | Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem. | VERIFY-ARITH-SERRE-ADELIC (open) |
-| VERIFY-ARITH-SERRE-FROBENIUS | verification | open | partial | Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments and the descent to superspecial reduction. | VERIFY-ARITH-SERRE-FROBENIUS (open) |
+| VERIFY-ARITH-SERRE-FROBENIUS | verification | open | partial | Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree. | VERIFY-ARITH-SERRE-FROBENIUS (open) |
 | VERIFY-ARITH-SERRE-TENSOR | verification | open | partial | Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives. | VERIFY-ARITH-SERRE-TENSOR (open) |
 | VERIFY-ARITH-SERRE-TENSOR-TESTS | verification | open | partial | Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence. | VERIFY-ARITH-SERRE-TENSOR-TESTS (open) |
 | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ | verification | open | partial | Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates. | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ (open) |
@@ -13734,7 +13737,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8019 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8024 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

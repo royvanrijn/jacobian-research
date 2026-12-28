@@ -16,10 +16,16 @@ data. Under ERH, non-even spectra at 2, 3 and 5 give uniformity for
 one additive prime below 503, and non-even spectra through 23 give it
 below 599. The weighted test also applies to several fixed primes.
 
-At the additive prime, a genus-three curve acquiring smooth reduction
-rules out order twelve. For the surviving orders 7, 8 and 12 on the
-orthogonal factor of a general threefold, Frobenius forces superspecial
-reduction. Under ERH this gives uniformity below 479
+For Jacobians of genus-three curves acquiring smooth reduction at the
+additive prime, a rational point of order three gives uniformity for
+\(q<257\) without ERH and \(q<1303\) under ERH. The curve excludes
+orders five and twelve, and the point cuts the orthogonal inertia
+order to at most four. At the two split boundary primes it also
+forces residue degree one. See [the three-torsion ranges](#uniformity-with-rational-three-torsion).
+
+For a general threefold the surviving orders 7, 8 and 12 on the
+orthogonal factor force superspecial reduction by Frobenius conjugation.
+Under ERH this gives uniformity below 479
 for Jacobians of curves acquiring smooth reduction, below 647 in
 the absence of superspecial potential good reduction, and below 661
 with both restrictions. See [the geometric ranges](#uniformity-from-the-special-fibre).
@@ -516,7 +522,8 @@ decomposition is assumed.
 **Proposition (Smooth genus-three reduction).**
 
 If \(A_{\mathbb Q_q}\) is the Jacobian of a genus-three curve
-acquiring smooth proper reduction, then \(n=12\) is impossible.
+acquiring smooth proper reduction, then \(5\nmid h\) and \(n=12\)
+is impossible.
 If \(n=6\), one necessarily has \(m=4\), \(h=12\), and the inertia
 polynomial is \(\Phi_4\Phi_{12}\).
 
@@ -581,17 +588,28 @@ labels gives the following table. Exponents denote multiplicities.
 Only the last row satisfies \(0\le f_6\le\min(f_2,f_3)\).
 There the only ramification consists of the two points fixed by
 \(H_3\), forming one orbit of length two. This gives just one branch
-point on \(X/H_6\), impossible for a tame cyclic cover. Indeed over
-the algebraically closed constants the function field extension has
-the form \(z^6=b\). To see this, diagonalize a generator on the
-extension over the base field of functions. Its eigencharacters form
+point on \(X/H_6\). The same obstruction eliminates order five.
+Indeed if \(5\mid h\), take the subgroup of order five, even when
+the generator has higher order. Write \(g_5=g(X/H_5)\). Then
+\[
+                    4=5(2g_5-2)+4 f_5 .
+\]
+Genus zero gives \(4f_5=14\) and genus at least two gives a negative
+count. Thus \(g_5=1,\ f_5=1\). Every ramified point is totally
+ramified, again giving exactly one geometric branch point.
+
+A cyclic cover of degree \(d\) prime to \(q\) cannot branch at just
+one point. Over the algebraically closed constants the function field
+extension has the form \(z^d=b\). Diagonalize a generator over the
+base field of functions. Its eigencharacters form
 a subgroup by multiplication and inversion and must separate the
 group, so a primitive eigenvector generates. At a point of the base
-the completed local units have sixth roots by Hensel's lemma.
-Ramification thus occurs exactly when the valuation of \(b\) is
-nonzero modulo six, which cannot hold at just one point since
-\(\operatorname{div}(b)\) has degree zero. Finally \(m=4\) gives
-orders \(4,4,12,12,12,12\), proving the claim.
+the completed local units have \(d\)-th roots by Hensel's lemma.
+Ramification occurs exactly when the valuation of \(b\) is nonzero
+modulo \(d\). Otherwise \(b\) is locally a \(d\)-th power, while a
+nonintegral valuation of \(z\) forces ramification. The valuations
+of \(b\) sum to zero, excluding both single-branch cases. Finally,
+for \(n=6,\ m=4\) the orders are \(4,4,12,12,12,12\), as claimed.
 
 The smoothness hypothesis matters. Over \(\overline{\mathbb F}_q\)
 take the elliptic curves \(E:y^2=x^3+1\) and \(D:y^2=x^3-x\).
@@ -673,6 +691,134 @@ elliptic curves. Any other field of good reduction gives the same
 geometric fibre, by base change to a common extension and uniqueness
 of the good model.
 
+### Three-torsion and inertia
+
+**Proposition (A fixed vector at three).**
+
+Suppose \(q>7,\ q\ne p\), and \(A_{\mathbb Q_q}\) is the Jacobian of
+a genus-three curve acquiring smooth reduction. If \(A[3]^{I_q}\ne0\),
+then \(n\le4\). Moreover \(n=4\) forces \(m=1,\ h=4\) and inertia
+polynomial \((X-1)^2\Phi_4^2\).
+
+Write \(R_s(T)=\det(T-s\mid V_p A)\). This same integral polynomial
+governs \(T_3 A\). Indeed the [smooth model action](#smooth-curve-quotients)
+identifies both actions with that of the same endomorphism of \(J(X)\),
+where \(X\) is the geometric fibre. Apply
+[Milne, I, Theorem 10.9 and Proposition 10.20](https://jmilne.org/math/CourseNotes/AV.pdf).
+Since \(T_3 A/3T_3 A=A[3]\), the necessary condition is
+\[
+                        R_s(1)\equiv0\pmod3.                    \tag{7}
+\]
+This uses neither a tensor decomposition at three nor semisimplicity
+modulo three.
+
+The curve quotients already exclude \(n=5,12\) and leave just
+\(m=4\) for \(n=6\). The other high orders fail (7).
+
+| \(n\) | \(m\) | \(R_s\) | \(R_s(1)\) | Modulo 3 |
+|---|---|---|---|---|
+| 7 | 7 | \(\Phi_7\) | 7 | 1 |
+| 7 | 14 | \(\Phi_{14}\) | 1 | 1 |
+| 8 | 4 | \(\Phi_4\Phi_8\) | 4 | 1 |
+| 6 | 4 | \(\Phi_4\Phi_{12}\) | 2 | 2 |
+
+For \(n=4\) the [tensor labels](ABELIAN_THREEFOLD_TENSOR_TESTS.md#additive-reduction-and-inertia-orders)
+give the following five rows.
+
+| \(m\) | \(R_s\) | \(R_s(1)\) |
+|---|---|---|
+| 1 | \((X-1)^2\Phi_4^2\) | 0 |
+| 2 | \((X+1)^2\Phi_4^2\) | 16 |
+| 3 | \(\Phi_3\Phi_{12}\) | 3 |
+| 4 | \((X-1)^2(X+1)^2\Phi_4\) | 0 |
+| 6 | \(\Phi_6\Phi_{12}\) | 1 |
+
+In the \(m=3\) row, \(h=12\). The quotients by \(H_2,H_3,H_4\)
+have genera \(1,0,1\), respectively. Formula (5) gives \(f_2=4\),
+\(f_3=5\) and \(f_4=0\). The order-four subgroup acts on the five
+points fixed by \(H_3\). Its orbits have lengths 1, 2 or 4, so it
+must fix a point. For \(m=4\) the involution has quotient genus two,
+hence acts freely, whereas the full order-four quotient has genus one
+and requires ramification. This leaves only the first row.
+
+The bound concerns the order on \(W\), which is the ramification
+index in the projective field. For example, \(m=9,n=3\) has \(h=9\)
+and polynomial \(\Phi_9\) with value 3 at 1. The fixed-vector test
+does not bound \(h\) by four.
+
+**Corollary (Inertia at the residual prime).**
+
+The same bound \(n\le4\) holds at \(q=p\) for sufficiently large
+\(p\) under the same smoothness and fixed-vector hypotheses.
+Use [tame descent](ABELIAN_THREEFOLD_TENSOR_TESTS.md#recovering-the-same-orders-at-the-residual-prime)
+over \(\mathbb Q_p\) with \(p>31\). It factors the rational inertia
+spectrum on an **auxiliary** Tate module with the actual order \(n\)
+on \(W\). Take that module to be \(V_3 A\). The smooth quotient proof
+and (7) now apply verbatim to this spectrum, with \(m\) the auxiliary
+descent order. No identification of the generic \(p\)-torsion spectrum
+with the auxiliary one is needed. The fixed-support ranges below use
+only \(q\ne p\).
+
+### Split Frobenius at order four
+
+**Lemma (Residue degree one).**
+
+Under the proposition's hypotheses, assume \(n=4,\ q\equiv1\bmod4\)
+and \(A(\mathbb Q_q)[3]\ne0\). If \(q\equiv1\bmod3\) and
+\(p>64q^4\), the residue degree of the field cut out by \(\tau\)
+at \(q\) is one.
+
+Here \(h=4\). As in the
+[split tame calculation](ABELIAN_THREEFOLD_TENSOR_TESTS.md#frobenius-when-the-tame-action-splits),
+\(L=\mathbb Q_q(q^{1/4})\) is cyclic totally ramified with inertia
+kernel of index four. The finite inertia action becomes trivial there,
+so \(A_L\) has good reduction by Serre–Tate, Theorem 1. Take a Frobenius
+lift \(P\) fixing \(L\). On the good fibre over \(\mathbb F_q\) this
+gives the Frobenius endomorphism, commuting with the descent
+automorphism \(s\) since \(q\equiv1\bmod4\). These actions identify
+with the original ones on both Tate modules by equivariant
+specialization.
+
+Choose \(i^2=-1\). The \(s\)-eigenspaces \(V_1,V_i,V_{-i}\) each have
+dimension two. Write \(a\) for the trace of \(P\) on \(V_1\) and
+\(t,b\) for its trace and determinant on \(V_i\). Then
+\[
+ a\in\mathbb Z,\qquad t,b\in\mathbb Z[i],\qquad
+ |a|,|t|\le2\sqrt q,\quad |b|=q.
+\]
+Indeed the trace of \(P^k\) on \(V_\lambda\) for \(k=1,2\) is
+\(\frac14\sum_{j=0}^3\lambda^{-j}\operatorname{tr}(P^ks^j)\).
+The endomorphism polynomials are integral and independent of the
+auxiliary prime. This gives the asserted fields for the traces and
+also for \(b\) since \(2b=t^2-\operatorname{tr}(P^2\mid V_i)\).
+Integrality and the bounds follow from the Frobenius roots
+(Milne, I.10.9, I.10.20 and II.1.1). On \(V_1\) the determinant is
+\(q\) by the nondegenerate restriction of the alternating pairing.
+The averaging projector is integral at three, so the local point gives
+a Frobenius-fixed vector on the reduction of \(V_1\)'s Tate lattice.
+Hence \(a\equiv 1+q\pmod3\), in particular \(a\ne0\).
+
+On reduction at a prime above \(p\), inertia is trivial on \(U\)
+since \(m=1\) and \(h=4\). The three projectors are integral there.
+The commuting element \(\tau(P)\) acts by \(1,z,z^{-1}\) on the
+\(1,i,-i\) lines of \(\tau(s)\), by orthogonality and determinant one.
+Thus \(P\) acts by \(u(P)\) and \(z u(P)\) on the first two reduced
+spaces. It follows that
+\[
+                 t\equiv za,\qquad b\equiv qz^2,\qquad
+                 qt^2-a^2b\equiv0\pmod{\mathfrak p}.
+\]
+Since \(|qt^2-a^2b|\le8q^2\), the Gaussian integer in the last
+congruence has absolute norm at most \(64q^4<p\). Thus it is zero.
+Now \(r=t/a\in\mathbb Q(i)\) has
+\(qr^2=b\in\mathbb Z[i]\). Since the odd prime \(q\) is unramified
+in \(\mathbb Q(i)\), a denominator at any Gaussian prime would give
+negative valuation even after multiplication by \(q\). Therefore
+\(r\in\mathbb Z[i]\), and \(|r|=1\) gives \(r\in\{1,-1,i,-i\}\).
+As \(0<|a|<p\), reduction yields \(z^4=1\). Consequently \(\tau(P)\)
+is a power of \(\tau(s)\), proving the claim about the residue degree.
+The use of a local **rational** point here is stronger than (7).
+
 ### Uniformity from the special fibre
 
 **Theorem (Geometric ranges at one additive prime).**
@@ -728,6 +874,63 @@ optimality. In particular at 359 all 648 good and 1320 total formal
 triples are excluded under **either** geometric restriction at the
 additive place, regardless of the spectra at 2, 3 and 5.
 
+### Uniformity with rational three-torsion
+
+**Theorem (Three-torsion ranges).**
+
+Let \(A/\mathbb Q\) be an abelian threefold with
+\(\operatorname{MT}(A)=\operatorname{GSp}_6\), semistable outside
+at most one prime \(q\). If there is an additive prime, assume that
+\(A_{\mathbb Q_q}\) is the Jacobian of a genus-three curve acquiring
+smooth proper reduction and \(A(\mathbb Q_q)[3]\ne0\).
+With the global inputs of the threefold alternative there is an
+absolute \(B\) such that for every \(p>B\),
+\[
+             \bar\rho_{A,p}(G_{\mathbb Q})=\operatorname{GSp}_6(\mathbb F_p)
+\]
+in each of the following ranges.
+
+| Hypothesis | From the real term and parity | Including the weight at \(q\) |
+|---|---|---|
+| Without ERH | \(q<241\) | **\(q<257\)** |
+| With Dedekind ERH | \(q<1297\) | **\(q<1303\)** |
+
+In particular a rational point of order three on a global Jacobian
+suffices for the torsion hypothesis. No condition on superspeciality
+or on auxiliary primes is needed. The cutoff on \(p\) is ineffective.
+
+Indeed, in an unbounded sequence of exceptional primes we may discard
+the everywhere semistable case and \(q<127\) as before. Pass to fixed
+\(q,n\) in the indicated finite ranges, so eventually \(p>64q^4\).
+The projective field is totally real by fixed-support parity,
+ramified only at \(q\) and tame there. Trivial inertia is impossible
+by Minkowski. The fixed-vector proposition gives \(n\le4\), so (3)
+requires
+\[
+             C\le (1-1/n)\log q\le\tfrac34\log q.
+\]
+The two values of \(\exp(4C/3)\) lie in \((239.28,239.29)\) and
+\((1290.66,1290.67)\), respectively. Even at 257 and 1303 in the
+respective rows, \((2/3)\log q<C\), so only \(n=4\) matters.
+The [one-prime parity test](ABELIAN_THREEFOLD_TENSOR_TESTS.md#a-parity-test-at-one-tame-prime)
+requires \(q\equiv\pm1\bmod8\). Of the primes \(241,251,257\) and
+\(1291,1297,1301,1303\) this leaves \(241,257\) and \(1297,1303\).
+
+Both 241 and 1297 are \(1\bmod12\). The lemma gives \(f_q=1\),
+so we must add \(w(q,1)/4\) to \(C\) in (3). The following strict
+intervals give the contradictions.
+
+| \(q\) | \(\tfrac34\log q-C\) | \(w(q,1)/4\) |
+|---|---|---|
+| 241 without ERH | \((0.00535,0.00536)\) | \((0.02275,0.02276)\) |
+| 1297 with ERH | \((0.00367,0.00368)\) | \((0.10235,0.10236)\) |
+
+This proves uniformity in both rows. At 257 even the weight for
+residue degree one leaves excess above \(0.03197\) without ERH.
+At 1303 inverse action gives residue degree two and excess above
+\(0.00438\) under ERH. These are limits of the indicated inequalities.
+Neither pair is asserted to occur globally.
+
 ## Evidence and open step
 
 Run `python3 research/arithmetic/verify_threefold_frobenius.py` from the
@@ -741,14 +944,19 @@ by rational intervals. Only the finite range comparisons require
 numerical certification. For the geometric ranges it re-enumerates
 the rational tensor labels up to inertia order 30, checks the inverse
 pairs and compares the quotient genera with all possible short-orbit
-counts. It rejects the single branch point at order six. The
-square-class examples check a proof valid outside a finite set.
+counts. It tests the order-five subgroup and the single branch point
+at order six, evaluates the inertia polynomials at 1, and checks the
+order-four residue degree argument on the finite trace and determinant
+ranges at 241 and 1297. The square-class examples check a proof valid
+outside a finite set.
 
 The internal CPython 3.12.3 run gave 648 good triples and 1320
 including the formal rank-two options. It found 1129 as the only
 simultaneous failure among primes congruent to 1 modulo 24 through
 3000 and reproduced the ranges through 661, including the first
 remaining orders 8, 6 and 6 in the three geometric ERH rows.
+With three-torsion it left only \(m=1\) at \(n=4\). The first remaining
+weighted pairs were \((257,4)\) without ERH and \((1303,4)\) with ERH.
 The checker uses the atanh series for logarithms and Machin's formula for pi.
 It encloses Euler's constant by subtracting the trapezoidal correction from
 the harmonic sum at 100000, with the remaining error below
