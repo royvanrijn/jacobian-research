@@ -8700,11 +8700,11 @@ Tracked obligations (computed states):
 
 Games of length omega with move set and payoff in the Berkeley canonical model N.
 
-**Authored assessment:** Conditional on the canonical model inputs, the club measure in N identifies the ordinary winner in V. Internal Taranovsky determinacy remains open here.
+**Authored assessment:** In the canonical model setting the club measure identifies the external winner. Internal Taranovsky determinacy is equivalent to club equality on canonical alphabets together with selection of local winning codes allowing larger alphabets. Both requirements remain open in general.
 
 [Topic guide](set-theory/README.md)
 
-**Computed obligations:** 1 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 4 unresolved; 0 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8712,9 +8712,16 @@ Games of length omega with move set and payoff in the Berkeley canonical model N
 | [Absolutely complementing trees for arbitrary move sets](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Under the same inputs, each such A has complementing trees in V for every prescribed forcing size bound. Every ground winning strategy still wins for the tree interpretation on the fixed alphabet. |
 | [Lipschitz comparison by countable restrictions](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | In N, comparison by nonexpansive reductions on U_X-almost every countable restriction agrees with ordinary nonexpansive reducibility in V on these payoffs. It is semilinear up to complement and has well-founded strict part. |
 | [Countably closed systems of partial strategies](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | The club measure tests extendibility of countable partial move tables to an external winning strategy. A nondeterministic win in N with unrestricted states is equivalent to an internal countably closed order carrying such tables and densely assigning each decision history. |
+| [Transfer from local winning strategy codes](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | In N selection on a comeager set of enumerations for almost all countable restrictions is equivalent to a persistent finite decision table with the stated category test. Selection for the game and its auxiliary block game, plus one quasi-club witness, give an internal nondeterministic win. In ZF + DC + AD the quasi-club ultrafilter and this selection for all fixed games on the same alphabet suffice without generic elementarity. |
+| [An exact criterion on canonical ordinal codes](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Under the canonical inputs, internal TA is equivalent to F=U on each C_eta and selection for every game along some surjection from a C_eta. Quasi-club membership is exactly containment of the traces of all countable elementary substructures of an internal set structure. Both transfer witnesses yield the countably closed orders of Proposition 4 with the club test. |
+| [Two selections for payoffs with a common real coding](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | Assuming AD_R in N, on X surjecting onto its nonempty finite words, a common real relation and an internal parameter map as in (4) give both strategy selections, including on the power set of the reals. The single quasi-club test still suffices for a win. On real-surjective alphabets TA with unrestricted states and F=U hold directly. |
+| [Different real relations after a stopping time](set-theory/CANONICAL_MODEL_GAMES.md) | partial | conditional | On X=P(R) in N, selection on the original alphabet holds if each tail after a front has (4) with possibly different real relations and a joint parameter map. With F_X=U_X these games have internal wins. The digit choice game precludes even the almost-everywhere common coding (4) for all these games. |
 
 Tracked obligations (computed states):
 
 - **mathematical / open:** [Does the canonical model admit nondeterministic winning strategies for every game on a nonempty set?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-INTERNAL-TA
+- **mathematical / open:** [Does every member of the ambient club trace on each C_eta contain all countable traces of some internal structure?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-QUASI-CLUB
+- **mathematical / open:** [Can a larger canonical alphabet supply the local winning codes for each game?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-CODE-SELECTION
+- **mathematical / open:** [Does selection on P(R) itself hold for every payoff?](set-theory/CANONICAL_MODEL_GAMES.md) — GAP-SET-CANONICAL-POWERSET-SELECTION
 
 The [structured record](MATH_STATUS.json) names each retained source, checker, evidence file and assurance flag. This navigation check does not rerun mathematics.

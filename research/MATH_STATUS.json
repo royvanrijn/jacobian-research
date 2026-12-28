@@ -184668,7 +184668,7 @@
       "id": "set-theory",
       "title": "Set theory and determinacy",
       "summary": "Games of length omega with move set and payoff in the Berkeley canonical model N.",
-      "status": "Conditional on the canonical model inputs, the club measure in N identifies the ordinary winner in V. Internal Taranovsky determinacy remains open here.",
+      "status": "In the canonical model setting the club measure identifies the external winner. Internal Taranovsky determinacy is equivalent to club equality on canonical alphabets together with selection of local winning codes allowing larger alphabets. Both requirements remain open in general.",
       "readme": "set-theory/README.md",
       "results": [
         {
@@ -184738,6 +184738,74 @@
           "dependency_coverage": "partial",
           "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
           "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-TWO-SELECTIONS",
+          "title": "Transfer from local winning strategy codes",
+          "state": "partial",
+          "scope": "In N selection on a comeager set of enumerations for almost all countable restrictions is equivalent to a persistent finite decision table with the stated category test. Selection for the game and its auxiliary block game, plus one quasi-club witness, give an internal nondeterministic win. In ZF + DC + AD the quasi-club ultrafilter and this selection for all fixed games on the same alphabet suffice without generic elementarity.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-TA-CRITERION",
+          "title": "An exact criterion on canonical ordinal codes",
+          "state": "partial",
+          "scope": "Under the canonical inputs, internal TA is equivalent to F=U on each C_eta and selection for every game along some surjection from a C_eta. Quasi-club membership is exactly containment of the traces of all countable elementary substructures of an internal set structure. Both transfer witnesses yield the countably closed orders of Proposition 4 with the club test.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-REAL-PARAMETERS",
+          "title": "Two selections for payoffs with a common real coding",
+          "state": "partial",
+          "scope": "Assuming AD_R in N, on X surjecting onto its nonempty finite words, a common real relation and an internal parameter map as in (4) give both strategy selections, including on the power set of the reals. The single quasi-club test still suffices for a win. On real-surjective alphabets TA with unrestricted states and F=U hold directly.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
+        },
+        {
+          "id": "SET-CANONICAL-FRONT-SELECTION",
+          "title": "Different real relations after a stopping time",
+          "state": "partial",
+          "scope": "On X=P(R) in N, selection on the original alphabet holds if each tail after a front has (4) with possibly different real relations and a joint parameter map. With F_X=U_X these games have internal wins. The digit choice game precludes even the almost-everywhere common coding (4) for all these games.",
+          "canonical_source": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "dependency_coverage": "partial",
+          "verification_note": "Conditional deduction. The canonical model inputs are assumed. No independent review.",
+          "graph_scope_note": "Only the stated implication. The Berkeley tower and sealing arguments have not been independently verified."
         }
       ],
       "open_questions": [
@@ -184746,14 +184814,36 @@
           "kind": "mathematical",
           "question": "Does the canonical model admit nondeterministic winning strategies for every game on a nonempty set?",
           "source": "set-theory/CANONICAL_MODEL_GAMES.md"
+        },
+        {
+          "node": "GAP-SET-CANONICAL-QUASI-CLUB",
+          "kind": "mathematical",
+          "question": "Does every member of the ambient club trace on each C_eta contain all countable traces of some internal structure?",
+          "source": "set-theory/CANONICAL_MODEL_GAMES.md"
+        },
+        {
+          "node": "GAP-SET-CANONICAL-CODE-SELECTION",
+          "kind": "mathematical",
+          "question": "Can a larger canonical alphabet supply the local winning codes for each game?",
+          "source": "set-theory/CANONICAL_MODEL_GAMES.md"
+        },
+        {
+          "node": "GAP-SET-CANONICAL-POWERSET-SELECTION",
+          "kind": "mathematical",
+          "question": "Does selection on P(R) itself hold for every payoff?",
+          "source": "set-theory/CANONICAL_MODEL_GAMES.md"
         }
       ],
       "scope_notes": [
         "The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.",
-        "The club filter of V restricted to N need not be identified with the internal quasi-club filter for these deductions. Neither internal strategy existence nor a state bound follows here."
+        "The transfer uses two fixed games and no generic elementarity. It gives an implication, with no strict separation in strength claimed.",
+        "On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question."
       ],
       "gap_ids": [
-        "GAP-SET-CANONICAL-INTERNAL-TA"
+        "GAP-SET-CANONICAL-INTERNAL-TA",
+        "GAP-SET-CANONICAL-QUASI-CLUB",
+        "GAP-SET-CANONICAL-CODE-SELECTION",
+        "GAP-SET-CANONICAL-POWERSET-SELECTION"
       ]
     }
   ],
@@ -527340,7 +527430,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
             "locator": "Inputs and comparison, Reading the payoff after a collapse"
           }
         ]
@@ -527359,7 +527449,7 @@
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
             "locator": "A small table that works in every matched extension, factor and tail arguments"
           }
         ]
@@ -527367,19 +527457,19 @@
       {
         "id": "GAP-SET-CANONICAL-INTERNAL-TA",
         "title": "Taranovsky determinacy in the canonical model",
-        "scope": "Under the same canonical model assumptions find in N for each nonempty X and payoff A on X^omega a nondeterministic winning strategy with arbitrary set of states, or refute that assertion.",
+        "scope": "Under the canonical model assumptions N satisfies unrestricted Taranovsky determinacy for all nonempty move sets and payoffs in N.",
         "topic": "set-theory",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
-        "next_action": "Construct in N the countably closed order in Proposition 4 with dense decisions and labels passing the club test. Unrestricted unions of extendible partial tables fail even in a binary game.",
+        "next_action": "Prove the two requirements of Theorem 8, or disprove either necessary requirement. A failure of selection on the original alphabet alone would not rule out larger alphabets for the codes.",
         "sources": [
           {
             "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-            "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
-            "locator": "Open question. Internal determinacy"
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "locator": "Theorem 8 and Open question. Internal determinacy"
           }
         ]
       },
@@ -528424,6 +528514,86 @@
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
             "sha256": "6b23d128219d04dc5d62cfe37ac60d1c0e21b3da5b3074d9f7b57591b737c3b1",
             "locator": "Lemma (Projected tangent cost)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-SET-CANONICAL-REAL-DETERMINACY",
+        "title": "Real determinacy in the canonical model",
+        "scope": "Under the canonical hypotheses N satisfies AD_R. The argument here uses real games and real uniformization.",
+        "topic": "set-theory",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "assumptions": [
+          "ZFC with a proper class of supercompact cardinals",
+          "Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse"
+        ],
+        "citation": "Berkeley Inner Model Theory Group, A canonical model of set theory, 27 December 2026, Corollary 2.11.",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "locator": "Inputs and comparison, What real determinacy supplies"
+          }
+        ]
+      },
+      {
+        "id": "GAP-SET-CANONICAL-QUASI-CLUB",
+        "title": "Internal quasi-clubs on canonical alphabets",
+        "scope": "In the canonical setting F_{C_eta}=U_{C_eta} for every ordinal eta.",
+        "topic": "set-theory",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "next_action": "Establish (3) for ambient club sets in N beyond the real-surjective case, in particular on C_omega1, or find a counterexample.",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "locator": "Proposition 7 and Theorem 8, requirement 1"
+          }
+        ]
+      },
+      {
+        "id": "GAP-SET-CANONICAL-CODE-SELECTION",
+        "title": "Selection allowing a larger canonical alphabet",
+        "scope": "Under the canonical assumptions every game on a nonempty X in N admits a selector in N for local ordinary winning strategy codes along some surjection from C_eta to X, on comeagerly many enumerations for almost all countable sets.",
+        "topic": "set-theory",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "next_action": "Seek an internal table as in Lemma 5 with a surjection from some C_eta. The collapse name in V and its countable traces alone give no such table.",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "locator": "Lemma 5 and Theorem 8, requirement 2"
+          }
+        ]
+      },
+      {
+        "id": "GAP-SET-CANONICAL-POWERSET-SELECTION",
+        "title": "Selection on the power set of the reals",
+        "scope": "In N every game on X=P(R) admits selection of local winning strategy codes along the identity on X in the sense of Lemma 5.",
+        "topic": "set-theory",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "next_action": "Extend the finite decision table construction beyond the stopping histories of Proposition 10. A single real relation for all restrictions is obstructed by the digit choice game.",
+        "sources": [
+          {
+            "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+            "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+            "locator": "Propositions 9 and 10 and Open question. Internal determinacy"
           }
         ]
       }
@@ -818591,7 +818761,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
           "locator": "Theorem 1 parts 1–2, equation (1), uniformity, Lemma 2 and Playing in the ground universe"
         }
       },
@@ -818607,7 +818777,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
           "locator": "Theorem 1 part 3, Complementing trees on the original alphabet"
         }
       },
@@ -818621,7 +818791,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
           "locator": "Corollary 3. Lipschitz comparison inside the model"
         }
       },
@@ -818635,7 +818805,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
           "locator": "Proposition 4. An internal test for the missing strategy"
         }
       },
@@ -819386,6 +819556,83 @@
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
           "sha256": "6b23d128219d04dc5d62cfe37ac60d1c0e21b3da5b3074d9f7b57591b737c3b1",
           "locator": "Theorem (Watkins bounds in the three-cycle blocks)."
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-TWO-SELECTIONS",
+        "premises": [
+          "SET-CANONICAL-EXTERNAL-DETERMINACY"
+        ],
+        "conclusion": "SET-CANONICAL-TWO-SELECTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "locator": "Lemma 5, Theorem 6, Proposition 7 and Corollary 7.1"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-TA-CRITERION",
+        "premises": [
+          "SET-CANONICAL-TWO-SELECTIONS",
+          "SET-CANONICAL-STRATEGY-EXTENSION",
+          "EXT-SET-CANONICAL-MODEL"
+        ],
+        "conclusion": "SET-CANONICAL-TA-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "locator": "Proposition 7, Theorem 8 and the partial table construction following it"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-REAL-PARAMETERS",
+        "premises": [
+          "SET-CANONICAL-TWO-SELECTIONS",
+          "EXT-SET-CANONICAL-REAL-DETERMINACY",
+          "SET-CANONICAL-TA-CRITERION"
+        ],
+        "conclusion": "SET-CANONICAL-REAL-PARAMETERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "locator": "Proposition 9 and Alphabets covered by real moves"
+        }
+      },
+      {
+        "id": "RULE-SET-CANONICAL-FRONT-SELECTION",
+        "premises": [
+          "SET-CANONICAL-REAL-PARAMETERS",
+          "SET-CANONICAL-EXTERNAL-DETERMINACY"
+        ],
+        "conclusion": "SET-CANONICAL-FRONT-SELECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "locator": "Proposition 10 and the digit choice counterexample to (4)"
+        }
+      },
+      {
+        "id": "RULE-GAP-SET-CANONICAL-INTERNAL-TA",
+        "premises": [
+          "SET-CANONICAL-TA-CRITERION",
+          "GAP-SET-CANONICAL-QUASI-CLUB",
+          "GAP-SET-CANONICAL-CODE-SELECTION"
+        ],
+        "conclusion": "GAP-SET-CANONICAL-INTERNAL-TA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
+          "locator": "Theorem 8, sufficiency using Theorem 6 twice"
         }
       }
     ],
@@ -955373,7 +955620,12 @@
               "nodes": [
                 "EXT-SET-CANONICAL-MODEL",
                 "SET-CANONICAL-EXTERNAL-DETERMINACY",
-                "SET-CANONICAL-ABSOLUTE-TREES"
+                "SET-CANONICAL-ABSOLUTE-TREES",
+                "EXT-SET-CANONICAL-REAL-DETERMINACY",
+                "SET-CANONICAL-TWO-SELECTIONS",
+                "SET-CANONICAL-TA-CRITERION",
+                "SET-CANONICAL-REAL-PARAMETERS",
+                "SET-CANONICAL-FRONT-SELECTION"
               ],
               "role": "mathematical_input"
             }
@@ -955393,17 +955645,20 @@
           "uses": [
             {
               "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-              "locator": "§2, Lemma 3.1, Theorem 3.2 and Theorem 4.8",
+              "locator": "§§1–2, Lemma 3.1, Theorem 3.2 including its block game claim and Theorem 4.8",
               "nodes": [
                 "SET-CANONICAL-EXTERNAL-DETERMINACY",
                 "SET-CANONICAL-LOCAL-LIPSCHITZ",
                 "SET-CANONICAL-STRATEGY-EXTENSION",
-                "GAP-SET-CANONICAL-INTERNAL-TA"
+                "GAP-SET-CANONICAL-INTERNAL-TA",
+                "SET-CANONICAL-TWO-SELECTIONS",
+                "SET-CANONICAL-TA-CRITERION",
+                "SET-CANONICAL-FRONT-SELECTION"
               ],
               "role": "context"
             }
           ],
-          "verification_basis": "Compared the strategy definition, the auxiliary generic play, the quasi-club and elementarity hypotheses, and the state bound in the Lipschitz game. Inspected PDF SHA-256 0145efa885d49fa7929600f94114c816322bccab3fa6098cbf39ccd52a58ab81.",
+          "verification_basis": "Compared the initial digit choice example, unrestricted and bounded states and both uses of generic witnesses in the transfer argument. The replacement by two selections is proved in the note. Inspected PDF SHA-256 0145efa885d49fa7929600f94114c816322bccab3fa6098cbf39ccd52a58ab81.",
           "local_sources": []
         },
         {
@@ -956009,6 +956264,29 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the local self-annihilator statement and proof by Tate duality on pp. 17–18. Applied to multiplication by 2 over Q₂.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SET-NAIRIAN-DENSE",
+          "title": "Dense ideals in forcing extensions of Nairian models",
+          "citation": "Rahman Mohammadpour and Grigor Sargsyan, arXiv:2611.28226v1, 20 November 2026.",
+          "urls": [
+            "https://arxiv.org/abs/2611.28226v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "set-theory/CANONICAL_MODEL_GAMES.md",
+              "locator": "Lemma 2.7, Definition 3.8, Proposition 3.20, Theorems 6.4 and 6.7 and Corollary 6.8",
+              "nodes": [
+                "SET-CANONICAL-TWO-SELECTIONS",
+                "GAP-SET-CANONICAL-CODE-SELECTION"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Compared normality for finite tuples and weakly comeager uniformization in minimal Nairian models. The canonical model is not identified with those models. Inspected PDF SHA-256 acf23e6cf5b531f63f7507b54d6b6c47b9bebfdff2ec54c30e4c0be2273aeaa8.",
           "local_sources": []
         }
       ],
@@ -1316837,22 +1317115,30 @@
         },
         {
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
-          "sha256": "690bb4a9618669eff48d4a67f61a8eac78528e58d773b2a96fdf8762631bbb82",
+          "sha256": "8dccd22d52cfae46ee838529503429f86e704cbdb38113003bf43cfb2d50d793",
           "role": "proof",
           "claims": [
             "SET-CANONICAL-EXTERNAL-DETERMINACY",
             "SET-CANONICAL-ABSOLUTE-TREES",
             "SET-CANONICAL-LOCAL-LIPSCHITZ",
-            "SET-CANONICAL-STRATEGY-EXTENSION"
+            "SET-CANONICAL-STRATEGY-EXTENSION",
+            "SET-CANONICAL-TWO-SELECTIONS",
+            "SET-CANONICAL-TA-CRITERION",
+            "SET-CANONICAL-REAL-PARAMETERS",
+            "SET-CANONICAL-FRONT-SELECTION"
           ],
           "dependencies": [
             "EXT-SET-CANONICAL-MODEL",
-            "EXT-SET-SOLOVAY-FACTOR"
+            "EXT-SET-SOLOVAY-FACTOR",
+            "EXT-SET-CANONICAL-REAL-DETERMINACY"
           ],
           "gaps": [
-            "GAP-SET-CANONICAL-INTERNAL-TA"
+            "GAP-SET-CANONICAL-INTERNAL-TA",
+            "GAP-SET-CANONICAL-QUASI-CLUB",
+            "GAP-SET-CANONICAL-CODE-SELECTION",
+            "GAP-SET-CANONICAL-POWERSET-SELECTION"
           ],
-          "explanation": "Conditional external determinacy, forcing interpretations and the distinction between identifying a winner and producing a strategy internally.",
+          "explanation": "External determinacy and the club measure, finite decisions for internal transfer, an exact criterion for TA and selection on restricted classes of games on the power set of the reals.",
           "statements": [
             {
               "locator": "Theorem 1. External determinacy and the winner in the club measure",
@@ -1316868,7 +1317154,7 @@
             {
               "locator": "Lemma 2. Simultaneous correctness for all local plays",
               "kind": "lemma",
-              "line": 193,
+              "line": 215,
               "title": "Lemma 2. Simultaneous correctness for all local plays",
               "nodes": [
                 "SET-CANONICAL-EXTERNAL-DETERMINACY"
@@ -1316878,7 +1317164,7 @@
             {
               "locator": "Corollary 3. Lipschitz comparison inside the model",
               "kind": "corollary",
-              "line": 315,
+              "line": 337,
               "title": "Corollary 3. Lipschitz comparison inside the model",
               "nodes": [
                 "SET-CANONICAL-LOCAL-LIPSCHITZ"
@@ -1316888,7 +1317174,7 @@
             {
               "locator": "Proposition 4. An internal test for the missing strategy",
               "kind": "proposition",
-              "line": 366,
+              "line": 388,
               "title": "Proposition 4. An internal test for the missing strategy",
               "nodes": [
                 "SET-CANONICAL-STRATEGY-EXTENSION"
@@ -1316896,12 +1317182,90 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma 5. Reading decisions from finite words",
+              "kind": "lemma",
+              "line": 500,
+              "title": "Lemma 5. Reading decisions from finite words",
+              "nodes": [
+                "SET-CANONICAL-TWO-SELECTIONS",
+                "GAP-SET-CANONICAL-CODE-SELECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 6. Transfer using only two selections",
+              "kind": "theorem",
+              "line": 540,
+              "title": "Theorem 6. Transfer using only two selections",
+              "nodes": [
+                "SET-CANONICAL-TWO-SELECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 7. The club test by countable substructures",
+              "kind": "proposition",
+              "line": 650,
+              "title": "Proposition 7. The club test by countable substructures",
+              "nodes": [
+                "SET-CANONICAL-TA-CRITERION",
+                "GAP-SET-CANONICAL-QUASI-CLUB"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 7.1. Fixed alphabet version of the transfer",
+              "kind": "corollary",
+              "line": 685,
+              "title": "Corollary 7.1. Fixed alphabet version of the transfer",
+              "nodes": [
+                "SET-CANONICAL-TWO-SELECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 8. An exact criterion on canonical ordinal codes",
+              "kind": "theorem",
+              "line": 749,
+              "title": "Theorem 8. An exact criterion on canonical ordinal codes",
+              "nodes": [
+                "SET-CANONICAL-TA-CRITERION",
+                "GAP-SET-CANONICAL-QUASI-CLUB",
+                "GAP-SET-CANONICAL-CODE-SELECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 9. Two selections on the original alphabet",
+              "kind": "proposition",
+              "line": 815,
+              "title": "Proposition 9. Two selections on the original alphabet",
+              "nodes": [
+                "SET-CANONICAL-REAL-PARAMETERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 10. Selection with different real relations after a stopping time",
+              "kind": "proposition",
+              "line": 864,
+              "title": "Proposition 10. Selection with different real relations after a stopping time",
+              "nodes": [
+                "SET-CANONICAL-FRONT-SELECTION",
+                "GAP-SET-CANONICAL-POWERSET-SELECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Open question. Internal determinacy",
               "kind": "open question",
-              "line": 419,
+              "line": 949,
               "title": "Open question. Internal determinacy",
               "nodes": [
-                "GAP-SET-CANONICAL-INTERNAL-TA"
+                "GAP-SET-CANONICAL-INTERNAL-TA",
+                "GAP-SET-CANONICAL-QUASI-CLUB",
+                "GAP-SET-CANONICAL-CODE-SELECTION",
+                "GAP-SET-CANONICAL-POWERSET-SELECTION"
               ],
               "mapping_kind": "exact-statement"
             }

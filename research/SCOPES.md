@@ -126373,11 +126373,13 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Games of length omega with move set and payoff in the Berkeley canonical model N.
 
-**Computed obligation progress:** 1 open.
+**Computed obligation progress:** 4 open.
 
 The December 2026 Berkeley preprints are research inputs. The large cardinal assumption and the specific canonical model results remain explicit conditions.
 
-The club filter of V restricted to N need not be identified with the internal quasi-club filter for these deductions. Neither internal strategy existence nor a state bound follows here.
+The transfer uses two fixed games and no generic elementarity. It gives an implication, with no strict separation in strength claimed.
+
+On the power set of the reals the selection results cover common real parameters and different real relations after a stopping time. General selection on that same alphabet is a separate question.
 
 ### SET-CANONICAL-EXTERNAL-DETERMINACY
 
@@ -126443,10 +126445,80 @@ The club filter of V restricted to N need not be identified with the internal qu
 
 **Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
 
+### SET-CANONICAL-TWO-SELECTIONS
+
+[Transfer from local winning strategy codes](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** In N selection on a comeager set of enumerations for almost all countable restrictions is equivalent to a persistent finite decision table with the stated category test. Selection for the game and its auxiliary block game, plus one quasi-club witness, give an internal nondeterministic win. In ZF + DC + AD the quasi-club ultrafilter and this selection for all fixed games on the same alphabet suffice without generic elementarity.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-TA-CRITERION
+
+[An exact criterion on canonical ordinal codes](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** Under the canonical inputs, internal TA is equivalent to F=U on each C_eta and selection for every game along some surjection from a C_eta. Quasi-club membership is exactly containment of the traces of all countable elementary substructures of an internal set structure. Both transfer witnesses yield the countably closed orders of Proposition 4 with the club test.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-REAL-PARAMETERS
+
+[Two selections for payoffs with a common real coding](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** Assuming AD_R in N, on X surjecting onto its nonempty finite words, a common real relation and an internal parameter map as in (4) give both strategy selections, including on the power set of the reals. The single quasi-club test still suffices for a win. On real-surjective alphabets TA with unrestricted states and F=U hold directly.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
+### SET-CANONICAL-FRONT-SELECTION
+
+[Different real relations after a stopping time](set-theory/CANONICAL_MODEL_GAMES.md)
+
+**Exact scope:** On X=P(R) in N, selection on the original alphabet holds if each tail after a front has (4) with possibly different real relations and a joint parameter map. With F_X=U_X these games have internal wins. The digit choice game precludes even the almost-everywhere common coding (4) for all these games.
+
+**Authored state:** partial. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse (open); ZFC with a proper class of supercompact cardinals (open).
+
+**Conditional assumptions:** Berkeley canonical model inputs of 27 December 2026 as stated in Inputs and comparison and Reading the payoff after a collapse; ZFC with a proper class of supercompact cardinals.
+
+**Verification limits:** Conditional deduction. The canonical model inputs are assumed. No independent review.
+
 ### Topic obligations
 
-- **GAP-SET-CANONICAL-INTERNAL-TA** (mathematical; open): Under the same canonical model assumptions find in N for each nonempty X and payoff A on X^omega a nondeterministic winning strategy with arbitrary set of states, or refute that assertion.
+- **GAP-SET-CANONICAL-INTERNAL-TA** (mathematical; open): Under the canonical model assumptions N satisfies unrestricted Taranovsky determinacy for all nonempty move sets and payoffs in N.
+- **GAP-SET-CANONICAL-QUASI-CLUB** (mathematical; open): In the canonical setting F_{C_eta}=U_{C_eta} for every ordinal eta.
+- **GAP-SET-CANONICAL-CODE-SELECTION** (mathematical; open): Under the canonical assumptions every game on a nonempty X in N admits a selector in N for local ordinary winning strategy codes along some surjection from C_eta to X, on comeagerly many enumerations for almost all countable sets.
+- **GAP-SET-CANONICAL-POWERSET-SELECTION** (mathematical; open): In N every game on X=P(R) admits selection of local winning strategy codes along the identity on X in the sense of Lemma 5.
 
 Tracked obligations from the catalogue:
 
 - **GAP-SET-CANONICAL-INTERNAL-TA — mathematical; open.** [Does the canonical model admit nondeterministic winning strategies for every game on a nonempty set?](set-theory/CANONICAL_MODEL_GAMES.md)
+- **GAP-SET-CANONICAL-QUASI-CLUB — mathematical; open.** [Does every member of the ambient club trace on each C_eta contain all countable traces of some internal structure?](set-theory/CANONICAL_MODEL_GAMES.md)
+- **GAP-SET-CANONICAL-CODE-SELECTION — mathematical; open.** [Can a larger canonical alphabet supply the local winning codes for each game?](set-theory/CANONICAL_MODEL_GAMES.md)
+- **GAP-SET-CANONICAL-POWERSET-SELECTION — mathematical; open.** [Does selection on P(R) itself hold for every payoff?](set-theory/CANONICAL_MODEL_GAMES.md)

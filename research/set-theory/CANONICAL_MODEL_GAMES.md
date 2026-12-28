@@ -29,6 +29,14 @@ The measure gives \(N\) a way to identify the winner even when the strategy
 used by \(V\) is unavailable in \(N\). The further question is whether
 that player has a nondeterministic winning strategy in \(N\).
 
+**Internal transfer.** Theorems 6 and 8 reduce this question to two
+requirements. The first is selection of ordinary winning strategy
+codes on countable restrictions, allowed to depend on enumerations.
+The second is internal realization of club sets. Full elementarity
+of the generic ultrapower is unnecessary for this implication.
+Propositions 9 and 10 give selection results on
+\(\mathcal P(\mathbb R)^N\). The general requirements remain open.
+
 The distinction already matters in a two-move example. Let I name a
 nonempty set of reals and II name an element, ignoring later moves and
 using disjoint tags with the first illegal move losing. Choice gives
@@ -56,17 +64,31 @@ countable set and meet its dense sets as the opponent reveals moves.
   Lemma 2.6, Theorem 2.8, Corollary 2.11 and §2.7. We use closure of \(N\)
   under ambient countable sequences of its elements, the surjections in \(N\)
   from the sets \(C_\eta\) of canonical subsets of ordinals, definability
-  over the expanded model from a canonical set of ordinals, ordinary AD
-  there, and the club measure. The tower and collapse inputs are stated
-  below. Theorem 2.10 treats sets of reals. Its proof motivates the use of
+  over the expanded model from a canonical set of ordinals, AD
+  there, and the club measure. The real coding results use the full
+  \(\mathrm{AD}_{\mathbb R}\) in Corollary 2.11. The tower and
+  collapse inputs are stated below. Theorem 2.10 treats sets of reals. Its proof motivates the use of
   a single ground parameter for the payoff.
 - [Determinacy beyond the continuum](https://math.berkeley.edu/~goldberg/Papers/DetCon.pdf)
   (same group, 26 December 2026), §§2–3 and Theorem 4.8. Theorem 3.2 uses
   AD, the internal quasi-club ultrafilter and full elementarity of its
   associated generic ultrapower. Its strategy builds auxiliary generic
-  information during play. Here we build it in \(V\). Theorem 4.8 concerns
-  internal nondeterministic reductions with a state bound. Our comparison
+  information during play. Lemma 2 builds it in \(V\). Theorem 6
+  adapts the two auxiliary plays inside \(N\), deriving the needed
+  finite decisions from category on countable restrictions. Theorem
+  4.8 of the preprint concerns internal nondeterministic reductions
+  with a state bound. Our comparison
   below concerns ordinary reductions in \(V\).
+- [Mohammadpour and Sargsyan, Dense ideals in forcing extensions of Nairian models](https://arxiv.org/abs/2611.28226v1),
+  Lemma 2.7, Definition 3.8, Proposition 3.20, Theorems 6.4 and 6.7,
+  Corollary 6.8. Their measure uniformization concerns arbitrary
+  relations on the specified domains, with selection on a weakly
+  comeager set below a stronger condition. Their §6 works with a
+  minimal Nairian model in a parent satisfying
+  \(V=L(\mathcal P(\mathbb R))\), \(\Theta_{\rm reg}\) and HPC.
+  We have no identification with that setup. We use the finite
+  tuple argument of Lemma 2.7 below with proof and restrict the
+  witnesses to strategy codes.
 - [Steel, The Derived Model Theorem](https://math.berkeley.edu/~steel/papers/dm.pdf),
   Definitions 1.15–1.16 and the proofs of Lemma 4.1 and Theorem 4.2
   (Woodin). We adapt the countable model argument to arbitrary letters
@@ -417,20 +439,521 @@ the first \(n\) rounds. Every finite table extends to a win, but the
 union forces I to lose. Even in this simple game one must restrict the
 allowed chains.
 
+## Strategy codes on enumerations
+
+Two games enter the transfer. One is the given game. The other
+produces an auxiliary sequence. Both have **fixed global payoffs**.
+Even the second application
+needs only a code for a strategy on a countable alphabet. There is also
+a separate requirement on the club filter.
+
+Work in \(N\) from now on. Write \(F_Y\) for the internal quasi-club
+filter. Thus \(C\in F_Y\) means that II can nondeterministically make
+the range of the two players' single-letter moves in \(Y\) belong to
+\(C\). States are unrestricted. Write \(Y^+\) for the **nonempty finite
+words** on \(Y\), and \([t]_y\) for the cone in \(y^\omega\) above a
+finite word \(t\) in \(y\).
+
+For a game on \(X\) and a surjection \(\pi:Y\to X\), consider the
+following selection requirement.
+
+* The player \(i\) is fixed. There is a partial function of \(g\in
+  Y^\omega\) selecting a real code for an ordinary winning strategy
+  for \(i\) on \(\pi[\operatorname{ran}g]\) with the restricted payoff.
+  For \(U_Y\)-almost all nonempty \(y\), the function works on a
+  comeager subset of \(y^\omega\).
+
+Use \(\pi\circ g\) to enumerate the local moves, naming each by its
+first index. A code lists an output index at every decision history
+of indices, interpreted using these canonical names. Always discard
+incorrect codes. There is no requirement that two enumerations of the
+same set give the same strategy. Comeagerly many \(g\) enumerate \(y\).
+One can equivalently ask for a nonmeager set of successes on almost
+all \(y\). Indeed, AD gives the Baire property on each countable
+alphabet, so on each such \(y\) some cone works. Normality gives a
+common finite stem, which one prepends to the input, translating the
+indices back on enumerations containing that stem.
+
+Two facts about the club trace justify this argument and will be used again.
+
+* A nonempty family of candidates in \(y^{<\omega}\) for almost every
+  \(y\), given by a relation in \(N\), has a constant candidate working
+  almost everywhere. Otherwise diagonally intersect the measure-one
+  sets excluding each candidate. Diagonal intersections indexed by
+  finite tuples are allowed by iterating normality and countable
+  completeness. Conversely any measure-one assertion for each fixed
+  tuple holds simultaneously for every tuple from almost every \(y\).
+* Images under \(\pi\) project \(U_Y\) to \(U_X\). In \(V\), close
+  countable sets under lifts of the operations generating a subclub
+  on \(X\), using a section of \(\pi\). This proves the assertion on
+  internal sets by the definition of the trace. In particular selection
+  can only work for the player in Theorem 1.
+
+For the Baire property used here one can argue directly. Play nonempty
+finite blocks on the countable alphabet with II aiming at a given set
+of concatenations. A win for II gives comeagerness, by the dense sets
+described below. A win for I gives comeagerness of the complement
+inside the opening cone by the same argument. Apply AD starting inside
+each cone. The union of cones on which the set is comeager differs
+from it by a meager set, since the cones with either verdict have
+dense union and there are only countably many cones.
+
+### Lemma 5. Reading decisions from finite words
+
+Selection for the game along \(\pi\) is equivalent to the existence in
+\(N\) of a table \(T(t,s)=a\) of partial decisions, where \(t\in
+Y^{<\omega}\), \(s\) is a decision history in \(X\), and \(a\in X\).
+Decisions persist under extension of \(t\), and for each \(s\) they
+are dense in \(t\). Put
+\[
+ B_T=\{g\in Y^\omega:\text{the decisions along }g\text{ give a total
+ winning strategy on }\pi[\operatorname{ran}g]\}.
+\]
+Test only histories on that alphabet and require their outputs to
+belong to it. The last requirement on the table is that
+\(B_T\cap y^\omega\) be comeager for \(U_Y\)-almost every \(y\).
+
+**Proof.** Reading such a table gives the selector. Conversely let
+\(\sigma_g\) be the selected strategy. Set \(T(t,s)=a\) if for almost
+every \(y\), comeagerly many \(g\in[t]_y\) have a selected strategy
+with \(\sigma_g(s)=a\). Fineness allows us to assume that the letters
+of \(t\) are present and the letters of \(s\) are in \(\pi[y]\).
+The Baire theorem gives uniqueness and persistence.
+
+For fixed \(t,s\), on almost every \(y\) some answer in the countable
+set \(\pi[y]\) occurs nonmeagerly in the cone. By the Baire property
+it occurs comeagerly in a smaller cone. Use the first fact above on
+the longer stem together with a preimage of the answer in \(y\).
+This gives a global decision extending \(t\). Now diagonalize the
+decision assertions and their density over tuples from \(y\), using
+preimages for histories. More explicitly, for each fixed stem and
+history there is an extending decision, so almost every \(y\) contains
+such an extension and a lift of its answer by fineness. For almost
+every \(y\) this works simultaneously for the local stems and
+histories. For each fixed \(t,s\) with a defined output, almost
+every \(y\) also contains a lift of that output and satisfies the
+defining comeagerness assertion. Diagonalize these statements over
+\(t\) and lifts of \(s\) as well. Thus comeagerly many enumerations
+meet the decision sets for all local histories. Off a further countable
+union of meager sets, all those decisions agree with the selected strategy. This proves the
+claim about \(B_T\). \(\square\)
+
+### Theorem 6. Transfer using only two selections
+
+Suppose selection holds for the game on \(X\) along \(\pi:Y\to X\).
+Take the table of Lemma 5. In a second game the players alternately
+play words in \(Y^+\), starting with I. Player II wins if the
+concatenation belongs to \(B_T\). Suppose selection holds for this
+game along a surjection \(\rho:Z\to Y^+\). If \(F_Z=U_Z\), then
+\(i\) has a nondeterministic winning strategy on \(X\) in \(N\).
+In fact only one member of \(U_Z\) constructed below needs to be
+in \(F_Z\).
+
+**Proof.** For a countable \(z\subseteq Z\) let \(y_z\) be the set
+of letters of the words in \(\rho[z]\). For almost every \(z\),
+\(\rho[z]=y_z^+\) and \(B_T\) is comeager on \(y_z^\omega\).
+Indeed the countable sets of words of the form \(y^+\) for \(y\)
+in any given ambient club form a club on the word alphabet. Use
+projection and Lemma 5. In the local block game II can meet the
+successive dense open sets witnessing comeagerness. Thus the second
+selection is for II.
+
+For an enumeration \(h\) of \(z\) with such a selected block strategy,
+read from it a sequence \(D_n(h)\) of dense upward sets of finite
+words on \(y_z\), upward here meaning closed under lengthening. Any
+infinite sequence meeting them all belongs to \(B_T\). Here is an
+explicit reading rule. Enumerate all finite block histories ending
+just before a challenger move, including the empty history, using
+\(\rho\circ h\). For a history with concatenation \(v\), take all words
+incompatible with \(v\) and all words extending
+\(v^\frown b^\frown c\), where \(b\) is any nonempty challenger block
+and \(c\) the prescribed response there. This is dense, since the
+challenger can absorb any finite continuation of \(v\). A sequence
+meeting all these sets can be parsed recursively as a play following
+the strategy. Use the first available parsing at each step. This also
+proves the block game fact used above.
+
+In \(N\) form a relation \(H(u,p,n)\) on finite \(Z\)-words, finite
+\(Y\)-words and integers. It holds when for almost every \(z\),
+comeagerly many \(h\in[u]_z\) have the indicated reading defined
+with \(p\in D_n(h)\). For every \(u,q,n\) we have
+\[
+ \exists u'\supseteq u\ \exists p\supseteq q\quad H(u',p,n).       \tag{2}
+\]
+Indeed for almost every \(z\), comeagerly many enumerations in the
+cone admit such a \(p\) by density. There are only countably many
+local \(p\)'s. On some subcone one works comeagerly, by the Baire
+property. Press down the subcone stem and a finite tuple from \(z\)
+coding \(p\), using singleton blocks for its letters.
+
+Let \(C\) consist of the nonempty \(z\) with \(\rho[z]=y_z^+\)
+where comeagerly many \(h\in z^\omega\) enumerate \(z\), yield the
+winning block strategy, and satisfy **every** local implication
+\[
+ u\subset h\ \land\ H(u,p,n)\quad\Longrightarrow\quad p\in D_n(h)
+ \qquad(u\in z^{<\omega},\ p\in y_z^{<\omega}).
+\]
+Here \(\subset\) on words means initial segment. Diagonal intersection
+for \(H\), followed on each countable alphabet by countable
+intersection of comeager sets, gives \(C\in U_Z\). This is the one
+club requirement. Fix an internal nondeterministic strategy for II
+witnessing \(C\in F_Z\).
+
+Build a word \(g\) in \(Y^\omega\) during the original game and a run
+of this club game on the side. Maintain a finite prefix \(q\) of
+\(g\). At each decision of \(i\) do the following.
+
+1. Append to \(q\) preimages under \(\pi\) of all letters of the
+   current game history \(s\). Extend until \(T(q,s)=a\) is decided,
+   then append a preimage of \(a\). The move to be played is \(a\).
+2. Service a scheduled pair \(u,n\), with \(u\) a tuple of letters
+   already in the club run. Use (2) to extend \(q\) to \(p\) and
+   find \(u'\supseteq u\) with \(H(u',p,n)\). Retain \(p\) as the
+   new prefix. Append also the letters occurring in the images under
+   \(\rho\) of the club moves so far, even on a skipped requirement.
+3. Feed every letter of \(u'\) (if scheduled) and a lift under \(\rho\) of the
+   singleton block of every letter of the current prefix to the
+   auxiliary I, one move at a time. Obtain the responses using the
+   club strategy.
+
+Schedule by a fixed enumeration with infinite repetitions of pairs
+of a tuple of natural numbers and an integer. The tuple indexes club
+moves and an unavailable index skips that requirement. Each turn
+takes finitely many steps and includes at least one club round. The
+word \(u'\) is used only to witness density, with no commitment to a
+single growing \(h\).
+
+All these operations use nonempty choices in \(N\). Store the finite
+records and current club state. At the first decision ignore the
+incoming record and start afresh with an allowed initial club state.
+At unreachable inputs or unused parities one can give arbitrary
+default outputs. This gives a total multifunction with a set of
+states and works for either parity of \(i\).
+
+Let \(z\) be the range of the club run. Then \(z\in C\) and
+\(\operatorname{ran}g=y_z\) by the two directions of bookkeeping.
+For each \(n\), the stems \(u'\in z^{<\omega}\) with
+\(H(u',p,n)\) for some prefix \(p\) of \(g\) are dense. Choose
+\(h\) meeting all these dense open requirements and the comeager
+test defining \(C\). Then \(g\) meets every \(D_n(h)\), so
+\(g\in B_T\). All original moves lie in \(\pi[y_z]\) and the play
+follows the strategy read along \(g\). This proves the win. The
+sequence \(h\) was needed only to verify a completed play. \(\square\)
+
+This replaces both uses of generic witnesses in the proof of
+Theorem 3.2 of *Determinacy beyond the continuum*. The second
+selection supplies the dense sets witnessing local comeagerness.
+The proof uses no generic elementarity. No strict separation
+in consistency strength is asserted.
+
+## How large must the alphabet for the codes be?
+
+### Proposition 7. The club test by countable substructures
+
+For any nonempty \(X\) we have \(F_X\subseteq U_X\). Moreover for
+\(C\subseteq [X]^{\le\omega}\) in \(N\), membership in \(F_X\) is
+equivalent to the following condition in \(N\). There is a set
+structure in a countable language with domain \(D\supseteq X\), with
+\(X\) distinguished by a predicate, such that
+\[
+ M\prec D,\quad M\text{ countable}\quad\Longrightarrow\quad
+ M\cap X\in C.                                                     \tag{3}
+\]
+
+**Proof.** An internal nondeterministic win for II can be resolved
+in \(V\) by choice, and every resulting play and state sequence is
+in \(N\) by closure. Every nonempty countable subset closed under
+the resolved strategy belongs to \(C\), since I can enumerate it.
+This proves the inclusion.
+
+Given an internal win take a sufficiently large transitive rank
+segment in \(N\) with constants for the strategy, the alphabet and
+an initial state. For a countable elementary substructure enumerate
+its \(X\)-part as I's moves, choosing each allowed response and state
+in the substructure by elementarity. All finite histories are there.
+DC suffices and the range is exactly its \(X\)-part.
+
+Conversely, from (3) let II build increasing countable elementary
+substructures containing all letters played so far. At each step
+include the previous domain as a subset. This uses only DC, by
+iteratively adjoining witnesses to countably many existential
+requirements and taking the union. Keep enumerations of their
+nonempty \(X\)-parts and dovetail them as II's replies. The union is
+elementary by the witness test and its \(X\)-part is exactly the
+range of the play. Finite lists of structures and enumerations are
+states, with a fresh start at the first response. \(\square\)
+
+### Corollary 7.1. Fixed alphabet version of the transfer
+
+More generally, in ZF + DC + AD suppose \(F_X\) is an ultrafilter
+on the countable subsets of a nonempty \(X\). For every fixed
+payoff on \(X^\omega\), assume selection along the identity as
+defined above with \(F_X\) in place of \(U_X\). Then every game
+on \(X\) is Taranovsky determined. This version does not assume
+that \(X\) maps onto the finite words on \(X\).
+
+Here are the changes needed outside the canonical setting. The
+equivalence (3) used only ZF + DC. It gives fineness by naming a
+letter and diagonal intersection as follows. Given \(C_t\in F_X\)
+for all finite tuples \(t\) from \(X\), collect a set of witnessing
+structures for (3) covering all tuples, keeping each structure
+paired with its tuple. Take a sufficiently large transitive rank
+segment with this relation and \(X\) named. Any countable elementary
+substructure \(M\) contains, for each tuple from \(M\cap X\), a
+corresponding witness \(\mathfrak D\). Its intersection with
+\(\mathfrak D\) is elementary there by the witness test, since
+satisfaction in the set structure is computed in the rank segment.
+Choose the rank large enough to contain these satisfaction relations.
+Thus \(M\cap X\) belongs to all the required \(C_t\). The same
+argument on integer indices gives countable completeness. Local
+winners exist by AD and the ultrafilter selects a unique side.
+
+Use Lemma 5 with \(Y=X\). To supply the second selection, code the
+block game as a game on \(X\). A singleton alphabet is trivial.
+Otherwise fix two distinct markers. The current block writer uses
+successive own turns to output a first letter, then a stop or
+continue marker, then in case of continuation another letter, and
+so on. Ignore the other player's moves until a stop, when control
+passes to that player on the very next turn. An invalid marker or
+never finishing a block loses for the writer. On completion of
+infinitely many blocks use the block payoff. On any local alphabet
+containing both markers a winning block strategy gives a winning
+strategy in this game. Conversely, simulate a winning strategy on
+honestly encoded opponent blocks, using a fixed dummy marker while
+it writes. Its blocks must finish legally at reachable histories.
+Fill in defaults elsewhere. Both transformations are uniform in the
+enumeration and strategy code. Thus selection applies to one more
+fixed payoff on \(X^\omega\).
+
+Now in Theorem 6 use \(Z=X\), \(y_z=z\) and this block selector,
+enumerating \(z^+\) directly by finite tuples of indices of \(h\).
+Omit the test \(\rho[z]=y_z^+\). Code \(p\) by itself in (2), append
+the club letters themselves to the growing sequence, and feed its
+letters directly into the club game. There is no projection of
+measures to check, and \(C\in F_X\) by construction. The rest of
+the proof is unchanged. This establishes the fixed alphabet version.
+
+To compare hypotheses, suppose one has full Łoś for the generic
+ultrapower by the quotient on \(X^\omega\) in the preprint. The
+relation between enumerations and winning codes for the selected
+player has a domain whose complement is in the ideal of locally
+meager sets. Therefore at the class of the identity function the
+ultrapower satisfies the existence of a code. Take any representative
+\(f\) of such a witness. Łoś applied to the code test says that the
+ground set of inputs where \(f\) works belongs to the generic
+ultrafilter. Hence it is positive for that ideal. Since \(F_X\) is
+an ultrafilter, success is nonmeager on almost every local alphabet,
+which suffices by the common stem argument. This comparison uses
+Łoś for varying representatives, as in the transfer proof. It makes
+no inference from elementarity on constant parameters alone.
+
+### Theorem 8. An exact criterion on canonical ordinal codes
+
+The following two requirements together are equivalent to unrestricted
+internal TA under the canonical model inputs.
+
+1. For every ordinal \(\eta\), \(F_{C_\eta}=U_{C_\eta}\).
+2. For every game on a nonempty \(X\) in \(N\), selection holds
+   along **some** surjection \(C_\eta\to X\) in \(N\).
+
+Thus (3) asks whether every internal set containing an ambient club
+on \(C_\eta\) contains the traces of all countable elementary
+substructures of some internal structure. The substructures in this
+test are absolute by sequence closure and absoluteness of satisfaction
+for set structures.
+
+**Proof.** Sufficiency follows by applying requirement 2 twice in
+Theorem 6, allowing a different \(\eta\) the second time. For necessity,
+if \(C\in U_X\), II has an ordinary external win in its club game.
+Indeed, dovetail closure under countably many operations generating
+an ambient subclub, scheduling every operation on every tuple of
+earlier moves. An internal TA winner must be this player, since a
+contrary win could be resolved in \(V\). This proves requirement 1
+even on arbitrary \(X\).
+
+For requirement 2 take an internal winning multifunction with state set
+\(S\) and an initial state \(s_0\). Choose \(Y=C_\eta\) with surjections
+onto \(X\) and \(S\), denoted by \(\pi\) and \(\lambda\), using
+Proposition 2.4 of *A canonical model of set theory* on \(X\times S\).
+For almost every \(y\), \(s_0\in\lambda[y]\), and at every history
+on \(\pi[y]\) with state in \(\lambda[y]\) there is an allowed pair
+in \(\pi[y]\times\lambda[y]\). For each fixed tuple of input codes
+this follows by fineness using one witness, then diagonal intersection
+handles all tuples. Given an enumeration \(g\) of \(y\), take the
+first pair of indices in a fixed ordering of \(\omega^2\) supplying
+an allowed pair. Recurse on finite histories from \(s_0\), using the
+state at the preceding decision even at inconsistent histories.
+This defines a winning ordinary local strategy and its code uniformly
+from \(g\). \(\square\)
+
+At a fixed alphabet \(X\), an internal strategy whose
+state set is a surjective image of \(X\) gives selection along the
+identity by the preceding proof. Unrestricted TA by itself gives the
+larger alphabet in requirement 2. Dropping that enlargement would
+need an argument about states.
+
+For the partial tables of Proposition 4, Theorem 6 gives actual
+internal witnesses once the two selections and club test are met.
+Use the finite records of its strategy as states in the countable
+assignments there. The ordering retains these records at every
+decision prefix. Thus a union along a descending chain still carries
+each of the finitely checked transitions. The external table \(R\)
+in Lemma 2 alone does not give this construction. Its forcing,
+name and operations generating a subclub were chosen in \(V\).
+Even their individual countable traces, when in \(N\), do not
+supply an internal family with the needed closure.
+
+## What real determinacy supplies
+
+Use here the full \(\mathrm{AD}_{\mathbb R}\) conclusion of Corollary
+2.11 of *A canonical model of set theory*. Identify reals with Baire
+space. Every relation between reals has a uniformizing function on
+its domain. Play a game in which I presents the input real and II
+immediately supplies an output. II wins if the pair belongs to the
+relation or the input is outside the domain. Ignore all later moves.
+I cannot have a winning strategy.
+
+### Proposition 9. Two selections on the original alphabet
+
+Let \(X=\mathcal P(\mathbb R)^N\), or more generally let \(X\) be
+nonempty with a surjection \(\rho:X\to X^+\). Suppose there are in
+\(N\) a relation \(L\subseteq\mathbb R^2\) and a map
+\(k:X^\omega\to\mathbb R\) such that
+\[
+  (g(r(0)),g(r(1)),\ldots)\in A
+  \quad\Longleftrightarrow\quad L(k(g),r)
+  \qquad(r\in\omega^\omega).                                      \tag{4}
+\]
+It suffices that (4) hold for every enumeration of almost every
+nonempty \(y\) under \(U_X\). Then both selections of Theorem 6
+hold with \(Y=Z=X\) and \(\pi\) the identity. Consequently the
+single club test of that theorem suffices for internal determinacy
+of each such game.
+
+**Proof.** Use as a real parameter the pair of \(k(g)\) and the
+equality relation on indices of \(g\). On first indices for this
+relation the local strategy test quantifies only over reals and
+integers with fixed predicate \(L\). Uniformize the relation of
+these parameters to winning strategy codes for the selected player.
+Use the result when correct. Theorem 1 and (4) give the first selection.
+
+For the second, given \(h\) enumerating \(z\), concatenate the blocks
+\(\rho(h(n))\) into an enumeration \(g\) of \(y_z\). On almost every
+\(z\), (4) holds for this \(g\) and \(\rho[z]=y_z^+\). Record also
+the block boundaries and the restriction of \(T\) to pairs of finite
+words from \(y_z\), coding answers by first indices with separate
+symbols for undefined and outside \(y_z\). These data fit in one
+real. From them one can test \(B_T\) on **every** concatenation of
+local blocks. For a subalphabet use just its first indices in \(g\),
+reject any missing or out-of-range answer at a required history, and
+test every play on those indices by (4). In particular the parameter
+for the whole enumeration works even if a concatenation omits letters.
+This gives a fixed relation on real parameters and local block
+strategy codes, so real uniformization applies again. For
+\(X=\mathcal P(\mathbb R)^N\), finite lists of sets of reals are
+coded by tagging their elements and marking the length separately,
+giving the required surjection. \(\square\)
+
+For example, (4) holds for \(A=f^{-1}(D)\) with \(D\subseteq\mathbb R\)
+in \(N\) and \(f:X^\omega\to\mathbb R\) continuous for the product
+of discrete alphabets. Record, for each finite string of indices and
+each output digit, the constant value on the corresponding cone of
+index sequences when it exists. Continuity guarantees every digit
+is read eventually. More generally one may use any fixed relation
+on reals evaluated on the resulting code and the index sequence.
+
+### Proposition 10. Selection with different real relations after a stopping time
+
+Let \(X=\mathcal P(\mathbb R)^N\). Take a front \(P\) of histories,
+meaning that each play meets exactly one \(s\in P\). Write \(A_s\)
+for the remaining payoff for I after \(s\), keeping the actual turn
+parity. Suppose (4) holds for each \(A_s\), allowing a different
+relation \(L_s\subseteq\mathbb R^2\) at each \(s\) and a common map
+\((s,g)\mapsto k_s(g)\) in \(N\). The almost-everywhere domains may
+also depend on \(s\). Then selection for the original game holds on \(X\) itself.
+If \(F_X=U_X\), the original game has an internal nondeterministic
+winner.
+
+**Proof.** For each \(s\), real uniformization as in Proposition 9
+gives a function on real parameters returning local winners and codes.
+Its graph is coded by a single letter of \(X\) via pairing of reals.
+We do not choose a function for every \(s\) simultaneously.
+For each fixed \(s\) take one admissible \(L_s\)
+and one function for it. Almost every \(y\) contains the function
+code by fineness and satisfies (4) for that same \(L_s\). Hence for
+almost every \(y\) some such pair works. Diagonalize this
+existential assertion over
+\(s\in P\cap y^{<\omega}\). Test any proposed output directly
+against \(A_s\) on the enumerated alphabet. Thus there is no need to
+choose the relations \(L_s\) simultaneously either.
+
+For each enumeration of such a \(y\), scan it for the first successful
+code at each local stopping history. Now evaluate the tree before
+the front by well-founded recursion. An infinite branch would miss
+the front, and DC turns absence of branches into well-foundedness.
+At each earlier node the player to move wins if some child is won by
+that player. Use first indices to choose these children, then use
+the selected tail strategy. This gives one function of the enumeration
+producing the local winner and strategy, with arbitrary defaults on
+unreached histories. Restrict to the winner given by Theorem 1.
+
+Under the filter equality, apply Proposition 9 and Theorem 6
+separately at each stopping history, exchanging the player names
+and complementing the payoff when II moves first. Apply the same
+recursion globally, allowing any winning child. At the front select
+a winning tail strategy nondeterministically and remember it and its
+current state. For a set of possible strategies take all witnesses of
+least rank at each history, then use Replacement and Union. This
+requires no choice of a family of tail strategies. \(\square\)
+
+For example, after the first move \(D\) the payoff can be the
+preimage of \(D\) under a continuous map of the remaining play,
+with the family of maps in \(N\). The preceding cone construction
+gives \(k_D\) uniformly. This really goes beyond a single \(L\).
+Adapt the introductory example of *Determinacy beyond the continuum*.
+Fix distinct digit letters \(d_n\), for instance singletons of
+distinct recursive reals. After I opens with \(D\), II must produce
+the digits of a real in \(D\) on II's successive turns, ignoring
+I's further moves. Let II win automatically for \(D=\varnothing\).
+A nondigit by II loses for nonempty \(D\). Each tail has (4), by
+recording the digit interpretation of the enumerated letters in a
+real and using \(D\) in the tail relation. II can also choose the
+whole real nondeterministically at the first response and store it.
+An ordinary internal strategy would select from all nonempty sets
+of reals.
+
+Even the almost-everywhere version of (4) fails for the full game.
+For each nonempty \(D\in X\), if (4) held, fineness and countable
+completeness would give a good \(y\) containing \(D\) and all digit
+letters. Take one enumeration, and retain \(k(g)\), an index of
+\(D\) and the sequence of digit indices. These real data define
+\(D\) by testing **nonmembership** in \(L\) on the index sequence
+for the play with II spelling the queried real and I repeating \(D\).
+Thus a single relation with real parameters would give every
+nonempty set of reals as a section. Adding an empty section would
+give a surjection from \(\mathbb R\) onto its power set, contradicting
+Cantor. No simultaneous choice of enumerations is needed.
+
+### Alphabets covered by real moves
+
+If a nonempty \(X\) is a surjective image of
+\(\mathbb R\) in \(N\), every game on \(X\) has an internal
+nondeterministic winner with states coded by reals. Pull back to
+real moves and store the simulated history, allowing arbitrary lifts
+of opponent moves. Every resulting play is the projection of a
+winning real play. The club argument
+in Theorem 8 gives \(F_X=U_X\) here. This covers \(C_\eta\) for
+countable \(\eta\) by coding subsets with an enumeration, and all
+nonzero ordinals below \(\Theta^N\) by definition of \(\Theta\).
+Cantor rules out such a surjection for the whole power set of the reals.
+
 ## Open question. Internal determinacy
 
-Can such a system of conditions be constructed in \(N\) for every
-\(X,A\)? Equivalently, does \(N\) satisfy unrestricted Taranovsky
-determinacy? The external strategy provides a system in \(V\) by taking
-its countable restrictions. Each restriction is in \(N\), but collecting
-precisely that family there would recover the whole strategy by union.
-
-For the club game an internal nondeterministic win for II gives an
-ordinary win in \(V\) by resolving choices there. Countable sequence
-closure keeps the plays and state witnesses in \(N\). Closing under
-the responses and scheduling all elements of a countable closed set
-as I's moves shows that its outcome set belongs to \(U_X\). This gives
-the inclusion of the internal quasi-club filter in \(U_X\). Equality
-and the full generic elementarity used in Theorem 3.2 of the second
-paper have not been established here. No bounded-state version, novelty
-claim or independent proof review is asserted.
+Do both requirements of Theorem 8 hold? The club problem is to obtain (3) for general members of \(U_{C_\eta}\)
+beyond the real-surjective case. For selection, seek the table of
+Lemma 5 in \(N\), possibly on a larger canonical alphabet. For
+\(\mathcal P(\mathbb R)^N\) the stronger question asks for the
+identity alphabet and arbitrary payoffs, beyond (4). Neither the
+matched stationary tower representation nor the common real coding
+argument above settles these tasks. No bounded-state version of
+general TA, novelty claim or independent proof review is asserted.
