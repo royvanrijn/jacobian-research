@@ -176124,7 +176124,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
               "locator": "Proposition (Uniform mixed pairing).** With entries in units of"
             },
             {
@@ -176153,7 +176153,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
               "locator": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)"
             }
           ]
@@ -176177,7 +176177,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
               "locator": "Theorem (Exact primary test).** On this whole progression,"
             }
           ]
@@ -176201,7 +176201,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
               "locator": "Proposition (Starting pool).** The lower proportion with"
             }
           ],
@@ -176233,19 +176233,99 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
               "locator": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number"
             }
           ]
         },
         {
-          "id": "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
-          "title": "Cancellation and matched local data for the mixed pairing",
+          "id": "ARITH-HECKE-THREE-PRIMARY-NONIC",
+          "title": "Primitive stable-line classes and nonic fields with prescribed cubic action",
           "state": "proved",
-          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior.",
+          "scope": "Negative squarefree t ≡ 5 mod 12. Primitive classes of Z/9(χ_t ν²) with zero condition at 3 and unramified elsewhere give six classes per Q-isomorphism class of nonics of discriminant 3⁸|t|⁴ with closure group Hol(C₉) and fourth power of the action on its derived group equal to ν². Their closures are exactly the equivariant unramified cyclic nonic extensions of Q(√t)Q(ζ₉)⁺, automatically split over 3. T₉=6N_t. Each occurring cubic subfield class of discriminant t has 3^(r(t)−1) lifts.",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The two pairing kernels give equal counts. Explicit descent and a permutation character identity prove both directions, including at 3. No density input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+              "locator": "Theorem (Nonic correspondence), (8)–(11) and the cubic subfield multiplicity"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+          "title": "The nonic counting threshold and the sufficient count of discriminants occurring once",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12. For the nonic fields in (8) the limsup mean of N_t by |t| is at most 2/3 and equals 12π² times the limsup count through absolute discriminant Z divided by Z^(1/4). A mean strictly below 1/3 is equivalent to the signed bound in (7). For simultaneous positive density the strict coefficient 1/(36π²) suffices even counting only discriminants occurring once in (8).",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the progression sieve and moments, with the stated rank input for the simultaneous interpretation. The strict estimates remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+              "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Limsup mean of the number N_t of nonic fields in (8)",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, one per Q-isomorphism class",
+              "sense": "upper",
+              "expression": "2/3"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION",
+          "title": "Nonic counts with relative ramification and a restriction on counting by induction",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12. With Hol(C₉) and conjugation character χ_t ν², allowing relative ramification gives order Z^(1/4) through discriminant Z and the uniform tail (14). Relative ramification just at 19 already gives ≫ Z^(1/4) distinct quadratic resolvents. For every nontrivial abelian normal kernel the input exponent in Alberts–Lemke Oliver–Wang–Wood (1.4) must be at least 1/4.",
+          "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Ray class argument using fixed-congruence first and second moments. The lower-bound family is disjoint from (8), and supplies no lower bound for the unramified count.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+              "locator": "Proposition (Counting with extra ramification), (14) and the quotient-map lower bound following it"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
+          "title": "Mixed pairing cancellation, matched local data and the two cubic actions",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. The certified sextic quotient counts for n=7,31,139,199,1399,5827,4027 distinguish the two actions at 139 and give three counted fields at 4027.",
           "canonical_source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/three_primary_twists.gp",
-          "artifact_hash": "sha256:7dda87971a01d0b84c6d95c11976248bc7193d4fda20a857126f28942d80e0ca",
+          "artifact_hash": "sha256:52e86a0a7a3747b023a642c783332380304b55c20d39b9e18a86d7bc7754c68e",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/three_primary_twists.gp"
           ],
@@ -176254,13 +176334,18 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "PARI/GP 2.15.4, five certified triples with literal inputs, the two finite formulas and direct symbols at 31. No extrapolation.",
+          "verification_note": "PARI/GP 2.15.4, five certified quadratic triples, both finite formulas, direct symbols at 31 and enumeration of equivariant surjections on seven certified sextic class groups. No extrapolation.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
               "locator": "What the local data at three determine, equation (5) and the five controls"
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+              "locator": "Exact controls and scope, primitive character table and the rank-two check"
             }
           ]
         },
@@ -178288,7 +178373,7 @@
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
         "On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.",
-        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.",
+        "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.",
         "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.",
         "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank."
       ],
@@ -537824,8 +537909,8 @@
       },
       {
         "id": "CERT-ARITH-HECKE-THREE-PRIMARY",
-        "title": "Five quadratic triples and the cancelling symbols at 31",
-        "scope": "For n=31,139,199,1399,5827 certify the three class groups, the positive fundamental unit modulo 27 and both finite sums. Check the corrected cube at 31 and the opposite contributions of the primes 2 and 23.",
+        "title": "Five quadratic triples, the cancelling symbols at 31 and seven sextic character counts",
+        "scope": "For n=31,139,199,1399,5827 certify the three class groups, the positive fundamental unit modulo 27 and both finite sums. Check the corrected cube at 31 and the opposite contributions of the primes 2 and 23. Enumerate primitive characters for both cubic actions on the seven sextic class groups in the table, checking the action at 139 and the rank and special value at 4027.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "internal",
@@ -537835,8 +537920,8 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/three_primary_twists.gp",
-            "sha256": "7dda87971a01d0b84c6d95c11976248bc7193d4fda20a857126f28942d80e0ca",
-            "locator": "field, check_row, check_cancel and the five literal inputs in run"
+            "sha256": "52e86a0a7a3747b023a642c783332380304b55c20d39b9e18a86d7bc7754c68e",
+            "locator": "field, check_row, check_cancel, check_nonic and literal inputs in run"
           }
         ]
       },
@@ -537906,7 +537991,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-            "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+            "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
             "locator": "Density and a signed cubic count, (7) and Open question (Positive density)"
           }
         ],
@@ -537926,13 +538011,53 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-            "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+            "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
             "locator": "Density and a signed cubic count, (6) and Open question (Positive density)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
         "next_action": "Estimate the phase in (6) with weight (H−1)/2 and normalize by its total mass."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC",
+        "title": "A strict upper coefficient for the nonic count with prescribed cubic action",
+        "scope": "Negative squarefree t ≡ 5 mod 12. Is limsup E_X N_t < 1/3, equivalently is the limsup number of fields in (8) through absolute discriminant Z divided by Z^(1/4) strictly below 1/(36π²)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+            "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+            "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Improve the coefficient 1/(18π²) in (12) by controlling the unramified equivariant quotients as the quadratic part varies. Keep the action on the derived group fixed."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC-SINGLE",
+        "title": "Count only discriminants occurring once among the prescribed nonic fields",
+        "scope": "Negative squarefree t ≡ 5 mod 12. Is the limsup proportion with N_t=1 strictly below 1/3, equivalently is the upper coefficient below 1/(36π²) for discriminants occurring once in (8)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+            "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+            "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Count the cubic fields of discriminant t that admit an (8) lift and are the only cubic class of their discriminant. Higher-rank t contribute zero to this count."
       },
       {
         "id": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
@@ -537946,12 +538071,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-            "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+            "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
             "locator": "Open question (Positive density).** Prove positive lower density"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Bound the limsup of the mean cosine over cubic fields below 3/4 or the limsup mean of the signed pairing sum W below 1. The unsigned moments alone allow equality with no successes."
+        "next_action": "Bound the upper proportion with N_t=1 below 1/3, or use (6) or (7). The full nonic mean estimate (13) is equivalent to (7)."
       },
       {
         "id": "SRC-HECKE-KUMMER-431-TRACE",
@@ -833047,7 +833172,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "The mixed block on the whole progression, (3)"
         }
       },
@@ -833064,7 +833189,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "Why the second Tate twist detects lifts, (4)"
         }
       },
@@ -833082,7 +833207,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "Proof of the exact primary test and finite formula (1)"
         }
       },
@@ -833100,7 +833225,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "Starting pool, reflected moments and the doubled exception"
         }
       },
@@ -833120,8 +833245,90 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "Density and a signed cubic count, (6) and (7)"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-NONIC",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-NONIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+          "locator": "Theorem (Nonic correspondence), (8)–(11) and the cubic subfield multiplicity"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-NONIC-COUNT",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-NONIC",
+          "ARITH-HECKE-THREE-PRIMARY-COUNT",
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+          "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-NONIC-RAMIFICATION",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-NONIC",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+          "locator": "Proposition (Counting with extra ramification), (14) and the quotient-map lower bound following it"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-NONIC-TO-SINGLE",
+        "premises": [
+          "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC",
+          "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC-SINGLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+          "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+        }
+      },
+      {
+        "id": "RULE-THREE-PRIMARY-DENSITY-SINGLE",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+          "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC-SINGLE"
+        ],
+        "conclusion": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+          "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
         }
       },
       {
@@ -833135,7 +833342,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "Density and a signed cubic count, (6) and Open question (Positive density)"
         }
       },
@@ -833150,7 +833357,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "locator": "Density and a signed cubic count, (7) and Open question (Positive density)"
         }
       },
@@ -833160,15 +833367,16 @@
           "ARITH-HECKE-THREE-PRIMARY-TEST",
           "ARITH-HECKE-THREE-PRIMARY-MIXED",
           "CERT-ARITH-HECKE-THREE-PRIMARY",
-          "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT"
+          "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+          "ARITH-HECKE-THREE-PRIMARY-NONIC"
         ],
         "conclusion": "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
-          "locator": "What the local data at three determine and Exact controls and scope"
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+          "locator": "What the local data at three determine and Exact controls and scope, Exact controls and scope"
         }
       },
       {
@@ -844439,6 +844647,46 @@
               "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
               "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
               "locator": "Theorem (The fixed multiplier two), (7) and the bounded-kernel definition"
+            }
+          }
+        ]
+      },
+      {
+        "id": "THREE-PRIMARY-PAIRING-NONIC-ESTIMATES",
+        "title": "Signed pairing and nonic field estimates on the inert progression",
+        "members": [
+          "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
+          "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC"
+        ],
+        "directions": [
+          {
+            "id": "RULE-THREE-PRIMARY-PAIRING-TO-NONIC",
+            "premises": [
+              "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
+              "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT"
+            ],
+            "conclusion": "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+              "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+            }
+          },
+          {
+            "id": "RULE-THREE-PRIMARY-NONIC-TO-PAIRING",
+            "premises": [
+              "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC",
+              "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT"
+            ],
+            "conclusion": "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
+              "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
             }
           }
         ]
@@ -867273,12 +867521,15 @@
             },
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "locator": "III §3 and V §§1, 3 via the ideal evaluation and unit formulas",
+              "locator": "III §3 and V §§1, 3 for ideal evaluation and unit formulas, V.3.5–7 and Example 3.9 for (10), V.1.7 and V.3.5–8 for the ray count (14)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
                 "ARITH-HECKE-THREE-PRIMARY-MIXED",
-                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION",
+                "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL"
               ]
             },
             {
@@ -911460,6 +911711,16 @@
               "nodes": [
                 "ARITH-INVOLUTION-INDEX-LOWER-BOUND"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Theorem 1.11, (1.4), unramified cohomology input for the translation kernel",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+                "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -919085,6 +919346,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "§3C, (3-5), linearity on permutation characters for (11)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION"
               ]
             }
           ],
@@ -930495,6 +930766,15 @@
               "nodes": [
                 "ARITH-INVOLUTION-INDEX-LOWER-BOUND"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Corollary 1.5, fixed quotient versus varying quadratic part in (8)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+                "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC"
+              ]
             }
           ]
         },
@@ -939031,6 +939311,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
+              "locator": "Corrected Corollary 1.2, fixed quotient and unrestricted relative ramification",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+                "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC"
               ]
             }
           ],
@@ -954605,7 +954894,8 @@
               "nodes": [
                 "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
                 "ARITH-HECKE-THREE-PRIMARY-MIXED",
-                "ARITH-HECKE-THREE-PRIMARY-KERNEL"
+                "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC"
               ]
             },
             {
@@ -973298,12 +973588,13 @@
             },
             {
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-              "locator": "Corollaries 29 and 30 and their proofs, pp. 55–57",
+              "locator": "Corollaries 29 and 30 and their proofs, pp. 55–57, including the first moment on the additional progression t ≡ 1 mod 19",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
                 "ARITH-HECKE-THREE-PRIMARY-POOL",
-                "ARITH-HECKE-THREE-PRIMARY-COUNT"
+                "ARITH-HECKE-THREE-PRIMARY-COUNT",
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION"
               ]
             },
             {
@@ -1340796,7 +1341087,7 @@
         },
         {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
-          "sha256": "835cd4894edeb98602605b8e55817f15d47d9921fc3b6cfe46d3b82e9d0d9ddc",
+          "sha256": "99342c57499cbf9b10b637a506e64bf5eabbe0e7f67811740b86e19a7e5ef503",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THREE-PRIMARY-TEST",
@@ -1340804,7 +1341095,10 @@
             "ARITH-HECKE-THREE-PRIMARY-KERNEL",
             "ARITH-HECKE-THREE-PRIMARY-POOL",
             "ARITH-HECKE-THREE-PRIMARY-COUNT",
-            "ARITH-HECKE-THREE-PRIMARY-EXAMPLES"
+            "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
+            "ARITH-HECKE-THREE-PRIMARY-NONIC",
+            "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT",
+            "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION"
           ],
           "dependencies": [
             "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
@@ -1340818,14 +1341112,18 @@
             "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
             "CERT-ARITH-HECKE-THREE-PRIMARY",
             "ARITH-QUADRATIC-FIXED-MULTIPLIER",
-            "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT"
+            "ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT",
+            "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
+            "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL"
           ],
           "gaps": [
             "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
             "GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING",
-            "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE"
+            "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE",
+            "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC",
+            "GAP-ARITH-HECKE-THREE-PRIMARY-NONIC-SINGLE"
           ],
-          "explanation": "Uniform ideal evaluations, étale lifting obstruction, special-value test, finite controls, starting pool and signed counting criteria.",
+          "explanation": "Mixed pairing, étale lifting obstruction, special-value test, finite controls, starting pool, signed criteria and exact nonic correspondence with a discriminant-order threshold.",
           "statements": [
             {
               "locator": "Theorem (Exact primary test).** On this whole progression,",
@@ -1340840,7 +1341138,7 @@
             {
               "locator": "Proposition (Uniform mixed pairing).** With entries in units of",
               "kind": "proposition",
-              "line": 67,
+              "line": 69,
               "title": "Proposition (Uniform mixed pairing).** With entries in units of",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-MIXED"
@@ -1340850,7 +1341148,7 @@
             {
               "locator": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)",
               "kind": "lemma",
-              "line": 131,
+              "line": 133,
               "title": "Lemma (Right kernel).** There is an identification \\(Y\\simeq A[3]\\)",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-KERNEL"
@@ -1340860,7 +1341158,7 @@
             {
               "locator": "Proposition (Starting pool).** The lower proportion with",
               "kind": "proposition",
-              "line": 339,
+              "line": 341,
               "title": "Proposition (Starting pool).** The lower proportion with",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-POOL"
@@ -1340870,7 +1341168,7 @@
             {
               "locator": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number",
               "kind": "proposition",
-              "line": 349,
+              "line": 351,
               "title": "Proposition (Counting criteria).** Let \\(m(t)=(H-1)/2\\), the number",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-COUNT"
@@ -1340878,9 +1341176,39 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Nonic correspondence).** The primitive classes of the",
+              "kind": "theorem",
+              "line": 465,
+              "title": "Theorem (Nonic correspondence).** The primitive classes of the",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-NONIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Nonic counting criterion).** With \\(P_{\\rm sim}\\) the",
+              "kind": "corollary",
+              "line": 628,
+              "title": "Corollary (Nonic counting criterion).** With \\(P_{\\rm sim}\\) the",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Counting with extra ramification).** One has",
+              "kind": "proposition",
+              "line": 706,
+              "title": "Proposition (Counting with extra ramification).** One has",
+              "nodes": [
+                "ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Open question (Positive density).** Prove positive lower density",
               "kind": "open question",
-              "line": 433,
+              "line": 792,
               "title": "Open question (Positive density).** Prove positive lower density",
               "nodes": [
                 "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY"

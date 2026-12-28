@@ -69210,7 +69210,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.
 
-**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.
+**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.
 
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
@@ -119106,11 +119106,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The sufficient implications are proved. An abstract distribution matches the first and second moments and both mixed limits at equality in the criteria. Arithmetic cancellation remains open.
 
-### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
+### ARITH-HECKE-THREE-PRIMARY-NONIC
 
-[Cancellation and matched local data for the mixed pairing](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+[Primitive stable-line classes and nonic fields with prescribed cubic action](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 
-**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior.
+**Exact scope:** Negative squarefree t ≡ 5 mod 12. Primitive classes of Z/9(χ_t ν²) with zero condition at 3 and unramified elsewhere give six classes per Q-isomorphism class of nonics of discriminant 3⁸|t|⁴ with closure group Hol(C₉) and fourth power of the action on its derived group equal to ν². Their closures are exactly the equivariant unramified cyclic nonic extensions of Q(√t)Q(ζ₉)⁺, automatically split over 3. T₉=6N_t. Each occurring cubic subfield class of discriminant t has 3^(r(t)−1) lifts.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -119118,7 +119118,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** PARI/GP 2.15.4, five certified triples with literal inputs, the two finite formulas and direct symbols at 31. No extrapolation.
+**Verification limits:** The two pairing kernels give equal counts. Explicit descent and a permutation character identity prove both directions, including at 3. No density input.
+
+### ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT
+
+[The nonic counting threshold and the sufficient count of discriminants occurring once](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12. For the nonic fields in (8) the limsup mean of N_t by |t| is at most 2/3 and equals 12π² times the limsup count through absolute discriminant Z divided by Z^(1/4). A mean strictly below 1/3 is equivalent to the signed bound in (7). For simultaneous positive density the strict coefficient 1/(36π²) suffices even counting only discriminants occurring once in (8).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the progression sieve and moments, with the stated rank input for the simultaneous interpretation. The strict estimates remain open.
+
+### ARITH-HECKE-THREE-PRIMARY-NONIC-RAMIFICATION
+
+[Nonic counts with relative ramification and a restriction on counting by induction](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12. With Hol(C₉) and conjugation character χ_t ν², allowing relative ramification gives order Z^(1/4) through discriminant Z and the uniform tail (14). Relative ramification just at 19 already gives ≫ Z^(1/4) distinct quadratic resolvents. For every nontrivial abelian normal kernel the input exponent in Alberts–Lemke Oliver–Wang–Wood (1.4) must be at least 1/4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Ray class argument using fixed-congruence first and second moments. The lower-bound family is disjoint from (8), and supplies no lower bound for the unramified count.
+
+### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
+
+[Mixed pairing cancellation, matched local data and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. The certified sextic quotient counts for n=7,31,139,199,1399,5827,4027 distinguish the two actions at 139 and give three counted fields at 4027.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4, five certified quadratic triples, both finite formulas, direct symbols at 31 and enumeration of equivariant surjections on seven certified sextic class groups. No extrapolation.
 
 ### ARITH-HECKE-TATE-SCALAR-REDUCTION
 
@@ -119907,7 +119949,6 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | gap | open / partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | [arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md](arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md): Remaining construction and ML1, infinite parameter tuples |
 | GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY | gap | open / partial | For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha? | [arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md): Theorem (Restriction hierarchy) and The infinite actions |
 | GAP-ARITH-HECKE-THREE-PRIMARY-COSINE | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (6) and Open question (Positive density) |
-| GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of W in (7) strictly below 1, equivalently that of the number of elements of exact order nine in K₂ of the real mirror strictly below 2? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (7) and Open question (Positive density) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | gap | open / partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Section 4, (P.9)–(P.10) |
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | gap | open / partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section 6: dependent shared-triple boundary and link to proved partial results; [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Sections 6-8: permutation and normalization obstruction, one-sided Fourier scope and precise completion target |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | gap | open / partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections5 and8 scope table and dependent-pattern cautions; [arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md): Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks; [arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md](arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md): Large inert primes and the lower-bound comparison |
@@ -121851,6 +121892,8 @@ Tracked obligations from the catalogue:
 | ARITH-MIXED-FIELD-REFINED-23-56-EXAMPLES | claim | proved / partial | Relative errors are O(ell^(7/6)/L^(1/3)) for minus23/Gaussian, O(ell^(1/8)/L^(1/4)) for minus56/Gaussian, and O(ell^(1/4)/L^(1/4)) for minus56/minus7. The last is a concrete failure of unconditional density halving. Minus23/Gaussian has an admissible attaining primorial sequence with J12=1, showing the product cannot be absorbed into a larger shadow-count normalization. | [arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md](arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md): Section6, three comparisons and normalization obstruction |
 | ARITH-HEIMRATH-ANCHORED-FIRST-MOMENT | claim | proved / partial | For every fixed genus or class, the expected number of further values in a window of fixed mean-spacing length lambda to the right of a uniformly chosen represented value tends to lambda. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): The finite difference in window length, (P.2) for k=1 |
 | ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-LIMITING-TAIL | claim | proved / partial | For any fixed genus or class and r>=1, at every fixed t>=4r the limsup represented-start probability that the normalized rth following-neighbor distance exceeds t is at most 16r/t^2. The statement gives the corresponding bound for subsequential laws. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Gap bounds from positive occupancy and pair variance, (P.5) |
+| GAP-ARITH-HECKE-THREE-PRIMARY-NONIC | gap | open / partial | Negative squarefree t ≡ 5 mod 12. Is limsup E_X N_t < 1/3, equivalently is the limsup number of fields in (8) through absolute discriminant Z divided by Z^(1/4) strictly below 1/(36π²)? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument |
+| GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of W in (7) strictly below 1, equivalently that of the number of elements of exact order nine in K₂ of the real mirror strictly below 2? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (7) and Open question (Positive density) |
 | ARITH-BALANCED-RECIPROCAL-FINITE-RATIONAL-CANDIDATE-PROCEDURE | claim | proved / partial | Construct the finite rational quotient, localize at its explicitgoodopen, remove nilpotents, find a separating primitive element by enumerating integerlinearforms, factor its squarefree minimalpolynomial overQ and recover rationalroots/coordinates. Each step terminates; raw quotientlengthbounds the separatingdegree. The degree26 quotient has7raw/13strong equations and rawlength290400; its full elimination and rationalpointlist have not been executed. | [arithmetic/BALANCED_RECIPROCAL_RATIONAL_QUOTIENT.md](arithmetic/BALANCED_RECIPROCAL_RATIONAL_QUOTIENT.md): Finite complete rational-candidate procedure |
 | ARITH-DEGREE26-BALANCED-RESIDUE-DEGREE-ONE-LOCAL-OBSTRUCTION | claim | proved / partial | Γ(F37)isempty: eta0 givesconstant30, squareeta reduces to thecompleteemptylabelledcensus, andall18nonsquareetas haveunitideals. UniformlocalintegralitythenΓ(L)emptyforallfiniteL/Q37 withresidueF37, arbitraryramification. InparticularΓ(Q37)empty; abalancedgoodmodeloveranumberfield cannot havearesiduedegree1primeabove37. | [arithmetic/DEGREE_TWENTY_SIX_RECIPROCAL_GLOBAL_OBSTRUCTION.md](arithmetic/DEGREE_TWENTY_SIX_RECIPROCAL_GLOBAL_OBSTRUCTION.md): Sections1-2 and residue-degree-one corollary |
 | OSCT-POWER-SAVING-CUBE-DIVISOR-WINDOWS | claim | proved / partial | Balancing the two terms gives q=N^(2/7) at the exponent level. If an ACTUAL cube divisor q lies in [N^(2/7-eta),N^(2/7+eta)], eta>=0, then r(N)<<N^(2/7+eta+epsilon). For 0<=delta<=1/70 the window [N^(4/15+4delta/3),N^(3/10-delta)] suffices for r(N)<<N^(3/10-delta+epsilon). These are sufficient target conditions, not cube-divisor existence claims; cube-free targets have only q=1 in this route. | [arithmetic/ERDOS_943_ORIGINAL_SUM_CUBE_DIVISOR_TRANSFER.md](arithmetic/ERDOS_943_ORIGINAL_SUM_CUBE_DIVISOR_TRANSFER.md): Final target-window paragraphs |
@@ -121896,6 +121939,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-FIXED-MOMENT-RESIDUE-BRANCH | claim | proved / partial | After a residue lock of weight w, select retained indices with fixed positive orders h_i whose reciprocal sum is at most one and h_i alpha_i<=w. Freezing the other coordinates on both repeat copies gives energy exponent 2L−sum alpha_i. The alternative guard w>=2L gives the full diagonal bound. Cauchy–Schwarz combines two released energies, with independent weak branches covering the guard failures. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Fixed-moment residue branches for the unit budget |
 | ARITH-ABC-EXACT-DUAL-BUDGET-REWEIGHTING | claim | proved / partial | At source budget 7/10 the 7,268-leaf tree reweights exactly to 1959/5015 at budget 3/5. At source budget 4/5 the 21,808-leaf tree reweights exactly to 1773/4012 at budget 3/4. Each leaf bound is affine in the radical budget, with slope equal to the multiplier of root row zero. | [arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md](arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md): Exact reweighting at two intermediate budgets |
 | ARITH-ABC-SLICED-PRIMITIVE-RATIO-LOCKS | claim | proved / partial | For lifted powers P,Q, free heights r1,r2, clearance u and t=P r1+Q r2−u, the sliced correction is the positive part of t/2+max(min(r1/Q,r2/P),r1−u,r2−u). The axial terms cover horizontal and vertical lines. Both ordinary and short remainder locks can use the bound without a shortest-vector guard. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Sliced primitive ratio locks with axial lines |
+| GAP-ARITH-HECKE-THREE-PRIMARY-NONIC-SINGLE | gap | open / partial | Negative squarefree t ≡ 5 mod 12. Is the limsup proportion with N_t=1 strictly below 1/3, equivalently is the upper coefficient below 1/(36π²) for discriminants occurring once in (8)? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument |
 | GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY | gap | open / partial | For every epsilon>0, prove P_N(T) <<_epsilon T^(2-eta+epsilon) uniformly for N comparable to T^5 for some fixed 0<eta<=1. Count distinct ordered kernel pairs admitting at least one actual nonexceptional witness in the pencil of §42, with the original height, sign, reconstruction and unit conditions. A pair may also admit an exceptional witness. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section 42, Theorem 25 and (98)–(100); [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Section 8, Matching the uniformity of the open estimates |
 | PC4-SAME-EXPONENT-SAVING-IFF-PROPOSITION | claim | proved / partial | For EVERYFIXEDeta in(0,1], uniformfullKpowerbound IFF uniformnonexceptionalcontact4pencilpairbound, with allnativeactualfilters. Bothdirections are proved as PROPOSITIONS. The full/pencil actualfrequencyestimate remains unproved and no existinggap gets an outgoing/incoming proof. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Theorem25;Section42;equation100 |
 | ARITH-HECKE-MS-PRIME-BOUNDARIES | claim | proved / complete | At 3407 with cubic class group C4 and complete dyadic splitting, the full block has dimension 16 and twice the dimension of C/uC is 12. At 23 with odd cubic class number and 2 inert in the cubic, the two full ordinary refinements have dimension one each over F4, with C/uC of dimension one. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex): prop:boundaries |

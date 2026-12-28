@@ -28,12 +28,14 @@ low-corank converse for this direction on the double. In particular
 the extra restriction \(r(-3t)=0\) is optional.
 
 This is a pointwise test. **Positive lower density remains open here.**
-The obstruction to lifting can be counted either by a signed sum over
-cubic fields or by order-nine elements of \(K_2(\mathcal O_L)\).
+The number of order-nine elements of \(K_2(\mathcal O_L)\) equals
+six times a [count of nonic fields](#a-degree-nine-field-count)
+with prescribed cubic action and discriminant \(3^8|t|^4\).
 The unsigned moments give lower density \(1/3\) for the simultaneous
 small Selmer groups and \(2/9\) if we also require \(r(-3t)=0\).
-A [one-sided estimate](#density-and-a-signed-cubic-count) on either
-count would control the remaining lifts.
+A [limsup mean below one third](#the-constant-in-discriminant-order)
+for the nonic count would suffice. There is also a
+[signed cubic criterion](#density-and-a-signed-cubic-count).
 
 ## The mixed block on the whole progression
 
@@ -431,10 +433,368 @@ of positive cubic weight, giving mean \(3/4\) under either normalization.
 There are no simultaneous successes. This tests the moment inference
 alone and makes no assertion of arithmetic realization.
 
+## A degree-nine field count
+
+Put \(U=\mathbf Q(\zeta_9)^+\), \(B_t=KU\) and
+\(\lambda_t=\chi_t\nu^2\bmod 9\). The characters of orders two and
+three are independent, so \(\lambda_t\) identifies
+\(\Delta=\operatorname{Gal}(B_t/\mathbf Q)\) with
+\(R^\times\), where \(R=\mathbf Z/9\). Write
+\(\mathcal G=R\rtimes R^\times=\operatorname{Hol}(C_9)\)
+in its affine action, with translation subgroup \(T\). Then
+\(T=\mathcal G'\), since multiplication by 2 has commutators with
+translations filling \(T\). For any normal closure \(\Omega/\mathbf Q\)
+with this group, conjugation on \(T\) defines an **intrinsic**
+character \(\lambda_\Omega:G_{\mathbf Q}\to R^\times\).
+Changing the generator of the cyclic derived group leaves every
+exponent unchanged.
+
+Count once per \(\mathbf Q\)-isomorphism class. Let \(N_t\) count
+nonic fields \(F\) with normal closure \(\Omega\) satisfying
+\[
+ \operatorname{Gal}(\Omega/\mathbf Q)\simeq\mathcal G,\qquad
+ \operatorname{disc} F=3^8|t|^4,\qquad
+ \lambda_\Omega^4=\nu^2 .                                       \tag{8}
+\]
+The last test fixes the cyclic cubic subfield of the closure to be
+\(U\) **and specifies the action**. Once this subfield is fixed, it
+suffices to check \(\lambda_\Omega(\mathrm{Frob}_2)^4=4\bmod9\)
+with arithmetic Frobenius. Indeed 2 is unramified and its image
+generates \(\operatorname{Gal}(U/\mathbf Q)\). The two possible
+values on the left are 4 and 7.
+
+**Theorem (Nonic correspondence).** The primitive classes of the
+stable line \(P\), modulo multiplication by \(R^\times\), correspond
+bijectively both to the fields in (8) and to cyclic extensions
+\(\Omega/B_t\) of degree nine, unramified everywhere, Galois over
+\(\mathbf Q\) with conjugation character \(\lambda_t\). The prime
+over 3 splits completely in every such extension. In particular
+\[
+ \boxed{T_9(t)=6N_t},\qquad
+ N_t=\frac{H}{6}\bigl(|\ker_{\rm left} M|-1\bigr).                 \tag{9}
+\]
+Each counted field has signature \((1,4)\) and a unique cubic
+subfield of discriminant \(t\). Each cubic isomorphism class occurring
+for this \(t\) occurs in exactly \(H/3\) counted nonic classes.
+
+### From the two kernels to characters
+
+Let \(S\) be the Selmer group of \(P\) with zero condition at 3 and
+unramified conditions elsewhere. Primitivity means nonzero reduction
+in \(X\). Exactness of the local conditions verified for (3), together
+with \(H^0(\mathbf Q,I)=0\), gives kernel \(X\) for \(S\to X\).
+Indeed an element of the kernel lifts uniquely from global \(H^1(I)\),
+and the inverse images of the local conditions are the conditions
+on \(I\). By [Morgan–Smith, Theorem 1.3](sources/morgan-smith-cassels-tate-2103.08530v3.pdf#page=5)
+the image is \(\ker_{\rm left} M\). Multiplication by three is
+reduction followed by the injection of \(X\), so primitive classes
+have exact order nine. Since \(M\) is square, its kernels have the
+same cardinality. By (4), the number of primitive classes is
+\[
+ H(|\ker_{\rm left} M|-1)
+ =H(|3A[9]|-1)=|A[9]|-|A[3]|=T_9(t).
+\]
+This compares sizes across the pairing without choosing an
+identification of the two kernels.
+
+Restriction and unramified reciprocity give
+\[
+ S\simeq\operatorname{Hom}_{\Delta}
+     (\mathrm{Cl}(B_t),R(\lambda_t)).                            \tag{10}
+\]
+Here is the descent, including the factor of three in \(|\Delta|\).
+Choose \(s\in G_{\mathbf Q}\) with \(\lambda_t(s)=2\). On
+\(G_{B_t}\) a cocycle is a homomorphism \(h\) satisfying
+\(h(sgs^{-1})=2h(g)\). The cocycle value at \(s\) can be
+normalized to zero by a unique coboundary since \(2-1=1\).
+Conversely, \(s\) centralizes \(s^6\), so equivariance gives
+\(h(s^6)=2h(s^6)\) and hence \(h(s^6)=0\). Thus
+\(z(gs^i)=h(g)\) for \(g\in G_{B_t},\ 0\le i<6\), satisfies the
+cocycle rule, including products that cross \(s^6\). The same
+argument works modulo three and for a local subgroup mapping onto
+\(\Delta\). In particular primitivity is surjectivity of \(h\).
+
+The Selmer conditions give unramified restriction. Conversely if
+\(h\) is unramified, at \(p\ne3\) the inertia restriction factors
+through a group of order one or two, whose first cohomology on \(P\)
+vanishes by averaging. At 3, \(K\) is inert and \(U\) totally ramified,
+so the decomposition group maps onto \(\Delta\). On the local subgroup
+over \(B_t\) an unramified \(h\) is fixed under conjugation, since the
+residue Galois group is abelian. Equivariance under the element acting
+by \(-1\) forces it to vanish. Local injectivity just proved gives the
+zero condition and splitting. There is no archimedean obstruction.
+Now use [Milne, V.3.5–7 and Example 3.9](sources/milne-cft403.pdf#page=167)
+at modulus one. Conjugation on prime ideals carries their Frobenius
+elements to the conjugate Frobenius elements, giving exactly (10).
+In particular no choice of a prime above three enters the count.
+
+### From characters to the affine group
+
+For a surjective \(h\), the map \(g\mapsto(z(g),\lambda_t(g))\)
+surjects onto \(\mathcal G\) since its image contains all translations
+and maps onto all multipliers. Its kernel is \(\ker h\). Conversely
+any extension as in the theorem gives such an equivariant \(h\)
+by choosing a generator of its relative group. There are exactly six
+choices, related by units, with no further choice of descent.
+
+An index-nine subgroup giving the full normal closure has order six
+and intersects \(T\) trivially. Otherwise it contains the characteristic
+order-three subgroup \(3T\), contradicting trivial core. It thus maps
+isomorphically to \(R^\times\). A lift of 2 fixes a unique point, so
+these complements are precisely the nine point stabilizers, all
+conjugate. Their common core is trivial and each is self-normalizing
+by uniqueness of the fixed point. Hence each closure gives one nonic
+class with trivial automorphism group. Isomorphic nonics have the
+same normal closure in a fixed algebraic closure. Complex conjugation
+acts by a reflection since \(t<0\), giving the asserted signature.
+
+### Recovering ramification from the discriminant
+
+Work first in any such affine closure. Write \(B=\Omega^T\),
+\(V=\Omega^{3T}\), and \(f\subset F\) for the cubic from reducing the
+affine action modulo three. It is the only cubic subfield of \(F\).
+Indeed any subgroup containing the stabilizer of zero is the product
+of its translations and that stabilizer. Index three forces translation
+subgroup \(3T\). The action on the three blocks has image \(S_3\)
+and sign \(\lambda_\Omega^3\), giving a quadratic subfield \(K'\)
+of \(B\). If the cyclic cubic resolvent is \(U\), then \(B=K'U\).
+
+Write \(D_E=|\operatorname{disc}E|\) and
+\(d_{E/E'}=N_{E'/\mathbf Q}\mathfrak d_{E/E'}\) for the norm of the
+relative discriminant. We have the identity, including at 3,
+\[
+ D_F^6=D_f^6 D_B^6\, d_{V/B}^{\,2}\,d_{\Omega/V}.                \tag{11}
+\]
+In fact the permutation characters satisfy
+\(\pi_\Omega-\pi_V=6(\pi_F-\pi_f)\).
+On the identity both sides are 36, on nonidentity elements of
+\(3T\) they are \(-18\), and on other translations zero. For
+multiplier \(a\ne1\) the fixed point counts modulo nine and three
+agree. Both are one for \(a\equiv-1\bmod3\), and for \(a=4,7\)
+both are three or zero according as the translation part vanishes
+modulo three or not. By [Jones–Roberts, §3C, (3-5)](sources/jones-roberts-tame-wild-discriminant-2014.pdf#page=8)
+this gives \(D_F^6/D_f^6=D_\Omega/D_V\). The discriminant tower
+formula gives (11).
+
+For an extension from (10), \(B=B_t\) has \(D_B=3^8|t|^3\) by
+coprime discriminants. Indeed \(U\) is generated by
+\(\zeta_9+\zeta_9^{-1}\) with polynomial \(x^3-3x+1\) of discriminant
+\(3^4\), Eisenstein after translation at 3, hence maximal there.
+At \(p\mid t\) inertia acts on the three blocks by a transposition.
+At 3 the decomposition group is a complement by splitting, so its
+order-three inertia acts trivially on the blocks. Elsewhere there
+is no ramification. The tame exponents and the quadratic sign give
+\(\operatorname{disc}f=t\). Both relative factors in (11) are one,
+so \(D_F=3^8|t|^4\), with positive sign by the signature. Also
+\(\lambda_t^4=\nu^2\). More precisely, the complement acts on \(R\)
+with orbits \(\{0\},\{3,6\},R^\times\), giving
+\[
+ F\otimes\mathbf Q_3\simeq\mathbf Q_3\times K_3\times (B_t)_3 .
+\]
+
+Conversely assume (8). We have \(D_fD_B\mid D_F\) by (11), and
+\(3^8\mid D_B\) by the tower over \(U\). Thus \(3\nmid D_f\)
+and \(K'\) is unramified there, by the sign of the cubic action.
+All primes outside \(3t\) are unramified in the closure, since the
+local unramified extensions are closed under compositum. For
+\(p\mid t\) inertia is tame cyclic and its multiplier is \(1\) or
+\(-1\) because \(U\) is unramified there. A nonidentity translation
+has tame index six or eight, whereas the required index is four.
+Thus inertia is generated by a reflection and \(K'\) ramifies.
+Consequently \(K'\) has odd fundamental discriminant supported
+exactly on the primes of \(t\), hence discriminant \(t\) by reduction
+modulo four. Now \(\lambda_\Omega^3=\chi_t\) and
+\(\lambda_\Omega^4=\nu^2\) give \(\lambda_\Omega=\lambda_t\).
+We have \(D_B=3^8|t|^3\) and \(|t|\mid D_f\). Equality in (11)
+forces \(D_f=|t|\) and both relative discriminants to be trivial.
+This proves the converse, including splitting by (10).
+
+Finally the cubic subfield records the line spanned by the nonzero
+reduction in \(X\). Indeed over \(K\) the reduced affine map cuts
+out the unramified cyclic cubic extension attached to that character.
+Its kernel determines the line, and the conjugate cubic fields in
+the \(S_3\) closure give one isomorphism class. Each line in the left
+kernel therefore has \(2H\) primitive lifts before division by six.
+This proves the multiplicity \(H/3\) and completes the theorem.
+\(\square\)
+
+### The constant in discriminant order
+
+Write \(\mathcal N(Z)\) for the total count in (8) with
+\(D_F\le Z\) as \(t\) varies in the progression. The discriminant
+determines \(t\), and the number of parameters through \(X\) is
+\(\sim 3X/(4\pi^2)\) by the
+[progression sieve](HECKE_THREE_SELMER_AVERAGES.md#the-progression-and-the-two-discriminants).
+
+**Corollary (Nonic counting criterion).** With \(P_{\rm sim}\) the
+lower proportion in (7),
+\[
+ \begin{aligned}
+ P_{\rm sim}&\ge \tfrac13-\limsup_X\mathbf E_X N_t,\\
+ \limsup_X\mathbf E_X N_t
+ &=12\pi^2\limsup_Z\frac{\mathcal N(Z)}{Z^{1/4}}\ \le\ \tfrac23 .
+ \end{aligned}                                                    \tag{12}
+\]
+The bound \(\limsup_X\mathbf E_X T_9<2\) is equivalent to either
+of the strict bounds
+\[
+ \boxed{\limsup_X\mathbf E_X N_t<\tfrac13}
+ \qquad\Longleftrightarrow\qquad
+ \boxed{\limsup_Z\frac{\mathcal N(Z)}{Z^{1/4}}<\frac1{36\pi^2}} .
+ \tag{13}
+\]
+For positive density alone it suffices to prove the right-hand
+bound counting **only discriminants occurring once** in (8).
+
+*Proof.* Substitute (9) in (7) and use
+\(\mathcal N(3^8X^4)=\sum_{|t|\le X}N_t\) on the progression.
+The fourth root is \(9X\). Also \(6N_t\le H^2-H\), with mean
+on the right tending to four. This gives (12) and (13).
+
+To remove multiplicities, \(H=1\) gives no fields, \(H=3\) gives
+zero or one, and for \(H\ge9\) every nonempty fibre has size divisible
+by three by the cubic multiplicity formula. On \(H=3\) failure of
+\(v_3(B(t))=1\) is equivalent to \(N_t=1\) by (4) and (9). Thus
+\[
+ \mathbf1_{v_3(B(t))=1,\ J'=1}
+ =\mathbf1_{H=3,\ J'=1}-\mathbf1_{N_t=1,\ J'=1}.
+\]
+The first term has lower mean at least \(1/3\). Dropping the
+condition on \(J'\) in the subtracted term gives the last assertion.
+No tail bound on the number of fields sharing a discriminant is
+needed for this variant. \(\square\)
+
+### Comparison with counting extensions by induction
+
+For the translation kernel \(T\), the nonzero translations have index
+six or eight, so \(a(T)=6\). The minimum for \(\mathcal G\) is four,
+attained by reflections and by multiplication by 4, as follows by
+counting cycles (an element of order six has index at least that
+of its involution, and \(x\mapsto ax+b\) for \(a=4,7\) and
+\(3\nmid b\) is a nine-cycle since its cube translates by \(3b\)).
+The two counting problems have different ranges.
+
+* [Alberts, Corollary 1.5](https://arxiv.org/pdf/1907.06289v3)
+  and [Alberts–O'Dorney, corrected Corollary 1.2](https://arxiv.org/pdf/2102.11223v2)
+  treat a fixed quotient and growing discriminant. Here the quotient
+  map \(\lambda_t\) lifts through the multiplier subgroup. For
+  unrestricted relative ramification the twisted exponent is \(1/6\)
+  and the two minimal translations form one twisted orbit, since
+  \(\chi_t\omega\ne1\). For (8) the quotient varies and we count
+  only the minimum allowed by (11) in each fibre. The unramified
+  fibre at fixed \(t\) is finite.
+* [Alberts–Lemke Oliver–Wang–Wood, Theorem 1.11, (1.4)](https://arxiv.org/pdf/2501.18574)
+  takes a sum of unramified cohomology sizes over realizable quotient
+  maps as **input**. For our quotient map
+  \(H^1_{\rm ur}(\mathbf Q,T(\lambda_t))=S\). Indeed an unramified
+  class at 3 restricts to an unramified character over \(B_t\), so
+  is locally zero by the proof of (10). Thus its size is \(H+6N_t\).
+  The theorem's asymptotic branch asks for an input exponent
+  \(<1/6\), and its upper-bound branch allows an exponent loss.
+  Neither supplies the strict constant for this varying family.
+  Already (12) gives \(\mathcal N(Z)\) an upper coefficient
+  \(1/(18\pi^2)\) at exponent \(1/4\), twice the threshold in (13).
+
+### How much the extra ramification costs
+
+Keep the same progression, affine group and character
+\(\lambda_\Omega=\lambda_t\), but allow arbitrary relative
+ramification in \(\Omega/B_t\). Write \(\mathcal R(Z)\) for this
+larger count through \(D_F\le Z\), with the same isomorphism
+convention. Let \(b\) be the squarefree product of the rational
+primes outside \(3t\) ramifying in \(\Omega\).
+
+**Proposition (Counting with extra ramification).** One has
+\[
+ \mathcal R(Z)\asymp Z^{1/4},\qquad
+ \mathcal R(Z;\ b>Y)\ll_\epsilon Z^{1/4}Y^{-1/2+\epsilon}
+ \quad(Y\ge1,\ 0<\epsilon<1/2).                                 \tag{14}
+\]
+Already the fields with relative ramification supported just at 19
+and nontrivial there give \(\gg Z^{1/4}\) distinct quadratic
+resolvents. These fields are all excluded by (8).
+
+*Proof.* At \(p\mid t\) tame inertia maps onto the order-two group
+of multipliers, so a generator is a reflection of order two. Thus
+there is no relative ramification there. At \(p\mid b\) inertia
+acts by translations of order three or nine, tame even at 2.
+Using (11) at 3 and the tame indices elsewhere gives
+\[
+ D_F\ge 3^8 |t|^4 b^6 .
+\]
+For fixed \(t,b\) count equivariant homomorphisms into \(R(\lambda_t)\)
+from the ray group of \(B_t\) supported above \(3b\). By
+[Milne, V.1.7](sources/milne-cft403.pdf#page=159)
+and V.3.5–8, the kernel of restriction to local units is (10).
+One can first work with any sufficiently deep common modulus,
+or take the inverse limit. Above each \(p\mid b\) principal units
+are pro-\(p\), and the residue unit group is cyclic. Equivariance
+determines all components from one prime, giving at most nine
+choices. At 3 the completion is fixed up to isomorphism and has
+only boundedly many unit characters. Indeed units congruent to
+one modulo the thirteenth power of the maximal ideal are ninth
+powers by Hensel at 1, since \(v(9)=6\). Thus there are
+\(\ll 9^{\omega(b)} H^2\) choices by (9)–(10), where \(\omega(b)\)
+counts prime factors. By the second moment above,
+\(\sum_{|t|\le x} H^2\ll x\) for all \(x\) on this progression.
+Summing gives the upper bounds, since
+\(\sum_{b>Y}9^{\omega(b)} b^{-3/2}\ll_\epsilon Y^{-1/2+\epsilon}\)
+by convergence of the Euler product at \(1+\epsilon\).
+
+For the lower bound impose \(t\equiv1\bmod19\). This fixed
+progression still has positive density by the squarefree sieve,
+and the mean of \(H\) is still two by
+[Bhargava, proof of Corollary 29(i)](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=56).
+Thus at least half in lower proportion have \(H=1\). For such \(t\)
+the minus part for complex conjugation of the three-primary class
+group of \(B_t\) vanishes. Otherwise its dual modulo three would
+have a nonzero vector fixed by the cubic subgroup of \(\Delta\),
+since the generator minus one cubes to zero in characteristic three.
+That gives an equivariant class group character to
+\(\mathbf F_3(\chi_t)\), contradicting the mod-three version of
+(10), which has size \(H\).
+
+The prime 19 splits completely in \(B_t\), since it also splits in
+\(U\). In the ray sequence modulo \(19\mathcal O_{B_t}\), the
+three-primary part of the residue unit group is the regular module
+\(R[\Delta]\), from six copies of the order-nine subgroup of
+\(\mathbf F_{19}^\times\). Global units have zero minus image.
+Indeed for a unit \(u\), \(u/\bar u\) has all conjugates of absolute
+value one, so its powers lie in a bounded part of the integer
+lattice and it is a root of unity. Its order is prime to three
+since the only quadratic subfield of \(B_t\) is \(K\ne\mathbf Q(\zeta_3)\).
+Taking three-primary minus parts is exact, so this part of the
+ray class group is precisely \(R[\Delta]^-\). The equivariant map
+sending a basis element \([g]\) to \(\lambda_t(g)\) factors through
+this part and surjects onto \(R(\lambda_t)\). Its six unit multiples
+are all the surjections, by evaluation at \([1]\).
+
+The cocycle descent gives one affine closure. Its inertia at 19
+is all of \(T\), since otherwise the mod-three quotient over \(B_t\)
+would be everywhere unramified, again contradicting \(H=1\).
+At 3 the same splitting argument applies. The tame index at 19
+is eight, giving exactly \(D_F=3^8|t|^4\,19^8\). Varying
+\(|t|\le Z^{1/4}/(9\cdot19^2)\) proves the lower bound.
+\(\square\)
+
+This rules out the asymptotic branch of Theorem 1.11 above for
+**every nontrivial abelian normal subgroup** \(D\) of \(\mathcal G\).
+If \(D\) contained an element with multiplier \(-1\bmod3\), its
+commutators with translations would fill \(T\), impossible for
+abelian \(D\). Hence the quadratic sign factors through
+\(\mathcal G/D\). The lower-bound family gives \(\gg Z^{1/4}\)
+distinct quotient maps arising from actual fields through \(Z\).
+Each contributes at least one to (1.4), forcing
+\(\theta\ge1/4\ge1/a(D)\). The strict hypothesis fails even before
+estimating the unramified cohomology. This obstruction concerns the
+general induction theorem. The lower bound in (14) gives no lower
+bound for \(\mathcal N(Z)\).
+
 **Open question (Positive density).** Prove positive lower density
-for \(v_3(B(t))=1,\ J'=1\). For instance, prove
-\(\limsup\mathbf E_X W<1\), or the cubic-field bound in (6).
-Either suffices. Neither has been established here.
+for \(v_3(B(t))=1,\ J'=1\). The bound (13) is equivalent to the
+signed estimate \(\limsup\mathbf E_X W<1\). The single-occurrence
+variant of (13) or the cubic-field bound in (6) also suffices.
+These strict estimates remain open here.
 
 ## Exact controls and scope
 
@@ -447,6 +807,31 @@ gp -q -f -s 64M research/arithmetic/hecke-slice-profiles/replay/three_primary_tw
 
 It checks the five rows by certified class groups, fundamental units
 and the two finite formulas for \(B\), together with the cancellation
-at 31. These are internal checks of the displayed examples. They do
-not estimate a limiting proportion or independently verify the
-external theorems.
+at 31. It also checks (10) directly on seven sextic fields. Let
+\(N'_t\) denote the analogous count with \(\lambda_\Omega^4=\nu^4\).
+The same descent and discriminant proof applies to \(\chi_t\nu^4\)
+in place of \(\lambda_t\), with no assertion identifying its count
+with \(T_9\).
+
+| \(n=-t\) | \(7\) | \(31\) | \(139\) | \(199\) | \(1399\) | \(5827\) | \(4027\) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| \(6N_t\) | 0 | 6 | 0 | 0 | 6 | 0 | 18 |
+| \(6N'_t\) | 0 | 0 | 6 | 0 | 6 | 6 | 18 |
+
+In detail, for \(z=\zeta_9+\zeta_9^{-1}\) use the generator
+\(\sigma:(w,z)\mapsto(-w,z^2-2)\) of \(\Delta\). On the certified
+class group write \(D\) for the diagonal relation matrix and \(C\)
+for the matrix with columns the classes of the images of the
+generating ideals under \(\sigma\). Enumerate all row vectors \(v\)
+modulo nine with \(vD=0\) and \(v\bmod3\ne0\). The conditions are
+\(vC=-4v\) and \(vC=-7v\), respectively. This tests the quotient
+action directly, without decomposing a module at a prime dividing
+\(|\Delta|\). At \(n=139\) the cyclic class group has order 63 and
+\(\sigma\) acts by 38, congruent to \(-7\) modulo nine. Thus omitting
+the action test really changes the answer. At \(4027\) one has
+\(\mathrm{Cl}(K)=C_3^2\) and \(B(t)=-92772\) of valuation three.
+By (4) this forces \(A=C_9\oplus C_3\) and hence 18 elements of
+order nine, agreeing with the three fields over one cubic class.
+
+These are internal finite checks. They do not estimate the
+limiting proportion or independently verify the external theorems.
