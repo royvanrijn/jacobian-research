@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23231 claim/source nodes, 18543 implication rules and 154 documented equivalence components. conditional: 263; falsified: 50; open: 871; proved: 22047.
+The graph contains 23234 claim/source nodes, 18545 implication rules and 154 documented equivalence components. conditional: 265; falsified: 50; open: 871; proved: 22048.
 
 The complete endpoint inventory contains 1075 records. Curated topic obligation lists omit 150 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9420,7 +9420,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. On a nonempty open of marked configurations one rational Weierstrass point suffices for uniformity over a fixed number field with full Mumford–Tate group and potentially smooth curve reduction at additive places outside a fixed finite set. Two blowups at orders six and seven cover the ordering cost in truncated Vojta. Rank one or two suffices. Over Q there are dense examples with prescribed branch inertia including order seven and no rational three-torsion even after quadratic twisting. In the four-field case the witnesses can avoid common total ramification and examples avoiding any fixed list remain dense. Rank one alone and uniformity on the exceptional locus remain open.
 
-**Authored scope assessment:** For fixed F and finite S_* containing the places through seven, unmarked hyperelliptic genus-three curves have uniform full residual image off a proper closed subset with full Mumford–Tate group and potentially smooth curve reduction at nonsemistable Jacobian places outside S_*. The boundary height supplies the strict saving even when the interior cost is met exactly. The witness bound h_*/20−O(1) needs no Mumford–Tate hypothesis. Uniformity on the exceptional locus and unrestricted bounded-degree uniformity remain open.
+**Authored scope assessment:** Assuming the upstream uniformity and truncated Vojta inputs, over each fixed number field unmarked hyperelliptic genus-three Jacobians with full Mumford–Tate group have uniform full residual image on a nonempty open, with no reduction conditions. The h_*/20−O(1) bound counts toric witnesses after bounded semistable extension or a moving elliptic tail. It needs only the height input and local arguments. Uniformity on the exceptional locus and unrestricted bounded-degree uniformity remain open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.
 
@@ -12873,8 +12873,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SERRE-MARKED-OPEN](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-UNMARKED-INTERIOR](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-UNMARKED-BOUNDARY](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | proved | partial | none in declared routes |
-| [ARITH-SERRE-UNMARKED-WITNESSES](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | proved | partial | none in declared routes |
-| [ARITH-SERRE-UNMARKED-OPEN](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-UNMARKED-DISCREPANCY](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-UNMARKED-ALTERNATIVES](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-UNMARKED-WITNESSES](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | conditional | partial | Truncated Vojta inequality for the modified ordered space at relative degree 8! and tolerance 1/60 (open) |
+| [ARITH-SERRE-UNMARKED-OPEN](arithmetic/ABELIAN_THREEFOLD_UNMARKED_UNIFORMITY.md) | conditional | partial | Truncated Vojta inequality for the modified ordered space at relative degree 8! and tolerance 1/60 (open); Uniform endomorphism-ring bound for abelian sixfolds over bounded-degree fields (open) |
 | [ARITH-SERRE-MARKED-OPEN-FOUR](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-PRESCRIBED](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-DENSITY](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
@@ -13181,7 +13183,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-SERRE-MARKED-EXCEPTIONAL | mathematical | open | partial | For full Mumford–Tate genus-three hyperelliptic Jacobians over Q with a rational Weierstrass point, all additive primes greater than seven and potentially smooth curve reduction there, prove uniformity also on the exceptional closed subset without assuming rational torsion. | GAP-ARITH-SERRE-MARKED-EXCEPTIONAL (open) |
 | GAP-ARITH-SERRE-ONE-ADDITIVE | mathematical | open | partial | Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p. | GAP-ARITH-SERRE-ONE-ADDITIVE (open) |
 | GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY | mathematical | open | partial | Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction. | GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY (open) |
-| GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL | mathematical | open | partial | For fixed F and S_* as in the unmarked open theorem, prove uniformity also for full Mumford–Tate curves in the exceptional closed subset under the same potential smooth reduction hypothesis. | GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL (open) |
+| GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL | mathematical | open | partial | For a fixed number field F, establish large-prime uniformity also on the exceptional closed subset for full Mumford–Tate hyperelliptic genus-three Jacobians, without reduction conditions. | GAP-ARITH-SERRE-UNMARKED-EXCEPTIONAL (open) |
 | GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL | mathematical | open | partial | Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38). | GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL (open) |
 | GAP-ARITHMETIC-1 | verification | open | partial | Review the manuscript against its formal theorem and external inputs. | GAP-ARITHMETIC-1 (open) |
 | GAP-ARITHMETIC-2 | workflow | open | partial | Complete editorial and priority review before submission. | GAP-ARITHMETIC-2 (open) |
@@ -13317,7 +13319,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-SERRE-MARKED | verification | open | partial | Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests. Audit the two blowups, the height inequality over a fixed field and density with prescribed inertia. | VERIFY-ARITH-SERRE-MARKED (open) |
 | VERIFY-ARITH-SERRE-TENSOR | verification | open | partial | Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives. | VERIFY-ARITH-SERRE-TENSOR (open) |
 | VERIFY-ARITH-SERRE-TENSOR-TESTS | verification | open | partial | Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence. | VERIFY-ARITH-SERRE-TENSOR-TESTS (open) |
-| VERIFY-ARITH-SERRE-UNMARKED | verification | open | partial | Independently check the symmetric charts, fixed loci and blowups, the unramified octic argument, cancellation of the interior height, fixed-field normalization, descent and toric test. Replay the cross-ratio and split checks. | VERIFY-ARITH-SERRE-UNMARKED (open) |
+| VERIFY-ARITH-SERRE-UNMARKED | verification | open | partial | Independently audit the interior blowups, the boundary log cotangent calculation and principalization, the orbit spectra, the extension and component bounds, the semistable refinement, the height argument and both tensor tests including at p. Replay the tree, character and split checks. | VERIFY-ARITH-SERRE-UNMARKED (open) |
 | VERIFY-ARITH-THREE-SELMER-AVERAGES | verification | open | partial | Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion. | VERIFY-ARITH-THREE-SELMER-AVERAGES (open) |
 | VERIFY-ARITH-THREE-SELMER-DOUBLING | verification | open | partial | Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent. | VERIFY-ARITH-THREE-SELMER-DOUBLING (open) |
 | VERIFY-ARITH-THREEFOLD-QUOTIENTS | verification | open | partial | Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F). | VERIFY-ARITH-THREEFOLD-QUOTIENTS (open) |
@@ -14030,7 +14032,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8408 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8411 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
