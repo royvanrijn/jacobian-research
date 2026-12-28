@@ -1,0 +1,46 @@
+{
+  "title": "Sharp multiplicity one for K3 point counts modulo p",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Exact agreement density for projective K3 surfaces over Q, a sharp 39/40 threshold for transcendental representations, a period classification of equality, and examples with and without a rational quadratic twist.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-28",
+  "source": "main.tex",
+  "pdf": "k3-multiplicity-one.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=k3-multiplicity-one main.tex",
+  "abstract": "For two projective K3 surfaces over \\(\\Q\\), we compute the natural density of primes \\(p\\) at which their point counts agree modulo \\(p\\). Above \\(39/40\\) the transcendental Galois representations are isomorphic at every prime \\(\\ell\\), and the congruence holds at every common good prime. Equality occurs precisely when the two surfaces have the same degree-\\(20\\) Hodge endomorphism field and the ratio of two nonzero periods of rational two-forms generates a quadratic extension of that field. We give examples where the transcendental representations are quadratic twists over \\(\\Q\\) and examples where they are not. The proof separates matrix coefficients on each component of joint monodromy and identifies the remaining character by its action on a holomorphic two-form.",
+  "abstract_source": "main.tex",
+  "abstract_format": "latex",
+  "checksums": "SHA256SUMS.txt",
+  "verification": {
+    "scope": "Internal written proof review. No ERH or computational premise. Exact illustrative counts in README.md checked at 5, 67 and 199 under Python 3.12.3.",
+    "comparisons": "Checked Commelin 10.3 and 10.4(iii) for direct sums, Madapusi Pera 1.1–1.3 and 4.6(3) in characteristic zero for absolute Hodge maps, Rajan 3 for components, Ito 1.1(1) over the CM field, Bogomolov–Zarhin 1.4 and Livné–Schütt–Yui Tables 1–2. Compared Rajan 1 and Patankar–Rajan 2. No priority claim.",
+    "logic": "Checked the finite trace locus, absence of the trivial constituent, scalar extension of the cross Hom, separation on translates, rescaling when m=1, period independence, the prime two and the quartic descent obstruction.",
+    "blind_reader": {
+      "reviewer": "Isolated AI reader, internal",
+      "context": "Only text extracted from the compiled PDF, then the revised PDF. No source, project history or research conversation.",
+      "editions": [
+        "8c67016e67cfd227953451997e2549002b6dbd75513698b6b87ba1f133eb653a",
+        "be5cf786ce2faf915753cab45462eb31dde7658fb59410274a899e72f7fa468a"
+      ],
+      "contribution": "Exact formulas, sharp threshold, period and prime criteria and the failure of rational quadratic descent.",
+      "mechanism": "Count components and separate matrix coefficients. The direct power sum gives a second proof of attainment.",
+      "hardest": "Sections 2.1–2.2, equations (5)–(7), from one constituent to a Hodge isomorphism and one character.",
+      "limits": "Rational representations without pairing compatibility. The general formula allows exceptions of density zero.",
+      "obstacles": "Comparison and reduction theorems require their cited sources.",
+      "changes": "Clarified the twist in the abstract. On the second reading the reader requested that the off-split residue identify the count explicitly. The final edition now states n_X(p) ≡ 1 mod p. Rebuilt and inspected the affected page."
+    },
+    "rendering": "Inspected all eight pages and rechecked the final changed page. No unresolved citations, references or box warnings. Clean build from main.tex alone produced identical PDF bytes.",
+    "limits": "Partial graph coverage of standard background. No external review, formal verification or independent replay.",
+    "external_review": false,
+    "formal_verification": false,
+    "independent_replay": false
+  },
+  "next_steps": [
+    "Obtain specialist review of absolute Hodge transport, joint monodromy and the period criterion.",
+    "Review the use of Ito at completely split primes, the elementary count at infinity and the nonabelian example."
+  ]
+}

@@ -167943,6 +167943,78 @@
           ]
         },
         {
+          "id": "ARITH-K3-AGREEMENT-DENSITY",
+          "title": "Exact densities of K3 point-count agreement modulo p",
+          "state": "proved",
+          "scope": "For projective K3 surfaces X,Y over Q write d_Z=[E_Z:Q]. For nonisomorphic rational transcendental Hodge structures the natural density is 1−1/d_X−1/d_Y+1/[E_X E_Y:Q]. Otherwise E_X=E_Y=E, d=[E:Q] and the density is 1−1/d+1/(dm), where m=[E(α):E] for the de Rham scalar of a Hodge isomorphism on rational two-forms. This extension of E is cyclic. Density one is equivalent to isomorphism of the transcendental representations at one or every ℓ.",
+          "canonical_source": "arithmetic/K3_MULTIPLICITY_ONE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "../unpublished/k3-multiplicity-one/main.tex"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Joint Mumford–Tate, absolute Hodge transport and qualitative algebraic Chebotarev. No uniform image or ERH assumption.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+              "locator": "Exact agreement density (1)–(2) and Why the components suffice."
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
+              "locator": "thm:formula, §§2–3, equations (2)–(8)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-MULTIPLICITY-ONE",
+          "title": "The sharp 39/40 threshold for K3 point counts modulo p",
+          "state": "proved",
+          "scope": "For projective K3 surfaces over Q agreement on a set of upper natural density >39/40 forces isomorphic rational transcendental representations at every ℓ and agreement at every common good prime. Full agreement density 39/40 occurs exactly for a common degree-20 embedded field E and nonzero period ratio u of rational forms with u² in E and u outside E. Disagreement occurs precisely at odd common good primes splitting completely in E but not E(u). Both rational quadratic twists and pairs without such a twist occur.",
+          "canonical_source": "arithmetic/K3_MULTIPLICITY_ONE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "../unpublished/k3-multiplicity-one/main.tex"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with an internal PDF-only reading. The classification is by a period condition, without enumeration of models, an effective test of periods or pairing compatibility.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+              "locator": "Sharp threshold and classification, The endpoint and Examples and descent."
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
+              "locator": "thm:sharp, §§4–5 including the direct count and (9)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "maximum density of point-count agreement modulo p",
+              "domain": "pairs of projective K3 surfaces over Q with nonisomorphic rational transcendental Galois representations",
+              "parameters": {},
+              "sense": "exact",
+              "expression": "39/40",
+              "units": "natural density among rational primes"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-RESIDUAL-RECOVERY",
           "title": "Bounded orbits in one residual module recover divisors and the field",
           "state": "proved",
@@ -173552,6 +173624,12 @@
           "source": "arithmetic/K3_POINT_COUNTS.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-MULTIPLICITY-ONE",
+          "kind": "verification",
+          "question": "Independently review absolute Hodge transport on cross maps, separation on joint components, the equality criterion by periods, split-prime height and the two examples including quadratic descent.",
+          "source": "arithmetic/K3_MULTIPLICITY_ONE.md"
+        },
+        {
           "node": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
           "kind": "verification",
           "question": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
@@ -173986,6 +174064,7 @@
         "For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.",
         "With imported Dedekind ERH and uniform residual images, a scalar rank-one K3 over Q has a two-prime van Luijk certificate at ordinary primes of size O(log²(2B)). Here B is divisible by all bad primes. Joint images give common certificates and squared trace separation. At arbitrary ranks a level-three polynomial test and unequal point counts detect Hodge nonisomorphism within the same order of magnitude using residual recognition.",
         "For every projective K3 over Q, ordinarity bits recover the actual Hodge endomorphism field E and ordinary primes have density 1/[E:Q]. Counts modulo p also recover the Picard rank and determine the full transcendental representations. Exact counts recover the rational divisor module. Prime cutoffs are polynomial in 2B unconditionally and O(log²(2B)) under Dedekind ERH. Kummer pairs separate residues from divisor characters and exact counts from rational Picard forms.",
+        "For projective K3 surfaces over Q the sharp agreement threshold for point counts modulo p is 39/40, unconditionally. Equality is characterized by the common degree-20 CM field and a quadratic period ratio over it. The character over this field need not extend to a quadratic character of G_Q.",
         "At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
@@ -174392,6 +174471,7 @@
         "VERIFY-ARITH-K3-UNIFORM-IMAGE",
         "VERIFY-ARITH-K3-TWO-SMALL-PRIMES",
         "VERIFY-ARITH-K3-POINT-COUNTS",
+        "VERIFY-ARITH-K3-MULTIPLICITY-ONE",
         "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
@@ -524802,6 +524882,102 @@
         "next_action": "Check the quadratic ramification device, modulus 64 and 128 tests, projection onto the trivial summand, Haar-null argument and 88q precision before auditing the variable bad sets, field tests and examples."
       },
       {
+        "id": "EXT-K3-RAJAN-COMPONENTS",
+        "title": "Algebraic Chebotarev on disconnected monodromy",
+        "scope": "Rajan, Theorem 3. For a continuous ℓ-adic representation of a number field unramified outside finitely many places and a closed conjugation-invariant algebraic locus, the natural density is the fraction of components of the Zariski closure contained in the locus. The residual intersections have density zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "locator": "Why the components suffice, Rajan 3 and the finite union of trace levels."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-ITO-SPLIT-HEIGHT",
+        "title": "Height at a completely split prime of the CM field",
+        "scope": "Ito 1710.00225v3, Theorem 1.1(1). For a CM K3 over a number field containing the CM field E in the holomorphic embedding, at good reduction above a prime of E⁺ split in E the height is the local degree of E over Q_p. This equals one if p splits completely in E.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "locator": "The endpoint, base change to E in Ito 1.1(1)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-LSY-MODELS",
+        "title": "The order-66 and order-44 elliptic K3 models",
+        "scope": "Livné–Schütt–Yui 0904.1922v2, Tables 1–2. The smooth projective models of y²=x³−t(t¹¹+1) and y²=x³+x+t¹¹ are K3 surfaces over Q with the indicated diagonal automorphisms and transcendental rank 20.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "locator": "Examples and descent, rows 66 and 44."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-TRANSLATE-SEPARATION",
+        "title": "Separation of inequivalent matrix coefficients on a translate",
+        "scope": "For distinct nontrivial simple modules of a reductive group over an algebraically closed characteristic-zero field, a sum of traces with fixed matrix coefficients can be constant only when all coefficients and the constant vanish.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/k3-multiplicity-one/main.tex",
+            "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
+            "locator": "lem:separation"
+          },
+          {
+            "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "locator": "Why the components suffice, matrix trace pairing."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-K3-MULTIPLICITY-ONE",
+        "title": "Review the sharp K3 multiplicity-one theorem",
+        "scope": "Independently review absolute Hodge transport on cross maps, separation on joint components, the equality criterion by periods, split-prime height and the two examples including quadratic descent.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the cross Hom in (6), the scalar in (7), the period line and the prime-by-prime sign test before checking the two coordinate changes."
+      },
+      {
         "id": "ARITH-K3-RESIDUAL-ROTATIONS",
         "title": "Both fixed-line types in the finite orthogonal commutator",
         "scope": "In any nondegenerate dimension-21 space at a prime ℓ>10⁶+10r, r≥1, either norm type occurs for a simple fixed line in Ω, with all other eigenvalue orders above 882 and trace outside any prescribed 45+2(r−1) values.",
@@ -818838,6 +819014,43 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-AGREEMENT-DENSITY",
+        "premises": [
+          "ARITH-K3-TRACE-SUPPORT",
+          "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-K3-ORDINARY-TRACE",
+          "EXT-K3-RAJAN-COMPONENTS",
+          "ARITH-K3-TRANSLATE-SEPARATION"
+        ],
+        "conclusion": "ARITH-K3-AGREEMENT-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+          "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+          "locator": "Exact agreement density (1)–(2) and Why the components suffice."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-MULTIPLICITY-ONE",
+        "premises": [
+          "ARITH-K3-AGREEMENT-DENSITY",
+          "EXT-K3-ITO-SPLIT-HEIGHT",
+          "EXT-K3-ORDINARY-TRACE",
+          "EXT-K3-LSY-MODELS"
+        ],
+        "conclusion": "ARITH-K3-MULTIPLICITY-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+          "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+          "locator": "Sharp threshold and classification, The endpoint and Examples and descent."
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-RESIDUE-DIVISORS",
         "premises": [
           "EXT-HECKE-KUMMER-GEOMETRY"
@@ -881577,6 +881790,24 @@
                 "ARITH-K3-ORDINARY-BITS",
                 "ARITH-K3-RESIDUE-COUNTS"
               ]
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem BZ §1.1 and Lemma 1.4, ordinarity and trace",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ORDINARY-TRACE",
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "§1.1 and Lemma 1.4, ordinarity and trace",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ORDINARY-TRACE",
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -897164,6 +897395,24 @@
               "nodes": [
                 "EXT-CM-RAJAN-ALGEBRAIC-CHEBOTAREV",
                 "CM-NEWTON-A1-MULTI-ACTIVE-INCIDENCE-DENSITY"
+              ]
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem R Theorem 3, disconnected component count",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-RAJAN-COMPONENTS",
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "Theorem 3, disconnected component count",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-RAJAN-COMPONENTS",
+                "ARITH-K3-AGREEMENT-DENSITY"
               ]
             }
           ]
@@ -933782,6 +934031,24 @@
                 "EXT-CM-SS-ITO-K3",
                 "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
               ]
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem I Theorem 1.1(1), completely split primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ITO-SPLIT-HEIGHT",
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "Theorem 1.1(1), completely split primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ITO-SPLIT-HEIGHT",
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
             }
           ]
         },
@@ -955976,6 +956243,24 @@
                 "EXT-ZHENG-PRIMITIVE-FORMS",
                 "ARITH-ZHENG-PERIOD-CONTAINMENT"
               ]
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem MP §§1.1–1.3 and Proposition 4.6(3), absolute Hodge realizations",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABSOLUTE-HODGE",
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "§§1.1–1.3 and Proposition 4.6(3), absolute Hodge realizations",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABSOLUTE-HODGE",
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -959078,6 +959363,24 @@
                 "EXT-ZHENG-MIXED-MUMFORD-TATE",
                 "ARITH-ZHENG-PERIOD-CONTAINMENT"
               ]
+            },
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem C Theorem 10.3 and Remark 10.4(iii), direct sum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-COMMELIN-MOTIVES",
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "Theorem 10.3 and Remark 10.4(iii), direct sum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-COMMELIN-MOTIVES",
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960851,6 +961154,66 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read §§3.1 and 3.5, including the reduction of the half-norm on Γ/2Γ. The elliptic K3 there has Néron–Severi lattice U. Only a comparison is used."
+        },
+        {
+          "id": "REF-K3-PATANKAR-RAJAN",
+          "title": "Distinguishing Galois representations by their normalized traces",
+          "citation": "V. M. Patankar and C. S. Rajan, arXiv:1609.09724v1, Theorem 2.",
+          "urls": [
+            "https://arxiv.org/pdf/1609.09724v1",
+            "https://arxiv.org/pdf/1609.09724"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem PR Theorem 2, connected comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "Theorem 2, connected comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-LIVNE-SCHUTT-YUI",
+          "title": "The modularity of K3 surfaces with non-symplectic group actions",
+          "citation": "R. Livné, M. Schütt and N. Yui, arXiv:0904.1922v2, Tables 1–2.",
+          "urls": [
+            "https://arxiv.org/pdf/0904.1922v2",
+            "https://arxiv.org/pdf/0904.1922#page=3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "locator": "bibitem LSY Tables 1–2, rows 66 and 44",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-LSY-MODELS",
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+              "locator": "Tables 1–2, rows 66 and 44",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-LSY-MODELS",
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -978974,15 +979337,130 @@
             "ARITH-ERDOS937-TWO-TERM",
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
             "ARITH-GREENBERG-CUBIC-DENSITY",
-            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+            "ARITH-K3-MULTIPLICITY-ONE"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "49e9f106eb228699ecabefb85084da060c4f251154c7ab5d810831d6a0ea73e1",
+          "sha256": "ce515b206137b638b641a6f290eb789d8fcbc98805d3286cfa496afd5bb4c637",
           "unmapped_statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/README.md",
+          "sha256": "fd3c8b9e6267e3d42a84ea5b76e64511c9a2d0fded011b0d76238da11f27e805",
+          "role": "documentation",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Build and exact illustrative counts.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/SHA256SUMS.txt",
+          "sha256": "0dbaf2665c7cf66394bb18bf2a1614b3d3cb6abcddadeb8d7ca3bbde166d85cf",
+          "role": "evidence",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Checksums of this draft and review metadata.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/k3-multiplicity-one.pdf",
+          "sha256": "47f2771ede110cececbf54f2e0eb63d709c620a66ffc559606e5c618453172d6",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "ARITH-K3-TRANSLATE-SEPARATION"
+          ],
+          "dependencies": [
+            "ARITH-K3-TRACE-SUPPORT",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-K3-ORDINARY-TRACE",
+            "EXT-K3-RAJAN-COMPONENTS",
+            "EXT-K3-ITO-SPLIT-HEIGHT",
+            "EXT-K3-LSY-MODELS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Current compiled article.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/main.tex",
+          "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "ARITH-K3-TRANSLATE-SEPARATION"
+          ],
+          "dependencies": [
+            "ARITH-K3-TRACE-SUPPORT",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-K3-ORDINARY-TRACE",
+            "EXT-K3-RAJAN-COMPONENTS",
+            "EXT-K3-ITO-SPLIT-HEIGHT",
+            "EXT-K3-LSY-MODELS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Standalone proof including the direct finite-field calculation.",
+          "statements": [
+            {
+              "locator": "thm:sharp",
+              "nodes": [
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            },
+            {
+              "locator": "thm:formula",
+              "nodes": [
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "locator": "lem:separation",
+              "nodes": [
+                "ARITH-K3-TRANSLATE-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/metadata.json",
+          "sha256": "2198b53313f41c8434c3df234745098d094ac0c2f3c94a69ac61683daaa6e152",
+          "role": "documentation",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Article metadata, PDF-only reader record and review scope.",
+          "statements": []
         },
         {
           "path": "../unpublished/cm-newton-cyclic-cover-moments/README.md",
@@ -1319661,6 +1320139,44 @@
           ]
         },
         {
+          "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
+          "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "ARITH-K3-TRANSLATE-SEPARATION"
+          ],
+          "dependencies": [
+            "ARITH-K3-TRACE-SUPPORT",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-K3-ORDINARY-TRACE",
+            "EXT-K3-RAJAN-COMPONENTS",
+            "EXT-K3-ITO-SPLIT-HEIGHT",
+            "EXT-K3-LSY-MODELS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Joint trace comparison, period criterion, local test and examples.",
+          "statements": [
+            {
+              "locator": "Theorem (Exact agreement density).** The density exists. If",
+              "nodes": [
+                "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "locator": "Corollary (Sharp threshold and classification).** Agreement on a set",
+              "nodes": [
+                "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            }
+          ]
+        },
+        {
           "path": "arithmetic/K3_MUMFORD_TATE.md",
           "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
           "role": "proof",
@@ -1339723,6 +1340239,34 @@
           "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:419",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-TOWER"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-multiplicity-one/main.tex",
+          "source_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "locator": "proof of thm:formula; reference lem:separation at line 333",
+          "conclusion": "ARITH-K3-AGREEMENT-DENSITY",
+          "conclusion_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "dependency": "ARITH-K3-TRANSLATE-SEPARATION",
+          "dependency_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "reference": "lem:separation",
+          "proof_locator": "proof of thm:formula beginning at ../unpublished/k3-multiplicity-one/main.tex:319",
+          "routes": [
+            "RULE-ARITH-K3-AGREEMENT-DENSITY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-multiplicity-one/main.tex",
+          "source_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "locator": "proof of thm:formula; reference lem:separation at line 345",
+          "conclusion": "ARITH-K3-AGREEMENT-DENSITY",
+          "conclusion_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "dependency": "ARITH-K3-TRANSLATE-SEPARATION",
+          "dependency_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "reference": "lem:separation",
+          "proof_locator": "proof of thm:formula beginning at ../unpublished/k3-multiplicity-one/main.tex:319",
+          "routes": [
+            "RULE-ARITH-K3-AGREEMENT-DENSITY"
           ]
         }
       ],

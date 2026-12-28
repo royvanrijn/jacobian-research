@@ -1,0 +1,577 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,xcolor}
+\definecolor{ink}{RGB}{18,68,99}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+ pdfauthor={Roy van Rijn},pdftitle={Sharp multiplicity one for K3 point counts modulo p}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\C}{\mathbf C}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\qb}{\overline{\Q}}
+\newcommand{\G}{G_{\Q}}
+\newcommand{\Hdg}{\mathrm{Hdg}}
+\newcommand{\dR}{\mathrm{dR}}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\NS}{NS}
+\DeclareMathOperator{\GL}{GL}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\title{Sharp multiplicity one for K3 point counts modulo \(p\)}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For two projective K3 surfaces over \(\Q\), we compute the natural
+density of primes \(p\) at which their point counts agree modulo \(p\).
+Above \(39/40\) the transcendental Galois representations are isomorphic
+at every prime \(\ell\), and the congruence holds at every common good
+prime. Equality occurs precisely when the two surfaces have the same
+degree-\(20\) Hodge endomorphism field and the ratio of two nonzero
+periods of rational two-forms generates a quadratic extension of that
+field. We give examples where the transcendental representations are
+quadratic twists over \(\Q\) and examples where they are not.
+The proof separates matrix coefficients on each component of
+joint monodromy and identifies the remaining character by its action
+on a holomorphic two-form.
+\end{abstract}
+
+\section{How often can two counts agree?}
+
+Let \(X,Y\) be projective K3 surfaces over \(\Q\). Write \(n_Z(p)\)
+for the number of points of the reduction of \(Z\) over \(\F_p\).
+At a prime of good reduction the Frobenius trace on the subspace
+spanned by geometric divisor classes carries a factor of \(p\).
+Thus the congruence
+\begin{equation}\label{eq:test}
+                 n_X(p)\equiv n_Y(p)\pmod p
+\end{equation}
+tests the transcendental parts of second cohomology. Even there the
+test can give no information at most primes. For example, on the K3
+surface
+\[
+                    y^2=x^3-t(t^{11}+1)
+\]
+the transcendental trace vanishes away from the completely split primes
+of \(\Q(\zeta_{66})\). A quadratic twist can agree with it even at half
+of those split primes.
+
+Fix \(\qb\subset\C\), and put \(G_K=\Gal(\qb/K)\) for a number field
+\(K\subset\qb\). Write \(T_Z\) for the orthogonal complement of
+\(\NS(Z_{\qb})_{\Q}\) in \(H^2(Z(\C),\Q(1))\), and \(V_{Z,\ell}\)
+for its counterpart in \(\ell\)-adic cohomology. Let
+\(E_Z=\End_{\Hdg}(T_Z)\), embedded in \(\C\) by the action on
+\(H^{2,0}\) before the Tate twist. Denote by \(D(X,Y)\) the natural
+density among rational primes of all common good primes satisfying
+\eqref{eq:test}.
+
+\begin{theorem}[Sharp multiplicity one]\label{thm:sharp}
+The density \(D(X,Y)\) exists. If \eqref{eq:test} holds on a set
+of upper natural density greater than \(39/40\), then
+\[
+       V_{X,\ell}\simeq V_{Y,\ell}\quad
+       \text{as \(\Q_\ell[\G]\)-modules for every \(\ell\)}.
+\]
+In this case \eqref{eq:test} holds at every common good prime.
+
+The bound is attained. More precisely, for each \(Z=X,Y\) take a
+nonzero two-form \(\omega_Z\) defined over \(\Q\) and a nonzero
+period \(P_Z=\int_{\gamma_Z}\omega_Z\) over a rational two-cycle.
+Then \(D(X,Y)=39/40\) if and only if
+\[
+  E_X=E_Y=E,\qquad [E:\Q]=20,\qquad
+  P_X/P_Y\notin E,\qquad (P_X/P_Y)^2\in E .
+\]
+This test is independent of the choices. In the equality case put
+\(L=E(P_X/P_Y)\). Among common good primes, \eqref{eq:test} fails
+exactly at the odd primes splitting completely in \(E\) but not in \(L\).
+\end{theorem}
+
+All isomorphisms here concern rational representations or rational Hodge
+structures. We impose no compatibility with the intersection forms.
+The equality criterion concerns the full agreement set. A subset of
+density \(39/40\) could of course also occur when the two representations
+are isomorphic.
+
+\paragraph{Idea of the proof.}
+After dividing the Frobenius traces by \(p\), congruence tests whether
+their difference belongs to a fixed finite set of integers. Algebraic
+Chebotarev counts those components of joint monodromy on which this
+difference is constant. The connected group has no trivial constituent
+on either transcendental part, so the only possible constant is zero.
+
+There are two ways the traces can agree on a component. Both can vanish
+because Frobenius permutes the field embeddings without fixed points.
+Otherwise the two connected representations must share a constituent.
+The joint Mumford--Tate theorem then gives a rational Hodge isomorphism
+between the entire transcendental parts. The action on this isomorphism
+over the common endomorphism field is a finite character. On components
+fixing the field, independence of matrix coefficients detects every nontrivial
+value of that character, even after summing over all embeddings.
+
+\paragraph{Comparison.}
+For semisimple \(\ell\)-adic representations of equal dimension \(r\),
+Rajan's general trace criterion \cite[Theorem~1]{R} uses the threshold
+\(1-1/(2r^2)\). His algebraic Chebotarev theorem
+\cite[Theorem~3]{R} supplies the density input below.
+Patankar and Rajan \cite[Theorem~2]{PR} compare normalized traces on
+a set of positive upper density under a connectedness hypothesis on
+one representation. In equal weight their conclusion is potential
+equivalence, with a finite character twist under an additional
+absolute irreducibility hypothesis. In our problem the dimensions may
+differ, we start from a congruence, and disconnectedness accounts for
+most of the agreement in the extremal examples. The specific calculation
+needed here is the classification of the components on which agreement
+holds identically.
+
+\section{The fields attached to a pair}
+
+Put \(d_Z=[E_Z:\Q]\). When \(T_X\simeq T_Y\), choose a Hodge
+isomorphism \(f:T_X\to T_Y\) and rational generators \(\omega_Z\) as in
+Theorem~\ref{thm:sharp}. After untwisting, define \(\alpha\) by
+\begin{equation}\label{eq:alpha}
+                       f_{\dR}(\omega_X)=\alpha\omega_Y .
+\end{equation}
+The de Rham realization over \(\qb\) will follow from the absolute Hodge
+property of \(f\).
+
+\begin{theorem}[Density formula]\label{thm:formula}
+If \(T_X\) and \(T_Y\) are nonisomorphic rational Hodge structures, then
+\begin{equation}\label{eq:separate}
+ D(X,Y)=1-\frac{1}{d_X}-\frac{1}{d_Y}
+                         +\frac{1}{[E_XE_Y:\Q]} .
+\end{equation}
+Otherwise \(E_X=E_Y=E\), say of degree \(d\), and \(L=E(\alpha)\) is
+a finite Galois extension of \(\Q\) independent of all choices.
+The extension \(L/E\) is cyclic. For \(m=[L:E]\) we have
+\begin{equation}\label{eq:paired}
+                 D(X,Y)=1-\frac1d+\frac{1}{dm}.
+\end{equation}
+In this second case the two Galois representations are isomorphic
+at some \(\ell\) if and only if \(m=1\), and then they are isomorphic
+at every \(\ell\).
+\end{theorem}
+
+\subsection{Hodge maps and their conjugates}
+
+The Hodge structure \(T_Z\) is simple. Indeed it is polarizable, and
+in a decomposition into simple summands only one summand can contain
+the holomorphic line. The others would consist of rational classes of
+type \((0,0)\), excluded by the Lefschetz \((1,1)\) theorem and the
+nondegenerate divisor pairing. Thus every nonzero Hodge endomorphism
+is invertible, and evaluation on the holomorphic line embeds the
+endomorphism algebra into \(\C\). In particular it is a field.
+
+We record why \(d_Z\le20\). Projectivity gives
+\(\dim_{\Q}T_Z\le21\), a multiple of \(d_Z\). If \(T_Z\) is a line over
+\(E_Z\), each embedding occurs once, so the holomorphic and
+antiholomorphic lines give distinct conjugate embeddings. The field
+is then CM. Indeed cup-product adjunction preserves \(E_Z\) and is
+also adjunction for the positive Hermitian Hodge metric because Hodge
+maps commute with the Weil operator. On an eigenvector for an embedding
+\(\tau\) this gives \(\tau(u^*)=\overline{\tau(u)}\). Thus the
+involution is nontrivial, its fixed field is totally real, and there
+are no real embeddings. In particular \(d_Z=21\) is impossible.
+
+We use two comparison facts. First, all rational Hodge maps between
+the \(T_Z\) are absolute Hodge. To see this, work over \(\qb\),
+choose primitive ample classes and orientations, and apply Madapusi
+Pera \cite[Proposition~4.6(3)]{MP}. The primitive second motives belong
+to the category generated by abelian motives for absolute Hodge cycles.
+Adding the polarization lines and splitting off the divisor spaces
+uses algebraic projectors. Full faithfulness over the algebraically
+closed field \(\qb\), by Deligne's theorem as stated in
+\cite[Theorem~1.3]{MP}, now applies to the Hom spaces. In particular
+the maps have compatible Betti, de Rham over \(\qb\), and \'etale
+realizations \cite[\S1.1 and Proposition~1.2]{MP}.
+
+Conjugation by \(g\in\G\) takes such a map to another rational Hodge
+map. On \'etale realizations it sends \(f_\ell\) to
+\(\rho_Y(g)f_\ell\rho_X(g)^{-1}\), where \(\rho_Z\) denotes the
+action on \(V_{Z,\ell}\). On the untwisted de Rham lines it sends
+\(\alpha\) to \(g\alpha\) because the forms are rational.
+Applied to endomorphisms, this shows that \(E_Z\subset\qb\) is
+Galois over \(\Q\) and that the kernel of conjugation on \(E_Z\)
+is exactly \(G_{E_Z}\).
+
+If \(f\) exists, conjugation by \(f\) identifies the two endomorphism
+fields with the same subfield \(E\) of \(\qb\), by evaluation on
+the holomorphic lines. The space \(M=\Hom_{\Hdg}(T_X,T_Y)=Ef\)
+identifies under this evaluation with the Galois-stable subspace
+\(E\alpha\) of \(\qb\). The field it generates is \(L=E(\alpha)\),
+since quotients of its nonzero elements recover \(E^\times\).
+This proves normality and independence of choices. On \(G_E\) the
+action on \(M\) is multiplication by the character
+\begin{equation}\label{eq:character}
+ \eta:G_E\longrightarrow E^\times,\qquad
+ \eta(g)=g\alpha/\alpha,\qquad \ker\eta=G_L .
+\end{equation}
+Its image is a finite cyclic group of roots of unity. In particular
+the same character, with all its embeddings, works at every \(\ell\).
+
+\subsection{One common constituent}
+
+Fix \(\ell\), let \(J\) be the Zariski closure of the joint image in
+\(\GL(V_{X,\ell})\times\GL(V_{Y,\ell})\), and put \(H=J^\circ\).
+The second comparison fact is that \(H\) is the Mumford--Tate group
+of \(T_X\oplus T_Y\) after scalar extension to \(\Q_\ell\).
+Indeed Commelin's theorem on the Tannakian subcategory satisfying the
+Mumford--Tate conjecture applies to the direct sum of K3 motives
+\cite[Theorem~10.3 and Remark~10.4(iii)]{C}. We can pass to a finite
+extension defining a basis of each divisor space, then take the
+orthogonal summands and Tate twists. Finite extension leaves the
+identity component unchanged since a group is a finite union of
+cosets of a finite-index subgroup. This use of joint monodromy
+allows arbitrary relations between the factors.
+
+Work over \(k=\overline{\Q}_\ell\) and put \(W_Z=V_{Z,\ell}\otimes k\).
+The group \(H_k\) is reductive. Its invariant tensors are obtained
+by extending scalars on the Hodge tensors. In particular
+\begin{equation}\label{eq:invariants}
+\begin{aligned}
+ W_Z^{H_k}&=0, \qquad
+ \End_{H_k}(W_Z)=E_Z\otimes_{\Q} k,\\
+ \Hom_{H_k}(W_X,W_Y)&=\Hom_{\Hdg}(T_X,T_Y)\otimes_{\Q} k .
+\end{aligned}
+\end{equation}
+The first equality uses Lefschetz \((1,1)\) again. The middle one
+gives
+\[
+             W_Z=\bigoplus_{\tau:E_Z\hookrightarrow k} W_{Z,\tau}
+\]
+as a sum of pairwise inequivalent, nontrivial simple modules. Indeed,
+the product of scalar algebras in the commutant leaves no room
+for a proper summand in a block or for a map between different blocks.
+Conjugation on \(E_Z\) shows that \(g\in\G\) takes the block for
+\(\tau\) to the block for \(\tau\circ(g|_{E_Z})^{-1}\). Thus either
+all labels are fixed or none is fixed.
+
+If the two modules share one simple constituent, semisimplicity gives
+a nonzero cross Hom in \eqref{eq:invariants}. The rational Hodge Hom
+is therefore nonzero, and simplicity gives an isomorphism \(f\).
+It matches every pair of equally labelled blocks. For \(g\in G_E\)
+we have
+\begin{equation}\label{eq:blocks}
+ f_\ell^{-1}\rho_Y(g)f_\ell\big|_{W_{X,\tau}}
+           =\tau(\eta(g))\,\rho_X(g)\big|_{W_{X,\tau}}
+\end{equation}
+by \eqref{eq:character}. All the actions just used on the endomorphism
+and cross Hom spaces factor through the component group of \(J\),
+by \eqref{eq:invariants}.
+
+\section{Agreement on a component}
+
+For \(p\ne\ell\) good for \(Z\), write \(F_p\) for geometric Frobenius
+and \(a_Z(g)=\tr\rho_Z(g)\). The trace formula gives
+\[
+ n_Z(p)=1+p^2+p\big(\tr(F_p\mid\NS(Z_{\qb})_\Q)+a_Z(F_p)\big).
+\]
+The divisor representation has an integral lattice and finite image.
+Thus \(p\,a_Z(F_p)\) is an integer. The Weil bounds give
+\(\lvert a_Z(F_p)\rvert\le\dim T_Z\le21\) since the normalized
+eigenvalues have absolute value one. Put \(A=a_X-a_Y\), viewed also
+as a regular function on \(J\). Then
+\begin{equation}\label{eq:locus}
+ \eqref{eq:test}\quad\Longleftrightarrow\quad
+           \prod_{j=-42}^{42}\big(A(F_p)-j\big)=0 .
+\end{equation}
+This is a closed conjugation-invariant condition in the ambient
+product of general linear groups. The representations are continuous
+and unramified outside finitely many primes. Rajan's algebraic
+Chebotarev theorem \cite[Theorem~3]{R} therefore gives natural density
+equal to the fraction of components contained in the locus. The
+convention for Frobenius makes no difference to the count, since
+inversion permutes components. More precisely, primes meeting the
+locus on other components have density zero.
+
+\begin{lemma}[Separation on a translate]\label{lem:separation}
+Let \(U_i\) be pairwise inequivalent nontrivial simple modules of
+\(H_k\), with actions \(r_i\). If the function
+\[
+                  h\longmapsto\sum_i\tr(B_i r_i(h)),
+                \qquad B_i\in\End_k(U_i),
+\]
+is constant on \(H_k\), the constant and all the \(B_i\) are zero.
+\end{lemma}
+
+\begin{proof}
+Adjoin the trivial module, using the negative of the constant as
+its coefficient. The span of the group on this sum is a unital
+algebra. It is semisimple because it acts faithfully on a semisimple
+module. By the structure theorem for semisimple algebras over \(k\)
+it is the product of the full matrix algebras on the distinct
+simples, including \(k\) on the trivial one. The resulting linear
+functional vanishes on the span, so testing one matrix unit at a time
+gives every coefficient.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:formula}]
+Every component has the form \(gH_k\), writing \(g\) also for the
+image of a Galois element, by Zariski density. On a component
+contained in \eqref{eq:locus}, connectedness forces \(A\) to be
+constant. Compute \(A(gh)\) as \(h\) varies. If \(g\notin G_{E_Z}\),
+no block of \(Z\) is fixed, so its trace vanishes identically.
+Otherwise its contribution, up to the sign of the summand, is
+\[
+      \sum_{\tau}\tr\big(\rho_Z(g)|_{W_{Z,\tau}}\,
+                                  h|_{W_{Z,\tau}}\big),
+\]
+with invertible coefficient on each block.
+
+When the Hodge structures differ, the two lists of simple modules
+are disjoint. Lemma~\ref{lem:separation} allows only components
+outside both subgroups. Both subgroups contain the kernel of the component map, so their
+images have respective proportions
+\(1/d_X\) and \(1/d_Y\), and the intersection corresponds to
+\(G_{E_XE_Y}\). Inclusion-exclusion gives \eqref{eq:separate}.
+
+In the isomorphic case the components outside \(G_E\) all qualify.
+For \(g\in G_E\), identify the two modules via \(f_\ell\). By
+\eqref{eq:blocks} the coefficient of the block \(\tau\) is
+\[
+            \big(1-\tau(\eta(g))\big)\rho_X(g)|_{W_{X,\tau}} .
+\]
+Lemma~\ref{lem:separation} says that the sum is constant exactly
+when every coefficient vanishes, equivalently \(g\in G_L\).
+This gives \eqref{eq:paired}. In both cases the only constant is
+zero. In particular residue agreement and equality of transcendental
+traces differ by a set of density zero.
+
+For \(m=1\) the traces agree on all of \(\G\), since they agree
+on \(G_E\) and both vanish off it. In fact there is a rational Hodge
+map intertwining at every \(\ell\). In \eqref{eq:alpha} rescale \(f\)
+by \(\alpha^{-1}\in E^\times\). Its new coefficient is \(1\), hence
+it is fixed by \(\G\) by injectivity of evaluation. Conversely an
+isomorphism at a single \(\ell\) gives density one by the trace
+formula, which forces the second case with \(m=1\). Varying
+\(\ell\ne p\) proves the congruence at every common good prime.
+\end{proof}
+
+\section{The equality criterion}
+
+In \eqref{eq:separate} the loss \(1-D(X,Y)\) is at least
+\(\max(1/d_X,1/d_Y)\ge1/20\). In \eqref{eq:paired} with \(m>1\),
+\[
+            1-D(X,Y)=\frac{1-1/m}{d}\ \ge\ \frac{1}{40},
+\]
+with equality precisely for \(d=20\) and \(m=2\). This proves the
+strict implication of Theorem~\ref{thm:sharp}.
+
+Suppose now that both fields equal \(E\) of degree \(20\). Both
+transcendental spaces have dimension \(20\), hence both surfaces
+have geometric Picard rank two and CM. Every \(E\)-linear isomorphism
+of these lines is a Hodge isomorphism. Indeed the inclusion of \(E\)
+and its complex conjugate label the holomorphic and antiholomorphic
+lines, and all other labels have type \((1,1)\) before twisting.
+
+For clarity, let \(\mathcal P_Z\) be the image of rational two-cycles
+under integration of \(\omega_Z\). Equivalently it is the image of
+the rational dual of the untwisted transcendental space under evaluation
+at \(\omega_Z\), since every such functional extends to all of
+second cohomology. The dual is an \(E\)-line by precomposition, and
+evaluation is \(E\)-linear for the chosen embedding and nonzero.
+Thus \(\mathcal P_Z\) is an \(E\)-line in \(\C\).
+By Betti--de Rham comparison, composing the functionals on \(Y\)
+with \(f\) gives
+\[
+           \mathcal P_X=\alpha\mathcal P_Y,\qquad
+           P_X/P_Y\in\alpha E^\times .
+\]
+In particular this ratio is algebraic. Since \(\eta\) in
+\eqref{eq:character} has order \(m\), the least positive \(j\) such
+that \(\alpha^j\in E\) is \(m\). This proves the claimed period test.
+
+\paragraph{The exceptional primes individually.}
+Let \(m=2\) and \(d=20\). At every common good \(p\), take
+\(\ell\ne p\). Inertia acts trivially on both realizations by smooth
+proper base change, hence on the Hom space and on \(L\). If \(p\)
+does not split completely in \(E\), both traces are zero. If it splits
+completely in \(L\), the traces agree. In the remaining case
+\(\eta(F_p)=-1\), so the two integers \(p\,a_Z(F_p)\) are negatives
+of one another.
+
+Here \(p\) splits completely in \(E\). Base change \(X\) to \(E\) and
+choose a place \(\mathfrak p\) above \(p\). The place below it in the
+maximal real subfield splits in \(E\), and \(E_{\mathfrak p}=\Q_p\).
+Ito's height formula \cite[Theorem~1.1(1)]{I} gives height one for
+the reduction, which is unchanged by this base change. By
+Bogomolov and Zarhin \cite[Lemma~1.4]{BZ}, the trace on untwisted
+second cohomology is prime to \(p\). Subtracting the divisor
+contribution preserves this property, so negation changes the
+residue exactly when \(p\) is odd. This proves the prime-by-prime
+assertion of Theorem~\ref{thm:sharp}.
+
+\section{Two kinds of extremal pairs}
+
+Use the smooth projective K3 models in Livn\'e, Sch\"utt and Yui
+\cite[Tables~1--2]{LSY}, rows \(66\) and \(44\). In the indicated
+Weierstrass coordinates a generator of the holomorphic line is
+\(dt\wedge dx/y\). Indeed this residue form is regular on the smooth
+affine surface, using another partial derivative where \(y=0\),
+and extends along the zero section by the invariant differential.
+At infinity use \(s=1/t,\ x'=s^4x,\ y'=s^6y\), giving
+\(-ds\wedge dx'/y'\). The two equations there have constant terms
+\(-(1+s^{11})\) and \(s\), respectively, with coefficient of
+\(x'\) respectively zero and \(s^8\), so the total spaces are smooth
+there. Scaling coordinates below gives isomorphisms of the smooth
+projective models over the indicated extensions, since birational
+maps between smooth projective K3 surfaces are isomorphisms.
+
+\subsection{Quadratic twists of the order-66 surface}
+
+Take \(a\in\Q^\times\) and the models
+\[
+  X:\ y^2=x^3-t(t^{11}+1),\qquad
+  Y:\ a y^2=x^3-t(t^{11}+1).
+\]
+For a primitive \(66\)th root \(\zeta\), the automorphism scaling
+\((x,y,t)\) by \((\zeta^2,\zeta^3,\zeta^6)\) multiplies the form by
+\(\zeta^5\). Consequently \(E_X\) contains \(\Q(\zeta_{66})\), and
+equality follows from \(\varphi(66)=20\). Pullback by the map
+\(Y\to X\) multiplying \(y\) by \(\sqrt a\) gives \(\alpha=1/\sqrt a\).
+Thus if \(\sqrt a\notin E_X\), then \(D(X,Y)=39/40\).
+For instance \(a=2\) works because \(\Q(\zeta_{66})=\Q(\zeta_{33})\)
+is unramified at two. For this pair the odd common good primes
+of disagreement are exactly
+\[
+                  p\equiv1\pmod{66},\qquad
+                  p\equiv3\text{ or }5\pmod{8}.
+\]
+This proves attainment in Theorem~\ref{thm:sharp}. If instead
+\(\sqrt a\in E_X\), the representations are isomorphic for every
+\(\ell\), even when \(a\) is a nonsquare in \(\Q\).
+
+\paragraph{A direct count.}
+There is also an elementary check of sharpness. For \(p\nmid 66\)
+the displayed model of \(X\) has good reduction. The simple roots of
+\(t^{12}+t\) give smooth total space at the cusps, and the fibre at
+infinity is smooth. Let \(\lambda\) be the quadratic character modulo
+\(p\), extended by zero. Counting each cubic with its point at infinity gives
+\[
+ n_X(p)-1\equiv
+ \sum_{x,t\in\F_p}\lambda(x^3-t^{12}-t)
+      +\sum_{x\in\F_p}\lambda(x^3-1)\pmod p .
+\]
+For \(Y\) the right side is multiplied by \(\lambda(a)\) at primes
+where \(a\) is a unit. If \(p\equiv2\pmod3\), cubing is bijective and
+both sums vanish. Otherwise put \(p=6k+1\) and replace
+\(\lambda(u)\) by \(u^{3k}\). Summing over \(x\) retains only
+\(x^{6k}\), with sum \(-1\). This leaves the factor
+\((-1)^k\binom{3k}{2k}\) times
+\[
+                  -\sum_{t\in\F_p}(t^{12}+t)^k-1 .
+\]
+In the expansion the exponents are \(k+11j\) for \(0\le j\le k\).
+The term of degree \(12k\) cancels the last \(-1\). The only other
+possible contribution has degree \(6k\), requiring \(j=5k/11\).
+Thus \(n_X(p)\equiv1\pmod p\) off the split primes, while for \(p=66q+1\)
+\[
+      n_X(p)-1\equiv(-1)^{11q}\binom{33q}{22q}\binom{11q}{5q}
+                            \not\equiv0\pmod p .
+\]
+At \(p=67\) this gives \(n_X(p)\equiv23\) and, for \(a=2\),
+\(n_Y(p)\equiv46\). The two disagreement classes modulo \(264\)
+given by the simultaneous congruences have combined density \(2/\varphi(264)=1/40\).
+
+\subsection{When the character does not descend}
+
+For any extremal pair the character \(\eta\) is quadratic on \(G_E\)
+and invariant under conjugation by \(\G\), since \(L/\Q\) is Galois
+and \(\Gal(L/E)\) has order two. A quadratic twist over \(\Q\) exists
+at the level of representations exactly when
+\begin{equation}\label{eq:descent}
+              L=EK\quad\text{for a quadratic field }K/\Q .
+\end{equation}
+Indeed, if \(V_{Y,\ell}\simeq V_{X,\ell}\otimes\chi\) for a quadratic
+character \(\chi\) of \(\G\), the twisting map is fixed over
+\(\ker\chi\), hence by \(H\). By \eqref{eq:invariants} it belongs to
+\(M\otimes\Q_\ell\), on which \(G_E\) acts by the single sign \(\eta\).
+Thus \(\chi|_{G_E}=\eta\), giving \eqref{eq:descent}. Conversely
+the character of \(K\) gives the correct traces on \(G_E\) by
+\eqref{eq:blocks} and off \(G_E\) by vanishing. Equality of traces
+gives isomorphism by semisimplicity and Brauer--Nesbitt. Here
+semisimplicity for the full group follows by averaging an
+\(H\)-equivariant projection over the finite group of components.
+
+For a failure of \eqref{eq:descent}, take \(a=-11,\ b^4=a\) and
+\[
+     X:\ y^2=x^3+x+t^{11},\qquad
+     Y:\ y^2=x^3+a^{-1}x+a^4 t^{11}.
+\]
+With \(\zeta\) now primitive of order \(44\), scaling \((x,y,t)\)
+by \((-1,\zeta^{11},\zeta^2)\) acts on the form by \(\zeta^{13}\).
+Thus \(E_X=\Q(\zeta_{44})=E\), again of degree \(20\).
+The map
+\[
+          Y\longrightarrow X,\qquad
+          (x,y,t)\longmapsto (b^2x,b^3y,b^2t)
+\]
+pulls the form back to \(b\,dt\wedge dx/y\). Indeed dividing the
+transformed equation by \(b^6\) gives coefficients \(b^{-4}\)
+and \(b^{16}\). Thus \(\alpha=b\).
+
+We have \(i\in E\) and \(b^2\in E\), since the quadratic subfield
+of \(\Q(\zeta_{11})\) is \(\Q(\sqrt{-11})\). But \(b\notin E\).
+The polynomial \(z^4+11\) is Eisenstein at the inert prime \(11\)
+of \(\Q(i)\). In its splitting field \(\Q(i,b)\) the automorphism
+fixing \(i\) and sending \(b\) to \(ib\) has order four and is
+inverted by complex conjugation. This field is nonabelian over
+\(\Q\), whereas \(E/\Q\) is abelian. Hence \(L=E(b)\) is quadratic
+over \(E\) and nonabelian over \(\Q\). Every compositum in
+\eqref{eq:descent} would be abelian. The density is \(39/40\)
+although no quadratic character of \(\G\) relates the two
+transcendental representations.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{BZ}
+F.~A. Bogomolov and Yu.~G. Zarhin,
+\emph{Ordinary reduction of K3 surfaces},
+\href{https://arxiv.org/pdf/0902.1548}{arXiv:0902.1548v2} (2009).
+
+\bibitem{C}
+J. Commelin, \emph{The Mumford--Tate conjecture for products of abelian
+varieties}, Algebraic Geometry \textbf{6} (2019), 650--677.
+\href{https://doi.org/10.14231/AG-2019-028}{doi:10.14231/AG-2019-028}.
+
+\bibitem{I}
+K. Ito, \emph{On the supersingular reduction of K3 surfaces with
+complex multiplication},
+\href{https://arxiv.org/pdf/1710.00225v3}{arXiv:1710.00225v3} (2018).
+
+\bibitem{LSY}
+R. Livn\'e, M. Sch\"utt and N. Yui,
+\emph{The modularity of K3 surfaces with non-symplectic group actions},
+\href{https://arxiv.org/pdf/0904.1922v2}{arXiv:0904.1922v2} (2009).
+
+\bibitem{MP}
+K. Madapusi Pera, \emph{The Tate conjecture for K3 surfaces in odd
+characteristic},
+\href{https://arxiv.org/pdf/1301.6326v3}{arXiv:1301.6326v3} (2014).
+
+\bibitem{PR}
+V.~M. Patankar and C.~S. Rajan,
+\emph{Distinguishing Galois representations by their normalized traces},
+\href{https://arxiv.org/pdf/1609.09724v1}{arXiv:1609.09724v1} (2016).
+
+\bibitem{R}
+C.~S. Rajan, \emph{On strong multiplicity one for \(\ell\)-adic
+representations}, Int. Math. Res. Not. 1998, no.~3, 161--172.
+\href{https://doi.org/10.1155/S1073792898000142}{doi:10.1155/S1073792898000142}.
+\end{thebibliography}
+\end{document}
