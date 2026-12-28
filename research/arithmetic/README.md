@@ -3119,6 +3119,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two independent visible classes on the rank-zero twist by 205 | Internal result | proved | [Source](HECKE_RANK_ZERO_VISIBILITY.md) |
 | Simultaneous modular visibility on every eligible twist of 431a in arbitrary rank | Internal result | proved | [Source](HECKE_ARBITRARY_RANK_VISIBILITY.md) |
 | Two pairs of raising primes on the rank-one twist by 9517, conditional on strong BSD | Internal result | conditional | [Source](HECKE_ARBITRARY_RANK_VISIBILITY.md) |
+| One modular quotient for the entire primary Sha at a good ordinary prime | Internal result | proved | [Source](HECKE_ORDINARY_VISIBILITY.md) |
+| The two missing ray-field directions at 433 and one level for the twist by −7 | Internal result | proved | [Source](HECKE_ORDINARY_VISIBILITY.md) |
 | Modular degree, cotangent space and Wiles defect | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Selmer form of Watkins's conjecture at odd prime conductor, conditional | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
@@ -3309,7 +3311,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An explicit infinite sequence of pairwise Hodge-unrelated quartics | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
 | Conditional Hodge and Tate conjectures for products of the certified quartics | Internal result | conditional | [Source](ZHENG_QUARTIC.md) |
 
-**Computed obligations:** 282 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 283 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3555,6 +3557,7 @@ Scope limits:
 - For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.
 - Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.
 - In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
+- For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
 Tracked obligations (computed states):
 
@@ -3761,6 +3764,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.](CM_K3_FINITENESS.md) — VERIFY-ARITH-CM-PERIOD-LIST
 - **verification / open:** [Independently verify the exact period certificate and real closed field transfer, and separately the marked projective transport and reference constructions for higher dimensions.](CM_K3_EQUATIONS.md) — VERIFY-ARITH-CM-EQUATIONS
 - **verification / open:** [Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately.](HECKE_ARBITRARY_RANK_VISIBILITY.md) — VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY
+- **verification / open:** [Audit the inertia argument and full ray intersection at 433, saturation of the two Tate lattice images under further cuts, the original-prime precision loss, ordinary comparison and full-exponent pairing for every coefficient prime. Independently replay the two descents and four local rows.](HECKE_ORDINARY_VISIBILITY.md) — VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY
 - **verification / open:** [Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.](ABELIAN_SURFACE_ADELIC_IMAGE.md) — VERIFY-ARITH-SERRE-ADELIC
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY

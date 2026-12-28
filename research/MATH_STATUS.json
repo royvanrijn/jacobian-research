@@ -162520,6 +162520,61 @@
           ]
         },
         {
+          "canonical_source": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "state": "proved",
+          "id": "ARITH-HECKE-ORDINARY-VISIBILITY",
+          "title": "One modular quotient for the entire primary Sha at a good ordinary prime",
+          "scope": "Semistable E/Q of conductor N, any good ordinary prime p including 2 and 3 with full GL₂(F_p) image, odd fundamental d coprime to Np including 1. For D=E^(d), X=Sha(D/Q)[p^∞], the December finiteness input gives one inclusion into a quotient of J₀(Nd²∏q) killing X. For X nonzero use rank D(Q) common primes and dim X[p] additional primes, all of arbitrarily large minimum p-adic plus depth. No base Selmer vanishing or residual ramification condition at each level prime.",
+          "verification_note": "Internal written proof. Division-field independence and simultaneous newness on the Jacobian Tate lattice precede the signed specialization and full-exponent pairing. Uses finiteness for D and partner points. Standard Kummer, local representation and duality inputs are grouped, with no independent audit of the finiteness preprint or of the proof. No primitive Jacobian inclusion.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+              "locator": "Theorem (One quotient for the primary group)."
+            }
+          ]
+        },
+        {
+          "canonical_source": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/visibility_433.gp",
+          "artifact_hash": "sha256:c6aee30b82d2c4ba6b101745e358477fd9ef0daf0f9b2eb8ef0a9c696fb8e57e",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/visibility_433.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "state": "proved",
+          "id": "ARITH-HECKE-VISIBILITY-433",
+          "title": "The two missing ray-field directions at 433 and one level for the twist by −7",
+          "scope": "E=[1,0,0,0,1] and E^(−7) have the same two-dimensional residual Selmer space. The base has rank two and trivial two-primary Sha. The twist has rank zero and X=(Z/2)². The residual joint field over the division and twist field has degree 16 and lies in the compositum with the full cubic ray field. Under partner finiteness one quotient at level 433·49·26218571·13112443 kills X. Two further primes separate point classes modulo 25.",
+          "verification_note": "Internal PARI/GP 2.15.4 replay at seed one, rank effort zero. Exact rank bounds, two-part Cassels pairing dimensions, Hasse and order tests for rows 10 and 01, a repeated-row control and orders 25 and 1 in opposite positions. No raised varieties or partner points computed. The point tests at five give no odd Sha calculation.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+              "locator": "What the ray field loses at 433 through Two rows at odd precision, and The level for the twist by minus seven"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/visibility_433.gp",
+              "sha256": "c6aee30b82d2c4ba6b101745e358477fd9ef0daf0f9b2eb8ef0a9c696fb8e57e",
+              "locator": "reading, oddreading and check, with fixed points, twist and four primes"
+            }
+          ]
+        },
+        {
           "canonical_source": "arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md",
           "checker": null,
           "artifact_hash": null,
@@ -169361,6 +169416,12 @@
           "source": "arithmetic/HECKE_ARBITRARY_RANK_VISIBILITY.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY",
+          "kind": "verification",
+          "question": "Audit the inertia argument and full ray intersection at 433, saturation of the two Tate lattice images under further cuts, the original-prime precision loss, ordinary comparison and full-exponent pairing for every coefficient prime. Independently replay the two descents and four local rows.",
+          "source": "arithmetic/HECKE_ORDINARY_VISIBILITY.md"
+        },
+        {
           "node": "VERIFY-ARITH-SERRE-ADELIC",
           "kind": "verification",
           "question": "Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.",
@@ -169626,7 +169687,8 @@
         "At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.",
         "For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.",
         "Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.",
-        "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1."
+        "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
+        "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -170009,6 +170071,7 @@
         "VERIFY-ARITH-CM-PERIOD-LIST",
         "VERIFY-ARITH-CM-EQUATIONS",
         "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
+        "VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY",
         "VERIFY-ARITH-SERRE-ADELIC",
         "VERIFY-ARITH-SERRE-TENSOR",
         "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
@@ -498252,6 +498315,149 @@
         "next_action": "Reconstruct the localized determinant bound (4) and the multiplication by 2^(a−t−j) after specialization before checking the numerical example."
       },
       {
+        "id": "EXT-HECKE-ORDINARY-PARITY-ALL-PRIMES",
+        "title": "Ordinary parity and the rational local image at any coefficient prime",
+        "scope": "Nekovář, Selmer complexes, (12.1.4.1–2), §12.2.2, Theorem 12.2.3(1), §§12.5.3–5 and Proposition 12.5.8. For ordinary weight two over Q with trivial character, good at p, and a quadratic twist unramified at p, finite Selmer dimension over each chosen completion has analytic parity. The local finite condition is the image of the plus line. All field extensions in the parity theorem are trivial.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "The partner and Local losses and the extra equation, parity and ordinary local comparison"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+        "title": "Local duality for the primary visibility bounds",
+        "scope": "Milne, Arithmetic Duality Theorems, I.2.3, I.2.8, I.3.4 and I.3.7. Over characteristic-zero local fields use finite-module Tate duality, the Euler characteristic and duality for abelian varieties, with the real component group at infinity. Compact duality follows by limits of finite groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "Local losses and the extra equation"
+          },
+          {
+            "path": "arithmetic/sources/milne-arithmetic-duality-2006.pdf",
+            "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+            "locator": "I.2.3, I.2.8, I.3.4 and I.3.7"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+        "title": "Independent Selmer readings over the full division tower",
+        "scope": "For the semistable good ordinary full-image hypotheses, residual Selmer restriction is injective over Q(E[p^A],√d) at every depth. Any list at precisions up to A with independent reductions has full joint translation group. Frobenius may be prescribed as in (1), with trivial twist and arbitrary coinvariant readings up to transport.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "Lemma (Division fields and independent readings)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-SELMER-RAY-INTERSECTION",
+        "title": "Exact intersection with the elementary cubic ray extension",
+        "scope": "At two the restriction kernel after adjoining the full cubic ray field of (2) to the division and twist field is the subspace S⁰ unramified at d. For independent residual columns spanning V the intersection cuts out V∩S⁰ and has relative degree 4^dim(V∩S⁰).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "Proposition (Exact auxiliary intersection)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-TATE-LATTICE-RAISING",
+        "title": "Simultaneous signed weak raising using saturated Tate lattices",
+        "scope": "In the setting of (1), for W added primes and depth A>u, the signed everywhere-new integral image specializes to the elliptic system modulo p^(A−u). Here u=Σ_{ℓ|N} v_p(v_ℓ(Δ_min))+v_p(2)(ω(N)+|W|). The proof works with both residual roots for odd p and allows ramification at two when p=2.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "Lemma (Signed weak specialization)."
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-VISIBILITY-433",
+        "title": "Two descents and four point readings at conductor 433",
+        "scope": "PARI/GP 2.15.4 with seed one and effort zero returns [2,2,0] and [0,0,2] in the first three rank entries at 1 and −7. At 26218571 and 13112443 the point rows have depths 20 and 19 and are 10 and 01. At 191449 and 33749 the two orders after removing the prime-to-five factor are (25,1) and (1,25).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "Two tables at 433 and Two rows at odd precision"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/visibility_433.gp",
+            "sha256": "c6aee30b82d2c4ba6b101745e358477fd9ef0daf0f9b2eb8ef0a9c696fb8e57e",
+            "locator": "reading, oddreading and check, with fixed points, twist and four primes"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY",
+        "title": "Review the ordinary visibility extension and the example at 433",
+        "scope": "Audit the inertia argument and full ray intersection at 433, saturation of the two Tate lattice images under further cuts, the original-prime precision loss, ordinary comparison and full-exponent pairing for every coefficient prime. Independently replay the two descents and four local rows.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+            "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+            "locator": "Inputs and comparison through The level for the twist by minus seven"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/visibility_433.gp",
+            "sha256": "c6aee30b82d2c4ba6b101745e358477fd9ef0daf0f9b2eb8ef0a9c696fb8e57e",
+            "locator": "reading, oddreading and check, with fixed points, twist and four primes"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Reconstruct δ=αCβ, check the exact pairs on the Tate module with both odd residual roots, then test the specialization and all precision losses before checking the two 433 twists."
+      },
+      {
         "id": "ARITH-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
         "title": "The first difference restricted to the localization hyperplane",
         "scope": "With a ramified depth-two reference prime and a partner of depth j+1 satisfying the strict lemma, the partner form at j is b_j+L restricted to the localization hyperplane in F_j, with one common reference difference L at every depth.",
@@ -792324,6 +792530,98 @@
         }
       },
       {
+        "id": "RULE-HECKE-SELMER-DIVISION-INDEPENDENCE",
+        "premises": [
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-ORDINARY-PARITY-ALL-PRIMES"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+          "locator": "Restriction to division fields"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-RAY-INTERSECTION",
+        "premises": [
+          "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-RAY-INTERSECTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+          "locator": "What the ray field loses at 433 through (2) and the intersection proof"
+        }
+      },
+      {
+        "id": "RULE-HECKE-TATE-LATTICE-RAISING",
+        "premises": [
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-SEMISTABLE-NEWFORMS",
+          "EXT-HECKE-RIBET-INTERSECTION",
+          "EXT-HECKE-RIBET-COMPONENTS",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT"
+        ],
+        "conclusion": "ARITH-HECKE-TATE-LATTICE-RAISING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+          "locator": "Simultaneous raising on Tate lattices, (3) and (4), old and new cuts and the final product"
+        }
+      },
+      {
+        "id": "RULE-HECKE-ORDINARY-VISIBILITY",
+        "premises": [
+          "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+          "ARITH-HECKE-TATE-LATTICE-RAISING",
+          "EXT-HECKE-ORDINARY-PARITY-ALL-PRIMES",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-ORDINARY-VISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+          "locator": "From signed spaces to simultaneous visibility through Cofactors and the full exponent"
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-433",
+        "premises": [
+          "ARITH-HECKE-SELMER-RAY-INTERSECTION",
+          "SRC-HECKE-VISIBILITY-433",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+          "ARITH-HECKE-ORDINARY-VISIBILITY",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-433",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+          "locator": "What the ray field loses at 433, the two odd rows, and The level for the twist by minus seven"
+        }
+      },
+      {
         "id": "RULE-HECKE-RANK-ZERO-HYPERPLANE-DIFFERENCE",
         "premises": [
           "ARITH-HECKE-UNRAMIFIED-RAISE-STRICT",
@@ -844884,6 +845182,14 @@
                 "EXT-HECKE-431-TOWER-DUALITY",
                 "ARITH-HECKE-SELMER-COFACTOR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Local losses, I.2.3, I.2.8, I.3.4 and I.3.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-LOCAL-DUALITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -847502,6 +847808,15 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-K3-MIXED-BRAUER-GROWTH"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Restriction to division fields and Two saturated images",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+                "ARITH-HECKE-TATE-LATTICE-RAISING"
               ]
             }
           ],
@@ -898173,6 +898488,15 @@
                 "EXT-HK-KUMMER-FOURFOLD-TATE",
                 "ARITH-HK-KUMMER-FOURFOLD-BRAUER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Restriction to division fields and Original primes and signs",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+                "ARITH-HECKE-TATE-LATTICE-RAISING"
+              ]
             }
           ]
         },
@@ -900237,6 +900561,15 @@
                 "EXT-HECKE-VISIBILITY-NEWFORMS",
                 "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
                 "ARITH-HECKE-SELMER-COFACTOR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "The integral matrix action and The partner, Theorems 1.22 and 3.1, §1.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TATE-LATTICE-RAISING",
+                "ARITH-HECKE-ORDINARY-VISIBILITY"
               ]
             }
           ],
@@ -902428,6 +902761,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Restriction to division fields, Lemma 3.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE"
               ]
             }
           ],
@@ -907707,6 +908048,15 @@
               "nodes": [
                 "ARITH-HECKE-RANK-ZERO-205",
                 "EXT-HECKE-PARI-TWO-COVERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "What the ray field loses at 433, technical rank and descent output",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-433",
+                "SRC-HECKE-VISIBILITY-433"
               ]
             }
           ]
@@ -927054,6 +927404,14 @@
                 "EXT-HECKE-RIBET-INTERSECTION",
                 "ARITH-HECKE-VISIBILITY-DYADIC-TWIST"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Two saturated images, §2, equation (3), Propositions 1–2 and the degeneracy composite",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TATE-LATTICE-RAISING"
+              ]
             }
           ],
           "local_sources": [
@@ -927434,6 +927792,14 @@
                 "EXT-HECKE-RIBET-COMPONENTS",
                 "ARITH-HECKE-MS-BRANCHES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Two saturated images, Theorem 3.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TATE-LATTICE-RAISING"
+              ]
             }
           ]
         },
@@ -927505,6 +927871,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SIGNED-BLOCK-PROJECTION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Simultaneous raising on Tate lattices, Theorem 5 and Corollary 6",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TATE-LATTICE-RAISING"
               ]
             }
           ]
@@ -929341,6 +929715,14 @@
                 "ARITH-HECKE-SIGNED-BLOCK-PROJECTION",
                 "ARITH-HECKE-SELMER-COFACTOR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "The partner and Local losses, §12.1.4, Theorem 12.2.3(1), Proposition 12.5.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ORDINARY-PARITY-ALL-PRIMES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -929967,6 +930349,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TILTED-PATHS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Cofactors and the full exponent, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-ORDINARY-VISIBILITY"
               ]
             }
           ],
@@ -934162,6 +934552,15 @@
                 "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
                 "ARITH-HECKE-VISIBILITY-9517"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Inputs and comparison, December 25 Theorem 1.1, elliptic and partner groups",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-ORDINARY-VISIBILITY",
+                "ARITH-HECKE-VISIBILITY-433"
+              ]
             }
           ]
         },
@@ -938021,6 +938420,14 @@
               "nodes": [
                 "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Inputs and comparison, Conjecture 7.1.1 and Proposition 7.2.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ORDINARY-VISIBILITY"
+              ]
             }
           ]
         },
@@ -938073,7 +938480,8 @@
           "title_status": "source_title",
           "urls": [
             "https://arxiv.org/abs/2402.07317",
-            "https://arxiv.org/pdf/2402.07317#page=2"
+            "https://arxiv.org/pdf/2402.07317#page=2",
+            "https://arxiv.org/pdf/2402.07317#page=13"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -938111,6 +938519,38 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ARBITRARY-RANK-VISIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Inputs and comparison, Theorems 1.3.1, 4.1.1 and proof of Corollary 4.1.2 including one common inclusion for p-torsion",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ORDINARY-VISIBILITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-JONES-ROUSE-ITERATED",
+          "title": "Galois theory of iterated endomorphisms",
+          "citation": "Rafe Jones and Jeremy Rouse, Galois theory of iterated endomorphisms, Theorem 5.2, pp. 16–17 of the author PDF.",
+          "identifiers": {},
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "urls": [
+            "https://www.math.colostate.edu/~achter/math/jonesrouse09.pdf#page=16"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Compared the single-point criterion with surjective adic image, especially the condition at four. The proof here uses inertia on Selmer classes directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+              "locator": "Restriction to division fields, Theorem 5.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE"
               ]
             }
           ]
@@ -1288014,6 +1288454,82 @@
               "title": "Proposition (Two simultaneous pairs at 9517, conditional on strong BSD).",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-9517"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_ORDINARY_VISIBILITY.md",
+          "sha256": "bfa56fb7cce81e4e7e30b90223407b4152f856afdc93a7627a411d3fb4bee3ad",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-ORDINARY-VISIBILITY",
+            "ARITH-HECKE-VISIBILITY-433",
+            "EXT-HECKE-ORDINARY-PARITY-ALL-PRIMES",
+            "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+            "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
+            "ARITH-HECKE-SELMER-RAY-INTERSECTION",
+            "ARITH-HECKE-TATE-LATTICE-RAISING",
+            "SRC-HECKE-VISIBILITY-433"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-RAY-NORM-RECIPROCITY",
+            "EXT-HECKE-RIBET-COMPONENTS",
+            "EXT-HECKE-RIBET-INTERSECTION",
+            "EXT-HECKE-SEMISTABLE-NEWFORMS",
+            "EXT-HECKE-TWIST-LOCAL-SIGNS",
+            "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
+            "EXT-HECKE-VISIBILITY-CONDUCTOR",
+            "EXT-HECKE-VISIBILITY-NEWFORMS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY"
+          ],
+          "explanation": "Restriction and the full cubic ray intersection, simultaneous newness on Tate lattices and a cofactor proof for all good ordinary coefficient primes with surjective residual image. Includes 433 at two and five.",
+          "statements": [
+            {
+              "locator": "Theorem (One quotient for the primary group).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (One quotient for the primary group).",
+              "nodes": [
+                "ARITH-HECKE-ORDINARY-VISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Division fields and independent readings).",
+              "kind": "lemma",
+              "line": 73,
+              "title": "Lemma (Division fields and independent readings).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact auxiliary intersection).",
+              "kind": "proposition",
+              "line": 188,
+              "title": "Proposition (Exact auxiliary intersection).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-RAY-INTERSECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Signed weak specialization).",
+              "kind": "lemma",
+              "line": 312,
+              "title": "Lemma (Signed weak specialization).",
+              "nodes": [
+                "ARITH-HECKE-TATE-LATTICE-RAISING"
               ],
               "mapping_kind": "exact-statement"
             }
