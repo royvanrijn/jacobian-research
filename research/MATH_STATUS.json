@@ -168604,6 +168604,102 @@
           ]
         },
         {
+          "id": "ARITH-K3-EXPONENTIAL-RANK",
+          "title": "Exponential ranks and all Laurent equations for functions of K3 period lines",
+          "state": "proved",
+          "scope": "Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). For any projective K3 tuple over Q with joint orbit Y, x its top lines, and f_j in Qbar(Y), the transcendence degree over all ordinary periods of exp(2πi f_j(x)) is the rational rank of the functions modulo Q. The full Laurent ideal is given by the saturated lattice of rational-constant combinations and the corresponding roots of unity.",
+          "canonical_source": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written conditional argument. Genericity and logarithm exclusion use comparison. The separate exponential input is Theorem 8.2 for arguments already in the ordinary period field.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+              "locator": "KE2, (1)–(4), saturation, Laurent coordinates and unconditional upper bound."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-RATIONAL-FUNCTION-TEST",
+          "title": "Rational linear tests on a marked joint K3 period orbit",
+          "state": "proved",
+          "scope": "Given compatible algebraic charts for the marked K3 orbit and rational functions over a number field in the shared variables, two finite rational matrices compute all rational combinations constant over Qbar and over Q, and Smith reduction gives the saturated lattice with its rational constants. This is a calculation of function identities.",
+          "canonical_source": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "checker": "arithmetic/k3_exponential_rank.py",
+          "artifact_hash": "sha256:61820ac04dbd6c7d187555f33221b3d25fca21fe9eda03891e8636936fdb5c53",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal CPython 3.12.3, SymPy 1.14.0 examples including the five Kummer rows. The calculation does not recover marked Betti maps or check a transcendence lower bound.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+              "locator": "KE3, common denominator, rational coefficient matrices and integer kernel."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-CHART-EXPONENTIALS",
+          "title": "Exponential degrees from finite K3 factor incidences",
+          "state": "proved",
+          "scope": "Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). On any projective K3 tuple over Q, take all nonconstant monomials up to a chosen degree per surface in consistent rational coordinates per active label. The exponential degree over ordinary periods is the distinct monomial count (5), computable from a common bad-prime multiple B and the finite residues of Theorem 4, including shared rulings.",
+          "canonical_source": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The arithmetic input recovers incidences up to joint relabelling. The monomial count is invariant under the choices of common charts. No practical runtime claim.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+              "locator": "KE4, (5), joint coordinates and inclusion-exclusion."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-BETTI-EXPONENTIALS",
+          "title": "Exponentials of complete lists of products of K3 period ratios",
+          "state": "proved",
+          "scope": "Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). For projective K3 surfaces over Q take all positive fixed-degree products per surface from rational period bases normalized by a common denominator per list. If different lists have no common denominator divisor component, the degree is (7), computed from the field degrees, quadric or projective Hilbert functions and rational vector sum of the embedded endomorphism fields. This is automatic on disjoint active sets. It gives 20 per scalar Picard-number-one class in degree one with a single denominator per class.",
+          "canonical_source": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written proof. Shared components can require marked data. The separate calculation for four quartics gives degrees 80 and 916.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+              "locator": "KE5, (6)–(7), restriction via trace, homogeneous dimensions and disjoint pole components."
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-RESIDUAL-RECOVERY",
           "title": "Bounded orbits in one residual module recover divisors and the field",
           "state": "proved",
@@ -176282,6 +176378,12 @@
           "source": "arithmetic/K3_PERIOD_DEPENDENCE.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-PERIOD-EXPONENTIALS",
+          "kind": "verification",
+          "question": "Independently review the two comparison routes and exponential input, rational constant correction, trace restriction to the distinguished block, common divisor condition and marked examples.",
+          "source": "arithmetic/K3_PERIOD_EXPONENTIALS.md"
+        },
+        {
           "node": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
           "kind": "verification",
           "question": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
@@ -176821,6 +176923,7 @@
         "For every projective K3 over Q, ordinarity bits recover the actual Hodge endomorphism field E and ordinary primes have density 1/[E:Q]. Counts modulo p also recover the Picard rank and determine the full transcendental representations. Exact counts recover the rational divisor module. Prime cutoffs are polynomial in 2B unconditionally and O(log²(2B)) under Dedekind ERH. Kummer pairs separate residues from divisor characters and exact counts from rational Picard forms.",
         "For projective K3 surfaces over Q the sharp agreement threshold for point counts modulo p is 39/40, unconditionally. Equality is characterized by the common degree-20 CM field and a quadratic period ratio over it. The character over this field need not extend to a quadratic character of G_Q.",
         "K3 period ratios have conditional joint transcendence degree 19s in the scalar Picard-number-one case. In all ranks the active projective factors are computable from a common bad-prime multiple and finite residues. The arithmetic result is unconditional. Exact prime queries alone, even with bad-prime symbols, cannot always decide the partition.",
+        "For normalized K3 exponentials the conditional rank counts rational directions modulo Q. It retains algebraic irrational constants. Finite reductions determine the degree for shared chart monomials and complete lists with disjoint pole components. Arbitrary cycle choices need marked data. Comparison and Long–Le Blanc Theorem 8.2 remain separate assumptions.",
         "At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
@@ -177240,6 +177343,7 @@
         "VERIFY-ARITH-K3-POINT-COUNTS",
         "VERIFY-ARITH-K3-MULTIPLICITY-ONE",
         "VERIFY-ARITH-K3-PERIOD-DEPENDENCE",
+        "VERIFY-ARITH-K3-PERIOD-EXPONENTIALS",
         "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
@@ -527969,6 +528073,80 @@
         "next_action": "Reconstruct equations (2)–(6), the descent of the intertwiner lines and the matching-presentation power test. Check the tame orders independently of the 5 and 7 replay. Keep the joint orbit input conditional."
       },
       {
+        "id": "EXT-K3-GELFOND-LOG-RATIO",
+        "title": "Gelfond’s logarithm-ratio theorem",
+        "scope": "For nonzero algebraic a,b different from 1, any ratio of logarithms of a and b is rational or transcendental. Gelfond, Sur le septième problème de Hilbert (1934), pp. 628–630.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+            "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+            "locator": "KE1, the logarithm-ratio theorem of Gelfond (1934), pp. 628–630, with a ≠ 1 and −1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-NORMALIZED-LOGARITHMS",
+        "title": "Normalized logarithms algebraic over a K3 ratio field",
+        "scope": "For a finite tuple of projective K3 surfaces over Q under (M) or the enlarged (O), evaluation identifies the joint orbit function field with the ratio field D. Its algebraic closure intersects the logarithms of algebraic numbers divided by 2πi in Q.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+            "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+            "locator": "KE1, (2), projectivity of the joint orbit, extended periods and the one-path enlargement."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-EXPONENTIAL-EXAMPLES",
+        "title": "Quartic and Kummer exponential degrees and a marking obstruction",
+        "scope": "Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). For the four ZQ2 quartics the degrees of the complete lists at h=1,2 are 80,916. For the five matched Kummer lists the ranks modulo Qbar and Q are 8 and 10. Changing the denominator on a repeated scalar rank-one surface can change 20 to 40 without changing any count. The degree-one chart formula on all scalar pairs inherits the obstruction without a bad-prime bound.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+            "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+            "locator": "Four quartics from three primes and Coincidences and missing markings."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-K3-PERIOD-EXPONENTIALS",
+        "title": "Review the K3 exponential degree formulas",
+        "scope": "Independently review the two comparison routes and exponential input, rational constant correction, trace restriction to the distinguished block, common divisor condition and marked examples.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+            "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+            "locator": "KE1–KE5 and Related calculations and checks"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the one-path enlargement and rational kernels, replay the chart and quartic tests, and audit (7) for conic, Segre and CM point cases."
+      },
+      {
         "id": "ARITH-K3-RESIDUAL-ROTATIONS",
         "title": "Both fixed-line types in the finite orthogonal commutator",
         "scope": "In any nondegenerate dimension-21 space at a prime ℓ>10⁶+10r, r≥1, either norm type occurs for a simple fixed line in Ω, with all other eigenvalue orders above 882 and trace outside any prescribed 45+2(r−1) values.",
@@ -823914,6 +824092,128 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-NORMALIZED-LOGARITHMS-M",
+        "premises": [
+          "ARITH-K3-PROJECTIVE-ORBIT",
+          "ARITH-MIXED-HODGE-FLAG-PERIODS",
+          "EXT-K3-GELFOND-LOG-RATIO"
+        ],
+        "conclusion": "ARITH-K3-NORMALIZED-LOGARITHMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "KE1, (2), projectivity of the joint orbit, extended periods and the one-path enlargement."
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-K3-NORMALIZED-LOGARITHMS-O",
+        "premises": [
+          "ARITH-K3-PROJECTIVE-ORBIT",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "ARITH-PROJECTIVE-PERIOD-RATIOS",
+          "EXT-K3-GELFOND-LOG-RATIO"
+        ],
+        "conclusion": "ARITH-K3-NORMALIZED-LOGARITHMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "KE1, (2), projectivity of the joint orbit, extended periods and the one-path enlargement."
+        },
+        "assumptions": [
+          "EXT-ZHENG-PERIOD-ORBIT"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-K3-EXPONENTIAL-RANK",
+        "premises": [
+          "ARITH-K3-NORMALIZED-LOGARITHMS",
+          "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES"
+        ],
+        "conclusion": "ARITH-K3-EXPONENTIAL-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "KE2, (1)–(4), saturation, Laurent coordinates and unconditional upper bound."
+        },
+        "assumptions": [
+          "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-K3-RATIONAL-FUNCTION-TEST",
+        "premises": [
+          "ARITH-K3-PROJECTIVE-ORBIT"
+        ],
+        "conclusion": "ARITH-K3-RATIONAL-FUNCTION-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "KE3, common denominator, rational coefficient matrices and integer kernel."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-CHART-EXPONENTIALS",
+        "premises": [
+          "ARITH-K3-EXPONENTIAL-RANK",
+          "ARITH-K3-ACTIVE-FACTORS",
+          "ARITH-K3-SIGNED-RESIDUES"
+        ],
+        "conclusion": "ARITH-K3-CHART-EXPONENTIALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "KE4, (5), joint coordinates and inclusion-exclusion."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BETTI-EXPONENTIALS",
+        "premises": [
+          "ARITH-K3-EXPONENTIAL-RANK",
+          "ARITH-K3-ACTIVE-FACTORS",
+          "ARITH-K3-SIGNED-RESIDUES"
+        ],
+        "conclusion": "ARITH-K3-BETTI-EXPONENTIALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "KE5, (6)–(7), restriction via trace, homogeneous dimensions and disjoint pole components."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-EXPONENTIAL-EXAMPLES",
+        "premises": [
+          "ARITH-K3-CHART-EXPONENTIALS",
+          "ARITH-K3-BETTI-EXPONENTIALS",
+          "ARITH-K3-RATIONAL-FUNCTION-TEST",
+          "ARITH-ZHENG-SEPARATION",
+          "ARITH-K3-KUMMER-RATIO-EXAMPLES",
+          "ARITH-K3-ORACLE-OBSTRUCTION"
+        ],
+        "conclusion": "ARITH-K3-EXPONENTIAL-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "locator": "Four quartics from three primes and Coincidences and missing markings."
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-KUMMER-RATIO-EXAMPLES",
         "premises": [
           "ARITH-K3-PROJECTIVE-ORBIT"
@@ -908778,6 +909078,15 @@
               ],
               "role": "mathematical_input",
               "locator": "Logarithm-ratio theorem, applied to the two positive clocks"
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "locator": "KE1, logarithm-ratio theorem pp. 628–630 applied to a and −1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-GELFOND-LOG-RATIO",
+                "ARITH-K3-NORMALIZED-LOGARITHMS"
+              ]
             }
           ]
         },
@@ -967792,6 +968101,14 @@
               "nodes": [
                 "ARITH-K3-PERIOD-DEPENDENCE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "locator": "Related calculations and checks, Theorem 7.1 on a single cone and ratio dimension",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-BETTI-EXPONENTIALS"
+              ]
             }
           ]
         },
@@ -968407,6 +968724,15 @@
                 "ARITH-FLAG-EXPONENTIAL-RANK",
                 "ARITH-FLAG-KUMMER-LOGARITHMS",
                 "ARITH-ELLIPTIC-MARKED-POLES"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "locator": "Fields and inputs and KE1, Theorem 5.2(4), pp. 20–21 including the Kummer pair",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+                "ARITH-K3-NORMALIZED-LOGARITHMS"
               ]
             }
           ]
@@ -969454,6 +969780,15 @@
                 "ARITH-FLAG-EXPONENTIAL-RANK",
                 "ARITH-ELLIPTIC-MARKED-POLES"
               ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "locator": "Fields and inputs and KE2, §2(i)–(ii) and Theorem 8.2 pp. 19–20, for arguments already in F",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS",
+                "ARITH-K3-EXPONENTIAL-RANK"
+              ]
             }
           ]
         },
@@ -969496,6 +969831,14 @@
               "nodes": [
                 "ARITH-ELLIPTIC-NOMES-AND-POINT",
                 "ARITH-ELLIPTIC-MARKED-POLES"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "locator": "Related calculations and checks, Corollary 6.3, elliptic poles",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-BETTI-EXPONENTIALS"
               ]
             }
           ]
@@ -969678,6 +970021,28 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-COUNT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-K3-PINEDA-MIRROR-QUINTICS",
+          "title": "Hodge groups and Yukawa values for mirror quintics",
+          "citation": "S. Pineda Montoya, Hexagon 2612.03727v1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.03727v1#page=49"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Lemma 6.4 and the denominator grouping, saturation and Laurent ideal argument in the proof of Theorem H, pp. 49–51. The tower hypotheses there are not invoked.",
+          "uses": [
+            {
+              "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+              "locator": "Related calculations and checks, Lemma 6.4 and proof of Theorem H, projective denominators and Laurent equations",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-EXPONENTIAL-RANK",
+                "ARITH-K3-RATIONAL-FUNCTION-TEST"
               ]
             }
           ]
@@ -1328929,6 +1329294,87 @@
               ]
             }
           ]
+        },
+        {
+          "path": "arithmetic/K3_PERIOD_EXPONENTIALS.md",
+          "sha256": "ba5d09a635921c357f41fd3229e1546b71f6982547500d57259f7d695ee6b2be",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-NORMALIZED-LOGARITHMS",
+            "ARITH-K3-EXPONENTIAL-RANK",
+            "ARITH-K3-RATIONAL-FUNCTION-TEST",
+            "ARITH-K3-CHART-EXPONENTIALS",
+            "ARITH-K3-BETTI-EXPONENTIALS",
+            "ARITH-K3-EXPONENTIAL-EXAMPLES"
+          ],
+          "dependencies": [
+            "ARITH-K3-PROJECTIVE-ORBIT",
+            "ARITH-MIXED-HODGE-FLAG-PERIODS",
+            "EXT-K3-GELFOND-LOG-RATIO",
+            "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "ARITH-PROJECTIVE-PERIOD-RATIOS",
+            "EXT-ZHENG-PERIOD-ORBIT",
+            "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES",
+            "EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS",
+            "ARITH-K3-ACTIVE-FACTORS",
+            "ARITH-K3-SIGNED-RESIDUES",
+            "ARITH-ZHENG-SEPARATION",
+            "ARITH-K3-KUMMER-RATIO-EXAMPLES",
+            "ARITH-K3-ORACLE-OBSTRUCTION",
+            "ARITH-PROJECTIVE-ORBIT-DESCENT",
+            "ARITH-FLAG-EXPONENTIAL-RANK"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-PERIOD-EXPONENTIALS"
+          ],
+          "explanation": "Joint K3 orbit functions, relative exponential rank, arithmetic degree formulas and the obstruction for unrecorded markings.",
+          "statements": [
+            {
+              "locator": "Lemma KE1 (normalized logarithms, conditional on C).",
+              "nodes": [
+                "ARITH-K3-NORMALIZED-LOGARITHMS"
+              ]
+            },
+            {
+              "locator": "Theorem KE2 (exponential rank, conditional on C and S).",
+              "nodes": [
+                "ARITH-K3-EXPONENTIAL-RANK"
+              ]
+            },
+            {
+              "locator": "Proposition KE3 (two rational kernels).",
+              "nodes": [
+                "ARITH-K3-RATIONAL-FUNCTION-TEST"
+              ]
+            },
+            {
+              "locator": "Corollary KE4 (monomials in shared coordinates, conditional on C and S).",
+              "nodes": [
+                "ARITH-K3-CHART-EXPONENTIALS"
+              ]
+            },
+            {
+              "locator": "Theorem KE5 (complete lists, conditional on C and S).",
+              "nodes": [
+                "ARITH-K3-BETTI-EXPONENTIALS"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/k3_exponential_rank.py",
+          "sha256": "61820ac04dbd6c7d187555f33221b3d25fca21fe9eda03891e8636936fdb5c53",
+          "role": "evidence",
+          "claims": [
+            "ARITH-K3-RATIONAL-FUNCTION-TEST",
+            "ARITH-K3-EXPONENTIAL-EXAMPLES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-PERIOD-EXPONENTIALS"
+          ],
+          "explanation": "Exact shared-variable rank matrices, integer relations and finite examples over number fields. No calculation of the comparison point.",
+          "statements": []
         },
         {
           "path": "arithmetic/K3_MUMFORD_TATE.md",

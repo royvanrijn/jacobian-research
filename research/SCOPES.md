@@ -68630,7 +68630,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 329 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 330 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69107,6 +69107,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For projective K3 surfaces over Q the sharp agreement threshold for point counts modulo p is 39/40, unconditionally. Equality is characterized by the common degree-20 CM field and a quadratic period ratio over it. The character over this field need not extend to a quadratic character of G_Q.
 
 **Authored scope assessment:** K3 period ratios have conditional joint transcendence degree 19s in the scalar Picard-number-one case. In all ranks the active projective factors are computable from a common bad-prime multiple and finite residues. The arithmetic result is unconditional. Exact prime queries alone, even with bad-prime symbols, cannot always decide the partition.
+
+**Authored scope assessment:** For normalized K3 exponentials the conditional rank counts rational directions modulo Q. It retains algebraic irrational constants. Finite reductions determine the degree for shared chart monomials and complete lists with disjoint pole components. Arbitrary cycle choices need marked data. Comparison and Long–Le Blanc Theorem 8.2 remain separate assumptions.
 
 **Authored scope assessment:** At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.
 
@@ -115352,6 +115354,68 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written indistinguishability argument using contact-one inertia and ZQ1. Local replay of the ZQ1 checker at 5 and 7 does not check the inertia or the oracle argument.
 
+### ARITH-K3-EXPONENTIAL-RANK
+
+[Exponential ranks and all Laurent equations for functions of K3 period lines](arithmetic/K3_PERIOD_EXPONENTIALS.md)
+
+**Exact scope:** Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). For any projective K3 tuple over Q with joint orbit Y, x its top lines, and f_j in Qbar(Y), the transcendence degree over all ordinary periods of exp(2πi f_j(x)) is the rational rank of the functions modulo Q. The full Laurent ideal is given by the saturated lattice of rational-constant combinations and the corresponding roots of unity.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR; EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS.
+
+**Verification limits:** Written conditional argument. Genericity and logarithm exclusion use comparison. The separate exponential input is Theorem 8.2 for arguments already in the ordinary period field.
+
+### ARITH-K3-RATIONAL-FUNCTION-TEST
+
+[Rational linear tests on a marked joint K3 period orbit](arithmetic/K3_PERIOD_EXPONENTIALS.md)
+
+**Exact scope:** Given compatible algebraic charts for the marked K3 orbit and rational functions over a number field in the shared variables, two finite rational matrices compute all rational combinations constant over Qbar and over Q, and Smith reduction gives the saturated lattice with its rational constants. This is a calculation of function identities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal CPython 3.12.3, SymPy 1.14.0 examples including the five Kummer rows. The calculation does not recover marked Betti maps or check a transcendence lower bound.
+
+### ARITH-K3-CHART-EXPONENTIALS
+
+[Exponential degrees from finite K3 factor incidences](arithmetic/K3_PERIOD_EXPONENTIALS.md)
+
+**Exact scope:** Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). On any projective K3 tuple over Q, take all nonconstant monomials up to a chosen degree per surface in consistent rational coordinates per active label. The exponential degree over ordinary periods is the distinct monomial count (5), computable from a common bad-prime multiple B and the finite residues of Theorem 4, including shared rulings.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR; EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS.
+
+**Verification limits:** The arithmetic input recovers incidences up to joint relabelling. The monomial count is invariant under the choices of common charts. No practical runtime claim.
+
+### ARITH-K3-BETTI-EXPONENTIALS
+
+[Exponentials of complete lists of products of K3 period ratios](arithmetic/K3_PERIOD_EXPONENTIALS.md)
+
+**Exact scope:** Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). For projective K3 surfaces over Q take all positive fixed-degree products per surface from rational period bases normalized by a common denominator per list. If different lists have no common denominator divisor component, the degree is (7), computed from the field degrees, quadric or projective Hilbert functions and rational vector sum of the embedded endomorphism fields. This is automatic on disjoint active sets. It gives 20 per scalar Picard-number-one class in degree one with a single denominator per class.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open).
+
+**Conditional assumptions:** EXT-GOEL-PAIR-COMPARISON-TORSOR; EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS.
+
+**Verification limits:** Conditional written proof. Shared components can require marked data. The separate calculation for four quartics gives degrees 80 and 916.
+
 ### ARITH-K3-RESIDUAL-RECOVERY
 
 [Bounded orbits in one residual module recover divisors and the field](arithmetic/K3_POINT_COUNTS.md)
@@ -120312,6 +120376,7 @@ Tracked obligations from the catalogue:
 | ARITH-PRIMITIVE-NORM-CLOSED-COORDINATE-COUNTS | claim | proved / partial | For a fixed principal binary norm discriminantD, R*_D(N)=C_D N B_D(N) product_(q\|N,q good)T_q+O_D(N^(1-1/1000)), with C_D=(4pi^2/\|D\|) productgood(1-3/q^2+2chi(q)/q^3), T_q=(q+3)/(q+2) atsplitq and(q-1)/(q-2) atinertq. The -8 and -11 bad factors are explicit PL3D; this is not an unweighted value-pair asymptotic. | [arithmetic/PRIMITIVE_NORM_LOCAL_STRUCTURE.md](arithmetic/PRIMITIVE_NORM_LOCAL_STRUCTURE.md): PL3D and PL8 |
 | ARITH-NUMERICAL-FLAG-PRESENTATIONS | claim | conditional / partial | Under (M), for any finite tuple of flags with k-locus Z and field D of within-step ratios, acl(D) ∩ Frac(P) = D and acl(D) ∩ P* = k together are equivalent to a rational presentation on a finite comparison torsor with geometrically integral generic fibre after every finite enlargement and a pole on the original torsor for each pulled-back nonconstant element of k(Z). This need not be decidable for abstract flags. | [arithmetic/MIXED_HODGE_FLAGS.md](arithmetic/MIXED_HODGE_FLAGS.md): MF5, Arbitrary numerical flags |
 | ARITH-HODGE-FLAG-ORBIT | claim | conditional / partial | For compatibly presented polarized pure systems under (O), the two intersections of PR2 hold for Hodge steps when the connected dyadic group is reductive and contains the joint Hodge cocharacter over C. This includes equality with the joint Mumford–Tate group. | [arithmetic/PROJECTIVE_PERIOD_RATIOS.md](arithmetic/PROJECTIVE_PERIOD_RATIOS.md): PR4, Hodge filtrations beyond the two pencils |
+| ARITH-K3-NORMALIZED-LOGARITHMS | claim | conditional / partial | For a finite tuple of projective K3 surfaces over Q under (M) or the enlarged (O), evaluation identifies the joint orbit function field with the ratio field D. Its algebraic closure intersects the logarithms of algebraic numbers divided by 2πi in Q. | [arithmetic/K3_PERIOD_EXPONENTIALS.md](arithmetic/K3_PERIOD_EXPONENTIALS.md): KE1, (2), projectivity of the joint orbit, extended periods and the one-path enlargement. |
 | GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN | gap | open / partial | The asymptotic basis order of zero together with all primes congruent to 1 modulo 12 is exactly thirteen. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): PrimeBasisDichotomy at L=12 |
 | ARITH-D23-SELECTED-PRIME-SQUARE-TAIL | claim | proved / partial | For everyY>=17, the actual Rosser lower and upper inequalities give sum_(primeell>Y)ell^-2<5/(3YlogY). The selected-other-block count gives full large-prime block-gcd tail80N^(7/6)/(YlogY), including every prime not dividing the target. | [arithmetic/MINUS23_PRINCIPAL_ATOMS_AND_INERT_CORE_FIVE.md](arithmetic/MINUS23_PRINCIPAL_ATOMS_AND_INERT_CORE_FIVE.md): Sections1-5, exact theorem scope |
 | ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING | claim | proved / partial | At fixed 0<delta<=1/6, if the restricted margin is at least b t³ B_X at t=c/L with b,c>0 fixed along a sequence tending to infinity, then for a sufficiently small fixed positive c′ the margin at t′=c′/L exceeds the absolute error in (4) by a positive constant times (t′)³ B_X along the same sequence. | [arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md](arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md): Direct extraction from the restricted polynomial, last paragraph |
@@ -121097,6 +121162,7 @@ Tracked obligations from the catalogue:
 | GAP-HEIMRATH-HALF-LENGTH-VOIDS | gap | open / partial | For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove the probability of zero represented values tends to exp(-1/2). | [arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md): Testing unions of one prescribed total length, (8) at a=1/2 |
 | ARITH-MS-FLAGSHIP-COR-BASIS13 | claim | proved / partial | C12 has exact ordinary asymptotic basis order thirteen: residue obstruction gives lower bound, binary representation plus ones gives sufficiency. | [../results/pointwise-binary-splitting-semigroups/consequences.tex](../results/pointwise-binary-splitting-semigroups/consequences.tex): cor:basis13 |
 | ARITH-MS-FLAGSHIP-COR-COPRIME-C12 | claim | proved / partial | Coprime C12 pair asymptotic obtained by target-uniform small-divisor Mobius inversion, including both allowed and excluded target-prime factors. | [../results/pointwise-binary-splitting-semigroups/theorems.tex](../results/pointwise-binary-splitting-semigroups/theorems.tex): cor:coprime-c12 |
+| ARITH-K3-EXPONENTIAL-EXAMPLES | claim | conditional / partial | Assume (M) or the joint (O) with auxiliary periods, and separately Long–Le Blanc (S). For the four ZQ2 quartics the degrees of the complete lists at h=1,2 are 80,916. For the five matched Kummer lists the ranks modulo Qbar and Q are 8 and 10. Changing the denominator on a repeated scalar rank-one surface can change 20 to 40 without changing any count. The degree-one chart formula on all scalar pairs inherits the obstruction without a bad-prime bound. | [arithmetic/K3_PERIOD_EXPONENTIALS.md](arithmetic/K3_PERIOD_EXPONENTIALS.md): Four quartics from three primes and Coincidences and missing markings. |
 | ARITH-MS-FLAGSHIP-THM-NORM-LEADING | claim | proved / partial | For every fixed imaginary quadratic order, the explicit leading asymptotic for primitive numerical-value self-sums, with conductor-local rational periodic densities and an absolutely convergent product. | [../results/pointwise-binary-splitting-semigroups/norms.tex](../results/pointwise-binary-splitting-semigroups/norms.tex): thm:norm-leading; navigation alias, sec:norms; both forms equal the principal norm form; specialization of the analytic part:form-leading with eq:norm-coefficient |
 | AKF-K3-SPECIALIZATION-OF-EXPLICIT-THEOREMS | claim | proved / partial | Specializing the new all-k primitive coefficient and original all-target theorems to k3 gives exponent33/134 for both exact scopes, matching the existing coherent-cycle theorem statement. This exact k3 fine corollary supplies the guarded alternate into the existing TCC principal; no old raw record edit or old TCC source premise is introduced. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Theorem1;Section10 Equation30;Section11 |
 | ARITH-BALANCED-RECIPROCAL-RATIONAL-DESCENT-BIJECTION | claim | proved / partial | For every balanceddegree8k+2, rational quotientpoints on the explicitgoodopen reconstruct N(u)=r^(-(4k+1))*F(ru) with rationalcoefficients, independently of the squareclasseta. Conversely every normalized rationalgoodbalancedmodel yields exactlyone quotientpoint. Reciprocallambda=1/eta; squareclassdataagree. Split quadratic algebras handle squareeta without omittedchoices. | [arithmetic/BALANCED_RECIPROCAL_RATIONAL_QUOTIENT.md](arithmetic/BALANCED_RECIPROCAL_RATIONAL_QUOTIENT.md): Theorem2 |
@@ -121954,6 +122020,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-POINT-COUNTS** (verification; open): Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples.
 - **VERIFY-ARITH-K3-MULTIPLICITY-ONE** (verification; open): Independently review absolute Hodge transport on cross maps, separation on joint components, the equality criterion by periods, split-prime height and the two examples including quadratic descent.
 - **VERIFY-ARITH-K3-PERIOD-DEPENDENCE** (verification; open): Independently check the determinant sign, the unitary centre and two rulings, simultaneous determinant rank, finite torus search and valuation-one quartic obstruction.
+- **VERIFY-ARITH-K3-PERIOD-EXPONENTIALS** (verification; open): Independently review the two comparison routes and exponential input, rational constant correction, trace restriction to the distinguished block, common divisor condition and marked examples.
 - **VERIFY-ARITH-K3-MUMFORD-TATE-INDEX** (verification; open): Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.
 - **GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES** (mathematical; proved / discharged): For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT** (mathematical; open): For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.
@@ -122215,6 +122282,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-POINT-COUNTS — verification; open.** [Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples.](arithmetic/K3_POINT_COUNTS.md)
 - **VERIFY-ARITH-K3-MULTIPLICITY-ONE — verification; open.** [Independently review absolute Hodge transport on cross maps, separation on joint components, the equality criterion by periods, split-prime height and the two examples including quadratic descent.](arithmetic/K3_MULTIPLICITY_ONE.md)
 - **VERIFY-ARITH-K3-PERIOD-DEPENDENCE — verification; open.** [Independently check the determinant sign, the unitary centre and two rulings, simultaneous determinant rank, finite torus search and valuation-one quartic obstruction.](arithmetic/K3_PERIOD_DEPENDENCE.md)
+- **VERIFY-ARITH-K3-PERIOD-EXPONENTIALS — verification; open.** [Independently review the two comparison routes and exponential input, rational constant correction, trace restriction to the distinguished block, common divisor condition and marked examples.](arithmetic/K3_PERIOD_EXPONENTIALS.md)
 - **VERIFY-ARITH-K3-MUMFORD-TATE-INDEX — verification; open.** [Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.](arithmetic/K3_MUMFORD_TATE.md)
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT — mathematical; open.** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY — mathematical; open.** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](arithmetic/HECKE_WATKINS_SEMISTABLE.md)

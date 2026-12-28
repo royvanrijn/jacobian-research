@@ -3300,6 +3300,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Arithmetic recovery of K3 projective orbit dimensions in all Picard ranks | Internal result | proved | [Source](K3_PERIOD_DEPENDENCE.md) |
 | Transcendence degrees of K3 period ratios from finite prime counts under the joint orbit input | Internal result | conditional | [Source](K3_PERIOD_DEPENDENCE.md) |
 | An adaptive point-count oracle without bad-prime information cannot decide the K3 partition | Internal result | proved | [Source](K3_PERIOD_DEPENDENCE.md) |
+| Exponential ranks and all Laurent equations for functions of K3 period lines | Internal result | conditional | [Source](K3_PERIOD_EXPONENTIALS.md) |
+| Rational linear tests on a marked joint K3 period orbit | Internal result | proved | [Source](K3_PERIOD_EXPONENTIALS.md) |
+| Exponential degrees from finite K3 factor incidences | Internal result | conditional | [Source](K3_PERIOD_EXPONENTIALS.md) |
+| Exponentials of complete lists of products of K3 period ratios | Internal result | conditional | [Source](K3_PERIOD_EXPONENTIALS.md) |
 | Bounded orbits in one residual module recover divisors and the field | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
 | An explicit list of geometric Picard lattices with Galois action | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
 | Identical prime counts can leave different rational Picard forms | Internal result | proved | [Source](K3_POINT_COUNTS.md) |
@@ -3526,7 +3530,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two sufficient averages for the simultaneous complete primary groups | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Cancellation and matched local data for the mixed pairing | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 
-**Computed obligations:** 331 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 332 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3769,6 +3773,7 @@ Scope limits:
 - For every projective K3 over Q, ordinarity bits recover the actual Hodge endomorphism field E and ordinary primes have density 1/[E:Q]. Counts modulo p also recover the Picard rank and determine the full transcendental representations. Exact counts recover the rational divisor module. Prime cutoffs are polynomial in 2B unconditionally and O(log²(2B)) under Dedekind ERH. Kummer pairs separate residues from divisor characters and exact counts from rational Picard forms.
 - For projective K3 surfaces over Q the sharp agreement threshold for point counts modulo p is 39/40, unconditionally. Equality is characterized by the common degree-20 CM field and a quadratic period ratio over it. The character over this field need not extend to a quadratic character of G_Q.
 - K3 period ratios have conditional joint transcendence degree 19s in the scalar Picard-number-one case. In all ranks the active projective factors are computable from a common bad-prime multiple and finite residues. The arithmetic result is unconditional. Exact prime queries alone, even with bad-prime symbols, cannot always decide the partition.
+- For normalized K3 exponentials the conditional rank counts rational directions modulo Q. It retains algebraic irrational constants. Finite reductions determine the degree for shared chart monomials and complete lists with disjoint pole components. Arbitrary cycle choices need marked data. Comparison and Long–Le Blanc Theorem 8.2 remain separate assumptions.
 - At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
@@ -4010,6 +4015,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the two prime bounds, finite coset spans, absolute Hodge action, ordinary witnesses and density, residue rigidity and search, residual lift, lattice list and Kummer examples.](K3_POINT_COUNTS.md) — VERIFY-ARITH-K3-POINT-COUNTS
 - **verification / open:** [Independently review absolute Hodge transport on cross maps, separation on joint components, the equality criterion by periods, split-prime height and the two examples including quadratic descent.](K3_MULTIPLICITY_ONE.md) — VERIFY-ARITH-K3-MULTIPLICITY-ONE
 - **verification / open:** [Independently check the determinant sign, the unitary centre and two rulings, simultaneous determinant rank, finite torus search and valuation-one quartic obstruction.](K3_PERIOD_DEPENDENCE.md) — VERIFY-ARITH-K3-PERIOD-DEPENDENCE
+- **verification / open:** [Independently review the two comparison routes and exponential input, rational constant correction, trace restriction to the distinguished block, common divisor condition and marked examples.](K3_PERIOD_EXPONENTIALS.md) — VERIFY-ARITH-K3-PERIOD-EXPONENTIALS
 - **verification / open:** [Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.](K3_MUMFORD_TATE.md) — VERIFY-ARITH-K3-MUMFORD-TATE-INDEX
 - **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
