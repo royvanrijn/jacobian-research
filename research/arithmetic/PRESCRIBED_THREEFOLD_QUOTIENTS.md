@@ -21,7 +21,23 @@ There are two consequences with different inputs.
   all choices of the quotient maps. The only recent finiteness input is
   isolated in (F) below. We treat the implication from it separately.
 
-The second argument uses the full difference \(N_g-(3g-3)=N_{g-3}\).
+For a **principally polarized** \(A\) and \(g\ge6\) one can require
+connected kernel and \(qq^\dagger=[n]\) for **every sufficiently large
+integer** \(n\), in particular every sufficiently large prime. Fix the
+open before taking the threshold. For independence under (F) one can
+likewise fix any finite list of opens and use the same \(n\) throughout.
+Both qualifications are necessary. At a fixed multiplier the curve
+locus is nowhere dense and the pushed classes have finite rank.
+
+The arithmetic step replaces denominator clearing in TQ2. Normalize
+an integral symplectic similitude by \(\sqrt n\) and keep three pairs
+of columns. For large primes a positive proportion of the Hecke points
+hit the prescribed open, while the proportion for which the selected
+columns become dependent modulo the prime tends to zero. A bounded
+choice for the cofactor and a fixed congruence level handle general
+integers.
+
+The independence argument uses the full difference \(N_g-(3g-3)=N_{g-3}\).
 This is exactly the dimension available for the complement in each
 Jacobian. A relation removes more extension dimensions than the common
 target can contribute.
@@ -167,6 +183,218 @@ Mumford–Tate group up to rational conjugacy. The product of a CM point
 with the complementary Siegel space illustrates that setting. For a
 non-CM target the fixed point has positive-dimensional special closure.
 The local proof holds the point itself fixed.
+
+## Integral frames with a prescribed multiplier
+
+Write \(J_r=\left(\begin{smallmatrix}0&I_r\\-I_r&0\end{smallmatrix}\right)\)
+in the ordered basis \(e_1,\ldots,e_r,f_1,\ldots,f_r\). Let
+\(i:\mathbb Z^6\to\mathbb Z^{2g}\) select the first three **pairs**.
+Call an integral injection primitive if its cokernel is torsion-free,
+equivalently if it is injective modulo every prime. Put
+\[
+ G=\operatorname{Sp}_{2g}(\mathbb R),\qquad
+ \Gamma=\operatorname{Sp}_{2g}(\mathbb Z),\qquad
+ D_n=\operatorname{diag}(I_g,nI_g),\qquad a_n=D_n/\sqrt n .
+\]
+
+**Lemma TQ2a (Primitive approximation).** Suppose \(g\ge6\). In every
+nonempty open subset of the real symplectic frame space
+\(\{u:u^{\mathsf T}J_gu=J_3\}\), for each sufficiently large integer
+\(n\), there is a frame \(X/\sqrt n\) with
+\[
+ X\in M_{2g,6}(\mathbb Z),\qquad X^{\mathsf T}J_gX=nJ_3,\qquad
+ X\ \text{primitive}.                                           \tag{I}
+\]
+For primes \(n=p\) the open contains at least \(c p^{6g-15}\) such
+frames, with \(c>0\) depending on the open and \(g\).
+
+*Proof.* By completion of symplectic bases it suffices to hit any
+nonempty open \(\Omega\subset G\) by \(M/\sqrt n\) with \(M\) integral
+and \(X=Mi\) primitive. We may shrink \(\Omega\) so that both quotient
+maps to \(\Gamma\backslash G\) and \(G/\Gamma\) are injective on it,
+by discreteness.
+
+**Hecke points.** For a fixed integer \(b\ge1\) set
+\(\Delta=\Gamma(b)\), the principal congruence subgroup, allowing
+\(\Gamma(1)=\Gamma\). We use
+[Eskin–Oh, Theorem 1.2](https://arxiv.org/pdf/math/0409507#page=2)
+at the identity coset. The group \(G\) is connected, noncompact and
+\(\mathbb Q\)-simple, and \(\Delta\subset G(\mathbb Q)\) is arithmetic.
+Although \(a_n\) need not be rational, its conjugation is that of
+\(D_n\). Both conjugations by \(a_n^{\pm1}\) carry \(\Gamma(bn)\)
+into \(\Delta\), so \(a_n\) commensurates \(\Delta\). The degree
+\(\#(\Delta\backslash\Delta a_n\Delta)\) is at least \(n\). Indeed the
+right factors
+\[
+ h_k=\begin{pmatrix} I_g&bkE_{11}\\0&I_g\end{pmatrix},
+ \qquad 0\le k<n ,
+\]
+where \(E_{11}\) has a single one, give distinct points modulo left multiplication since
+\(a_n h_{k-l}a_n^{-1}\in\Delta\) exactly when \(n\mid k-l\).
+Thus the uniform measures on the Hecke points tend to Haar probability
+on \(\Delta\backslash G\). In particular a positive proportion have a
+representative in any fixed nonempty open in \(G\), for all large \(n\).
+Use a nonnegative continuous bump of positive integral bounded by one
+in the projected open. Choosing a lift only multiplies on the left by
+an element of \(\Delta\).
+
+**Prime multipliers.** Take \(\Delta=\Gamma\). A representative is
+\(M/\sqrt p\) with \(M=\alpha D_p\beta\), \(\alpha,\beta\in\Gamma\).
+The kernel \(K=\ker(M\bmod p)\) is Lagrangian and depends only on
+the Hecke point. It is uniformly distributed among Lagrangians. Indeed
+right multiplication permutes these points and transports their kernels
+by the inverse action, which is transitive. To see transitivity
+directly, every transvection \(z\mapsto z+t\langle z,v\rangle v\)
+over \(\mathbb F_p\) lifts integrally. These send a nonzero vector
+to any other in at most two steps. For a nonorthogonal pair use their
+difference as \(v\), and otherwise pass through a vector outside
+the union of the two orthogonals. After matching a line, transvections
+in its orthogonal
+induce all transvections on the symplectic quotient by the line.
+Induct there to match Lagrangians.
+
+Counting lines in \(K\) and in the ambient space gives probability
+\(1/(p^g+1)\) for any specified line to lie in \(K\). Thus for **any**
+six-space \(E\) modulo \(p\),
+\[
+ \Pr(K\cap E\ne0)\le
+ \frac{p^6-1}{(p-1)(p^g+1)}=O(p^{5-g}).                          \tag{L}
+\]
+For \(E=\operatorname{im}(i\bmod p)\), avoiding this event gives
+primitivity of \(Mi\), since \(M\) is invertible at every other prime.
+The loss tends to zero even for \(g=6\). It can be subtracted from the
+positive proportion hitting \(\Omega\) without any independence
+assumption. The same argument permits an arbitrary \(E\) varying with
+\(p\), with the same threshold for the chosen open.
+
+To count **distinct frames**, let \(L_r=\prod_{j=1}^r(p^j+1)\),
+with \(L_0=1\). This counts Lagrangians in dimension \(2r\) by
+counting incident lines and passing to their symplectic quotients.
+The degree is at least \(L_g\) by the kernel argument. A fixed good
+\(X=Mi\) determines an isotropic six-space modulo \(p\) contained in
+the Lagrangian \(\operatorname{im}(M\bmod p)\). There are \(L_{g-6}\)
+choices for that Lagrangian by symplectic reduction. Each determines
+\(M\mathbb Z^{2g}\), its full inverse image since this lattice contains
+\(p\mathbb Z^{2g}\). Two such matrices with the same image lattice
+differ on the right by an integral symplectic matrix, since their
+multipliers agree. Only one normalized representative can lie in
+\(\Omega\) by right quotient injectivity. This leaves at least a
+constant times \(L_g/L_{g-6}\ge p^{6g-15}\) distinct frames.
+
+**All multipliers.** We first construct a bounded family after
+normalization. Use the integral symplectic shear
+\(R=\left(\begin{smallmatrix}I&S\\0&I\end{smallmatrix}\right)\)
+where \(S\) interchanges the first and second triples of coordinates
+and is zero on the others. Thus \(Ri\) has columns \(e_j,f_j+e_{j+3}\)
+in the two blocks, \(1\le j\le3\). For any \(d\ge1\) put
+\[
+ h=\lfloor\sqrt d\rfloor,\qquad
+ B_d=\begin{pmatrix}hI_g&(h^2-d)I_g\\ I_g&hI_g\end{pmatrix}R .
+\]
+This has multiplier \(d\). In rows \(g+1,\ldots,g+6\) of \(B_di\) we get
+\[
+ \begin{pmatrix} I_3 & hI_3 \\ 0 & I_3 \end{pmatrix}.
+\]
+Hence \(B_di\) is primitive. The \(B_d/\sqrt d\) have compact closure in
+\(G\) since \(0\le d-h^2\le2h\).
+
+For each \(z\) in this compact set choose neighborhoods \(V_z\) of
+some point in \(\Omega z^{-1}\) and \(U_z\) of \(z\) with
+\(V_z U_z\subset\Omega\). Use finitely many \(U_z\) covering the set.
+If \(n=pd\) has a prime divisor \(p\) above the common threshold for
+these finitely many \(V_z\), choose the one corresponding to
+\(B_d/\sqrt d\). The prime argument gives \(M_p/\sqrt p\) in that
+\(V_z\) with kernel modulo \(p\) disjoint from
+\(\operatorname{im}(B_di\bmod p)\). Now \(M=M_pB_d\) works. At \(p\)
+the six columns remain independent even if \(p\mid d\), and away from
+\(p\) the left factor is invertible.
+
+Otherwise all prime divisors belong to a fixed finite set. Take \(b\)
+to be the product of the primes up to the common threshold.
+By the first step, for all sufficiently large such \(n\) we can choose
+\(\alpha,\beta\in\Gamma(b)\) with
+\(\alpha a_n\beta\in\Omega R^{-1}\). Take \(M=\alpha D_n\beta R\).
+At each prime dividing \(n\), the first six rows of \(Mi\) reduce to
+\(I_6\), since the top block of \(Ri\) already has this minor.
+At all other primes \(M\) is invertible. This proves (I). \(\square\)
+
+## Connected quotients
+
+Now give \(A\) a principal polarization \(\lambda_A\) with class
+\(\Theta\), and use the canonical principal polarization \(\lambda_C\)
+of \(J(C)\). Put \(q^\dagger=\lambda_C^{-1}q^\vee\lambda_A\).
+
+**Theorem TQ2b (Prescribed multiplier).** Fix \(g\ge6\) and a nonempty
+analytic open \(U\subset\mathcal M_g\). For every integer
+\(n\ge n_0(A,\lambda_A,g,U)\) there is a curve in \(U\) with
+\[
+ q:J(C)\twoheadrightarrow A,\qquad \ker q\ \text{connected},\qquad
+ qq^\dagger=[n]_A.                                               \tag{Q}
+\]
+The isolation, curve-map and descent conclusions of TQ2 hold. For all
+sufficiently large primes \(p\) there are at least
+\(c_U p^{3g-21/2}\) pairwise nonisomorphic such curves for \(n=p\),
+with \(c_U>0\) allowed to depend also on the polarized target and genus.
+For \(n>1\), (Q) is impossible if \(g<6\).
+
+*Proof.* Use symplectic bases on integral first homology and their
+dual bases on cohomology. On \(H^1(A)\) take the unimodular alternating
+form given by cup product against \(\Theta^2/2\), with matrix \(J_3\),
+and on the curve use cup product. If \(X=q^*\), the homology matrices
+of \(q,q^\dagger\) are \(X^{\mathsf T}, J_g^{-1}XJ_3\), respectively.
+Thus the multiplier identity is equivalent to the matrix identity in
+(I). Conversely an integral Hodge map \(X\) satisfying that identity
+defines the surjection by duality as in TQ2, with no denominator to
+clear. The component group of the kernel is the cokernel of
+\(X^{\mathsf T}\) on integral homology, by lifting to the universal
+covers. It vanishes exactly for primitive \(X\) by Smith normal form.
+In particular, for a connected kernel and any prime dividing
+\(n>1\) the six columns of \(X\) must span an isotropic six-space
+modulo that prime. This forces \(g\ge6\).
+
+Choose a marked deformation chart in \(U\) and a good real Hodge
+frame there as in TQ2. We may work on an automorphism-free open
+and shrink so the chart maps injectively to moduli. TQ2 gives an
+open of real symplectic frames, each becoming Hodge at its own nearby
+curve in this chart, with the asserted transversality and net properties.
+Apply TQ2a to this open. Multiplying the resulting Hodge frame by
+\(\sqrt n\) gives precisely \(X\) and preserves both the Hodge condition
+and the image net. The descent proof of TQ2 uses isolation for this
+fixed integral map and applies unchanged.
+
+For the count take the chart relatively compact inside a larger marked
+chart. At any one curve the real symplectic Hodge injections form
+the compact manifold of unitary three-frames in \(\mathbb C^g\),
+of real dimension \(g^2-(g-3)^2=6g-9\). The Hodge metrics and the
+fixed coordinate metrics are uniformly equivalent on the chart.
+Distinct \(X/\sqrt p\) are separated by at least \(1/\sqrt p\) in
+matrix coordinates. Thus at most \(O(p^{(6g-9)/2})\) occur per curve,
+by covering the unitary frame manifold in finitely many Lipschitz
+charts with mesh a small constant times \(p^{-1/2}\). Dividing the
+lower bound of TQ2a by this multiplicity proves the count. \(\square\)
+
+Equivalently, \(q^\dagger\) embeds \(A\) in \(J(C)\) with induced
+polarization \(n\lambda_A\), a Prym–Tyurin realization of exponent
+\(n\). Indeed duality takes a quotient with connected kernel to an
+embedding, and the pullback polarization is \(\lambda_A qq^\dagger\).
+
+**Why the open comes first.** For a fixed \(n\) the locus in (Q) is
+closed and nowhere dense in the analytic topology. Locally on a
+relatively compact marked chart only finitely many integral \(X\)
+can occur, by the same metric bound. For each, the Hodge condition
+is closed analytic. At a solution its linearization has nonzero
+rank since the dual multiplication in TQ2 contains \(\omega^2\ne0\)
+for any nonzero \(\omega\in W\). Thus each locus has empty interior.
+This local argument descends through the finite chart quotients.
+
+**Comparison.** [Tayou–Tholozan, v2, Theorem 1.22](https://arxiv.org/pdf/2103.15717#page=7)
+counts transverse polarized isogenies between complementary subvarieties
+of \(\mathcal A_g\) with one dimension at most two. The Torelli locus
+and the product locus \(A\times B\) with \(B\) varying in
+\(\mathcal A_{g-3}\) have dimensions \(3g-3\) and \(N_{g-3}\), both
+larger here. Also, the restriction of an isogeny to \(A\) can have a
+kernel. TQ2 supplies transversality locally and (L) controls this
+restriction at the level of integral frames.
 
 ## What survives a quotient
 
@@ -472,20 +700,71 @@ pushforwards has infinite rank under (F). For the selected maps of TQ2
 the cycles are the actual image differences
 \([f(C)]-[-1]_*[f(C)]\), since the degree onto the image is one.
 
+## A common multiplier for the Ceresa classes
+
+**Proposition TQ7 (Finiteness at a fixed multiplier).** Fix a principally
+polarized \(A\) and a positive integer \(n\). Even allowing all genera
+and disconnected kernels, the \(q_*Z_C\) for \(qq^\dagger=[n]\)
+take only finitely many values modulo algebraic equivalence.
+
+*Proof.* Write \(f:C\to A\) for the composite with Abel–Jacobi.
+For \(x,y\in H^1(A,\mathbb Z)\) the matrix identity in (I) gives
+\[
+ \int_C f^*x\wedge f^*y
+   =n\int_A x\wedge y\wedge\Theta^2/2 .
+\]
+Since these products span \(H^2(A,\mathbb Z)\), the effective
+one-cycle \(f_*[C]\), with its mapping multiplicity, has Poincaré
+dual \(n\Theta^2/2\). Its degree against \(\Theta\) is \(3n\).
+Effective cycles of a fixed homology class on a complex projective
+variety give only finitely many algebraic equivalence classes by
+[Elizondo–Lima-Filho, Proposition 3.4(4)](https://arxiv.org/pdf/math/9804012#page=9).
+Indeed their projective degree is fixed, the corresponding Chow
+variety has finitely many components, and the class modulo algebraic
+equivalence is constant on each. Apply \(1-[-1]_*\) to obtain the
+claim. \(\square\)
+
+**Corollary TQ8 (Independent classes at a common multiplier).**
+Fix \(g\ge6\), a principally polarized complex abelian threefold \(A\),
+\(m\ge1\) and nonempty analytic opens \(U_1,\ldots,U_m\subset\mathcal M_g\).
+Assume (F) for this \(g,m\). For every sufficiently large integer
+\(n\), there are pairwise nonisomorphic \(C_i\in U_i\) and quotients
+\(q_i\) as in TQ2b, all with multiplier \(n\), such that
+\[
+ [f_i(C_i)]-[-1]_*[f_i(C_i)] = q_{i*}Z_{C_i},\quad 1\le i\le m,
+\]
+are linearly independent in \(\operatorname{Griff}^2(A)_{\mathbb Q}\).
+The tuple satisfies the full injectivity of (5).
+
+*Proof.* Remove \(B_{g,m}\) of TQ5 and the pairwise diagonals from
+\(\prod U_i\). This leaves a nonempty open since the removed set is
+proper algebraic in irreducible moduli. Take a nonempty product of
+smaller opens inside it **before** choosing \(n\). Apply TQ2b in
+each factor with the same \(n\) above the maximum of the finitely
+many thresholds. TQ5 applies to this tuple, and the image cycles
+have multiplicity one by TQ2. \(\square\)
+
+In particular, under (F) for all powers, even inside a single fixed
+nonempty open the rank spanned at multiplier \(n\) tends to infinity
+as \(n\to\infty\), hence also along the primes. Each rank separately
+is finite by TQ7. The count of curves in TQ2b gives no rate for the
+growth of the rank.
+
 ## Scope and review
 
 The density argument is independent of mixed Zilber–Pink. The step
 from (7) to non-density uses (F), including points of zero period
 dimension. Countability of bad isolated points would be insufficient
 because the transverse quotient construction can itself be countable.
-No effective equations for the exceptional set or bound on quotient
-degrees is supplied. The independent-sequence assertion concerns
+Neither the exceptional set nor the multiplier threshold is made
+effective. The independent-sequence assertion concerns
 one quotient per chosen curve. Distinct multiples of a quotient on one
 curve need not give independent projected classes.
 
 These are internal written arguments. Review should check the trigonal
-bundle calculation, fixed-frame deformation, level-one quotient,
-translation rank and the two uses of the common target flag. The
+bundle calculation, fixed-frame deformation, Hecke coset conventions,
+primitivity at repeated prime factors, frame multiplicities, level-one
+quotient, translation rank and the two uses of the common target flag. The
 mixed finiteness input is taken from the stated preprints without an
 independent audit of their upstream comparison results. No priority,
 independent verification or formalization is claimed.

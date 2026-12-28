@@ -69212,6 +69212,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
+**Authored scope assessment:** For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -118872,6 +118874,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written local proof independent of mixed finiteness. Disconnected kernels are allowed. No bound on degrees or priority claim.
 
+### ARITH-PRIMITIVE-SYMPLECTIC-FRAMES
+
+[Primitive symplectic six-frames at every sufficiently large multiplier](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** For g≥6, every nonempty open in the real symplectic six-frame space contains X/√n for each sufficiently large positive integer n, with X integral primitive and XᵀJ_g X=nJ₃. At primes p there are ≫ p^(6g−15) distinct such frames in the open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Qualitative Hecke equidistribution. The prime estimate is uniform over the six-space to be avoided modulo p. No effective onset.
+
+### ARITH-THREEFOLD-CONNECTED-QUOTIENTS
+
+[Connected Jacobian quotients with every sufficiently large polarization multiplier](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** Fix a principally polarized complex abelian threefold A, g≥6 and a nonempty analytic open U in M_g. For every sufficiently large integer n there is C in U with a connected-kernel quotient q:J(C)→A and qq†=[n]. The isolation, curve-map and descent conclusions of TQ2 persist. For n>1 the genus threshold is necessary. For each fixed n the locus is analytically closed and nowhere dense.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Unconditional written proof. The threshold may depend on the target, genus and open. The count concerns distinct curves and gives no bound on Ceresa rank.
+
 ### ARITH-CERESA-QUOTIENT-DEFECT
 
 [A relation on threefold projections forces a strict mixed dimension drop](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
@@ -118917,6 +118947,36 @@ Tracked obligations from the catalogue:
 **Conditional assumptions:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension.
 
 **Verification limits:** Conditional existence and infinite rank in each genus. No effective construction of the exceptional set.
+
+### ARITH-CERESA-FIXED-MULTIPLIER
+
+[Finitely many pushed Ceresa classes at a fixed multiplier](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** For fixed principally polarized complex abelian threefold A and fixed n≥1, the pushed Ceresa cycles for qq†=[n] take only finitely many values modulo algebraic equivalence, even allowing all genera and disconnected kernels. The effective image cycle with multiplicity has class nΘ²/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Unconditional finiteness for each multiplier separately, with no uniform bound as n varies.
+
+### ARITH-CERESA-COMMON-MULTIPLIER
+
+[Independent Ceresa classes from connected quotients with a common multiplier under mixed finiteness](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+
+**Exact scope:** Fix a principally polarized complex abelian threefold A, g≥6, m≥1 and m nonempty analytic opens in M_g. Under (F) for g,m, every sufficiently large integer n admits pairwise distinct curves in those opens and connected quotients of multiplier n satisfying (5), hence m independent pushed Ceresa classes in Griff²(A) over Q. Under (F) for all powers the ranks in any one open tend to infinity, also along primes.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open).
+
+**Conditional assumptions:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension.
+
+**Verification limits:** Conditional on the same unmarked point estimate as TQ5. The threshold can depend on m and the opens. No rank growth rate.
 
 ### ARITH-HECKE-THREE-PRIMARY-MIXED
 
@@ -122582,7 +122642,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
 - **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS** (verification; open): Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.
-- **VERIFY-ARITH-THREEFOLD-QUOTIENTS** (verification; open): Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).
+- **VERIFY-ARITH-THREEFOLD-QUOTIENTS** (verification; open): Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY** (mathematical; open): For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE** (verification; open): Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.
 - **VERIFY-ARITH-HECKE-TATE-TWISTS** (verification; open): Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.
@@ -122843,7 +122903,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)
-- **VERIFY-ARITH-THREEFOLD-QUOTIENTS — verification; open.** [Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+- **VERIFY-ARITH-THREEFOLD-QUOTIENTS — verification; open.** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY — mathematical; open.** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE — verification; open.** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md)
 - **VERIFY-ARITH-HECKE-TATE-TWISTS — verification; open.** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)

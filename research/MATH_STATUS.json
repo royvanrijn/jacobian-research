@@ -175794,11 +175794,90 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
               "locator": "TQ2, fixed graph equations, approximation, tangent directions and descent"
             }
           ],
           "verification_note": "Written local proof independent of mixed finiteness. Disconnected kernels are allowed. No bound on degrees or priority claim."
+        },
+        {
+          "id": "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES",
+          "title": "Primitive symplectic six-frames at every sufficiently large multiplier",
+          "state": "proved",
+          "scope": "For g≥6, every nonempty open in the real symplectic six-frame space contains X/√n for each sufficiently large positive integer n, with X integral primitive and XᵀJ_g X=nJ₃. At primes p there are ≫ p^(6g−15) distinct such frames in the open.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "locator": "TQ2a, Hecke points, (L), image lattices, bounded cofactor and fixed congruence level"
+            }
+          ],
+          "verification_note": "Qualitative Hecke equidistribution. The prime estimate is uniform over the six-space to be avoided modulo p. No effective onset.",
+          "bounds": [
+            {
+              "quantity": "probability that a uniform Lagrangian meets a given six-space nontrivially",
+              "domain": "prime p, g≥6, any six-dimensional subspace in the symplectic space of dimension 2g over F_p",
+              "sense": "upper",
+              "expression": "(p^6−1)/((p−1)(p^g+1))",
+              "units": "probability"
+            },
+            {
+              "quantity": "primitive symplectic frames of multiplier p in a prescribed open after normalization",
+              "domain": "fixed g≥6 and nonempty open V of real symplectic six-frames, all sufficiently large primes p",
+              "sense": "lower",
+              "expression": "c(g,V) p^(6g−15)",
+              "units": "distinct integral frames",
+              "parameters": {
+                "c(g,V)": "positive constant"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
+          "title": "Connected Jacobian quotients with every sufficiently large polarization multiplier",
+          "state": "proved",
+          "scope": "Fix a principally polarized complex abelian threefold A, g≥6 and a nonempty analytic open U in M_g. For every sufficiently large integer n there is C in U with a connected-kernel quotient q:J(C)→A and qq†=[n]. The isolation, curve-map and descent conclusions of TQ2 persist. For n>1 the genus threshold is necessary. For each fixed n the locus is analytically closed and nowhere dense.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "locator": "TQ2b, (Q), Hodge realization, unitary frame packing and the fixed-multiplier locus"
+            }
+          ],
+          "verification_note": "Unconditional written proof. The threshold may depend on the target, genus and open. The count concerns distinct curves and gives no bound on Ceresa rank.",
+          "bounds": [
+            {
+              "quantity": "curves in an analytic open with a connected quotient of prime multiplier onto a fixed threefold",
+              "domain": "fixed principally polarized complex abelian threefold A, g≥6, nonempty analytic open U in M_g, all sufficiently large primes p",
+              "sense": "lower",
+              "expression": "c(A,g,U) p^(3g−21/2)",
+              "units": "isomorphism classes",
+              "parameters": {
+                "c(A,g,U)": "positive constant depending also on the polarization"
+              }
+            }
+          ]
         },
         {
           "id": "ARITH-CERESA-QUOTIENT-DEFECT",
@@ -175818,7 +175897,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
               "locator": "TQ5, (5)–(7) and the marked calculation"
             }
           ],
@@ -175842,7 +175921,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
               "locator": "TQ5, (5)–(7) and descent of the exceptional set"
             }
           ],
@@ -175866,11 +175945,59 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
               "locator": "TQ6, Cartesian powers of the locus landing in a finite-dimensional span"
             }
           ],
           "verification_note": "Conditional existence and infinite rank in each genus. No effective construction of the exceptional set."
+        },
+        {
+          "id": "ARITH-CERESA-FIXED-MULTIPLIER",
+          "title": "Finitely many pushed Ceresa classes at a fixed multiplier",
+          "state": "proved",
+          "scope": "For fixed principally polarized complex abelian threefold A and fixed n≥1, the pushed Ceresa cycles for qq†=[n] take only finitely many values modulo algebraic equivalence, even allowing all genera and disconnected kernels. The effective image cycle with multiplicity has class nΘ²/2.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "locator": "TQ7, cup products, fixed homology class and Chow components"
+            }
+          ],
+          "verification_note": "Unconditional finiteness for each multiplier separately, with no uniform bound as n varies."
+        },
+        {
+          "id": "ARITH-CERESA-COMMON-MULTIPLIER",
+          "title": "Independent Ceresa classes from connected quotients with a common multiplier under mixed finiteness",
+          "state": "proved",
+          "scope": "Fix a principally polarized complex abelian threefold A, g≥6, m≥1 and m nonempty analytic opens in M_g. Under (F) for g,m, every sufficiently large integer n admits pairwise distinct curves in those opens and connected quotients of multiplier n satisfying (5), hence m independent pushed Ceresa classes in Griff²(A) over Q. Under (F) for all powers the ranks in any one open tend to infinity, also along primes.",
+          "canonical_source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "locator": "TQ8, product of opens avoiding the exceptional set and diagonals before fixing n"
+            }
+          ],
+          "verification_note": "Conditional on the same unmarked point estimate as TQ5. The threshold can depend on m and the opens. No rank growth rate."
         },
         {
           "id": "ARITH-HECKE-THREE-PRIMARY-MIXED",
@@ -177739,7 +177866,7 @@
         {
           "node": "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
           "kind": "verification",
-          "question": "Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).",
+          "question": "Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).",
           "source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md"
         },
         {
@@ -178043,7 +178170,8 @@
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
         "On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.",
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. A limsup mean of the signed pairing sum below one would give positive density after excluding lifts. This estimate remains open.",
-        "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399."
+        "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.",
+        "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -537305,8 +537433,62 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "TQ1, trigonal evaluation bundle and pair incidence"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ESKIN-OH-HECKE",
+        "title": "Equidistribution on arithmetic symplectic quotients",
+        "scope": "For G=Sp₂g(R), a fixed principal congruence subgroup Δ of Sp₂g(Z) including level one, and any sequence in Comm(Δ) of diverging double-coset degree, the uniform Hecke measures at the identity converge to Haar probability on Δ∖G against bounded continuous functions.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "locator": "TQ2a, Hecke points, Eskin–Oh arXiv:math/0409507v1, Theorem 1.2"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-THREEFOLD-MULTIPLIER",
+        "title": "The integral symplectic criterion for connected quotients",
+        "scope": "For principal polarizations and an integral Hodge map X on H¹ from a complex abelian threefold to a curve, XᵀJ_g X=nJ₃ with n>0 is equivalent to qq†=[n] for the corresponding surjection. Primitivity is equivalent to connected kernel and forces g≥6 if n>1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "locator": "TQ2b, first paragraph of proof, integral duality, Smith normal form and reduction"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-CHOW-FIXED-CLASS",
+        "title": "Finiteness of effective classes over a fixed homology class",
+        "scope": "On a complex projective variety the effective algebraic cycle classes modulo algebraic equivalence mapping to one given homology class form a finite set.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "locator": "TQ7, Elizondo–Lima-Filho arXiv:math/9804012v2, Proposition 3.4(4)"
           }
         ]
       },
@@ -537323,7 +537505,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "TQ3, (2)–(3), functoriality and determinant line"
           }
         ]
@@ -537341,7 +537523,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "TQ4, Hain arXiv:alg-geom/9207001v1, Theorem 5.1 and Proposition 6.3"
           }
         ]
@@ -537359,7 +537541,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "The mixed input and the generic dimension, Kerr–Tayou v2, introduction and §4.1"
           }
         ]
@@ -537376,7 +537558,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "TQ4, (4), real splittings and the generic group normalized by monodromy"
           }
         ]
@@ -537394,7 +537576,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "(F), Goel Hexagon 2612.09311v1, §8.1 (3) and Theorem 5.2, also He–Jian 2612.05830v1, Theorem 1.1(1) on the geometric cover"
           }
         ],
@@ -537406,7 +537588,7 @@
       {
         "id": "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
         "title": "Review threefold density and the mixed point exception",
-        "scope": "Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F).",
+        "scope": "Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -537417,11 +537599,11 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
             "locator": "Scope and review"
           }
         ],
-        "next_action": "Audit TQ1–TQ6 separately from the comparison arguments in the preprints invoked for (F)."
+        "next_action": "Audit TQ1–TQ8, including TQ2a–b at genus six and repeated prime factors, separately from the comparison arguments in the preprints invoked for (F)."
       },
       {
         "id": "ARITH-QUADRATIC-INERT-CONDUCTOR",
@@ -832504,8 +832686,38 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
           "locator": "TQ2, fixed graph equations, approximation, tangent directions and descent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PRIMITIVE-SYMPLECTIC-FRAMES",
+        "premises": [
+          "EXT-ARITH-ESKIN-OH-HECKE"
+        ],
+        "conclusion": "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "locator": "TQ2a, Hecke points, (L), image lattices, bounded cofactor and fixed congruence level"
+        }
+      },
+      {
+        "id": "RULE-ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
+        "premises": [
+          "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+          "SRC-ARITH-THREEFOLD-MULTIPLIER",
+          "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES"
+        ],
+        "conclusion": "ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "locator": "TQ2b, (Q), Hodge realization, unitary frame packing and the fixed-multiplier locus"
         }
       },
       {
@@ -832519,7 +832731,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
           "locator": "TQ4, (4), real splittings and the generic group normalized by monodromy"
         }
       },
@@ -832534,7 +832746,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
           "locator": "TQ5, (5)–(7) and the marked calculation"
         }
       },
@@ -832549,7 +832761,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
           "locator": "TQ5, (5)–(7) and descent of the exceptional set"
         }
       },
@@ -832564,8 +832776,38 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
           "locator": "TQ6, Cartesian powers of the locus landing in a finite-dimensional span"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CERESA-FIXED-MULTIPLIER",
+        "premises": [
+          "SRC-ARITH-THREEFOLD-MULTIPLIER",
+          "EXT-ARITH-CHOW-FIXED-CLASS"
+        ],
+        "conclusion": "ARITH-CERESA-FIXED-MULTIPLIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "locator": "TQ7, cup products, fixed homology class and Chow components"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CERESA-COMMON-MULTIPLIER",
+        "premises": [
+          "ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
+          "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
+        ],
+        "conclusion": "ARITH-CERESA-COMMON-MULTIPLIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "locator": "TQ8, product of opens avoiding the exceptional set and diagonals before fixing n"
         }
       },
       {
@@ -973316,6 +973558,71 @@
               "role": "context",
               "nodes": [
                 "ARITH-PRESCRIBED-THREEFOLD-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-ESKIN-OH",
+          "title": "Ergodic theoretic proof of equidistribution of Hecke points",
+          "citation": "A. Eskin and H. Oh, arXiv:math/0409507v1, Theorem 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0409507#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the commensurator hypothesis, degree convention, bounded continuous tests, arithmetic subgroup and proof via the diagonal action. TQ2a uses the identity coset for a fixed level at a time.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "TQ2a, Hecke points and the fixed-level case",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ESKIN-OH-HECKE",
+                "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-HECKE-INTERSECTIONS",
+          "title": "Equidistribution of Hodge loci II",
+          "citation": "S. Tayou and N. Tholozan, arXiv:2103.15717v2, Theorem 1.22 and §6.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2103.15717#page=7"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the dimension restriction in Theorem 1.22 and its use in Lemma 6.20. The complementary loci here both have dimension greater than two and the restriction to A must be primitive.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "Comparison after TQ2b, transverse isogenies in complementary dimensions",
+              "role": "context",
+              "nodes": [
+                "ARITH-THREEFOLD-CONNECTED-QUOTIENTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-THREEFOLD-CHOW",
+          "title": "Chow quotients and projective bundle formulas for Euler-Chow series",
+          "citation": "E. J. Elizondo and P. Lima-Filho, arXiv:math/9804012v2, Proposition 3.4(4).",
+          "urls": [
+            "https://arxiv.org/pdf/math/9804012#page=9"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the monoids of effective cycles and algebraic equivalence classes in Definition 3.3 and the fixed-degree argument for finiteness of the fibres of the cycle map.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
+              "locator": "TQ7, finiteness for effective one-cycles before applying inversion",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CHOW-FIXED-CLASS",
+                "ARITH-CERESA-FIXED-MULTIPLIER"
               ]
             }
           ]
@@ -1339994,16 +1340301,23 @@
         },
         {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "5908180379c13dd84607b06080ed106bfb9d3740606e69b56315b72ced357a32",
+          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
           "role": "proof",
           "claims": [
             "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
+            "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES",
+            "ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
             "ARITH-CERESA-QUOTIENT-DEFECT",
             "ARITH-CERESA-QUOTIENT-INDEPENDENCE",
-            "ARITH-CERESA-QUOTIENT-SEQUENCES"
+            "ARITH-CERESA-QUOTIENT-SEQUENCES",
+            "ARITH-CERESA-FIXED-MULTIPLIER",
+            "ARITH-CERESA-COMMON-MULTIPLIER"
           ],
           "dependencies": [
             "SRC-ARITH-THREEFOLD-TRIGONAL-NET",
+            "EXT-ARITH-ESKIN-OH-HECKE",
+            "SRC-ARITH-THREEFOLD-MULTIPLIER",
+            "EXT-ARITH-CHOW-FIXED-CLASS",
             "SRC-ARITH-CERESA-THREEFOLD-PROJECTION",
             "EXT-ARITH-CERESA-JOHNSON",
             "EXT-ARITH-CERESA-VARIATION",
@@ -1340017,7 +1340331,7 @@
             {
               "locator": "Lemma TQ1 (Multiplication).** For a general pair of a genus-\\(g\\)",
               "kind": "lemma",
-              "line": 30,
+              "line": 46,
               "title": "Lemma TQ1 (Multiplication).** For a general pair of a genus-\\(g\\)",
               "nodes": [
                 "SRC-ARITH-THREEFOLD-TRIGONAL-NET"
@@ -1340027,7 +1340341,7 @@
             {
               "locator": "Theorem TQ2 (Every threefold in every genus).** Fix a polarization",
               "kind": "theorem",
-              "line": 98,
+              "line": 114,
               "title": "Theorem TQ2 (Every threefold in every genus).** Fix a polarization",
               "nodes": [
                 "ARITH-PRESCRIBED-THREEFOLD-DENSITY"
@@ -1340035,9 +1340349,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma TQ2a (Primitive approximation).** Suppose \\(g\\ge6\\). In every",
+              "kind": "lemma",
+              "line": 199,
+              "title": "Lemma TQ2a (Primitive approximation).** Suppose \\(g\\ge6\\). In every",
+              "nodes": [
+                "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem TQ2b (Prescribed multiplier).** Fix \\(g\\ge6\\) and a nonempty",
+              "kind": "theorem",
+              "line": 326,
+              "title": "Theorem TQ2b (Prescribed multiplier).** Fix \\(g\\ge6\\) and a nonempty",
+              "nodes": [
+                "ARITH-THREEFOLD-CONNECTED-QUOTIENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma TQ3 (Projection and dimension).** Each quotient \\(q:J(C)\\to A\\)",
               "kind": "lemma",
-              "line": 208,
+              "line": 436,
               "title": "Lemma TQ3 (Projection and dimension).** Each quotient \\(q:J(C)\\to A\\)",
               "nodes": [
                 "SRC-ARITH-CERESA-THREEFOLD-PROJECTION"
@@ -1340047,7 +1340381,7 @@
             {
               "locator": "Lemma TQ4 (Mixed flag dimensions).** At a point let \\(s\\) be the",
               "kind": "lemma",
-              "line": 307,
+              "line": 535,
               "title": "Lemma TQ4 (Mixed flag dimensions).** At a point let \\(s\\) be the",
               "nodes": [
                 "ARITH-CERESA-FLAG-DIMENSIONS"
@@ -1340057,7 +1340391,7 @@
             {
               "locator": "Theorem TQ5 (Uniform exception, assuming (F)).** There is a proper",
               "kind": "theorem",
-              "line": 367,
+              "line": 595,
               "title": "Theorem TQ5 (Uniform exception, assuming (F)).** There is a proper",
               "nodes": [
                 "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
@@ -1340067,15 +1340401,35 @@
             {
               "locator": "Corollary TQ6 (Dense independent sequences, assuming (F) for all powers).",
               "kind": "corollary",
-              "line": 438,
+              "line": 666,
               "title": "Corollary TQ6 (Dense independent sequences, assuming (F) for all powers).",
               "nodes": [
                 "ARITH-CERESA-QUOTIENT-SEQUENCES"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition TQ7 (Finiteness at a fixed multiplier).** Fix a principally",
+              "kind": "proposition",
+              "line": 704,
+              "title": "Proposition TQ7 (Finiteness at a fixed multiplier).** Fix a principally",
+              "nodes": [
+                "ARITH-CERESA-FIXED-MULTIPLIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary TQ8 (Independent classes at a common multiplier).",
+              "kind": "corollary",
+              "line": 726,
+              "title": "Corollary TQ8 (Independent classes at a common multiplier).",
+              "nodes": [
+                "ARITH-CERESA-COMMON-MULTIPLIER"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Trigonal multiplication and fixed-map approximation, the mixed dimension drop, and independence subject to the unmarked point estimate (F)."
+          "explanation": "Fixed-map deformation, primitive Hecke approximation and connected quotients at all large multipliers. Fixed-multiplier finiteness is unconditional. Independence uses the mixed point estimate (F)."
         },
         {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",

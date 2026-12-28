@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23171 claim/source nodes, 18508 implication rules and 153 documented equivalence components. conditional: 257; falsified: 50; open: 862; proved: 22002.
+The graph contains 23178 claim/source nodes, 18512 implication rules and 153 documented equivalence components. conditional: 258; falsified: 50; open: 862; proved: 22008.
 
 The complete endpoint inventory contains 1066 records. Curated topic obligation lists omit 148 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9441,6 +9441,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
+**Authored scope assessment:** For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -12981,9 +12983,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [ARITH-PRESCRIBED-QUOTIENT-RECURSION](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [ARITH-PRESCRIBED-THREEFOLD-DENSITY](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [ARITH-PRIMITIVE-SYMPLECTIC-FRAMES](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [ARITH-THREEFOLD-CONNECTED-QUOTIENTS](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [ARITH-CERESA-QUOTIENT-DEFECT](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [ARITH-CERESA-QUOTIENT-INDEPENDENCE](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | conditional | partial | Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open) |
 | [ARITH-CERESA-QUOTIENT-SEQUENCES](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | conditional | partial | Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open) |
+| [ARITH-CERESA-FIXED-MULTIPLIER](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [ARITH-CERESA-COMMON-MULTIPLIER](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md) | conditional | partial | Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open) |
 | [ARITH-HECKE-THREE-PRIMARY-MIXED](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-PRIMARY-KERNEL](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-PRIMARY-TEST](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | partial | none in declared routes |
@@ -13279,7 +13285,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-SERRE-TENSOR-TESTS | verification | open | partial | Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence. | VERIFY-ARITH-SERRE-TENSOR-TESTS (open) |
 | VERIFY-ARITH-THREE-SELMER-AVERAGES | verification | open | partial | Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion. | VERIFY-ARITH-THREE-SELMER-AVERAGES (open) |
 | VERIFY-ARITH-THREE-SELMER-DOUBLING | verification | open | partial | Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent. | VERIFY-ARITH-THREE-SELMER-DOUBLING (open) |
-| VERIFY-ARITH-THREEFOLD-QUOTIENTS | verification | open | partial | Independently review the trigonal net, fixed-frame isolation, projection through the level-one quotient, generic translations, common target flag and the unmarked mixed finiteness input (F). | VERIFY-ARITH-THREEFOLD-QUOTIENTS (open) |
+| VERIFY-ARITH-THREEFOLD-QUOTIENTS | verification | open | partial | Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F). | VERIFY-ARITH-THREEFOLD-QUOTIENTS (open) |
 | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ | verification | open | partial | Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates. | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ (open) |
 | VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION | verification | open | partial | Independently verify the regular metric factors, imported Humbert degrees, elimination, LT8 unit completeness and the graph and trace exclusions. | VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION (open) |
 | VERIFY-ARITH-ZHENG-INTEGRAL | verification | open | partial | Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit. | VERIFY-ARITH-ZHENG-INTEGRAL (open) |
@@ -13986,7 +13992,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8348 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8355 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
