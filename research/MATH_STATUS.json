@@ -164963,7 +164963,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Theorem (Single-height size test)."
             }
           ]
@@ -164987,7 +164987,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Proposition (The unique character and the Cartan test)."
             }
           ]
@@ -165011,7 +165011,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Theorem (Rational quadratic twists)."
             }
           ]
@@ -165035,7 +165035,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Proposition (Witnesses at all four finite depths)."
             }
           ]
@@ -165059,7 +165059,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values)."
             }
           ],
@@ -165091,8 +165091,132 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Proposition (Cyclic cubic and reducible residual images)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+          "title": "Two-Selmer rank separation with rational two-torsion",
+          "state": "proved",
+          "scope": "Over a number field with equal reducible two-torsion and nonisomorphic four-torsion, for each m infinitely many common quadratic twists square at a prescribed finite set have absolute two-Selmer dimension difference at least m−O(1). For full rational two-torsion over Q the minus-one twist gives agreement at four exactly for square product of the two consecutive root gaps.",
+          "canonical_source": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_reducible_selmer.py",
+          "artifact_hash": "sha256:13d6cf9d2032a8d395130415d9da14e209bed5efe96f995a8f57cea439c192ef",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_reducible_selmer.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal reciprocity and block proof. Checked the 16 colours, both minus-one blocks and the quadratic-field witnesses with CPython 3.12.3. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+              "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+              "locator": "Theorem (Reducible four-torsion test)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-ALL-FOUR-TORSION",
+          "title": "Mazur–Rubin at four without an image restriction",
+          "state": "proved",
+          "scope": "For elliptic curves over a number field, two-Selmer near-companionship and bounded absolute two-Selmer dimension difference on common twists are equivalent to four-torsion isomorphism. Near-companionship at any even n forces this isomorphism.",
+          "canonical_source": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses Yu for residual agreement and both irreducible cases at height one. The reduction from even moduli allows rational torsion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+              "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+              "locator": "Corollary (Mazur–Rubin at four)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+          "title": "Successive Cassels–Tate translations up to bounded rank",
+          "state": "proved",
+          "scope": "For an initial quadratic twist at a list of split odd good primes over a number field, at each of s successive steps the alternating translations (1) from pairs of distinct listed inertias are available above each prefix up to bounded codimension and rank, using s fresh auxiliary primes. The errors are uniform in the list and Selmer dimensions.",
+          "canonical_source": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof via local vanishing and simultaneous comparison of prime pairs. Auxiliary ramification may change the residual spaces.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+              "locator": "Lemma (Successive translations up to bounded error)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION",
+          "title": "Higher Selmer rank separation for reducible two-torsion",
+          "state": "proved",
+          "scope": "For elliptic curves over a number field with reducible residual module, agreement at 2^k and failure at 2^(k+1), k≥2, imply unbounded absolute differences of dimensions of the images of 2^k-Selmer in two-Selmer on common twists, even locally square on a prescribed finite set.",
+          "canonical_source": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_reducible_selmer.py",
+          "artifact_hash": "sha256:13d6cf9d2032a8d395130415d9da14e209bed5efe96f995a8f57cea439c192ef",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_reducible_selmer.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using the endomorphism filtration, constrained matrix completions and rectangular ranks. CPython 3.12.3 supplementary checks on 4,096 commutator tuples, nine algebras and 16 cross matrices. These do not verify the general proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+              "locator": "Theorem (Reducible higher separation)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
+          "title": "Two-power Selmer near-companions detect the next division level over number fields",
+          "state": "proved",
+          "scope": "For any number field, elliptic curves and fixed h≥1, near-companionship at 2^h is equivalent to Galois isomorphism at 2^(h+1). Near-companionship at any n divisible by 2^h implies that isomorphism. No residual-image restriction.",
+          "canonical_source": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Uses all lower subgroup sizes. No claim that bounded log-size difference at one higher level alone suffices for reducible image. All review obligations remain.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+              "locator": "Corollary (Two-power near-companions without an image restriction)."
             }
           ]
         },
@@ -167676,7 +167800,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+              "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
               "locator": "Corollary (Uniform Selmer height)."
             }
           ],
@@ -172057,10 +172181,10 @@
           "source": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md"
         },
         {
-          "node": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
-          "kind": "mathematical",
-          "question": "For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?",
-          "source": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md"
+          "node": "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER",
+          "kind": "verification",
+          "question": "Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument.",
+          "source": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
@@ -172651,6 +172775,7 @@
         "With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 the first exceptional family with local three-cycle is treated except for the small budget in (K). At conductor 88 the fixed-extension test fails by one. Independent review remains open.",
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
+        "For arbitrary elliptic curves over a number field, near-companionship at 2^h is equivalent to Galois isomorphism at 2^(h+1). The reducible argument uses lower Selmer ranks, allowing bounded errors from auxiliary primes. The written proof awaits independent review.",
         "The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.",
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
@@ -173004,6 +173129,7 @@
         "VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
         "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
         "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
+        "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER",
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
@@ -521130,7 +521256,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
             "locator": "Theorem (Single-height size test)."
           }
         ]
@@ -521148,7 +521274,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
             "locator": "Theorem (Rational quadratic twists)."
           }
         ]
@@ -521166,7 +521292,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
             "locator": "Theorem (Rational quadratic twists)."
           }
         ]
@@ -521184,7 +521310,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
             "locator": "Proposition (Witnesses at all four finite depths)."
           },
           {
@@ -521207,7 +521333,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
             "locator": "Corollary (Uniform Selmer height)."
           }
         ]
@@ -521215,21 +521341,85 @@
       {
         "id": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
         "title": "Surviving twists with rational two-torsion",
-        "scope": "For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?",
+        "scope": "For E/Q with rational two-torsion and h≥1 the surviving classes in the subgroup generated by −1 and the discriminant are exactly the twists giving Galois isomorphism at 2^(h+1), tested by the invertible intertwiner for the specified character. For non-CM curves apply Frengley Table 3.1.",
         "topic": "arithmetic",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
-            "locator": "Open question (Rational two-torsion)."
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
+            "locator": "Corollary (Rational two-torsion)."
+          },
+          {
+            "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+            "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+            "locator": "Consequences for twists and review boundary"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER",
+        "title": "Review the reducible Selmer proofs",
+        "scope": "Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+            "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+            "locator": "Checks and remaining scope"
+          },
+          {
+            "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+            "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+            "locator": "Consequences for twists and review boundary"
           }
         ],
-        "next_action": "Compare the surviving classes at primes not split in Q(i) and at transpositions. The trace-zero split-prime test does not distinguish them."
+        "next_action": "Check the quadratic old-place correction, comparisons (2) and (5), the rank-one estimates and simultaneous prescription (12). Replay the binary checker separately."
+      },
+      {
+        "id": "EXT-HECKE-YU-TWO-SELMER-NECESSITY",
+        "title": "Yu’s necessity at two",
+        "scope": "Yu, arXiv:1610.01195v2 Theorem 2. Two-Selmer near-companionship over a number field forces Galois isomorphism of two-torsion.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+            "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+            "locator": "Corollary (Mazur–Rubin at four)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST",
+        "title": "Frengley’s twist character and image criterion",
+        "scope": "Frengley, arXiv:2111.05813v2 Lemma 3.1 and Propositions 3.6–3.7. For a specified nonsquare twist and N>2 in characteristic zero the criterion is commutation and anticommutation on the two cosets. At powers of two at least four over Q in the non-CM case use Table 3.1 with the indicated index-two intersection.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+            "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+            "locator": "Consequences for twists and review boundary"
+          }
+        ]
       },
       {
         "id": "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
@@ -521244,7 +521434,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-            "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+            "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
             "locator": "Review boundary"
           }
         ],
@@ -814064,7 +814254,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Theorem (Single-height size test)."
         }
       },
@@ -814078,7 +814268,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Proposition (The unique character and the Cartan test)."
         }
       },
@@ -814095,7 +814285,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Theorem (Rational quadratic twists)."
         }
       },
@@ -814111,7 +814301,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Proposition (Witnesses at all four finite depths)."
         }
       },
@@ -814128,7 +814318,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Theorem (Isogeny for geometric pairs and rigidity at the exceptional values)."
         }
       },
@@ -814145,8 +814335,110 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Proposition (Cyclic cubic and reducible residual images)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-REDUCIBLE-FOUR-TORSION",
+        "premises": [
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
+        ],
+        "conclusion": "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+          "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+          "locator": "Theorem (Reducible four-torsion test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ALL-FOUR-TORSION",
+        "premises": [
+          "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+          "EXT-HECKE-YU-TWO-SELMER-NECESSITY",
+          "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+          "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+          "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+        ],
+        "conclusion": "ARITH-HECKE-ALL-FOUR-TORSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+          "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+          "locator": "Corollary (Mazur–Rubin at four)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+        "premises": [
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+          "locator": "Lemma (Successive translations up to bounded error)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-REDUCIBLE-HIGHER-SEPARATION",
+        "premises": [
+          "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+          "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+          "locator": "Theorem (Reducible higher separation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
+        "premises": [
+          "ARITH-HECKE-ALL-FOUR-TORSION",
+          "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION",
+          "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+          "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+          "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+        ],
+        "conclusion": "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+          "locator": "Corollary (Two-power near-companions without an image restriction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-RESOLVE-RATIONAL-TWO-TORSION-TWISTS",
+        "premises": [
+          "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
+          "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST",
+          "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
+          "locator": "Corollary (Rational two-torsion)."
         }
       },
       {
@@ -816472,7 +816764,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Corollary (Uniform Selmer height)."
         }
       },
@@ -816486,7 +816778,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "locator": "Corollary (Uniform Selmer height)."
         }
       },
@@ -938345,6 +938637,16 @@
                 "EXT-HECKE-LOCALISATION-LAGRANGIAN",
                 "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+              "locator": "Proof of realisation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+                "EXT-HECKE-SPLIT-KUMMER",
+                "ARITH-HECKE-REDUCIBLE-FOUR-TORSION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -939448,6 +939750,16 @@
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "locator": "Moving pairings with bounded losses and The equations on inertia",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+                "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -940327,6 +940639,15 @@
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "locator": "Moving pairings with bounded losses",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+                "EXT-HECKE-FOUR-SELMER-RADICAL"
               ]
             }
           ],
@@ -942433,6 +942754,24 @@
                 "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
                 "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+              "locator": "Corollary (Mazur–Rubin at four).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+                "ARITH-HECKE-ALL-FOUR-TORSION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "locator": "Corollary (Two-power near-companions without an image restriction).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+                "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS"
+              ]
             }
           ]
         },
@@ -942684,6 +943023,15 @@
               "nodes": [
                 "EXT-HECKE-YU-RESIDUAL-GROWTH",
                 "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+              "locator": "Corollary (Mazur–Rubin at four).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-YU-TWO-SELMER-NECESSITY",
+                "ARITH-HECKE-ALL-FOUR-TORSION"
               ]
             }
           ]
@@ -950299,7 +950647,7 @@
         {
           "id": "REF-HECKE-FRENGLEY-TWISTS",
           "title": "Congruences of elliptic curves arising from non-surjective mod N Galois representations",
-          "citation": "Sam Frengley, arXiv:2111.05813v2, Theorems 1.2–1.3, Propositions 3.6–3.7, Example 3.8, Lemma 4.1 and Proposition 4.4.",
+          "citation": "Sam Frengley, arXiv:2111.05813v2, Theorems 1.2–1.3, Lemma 3.1, Propositions 3.6–3.7, Example 3.8, Lemma 4.1 and Proposition 4.4.",
           "identifiers": {
             "arxiv": "2111.05813"
           },
@@ -950308,13 +950656,14 @@
             "https://arxiv.org/pdf/2111.05813#page=7",
             "https://arxiv.org/pdf/2111.05813#page=9",
             "https://arxiv.org/pdf/2111.05813#page=10",
-            "https://arxiv.org/pdf/2111.05813#page=13"
+            "https://arxiv.org/pdf/2111.05813#page=13",
+            "https://arxiv.org/pdf/2111.05813#page=6"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Checked the nonsplit construction, equations and prime-power exception clause with the CM isogeny argument. The two-adic subgroup classification and the underlying rational points are imported without a new Magma replay.",
+          "verification_basis": "Checked the nonsplit construction, equations and prime-power exception clause with the CM isogeny argument. The two-adic subgroup classification and the underlying rational points are imported without a new Magma replay. Checked Lemma 3.1 and the level and character rows of Proposition 3.7, including the intersection condition.",
           "uses": [
             {
               "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
@@ -950350,10 +950699,20 @@
               ]
             },
             {
-              "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-              "locator": "Open question (Rational two-torsion).",
-              "role": "context",
+              "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+              "locator": "The minus-one twist and Frengley's test",
+              "role": "mathematical_input",
               "nodes": [
+                "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST",
+                "ARITH-HECKE-REDUCIBLE-FOUR-TORSION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "locator": "Consequences for twists and review boundary",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST",
                 "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS"
               ]
             }
@@ -956322,6 +956681,32 @@
           ],
           "verification_basis": "Compared normality for finite tuples and weakly comeager uniformization in minimal Nairian models. The canonical model is not identified with those models. Inspected PDF SHA-256 acf23e6cf5b531f63f7507b54d6b6c47b9bebfdff2ec54c30e4c0be2273aeaa8.",
           "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-DKMV-RANKS",
+          "title": "Ranks of linear matrix pencils separate simultaneous similarity orbits",
+          "citation": "Harm Derksen, Igor Klep, Visu Makam and Jurij Volčič, arXiv:2109.09418, Lemma 5.1 and Theorem 5.2.",
+          "identifiers": {
+            "arxiv": "2109.09418"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2109.09418#page=11"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the two-sided rank test and the Hom equations in §5.1. The proof here uses all rectangular sizes and gives the finite-field argument directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+              "locator": "A remaining plane or full matrix algebra",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1312508,7 +1312893,7 @@
         },
         {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
-          "sha256": "9472fd1ef4e80dfb5863df09b17b68312bf7d6ae74b6093a9be62647909f51ee",
+          "sha256": "a2f480aa9cc39ed7d89df5446ce2737a136ee8232e0499ae7c0733aab44ee5ae",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
@@ -1312536,14 +1312921,17 @@
             "EXT-HECKE-SPLIT-KUMMER",
             "SRC-HECKE-TWO-POWER-SEPARATION",
             "ARITH-HECKE-UNIFORM-FREY-MAZUR",
-            "ARITH-HECKE-KUMMER-ISOGENY-CLASS"
+            "ARITH-HECKE-KUMMER-ISOGENY-CLASS",
+            "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+            "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
+            "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
             "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
             "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS"
           ],
-          "explanation": "Single-height size proof, quadratic twist tests, the geometric isogeny criterion and uniform Selmer height, with the reducible twist problem still open.",
+          "explanation": "Single-height size proof, quadratic twist tests, the geometric isogeny criterion and uniform Selmer height. The reducible twist criterion uses the general two-power proof.",
           "statements": [
             {
               "locator": "Theorem (Single-height size test).",
@@ -1312617,16 +1313005,136 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Open question (Rational two-torsion).",
-              "kind": "open question",
+              "locator": "Corollary (Rational two-torsion).",
+              "kind": "corollary",
               "line": 587,
-              "title": "Open question (Rational two-torsion).",
+              "title": "Corollary (Rational two-torsion).",
               "nodes": [
                 "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS"
               ],
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_REDUCIBLE_SELMER.md",
+          "sha256": "45f4b202b2ff7c2bf6b1904697e09838db6813599fed156ecfda26c17d7937f0",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+            "ARITH-HECKE-ALL-FOUR-TORSION",
+            "EXT-HECKE-YU-TWO-SELMER-NECESSITY"
+          ],
+          "dependencies": [
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+            "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+            "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+            "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST",
+            "ARITH-HECKE-SMALL-IMAGE-SELMER-TWISTS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER"
+          ],
+          "explanation": "Reciprocal graph matrices for both reducible images, the ordered product and even-modulus descent.",
+          "statements": [
+            {
+              "locator": "Theorem (Reducible four-torsion test).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (Reducible four-torsion test).",
+              "nodes": [
+                "ARITH-HECKE-REDUCIBLE-FOUR-TORSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Mazur–Rubin at four).",
+              "kind": "corollary",
+              "line": 20,
+              "title": "Corollary (Mazur–Rubin at four).",
+              "nodes": [
+                "ARITH-HECKE-ALL-FOUR-TORSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md",
+          "sha256": "d8be2f90bc52793537f0987d99d3bb88582bdc9b2aa1fd1f9611edc6bc940077",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
+            "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION",
+            "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
+            "EXT-HECKE-FRENGLEY-TWO-POWER-IMAGE-TEST"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+            "ARITH-HECKE-ALL-FOUR-TORSION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+            "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER",
+            "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS"
+          ],
+          "explanation": "Bounded-error translation and separation at all higher steps. Includes the unrestricted two-power corollary and rational twist criterion.",
+          "statements": [
+            {
+              "locator": "Theorem (Reducible higher separation).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem (Reducible higher separation).",
+              "nodes": [
+                "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Two-power near-companions without an image restriction).",
+              "kind": "corollary",
+              "line": 17,
+              "title": "Corollary (Two-power near-companions without an image restriction).",
+              "nodes": [
+                "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Successive translations up to bounded error).",
+              "kind": "lemma",
+              "line": 96,
+              "title": "Lemma (Successive translations up to bounded error).",
+              "nodes": [
+                "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_reducible_selmer.py",
+          "sha256": "13d6cf9d2032a8d395130415d9da14e209bed5efe96f995a8f57cea439c192ef",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-REDUCIBLE-FOUR-TORSION",
+            "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-REDUCIBLE-SELMER"
+          ],
+          "explanation": "Supplementary binary checks of the reciprocal blocks, commutator identities, translation span and Schur correction.",
+          "statements": []
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_frey_mazur_twists.py",

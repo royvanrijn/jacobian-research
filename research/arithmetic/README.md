@@ -3199,6 +3199,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact last Selmer levels 2, 4, 8, 16 and both exceptional trace obstructions | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Sharp 32-Selmer isogeny test for geometrically isogenous rational curves | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Quadratic twists with cyclic cubic or reducible two-torsion | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
+| Two-Selmer rank separation with rational two-torsion | Internal result | proved | [Source](HECKE_REDUCIBLE_SELMER.md) |
+| Mazur–Rubin at four without an image restriction | Internal result | proved | [Source](HECKE_REDUCIBLE_SELMER.md) |
+| Successive Cassels–Tate translations up to bounded rank | Internal result | proved | [Source](HECKE_REDUCIBLE_HIGHER_SELMER.md) |
+| Higher Selmer rank separation for reducible two-torsion | Internal result | proved | [Source](HECKE_REDUCIBLE_HIGHER_SELMER.md) |
+| Two-power Selmer near-companions detect the next division level over number fields | Internal result | proved | [Source](HECKE_REDUCIBLE_HIGHER_SELMER.md) |
 | Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Watkins divisibility for k+t+b ≥ 1+h2 with any number of completely split bad primes | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
 | Exact change of the congruence ideal under scalar level raising and the extra t+r factors over 431 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
@@ -3393,7 +3398,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Failure of the uniform fixed-extension Watkins test at conductor 88 | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Watkins bounds for inert cyclic cubic image and exceptional three-cycle blocks | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 
-**Computed obligations:** 303 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 303 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3649,6 +3654,7 @@ Scope limits:
 - With the stated preprint inputs, Watkins rank divisibility holds internally for all curves semistable up to twist at 2, without odd restrictions. For dyadic defects 3 and 6 the S3 bound is s(E)+β−1. Cyclic cubic image gives s(E)+ℓ−1 in both ranges. Inert cyclic cubic image gives s(E)+u−1 with u all odd additive primes. The remaining cyclic types are split at 2 with (e,n₂)=(8,5),(8,6),(24,3),(24,4),(24,6). For global S3 the first exceptional family with local three-cycle is treated except for the small budget in (K). At conductor 88 the fixed-extension test fails by one. Independent review remains open.
 - On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 - For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
+- For arbitrary elliptic curves over a number field, near-companionship at 2^h is equivalent to Galois isomorphism at 2^(h+1). The reducible argument uses lower Selmer ranks, allowing bounded errors from auxiliary primes. The written proof awaits independent review.
 - The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 - With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.
 - At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
@@ -3828,7 +3834,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
 - **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
 - **verification / open:** [Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.](HECKE_CYCLIC_CUBIC_SELMER.md) — VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS
-- **mathematical / open:** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](HECKE_FREY_MAZUR_TWISTS.md) — GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS
+- **verification / open:** [Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument.](HECKE_REDUCIBLE_HIGHER_SELMER.md) — VERIFY-ARITH-HECKE-REDUCIBLE-SELMER
 - **verification / open:** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](HECKE_FREY_MAZUR_TWISTS.md) — VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT
 - **verification / open:** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.](HECKE_KUMMER_BRAUER_DEPTH.md) — VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH

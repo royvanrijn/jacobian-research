@@ -585,15 +585,17 @@ for \(E\), hence invertible for \(A\). This gives nullities at least
 Finally apply (2) at every fixed height and replace \(d\) by \(ad\)
 to exchange the curves. \(\square\)
 
-**Open question (Rational two-torsion).**
+**Corollary (Rational two-torsion).**
 
-For \([M:\mathbb Q]\le2\), decide the surviving classes in (4) at
-each height. The identity always works and the discriminant twist
-works at height one by Frengley's Proposition 3.6. More generally
-Frengley's congruences give sufficient cases via Mazur–Rubin.
-Necessity of that extra digit in this residual range has not been
-shown here. In particular the sharp cutoff above is asserted under
-the stated image hypothesis.
+For \([M:\mathbb Q]\le2\), the classes in (4) giving \(N_h(E,E^a)\)
+are exactly those giving a \(2^{h+1}\)-congruence with that twist.
+This follows from the [two-power equivalence](HECKE_REDUCIBLE_HIGHER_SELMER.md)
+and gives the [matrix and subgroup tests](HECKE_REDUCIBLE_HIGHER_SELMER.md#consequences-for-twists-and-review-boundary).
+At height one, with full rational two-torsion, the minus-one twist works
+exactly when the product of consecutive root gaps is square by the
+[three-prime test](HECKE_REDUCIBLE_SELMER.md#the-minus-one-twist-and-frengleys-test).
+The single log-size criterion at arbitrary height remains restricted
+to the irreducible cases here.
 
 ## Review boundary
 
