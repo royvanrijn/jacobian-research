@@ -1,0 +1,880 @@
+# Watkins divisibility with odd additive reduction and quadratic twists
+
+For an elliptic curve \(E/\mathbf Q\) write \(s(E)=\dim_{\mathbf F_2}\operatorname{Sel}_2(E/\mathbf Q)\) and
+\(m_E\) for the least degree of a nonconstant rational map
+\(X_0(N_E)\to E\). Call \(E\) **semistable up to quadratic twist at 2**
+if its restriction to \(\mathbf Q_2\) has a quadratic twist with good or
+multiplicative reduction, allowing the trivial twist. Put \(\nu(E)=1\)
+for nonsplit multiplicative reduction at 2 with even minimal
+discriminant valuation and zero in all other cases.
+
+**Theorem (Odd additive primes and twists).**
+
+With the inputs below, if \(E[2]\) has image \(S_3\) and \(E\) is
+semistable up to quadratic twist at 2, then
+\[
+ v_2(m_E)\ \ge\ s(E)+\omega(N_E)-1-\nu(E).                         \tag{1}
+\]
+There are no restrictions at odd primes. In particular every quadratic
+twist of every semistable elliptic curve over \(\mathbf Q\) satisfies
+Watkins's rank divisibility, using Tang in the rational two-torsion case.
+For a curve with just one additive prime \(p\ge5\), (1) covers the entire
+absolutely irreducible case. A separate [cyclic bound](#cyclic-cubic-image)
+covers, in particular, the case of odd class number of the cyclic
+two-division field.
+
+This is an internal argument. It uses the preprint
+[OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
+(FM) and the [semistable proof](HECKE_WATKINS_SEMISTABLE.md) with its
+[good-reduction](HECKE_WATKINS_RAMIFIED_TWO.md) and
+[ordinary](HECKE_WATKINS_LOCAL_DEFECT.md) inputs. For nonzero rational
+two-torsion we take [Tang, v1, Theorem 1.1](https://hexagonmath.org/pdf/2611.00285v1#page=1)
+as a preprint input for rank at **all** conductors. This uses more than
+Proposition 4.6. Tang's last proof invokes Lemma 1.2 and Propositions
+6.4, 7.6 and 8.2. Neither preprint proof has been independently verified
+here. The general conjecture remains open in this account.
+
+[Allen, Theorem 1.2 and §§2.7, 4.6, 5.8](https://patrick-allen.github.io/research/watkins.pdf#page=2)
+allows odd additive primes when \(2\parallel N_E\), there is no rational
+two-torsion and every multiplicative valuation is odd. We keep his
+unrestricted odd additive places. One such place suffices to balance
+the integral presentation even when there is no ramified multiplicative
+prime. To handle twists we use Selmer classes of the **target** in this
+presentation for the **base**. This avoids charging for every unramified
+switch of splitness or for a change at the real place.
+
+## Comparison with unrestricted odd places
+
+Let \(F\) have image \(S_3\), \(4\nmid N_F\), and use its Tate lattice.
+Partition the odd bad primes as follows.
+
+* \(U\) consists of all additive primes, \(u=|U|\).
+* \(P,Q,R\) are multiplicative, with sizes \(k,t,r\). Write
+  \(n_p=v_p(\Delta_F)\). At \(P\) it is odd. At \(A=Q\cup R\)
+  it is even, with residual Frobenius a transvection at \(Q\)
+  and scalar at \(R\).
+* Put \(m_p=v_2(n_p)\) on \(A\). At \(R\), \(a(p)\) is the
+  largest depth at which inertia is trivial and Frobenius equals
+  \(a_p(F)I\) on torsion of that depth, i.e. on \(F[2^{a(p)}]\).
+  The Tate matrix gives \(1\le a(p)\le m_p\).
+
+Let \(C\) be the strict fixed-cyclotomic-determinant global problem
+with one chosen Frobenius root per prime of \(A\), the variable signs
+at \(P\), the odd real condition, and the dyadic chart specified below.
+Allow ramification just at these places and \(U\), imposing **no**
+further equation or mark at \(U\). Write \(B\) for its quotient new
+at \(A\), allowing both signs. For an augmented finite flat algebra \(D\)
+with character \(\lambda\), put \(J=\ker\lambda\),
+\(\Phi_D=J/J^2\), \(\eta_D=\lambda(\operatorname{Ann}_D J)\) and
+\(e_D=v_2(\eta_D)\).
+
+**Proposition (Full Hecke quotient with odd additive places).**
+
+For \(U\ne\varnothing\), with FM the ring \(C\) is a finite flat parameter cut receiving an
+augmentation-preserving surjection from the full local Hecke algebra
+at level \(N_F\). The same parameters work after any subset of the
+new conditions at \(A\), and
+\[
+                  v_2(m_F)\ge e_C=e_B+\sum_{p\in A}m_p .              \tag{2}
+\]
+For \(U=\varnothing\) we only need the corresponding parameter and
+length conclusions of the squarefree proofs.
+
+*Proof.* Take \(U\ne\varnothing\). Use the
+[marked odd factors and the signed multiplicative chart](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
+At good 2 use the [two unramified ordinary charts](HECKE_WATKINS_LOCAL_DEFECT.md#the-two-dyadic-charts)
+or the [ramified ordinary or supersingular chart](HECKE_WATKINS_RAMIFIED_TWO.md#the-local-problems).
+All use the actual residual module and framing. Each dyadic ring is
+flat Cohen–Macaulay of relative dimension four. An ordinary mark is
+the unramified unit root, a multiplicative mark is the unramified
+sign, and supersingular points have the integral crystalline trace.
+We do not first lower to a minimal tame level.
+
+### The equation count
+
+Let \(T=\{2,\infty\}\cup P\cup A,\ S=T\cup U,\ L=\operatorname{ad}^0 F[2]\).
+Use one global frame. With the **entire** local equations at \(T\)
+already imposed the product has relative dimension
+\(4+2+3(k+t+r)=3|T|\). Set
+\(g=\dim\ker(Z^1(G_{\mathbf Q,S},L)\to\bigoplus_T Z^1(G_v,L))\).
+Use \(g\) relative variables by complete Nakayama. The marks are part of
+the local data, so a change of a mark is never invisible here.
+
+In a small pushout of the relation space, the two successive obstructions
+are the global multiplication defect in the kernel of restriction on
+\(H^2\) to \(T\), then a matching discrepancy in the cokernel on \(Z^1\)
+to \(T\). The [integral pushout proof](HECKE_WATKINS_LOCAL_DEFECT.md#finiteness-and-the-integral-comparison)
+applies with the signs already imposed. Set-theoretic lifts have fixed
+determinant, prescribed local lifts are representations, and a compatible
+lift would kill the tested relation since no relative variable has a
+linear relation. This counts equations over singular local rings too.
+
+Restriction on \(H^2\) to \(T\) is **surjective**. In the Poitou–Tate
+last map the summand at any one place of \(U\) surjects onto the dual
+of the global invariants of \(L^\vee(1)\), by duality and injectivity
+of restriction in degree zero. It can therefore cancel the sum of any
+prescribed local invariants at \(T\). Use the same truncated Euler
+characteristics as in the [variable-sign calculation](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/balanced-signs.tex)
+(Milne, *Arithmetic Duality Theorems*, I.2.8, I.4.10, I.5.1).
+With \(\chi_*=h^0-h^1+h^2\), the global value \(h^0_\infty-3\)
+is the sum over \(T\) since the deleted odd terms are zero.
+Using \(\dim Z^1=3-h^0+h^1\) gives
+\[
+ \dim\ker H^2+\dim\operatorname{coker} Z^1
+       =g+3(|T|-1)+\chi_{\rm glob}-\sum_T\chi_v=g+3(|T|-1).
+\]
+Removing the frame costs three by absolute irreducibility. Hence at
+most \(g+3|T|\) equations suffice, including when \(k=0\).
+
+### Finiteness and generic comparison
+
+For clarity about the FM input, assume a positive-dimensional special
+fibre, and take a normalized curve over a finite residue extension.
+Its trace varies by the [matrix-basis and monic mark argument](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
+Use the allowed odd set \(P\cup A\cup U\) in FM §§6–7. The seed can
+be the modular form of \(F\), even if it has CM. Only a **cuspidal
+seed** is used in the first paragraph of FM §7.4. Its base change
+stays cuspidal over the chosen totally real fields by regularity
+(FM Lemma 4.6), also because a CM inducing field is imaginary.
+We do not apply the family assertion of Theorem 7.1 to a vertical
+component or to a CM target.
+
+Specifically, choose the fields in Proposition 6.1 and §7.2 with
+(39). The residue stays absolutely irreducible, with no auxiliary
+lines. Proposition 4.4 gives seed dimension at least \(1+2d_A\)
+over the first field of degree \(d_A\). Imposing characteristic two
+and one residual Frobenius trace per allowed odd place leaves dimension
+greater than \(d_A\), since their number is bounded independently of
+the degree. Lemmas 3.8–9 and the selection in §7.4 give the required
+**non-virtually-solvable curve** with finite images at those places.
+After restriction, Lemmas 7.4–5 propagate to every component through
+the transverse residual fibre, including our family with marks
+forgotten. Thus after further solvable totally real base change split
+at 2 the trace is supported on completed forms of fixed tame level.
+It stays nonconstant by the monic trace-of-a-power identity.
+
+The exclusions there are local at 2. In the signed case the central
+pseudo is constant and FM Proposition 4.2 gives a contradiction.
+For ordinary reduction use the [scalar-block proof](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
+for trace \(\alpha+\alpha^{-1}\) on Frobenius and unramified
+semisimplification, including ramified extensions of the characters.
+For supersingular reduction use [crystalline support and compact coinvariants](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-support-in-completed-forms).
+Neither argument requires a condition on an odd local component after
+propagation. This proves special-fibre finiteness. The count now cuts
+a flat Cohen–Macaulay product by parameters, proving finite flatness.
+Replacing a full marked factor by its new quotient preserves its
+dimension and Cohen–Macaulay property and only takes a quotient of
+the finite special fibre. The same equations therefore work.
+
+At every characteristic-zero point FM Theorem 1.1 gives a weight-two
+newform with trivial character by the determinant and dyadic weights.
+Use [Saito, Theorems 0–2](sources/saito-hilbert-0612077.pdf) for local
+compatibility and purity. At 2 the good chart gives exponent zero.
+The signed chart forces exponent one since a crystalline point there
+would have eigenvalue \(\pm3\). At \(P\cup A\) the exponent is one
+or zero as prescribed by the nilpotent. At each \(p\in U\) the Swan
+conductor is the same as for \(F\). Indeed wild inertia is pro-\(p\)
+and the reduction kernel is pro-two. The ranks of invariants of all
+positive ramification groups are preserved by averaging over their
+finite odd images. The remaining conductor term is at most two,
+attained for \(F\) since it is additive. This includes wild reduction
+at 3. Thus every point has level dividing \(N_F\). At \(U\) send
+\(U_p\) to zero. If the exponent drops to one or zero, take the
+\(p\)-depleted old vector, respectively
+\(f-a_pf(pz)\) or \(f-a_pf(pz)+p f(p^2z)\), possible because
+\(p^2\mid N_F\). These choices commute for distinct primes.
+
+We must also handle infinitesimal points. For a characteristic-zero
+representation \(W\) at an odd place every adjoint class is unramified.
+Indeed local duality and the Euler formula give dimension
+\(h^0(\operatorname{ad}W)+h^0(\operatorname{ad}W(1))\), of which
+the first term is the unramified dimension. The second vanishes.
+With finite inertia this follows from equal Frobenius absolute values.
+For special type, untwist to a nonsplit extension of \(1\) by \(\chi\)
+with nonzero monodromy. A map to its cyclotomic twist must kill the
+subline (the twisted quotient cannot split off), then vanish on the
+quotient. At good 2 use the [crystalline infinitesimal argument](HECKE_WATKINS_RAMIFIED_TWO.md#generic-fibre-and-the-integral-order).
+At multiplicative 2 use [the unit adjustment by diagonal conjugation](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
+The global differences therefore lie in adjoint \(H^1_f\).
+
+[Newton–Thorne, Theorem 5.4](https://arxiv.org/pdf/1912.11265#page=41)
+covers **all** these points. A CM form cannot have nonzero monodromy
+at 2. At good 2 its imaginary quadratic inducing field is unramified
+there, since the inducing permutation character is detected on the
+two lines of the induced representation at an auxiliary prime away
+from 2 and inertia acts trivially. Every imaginary quadratic subfield
+of \(\mathbf Q(\mu_{2^\infty})\) ramifies at 2. Thus part (2) applies
+in the CM case and part (1) otherwise. Trace zero is a direct summand
+in characteristic zero.
+
+Inducting on the Artin layers now makes the representation constant
+up to conjugation. The only possible infinitesimal marks are old
+quadratic roots at \(A\). The good ordinary root is simple by its
+unit valuation and the supersingular trace is a function of the
+crystalline representation. For an omitted prime of \(A\) the two
+old translates realize the entire quadratic algebra of \(U_p\),
+even at a repeated root, by the companion matrix in the
+[squarefree proof](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
+The translates of the jointly depleted form are still independent
+by initial terms. Thus every full Hecke relation holds on every
+Artin factor and, by flatness, integrally. Good traces generate
+together with marks by absolute irreducibility and Chebotarev.
+The marks are in the image, using Hensel for the ordinary unit
+root of \(X^2-T_2X+2\). This gives the asserted surjection.
+
+The [nonprincipal cut proof](HECKE_WATKINS_SEMISTABLE.md#changing-the-odd-conditions)
+uses just the full factor at the changed prime, the other
+Cohen–Macaulay factors and common parameters. It gives the factor
+\(n_p\) in the congruence ideal for each prime of \(A\). The
+augmentation is isolated generically since every such prime is
+new at \(F\). An annihilator descends under a surjection. Apply
+[Agashe–Ribet–Stein, Theorem 2.1 and Remark 5.3](sources/agashe-ribet-stein-modular-degree-congruences.pdf)
+at \(4\nmid N_F\) to obtain (2) for the optimal curve, hence the
+inequality for every target by factorization through it. \(\square\)
+
+## Selmer classes of a different twist
+
+Take \(E=F^{(D)}\), where \(D\) is a fundamental discriminant
+(including 1). Identify both two-torsion modules with \(V\). Let
+\(G\) be the odd primes dividing \(D\) of good reduction for \(F\),
+\(H\) those dividing \(D\) of multiplicative reduction for \(F\).
+Here assume that no prime of \(U\) divides \(D\). Put
+\[
+ d_p=\dim V^{G_{\mathbf Q_p}},\quad
+ L=\sum_{p\in G}d_p+|P\cap H|,\quad
+ w=k+t+r+u,\quad h=v_2(D)\in\{0,2,3\}.
+\]
+Thus \(d_p=\dim F(\mathbf F_p)[2]\) at odd good primes.
+For ease of comparison the following local costs are **upper bounds**.
+
+| Place | Direct cost in an upper bound for \(s(E)-s(F)\) | Cost in the base tangent calculation |
+|---|---:|---:|
+| Odd good, unramified twist | 0 | 0 |
+| \(G\) | \(d_p\) | \(d_p\) |
+| \(P\) | 0 if unramified, at most 1 otherwise | same |
+| \(Q\) | at most 1 | at most 1 |
+| \(R\) | at most 2, at most 1 if unramified | 0 |
+| \(U\) | at most \(d_p\) | 0 |
+| 2 | at most \(1+d_2\) | see below |
+| Real | at most 1 | 0 |
+
+For the middle column one can always use the dimension of the new
+Kummer space modulo its intersection with the old one. Localizing
+the new Selmer group into these quotients has kernel contained in
+the old group. The open pro-\(p\) subgroup at odd primes gives
+dimension \(d_p\), the formal open subgroup at 2 gives \(1+d_2\),
+and the component group gives the real bound. At odd good places
+unramified twists give the same unramified space by good reduction
+and dimension. At \(P\) the unramified space has dimension one
+and is the Kummer space for either multiplicative sign by the
+[Tate calculation](HECKE_WATKINS_SEMISTABLE.md#tangents-after-the-odd-cuts).
+At split residual primes \(R\) the two multiplicative signs share
+the line with \(w_p=z_p=0\) in the
+[local equations](HECKE_WATKINS_SPLIT_PRIMES.md#the-local-equations).
+The direct column can spend too much at primes outside the support.
+
+**Lemma (Twisted tangent estimate).**
+
+For the base \(F\) with the comparisons just given, put
+\[
+ \kappa_2=\begin{cases}
+ -1& F\text{ good at }2,\\
+ -\nu(E)& F\text{ multiplicative at }2,\ h=0,\\
+ 0& F\text{ multiplicative at }2,\ h>0 .
+ \end{cases}
+\]
+Then
+\[
+        v_2(m_F)\ge s(E)-L-\mathbf1_{h>0}(1+d_2)+w+\kappa_2.            \tag{3}
+\]
+
+*Proof.* Kill localization at \(G\) and \(P\cap H\), and also at
+2 if \(h>0\). These cost at most the displayed losses. The remaining
+classes are unramified off \(S\). At \(Q\) impose zero pairing with
+the fixed toric point of \(F\), at cost at most \(t\) in total
+since \(d_q=1\), even if the twist is additive there. At \(R,U\)
+and infinity take every localization. This use of infinity only
+requires a real **deformation** satisfying the odd trace equation.
+At scalar conjugation trace zero follows from fixed determinant to
+first order, and at a transvection the involution relation makes the
+cocycle value commute with it, also giving zero trace variation.
+
+Choose linear cocycle representatives and lift by the equivariant
+linear section \(v\mapsto I+N_v\) for
+\(v\ne0\), zero at zero, with \(N_v(x)=\langle x,v\rangle v\).
+The three \(N_v\) sum to \(I\) and their classes exhaust the
+nonzero elements of \(\operatorname{ad}^0 V/\mathbf F_2 I\).
+This splits off \(V\), called the plane below. A lifted cocycle
+\(Z\) gives the deformation \((I+\xi Z)\bar\rho\), \(\xi^2=0\).
+Add arbitrary scalar characters supported on \(-1,2,P,A,U\).
+At \(P\) the plane class is unramified. At \(Q\) the cocycle takes
+values in the toric line, and prescribe its inertia coefficient
+as the scalar inertia bit, making the matrix variation there
+nilpotent in that line. This suffices in the cyclic Frobenius chart
+and the sign is free. At \(R\) both matrices vanish residually,
+so their minor equations have zero derivatives and the sign is
+free. See [the tangent construction](HECKE_WATKINS_SEMISTABLE.md#tangents-after-the-odd-cuts)
+for the basis changes. There are \(k+r+u+2\) scalar dimensions
+left and \(t+r\) free odd marks. The extra \(u\) characters do
+not impose extra plane tests. Strict conjugacy loses at most one
+dimension, from matrices modulo trace-zero matrices.
+
+Here are the dyadic changes to this count, **including** dyadic
+defect. When \(h=0\), use the local Kummer class for \(E\).
+At good ordinary reduction the connected line is unchanged by
+unramified twisting, as is the finite flat two-torsion by descent
+(\([-1]\) acts trivially). At supersingular reduction the
+[Kummer line computation](HECKE_WATKINS_RAMIFIED_TWO.md#the-local-problems)
+applies with the same residual identification. At multiplicative
+reduction the Tate parameter and toric point are unchanged, with the
+splitting sign taken on \(E\). When \(h>0\) the local plane class
+has already been killed, so use zero up to a local coboundary.
+
+* At good scalar 2 retain unit scalar characters and one free mark.
+  All plane entries are unit characters by flat Kummer theory
+  (the connected–étale sequence splits integrally when the generic
+  module splits, by extension of the rational section over the DVR).
+  The four-column depth-one cone costs two in defect. The net is
+  \(-1+1-2=-2\).
+* At good unramified nonscalar 2 kill the connected pairing, an
+  unramified bit. Retain unit scalars and prescribe their inertia bit
+  using \(-1\) to cancel the diagonal on inertia. With the free mark
+  the change is at least \(-1-2+1=-2\), by the
+  [ordinary binary test](HECKE_WATKINS_LOCAL_DEFECT.md#the-two-dyadic-charts).
+  At ramified ordinary 2 kill the same pairing and retain unit
+  scalars. The [ramified test](HECKE_WATKINS_RAMIFIED_TWO.md#ramified-ordinary-chart)
+  allows both unit diagonals, giving at least \(-2\).
+* At supersingular 2 lift the local plane line through the crystalline
+  tangent. Correct the scalar difference modulo the unramified sign
+  by \(-1,2\), costing at most two. The sign is a full-matrix
+  coboundary, as in the [good dyadic proof](HECKE_WATKINS_RAMIFIED_TWO.md#proof-of-the-degree-bound).
+* At multiplicative 2 the toric pairing test costs at most
+  \(\nu(E)\) for \(h=0\), and nothing further for \(h>0\).
+  When nonscalar, the unramified sign and shear against three
+  character equations cost at most one more. When scalar, add one
+  mark. Divide the five dyadic pivot rows by two. They cost at most
+  three dimensions on the upper triangular subspace, restore five
+  in length and subtract four in defect. The additional change is
+  \(1-3+5-4=-1\), by the [five-row calculation](HECKE_WATKINS_SEMISTABLE.md#the-five-dyadic-rows).
+
+Thus the dyadic change is at least \(\kappa_2-1\). At each \(p\in R\)
+the [determinantal cut lemma](HECKE_WATKINS_LOCAL_DEFECT.md#defect-of-a-determinantal-presentation)
+adds \(3(a(p)-1)\) to the binary nullity bound by row division
+and subtracts \(2a(p)\) for defect. Those divided rows still
+vanish modulo two, so this is simultaneous with the dyadic estimate.
+Combining with (2), after the initial localization losses we gain
+at least
+\[
+ -t+(k+r+u+2)+(t+r)-1+(\kappa_2-1)
+   +\sum_Q m_q+\sum_R(m_p+a(p)-3)
+ \ \ge\ w+\kappa_2 .
+\]
+This uses \(m_q\ge1\) and \(m_p+a(p)\ge2\). For squarefree base
+the same calculation uses the parameter cuts of the original
+odd and even proofs, with only the input plane classes changed.
+This proves (3). \(\square\)
+
+## Degree change and proof of the theorem
+
+**Lemma (Primewise degree comparison).**
+
+Keep \(4\nmid N_F\), \(E=F^{(D)}\), \((D,\prod_{p\in U}p)=1\).
+Here either transitive residual image is allowed. Then
+\[
+ v_2(m_E)-v_2(m_F)=2v_2(c_E)+\sum_{p\in G} g_p+
+             \sum_{p\in H}v_2(p^2-1)+g_2,                            \tag{4}
+\]
+where \(c_E\) is the Manin constant for a least-degree map,
+\(g_p=v_2((p-1)((p+1)^2-a_p(F)^2))\), and \(g_2=0\) if \(h=0\).
+For \(h>0\),
+\[
+ g_2=2h-3+\frac{v_2(\Delta_E)-v_2(\Delta_F)}6+
+ \begin{cases} v_2(9-a_2(F)^2)&F\text{ good at }2,\\
+                0&F\text{ multiplicative at }2 .
+ \end{cases}                                                        \tag{5}
+\]
+In particular \(g_2\ge3\) for \(h>0\), and \(g_2\ge6\) in the
+good ordinary case.
+
+*Proof.* The Manin constants are integral by expansion at the smooth
+Tate cusp. Also \(v_2(c_F)=0\) by [Česnavičius, Theorem 1.2](sources/cesnavicius-manin-semistable.pdf)
+at the optimal quotient. A least-degree isogeny from that quotient
+is cyclic (otherwise divide out full prime torsion) and has odd degree
+because a rational cyclic kernel of even order gives rational
+two-torsion, also on the dual side. Its differential multiplier is
+a dyadic unit by the dual isogeny. Multiplicity one at exact level
+gives factorization through the optimal quotient. These arguments
+also explain the use of (2) for the lattice of \(F\).
+
+[Esparza-Lozano–Pasten, Lemmas 2.1–3 and (2.4)](https://arxiv.org/pdf/2102.04185#page=2)
+give the degree in terms of the squared Petersson norm, differential
+and Manin constant. Lemma 2.2 alone gives an inequality with a
+possible loss of one. Use the actual unfolding in
+[Tang, Proposition 5.4, (5.7)–(5.8)](https://hexagonmath.org/pdf/2611.00285v1#page=25).
+Its torsion hypothesis enters only the subsequent estimates on \(a_p\). The area contribution to the ratio of
+\(m/c^2\) is \(|\Delta_E/\Delta_F|^{1/6}\), by the weights of
+a minimal differential and discriminant. Unramified local twists
+preserve conductor, squared coefficients and minimal discriminant
+valuation. A ramified character of conductor exponent \(b\) changes
+either unramified or special type to exponent \(2b\), since both
+Weil characters on inertia are then ramified and no inertia-fixed
+term remains. The new coefficient series at that prime is 1.
+
+The norm ratio is the level-index ratio times the ratio of the
+residues of the squared-coefficient series at 2. At a good prime the
+old local series at \(X=p^{-2}\) is
+\((1+pX)/((1-pX)((1+pX)^2-a_p^2 X))\) by the Hecke recurrence.
+At a multiplicative prime it is \((1-X)^{-1}\). The index ratios
+are \(p^{2b-1}(p+1)\) and \(p^{2b-1}\), respectively. Dividing
+by the old series gives
+\[
+ p^{2b-3}(p-1)((p+1)^2-a_p^2),\qquad p^{2b-3}(p^2-1).
+\]
+This proves (4)–(5), including the dyadic denominator.
+
+For good \(F\), the new discriminant valuation is positive, congruent
+to \(6v_2(D)\bmod12\) by twisting and scaling. Hence the area term
+is at least 2 for \(h=2\) and 1 for \(h=3\). At ordinary 2,
+\(a_2=\pm1\). For multiplicative \(F\), \(c_4(F)\) is a unit.
+The discriminant increment is three times the new \(c_4\)-valuation,
+which is \(2h\bmod4\). It is positive by additive reduction, and
+cannot be 2 since \(c_4=b_2^2-24b_4\) is odd or divisible by eight
+on an integral model. This gives at least 2 and 3 respectively
+for the area term. \(\square\)
+
+For \(p\in G\), the two factors \(p+1\pm a_p\) are the orders
+of the curve and its nonsquare twist over \(\mathbf F_p\).
+Both are divisible by \(2^{d_p}\). Thus
+\[
+       g_p\ge1+2d_p,\qquad v_2(p^2-1)\ge3\quad(p\in H).
+\]
+In particular a new prime with order-three Frobenius may give
+just one power, but costs no local Selmer dimension. The old
+multiplicative primes in \(H\) cost at most one **extra** each in
+(3). No real loss is needed. If \(h>0\) at good 2, the gain covers
+\(1+d_2\) plus the one new conductor prime. Indeed \(d_2=0\) in the
+supersingular case and \(d_2\le2\) otherwise. At multiplicative 2
+it covers \(1+d_2\) and the prime was already counted.
+
+It follows from (3)–(5) that (1) holds whenever \(F\) has image
+\(S_3\) and \(D\) satisfies the hypotheses of (4). In fact there is
+an additional \(\sum_G d_p+2|H|\) on its right. This includes
+\(D=1\), twists supported only on bad primes, and \(D=-4,8,-8\).
+For an arbitrary curve as in (1), untwist at 2 by one of \(1,-4,8,-8\), which exhaust the local quadratic characters modulo unramified ones.
+Use that base and twist back. If \(\nu(E)=1\), there is an odd bad
+prime, by the [squarefree image lemma](HECKE_WATKINS_SEMISTABLE.md#reduction-to-multiplicative-two)
+when no odd additive prime exists. The global Kummer injection
+\(E(\mathbf Q)/2E(\mathbf Q)\hookrightarrow\operatorname{Sel}_2(E)\)
+gives \(s(E)\ge\operatorname{rank} E(\mathbf Q)\), so (1) implies
+the rank assertion.
+For every twist of a semistable curve with trivial rational two-torsion
+the same image lemma gives \(S_3\), unchanged by twisting. The other
+branch follows from Tang's Theorem 1.1. This proves the theorem.
+
+## Cyclic cubic image
+
+There is another source of a factor of two independent of the
+deformation comparison.
+
+**Proposition (Full Atkin–Lehner factor for real two-division).**
+
+If \(E[2]\) is irreducible over \(\mathbf F_2\), all its points are
+real and \(v_2(N_E)\ne2\), then
+\[
+                           v_2(m_E)\ge\omega(N_E).                     \tag{6}
+\]
+The same conclusion holds when \(v_2(N_E)=2\) if \(W_4\) has positive
+sign.
+
+*Proof.* Let \(W\) be the Atkin–Lehner group of order \(2^{\omega(N_E)}\).
+For a modular map normalized at infinity use
+[Tang §1.2, (1.1)](https://hexagonmath.org/pdf/2611.00285v1#page=3).
+It follows also by comparing differentials that \(w\) acts on the
+target by its eigen-sign followed by translation by the image of
+\(w\infty\), a rational torsion point by Manin–Drinfeld. Positive
+involutions therefore act trivially, and all negative ones act by
+the same reflection. Translate the map by minus half of that
+translation, possible over \(\mathbf Q\) since the torsion has odd
+order. Now every element acts by its sign.
+
+Take the geometric fibre over a nonzero two-torsion point \(T_0\).
+It is \(W\)-stable. A negative element fixing a point there cannot
+fix a cusp. Indeed a representative of \(W_d\) times a level matrix
+has integer entries, determinant \(d>1\) and trace divisible by \(d\).
+A rational eigenline would give integer eigenvalues of the same sign
+with absolute values \(a,b\), so \(1/a+1/b\) is integral. This forces
+\(a=b=2\) and \(d=4\), excluded for negative elements here.
+
+An interior fixed point is imaginary quadratic by the fixed-point
+equation. Its field of definition is contained in the ring class
+field of conductor \(N_E f\) over the CM field, where \(f\) is the
+conductor of the source CM order. Indeed [Clark–Saia, Proposition 6.1](https://arxiv.org/pdf/2212.13327#page=21)
+provides a model over that field with all cyclic subgroups of order
+\(N_E\) defined, including at the exceptional \(j\)-values. The
+ring class field is Galois over \(\mathbf Q\) with conjugation
+acting by inversion on the abelian part
+([Clark §2.5, (5) and p. 16](https://arxiv.org/pdf/2212.13316#page=16)).
+Its totally real Galois subextensions thus have elementary abelian
+two-group. It cannot contain \(\mathbf Q(T_0)\), whose normal closure
+is totally real of degree divisible by three. This contradicts
+rationality of the translated map.
+
+Every stabilizer in the fibre therefore acts trivially on the map.
+Its order divides the ramification index by factorization through
+the positive quotient. Multiplying by the orbit size shows each
+orbit contributes a multiple of \(|W|\) to the degree. \(\square\)
+
+**Theorem (Cyclic cubic class criterion).**
+
+Let \(K=\mathbf Q(E[2])\) be cyclic cubic and suppose \(E\) is
+semistable up to quadratic twist at 2. Let \(\ell\) count the
+finite primes ramified in \(K\), \(h_K=\dim\mathrm{Cl}(K)[2]\),
+and let \(\sigma\) be 1 if there is a unit with mixed real signs,
+0 otherwise. Then
+\[
+           v_2(m_E)-s(E)\ \ge\ \ell-2-h_K+\sigma .                    \tag{7}
+\]
+In particular odd class number suffices for Selmer divisibility.
+There is an ideal-class improvement described below.
+
+*Proof.* The field is real. It cannot ramify at 2 by the tame
+Frobenius relation. It ramifies somewhere by Minkowski, and every
+ramified prime is additive by Tate uniformization. At an odd additive
+prime unramified in \(K\), the curve becomes semistable by quadratic
+twist. For potentially multiplicative reduction this is Tate
+uniformization. For potentially good reduction the finite inertia
+image on the 2-adic Tate module lies in \(1+2M_2(\mathbf Z_2)\).
+Its square lies in the torsion-free level-four kernel (by successive
+squaring). Determinant one forces it into \(\{\pm I\}\). The
+nontrivial inertia character is the unique tame quadratic one,
+so a ramified quadratic twist gives good reduction.
+
+Untwist at all these primes and at 2 to get \(F\) with exactly
+\(\ell\) odd additive primes and \(4\nmid N_F\). Use the product
+of the signed odd prime discriminants and the required dyadic
+character. Other local changes are unramified. Write \(r\) for the
+number of odd multiplicative primes of \(F\) and \(\delta=1\)
+if \(F\) is multiplicative at 2, zero otherwise. All multiplicative
+primes split completely in \(K\) since their local images have
+order at most two. At good 2 supersingularity is impossible by the
+[local splitting field](HECKE_WATKINS_RAMIFIED_TWO.md#the-local-problems),
+and the ordinary local image also has order at most two. In particular
+2 splits completely.
+
+Use the square-norm description of \(H^1(\mathbf Q,V)\) by the
+even triples in the permutation module and Shapiro, as in the
+[local equations](HECKE_WATKINS_SPLIT_PRIMES.md#the-local-equations).
+At a ramified prime the norm forces even valuation since it is
+totally ramified. Good odd primes away from the twist contribute
+no valuation, and good 2 without ramified twist contributes none
+by flat Kummer theory and the split connected–étale sequence.
+At a multiplicative prime with unramified twist the valuation
+vector has at most one bit, zero at the toric coordinate and equal
+at the other two. Indeed pairing with the toric point is unramified
+by the norm calculation, also at 2, and the total parity is even.
+An odd good prime in \(G\) contributes at most \(d_p\) bits
+(zero if inert), an odd prime in \(H\) at most two in total, and
+a ramified dyadic twist at most two in total. These last bounds
+use just the even triples. Thus the valuation image has dimension
+at most
+\[
+       r+\delta+\sum_G d_p+|H|+(2-\delta)\mathbf1_{h>0}.
+\]
+One may subtract the rank in \(\mathrm{Cl}(K)/2\) of the map
+sending the allowed parity vectors to the classes of their ideal
+products. Indeed a principal ideal gives zero there. For this
+refinement use the actual vector spaces just described, before
+the class constraint.
+
+The kernel maps by halving the principal divisor into
+\(\mathrm{Cl}(K)[2]\), with unit kernel of dimension at most
+\(2-\sigma\). Dirichlet gives two norm-positive unit dimensions
+modulo squares. If mixed signatures occur their cyclic translates
+span the even sign plane, whereas the real Kummer image is just
+a line. This proves the claimed upper bound for \(s(E)\) by addition.
+On the other side (6) gives \(v_2(m_F)\ge\ell+r+\delta\).
+The increments in (4) cover all twist costs, proving (7).
+In fact the surplus beyond (7) includes at least
+\(\sum_G(1+d_p)+2|H|+(1+\delta)\mathbf1_{h>0}\).
+
+If \(h_K=0\) then \(\sigma=1\). Indeed, suppose all norm-positive
+units are totally positive. Their three dyadic unit bits modulo
+4 form a cyclically invariant subspace of the even plane. It is
+totally isotropic for the dot product by Hilbert reciprocity.
+The odd places pair units trivially, the real signs are positive
+and the dyadic Hilbert symbol on odd units is the product of their
+mod-four bits in additive notation. The plane is irreducible
+under cycling and is not totally isotropic. Thus every such unit
+is \(1\bmod4\) at all dyadic places. A nonsquare one gives a
+nontrivial everywhere unramified quadratic extension split at
+infinity (at 2 use \(Y^2+Y=(u-1)/4\)). This contradicts odd class
+number by class field theory. \(\square\)
+
+For example, consider \(y^2+xy=x^3+x^2-4x-4\).
+Here \(c_4=217,\ \Delta=62^2\), so there is multiplicative
+reduction with \(n_2=2\) and additive type II at 31.
+The cubic \(4x^3+5x^2-16x-16\) is irreducible modulo 3 with
+square discriminant over \(\mathbf Q\). For a root \(z\) of
+\(g=z^3-z^2-10z+8\), substitution gives a root
+\(z^2/4-z/2-2\) of the first cubic. Thus \(g\) defines \(K\).
+Its polynomial discriminant is \(62^2\) and 2 splits, so the
+field discriminant is \(31^2\) (the field is nontrivial and
+unramified outside 31). The ideal class bound is \(2\cdot31/9<7\).
+The polynomial has no root modulo 3 or 5, and \(g(-3)=2\)
+makes one prime over 2 principal, hence all three by conjugacy.
+This proves odd class number by hand. The conductor is \(2\cdot31^2\)
+and the argument gives \(s(E)\le2\le v_2(m_E)\).
+
+### Cyclic image with additive two of any type
+
+A weaker variant needs no comparison at 2. Suppose \(K\) is cyclic
+cubic and 2 is additive. Let \(u_i,u_s\) count the odd additive
+primes inert and split in \(K\), respectively. Let \(x=1\) if
+\(v_2(N_E)=2\) and \(W_4\) has negative sign, zero otherwise.
+Then
+\[
+       v_2(m_E)-s(E)\ge
+         \ell+u_i-u_s-1+\sigma-d_2-h_K-x.                           \tag{7a}
+\]
+Indeed work on \(E\) itself. The \(r\) odd multiplicative primes
+contribute at most \(r\) valuation bits. The odd additive primes
+contribute at most \(2u_s\) by norm, and 2 contributes at most
+\(d_2\), which is zero for inert and two for split. The kernel
+bound is unchanged. For the degree use (6), or the positive
+subgroup alone if \(x=1\), giving
+\(r+\ell+u_i+u_s+1-x\).
+
+The implication \(h_K=0\Rightarrow\sigma=1\) also holds when
+2 is inert. In the unramified cubic local field the space of
+unit square classes has dimension four. Its Hilbert pairing
+has radical the unramified quadratic line, by nondegeneracy on
+all square classes and the norm characterization of that line.
+The norm-one unit plane is nondegenerate. In fact the invariant
+summand consists of the two rational unit dimensions by odd-degree
+descent and pairs trivially with the plane by projection under
+norm. The radical belongs to that invariant summand. As above, if
+all norm-positive global units were totally positive, their local
+image would be a cyclically invariant totally isotropic subspace
+of this irreducible plane, hence zero. A nonsquare unit would give
+the same unramified extension contradiction. Thus for instance (7a)
+suffices at inert 2 with odd class number and no split odd additive
+prime, including \(x=1\).
+
+## Additive reduction at two
+
+The [Dembélé–Freitas–Voight Main Theorem and Table 1](https://jvoight.github.io/articles/inertial-types-042325.pdf#page=3)
+give the following list. Here \(e\) is the order of inertia in
+potentially good reduction, \(n=v_2(N_E)\), and a subscript on
+\(\varepsilon\) is a quadratic discriminant. The symbols for types
+are theirs at 2. At odd places the unrestricted proof above includes
+special twists and finite inertia of orders \(2,3,4,6\), also 12
+at 3. No new inequality per odd type is needed for \(S_3\).
+
+| Dyadic inertia | \(n\) | Type or reduction |
+|---|---|---|
+| Special twist | 4, 6 | Untwist to multiplicative, covered by (1) |
+| \(e=2\) | 4, 6 | Untwist to good, covered by (1) |
+| \(e=3,6\) | 2, 4, 6 | \(\tau_{\rm sc,2}(5,1,3)\) and its quadratic twists |
+| \(e=4\) | 8 | \(\tau_{\rm ps,2}(1,4,4)\) or \(\tau_{\rm sc,2}(5,4,4)\), each with or without \(\varepsilon_{-4}\) |
+| \(e=8\) | 5, 6 | \(\tau_{\rm sc,2}(d,3,4)\), \(d=-4,-20\), with \(\varepsilon_8\) at 6 |
+| \(e=8\) | 8 | \(\tau_{\rm sc,2}(-4,6,4)\) with or without \(\varepsilon_{-4}\) |
+| \(e=24\) | 3, 4, 6 | \(\tau_{\rm ex,2,1}\) and its quadratic twists |
+| \(e=24\) | 7 | \(\tau_{\rm ex,2,2}\) and its quadratic twists |
+
+One cannot simply replace the modular degree at \(4\mid N_E\) by
+the full congruence number. The following comparison uses a smaller
+space. Fix an embedding into \(\overline{\mathbf Q}_2\) for coefficient
+packets. Transport the expansions via a compatible isomorphism
+\(\overline{\mathbf Q}_2\simeq\mathbf C\) as in CNS. Write \(N=N_E=2^n M\), \(M\) odd. For \(n\ge2,\ M>1\) set
+\(\epsilon=0\) if \(n=2\) or some odd \(p\mid M\) is \(3\bmod4\),
+and 1 otherwise. One can also set \(\epsilon=0\) if some good
+\(q\equiv3\bmod4\) has odd \(a_q(E)\).
+
+**Proposition (Congruences with fixed dyadic representation).**
+
+Let \(D\) be a finite flat augmented quotient over \(\mathbf Z_2\)
+of the full Hecke algebra at \(N\) with the eigencharacter of \(E\).
+Assume that every characteristic-zero packet in \(D\) has the
+same local automorphic representation at 2 as \(E\), including
+the unramified parameter, and that \(n\ge2,\ M>1\). Then
+\[
+                        v_2(m_E)\ge e_D-\epsilon .                     \tag{8}
+\]
+
+*Proof.* Write \(e_\lambda\) for the primitive projector in \(D[1/2]\)
+at the exact-level elliptic form. The corresponding factor is
+one-dimensional by multiplicity one. The least \(a\) with
+\(2^a e_\lambda\in D\) is \(e_D\), by the annihilator definition.
+Choose a \(\mathbf Z_2\)-linear functional on \(D\) taking value 1
+on this primitive integral vector. By the perfect coefficient pairing
+([Agashe–Ribet–Stein §3, before Lemma 3.3](sources/agashe-ribet-stein-modular-degree-congruences.pdf))
+it gives a cusp form \(Y\) with integral expansion at infinity and
+elliptic projection \(2^{-e_D}f_E\). Indeed the coefficient of index
+one of the projected form is evaluation at the projector. All other
+summands are in the complementary newform spaces with their old
+translates, since good Hecke operators separate distinct packets.
+There are no old translates at 2.
+
+We claim that \(Y\) belongs to the dualizing lattice at 2. Use
+[Česnavičius–Neururer–Saha](sources/cesnavicius-neururer-saha-manin-degree.pdf)
+(CNS), the proof of Lemma 4.5, (4.6.1), Corollary 4.7 and
+Proposition 5.14. For \(0\le i\le n\) take the cusp represented
+by \(\gamma_i=\left(\begin{smallmatrix}1&0\\2^iM&1\end{smallmatrix}\right)\).
+Its width \(w_i=2^{\max(n-2i,0)}\) is a power of two. At index
+\(2^j m\), \(m\) odd, the coefficient in the expansion in
+\(q^{1/w_i}\) is
+\[
+               a_m(Y)\,B_{\pi_2}(i,j,m).
+\]
+Here \(B\) is the single dyadic Whittaker factor including the
+weight-two and width normalization and the common phase. To see the
+factorization, in the adelic Fourier expansion translate the finite
+vector by \(\gamma_i^{-1}\). At every odd prime it is fixed by this
+matrix since the lower left entry is divisible by the odd level.
+The index \(2^j m/w_i\) differs from \(m\) by an odd-place unit,
+whose diagonal matrix also fixes the vector. Thus the product of
+odd factors is the one at infinity for \(m\). The normalized dyadic
+Whittaker function at the odd unit \(m\) there is 1. This argument
+applies to arbitrary odd old vectors by linearity in the tensor
+factor away from 2. At 2 there is just the conductor new line.
+The ratio of the weight factors is \(2^j/w_i\), exactly as in
+the proof of CNS Lemma 4.5. This proves the formula on each
+summand and hence on the combination, even with denominators.
+
+The local bounds in the proof of CNS Theorem 4.6, specialized as
+in Corollary 4.7, are uniform in \(j\ge0\) and the unit argument
+of that Whittaker factor. They give \(v_2(B)\ge -n,\,i-n+1,\,0\)
+for \(i=0,\,0<i<n,\,i=n\), respectively. These are precisely
+(5.14.1). Applying Proposition 5.14 over
+\(\mathbf Z_2\) proves the claim. Integrality of individual
+normalized eigenforms alone would not justify this step.
+
+By CNS Proposition 6.2, Remark 6.11 and Theorem 6.12(c), \(2^\epsilon Y\)
+is an invariant differential on the Néron model of \(J_0(N)\) for
+the first definition of \(\epsilon\). The hypothesis \(M>1\) matters
+for the bound on the cokernel. Pull it back along the dual of the
+homomorphism induced by the least-degree map. On the elliptic
+differential \(f_E\) this pullback is \((m_E/c_E)\omega_E\) by
+CNS Lemma 7.1, and it kills the other packets by good Hecke
+equivariance. Integrality and \(v_2(c_E)\ge0\) prove (8).
+For the additional option for \(\epsilon=0\), view \(Y\) by the
+first degeneracy pullback at \(Nq\). The same cusp argument there
+gives Néron integrality without loss. Trace along the second
+degeneracy map gives \(T_qY\) by the defining Hecke correspondence,
+integral by functoriality on Jacobians. Its elliptic projection has
+acquired only the unit \(a_q(E)\). This proves the option. \(\square\)
+
+For \(S_3\), such a \(q\) exists by Chebotarev unless the quadratic
+resolvent is \(\mathbf Q(i)\), by taking a three-cycle and the
+nontrivial action on \(i\). For cyclic cubic image they are always
+compatible. A transitive image also implies \(M>1\). Otherwise
+the cyclic case is excluded as above. In the \(S_3\) case inertia
+at 2 cannot be all of \(S_3\) since wild inertia would give a
+normal two-subgroup and tame inertia is cyclic. Order-three inertia
+would leave the quadratic resolvent unramified everywhere finite.
+For inertia of order at most two use the class-number-one argument
+of the [squarefree image lemma](HECKE_WATKINS_SEMISTABLE.md#reduction-to-multiplicative-two).
+
+### A sufficient local inequality
+
+Here is a precise conditional test for the remaining \(S_3\) cases.
+Use the odd sets and depths of the comparison now for \(E\) itself.
+Write \(j=\#\{q\in Q:a_q(E)=-1\}\) and put
+\[
+ \beta=k+u+t-j+\sum_Q m_q+\sum_R(m_p+a(p)-1)\ \ge\ \omega(M).
+\]
+At 2 seek a strict-frame-stable quotient \(D_2\) of the framed
+cyclotomic determinant deformation ring, with no auxiliary marks,
+containing the elliptic section. Require it to be flat
+Cohen–Macaulay of relative dimension four and smooth at the generic
+section. Write \(D_2=S_0/I\), \(S_0=\mathbf Z_2[[x_1,\ldots,x_b]]\)
+centered on the section. In \(\bigwedge^{b-4}\mathbf Z_2^b\) take
+the image of
+\[
+ \operatorname{Tor}^{S_0}_{b-4}(D_2,\mathbf Z_2)
+       \longrightarrow \operatorname{Tor}^{S_0}_{b-4}
+                                  (\mathbf Z_2,\mathbf Z_2).
+\]
+It is a rank-one lattice by the generic Koszul calculation, of
+index \(2^\gamma\) in its saturation. Let \(W_2\) be the binary
+reduction of the integral tangent vectors annihilating the
+saturation of the span of \(dI\) at the section. The primitive
+generator on the wedge line is the exterior product of a basis of
+that saturated span. The space \(W_2\) has dimension four. Let \(c\)
+be the codimension imposed by membership in \(W_2\) on the space
+of local trace-zero cocycles whose plane class is Kummer, allowing
+all scalar characters. Framing coboundaries lie in \(W_2\) by
+differentiating integral conjugations.
+
+**Proposition (Conditional dyadic test).**
+
+Assume the indicated \(D_2\) exists and the global problem with
+this factor and the odd factors above has finite special fibre and
+receives an augmented full Hecke surjection satisfying the packet
+hypothesis of (8). Then
+\[
+             v_2(m_E)-s(E)\ge 1+\beta+\gamma-c-\epsilon .             \tag{9}
+\]
+
+*Proof.* The equation count holds with \(U\ne\varnothing\).
+If \(U=\varnothing\), some \(P\) must exist by the same
+no-ramification-outside-two argument. Use the
+[deferred tame sign count](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order),
+which only needs relative dimension four at 2. Hence we have
+regular parameter cuts. Apply (8) and the prime changes of (2).
+
+In the all-new cut restore the odd cone trace equations to the
+parameters. Use a primitive wedge for the saturated dyadic conormal
+and the three unscaled pivot rows at each \(R\). Wedging these rows
+with the parameter differentials gives a determinant \(J\).
+The [top Tor comparison](HECKE_WATKINS_LOCAL_DEFECT.md#defect-of-a-determinantal-presentation)
+gives \(e_B=\gamma+\sum_R a(p)+v_2(J)\). Indeed the local top
+comparison images multiply, since the free resolutions tensor
+over the DVR and the top kernels at the section are free. The
+odd image factor is \(2^{a(p)}\) on its primitive wedge by the
+explicit transverse cut there. The final Koszul complex adds just
+the wedge of parameter differentials. The generic elliptic factor
+is simple by the assumed Hecke surjection, so the determinant is
+nonzero.
+
+Take the tangent count of (3) before the dyadic changes, now losing
+at most \(j\) at \(Q\). Require \(W_2\), costing at most \(c\),
+and impose the unscaled odd rows, costing at most \(3r\).
+These are the binary kernel conditions for \(J\). Consequently
+\[
+ v_2(J)\ge s(E)-j+(k+r+u+2)+(t+r)-1-c-3r .
+\]
+Addition gives (9). \(\square\)
+
+The numerical target is \(c-\gamma+\epsilon\le1+\beta\).
+For a uniform bound it suffices to reach 2 on the left. The
+unrestricted local cocycle space has dimension \(7+d_2\) by
+local duality, the Euler formula and the plane splitting. Thus
+\(c\le3+d_2\) even without identifying the Kummer intersection.
+This isolates the small-\(\beta\) cases if suitable comparisons
+are obtained.
+
+## Remaining obligations
+
+* For \(S_3\) and the remaining dyadic rows prove the chart,
+  special-fibre finiteness, generic comparison and the inequality
+  in (9). A supercuspidal inertial type can require a choice of
+  extension to the Weil group. In principal series the unramified
+  parameter may vary. A proof with varying local representations
+  needs integral control of the corresponding cusp factors in the
+  order. The CM exception in Newton–Thorne 5.4 also needs checking
+  at additive 2. A finite list of inertial types alone does not
+  provide these comparisons.
+* For cyclic image beyond (7), even the single odd additive prime
+  case can leave a class-group term. Over \(\mathbf F_4\) the
+  residual representation splits into two different characters.
+  Its centralizer over \(\mathbf F_2\) has dimension two. Off-diagonal
+  extension directions have zero trace to first order at the split
+  representation. Thus neither the strict three-equation slice nor
+  trace generation in the \(S_3\) proof carries over. One needs a
+  global argument for those directions or a different class-group
+  bound. This is a separate obstacle to a purely local reduction.
+* Independent review is needed for the preprint imports, the integral
+  cut and Hecke direction, the twisted Selmer tests, the fixed-point
+  argument and the cusp calculation. No formal verification or
+  independent replay is claimed.

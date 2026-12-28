@@ -4632,7 +4632,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 287 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 290 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7952,6 +7952,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [A weight-two modular form for the normalized tensor factor](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | Over Q in the large-prime tensor alternative the two-space has cyclotomic determinant and a weight-two lift of trivial character and level N(u)pᵇ dividing the conductor of A, b≤2. At semistable p, ranks zero and three give Serre weights 2 and p+1 respectively. |
 | [The same orthogonal inertia orders at the residual prime](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | For the large-prime threefold tensor alternative with p>30d+1, the cyclic inertia image on W above p has order in {1,2,3,4,5,6,7,8,12} and the reduction-type tests use a two-dimensional auxiliary descent spectrum. |
 | [Uniform residual images with one additive prime below 127](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | For full Mumford–Tate abelian threefolds over Q semistable outside at most one prime q<127, the mod-p image is GSp₆(F_p) for p above an absolute existence bound. No restriction on semistable bad primes. |
+| [Watkins for every quadratic twist of a semistable curve with the stated preprint inputs](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | For S3 two-division image and reduction at 2 semistable up to quadratic twist, v2(m_E)≥dim Sel_2(E)+ω(N_E)−1−ν, with ν=1 only at nonsplit multiplicative two of even discriminant valuation and zero otherwise. No odd restrictions. Includes all twists of semistable curves without rational two-torsion. Tang v1 gives rank divisibility in the rational two-torsion branch. |
+| [Full Hecke quotient with unrestricted odd additive places](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | For S3 image, 4∤N and at least one odd additive prime, the full marked parameter cut is finite flat with FM and receives the full local Hecke order. Replacing the odd unramified multiplicative factors by their new quotients costs exactly Σ v2(n_p) in the congruence exponent. |
+| [Selmer classes of a twist in the deformation tangent of the base](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | For S3 base F with 4∤N_F and twist E unramified at its additive primes, (3) bounds v2(m_F) below by s(E)−L−1_{h>0}(1+d₂)+w+κ₂. L counts the odd new local dimensions and the ramified twists of odd multiplicative primes of odd valuation. |
+| [Exact primewise degree change for transitive two-division image](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | For 4∤N_F and quadratic twists E unramified at additive primes, (4)–(5) give the change in v2 of the degree including 2v2(c_E). New odd good primes give at least 1+2d_p, ramified odd multiplicative twists at least 3 and a ramified twist at two at least 3. |
+| [The full Atkin–Lehner factor for real two-division](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | With transitive two-division image and all two-torsion real, v2(m_E)≥ω(N_E) unless v2(N_E)=2 and W_4 has negative sign. |
+| [Cyclic cubic class criterion for Watkins divisibility](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | If K=Q(E[2]) is cyclic cubic and E is semistable up to twist at 2, v2(m_E)−s(E)≥ℓ−2−h_K+σ, with ℓ the number of ramified primes, h_K the binary class rank and σ the mixed-signature unit indicator. Odd class number suffices. See also (7a) for arbitrary additive two. |
+| [Congruence comparison with fixed local representation at two](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | At level N=2^n M with n≥2 and M>1 odd, an augmented finite flat full Hecke quotient D whose packets have identical dyadic representation gives v2(m_E)≥e_D−ε with ε≤1 as specified in (8). |
+| [Conditional numerical test at additive two](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | proved | For S3 image, assuming the specified flat dyadic chart, finite special fibre and augmented Hecke comparison with fixed dyadic representation, v2(m_E)−s(E)≥1+β+γ−c−ε. |
 
 Tracked obligations (computed states):
 
@@ -8167,6 +8175,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
 - **mathematical / open:** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) — GAP-ARITH-SERRE-ONE-ADDITIVE
 - **verification / open:** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) — VERIFY-ARITH-SERRE-TENSOR-TESTS
+- **mathematical / open:** [Can the dyadic test be met for all remaining S3 curves?](arithmetic/HECKE_WATKINS_ADDITIVE.md) — GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO
+- **mathematical / open:** [How can the remaining cyclic cubic class directions be controlled?](arithmetic/HECKE_WATKINS_ADDITIVE.md) — GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE
+- **verification / open:** [Independently review the Watkins extensions and exact scope of their inputs.](arithmetic/HECKE_WATKINS_ADDITIVE.md) — VERIFY-ARITH-HECKE-WATKINS-ADDITIVE
 
 ## Combinatorics
 

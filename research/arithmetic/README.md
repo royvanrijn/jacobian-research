@@ -3324,8 +3324,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A weight-two modular form for the normalized tensor factor | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
 | The same orthogonal inertia orders at the residual prime | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
 | Uniform residual images with one additive prime below 127 | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
+| Watkins for every quadratic twist of a semistable curve with the stated preprint inputs | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Full Hecke quotient with unrestricted odd additive places | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Selmer classes of a twist in the deformation tangent of the base | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Exact primewise degree change for transitive two-division image | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| The full Atkin–Lehner factor for real two-division | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Cyclic cubic class criterion for Watkins divisibility | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Congruence comparison with fixed local representation at two | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Conditional numerical test at additive two | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 
-**Computed obligations:** 287 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 290 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3574,6 +3582,7 @@ Scope limits:
 - In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 - For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 - The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
+- With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.
 
 Tracked obligations (computed states):
 
@@ -3789,5 +3798,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
 - **mathematical / open:** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](ABELIAN_THREEFOLD_TENSOR_TESTS.md) — GAP-ARITH-SERRE-ONE-ADDITIVE
 - **verification / open:** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](ABELIAN_THREEFOLD_TENSOR_TESTS.md) — VERIFY-ARITH-SERRE-TENSOR-TESTS
+- **mathematical / open:** [Can the dyadic test be met for all remaining S3 curves?](HECKE_WATKINS_ADDITIVE.md) — GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO
+- **mathematical / open:** [How can the remaining cyclic cubic class directions be controlled?](HECKE_WATKINS_ADDITIVE.md) — GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE
+- **verification / open:** [Independently review the Watkins extensions and exact scope of their inputs.](HECKE_WATKINS_ADDITIVE.md) — VERIFY-ARITH-HECKE-WATKINS-ADDITIVE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
