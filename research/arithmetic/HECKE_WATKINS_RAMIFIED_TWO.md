@@ -298,26 +298,27 @@ with the cyclotomic twist in FM §4.2.
 First \(R_v\to E_v\) is surjective in this case. Indeed the
 residual block is supersingular (PT §4.1, case (i)), with a single
 absolutely split simple after residue extension. The ring \(E_v\)
-is local with residue \(k\) by PT §4.1. By PT Proposition 4.18
-the completed group algebra maps onto \(M_2(E_v^{\rm op})\),
-with \(g+\det(g)g^{-1}=T(g)\) by PT Proposition 6.6. Reduce
-this matrix algebra modulo the maximal ideal of \(R_v\).
-It is finite-dimensional by PT Corollary 6.4 and maps onto
-\(M_2(k)\) by reducing further modulo the radical of \(E_v\).
+is local with residue \(k\) by PT §4.1. By PT Proposition 4.18,
+Theorem 6.3 and Proposition 6.6 the Cayley–Hamilton algebra
+surjects onto \(M_2(E_v^{\rm op})\) over \(R_v\).
+Reduce modulo the maximal ideal of \(R_v\). The quotient maps
+onto \(M_2(k)\) by reduction modulo the radical of \(E_v\).
 
-For an element \(x\) of this last kernel and any \(y\), choose
-group algebra lifts. Write \(*\) for the linear anti-involution
-\(g\mapsto\det(g)g^{-1}\) on lifts. The image of \(w+w^*\)
-is scalar, equal to the matrix trace of the final reduction
-of \(w\), by the group element formula and linearity. Thus
-\(x^*=-x\) and \(yx+(yx)^*=0\) in the first reduction.
-So \(yx=x y^*\). Comparing \((yz)x\) with \(y(zx)\)
-gives \(x[z^*,y^*]=0\), where brackets are additive commutators.
-Choose lifts of the two opposite matrix units. The resulting
-commutator maps to an invertible matrix and is itself invertible
-since the last kernel lies in the radical. Thus \(x=0\).
-The central fibre of \(E_v\) has dimension one, proving the
-surjection by Nakayama. In particular \(E_v\) is commutative.
+Choose a residual three-cycle \(f\) with distinct eigenvalues
+\(a_1,a_2\) in \(k\), and take its spectral idempotents \(e_i\)
+in the first quotient. The identities \(g+g^{-1}=T(g)\)
+and \(fg+g^{-1}f^{-1}=T(fg)\) give
+\[
+           (a_i-a_j)e_i g e_i=(T(fg)-a_jT(g))e_i,\qquad i\ne j.
+\]
+Thus the diagonal spaces are lines since group elements span
+by finiteness. Lift both opposite matrix units from \(M_2(k)\)
+into the off-diagonal spaces. Their two products are exactly
+the two idempotents by the diagonal calculation. Thus each
+off-diagonal space too is a line by multiplication with the
+opposite unit. This proves that the central fibre of \(E_v\)
+has dimension one. PT Corollary 6.4 and Nakayama now prove
+surjectivity. In particular \(E_v\) is commutative.
 
 For an open compact subgroup \(J\subseteq\mathrm{GL}_2(\mathbb Z_2)\)
 and a lattice \(W\) in an algebraic representation let

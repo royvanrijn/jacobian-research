@@ -1,0 +1,175 @@
+{
+  "source": "LMFDB ec_curvedata",
+  "url": "https://www.lmfdb.org/api/ec_curvedata/?lmfdb_label=py%7B%27%24in%27%3A+%5B%27108.a2%27%2C+%2711800.h1%27%2C+%272200.k1%27%2C+%272300.h1%27%2C+%27248.c1%27%2C+%272700.b2%27%2C+%2736.a4%27%2C+%27472.a1%27%2C+%276200.h1%27%2C+%2788.a1%27%2C+%27900.g4%27%2C+%2792.a1%27%5D%7D&_fields=lmfdb_label%2Cainvs%2Crank%2Cdegree%2Ctorsion%2Cconductor&_format=json",
+  "timestamp": "2026-12-28T20:45:01.908677",
+  "data": [
+    {
+      "lmfdb_label": "108.a2",
+      "ainvs": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "rank": 0,
+      "degree": 6,
+      "torsion": 3,
+      "conductor": 108
+    },
+    {
+      "lmfdb_label": "11800.h1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        50,
+        125
+      ],
+      "rank": 0,
+      "degree": 5600,
+      "torsion": 1,
+      "conductor": 11800
+    },
+    {
+      "lmfdb_label": "2200.k1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -100,
+        500
+      ],
+      "rank": 0,
+      "degree": 864,
+      "torsion": 1,
+      "conductor": 2200
+    },
+    {
+      "lmfdb_label": "2300.h1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -25,
+        125
+      ],
+      "rank": 0,
+      "degree": 768,
+      "torsion": 1,
+      "conductor": 2300
+    },
+    {
+      "lmfdb_label": "248.c1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "rank": 1,
+      "degree": 8,
+      "torsion": 1,
+      "conductor": 248
+    },
+    {
+      "lmfdb_label": "2700.b2",
+      "ainvs": [
+        0,
+        0,
+        0,
+        0,
+        500
+      ],
+      "rank": 1,
+      "degree": 864,
+      "torsion": 1,
+      "conductor": 2700
+    },
+    {
+      "lmfdb_label": "36.a4",
+      "ainvs": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rank": 0,
+      "degree": 1,
+      "torsion": 6,
+      "conductor": 36
+    },
+    {
+      "lmfdb_label": "472.a1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "rank": 1,
+      "degree": 40,
+      "torsion": 1,
+      "conductor": 472
+    },
+    {
+      "lmfdb_label": "6200.h1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        25,
+        -125
+      ],
+      "rank": 0,
+      "degree": 864,
+      "torsion": 1,
+      "conductor": 6200
+    },
+    {
+      "lmfdb_label": "88.a1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -4,
+        4
+      ],
+      "rank": 1,
+      "degree": 8,
+      "torsion": 1,
+      "conductor": 88
+    },
+    {
+      "lmfdb_label": "900.g4",
+      "ainvs": [
+        0,
+        0,
+        0,
+        0,
+        125
+      ],
+      "rank": 0,
+      "degree": 144,
+      "torsion": 2,
+      "conductor": 900
+    },
+    {
+      "lmfdb_label": "92.a1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "rank": 1,
+      "degree": 6,
+      "torsion": 1,
+      "conductor": 92
+    }
+  ]
+}

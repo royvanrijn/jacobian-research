@@ -678,12 +678,14 @@ basis suffices.
 
 Specialize \(X\) at sufficiently small nonzero elements of
 \(\mathcal O\). The dual lattice gives the continuous unitary
-induction on inverting 2. By PT Corollary 6.10(3) the central
-trace is that of
-\(\lambda\oplus\psi_v\lambda^{-1}\chi\) in the reciprocity
-convention of PT. Discard the exceptional ratios \(1,\chi^{\pm1}\),
-which exclude at most finitely many values by evaluation at
-Frobenius. The equality holds on the lattice by torsion-freeness,
+induction on inverting 2. Discard the finitely many values
+where the two inducing characters agree, testing at Frobenius.
+The proof of PT Proposition 6.9(1) gives absolute irreducibility.
+Its parameters are \(\psi_1=\lambda\) and
+\(\psi_2=\psi_v\lambda^{-1}\chi\), since the second inducing
+character is \(\psi_2\chi^{-1}\). Thus the central trace is
+\(\psi_1+\psi_2\) in the geometric reciprocity convention.
+The equality holds on the lattice by torsion-freeness,
 and on the family by the power series identity principle, since
 these specialisations accumulate at zero. Reduction gives exactly
 the map from \(R_v\) above, independently of the Frobenius

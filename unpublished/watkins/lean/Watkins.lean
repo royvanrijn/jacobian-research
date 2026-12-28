@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.RingTheory.AdicCompletion.Basic
@@ -130,6 +131,34 @@ theorem cyclicCount (s loss d r u depths c g h nullity base target : ℤ)
     (hl : c - g - h ≤ 2) (hw : base + loss ≤ target) :
     s ≤ target ∧ s + u - 1 + (depths-r) ≤ target := by
   omega
+
+section Fibres
+variable {K A : Type*} [Field K] [Ring A] [Algebra K A]
+
+/-- Formula (P). Write f' and g' for the determinant times the inverse.
+Both identities are in the full algebra before taking the corner. -/
+theorem cornerTrace (e f f' g g' : A) (a b t u : K)
+    (idem : e * e = e) (left : e * f = a • e) (right : f' * e = b • e)
+    (tg : g + g' = t • (1 : A)) (tfg : f * g + g' * f' = u • (1 : A)) :
+    (a - b) • (e * g * e) = (u - b * t) • e := by
+  have h := congrArg (fun z => e * z * e) tg
+  have h' := congrArg (fun z => e * z * e) tfg
+  rw [mul_add, add_mul, mul_smul_comm, mul_one, smul_mul_assoc, idem] at h
+  rw [mul_add, add_mul, ← mul_assoc e f, left, smul_mul_assoc, smul_mul_assoc,
+      ← mul_assoc e g', mul_assoc (e * g') f', right, mul_smul_comm,
+      mul_smul_comm, mul_one, smul_mul_assoc, idem] at h'
+  rw [sub_smul, sub_smul, ← h', mul_smul, ← h, smul_add, add_sub_add_right_eq_sub]
+
+/-- Two successive off-diagonal factors vanish when compression to e
+agrees with a character on g, h and gh. No commutativity of A is used. -/
+theorem offDiagonalZero (e g h : A) (x y : K)
+    (eg : e * g * e = x • e) (eh : e * h * e = y • e)
+    (egh : e * (g * h) * e = (x * y) • e) :
+    e * g * (1 - e) * h * e = 0 := by
+  rw [mul_sub, mul_one, eg, sub_mul, sub_mul, mul_assoc e g h,
+      egh, smul_mul_assoc, smul_mul_assoc, eh, mul_smul, sub_self]
+
+end Fibres
 
 section Residues
 
@@ -362,6 +391,8 @@ theorem projectorDenominator (B : H →ₗ[ℤ] H) (p : H →ₗ[ℤ] V) (i : V 
 end Homology
 
 
+#print axioms cornerTrace
+#print axioms offDiagonalZero
 #print axioms coneScaling
 #print axioms invariantDigits
 #print axioms closedResidues

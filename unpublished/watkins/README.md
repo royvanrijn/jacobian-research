@@ -36,11 +36,14 @@ The argument uses the covariant Tate module \(V\) with determinant \(\chi\) cycl
 | Passage | What to check in the proof |
 |---|---|
 | Section 6, compact types | [Paškūnas–Tung §§4.4 and 6.2](https://arxiv.org/pdf/2104.08948v2) and [Colmez–Dospinescu–Paškūnas, Corollary 1.2 and Theorem 1.3](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=2) agree by the determinant pairing. The type lattice pairs with the compact dual by evaluation. The points \(\lambda=0,2\) show that the spherical coordinate change has unit linear term. |
+| Sections 6–7, trace disks | For the upper triangular induction of values \(u^{-1},u\) the spherical sum is \(u+2u^{-1}\). The second Galois parameter includes the cyclotomic factor. In (CH) the matrix size \(d\) is the rank of the modified Colmez module. The identity \(d\operatorname{rank}_B M=2\) forces the central quotient to have the full dimension. |
 | Lemma 9.1, determinant | [Emerton–Gee, (8.3.2) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218) use weights \((1,0)\) for \(V\otimes\chi^{-1}\). The five-cycle formula still uses [Tung](https://arxiv.org/abs/1908.06174v3) for the numerical cases. On the finite free cover the determinant equation becomes \(z^2\) modulo the uniformizer. Its regularity justifies cutting the original cycle. |
 | Section 10, (Q2)–(Q5) | At the two generic points check equality of the residue fields before halving the lengths. For (Q3) check integrality at the two vertical DVRs, formal conjugation on the nilpotent cone and the three-dimensional fixed-trace tangent in the smooth four-dimensional space. In (Q4) specialize the squared half-trace at the cone vertex and at the elliptic point. Both maps reduce the same finite local algebra. |
-| Section 11, support | The completed forms have continuous central character \(\chi^2\). The compact dual gets the inverse of the twist on functions. Proposition 6.6 of Paškūnas–Tung compares the trace action on the chosen summand after reduction. The right fibre over the local base surjects onto the Hecke fibre. The full idempotent and the local simple quotients give a nonzero balanced pairing. |
+| Section 11, support | The completed forms have continuous central character \(\chi^2\). The compact dual gets the inverse of the twist on functions. Proposition 6.6 of Paškūnas–Tung compares the trace action on the chosen summand after reduction. The right fibre over the local base surjects onto the Hecke fibre. In (K) each spherical module over the corner is the regular module modulo a square-zero ideal. On the tensor product the sum of those ideals is nilpotent, so it cannot kill the right fibre by passage to the quotient. |
 
-The new argument in Section 10 needs only the residue of the invariant function \((\operatorname{tr}G)^2/4\) for \(G=B,BC\). It avoids constructing a compact module of rank four at conductor exponent five. The exponent-three calculation still uses Section 6, and the multiplicity comparison uses Lemma 9.1.
+The converse in the signed disk calculation now follows from density. Use a single elliptic germ for each residual semisimplification and sign to produce infinitely many traces. Apply the equations for the type at the reduction of the disk representation itself. The lattices can differ. This removes the use of Paškūnas–Tung Corollaries 6.7 and 6.10 in the signed disk argument.
+
+The argument in Section 10 needs only the residue of the invariant function \((\operatorname{tr}G)^2/4\) for \(G=B,BC\). It avoids constructing a compact module of rank four at conductor exponent five. The exponent-three calculation still uses Section 6, and the multiplicity comparison uses Lemma 9.1.
 
 The seed and target in Lemma 11.1 play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) preserves two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Theorem 7.1 of the Fontaine–Mazur preprint needs a characteristic-zero point. The proof uses the propagation statements in Lemmas 7.4 and 7.5 directly on the characteristic-two curve.
 
@@ -52,7 +55,17 @@ python3 verification/types.py
 
 It computes signs on projective lines by the generator action, for both primitive quadratic characters modulo 8 and \(3\le j\le12\). The two counts are \(j-2\) and \(\max(0,j-4)\). This tests the diagonal convention at finite levels. The proof for all levels is the double-coset argument in the article.
 
-## Reproduce the tables
+## The six elliptic starting points
+
+The [Section 6 table](verification/disks.tex) gives a curve and its twist by 5 in each block. It includes 92.a1 from the opening pair. The [checker](verification/disks.py) uses the [twelve direct LMFDB records](verification/disks.json), tests the cubic by reduction or its Newton polygon and discriminant, and runs PARI/GP on both curves. Local root numbers change sign in the three exponent-three pairs and agree in the three exponent-two pairs. They provide a numerical check on the convention. The proof uses the unramified twist and the classification in Section 5.
+
+~~~sh
+python3 -B verification/disks.py
+~~~
+
+This command works offline. Add `--live` to repeat the twelve-label query, or `--ecdata CACHE` to check the union of 638 labels against the nine pinned input files. The latter downloads missing files.
+
+## Reproduce the tables in Section 15
 
 Run from this directory. The tested versions are Python 3.12.3 with the standard library and PARI/GP 2.15.4 with `gp` on PATH. The short replay is offline. It recomputes the [extrapolation table](verification/boundary.tex), [list of 456 curves](verification/extrapolation.csv) and [39 examples](verification/examples.csv) from the six stored input fields. It repeats descents and numerical degree checks, tests all nine illustrated twist pairs and reproduces the [120 differences](verification/differences.csv) between numerical quotients and recorded degrees.
 
@@ -91,10 +104,10 @@ The first three blocks contain 199,530 curves with \(N<30{,}000\), counting all 
 
 On 200 of Allen's 15,672 curves the Selmer dimension exceeds rank. Of these, 42 attain Allen's exponent. Among the 83,210 curves outside Allen's hypotheses with transitive image the refined bound exceeds \(s\) on 72,608 and is attained on 2,787 of those. In this sample all 456 failures of the unrestricted extrapolation of Allen's exponent have \(v_2(N)=2\), defect three and shortfall one. The cases divide into 441 with global \(S_3\) and 15 with cyclic cubic image.
 
-- [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the first and third printed tables.
+- [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the first and third tables in Section 15.
 - [Examples](verification/examples.csv) gives the 39 selected records including all examples in the family and wild tables. Selection favors positive rank, then smaller slack, conductor and label. The code includes additional labeled tests.
 - [Extrapolation failures](verification/extrapolation.csv) gives all 456 labels, the recorded degree and both predicted exponents. Every entry lies outside Allen's hypotheses.
-- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The six fields for all 629 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The full run checks the union against the pinned source.
+- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The twelve Section 6 models overlap at 88.a1, 92.a1 and 472.a1. The six fields for all 638 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The Section 6 checker with `--ecdata` checks the union against the pinned source.
 - Use `--live-batch 1` through `--live-batch 10` to repeat individual queries, in order of selected examples, six extrapolation batches, twist pairs and two batches of degree differences. The optional `--live` runs them all, waiting 90 seconds between calls. A server challenge can interrupt a live refresh. The frozen replay needs no access to the API.
 - The [GP worker](verification/curve.gp) computes local data and descents. The separate [PARI ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) check compares numerical values of \(m/c^2\) with recorded degrees. On 509 of the first 510 curves the values agree. On [11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) the quotient is \(1/5\) and the degree is 5.
 
@@ -144,7 +157,9 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [eighteen Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, four steps of (Q3)–(Q4), six matrix calculations for (Q5) and (Q7) and the two final counts given their numerical premises.
+The [twenty Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, two steps for (P), four steps of (Q3)–(Q4), six matrix calculations for (Q5) and (Q7) and the two final counts given their numerical premises.
+
+For (P) Lean proves the compressed trace identity in a possibly noncommutative algebra and the vanishing of opposite off-diagonal products given the diagonal character identities. The representation theory and the construction of the projectors are outside those proofs.
 
 For (Q3)–(Q4) Lean checks the action of scaling on homogeneous degrees, convergence of successive digits, equality of two closed specializations and divisibility by four given the residue identity. The cone parametrization, the vertical DVRs, the digit step and the proof that the quotient is a domain are geometric inputs.
 

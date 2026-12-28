@@ -341,75 +341,20 @@ this trace. This is a statement about one lattice over a trace
 disk. It does not assert that every framed integral lift is
 strictly conjugate to that lattice.
 
-*Proof.* Use
-[PT, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.7,
-§6.2 (20), Corollary 6.10 and Proposition 6.11](https://arxiv.org/pdf/2104.08948v2#page=26),
+*Proof.* Apply the [compact pairing](HECKE_WATKINS_TAME_TWO.md#the-two-compact-types) to the \(H\)-line with character
+\(\xi_\eta\). Here we use [PT, Proposition 4.18, Theorem 6.3, Propositions 6.6,
+6.9 and 6.11](https://arxiv.org/pdf/2104.08948v2#page=26),
 and [Colmez–Dospinescu–Paškūnas, Theorems 1.1 and 1.3](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf).
-Apply the [compact pairing](HECKE_WATKINS_TAME_TWO.md#the-two-compact-types) to the \(H\)-line with character
-\(\xi_\eta\). The diagonal \(H\)-coinvariants are exactly
-\(C_\eta\), since \(\eta=\eta^{-1}\). Thus every lift of this
-extension gives a nonzero central fibre.
-
-Conversely, a nonzero central fibre of \(C_\eta[1/2]\) gives
-a nonzero continuous linear form on the specialization of \(P'\)
-transforming by \(\xi_\eta\). Indeed specialize integrally at the
-central character in a finite coefficient ring and invert 2.
-The coinvariant quotient commutes with this specialization by
-right exactness. At the point, a linear functional on the finite
-fibre is continuous since the lattice image is a finite module
-over the coefficient DVR with its compact topology.
-
-For precision, take the specialized projective modulo its closed
-torsion (equivalently take the torsion-free image under the compact
-block equivalence). Its module for the **full** generator before
-specialization is a direct summand of the endomorphism algebra,
-finite over the pseudo ring. Thus after specialization this module
-is finite over the coefficient DVR, with bounded torsion. Exactness
-of the compact equivalence gives the same torsion bound on the
-specialized object. Its reduction has finite length by the equivalence.
-The continuous linear dual after inverting 2 is consequently an
-admissible Banach representation. Indeed its lattice has admissible
-reduction by finite length, or use compact Nakayama over an open
-pro-2 subgroup on the compact side. Its generator module after
-inverting 2 is finite dimensional, so PT (20) and full faithfulness
-give finite length. These arguments also work with a finite
-coefficient extension by retaining its commuting action throughout.
-
-By reciprocity the smooth compact induction embeds in this Banach
-representation. It embeds in some simple factor after extending
-coefficients, by following the injection through a composition
-series. None of the reducible-pseudo list in PT Corollary 6.10
-allows such an injection. In a continuous induction a nonzero smooth
-vector forces smooth inducing characters by restricting at a
-nonzero value to an open diagonal subgroup, and lies in the ordinary
-smooth induction. For continuous Steinberg twisted by a character,
-a smooth class likewise forces the twist smooth, by acting on the
-difference at two points with their common split torus. An open
-subgroup fixing the class then acts on a representative by addition
-of constants. Upper and lower unipotents and diagonal elements
-each fix a point so these constants vanish on a smaller open
-subgroup by triangular factorization. The representative is locally
-constant. Thus only smooth principal series, their subquotients
-or characters could occur there, excluding a supercuspidal.
-At an irreducible pseudo the factor is the unique completion of
-PT Proposition 6.11, and the smooth injection has dense image by
-topological irreducibility. Theorem 1.3(i) above gives precisely
-the claimed Weil extension and weights. Its monodromy is zero
-by irreducibility of inertia.
-
-For \(r=1\) scalar action is automatic. For \(r=2\) at each
-characteristic-zero \(S\) choose a simple central quotient after
-splitting the finite commutative image. The quotient is nonzero
-and the pseudo is absolutely irreducible by the preceding argument.
-The Cayley–Hamilton action of PT on the dual (or the opposite
-action on the quotient) forces dimension at least two by the
-matrix-algebra argument of the [trace disks](HECKE_WATKINS_TAME_TWO.md#from-the-compact-modules-to-trace-disks).
-Hence the centre already acts by that character on the whole
-two-dimensional fibre. Density, even on \(S\in2O\), proves scalar
-action on \(B^2\), and shows that the resulting Galois matrices on
-the dual have the indicated trace and determinant. The parameter
-itself comes from the pseudo ring in both cases. This proves the
-claims about the centre. \(\square\)
+The diagonal \(H\)-coinvariants are exactly
+\(C_\eta\), since \(\eta=\eta^{-1}\). Thus every lift with this
+extension gives a nonzero central fibre. Formula (E) gives
+\(d\operatorname{rank}_B C_\eta=2\), with the parameter in the
+image of the pseudo ring. These are precisely the two hypotheses
+of the argument in [the trace disk argument](HECKE_WATKINS_TAME_TWO.md#from-the-compact-modules-to-trace-disks). The second row of
+the table there supplies the three starting points, and the
+unramified twist gives both signs. The conclusion follows,
+including for specializations where the disk lattice and the
+elliptic lattice differ. \(\square\)
 
 ## The tangent cost and the role of the lattice
 

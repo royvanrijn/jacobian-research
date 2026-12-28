@@ -1807,12 +1807,14 @@ twists of a dyadic chart are transported locally, preserving
 its conjugation action and cocycle coordinates.
 
 \section{Two compact types and a trace parameter}\label{compact}
-We will use two facts about a local family. Its traces lie on
-a disk, and one lattice over that disk has especially simple
-inertia. These assertions must concern the entire disk, since
-a computation at a single elliptic lattice need not survive
-reduction of a family. We first prove them for cubic inertia
-and then for conductor eight (exponent three).
+The same two-dimensional calculation will give the trace disk
+for cubic inertia and for each sign at conductor eight. We
+first find the rank by counting spherical vectors modulo two.
+The rank leaves room for just one irreducible trace at a given
+parameter. An elliptic curve in each block then supplies enough
+points to determine the whole disk. The lattice this gives need
+not be the elliptic lattice. We change it only after identifying
+the disk.
 
 Work first with determinant cyclotomic and trivial compact central
 character, before the simultaneous normalization twist in FM \S4.2.
@@ -1837,11 +1839,28 @@ Here are the actions and duals used in the pairing. Set
 For a stable Banach lattice \(\Theta\) its compact dual
 \(\Theta^d\) has contragredient group action, and
 \(\operatorname{Hom}(P',\Theta^d)\) is a right \(E'\)-module
-by precomposition. The fixed-determinant Cayley--Hamilton
-algebra maps onto \((E')^{\rm op}\)
-outside the supersingular case. Thus on a free coefficient dual
-of \(C_\sigma\) the left Galois matrices are transposes, without
-inverting the group elements. This preserves traces.
+by precomposition. Write \(R^{\rm ps}\) for the fixed-determinant
+local pseudo ring and \(d=2\) in the supersingular block,
+\(d=1\) otherwise. PT Proposition 4.18 and Theorem 6.3 give
+a surjection of \(R^{\rm ps}\)-algebras
+\[
+  R^{\rm ps}[[G_{\mathbf Q_2}]]/J
+       \longrightarrow M_d((E')^{\rm op}).                      \tag{CH}
+\]
+Here \(J\) imposes Cayley--Hamilton for the universal trace
+and determinant \(\chi\). Indeed our \(P'\) is PT's \(P'_{\mathfrak B}\),
+the sum over the noncharacter simples. By the proof of
+Proposition 4.18 its modified Colmez module is free of rank
+\(d\) as a left \(E'\)-module. The target of Theorem 6.3 is
+the algebra of endomorphisms commuting with that left action,
+which explains the opposite ring. On this module Proposition
+6.6 identifies the central action of \(T^{\rm ps}(g)\) with
+\(g+\chi(g)g^{-1}\), exactly the trace relation in (CH).
+In particular if \(U\) is a left \(E'\)-module free over a
+commuting coefficient ring \(B\), then (CH) acts on \(d\) copies
+of \(\operatorname{Hom}_B(U,B)\). Precomposition with a left
+endomorphism gives the opposite action, without inverting
+Galois elements.
 
 For an absolutely irreducible lift \(V\) in question,
 PT Propositions 6.9 and 6.11 and
@@ -1909,9 +1928,20 @@ sphere in the tree. These generalized eigenspaces exhaust the dual
 after splitting, so \(C_1/2\) is free of rank one over each relevant
 \(k_0[[T-a]]\), taking the direct sum for two distinct roots.
 
-For supersingular residue this lifts to \(C_1=O[[T]]\) as module
-by compact Nakayama and torsion freeness. The central action is by
-scalars in this ring. We show that its image is the KW disk,
+This description lifts integrally. For each relevant root
+let \(\tilde a\) be its Teichmüller lift. Powers of
+\(\prod_a(T-\tilde a)\) kill each vector of the discrete dual,
+first on the part killed by two, then by induction on its
+order. Thus \(C_1\) is a module over the completion of \(O[T]\)
+at two and this product, namely \(\prod_a O[[T-\tilde a]]\).
+Lift the generator on each branch. Compact Nakayama gives
+surjectivity, and a relation would be divisible successively
+by every power of two by torsion freeness. Each branch is
+therefore free of rank one. The action of \(E'\) commutes
+with \(T\) and so is by scalars on each branch.
+
+For supersingular residue the only root is zero. We identify
+the image of the pseudo ring with the KW disk,
 without needing a normalization for the spherical eigenvalue.
 Each KW point with \(\lambda\in2O\) gives a nonzero pairing
 which is an eigenfunctional for \(T\), say of eigenvalue
@@ -1938,57 +1968,56 @@ Consequently \(C_{\mathrm{sgn}}/2\) is cyclic over the central
 ring with exactly the KW special fibre as annihilator locus,
 including scheme structure.
 
-For the other two blocks we give details of the Galois action
-modulo 2. Write \(t=a+X\) for the varying unit eigenvalue of the
-spherical sum and \(B_X=k_0[[X]]\). Use smooth unnormalised induction
-of the unramified pair \(t,t^{-1}\) on \(k_0((X))/B_X\), ordered
-so that the spherical sum acts on the constant compact-picture
-vector by \(t\) (two cosets have the other value). Its compact
-dual has projective-generator module, restricted to our corner,
-free of rank one over \(B_X\). Reduction at \(X=0\) has the
-indicated constituent once. For more detail, the subgroup
-annihilated by \(X^n\) in the coefficient module is free of
-rank one over \(B_X/(X^n)\). In the compact picture passage
-between these subgroups is coefficientwise, by local constancy.
-The functor from the compact dual to the generator module is
-exact by projectivity. Its quotient modulo \(X^n\) consequently
-has length \(n\), and is generated by a lift of the generator
-modulo \(X\). Taking the limit gives freeness.
-The central pseudo is the unramified pair throughout. Explicitly
-lift the pair to inverse unramified characters over \(O[[X]]\)
-using the Teichmüller lift of \(a\). As in that calculation the
-compact picture and exactness commute with coefficient quotients.
-For a characteristic-zero specialization let the ordered
-unramified lifts be \(u,u^{-1}\). The continuous induction
-has PT Proposition 6.9(1) parameters
-\(\psi_1=u,\ \psi_2=\chi u^{-1}\), since its second entry is
-\(\psi_2\chi^{-1}\). At a dense set with distinct inducing
-characters this gives central trace \(u+\chi u^{-1}\), hence
-the identity holds over the power series ring.
-Reduction removes this correction. The corner action therefore
-gives an unramified character on the rank-one module, since over
-the fraction field the two roots are distinct and the
-Cayley--Hamilton identity for \(g\) and Frobenius times \(g\)
-forces one of the two characters.
+For each nonzero root we can read the central action from
+ordinary principal series. Take \(u\in O^\times\) reducing to
+\(a\), with \(u^2\ne1\). Use continuous unnormalised induction
+from the upper triangular subgroup, with unramified characters
+of values \(u^{-1},u\) at 2 in that order. On the constant
+compact-picture vector the spherical sum has eigenvalue
+\[
+  t_u=u+2u^{-1},\qquad
+  \begin{pmatrix}2&j\\0&1\end{pmatrix}\ (j=0,1),\quad
+  \begin{pmatrix}1&0\\0&2\end{pmatrix}
+\]
+by the three displayed right translates. Each of the first
+two contributes \(u^{-1}\), and the last contributes \(u\). Since the inducing characters differ,
+the representation is absolutely irreducible by the proof of
+PT Proposition 6.9(1).
+The dual of its integral lattice receives a nonzero map from
+\(P'\). Indeed reduction of the lattice gives the corresponding
+smooth induction, since locally constant functions on the
+projective line lift in the compact picture. Its dual contains
+the required simple as a constituent, including the Steinberg
+constituent at \(a=1\). Projectivity gives a nonzero map
+into the reduced dual and lifts it to the integral dual.
+The evaluation pairing above is therefore nonzero on the
+spherical vector, even if its reduction vanishes.
 
-More precisely there is a balanced pairing of this rank-one
-generator module with the \(T\)-branch of \(C_1/2\) into \(B_X\).
-Compose a map from \(P'\) to the compact dual of the induction
-with evaluation on the constant compact-picture vectors. Their
-coefficient module has compact dual \(B_X\) via the coefficient
-of \(X^{-1}\). Evaluation kills the other branches and identifies
-the transpose of \(T\) with multiplication by \(t\), hence is
-\(B_X\)-linear on the branch. Precomposition on the generator
-module transfers to the given endomorphism on \(C_1/2\).
-The pairing is nonzero by projective generation in the distinct
-case. If the Steinberg projective missed all their translates,
-the generated smooth subobject would have only character factors
-and would be trivial on \(\mathrm{SL}_2\). Translating the constant
-vector by \(\operatorname{diag}(2,1)\) gives different values on
-the two Iwahori disks for a coefficient not killed by \(t-t^{-1}\),
-contradicting this. Since both modules on the branch are free of
-rank one, agreement after inverting \(X\) proves the stated
-unramified action before inverting it.
+With \(\mu_u\) unramified of value \(u\) at geometric
+Frobenius, the parameters in PT Proposition 6.9(1) are
+\(\psi_1=\mu_u^{-1}\), \(\psi_2=\chi\mu_u\), since the second
+inducing character is \(\psi_2\chi^{-1}\). Thus the central
+trace at \(g\) of geometric degree \(n\) is
+\[
+                        u^{-n}+\chi(g)u^n .
+\]
+This is a power series in \(u-\tilde a\). On the Teichmüller
+factor use the residue character, and on the principal unit
+use binomial expansion with the two-adic component of \(n\).
+The evaluation is supported on the \(a\)-branch and evaluates
+its scalar series at \(T=t_u\). This substitution is an
+isomorphism of disks, since \(1-2u^{-2}\) is a unit.
+Equality at infinitely many \(u\) gives equality of power
+series by Weierstrass preparation. In particular modulo two,
+with \(t=a+X\) the reduction of \(T\), we have on the whole
+branch
+\[
+                       T^{\rm ps}(g)=t^n+t^{-n}.
+\]
+This formula is unchanged by reversing reciprocity. Inertia
+acts trivially on the branch by (CH). Indeed its scalar value
+\(z\) satisfies \((z-1)^2=0\) in the domain \(k_0[[X]]\).
+Frobenius acts by \(t\) or \(t^{-1}\).
 
 Consequently, for a Frobenius lift \(F\), put \(S=T^{\rm ps}(F)-s_0'\)
 where \(s_0'\) is 0 for scalar residue and a lift of 1 for \(C_3\).
@@ -1998,61 +2027,162 @@ acts cyclically by multiplication by \(t\) or its inverse.
 The two distinct branches are each free of rank one over
 \(k_0[[S]]\), since \(1-a^{-2}\ne0\). Their Frobenius
 characters are different already at the closed point. Indeed
-the two orders of induction give the two different simples.
-In PT \S4.4 their compact duals go to the two different
-characters, and the proof of PT Proposition 4.18 identifies
-this action by tensoring the right simple with the free
-rank-one modified Colmez module of the generator. It follows that \(C_{\mathrm{sgn}}\) is free of rank
+the two simple inductions have different projective covers.
+Their two eigenlines in the dual are distinguished by the
+projections to the two injective envelopes. Thus the closed
+characters of \(E'\) are distinct. By (CH) their unramified
+characters are distinct as well. This argument needs no
+labelling of the two eigenlines by reciprocity.
+It follows that \(C_{\mathrm{sgn}}\) is free of rank
 two over \(B=O[[S]]\), again by compact lifting and torsion freeness.
 The action of inertia reduces to the identity over the \emph{entire}
 \(B/2\).
 
 \subsection{From the compact modules to trace disks}
 
-Take the 2-torsion-free reduced closure of the framed potentially
-crystalline points of the specified type and determinant.
-By the preceding argument with Kisin's Theorem 3.3.8~\cite{Kis08}
-the characteristic-zero germ at the elliptic point is formally
-smooth of dimension four. There are infinitely many distinct traces. Otherwise the generic locus would be covered
-by finitely many dimension-three frame orbits, by absolute
-irreducibility. Equivalently a constant trace infinitesimal deformation
-is inner by the matrix-basis argument, whereas the smooth fixed
-determinant germ has dimension four. We use here that after inverting
-2 the power series quotients are Jacobson with coefficient-field
-closed points, as also follows by complete local Noether normalization
-on each horizontal prime.
+\paragraph{Two matrix calculations.}
+We give one argument for both conductors. First record a
+calculation we will also use to test support. Consider a
+finite-dimensional algebra over a field, spanned by the
+images of group elements with
+\[
+               g+D(g)g^{-1}=T(g)
+\]
+for a fixed two-dimensional trace and determinant. This applies
+to the specialized targets in (CH). Indeed the group elements
+span already over \(R^{\rm ps}\), by the surjection and compact
+Nakayama before base change, using PT Corollary 6.4.
 
-In the supersingular case the central action on the sign module
-is cyclic by lifting from modulo 2. Thus the quotient by its
-annihilator has special fibre \(k_0[[\lambda]]\), so is a quotient
-of a one-variable \(O\)-disk. It supports the infinitely many
-traces just obtained, forcing equality by Weierstrass preparation.
-The actual potentially crystalline unframed quotient equals this
-disk, by trace generation and the same density. It is smooth, and
-its binary tangent is exactly the KW tangent. Framing adds three
-variables.
+Choose \(f\) with distinct roots \(a_1,a_2\), extending the
+field if necessary, and let \(e_i\) be its spectral idempotents.
+Sandwiching the identities for \(g,fg\) gives
+\[
+ (a_i-a_j)e_i g e_i=(T(fg)-a_jT(g))e_i,\qquad i\ne j.             \tag{P}
+\]
+Thus both diagonal spaces have dimension at most one.
+If the trace is the sum of two characters \(\chi_i\), ordered
+by \(f\), then \(e_i g e_i=\chi_i(g)e_i\). Applying this also
+to \(gh\) gives \(e_i g e_j h e_i=0\) for \(i\ne j\).
+The off-diagonal spaces therefore form a square-zero ideal
+and the quotient is a product of at most two copies of the field.
 
-In the two remaining blocks use the free rank-two module above.
-At each indicated central point the quotient of its fibre at the
-corresponding \(S\) by the central character relations is nonzero.
-It has dimension at least two by the Cayley--Hamilton identities.
-Indeed at an absolutely irreducible pseudo the group algebra
-quotient by these identities is the full two-by-two matrix algebra.
-One can see this by using an element with distinct eigenvalues,
-sandwiching the identities as in Section~\ref{finite}, and
-using a nonzero product of opposite off-diagonal entries to identify
-the two off-diagonal spaces with lines. Hence the fibre already has
-the specified scalar action and the dual Galois representation there
-is the one with this trace. In particular distinct traces have
-distinct \(S\). Density now proves the centre acts by scalars over
-\(B\), with an actual representation \(\rho_0\) on the \(B\)-dual
-having that trace and cyclotomic determinant. In the distinct case
-this also shows that both residual Frobenius roots occur. In both
-cases \(F_0=\rho_0(F)\) is cyclic modulo the maximal ideal.
-All constructions with split coefficients can be tested after
-unramified extension. The framed reduced closure itself descends
-since the point condition includes all coefficient extensions and
-is Galois stable.
+If the trace is absolutely irreducible, the algebra, when
+nonzero, is the full two-by-two matrix algebra over a splitting
+field. Indeed take the simultaneous image of the group algebra in the given algebra and in the
+matrix representation. It still satisfies the identities and
+surjects onto the matrix algebra by absolute irreducibility.
+Such an \(f\) exists. In characteristic two some trace
+is nonzero by the spanning property. In characteristic zero, if all elements had repeated
+roots, after conjugating and scaling a nonscalar one to \(I+E_{12}\), the
+trace of its \(n\)-th power times any fixed group matrix would
+have constant square. The lower-left entry would always vanish.
+Now lift the opposite matrix units into the corresponding
+off-diagonal spaces. Their two products equal the idempotents
+by (P) and the matrix quotient. Multiplying by an opposite
+unit therefore identifies each off-diagonal space with a
+diagonal line. This proves the assertion, including for every
+nonzero quotient.
+
+\paragraph{The rank constraint.}
+Let \(M\) denote the sign module for cubic inertia, or
+one of the two modules \(C_\eta\) in (E) below. All we use
+is its freeness of rank \(2/d\) over \(B=O[[s]]\), with
+\(s\) coming from \(R^{\rm ps}\), and the nonzero pairing for
+every lift of the specified type and sign. In the supersingular
+case take \(s\) lifting the KW coordinate. In the other cases
+take \(s=S\) as above. Freeness for cubic inertia follows from
+the spherical calculation by reduction and lifting a basis.
+
+\paragraph{One elliptic point per block.}
+The curve \(92.\mathrm a1\) from the opening pair supplies
+the starting point for the unramified cubic block at exponent
+two. We give all six choices, writing \(E:y^2=x^3+ax+b\).
+Here \(U\) in the image column denotes the unramified quadratic
+image, with scalar semisimplification.
+
+\begin{center}\small
+\begin{tabular}{ccllll}\toprule
+\(n\)&\(G_2\)&\((a,b)\)&\(E\)&\(E^{(5)}\)&
+\(\big(w_2(E),w_2(E^{(5)})\big)\)\\ \midrule
+\input verification/disks.tex
+\bottomrule\end{tabular}
+\end{center}
+
+The first two images in each group follow by reduction of
+the separable cubic modulo two. For the third the root valuation
+is \(2/3\). The exponents follow from Section~\ref{types}.
+At exponent three the unramified quadratic twist by 5 supplies
+the opposite Weil extension. The last column gives the local
+root numbers as a numerical check only. The proof uses the
+twist itself and is independent of the labelling of the signs.
+The supplement checks the LMFDB labels and these local data.
+
+Fix one such point and initially keep its residual matrices.
+Its fixed-determinant framed germ is smooth of dimension four
+in characteristic zero by Section~\ref{weiltraces}. All lifts
+here are absolutely irreducible since their Weil representations
+are irreducible. A stable line would be potentially crystalline
+and give a Weil line by exactness. Infinitely many distinct traces occur, allowing
+finite coefficient extensions. Indeed if only finitely many
+occurred, every trace would be constant on the component through
+the point by reducedness and density. Here and below coefficient
+points are dense after inverting two, by complete local Noether
+normalization on horizontal primes. A trace-preserving variation
+is inner. Four group matrices giving a basis have invertible
+trace pairing, so the traces determine all coordinates and
+structure constants. Varying the basis then gives a derivation
+of the matrix algebra, hence an inner one. This would give at
+most three tangent directions.
+
+\paragraph{Filling the disk.}
+For any lift of the prescribed type, let \(L\) be its coefficient
+field with the corresponding map \(R^{\rm ps}\to L\). The
+pairing says \(M_L=M\otimes_{R^{\rm ps}}L\ne0\). By (CH),
+\(d\) copies of the field dual of \(M_L\) form a module over
+the two-by-two matrix algebra just computed. Thus
+\[
+                 2\ \le\ d\dim_L M_L\ \le\ d\operatorname{rank}_B M=2 .
+\]
+The right inequality comes from first specializing only \(s\).
+Equality says that imposing the remaining trace equations
+kills nothing. In particular different traces have different
+values of \(s\).
+
+It follows that the whole centre coming from \(R^{\rm ps}\)
+acts by scalars over \(B\). For each element the off-diagonal
+entries and diagonal differences vanish at infinitely many
+values of \(s\) in the open unit disk, hence vanish by Weierstrass
+preparation. The image is \(B\) since it contains the parameter
+and is closed. On \(d\) copies of the \(B\)-dual we obtain a
+continuous representation \(\rho_0\) of rank two. Its trace
+and determinant have the prescribed values by the same density
+argument, since at each of these points it is the unique simple
+matrix module.
+
+Finally take the framed deformation ring at the reduction of
+\(\rho_0\) itself. The equations for the reduced flat closure
+of the chosen type and sign map to zero in \(B\). Indeed at
+the infinitely many parameters above the representation is
+isomorphic over the coefficient field to the lift used to
+produce the parameter, so these equations vanish regardless
+of the change of lattice. They vanish identically by Weierstrass
+preparation. Thus every coefficient point of the disk has the
+required type and sign. This proves the converse using only
+the original pairing and one smooth germ.
+
+At absolutely irreducible residue the unframed ring for the
+type and sign is this disk. Traces determine the unframed lift
+over local rings by the matrix basis and lifting matrix units.
+The parameter is a trace-ring element, so the disk gives a
+closed immersion. Every coefficient point lies on it, which
+proves equality by reducedness and density. Its
+binary tangent is the KW tangent by the equality of the central
+actions modulo two. Framing adds three variables. In the other
+two cases the disk has unramified reduction on the entire
+special fibre, with cyclic Frobenius even at the closed point.
+These conclusions hold after unramified splitting extension.
+The framed closures descend by their Galois-stable point
+condition.
 
 \subsection{Changing the lattice for cubic inertia}
 
@@ -2282,9 +2412,8 @@ action. The integral isomorphisms are module statements over the
 displayed rings. In the supersingular block \(B=O[[X]], r=1\)
 with \(X\) a lift from the central pseudo of the crystalline
 parameter modulo 2. In the other blocks \(B=O[[S]],r=2\) with
-\(S=T^{\rm ps}(F)-s_0\) at a Frobenius lift, \(s_0=1\) for \(C\)
-image and 0 for scalar semisimplification. Below we write \(C_3\)
-for cubic image to avoid confusion with the module.
+\(S=T^{\rm ps}(F)-s_0\) at a Frobenius lift, \(s_0=1\) for \(C_3\)
+image and 0 for scalar semisimplification.
 
 \par\noindent\emph{Proof.} The integral \(I\)-module of coinvariants is torsion free
 by compact projectivity on \(K\) with central character, which
@@ -2348,75 +2477,17 @@ this trace. This describes one lattice over a trace
 disk. It does not assert that every framed integral lift is
 strictly conjugate to that lattice.
 
-\par\noindent\emph{Proof.} Use
-PT, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.7,
-\S6.2 (20), Corollary 6.10 and Proposition 6.11~\cite{r2847},
-and Colmez--Dospinescu--Pašk\=unas, Theorems 1.1 and 1.3~\cite{r2851}.
-Apply the pairing above to the \(H\)-line with character
+\par\noindent\emph{Proof.} Apply the compact pairing to the \(H\)-line with character
 \(\xi_\eta\). The diagonal \(H\)-coinvariants are exactly
-\(C_\eta\), since \(\eta=\eta^{-1}\). Thus every lift of this
-extension gives a nonzero central fibre.
-
-Conversely, a nonzero central fibre of \(C_\eta[1/2]\) gives
-a nonzero continuous linear form on the specialization of \(P'\)
-transforming by \(\xi_\eta\). Indeed specialize integrally at the
-central character in a finite coefficient ring and invert 2.
-The coinvariant quotient commutes with this specialization by
-right exactness. At the point, a linear functional on the finite
-fibre is continuous since the lattice image is a finite module
-over the coefficient DVR with its compact topology.
-
-For precision, take the specialized projective modulo its closed
-torsion (equivalently take the torsion-free image under the compact
-block equivalence). Its module for the \emph{full} generator before
-specialization is a direct summand of the endomorphism algebra,
-finite over the pseudo ring. Thus after specialization this module
-is finite over the coefficient DVR, with bounded torsion. Exactness
-of the compact equivalence gives the same torsion bound on the
-specialized object. Its reduction has finite length by the equivalence.
-The continuous linear dual after inverting 2 is consequently an
-admissible Banach representation. Indeed its lattice has admissible
-reduction by finite length, or use compact Nakayama over an open
-pro-2 subgroup on the compact side. Its generator module after
-inverting 2 is finite dimensional, so PT (20) and full faithfulness
-give finite length. These arguments also work with a finite
-coefficient extension by retaining its commuting action throughout.
-
-By reciprocity the smooth compact induction embeds in this Banach
-representation. It embeds in some simple factor after extending
-coefficients, by following the injection through a composition
-series. None of the reducible-pseudo list in PT Corollary 6.10
-allows such an injection. In a continuous induction a nonzero smooth
-vector forces smooth inducing characters by restricting at a
-nonzero value to an open diagonal subgroup, and lies in the ordinary
-smooth induction. For continuous Steinberg twisted by a character,
-a smooth class likewise forces the twist smooth, by acting on the
-difference at two points with their common split torus. An open
-subgroup fixing the class then acts on a representative by addition
-of constants. Upper and lower unipotents and diagonal elements
-each fix a point so these constants vanish on a smaller open
-subgroup by triangular factorization. The representative is locally
-constant. Thus only smooth principal series, their subquotients
-or characters could occur there, excluding a supercuspidal.
-At an irreducible pseudo the factor is the unique completion of
-PT Proposition 6.11, and the smooth injection has dense image by
-topological irreducibility. Theorem 1.3(i) of Colmez--Dospinescu--Paškūnas gives precisely
-the claimed Weil extension and weights. Its monodromy is zero
-by irreducibility of inertia.
-
-For \(r=1\) scalar action is automatic. For \(r=2\) at each
-characteristic-zero \(S\) choose a simple central quotient after
-splitting the finite commutative image. The quotient is nonzero
-and the pseudo is absolutely irreducible by the preceding argument.
-The Cayley--Hamilton action of PT on the dual (or the opposite
-action on the quotient) forces dimension at least two by the
-matrix-algebra argument of the trace disks.
-Hence the centre already acts by that character on the whole
-two-dimensional fibre. Density, even on \(S\in2O\), proves scalar
-action on \(B^2\), and shows that the resulting Galois matrices on
-the dual have the indicated trace and determinant. The parameter
-itself comes from the pseudo ring in both cases. This proves the
-claims about the centre. \(\square\)
+\(C_\eta\), since \(\eta=\eta^{-1}\). Thus every lift with this
+extension gives a nonzero central fibre. Formula (E) gives
+\(d\operatorname{rank}_B C_\eta=2\), with the parameter in the
+image of the pseudo ring. These are precisely the two hypotheses
+of the argument in Section~\ref{compact}. The exponent-three rows of
+the table there supply the three starting points, and the
+unramified twist gives both signs. The conclusion follows,
+including for specializations where the disk lattice and the
+elliptic lattice differ. \(\square\)
 
 \subsection{Residual images containing a three-cycle}
 
@@ -2429,19 +2500,9 @@ preserves traces up to the twisting character, and identifies the
 binary cocycles and saturated tangents. The Kummer subspace must
 be tested on the actual curve.
 
-\smallskip\noindent\(\bullet\)\ At \(G_2=S_3\) the unframed ring is \(B=O[[X]]\). Indeed the
-  centre calculation gives a pseudo lifting an absolutely irreducible
-  representation, hence the unframed representation. Concretely,
-  lift a residual matrix basis from the group algebra and use its
-  invertible trace pairing to recover multiplication. The resulting
-  split matrix algebra lifts uniquely up to basis change (lift a
-  rank-one idempotent and matrix units). All pseudo identities used
-  here can also be tested on the dense coefficient points. The
-  coordinate \(X\) is a trace-ring element and every coefficient
-  point of the disk has the required extension. Thus the quotient
-  is exactly the reduced flat closure. Framing adds three smooth
-  variables. By (E) the unframed tangent is the crystalline tangent
-  of Khare--Wintenberger, including its \emph{map} into cohomology.
+\smallskip\noindent\(\bullet\)\ At \(G_2=S_3\) the unframed ring is \(B=O[[X]]\) by the
+  signed trace disk calculation. By (E) its tangent has the
+  same map into cohomology as the KW crystalline tangent.
   Consequently \(g=0\) and \(pW\) is the line of
   \(1+\pi^5\bmod\pi^6\) in the square-norm description for
   \(\pi^3=2\), by the supersingular calculation.
@@ -3921,14 +3982,10 @@ Take a coefficient point there, for instance one over \(t_i=0\)
 in the finite parametrization above. The representation is
 absolutely irreducible by its inertial type. All trace
 differentials on this component vanish by separability.
-But a fixed-trace variation is inner. Indeed choose four group
-elements spanning the matrix algebra at the point. Pairing
-with them by trace recovers the coordinates of every group
-element and every product in this basis. Thus the variation
-of the basis is a derivation of the matrix algebra, hence
-inner. This gives only three tangent directions in a smooth
-framed germ of dimension four. Smoothness ensures that no
-other component contributes to this tangent space.
+By the matrix-basis argument of Section~\ref{compact} this
+leaves only the three inner directions in a smooth framed
+germ of dimension four. Smoothness ensures that no other
+component contributes to this tangent space.
 Thus every component contains \(\mathfrak d\).
 Its local ring is a DVR, so there is only one component, and
 \(P\) is reduced.
@@ -4464,39 +4521,37 @@ The left side is finite-dimensional over the residue field by
 FM Proposition 4.1(1). We show that the right side survives
 at this varying point.
 
-For supersingular residue the spherical computation identifies
-\(\bar C_v\) on the KW disk. Its fibre there is nonzero, and it
-suffices to prove that \(R_v\to E_v\) is surjective. The
-residual block is supersingular (PT \S4.1, case (i)), with a single
-absolutely split simple after residue extension. The ring \(E_v\)
-is local with residue \(k\) by PT \S4.1. By PT Proposition 4.18
-the completed group algebra maps onto \(M_2(E_v^{\rm op})\),
-with \(g+\det(g)g^{-1}=T(g)\) by PT Proposition 6.6. Reduce
-this matrix algebra modulo the maximal ideal of \(R_v\).
-It is finite-dimensional by PT Corollary 6.4 and maps onto
-\(M_2(k)\) by reducing further modulo the radical of \(E_v\).
+After a common field extension of \(D\), still denoted by \(D\),
+let \(A_v\) and \(C'_v\) be the fibres of \(E_v\) and \(C_v\)
+over \(R_v\). We will find a full idempotent \(e_v\) such that,
+as left modules for \(H_v=e_v A_v e_v\),
+\[
+             e_v C'_v\simeq H_v/J_v,\qquad J_v^2=0 .              \tag{K}
+\]
+Take \(e_v=1\) except at scalar residue. We use (CH) on the
+chosen summand after the comparison of central actions above.
 
-For an element \(x\) of this last kernel and any \(y\), choose
-group algebra lifts. Write \(*\) for the linear anti-involution
-\(g\mapsto\det(g)g^{-1}\) on lifts. The image of \(w+w^*\)
-is scalar, equal to the matrix trace of the final reduction
-of \(w\), by the group element formula and linearity.
-In particular a lift of zero has adjoint mapping to zero, so
-the anti-involution descends to the first reduction. Thus
-\(x^*=-x\) and \(yx+(yx)^*=0\) in the first reduction.
-So \(yx=x y^*\). Comparing \((yz)x\) with \(y(zx)\)
-gives \(x[z^*,y^*]=0\), where brackets are additive commutators.
-Choose lifts of the two opposite matrix units. The resulting
-commutator maps to an invertible matrix and is itself invertible
-since the last kernel lies in the radical. Thus \(x=0\).
-The central fibre of \(E_v\) has dimension one, proving surjectivity by Nakayama.
+For supersingular residue the local trace is on the KW disk,
+so \(C'_v\) is a line by the spherical calculation. The trace
+remains absolutely irreducible since a residual matrix basis
+still has invertible trace pairing. By (CH),
+\(M_2(A_v^{\rm op})\) is therefore a nonzero quotient of the
+matrix algebra of degree two by the argument of (P). Hence
+\(A_v=D\) and \(J_v=0\).
 
-At scalar residual semisimplification take the Steinberg idempotent
-\(e_v\) as in the compact calculation. Write \(S\) for the varying
-Frobenius trace and split the roots \(a=1+X,b=a^{-1}\), so
-\(S=X^2/(1+X)\).
+For scalar semisimplification use the Steinberg idempotent
+\(e_v\) of Section~\ref{compact}. Specialize \(R_v\to k[[S]]\)
+by the unramified determinant-one pair with Frobenius trace
+\(S\). Its roots are \(1+X,(1+X)^{-1}\) over \(k[[X]]\),
+where \(S=X^2/(1+X)\). Symmetric traces lie in \(k[[S]]\)
+by the power recurrence and continuity. This is the map on
+the spherical branch in Section~\ref{compact}. It gives the
+local map of our curve on sending \(S\) to its varying trace,
+so the inclusion \(k[[S]]\hookrightarrow D\) extends to
+\(k((S))\).
 
-Over \(k((S))\) the idempotent \(e_v\) is full. To see this,
+The idempotent is full already after this specialization to
+\(k((S))\). To see this,
 modulo the coefficient uniformiser the quotient of \(E_v\) by
 \(E_v e_v E_v\) is finite-dimensional over \(k\). Every finite
 quotient of its regular right module corresponds to a compact
@@ -4512,55 +4567,43 @@ The ideal is closed by module finiteness over \(R_v\) (PT Corollary
 6.4). The local maximal ideal therefore acts nilpotently on the
 quotient, which disappears after inverting \(S\).
 
-Over \(K_X=k((X))\) the corner has at most two simple modules.
-Indeed Frobenius \(f\) has distinct roots \(a=1+X,b=a^{-1}\).
-In the Cayley--Hamilton algebra its two spectral idempotents
-\(e_i\) satisfy
-\[
-                  e_i g e_i=\chi_i(g)e_i
-\]
-for each local group element \(g\), where \(\chi_i\) has the
-corresponding Frobenius value. To verify this, use
-\(g+g^{-1}=T(g)\) and \(fg+g^{-1}f^{-1}=T(fg)\) with \(T\) the
-specialised trace. Sandwich between \(e_i\)'s and solve using
-\(a-b\ne0\). Hence \(e_i g e_j h e_i=0\) for \(i\ne j\) by
-multiplicativity of \(\chi_i\). The off-diagonal spaces give a
-square-zero ideal and the diagonal quotient is a quotient of
-\(K_X\times K_X\). These identities suffice on group elements
-since the finite algebra is spanned by them, by compact Nakayama
-before base change. They hold for the opposite algebra as well.
+In this case and for distinct residual roots, (P) shows
+that the off-diagonal spaces for the Frobenius projectors in
+\(H_v\) form a square-zero ideal \(J_v\). This is unchanged
+on taking opposites. The local central map factors through
+\(k[[S]]\), with \(S\) the Frobenius trace minus its closed
+value. Since \(S\) itself comes from \(R_v\), the spherical
+calculation gives \(e_v C'_v\) by extending scalars from this
+disk to \(D\). It is the sum of two lines on which \(H_v\)
+acts by characters with different Frobenius values. Indeed
+at scalar residue the free quadratic branch splits into two
+lines since \(S\ne0\) in \(D\). The endomorphisms act by
+multiplication on the branch and Frobenius multiplies by
+\(1+X\) or its inverse. For distinct residue the two branches
+are already separate, with different closed Frobenius values.
+Thus both diagonal idempotents survive and \(J_v\) kills
+both lines. The quotient \(H_v/J_v\) is \(D\times D\), acting
+on its regular module. This proves (K).
 
-The module \(e_v\bar C_v\) on this family is the spherical
-module calculated in Section~\ref{compact}. Frobenius acts by
-multiplication by \(1+X\) or its inverse on the quadratic
-extension of \(k[[S]]\). Thus after splitting the generic fibre
-it is the sum of the two characters. Indeed the action already
-factors through the multiplication algebra of that extension,
-by the balanced pairing there. For distinct residual roots
-the same computation uses the full generator. The two spherical
-branches have distinct residual simples, by the two orders of the
-inducing characters and PT Proposition 4.18, so again both
-simple modules occur as quotients. The preceding matrix argument
-applies with the two roots in their respective residue disks.
-
-After a common field extension write \(A\) for the product
-algebra (tensor over the field), \(N\) for the nonzero right
-fibre and \(C\) for the left fibre. Take \(e=\bigotimes_v e_v\)
-with \(e_v=1\) outside the scalar case. It is full by tensoring
-expressions for 1, so \(Ne\ne0\) and
+Put \(A=\bigotimes_v A_v\), \(C=\bigotimes_v C'_v\) and
+\(e=\bigotimes_v e_v\), all over \(D\). Write \(N=L\otimes_R D\)
+for the nonzero right fibre. The idempotent \(e\) is full by
+tensoring expressions for 1, so \(Ne\ne0\). By (K),
+\(eC\simeq eAe/J\), where \(J\) is the sum of the ideals
+with one factor \(J_v\). A product of more factors than
+there are dyadic places repeats a place, so \(J\) is nilpotent.
+Consequently
 \[
-                 N\otimes_A C\simeq Ne\otimes_{eAe} eC .
+             N\otimes_A C\simeq Ne\otimes_{eAe}eC
+                        \simeq Ne/(Ne)J\ne0 .
 \]
-Indeed if \(1=\sum a_i e b_i\), the inverse inserts this sum
-between the factors. Every simple left corner module is a tensor
-of local simples, since the ideals with one radical factor
-generate a nilpotent ideal with split semisimple quotient.
-Take a simple quotient of \(Ne\). Its field dual is a quotient
-of \(eC\) by the local calculations. Evaluation gives a nonzero
-balanced pairing. Thus the coinvariants have nonzero fibre.
-This contradicts finite dimensionality, since a parameter in
-the maximal ideal acting on a finite-dimensional quotient
-acts nilpotently there and is inverted at the curve point.
+For the first isomorphism insert \(1=\sum_i a_i e b_i\)
+between the factors. For the last inequality, equality
+\(Ne=(Ne)J\) would give \(Ne=0\) by iteration. Thus the
+coinvariants have nonzero fibre. This contradicts finite
+dimensionality, since an element of the maximal ideal of \(R\)
+with nonzero image in \(D\) acts nilpotently on the finite
+residual coinvariants.
 This proves finiteness of \(A_0\) by complete Nakayama.
 
 \section{From rigid points to Hecke operators}\label{generic}
@@ -5524,11 +5567,12 @@ all curves in each isogeny class, with labels in the LMFDB convention
 \cite{data}. We join minimal equations, ranks, torsion orders,
 labels and modular degrees, checking equality of the keys and
 repeated equations. The source files are the data supplied for
-the LMFDB. We compared six fields directly with the LMFDB for 629
+the LMFDB. We compared six fields directly with the LMFDB for 638
 distinct curves. The 39 selected examples and the 456 exceptions to
 the extrapolation below overlap in three labels. Nine twist pairs
 add 18 curves. A check of all 120 numerical differences below
-adds another 119.
+adds another 119. The twelve curves in Section~\ref{compact}
+add nine more.
 
 For each curve in the full range we recompute conductor and
 torsion in PARI/GP. For every odd torsion order we perform a
@@ -5708,8 +5752,8 @@ orbit size is two. For quaternionic inertia all three projective
 involutions act freely and the orbit size is four. Thus twice the
 ramification index at two of a quartic root field gives the defect.
 
-The supplement gives the input hashes, code and four tables.
-The 629 stored LMFDB records suffice for an offline replay of
+The supplement gives the input hashes, code and five tables.
+The 629 records for this section suffice for an offline replay of
 the local tests and descents on these curves, the second table,
 the nine illustrated pairs and the following list of differences.
 Testing completeness requires the full population.
@@ -5727,7 +5771,9 @@ degrees or supply any premise of the proof.
 The Lean proofs check the maximal minor bound in
 Section~\ref{functional}, nilpotence for the inverse branches,
 the cone contribution and both final counts from their
-numerical hypotheses. For (Q3)--(Q4) they check the scaling
+numerical hypotheses. For (P) they check the compressed trace
+identity and the vanishing of opposite off-diagonal products
+given the character identities. For (Q3)--(Q4) they check the scaling
 identity degree by degree, the digit argument, agreement of
 the two closed specializations and the final divisibility,
 given the geometric inputs. For (Q5) they check the square and
