@@ -68361,7 +68361,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 295 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 296 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68864,6 +68864,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
 **Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH.
+
+**Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -115799,6 +115801,50 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal CPython 3.12.3 interval checks through 599. The ERH rows use the imported Dedekind statement without independent replay. No effective cutoff on p.
 
+### ARITH-ZHENG-MIXED-INDIVIDUAL
+
+[Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65](arithmetic/ZHENG_MIXED.md)
+
+**Exact scope:** Every rational t integral at 5 and 13 with t ≡ −3 modulo 65 gives a rank-one quartic and a cubic fourfold with only ambient rational degree-four Hodge classes. Both primitive Hodge endomorphism algebras are Q and both groups are full SO. Includes X(−3).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay. Four Frobenius polynomials, direct small-field counts, power determinants and local tests. Separate Artin–Hasse comparison for both quartic columns. No independent review.
+
+### ARITH-ZHENG-MIXED-GROUPS
+
+[A prime progression with joint Hodge and full algebraic Galois groups](arithmetic/ZHENG_MIXED.md)
+
+**Exact scope:** For all primes p > 5 congruent to ±2 or ±5 modulo 13, t_p = 12p²/(p²+3)². Every finite list of distinct S(t_p) and X(t_p) has joint Hodge group the product of the primitive SO groups and full Galois closure equal to that product over every Qℓ. No links or further exclusions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay. Four Frobenius polynomials, direct small-field counts, power determinants and local tests. Separate Artin–Hasse comparison for both quartic columns. No independent review.
+
+### ARITH-ZHENG-MIXED-CYCLES
+
+[Compatible rational Chow representatives for the explicit mixed family under Zheng’s Chow inputs](arithmetic/ZHENG_MIXED.md)
+
+**Exact scope:** Assuming Zheng v1 Theorem B, Remark 3.2 and §7, every mixed product on the ZM2 classes, including repetitions, has a simultaneous compatible Hodge ring section over Q. Its image is generated by hyperplanes, same-member diagonals and determinants on the 21st and 22nd powers and realizes all Tate classes over Q after scalar extension.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ZHENG-MIXED-CHOW (open).
+
+**Conditional assumptions:** EXT-ZHENG-MIXED-CHOW.
+
+**Verification limits:** Conditional implication only. Checked the full group, no-link and split determinant hypotheses of Zheng v1 §§6–7. The underlying Chow construction remains assumed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -116811,8 +116857,10 @@ Tracked obligations from the catalogue:
 | ARITH-AUXILIARY-ELLIPTIC-POINTS | claim | proved / partial | For E:Y^2=X^3+1, E(Q) consists exactly of infinity,(-1,0),(0,+/-1),(2,+/-3). A two-isogeny computation proves rank0, and the imported torsion theorem then gives the complete point list. | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Lemma 2.1 (the complete auxiliary point set) |
 | ARITH-ABC-FIFTH-POWER-RANK-TWO-HESSE-COUNT | claim | proved / partial | For the signed fifth-power coherent path lattice count with complete pairwise coprime moduli at most O(V) and primitive prime vectors in [Z,2Z), the rank-two contribution is O_epsilon(Z^2 V^(7/4+epsilon)). The fifth-power normal congruence gives a plane cubic in the moduli. At most one singular parameter per nonzero normal triple is charged separately. | [arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md](arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md): The cubic in the moduli at ell=5, equations (8)–(9) |
 | ARITH-ERDOS675-COLLISION-CONIC-PRIMES | claim | proved / partial | For fixed nonzero integer coefficients A,B,C and fixed c>0, the number of triples of pairwise distinct primes in [cH,H] with A*p^2+B*p'^2+C*q^2=0 is O_{A,B,C,c}(H/(log H)^2). A rational parametrization bounds the primitive parameter box and two coordinate forms give the sieve saving. | [arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md](arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md): Prime points on the collision conics |
+| ARITH-ZHENG-MIXED-FROBENIUS | claim | proved / partial | At t=−3 the two quartic and two cubic normalized primitive polynomials at 5 and 13 are exactly the table in ZHENG_MIXED. The four reciprocal factors have no torsion roots or torsion ratios between different roots. For X the first is irreducible over Q17 and the second has a simple Q17 root. | [arithmetic/ZHENG_MIXED.md](arithmetic/ZHENG_MIXED.md): The four Frobenius certificates, Passing to arbitrary powers, Exact trace calculation; [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py): Full standalone verification with CPython 3.12.3, both pencils at 5 and 13, and quartic obstruction at 7 |
 | ARITH-ZHENG-DETERMINANT-CHARACTER | claim | proved / partial | For the smooth quartic pencil the determinant on primitive H²(1) is the Kummer character of 1−t, also generically. It is trivial on the square cover. | [arithmetic/ZHENG_INTEGRAL_POWERS.md](arithmetic/ZHENG_INTEGRAL_POWERS.md): The Galois action on the line, resultant recursion |
 | ARITH-ZHENG-SATURATED-TENSORS | claim | proved / partial | For a perfect symmetric rank-21 lattice over Z_ℓ, ℓ odd, the rational SO invariant lattice in every tensor degree is generated by pairings and at most one signed basis volume. Its reduction gives the algebraic group invariants. The result localizes over Z[1/2]. | [arithmetic/ZHENG_INTEGRAL_POWERS.md](arithmetic/ZHENG_INTEGRAL_POWERS.md): ZI3, Saturation in arbitrary tensor degree |
+| ARITH-ZHENG-MIXED-INERTIA | claim | proved / partial | For p>p′>5 prime the projective inertia orders at p on the 2-adic primitive spaces at t_p are (27,16), while at t_p′ they are (1,1) or (18,24). | [arithmetic/ZHENG_MIXED.md](arithmetic/ZHENG_MIXED.md): Smooth models and determinant characters, Inertia at every indexing prime; [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py): Full standalone verification with CPython 3.12.3, both pencils at 5 and 13, and quartic obstruction at 7 |
 | ARITH-CONNORS-KEATING-COMPARISON-CONDITIONS | claim | proved / partial | For the ordinary sums-of-two-squares indicator and fixed nonzero shift h, the full two-branch rough model is nonnegative bounded, invariant under one allowed prime class, arbitrarily centered recordwise, and has the required positive sparse-scale record envelope by an upper sieve on inert prime squares with exact dyadic/inert records. These are arithmetic input checks only; they assume neither fixed-shift energy nor binary cancellation. | [arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md): Sections2-4; explicit independent C1-C4 checks for fixed shifts |
 | ARITH-MS-FLAGSHIP-LEM-GR-PRIMES | claim | proved / partial | Under the same fixed all-conductor Dirichlet zero-free half-plane, fixed a,B,B1>0 and sigma1>11/12, q<=x^B and exp((log x)^a)<=P<=x^B1 give the sharp subinterval prime estimate O((1+\|t\|)P^sigma1(log x)^C) for every realt. Principal and fixed-progression exceptional branches are retained. Removing divisors of a nonzero target \|k\|<=x^B preserves the bound. All applications haveB1=1. No pair cancellation or target-grid energy is assumed. | [../results/pointwise-binary-splitting-semigroups/prime-estimates.tex](../results/pointwise-binary-splitting-semigroups/prime-estimates.tex): lem:gr-primes |
 | ARITH-MS-FLAGSHIP-PROP-ZF | claim | proved / partial | Every Dirichlet L-function has no zero in Re(s)>11/12, allowing the principal pole, with conductors and heights unrestricted; exact imported Theorem3.1 only. | [../results/pointwise-binary-splitting-semigroups/inputs.tex](../results/pointwise-binary-splitting-semigroups/inputs.tex): prop:zf |
@@ -119205,6 +119253,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.
 - **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.
+- **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 
 Tracked obligations from the catalogue:
 
@@ -119430,6 +119479,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](arithmetic/ABELIAN_TORSION_GROWTH.md)
 - **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+- **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
 
 ## Combinatorics
 

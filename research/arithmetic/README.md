@@ -3354,8 +3354,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Bounded and unbounded Frobenius orders on the orthogonal factor | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
 | The remaining Frobenius spectra at 359 under ERH | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
 | Threefold uniformity from weighted discriminants at fixed primes | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
+| Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65 | Internal result | proved | [Source](ZHENG_MIXED.md) |
+| A prime progression with joint Hodge and full algebraic Galois groups | Internal result | proved | [Source](ZHENG_MIXED.md) |
+| Compatible rational Chow representatives for the explicit mixed family under Zheng’s Chow inputs | Internal result | conditional | [Source](ZHENG_MIXED.md) |
 
-**Computed obligations:** 297 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 298 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3611,6 +3614,7 @@ Scope limits:
 - For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
 - The CM torsion formula (1) and fourfold comparison (2) use reciprocity directly. The general growth law (3) and logarithmic alternative (11) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 - With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH.
+- At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
 Tracked obligations (computed states):
 
@@ -3836,5 +3840,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](ZHENG_INTEGRAL_POWERS.md) — VERIFY-ARITH-ZHENG-INTEGRAL
 - **verification / open:** [Independently audit the CM unit images, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, trace average and fourfold prime selection.](ABELIAN_TORSION_GROWTH.md) — VERIFY-ARITH-ABELIAN-TORSION-GROWTH
 - **verification / open:** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) — VERIFY-ARITH-SERRE-FROBENIUS
+- **verification / open:** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](ZHENG_MIXED.md) — VERIFY-ARITH-ZHENG-MIXED
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
