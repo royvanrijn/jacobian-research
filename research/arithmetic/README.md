@@ -3250,6 +3250,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two limits on the pairing in K3 congruences | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | A polynomial count of K3 Hodge partners and congruent K-forms | Internal result | proved | [Source](K3_FREY_MAZUR.md) |
 | Uniform residual and adelic images for rank-one K3 surfaces | Internal result | proved | [Source](K3_UNIFORM_IMAGE.md) |
+| Uniform integral Hodge endomorphism orders for K3 surfaces | Internal result | proved | [Source](K3_MUMFORD_TATE.md) |
+| Uniform integral Mumford–Tate index for every K3 surface | Internal result | proved | [Source](K3_MUMFORD_TATE.md) |
 | The local–global conjecture of Lombardo and Verzobio for abelian surfaces | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
 | A simultaneous nonsplit element over every bounded extension | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
 | An exact test for simple quartic CM counterexamples | Internal result | proved | [Source](ABELIAN_SURFACE_LOCAL_GLOBAL.md) |
@@ -3319,7 +3321,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An effective exceptional parameter count for K3 pencils | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 | An effective bound for the quartic Hodge group exceptions in the Zheng pencil | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 
-**Computed obligations:** 284 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 285 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3556,6 +3558,7 @@ Scope limits:
 - For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.
 - For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.
 - For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.
+- At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.
 - For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 - At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
 - At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
@@ -3765,6 +3768,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold.](HYPERKAHLER_BRAUER.md) — VERIFY-ARITH-HK-BRAUER
 - **verification / open:** [Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples.](K3_FREY_MAZUR.md) — VERIFY-ARITH-K3-FREY-MAZUR
 - **verification / open:** [Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index.](K3_UNIFORM_IMAGE.md) — VERIFY-ARITH-K3-UNIFORM-IMAGE
+- **verification / open:** [Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.](K3_MUMFORD_TATE.md) — VERIFY-ARITH-K3-MUMFORD-TATE-INDEX
 - **mathematical / open:** [What determines the exact remaining exponent after fixing the new signs at transvection primes?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT
 - **mathematical / open:** [Does the separate Shimura-curve comparison hold with all the specified marks and involutions?](HECKE_WATKINS_SEMISTABLE.md) — GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY
 - **verification / open:** [Independently review the imported inputs and the integral and tangent arguments in the semistable theorem.](HECKE_WATKINS_SEMISTABLE.md) — VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE

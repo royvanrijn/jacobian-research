@@ -166473,6 +166473,70 @@
           ]
         },
         {
+          "id": "ARITH-K3-HODGE-ORDER",
+          "title": "Uniform integral Hodge endomorphism orders for K3 surfaces",
+          "state": "proved",
+          "scope": "For all projective K3 surfaces over number fields of degree ≤D the discriminant of the full integral Hodge endomorphism order of T is polynomially bounded in D, including real multiplication and CM fields of arbitrary allowed multiplicity.",
+          "canonical_source": "arithmetic/K3_MUMFORD_TATE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the project 01 endomorphism-ring input. No local replay of that input or independent review of the extension.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+              "locator": "Proposition (Order bound), (3)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "absolute discriminant of the integral Hodge endomorphism order",
+              "domain": "all projective K3 surfaces over number fields of degree ≤D",
+              "parameters": {
+                "D": "upper bound for the absolute degree",
+                "E": "Hodge endomorphism field",
+                "m": "transcendental dimension over E",
+                "s": "degree of the maximal real subfield in the CM case",
+                "B": "2·22!·|det T|·Δ, at most 2·22!·512²⁰·U^(3/2) with U as before (3)"
+              },
+              "sense": "upper",
+              "expression": "B^(2[E:Q]) for totally real E and (4s)^s(mB)^(3s) for CM E",
+              "units": "absolute discriminant"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-K3-MUMFORD-TATE-INDEX",
+          "title": "Uniform integral Mumford–Tate index for every K3 surface",
+          "state": "proved",
+          "scope": "For projective K3 surfaces over number fields of degree ≤D, the joint Galois image on twisted T and the actual integral Mumford–Tate group have intersection of index bounded in terms of D in both groups. The same holds on full twisted H². Over one bounded extension the commutator contains (2), giving residual Ω containment in every scalar-field rank 3 through 21. Small-prime depths are existential.",
+          "canonical_source": "arithmetic/K3_MUMFORD_TATE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the project 01 endomorphism-ring input. No local replay of that input or independent review of the extension.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+              "locator": "Theorem (Uniform Mumford–Tate index), (1)–(2) and (7)–(8)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-LOMBARDO-VERZOBIO",
           "title": "The local–global conjecture of Lombardo and Verzobio for abelian surfaces",
           "state": "proved",
@@ -169861,6 +169925,12 @@
           "source": "arithmetic/K3_UNIFORM_IMAGE.md"
         },
         {
+          "node": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
+          "kind": "verification",
+          "question": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
+          "source": "arithmetic/K3_MUMFORD_TATE.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
           "kind": "mathematical",
           "question": "What determines the exact remaining exponent after fixing the new signs at transvection primes?",
@@ -170178,6 +170248,7 @@
         "For each fixed projective hyperkähler deformation type the geometric Brauer invariants and arithmetic quotient by constants have polynomial bounds in the field degree. Above b₂=3 the inputs are the rank, the even normalized lattice determinant and the order of integral H³ torsion. Rank three uses a separate ray class argument.",
         "For K3 surfaces, full residual module isomorphism at one sufficiently large prime, or matching residual Frobenius traces on a density-one set, detects a compatible rational Hodge isomorphism at every Picard rank. The polynomial partner count includes this whole class. A rational similarity can fail.",
         "For geometric Picard rank one with End_Hdg(T_Q)=Q, the large-prime residual images contain Ω and the adelic index in the integral special orthogonal stabilizers is uniformly bounded after intersection. Uniform depth at the remaining primes follows by compactness.",
+        "At every Picard rank the Hodge order has uniformly bounded discriminant and the joint image has uniformly bounded index after intersection with the actual integral Mumford–Tate group on twisted cohomology. The scalar case gives residual Ω containment in ranks 3–21. In rank five spin irreducibility alone is insufficient.",
         "For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.",
         "At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.",
         "At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.",
@@ -170562,6 +170633,7 @@
         "VERIFY-ARITH-HK-BRAUER",
         "VERIFY-ARITH-K3-FREY-MAZUR",
         "VERIFY-ARITH-K3-UNIFORM-IMAGE",
+        "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
         "GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES",
         "GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT",
         "GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY",
@@ -519857,6 +519929,288 @@
         "next_action": "Check the B-type ambient rows in Table 3, the scalar discrepancy on the pullback of the finite subgroup, and stabilization of the spin lattices and commutators at fixed p."
       },
       {
+        "id": "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX",
+        "title": "Review the all-rank K3 image and order arguments",
+        "scope": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the integral tensor comparison and separate block traces in the residual proof, then the labelled limits at 2 and the full-level tower injection."
+      },
+      {
+        "id": "EXT-K3-ABELIAN-DE-RHAM",
+        "title": "De Rham compatibility on K3 endomorphisms",
+        "scope": "Madapusi Pera v3, Propositions 1.2 and 4.6(3,4), Theorems 1.3 and 1.8. The primitive K3 motive is of abelian type with de Rham period comparison. Absolute Hodge morphisms on abelian motives over the field of descent are de Rham at each finite place.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+            "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+            "locator": "§1.1–1.8 and Proposition 4.6(3,4)"
+          },
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "A common field and the labelled Hodge filtration"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-FILTERED-BREUIL",
+        "title": "Filtered comparison and full faithfulness for free Kisin modules",
+        "scope": "Liu, revised lattices Theorem 2.1.1, and Compatibility §2.3 Theorem 2.3.2(1,3). On semistable Tate lattices and tensor squares at odd p use free finite-height full faithfulness and the rational filtered Breuil comparison compatible with evaluation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Transporting the grading without lifting the residual subgroup, (6) and tensor squares"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-FRAMED-HODGE-TYPE",
+        "title": "Closed fixed labelled Hodge type for framed lifts",
+        "scope": "Kisin, ICM §1.1.3 and Theorem 1.2.1. For a finite local field over Q_p, a fixed residual representation, inertial type and Hodge type, the potentially semistable framed lifts of those types factor exactly through the specified quotient with sufficiently large coefficient field.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Uniform depth at one prime, labelled local limits"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-MAXIMAL-RECIPROCITY",
+        "title": "Reciprocity for maximal Shimura data of K3 type",
+        "scope": "Cadoret–Moonen §§3.1–3.6, Proposition 6.2. The full component set is a torsor for the adelic quotient by the closure of positive rational points. Reciprocity has finite cokernel for maximal data and twisted K3 type is maximal.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+            "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+            "locator": "§§3.1–3.6, Proposition 6.2 and §6.6"
+          },
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "The abelian quotients at all primes together, (8)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-NORI-JORDAN-LIFTING",
+        "title": "Jordan, Nori and simply connected lifting for the finite list",
+        "scope": "Finis–Lapid v4, Proposition 3.5, Theorems 3.6–3.7, (2.1) and Lemma 5.13. Prime-to-p projective groups admit a bounded-index toral subgroup. For fixed special linear group at large p the exponential envelope recovers the subgroup generated by p-elements. For fixed simply connected semisimple groups at good large p use lifting, generation and simplicity modulo centers factor by factor.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Large primes and a projector on the joint Lie algebra, Integral derived images (7)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-FINITE-MT-MODELS",
+        "title": "A finite list of K3 Shimura data and local lattice models",
+        "scope": "For bounded field degree there are finitely many rational paired E-spaces and period orbits, finitely many integral local models at each fixed prime and standard unramified models away from one finite set.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Finitely many groups and local lattices"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-LABELLED-HODGE-TYPE",
+        "title": "A bounded common K3 field and all active embeddings",
+        "scope": "Over one extension of bounded absolute degree the adelic action lies in M. At each p every block occurs separately with jumps (4) after choosing the embedding and a bounded semistable local extension.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "A common field and the labelled Hodge filtration, (4)"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-ACTIVE-BLOCK",
+        "title": "A grading supported at one orthogonal or unitary block",
+        "scope": "An irreducible action on each label of a subalgebra of the derived algebra normalized by the indicated K3 grading forces the full active summand, including dimension four.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Lemma (One active block)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-CASIMIR-SPECIALIZATION",
+        "title": "Specialization of the projector on the joint Lie algebra",
+        "scope": "In sufficiently large characteristic the trace projector of the irreducible traceless joint algebra exists and preservation of its tensor identities and invariant contractions retains irreducibility on every label.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Lemma (Preserving irreducibility under specialization), (5)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-RESIDUAL-DERIVED",
+        "title": "Full residual derived group in all ranks",
+        "scope": "Above a degree-only cutoff the joint logarithm algebra is the full derived Lie algebra and the local closed commutator equals the image of the integral simply connected cover.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Proposition (Full residual Lie algebra) through (7)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-LOCAL-DERIVED-DEPTH",
+        "title": "All-rank uniform local commutator depth",
+        "scope": "At each fixed p the commutator over the common field contains a uniform level of the integral derived group, including for nonmaximal orders and p=2.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Proposition (Uniform depth at one prime)."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-SCALAR-SPIN-ALTERNATIVE",
+        "title": "A second scalar-field proof with both half-spins",
+        "scope": "For E=Q and transcendental ranks 3, 4 and 6 through 21 the local fullness steps also follow without local Hodge theory. The D₄ adjoint A₂ case identifies the two half-spins. In rank five principal A₁ preserves irreducibility on both spin and vectors.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "Proposition (Scalar-field alternative) and the example following the one active block lemma."
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-ADELIC-DERIVED",
+        "title": "A simultaneous product in the derived group",
+        "scope": "For all K3 surfaces of bounded field degree the commutator over the bounded field contains the product (2), including unitary and low-rank orthogonal factors.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "The product of the derived images"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-K3-RECIPROCITY-QUOTIENT",
+        "title": "The component quotient and the integral simply connected image",
+        "scope": "For all K3 surfaces of bounded field degree, q(Γ) has uniformly bounded index in q(P), and P intersected with ker q contains the integral part of the simply connected image with uniformly bounded index.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_MUMFORD_TATE.md",
+            "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+            "locator": "The abelian quotients at all primes together, (8) and the local norms"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
         "id": "ARITH-K3-SPIN-NORM",
         "title": "Spin similitude on both K3 factors",
         "scope": "Over the common spin field of an individual surface the Clifford norm on the two half-spin realizations equals the cyclotomic character or its inverse in a consistent convention. This also identifies the reduced norm at all good odd primes.",
@@ -810188,6 +810542,175 @@
         }
       },
       {
+        "id": "RULE-ARITH-K3-HODGE-ORDER",
+        "premises": [
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "ARITH-K3-UNIFORM-BRAUER",
+          "EXT-K3-BRAUER-MT"
+        ],
+        "conclusion": "ARITH-K3-HODGE-ORDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "Recovering the integral order, (3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-FINITE-MT-MODELS",
+        "premises": [
+          "ARITH-K3-HODGE-ORDER",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-K3-UNIFORM-BRAUER"
+        ],
+        "conclusion": "ARITH-K3-FINITE-MT-MODELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "Finitely many groups and local lattices"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-LABELLED-HODGE-TYPE",
+        "premises": [
+          "ARITH-K3-FINITE-MT-MODELS",
+          "EXT-K3-ABSOLUTE-HODGE",
+          "EXT-K3-ABELIAN-DE-RHAM",
+          "EXT-ARITH-SERRE-SEMISTABILITY",
+          "EXT-ARITH-SERRE-HEIGHT-ONE",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS"
+        ],
+        "conclusion": "ARITH-K3-LABELLED-HODGE-TYPE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "A common field and the labelled Hodge filtration, (4)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-RESIDUAL-DERIVED",
+        "premises": [
+          "ARITH-K3-FINITE-MT-MODELS",
+          "ARITH-K3-LABELLED-HODGE-TYPE",
+          "ARITH-K3-FREY-MAZUR",
+          "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+          "EXT-K3-NORI-JORDAN-LIFTING",
+          "EXT-ARITH-SERRE-HEIGHT-ONE",
+          "EXT-K3-FILTERED-BREUIL",
+          "ARITH-K3-CASIMIR-SPECIALIZATION",
+          "ARITH-K3-ACTIVE-BLOCK"
+        ],
+        "conclusion": "ARITH-K3-RESIDUAL-DERIVED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "Proposition (Full residual Lie algebra) through (7)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-LOCAL-DERIVED-DEPTH",
+        "premises": [
+          "ARITH-K3-FINITE-MT-MODELS",
+          "ARITH-K3-LABELLED-HODGE-TYPE",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "ARITH-SERRE-RETURN-MAP",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "ARITH-K3-ACTIVE-BLOCK",
+          "EXT-K3-FRAMED-HODGE-TYPE"
+        ],
+        "conclusion": "ARITH-K3-LOCAL-DERIVED-DEPTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "Proposition (Uniform depth at one prime)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-SCALAR-SPIN-ALTERNATIVE",
+        "premises": [
+          "EXT-K3-CONNECTED-CLASSIFICATION",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-K3-BRAUER-MT",
+          "ARITH-SERRE-RESIDUAL-SPLITTING",
+          "ARITH-K3-FREY-MAZUR",
+          "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+          "EXT-K3-NORI-JORDAN-LIFTING",
+          "EXT-ARITH-K3-UNIFORM-END-RINGS",
+          "ARITH-SERRE-RETURN-MAP",
+          "EXT-ARITH-K3-GRAPH-DETERMINANT",
+          "ARITH-K3-FINITE-MT-MODELS"
+        ],
+        "conclusion": "ARITH-K3-SCALAR-SPIN-ALTERNATIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "Proposition (Scalar-field alternative) and the example following the one active block lemma."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-ADELIC-DERIVED",
+        "premises": [
+          "ARITH-K3-RESIDUAL-DERIVED",
+          "ARITH-K3-LOCAL-DERIVED-DEPTH",
+          "EXT-K3-NORI-JORDAN-LIFTING"
+        ],
+        "conclusion": "ARITH-K3-ADELIC-DERIVED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "The product of the derived images"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-RECIPROCITY-QUOTIENT",
+        "premises": [
+          "ARITH-K3-FINITE-MT-MODELS",
+          "ARITH-K3-LABELLED-HODGE-TYPE",
+          "EXT-K3-MAXIMAL-RECIPROCITY",
+          "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+          "EXT-ARITH-K3-PERIOD-AND-SPIN"
+        ],
+        "conclusion": "ARITH-K3-RECIPROCITY-QUOTIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "The abelian quotients at all primes together, (8) and the local norms"
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-MUMFORD-TATE-INDEX",
+        "premises": [
+          "ARITH-K3-HODGE-ORDER",
+          "ARITH-K3-ADELIC-DERIVED",
+          "ARITH-K3-RECIPROCITY-QUOTIENT"
+        ],
+        "conclusion": "ARITH-K3-MUMFORD-TATE-INDEX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "locator": "The abelian quotients at all primes together, (8) and the full lattice conclusion"
+        }
+      },
+      {
         "id": "RULE-ARITH-LV-RESIDUAL-ENDOMORPHISMS",
         "premises": [
           "EXT-ARITH-LV-FOURFOLD-DISCRIMINANT",
@@ -942905,6 +943428,16 @@
                 "EXT-K3-REGULAR-GEOMETRIC-END",
                 "ARITH-K3-HODGE-ORDERS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Geometric order discriminant at dimension 1024 and fixed-prime limits with dimension 2048",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-UNIFORM-END-RINGS",
+                "ARITH-K3-HODGE-ORDER",
+                "ARITH-K3-LOCAL-DERIVED-DEPTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -943168,6 +943701,15 @@
                 "ARITH-SERRE-SMALL-DEPTH"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Graph obstruction in the proof of uniform depth",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-GRAPH-DETERMINANT",
+                "ARITH-K3-LOCAL-DERIVED-DEPTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -943471,10 +944013,19 @@
                 "EXT-K3-ABSOLUTE-HODGE",
                 "ARITH-ZHENG-SEPARATION"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "A common field and the labelled Hodge filtration, (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-ABELIAN-DE-RHAM",
+                "ARITH-K3-LABELLED-HODGE-TYPE"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4. Checked the relative Picard convention, discriminant kernel, rational period map and comparison at every prime in characteristic zero.",
+          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4. Checked the relative Picard convention, discriminant kernel, rational period map and comparison at every prime in characteristic zero. Checked Propositions 1.2 and 4.6(3,4), Theorems 1.3 and 1.8 on descent, abelian motives and de Rham comparison.",
           "local_sources": [
             {
               "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
@@ -944958,7 +945509,8 @@
           "title": "The structure of potentially semi-stable deformation rings",
           "citation": "Mark Kisin, ICM Hyderabad, 2010, Theorem 1.2.2.",
           "urls": [
-            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7"
+            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=7",
+            "https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=6"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -944970,10 +945522,19 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-CRYSTALLINE-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Uniform depth at one prime, §1.1.3 and Theorem 1.2.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-FRAMED-HODGE-TYPE",
+                "ARITH-K3-LOCAL-DERIVED-DEPTH"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the crystalline quotient characterization for finite local coefficient algebras, with the type and Hodge conditions in §1.1.",
+          "verification_basis": "Checked the crystalline quotient characterization for finite local coefficient algebras, with the type and Hodge conditions in §1.1. Checked the labelled type definition and framed potentially semistable quotient for finite local coefficient algebras on pp. 5–6, prior to the odd-prime restrictions.",
           "local_sources": []
         },
         {
@@ -945473,6 +946034,15 @@
               "nodes": [
                 "ARITH-K3-UNIFORM-JOINT-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Opening comparison and methods of §§4 and 6 for abelian surfaces",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-RESIDUAL-DERIVED",
+                "ARITH-K3-LOCAL-DERIVED-DEPTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -945533,10 +946103,21 @@
                 "EXT-K3-BRAUER-MT",
                 "ARITH-K3-HODGE-ORDERS"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Recovering the integral order and The abelian quotients at all primes together, §§3.1–3.6 and 6.1–6.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-MAXIMAL-RECIPROCITY",
+                "ARITH-K3-FINITE-MT-MODELS",
+                "ARITH-K3-RECIPROCITY-QUOTIENT",
+                "ARITH-K3-MUMFORD-TATE-INDEX"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here. For tuples checked §§1.2, 2.2–2.3, 2.8, 3.1–3.2, 3.5–3.7, Theorem 4.3 and §§6.4–6.6 in the retained author version. The joint point on the maximal cover and its projected image are deductions here.",
+          "verification_basis": "Checked the fixed K3 hypothesis and adelic conclusion on pp. 1–2. Inspected PDF SHA-256 1849f44ee605313897cf30b7af6503c82a5cd5eacf8a3c4d1cf65ae4ce09707c. Checked the Zarhin classification as stated here for the simple weight-zero summand, the cocharacter computation for both orthogonal parities and the unitary case, and the level and period argument giving finite-index adelic openness on twisted cohomology. Checked Theorem A(ii), §§2.2–2.3 and the proof in §5 for fixed abelian varieties. Integral cocharacter generation is checked for the CM tori here. For tuples checked §§1.2, 2.2–2.3, 2.8, 3.1–3.2, 3.5–3.7, Theorem 4.3 and §§6.4–6.6 in the retained author version. The joint point on the maximal cover and its projected image are deductions here. Read the component quotient, reciprocity, Hodge maximality on the twisted lattice and the period tower. The finite list and bounded field argument are separate deductions.",
           "local_sources": [
             {
               "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
@@ -945561,6 +946142,14 @@
               "nodes": [
                 "ARITH-K3-UNIFORM-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Opening comparison with Theorem 1.1 for fixed cohomology",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-MUMFORD-TATE-INDEX"
+              ]
             }
           ],
           "verification": "source_read",
@@ -945572,7 +946161,10 @@
           "citation": "T. Finis and E. Lapid, arXiv:1308.3604v4, (2.1), Proposition 3.3 and Lemma 5.13(1,4).",
           "urls": [
             "https://arxiv.org/pdf/1308.3604#page=21",
-            "https://arxiv.org/pdf/1308.3604#page=11"
+            "https://arxiv.org/pdf/1308.3604#page=11",
+            "https://arxiv.org/pdf/1308.3604#page=22",
+            "https://arxiv.org/pdf/1308.3604#page=23",
+            "https://arxiv.org/pdf/1308.3604#page=48"
           ],
           "resource_type": "paper",
           "uses": [
@@ -945585,17 +946177,28 @@
                 "ARITH-K3-RESIDUAL-IMAGE",
                 "ARITH-K3-UNIFORM-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Projective multiplicities, joint logarithms, (7) and the simple quotients",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-NORI-JORDAN-LIFTING",
+                "ARITH-K3-RESIDUAL-DERIVED",
+                "ARITH-K3-ADELIC-DERIVED"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read §2.1, the open subgroup assertion on p. 11, the simply connected hypothesis and Nori and Jordan argument on pp. 21–23, and the normal subgroup assertion on p. 48. Applied only to a fixed split spin group. Inspected PDF SHA-256 969fcaef8193d729e309829ee46287ec103a87f742dfecdc6f0139b2d82dd820."
+          "verification_basis": "Read §2.1, the open subgroup assertion on p. 11, the simply connected hypothesis and Nori and Jordan argument on pp. 21–23, and the normal subgroup assertion on p. 48. Applied only to a fixed split spin group. Inspected PDF SHA-256 969fcaef8193d729e309829ee46287ec103a87f742dfecdc6f0139b2d82dd820. Read Proposition 3.5, Theorems 3.6–3.7 and the generation argument on pp. 22–23, (2.1) and Lemma 5.13 for the fixed simply connected groups."
         },
         {
           "id": "REF-K3-BURNESS-TESTERMAN",
           "title": "Irreducible subgroups of simple algebraic groups – a survey",
           "citation": "T. C. Burness and D. M. Testerman, arXiv:1803.01174v2, Theorem 4.1 and Table 3.",
           "urls": [
-            "https://arxiv.org/pdf/1803.01174#page=11"
+            "https://arxiv.org/pdf/1803.01174#page=11",
+            "https://arxiv.org/pdf/1803.01174#page=12"
           ],
           "resource_type": "paper",
           "uses": [
@@ -945607,10 +946210,18 @@
                 "EXT-K3-CONNECTED-CLASSIFICATION",
                 "ARITH-K3-CONNECTED-SPIN"
               ]
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "What the two half-spins detect, Theorem 4.1, Remarks 4.2 and 6.1, Table 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-K3-SCALAR-SPIN-ALTERNATIVE"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the corrected classification statement, conventions and B rows on pp. 11–14 and 25–28. Checked the characteristic-zero inclusion on the printed page. The underlying classification is imported. Inspected PDF SHA-256 cc6f1729ea13c02f7f94a43d717dbb1abb98a32115e0911955f6b20c8c791b6d."
+          "verification_basis": "Read the corrected classification statement, conventions and B rows on pp. 11–14 and 25–28. Checked the characteristic-zero inclusion on the printed page. The underlying classification is imported. Inspected PDF SHA-256 cc6f1729ea13c02f7f94a43d717dbb1abb98a32115e0911955f6b20c8c791b6d. Checked the rank-five exception and the ambient B and D rows, including IV9 and S11 with the triality convention."
         },
         {
           "id": "REF-CM-K3-HKT",
@@ -945835,9 +946446,17 @@
                 "EXT-ARITH-SERRE-HEIGHT-ONE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Example 3.4, semistable Tate modules at all residue characteristics",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-K3-LABELLED-HODGE-TYPE"
+              ]
             }
           ],
-          "verification_basis": "Checked the positive cyclotomic weight convention and the semistable Tate-module statement, including general semistable reduction. Inspected PDF SHA-256 711252b9aff015d2c8bd1f93c27e29bb0bdb6427e97f3bad9781ac513514e922.",
+          "verification_basis": "Checked the positive cyclotomic weight convention and the semistable Tate-module statement, including general semistable reduction. Inspected PDF SHA-256 711252b9aff015d2c8bd1f93c27e29bb0bdb6427e97f3bad9781ac513514e922. Read Example 3.4, including the convention dual to cohomology.",
           "local_sources": []
         },
         {
@@ -945857,6 +946476,16 @@
                 "EXT-ARITH-SERRE-HEIGHT-ONE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Prescribed height-one lattice and full faithfulness on the tensor square, Theorem 2.1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-HEIGHT-ONE",
+                "EXT-K3-FILTERED-BREUIL",
+                "ARITH-K3-RESIDUAL-DERIVED"
+              ]
             }
           ],
           "verification_basis": "Checked the ring of values, prescribed lattice remark, height bound and cyclotomic module. Inspected PDF SHA-256 40d9ad5c586dca503e35a4385ce0fd0437edeb6154309721119cf9d461a19f70.",
@@ -945879,6 +946508,16 @@
                 "EXT-ARITH-SERRE-HEIGHT-ONE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Proposition 4.1.5, étale comparison and reduction",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-HEIGHT-ONE",
+                "EXT-K3-FILTERED-BREUIL",
+                "ARITH-K3-RESIDUAL-DERIVED"
+              ]
             }
           ],
           "verification_basis": "Checked the field-of-norms identification in the proof, with arbitrary absolute ramification in §1.1. Inspected PDF SHA-256 68e733c7c7a9be600eac778f584b20adeffd321f969832681813853fba712919.",
@@ -945924,6 +946563,15 @@
                 "EXT-ARITH-SERRE-SEMISTABILITY"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "The bounded torsion extension at each prime, Theorem 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SEMISTABILITY",
+                "ARITH-K3-LABELLED-HODGE-TYPE"
+              ]
             }
           ],
           "verification_basis": "Checked the Grothendieck and Raynaud criteria, residue characteristic exclusions and SGA 7 references. Inspected PDF SHA-256 fc62ba1c9d1315a0c441a3dd7de46a254f379289e630c407a3336c0230d91052.",
@@ -946341,6 +946989,29 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read Theorem 1.6 and the log canonical argument for point separation. The embedding uses Fujino directly.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-K3-LIU-COMPATIBILITY",
+          "title": "Compatibility of Kisin modules for different uniformizers",
+          "citation": "Tong Liu, J. reine angew. Math., DOI 10.1515/crelle-2015-0074, §2.3 and Theorem 2.3.2.",
+          "urls": [
+            "https://www.math.purdue.edu/~tongliu/pub/compatible1.pdf#page=7"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "locator": "Transporting the grading, rational filtration and evaluation on tensor products",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-FILTERED-BREUIL",
+                "ARITH-K3-RESIDUAL-DERIVED"
+              ]
+            }
+          ],
+          "verification_basis": "Read the filtered Breuil construction, (2.3.2) and the comparison diagram (2.3.4) on pp. 6–8. The graded reduction argument is given separately. Inspected PDF SHA-256 802b0ad66c5682d5fdda6ed701c0502ec81efb39dd4a84e894b1913a0dc34adf.",
           "local_sources": []
         }
       ],
@@ -957702,6 +958373,78 @@
           "application": "Use integral exterior-power projections, compact period charts and a point-degree cutoff, then apply the count to the quartic via the full group at −3.",
           "novelty_limit": "These comparisons address scope only. No claim of priority or unrestricted unlikely intersection estimate.",
           "remaining_obligation": "Independent audit of arithmetic, volume and curve steps."
+        },
+        {
+          "id": "REVIEW-K3-MUMFORD-TATE-INDEX",
+          "title": "From individual K3 openness to bounded-degree adelic index",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-HODGE-ORDER",
+            "ARITH-K3-RESIDUAL-DERIVED",
+            "ARITH-K3-LOCAL-DERIVED-DEPTH",
+            "ARITH-K3-SCALAR-SPIN-ALTERNATIVE",
+            "ARITH-K3-ADELIC-DERIVED",
+            "ARITH-K3-RECIPROCITY-QUOTIENT",
+            "ARITH-K3-MUMFORD-TATE-INDEX"
+          ],
+          "application": "Control the Hodge order by exterior projections. Replace a principal algebra by the joint trace projector, preserving irreducibility on the graded space by the Casimir. Use maximal reciprocity on a finite list after the derived product argument.",
+          "inspection_scope": "Checked the twisted K3 hypotheses and full component action, the semistable lattice and framed deformation inputs, the scalar spin exceptions and the residual group and lifting statements.",
+          "novelty_limit": "The fixed-object theorems do not provide bounds across all surfaces. Goel supplies the local projector and compactness strategy. No priority claim.",
+          "remaining_obligation": "Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.",
+          "references": [
+            {
+              "paper_id": "REF-K3-CADORET-MOONEN-ADELIC",
+              "locator": "§§3.1–3.6, Proposition 6.2 and Theorem 6.6",
+              "statement": "Maximal reciprocity and openness for a fixed K3."
+            },
+            {
+              "paper_id": "REF-K3-GOEL-INTEGRAL-MT",
+              "locator": "Theorem 1.1 and following discussion",
+              "statement": "Local prime uniformity for fixed cohomology."
+            },
+            {
+              "paper_id": "REF-LV-GOEL-SERRE-SURFACES",
+              "locator": "§§4 and 6",
+              "statement": "Height-one obstruction for a principal algebra and compactness for abelian surfaces."
+            },
+            {
+              "paper_id": "REF-K3-LIU-COMPATIBILITY",
+              "locator": "Theorem 2.3.2",
+              "statement": "Filtered comparison compatible with evaluation."
+            },
+            {
+              "paper_id": "REF-HECKE-KISIN-SEMISTABLE-ICM",
+              "locator": "Theorem 1.2.1",
+              "statement": "Fixed Hodge and inertial type quotient for framed lifts."
+            },
+            {
+              "paper_id": "REF-K3-BURNESS-TESTERMAN",
+              "locator": "Remark 4.2 and Table 3",
+              "statement": "Connected spin exceptions including the adjoint A₂."
+            },
+            {
+              "paper_id": "REF-K3-FINIS-LAPID",
+              "locator": "§3.2 and Lemma 5.13",
+              "statement": "Jordan, Nori and finite simple quotients."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/K3_MUMFORD_TATE.md",
+              "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+              "locator": "Order, active block, specialization, uniform depth and reciprocity arguments."
+            },
+            {
+              "path": "arithmetic/sources/cadoret-moonen-integral-adelic-mt.pdf",
+              "sha256": "a4b278a8b2c159c2eae432a936f37b616c383609e5bace0aca903c7f2b2803e8",
+              "locator": "§§3.1–3.6 and 6"
+            },
+            {
+              "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+              "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+              "locator": "Proposition 4.6 and §1"
+            }
+          ]
         }
       ]
     },
@@ -1303620,6 +1304363,121 @@
               "title": "Lemma (Uniform depth at a fixed prime).",
               "nodes": [
                 "ARITH-K3-FIXED-PRIME-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/K3_MUMFORD_TATE.md",
+          "sha256": "24f68de438252f89d3dba97fdbf76d2f8fcc8d9185f04b8c9b9e39080987d1e0",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-MUMFORD-TATE-INDEX",
+            "ARITH-K3-HODGE-ORDER",
+            "ARITH-K3-ACTIVE-BLOCK",
+            "ARITH-K3-CASIMIR-SPECIALIZATION",
+            "ARITH-K3-RESIDUAL-DERIVED",
+            "ARITH-K3-LOCAL-DERIVED-DEPTH",
+            "ARITH-K3-SCALAR-SPIN-ALTERNATIVE",
+            "ARITH-K3-FINITE-MT-MODELS",
+            "ARITH-K3-LABELLED-HODGE-TYPE",
+            "ARITH-K3-ADELIC-DERIVED",
+            "ARITH-K3-RECIPROCITY-QUOTIENT"
+          ],
+          "dependencies": [
+            "ARITH-K3-INTEGRAL-SPIN-FACTORS",
+            "EXT-ARITH-K3-UNIFORM-END-RINGS",
+            "ARITH-K3-UNIFORM-BRAUER",
+            "EXT-K3-BRAUER-MT",
+            "EXT-K3-ABELIAN-DE-RHAM",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-ARITH-SERRE-SEMISTABILITY",
+            "EXT-ARITH-SERRE-HEIGHT-ONE",
+            "ARITH-K3-FREY-MAZUR",
+            "ARITH-K3-RESIDUAL-SEMISIMPLICITY",
+            "EXT-K3-NORI-JORDAN-LIFTING",
+            "EXT-K3-FILTERED-BREUIL",
+            "ARITH-SERRE-RETURN-MAP",
+            "EXT-ARITH-K3-GRAPH-DETERMINANT",
+            "EXT-K3-FRAMED-HODGE-TYPE",
+            "EXT-K3-CONNECTED-CLASSIFICATION",
+            "ARITH-SERRE-RESIDUAL-SPLITTING",
+            "EXT-K3-MAXIMAL-RECIPROCITY",
+            "EXT-ARITH-K3-PERIOD-AND-SPIN"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-MUMFORD-TATE-INDEX"
+          ],
+          "explanation": "Integral Hodge orders, local derived images in all ranks, a separate scalar-field argument, simultaneous containment and reciprocity.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform Mumford–Tate index).",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (Uniform Mumford–Tate index).",
+              "nodes": [
+                "ARITH-K3-MUMFORD-TATE-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Order bound).",
+              "kind": "proposition",
+              "line": 104,
+              "title": "Proposition (Order bound).",
+              "nodes": [
+                "ARITH-K3-HODGE-ORDER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (One active block).",
+              "kind": "lemma",
+              "line": 283,
+              "title": "Lemma (One active block).",
+              "nodes": [
+                "ARITH-K3-ACTIVE-BLOCK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Preserving irreducibility under specialization).",
+              "kind": "lemma",
+              "line": 370,
+              "title": "Lemma (Preserving irreducibility under specialization).",
+              "nodes": [
+                "ARITH-K3-CASIMIR-SPECIALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Full residual Lie algebra).",
+              "kind": "proposition",
+              "line": 423,
+              "title": "Proposition (Full residual Lie algebra).",
+              "nodes": [
+                "ARITH-K3-RESIDUAL-DERIVED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Uniform depth at one prime).",
+              "kind": "proposition",
+              "line": 620,
+              "title": "Proposition (Uniform depth at one prime).",
+              "nodes": [
+                "ARITH-K3-LOCAL-DERIVED-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Scalar-field alternative).",
+              "kind": "proposition",
+              "line": 746,
+              "title": "Proposition (Scalar-field alternative).",
+              "nodes": [
+                "ARITH-K3-SCALAR-SPIN-ALTERNATIVE"
               ],
               "mapping_kind": "exact-statement"
             }
