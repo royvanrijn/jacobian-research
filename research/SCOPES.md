@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 319 open; 101 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 321 open; 101 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69133,6 +69133,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
+
+**Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -117772,6 +117774,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof using Bhargava v1. The last row uses the restricted character and virtual unit count. No priority claim.
 
+### ARITH-COMPLEX-BRANCH-EXCEPTIONS
+
+[Uniform exceptional loci for complex moving branch points](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
+
+**Exact scope:** For g≥3 and 1≤r<g−1 the entire Mumford–Tate drop locus in the smooth ordered r-branch space is proper closed of uniformly bounded total Segre degree, covering all nonsimple fibres. With one moving point this bounds their number for squarefree f of degrees 2g and 2g+1. Uses fixed embedded Siegel data.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the December 11 preprint. The exceptional set can include simple fibres. No absolute constant or independent review.
+
+### ARITH-COMPLEX-BRANCH-RECURSION
+
+[Recursive exceptional degree bound from the genus and number of moving branches](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
+
+**Exact scope:** In the range of B1 the total Segre degree bound can be taken recursive in g,r by applying the period comparison to a repeated family of explicit affine curves. No equations for a varying ambient Shimura variety are required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written adaptation of the OAI §8 proof with direct configuration data. Independent review of the transfer is pending. No computation of numerical values.
+
+### ARITH-COMPLEX-BRANCH-DENSITY
+
+[Density of elliptic factors at and above the threshold](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
+
+**Exact scope:** For g≥2 and g−1≤r≤2g+2, elliptic factors up to isogeny occur on a complex analytically dense subset for every choice of fixed distinct branches. Hence no finite proper algebraic cover is possible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local period variation and real implicit function theorem. No Zilber–Pink input or independent review.
+
+### ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS
+
+[A second finiteness proof for each complex pencil](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
+
+**Exact scope:** For every individual pencil over C, g≥3, the nonsimple smooth fibres form a finite set. Split by descent of the moduli curve to the algebraic numbers. No uniformity follows from this route.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Jaswal Proposition 7.1 and Barroero–Dill Theorem 1.1. Neither effective mixed Zilber–Pink nor the zero-free input for real multiplication is needed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -121229,6 +121287,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING** (verification; open): Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES** (verification; open): Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.
+- **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND** (mathematical; open): Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?
+- **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER** (verification; open): Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.
 
 Tracked obligations from the catalogue:
 
@@ -121476,6 +121536,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+- **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND — mathematical; open.** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
+- **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER — verification; open.** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 
 ## Combinatorics
 

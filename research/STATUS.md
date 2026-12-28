@@ -4650,7 +4650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 321 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 323 unresolved; 103 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8120,6 +8120,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Full three-Selmer dimensions in the two ramified squareclasses](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | For E:y²=x³+16, squarefree d prime to three, e=1 for d positive and 0 otherwise, s(−3d)=2r(d)+e at inert three. At split three with d≠1 put a=r(−3d) and q the three-rank after quotienting Cl(K_d) by one prime above three. Then s(−3d)=a+q+1_{a=q+e}. Also s(1)=s(−3)=1. |
 | [A split-prime character paired with a locally cubical virtual unit](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | In each fixed positive-density congruence family of fundamental discriminants D of one sign split at three, d the squarefree radicand, A=h₃(−3d), B the three-torsion size after quotienting Cl(K_d) by one prime over three, the mean of (A−1)(B−1) is 1/3 by \|D\|. |
 | [The mean full three-Selmer size is 58/9 for the twists of y²=x³+16](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) | proved | proved | Squarefree nonzero t of both signs ordered by \|t\|, E:y²=x³+16. Mean 58/9. Positive and negative means 19/3 and 59/9. The local classes 1, −1, 3, −3 have respective means (6,22/3,6,14/3) for positive and (22/3,6,22/3,46/9) for negative parameters. |
+| [Uniform exceptional loci for complex moving branch points](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | For g≥3 and 1≤r<g−1 the entire Mumford–Tate drop locus in the smooth ordered r-branch space is proper closed of uniformly bounded total Segre degree, covering all nonsimple fibres. With one moving point this bounds their number for squarefree f of degrees 2g and 2g+1. Uses fixed embedded Siegel data. |
+| [Recursive exceptional degree bound from the genus and number of moving branches](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | In the range of B1 the total Segre degree bound can be taken recursive in g,r by applying the period comparison to a repeated family of explicit affine curves. No equations for a varying ambient Shimura variety are required. |
+| [Density of elliptic factors at and above the threshold](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | For g≥2 and g−1≤r≤2g+2, elliptic factors up to isogeny occur on a complex analytically dense subset for every choice of fixed distinct branches. Hence no finite proper algebraic cover is possible. |
+| [A second finiteness proof for each complex pencil](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | For every individual pencil over C, g≥3, the nonsimple smooth fibres form a finite set. Split by descent of the moduli curve to the algebraic numbers. No uniformity follows from this route. |
 
 Tracked obligations (computed states):
 
@@ -8367,6 +8371,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
 - **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
 - **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
+- **mathematical / open:** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) — GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND
+- **verification / open:** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) — VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER
 
 ## Combinatorics
 

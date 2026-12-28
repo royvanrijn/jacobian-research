@@ -173518,6 +173518,139 @@
               "expression": "59/9"
             }
           ]
+        },
+        {
+          "id": "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+          "title": "Uniform exceptional loci for complex moving branch points",
+          "state": "proved",
+          "scope": "For g≥3 and 1≤r<g−1 the entire Mumford–Tate drop locus in the smooth ordered r-branch space is proper closed of uniformly bounded total Segre degree, covering all nonsimple fibres. With one moving point this bounds their number for squarefree f of degrees 2g and 2g+1. Uses fixed embedded Siegel data.",
+          "canonical_source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+              "locator": "B1, B3–B4 and fixed-presentation proof through (2)"
+            }
+          ],
+          "verification_note": "Written deduction from the December 11 preprint. The exceptional set can include simple fibres. No absolute constant or independent review.",
+          "bounds": [
+            {
+              "quantity": "total degree of the Mumford–Tate drop locus",
+              "domain": "ordered smooth r-branch configurations over C, g≥3, 1≤r<g−1",
+              "parameters": {
+                "D": "universal graph degree for g,r in the fixed embedding",
+                "F_S": "OAI Theorem 1.1"
+              },
+              "sense": "upper",
+              "expression": "D r! binom(2r,r) F_S(D)",
+              "units": "Segre degree"
+            },
+            {
+              "quantity": "complex smooth nonsimple specializations",
+              "domain": "squarefree f in C[x] of degree 2g or 2g+1 with g≥3",
+              "parameters": {
+                "D": "universal graph degree for g,1 in the fixed embedding",
+                "F_S": "OAI Theorem 1.1"
+              },
+              "sense": "upper",
+              "expression": "(2g+2)(2g+1)(2g) F_S(D)",
+              "units": "points"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-COMPLEX-BRANCH-RECURSION",
+          "title": "Recursive exceptional degree bound from the genus and number of moving branches",
+          "state": "proved",
+          "scope": "In the range of B1 the total Segre degree bound can be taken recursive in g,r by applying the period comparison to a repeated family of explicit affine curves. No equations for a varying ambient Shimura variety are required.",
+          "canonical_source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+              "locator": "B5–B6 and completion of B1, (3)–(4)"
+            }
+          ],
+          "verification_note": "Written adaptation of the OAI §8 proof with direct configuration data. Independent review of the transfer is pending. No computation of numerical values.",
+          "bounds": [
+            {
+              "quantity": "total degree of the Mumford–Tate drop locus",
+              "domain": "ordered smooth r-branch configurations over C, g≥3, 1≤r<g−1",
+              "parameters": {
+                "g": "genus",
+                "r": "moving branch count"
+              },
+              "sense": "upper",
+              "expression": "C(g,r) of (4)",
+              "units": "Segre degree"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-COMPLEX-BRANCH-DENSITY",
+          "title": "Density of elliptic factors at and above the threshold",
+          "state": "proved",
+          "scope": "For g≥2 and g−1≤r≤2g+2, elliptic factors up to isogeny occur on a complex analytically dense subset for every choice of fixed distinct branches. Hence no finite proper algebraic cover is possible.",
+          "canonical_source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+              "locator": "B2, Why the range stops at g minus one"
+            }
+          ],
+          "verification_note": "Local period variation and real implicit function theorem. No Zilber–Pink input or independent review."
+        },
+        {
+          "id": "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS",
+          "title": "A second finiteness proof for each complex pencil",
+          "state": "proved",
+          "scope": "For every individual pencil over C, g≥3, the nonsimple smooth fibres form a finite set. Split by descent of the moduli curve to the algebraic numbers. No uniformity follows from this route.",
+          "canonical_source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+              "locator": "B7 and the fibre bound before (2)"
+            }
+          ],
+          "verification_note": "Uses Jaswal Proposition 7.1 and Barroero–Dill Theorem 1.1. Neither effective mixed Zilber–Pink nor the zero-free input for real multiplication is needed."
         }
       ],
       "open_questions": [
@@ -174984,6 +175117,18 @@
           "kind": "verification",
           "question": "Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.",
           "source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md"
+        },
+        {
+          "node": "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
+          "kind": "mathematical",
+          "question": "Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?",
+          "source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md"
+        },
+        {
+          "node": "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER",
+          "kind": "verification",
+          "question": "Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.",
+          "source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md"
         }
       ],
       "scope_notes": [
@@ -175251,7 +175396,8 @@
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
-        "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it."
+        "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
+        "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -175677,7 +175823,9 @@
         "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
         "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
         "VERIFY-ARITH-THREE-SELMER-DOUBLING",
-        "VERIFY-ARITH-THREE-SELMER-AVERAGES"
+        "VERIFY-ARITH-THREE-SELMER-AVERAGES",
+        "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
+        "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -533234,6 +533382,244 @@
         ],
         "gap_kind": "verification",
         "next_action": "Check the two ramified tangent computations and the use of Theorems 4 and 6 on restricted primitive marks separately from the marginal argument."
+      },
+      {
+        "id": "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+        "title": "Symplectic monodromy of every one-branch slice",
+        "scope": "For a complex hyperelliptic pencil with 2g+1 distinct fixed branches, g≥2, the squared twists on a star of arcs generate Zariski-dense monodromy in Sp(2g), giving Hodge genericity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "Lemma B3 and proof"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
+        "title": "Codimension of Siegel subdomains",
+        "scope": "Proper Siegel special loci have codimension at least g−1 by the symmetric-block triple product. A rational summand of dimension 2a gives a block domain of codimension a(g−a).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "Lemma B4 and proof"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-COMPLEX-BRANCH-PERIOD-DIFFERENTIAL",
+        "title": "Evaluation forms in the branch point directions",
+        "scope": "In marked cohomology the period derivative for a finite branch t_i is a nonzero multiple of the square of evaluation at t_i on polynomials of degree below g.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "Proof of B2, equation (5) and the local primitive"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-COMPLEX-BRANCH-COMMON-SECTION",
+        "title": "Degree sums on one common section",
+        "scope": "Given projection monotonicity of special dimension increments, the sum of degrees of parameter optima on each fibre is bounded by the sum on h+1 repetitions over a common h-dimensional configuration.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "Lemma B5, with (3) as input"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD",
+        "title": "Effective presentation of repeated hyperelliptic curves",
+        "scope": "Construction of the finite presentation for the marked sum of first cohomologies from the repeated ordered configuration, using the cohomology and extension results specified in B6.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "B6, equation (1), level, algebraic charts, connection and sector construction"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+        "title": "Siegel moduli and special closures",
+        "scope": "The relative Jacobian defines the polarized moduli morphism. In products of Siegel spaces special closures descend to the algebraic numbers and their dimensions equal generic Mumford–Tate flag orbit dimensions.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "Geometry of the moduli map, Moonen–Oort §§1.3, 2.2–2.3 and 3.3–3.4"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+        "title": "Optimal subvarieties in a fixed complex embedding",
+        "scope": "OpenAI December 11 Theorem 1.1 bounds the degree sum of all optima in any irreducible locally closed complex input of degree at most d by a recursive F_S(d) with fixed embedded Shimura data.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "From the degree theorem to parameter bounds, Theorem 1.1 and fixed data in §§5–6 and 8"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+        "title": "Projection inequality for special dimension",
+        "scope": "OpenAI Lemma 2.4 gives monotonicity under inclusion of the drop of special dimension upon forgetting factors, for irreducible constructible images.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "B5, (3) and OAI Lemma 2.4"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+        "title": "Period comparison and individual bounds on level",
+        "scope": "OpenAI December 11 Theorem 7.6 for path-geometric systems, Lemma 7.1, the §8 sampling and dimension argument and the geometric input in §§6 and 10.1. The transfer to the parameter space is argued separately.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "B6, precise period and proof-search inputs and use of OAI Proposition 10.1"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COMPLEX-BRANCH-JASWAL",
+        "title": "Nonsimple points on non-complete algebraic moduli curves",
+        "scope": "Jaswal v1 Proposition 7.1 gives finiteness of nonsimple points for a non-complete Hodge-generic curve in A_g over the algebraic numbers, g≥3, without the zero-free input of Theorem C.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "B7, algebraic curve case"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COMPLEX-BRANCH-BARROERO-DILL",
+        "title": "Unlikely intersections for moduli images without algebraic descent",
+        "scope": "Barroero–Dill Theorem 1.1 gives nondensity for the union of intersections of an irreducible Hodge-generic closed V in A_g not descending to the algebraic numbers with special loci of codimension greater than dim V.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "B7, non-descent case"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
+        "title": "Absolute complex bound in EEHK Question 2",
+        "scope": "Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "B1 after the one-variable conclusion and Scope and review"
+          }
+        ],
+        "next_action": "Control the number of nonsimple points as the genus grows or construct configurations with unbounded counts. The degree and period bounds both depend on genus."
+      },
+      {
+        "id": "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER",
+        "title": "Review the period comparison on repeated branch configurations",
+        "scope": "Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+            "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+            "locator": "Scope and review"
+          }
+        ],
+        "next_action": "Check the uniformity of the proof search across the explicit records of B6 and verify the defect inequalities of B5."
       }
     ],
     "implications": [
@@ -826349,6 +826735,77 @@
           "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
           "locator": "Assembly of the means and the opening table"
         }
+      },
+      {
+        "id": "RULE-ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+        "premises": [
+          "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+          "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+          "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
+          "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+          "EXT-ARITH-COMPLEX-BRANCH-OPTIMA"
+        ],
+        "conclusion": "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+          "locator": "B1, B3–B4 and fixed-presentation proof through (2)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPLEX-BRANCH-RECURSION",
+        "premises": [
+          "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+          "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+          "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
+          "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+          "SRC-ARITH-COMPLEX-BRANCH-COMMON-SECTION",
+          "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+          "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD"
+        ],
+        "conclusion": "ARITH-COMPLEX-BRANCH-RECURSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+          "locator": "B5–B6 and completion of B1, (3)–(4)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPLEX-BRANCH-DENSITY",
+        "premises": [
+          "SRC-ARITH-COMPLEX-BRANCH-PERIOD-DIFFERENTIAL"
+        ],
+        "conclusion": "ARITH-COMPLEX-BRANCH-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+          "locator": "B2, Why the range stops at g minus one"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS",
+        "premises": [
+          "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+          "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+          "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
+          "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+          "EXT-ARITH-COMPLEX-BRANCH-JASWAL",
+          "EXT-ARITH-COMPLEX-BRANCH-BARROERO-DILL"
+        ],
+        "conclusion": "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+          "locator": "B7 and the fibre bound before (2)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -920082,6 +920539,16 @@
                 "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
                 "ARITH-ABC-GENUS-THREE-WEIGHTED-DEGREE-TWO-PROJECTION-CLASSIFICATION"
               ]
+            },
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "Fibre bound before (2), hyperelliptic Torelli over C",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+                "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+                "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -964793,11 +965260,12 @@
           "citation": "Jordan S. Ellenberg, Christian Elsholtz, Chris Hall and Emmanuel Kowalski, arXiv:0804.2166v1.",
           "urls": [
             "https://arxiv.org/pdf/0804.2166#page=2",
-            "https://arxiv.org/pdf/0804.2166#page=6"
+            "https://arxiv.org/pdf/0804.2166#page=6",
+            "https://arxiv.org/pdf/0804.2166#page=3"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Checked Question 1 and Theorem 9 for a fixed even-degree polynomial over a number field.",
+          "verification_basis": "Checked Question 1 and Theorem 9 for a fixed even-degree polynomial over a number field. Checked Question 2 on page 3 for all degrees at least six.",
           "uses": [
             {
               "path": "arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md",
@@ -964814,6 +965282,15 @@
               "nodes": [
                 "EXT-ARITH-EEHK-SPLIT-FINITENESS",
                 "ARITH-SPLIT-PENCIL-INTERSECTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B1, both parities in Question 2",
+              "role": "context",
+              "nodes": [
+                "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+                "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND"
               ]
             }
           ]
@@ -965005,6 +965482,149 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-CONNECTED-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPLEX-BRANCH-OAI",
+          "title": "Effective Zilber–Pink for mixed Shimura varieties",
+          "citation": "OpenAI, December 11, 2026 edition, main.tex blob dbc7d0fe0e608e510acff02cbca4032bbde378b1.",
+          "urls": [
+            "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L189-L271",
+            "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L2792-L2863",
+            "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L2943-L3227"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the theorem statements, geometric reduction, finite record, comparison hypotheses and individual-bound argument. The full period comparison is imported without independent verification.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B1, (2), Theorem 1.1 and §§4–6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+                "ARITH-COMPLEX-BRANCH-EXCEPTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B5, Lemmas 2.4 and 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+                "SRC-ARITH-COMPLEX-BRANCH-COMMON-SECTION",
+                "ARITH-COMPLEX-BRANCH-RECURSION"
+              ]
+            },
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B6, §§6–8 and 10.1, Theorem 7.6 and proof of Proposition 8.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+                "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD",
+                "ARITH-COMPLEX-BRANCH-RECURSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPLEX-BRANCH-SIEGEL",
+          "title": "The Torelli locus and special subvarieties",
+          "citation": "B. Moonen and F. Oort, Handbook of Moduli, §§1.3, 2.2–2.3 and 3.3–3.4.",
+          "urls": [
+            "https://webspace.science.uu.nl/~oort0109/ModuliHandbook-moonenoort.pdf#page=6"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the moduli morphism, generic Mumford–Tate group, subdatum definitions, Hecke and level images and density of special points.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "Geometry of the moduli map, B3–B4 and B6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+                "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+                "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
+                "ARITH-COMPLEX-BRANCH-RECURSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPLEX-BRANCH-JASWAL",
+          "title": "The Zilber–Pink conjecture for non-complete curves in A_g",
+          "citation": "M. Jaswal, Hexagon 2612.01646v1, December 13, 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01646v1#page=2",
+            "https://hexagonmath.org/pdf/2612.01646v1#page=29",
+            "https://hexagonmath.org/pdf/2612.01646v1#page=30"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read Theorems A–C, Lemma 6.1 and §7. The nonsimple case uses Proposition 7.1, with no zero-free hypothesis.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B7, algebraic curve case",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-JASWAL",
+                "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS"
+              ]
+            },
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B4, rank-one comparison with Lemma 6.1",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPLEX-BRANCH-BARROERO-DILL",
+          "title": "Hecke orbits and the Mordell-Lang conjecture in distinguished categories",
+          "citation": "F. Barroero and G. A. Dill, arXiv:2401.11193, Theorem 1.1 and Appendix A.",
+          "urls": [
+            "https://arxiv.org/pdf/2401.11193#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read Theorem 1.1 and the simple adjoint group reduction in Appendix A for a closed subvariety without algebraic descent.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "B7, non-descent case",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-BARROERO-DILL",
+                "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPLEX-BRANCH-DENSITY",
+          "title": "Real moduli spaces and density of non-simple real abelian varieties",
+          "citation": "O. de Gaay Fortman, November 13, 2021, Condition 1.1 and Theorem 1.5.",
+          "urls": [
+            "https://www.math.ens.psl.eu/~odegaay/realabelianvarieties.pdf#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Compared the stated Colombo–Pirola sufficient condition for k=1 with the smaller mixed block in B2.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+              "locator": "After B2, comparison with the dimension required by Condition 1.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-COMPLEX-BRANCH-DENSITY"
               ]
             }
           ]
@@ -1328980,6 +1329600,110 @@
           "gaps": [],
           "statements": [],
           "explanation": "II §§2,4 and III §5, pp. 9, 12–13, models and functional equation"
+        },
+        {
+          "path": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md",
+          "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
+          "role": "proof",
+          "claims": [
+            "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+            "ARITH-COMPLEX-BRANCH-RECURSION",
+            "ARITH-COMPLEX-BRANCH-DENSITY",
+            "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS",
+            "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+            "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION",
+            "SRC-ARITH-COMPLEX-BRANCH-PERIOD-DIFFERENTIAL",
+            "SRC-ARITH-COMPLEX-BRANCH-COMMON-SECTION",
+            "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+            "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+            "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+            "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+            "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+            "EXT-ARITH-COMPLEX-BRANCH-JASWAL",
+            "EXT-ARITH-COMPLEX-BRANCH-BARROERO-DILL"
+          ],
+          "gaps": [
+            "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
+            "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem B1 (Moving branches).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem B1 (Moving branches).",
+              "nodes": [
+                "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
+                "ARITH-COMPLEX-BRANCH-RECURSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem B2 (Sharp threshold).",
+              "kind": "theorem",
+              "line": 42,
+              "title": "Theorem B2 (Sharp threshold).",
+              "nodes": [
+                "ARITH-COMPLEX-BRANCH-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma B3 (Every pencil has full monodromy closure).",
+              "kind": "lemma",
+              "line": 80,
+              "title": "Lemma B3 (Every pencil has full monodromy closure).",
+              "nodes": [
+                "SRC-ARITH-COMPLEX-BRANCH-MONODROMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma B4 (Codimension).",
+              "kind": "lemma",
+              "line": 122,
+              "title": "Lemma B4 (Codimension).",
+              "nodes": [
+                "SRC-ARITH-COMPLEX-BRANCH-CODIMENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma B5 (A common section in parameter coordinates).",
+              "kind": "lemma",
+              "line": 268,
+              "title": "Lemma B5 (A common section in parameter coordinates).",
+              "nodes": [
+                "SRC-ARITH-COMPLEX-BRANCH-COMMON-SECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition B6 (Recursive degree sum on the repeated family).",
+              "kind": "proposition",
+              "line": 321,
+              "title": "Proposition B6 (Recursive degree sum on the repeated family).",
+              "nodes": [
+                "ARITH-COMPLEX-BRANCH-RECURSION",
+                "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary B7 (Without effective mixed Zilber–Pink).",
+              "kind": "corollary",
+              "line": 540,
+              "title": "Corollary B7 (Without effective mixed Zilber–Pink).",
+              "nodes": [
+                "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Parameter and special dimensions, degree and fibre bounds, repeated-family effectivity, density at the threshold and a separate pencil finiteness proof."
         }
       ]
     },

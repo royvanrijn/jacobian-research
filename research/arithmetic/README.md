@@ -3474,8 +3474,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full three-Selmer dimensions in the two ramified squareclasses | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
 | A split-prime character paired with a locally cubical virtual unit | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
 | The mean full three-Selmer size is 58/9 for the twists of y²=x³+16 | Internal result | proved | [Source](HECKE_THREE_SELMER_AVERAGES.md) |
+| Uniform exceptional loci for complex moving branch points | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
+| Recursive exceptional degree bound from the genus and number of moving branches | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
+| Density of elliptic factors at and above the threshold | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
+| A second finiteness proof for each complex pencil | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
 
-**Computed obligations:** 321 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 323 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3745,6 +3749,7 @@ Scope limits:
 - The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
 - For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 - Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
+- For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 
 Tracked obligations (computed states):
 
@@ -3992,5 +3997,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
 - **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
 - **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
+- **mathematical / open:** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](COMPLEX_BRANCH_SPECIALIZATION.md) — GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND
+- **verification / open:** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](COMPLEX_BRANCH_SPECIALIZATION.md) — VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
