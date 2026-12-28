@@ -170348,6 +170348,78 @@
               "locator": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists)."
             }
           ]
+        },
+        {
+          "id": "ARITH-ZHENG-PERIOD-FIELDS",
+          "title": "Joint periods of the mixed Zheng family with the conductor-431 curve under the orbit bound",
+          "state": "proved",
+          "scope": "Assuming OpenAI Theorem 7.3, for r distinct primes in ZM2 the full comparison field of the paired quartics and cubic fourfolds over the algebraic numbers has transcendence degree 441r+1 with the common Tate period, or 441r+4 with E=[1,−1,1,−9,−8]. The twisted primitive field alone has transcendence degree 441r.",
+          "canonical_source": "arithmetic/ZHENG_PERIODS.md",
+          "checker": "arithmetic/verify_zheng_periods.py",
+          "artifact_hash": "sha256:e41011cfe006926c8621543d6fc4f8b423b3458eab0ea9a46b127e66676de2b2",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional implication only. Inspected the presentation and orbit statement. Internally replayed the mixed certificate, curve discriminant and traces. No Chow input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+              "locator": "ZP1 and The joint comparison"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-PERIOD-COORDINATES",
+          "title": "Normalized hypergeometric comparison matrices for both Zheng pencils",
+          "state": "proved",
+          "scope": "For each algebraic 0<t<1, (1)–(2) give the full twisted primitive comparison up to algebraic bases. The top residue and its first N−1 derivatives give the columns. Formula (6) gives the vanishing cycle translates up to one common algebraic factor. This calculation does not require the period-orbit assumption.",
+          "canonical_source": "arithmetic/ZHENG_PERIODS.md",
+          "checker": "arithmetic/verify_zheng_periods.py",
+          "artifact_hash": "sha256:e41011cfe006926c8621543d6fc4f8b423b3458eab0ea9a46b127e66676de2b2",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal calculation with rational parameter cancellation and normalization at the ordinary double point. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+              "locator": "ZP2, From the residue to the scalar equation and Fixing the constants at the node"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-PERIOD-VALUES",
+          "title": "Explicit period ratios and independent hypergeometric values under the orbit bound",
+          "state": "proved",
+          "scope": "Assuming OpenAI Theorem 7.3 for the indicated systems, each ratio prescription gives 39r independent numbers for r distinct ZM2 pairs. The triangular derivative list gives a basis of transcendence of size 441r for the twisted field. The unscaled shifted hypergeometric values are independent even over all positive rational Gamma values by adjoining Fermat curves.",
+          "canonical_source": "arithmetic/ZHENG_PERIODS.md",
+          "checker": "arithmetic/verify_zheng_periods.py",
+          "artifact_hash": "sha256:e41011cfe006926c8621543d6fc4f8b423b3458eab0ea9a46b127e66676de2b2",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional implication only. Exact internal interval checks for the two first series at p=11. The derivative projection and coefficient-field argument are written proofs.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+              "locator": "ZP3, Projection to independent coordinates and Ordinary series without Gamma factors"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -171700,6 +171772,12 @@
           "kind": "verification",
           "question": "Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.",
           "source": "arithmetic/HECKE_KUMMER_UNIFORM.md"
+        },
+        {
+          "node": "VERIFY-ARITH-ZHENG-PERIODS",
+          "kind": "verification",
+          "question": "Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.",
+          "source": "arithmetic/ZHENG_PERIODS.md"
         }
       ],
       "scope_notes": [
@@ -171955,7 +172033,8 @@
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
         "The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH.",
-        "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally."
+        "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
+        "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -172359,7 +172438,8 @@
         "VERIFY-ARITH-ABELIAN-TORSION-GROWTH",
         "VERIFY-ARITH-SERRE-FROBENIUS",
         "VERIFY-ARITH-ZHENG-MIXED",
-        "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM"
+        "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM",
+        "VERIFY-ARITH-ZHENG-PERIODS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -527264,6 +527344,61 @@
             "locator": "Why reducible points contribute zero"
           }
         ]
+      },
+      {
+        "id": "EXT-ZHENG-PERIOD-ORBIT",
+        "title": "Period-orbit bound for compatible presentations at a number field point",
+        "scope": "Assumed OpenAI, Monodromy and algebraic relations among periods, December 11 edition, §§5.3, 8.1 and Theorem 7.3. The connected dyadic closure descends in Betti coordinates and algebraic-coefficient polynomial relations at the inverse comparison persist on its orbit. Includes the sums with Tate lines, primitive summands, elliptic and Fermat curve cohomology used here.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "unverified",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+            "locator": "Input (O), The joint comparison and Ordinary series without Gamma factors"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ZHENG-GRIFFITHS-RESIDUE",
+        "title": "Primitive residue filtration for the top line of a hypersurface",
+        "scope": "Carlson–Griffiths §3a (i)–(iii). On a smooth projective hypersurface of dimension 2b and degree d with bd=2b+2, the residue of Ω/F^b is primitive in filtration b+1 and nonzero there since the numerator 1 survives modulo the Jacobian ideal. Tube factor 1/(2πi).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+            "locator": "From the residue to the scalar equation"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "VERIFY-ARITH-ZHENG-PERIODS",
+        "title": "Review the mixed period comparison and explicit numbers",
+        "scope": "Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+            "locator": "Exact checks and scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the analytic branch coefficient against the tube residue, then audit the projection on isotropic lines and the group fixing the Fermat periods. Keep the period-orbit input conditional pending separate verification."
       }
     ],
     "implications": [
@@ -817743,6 +817878,57 @@
           "sha256": "4489110824765723032e10d33a32cb85577ad5b3fd437a23d97b19a71b927508",
           "locator": "Theorem (Cyclic cubic image at semistable two or cubic inertia and their twists)."
         }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-FIELDS",
+        "premises": [
+          "ARITH-ZHENG-MIXED-GROUPS",
+          "EXT-SERRE-NONCM-ADELIC-OPEN-IMAGE"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-FIELDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "locator": "ZP1, compatible primitive projectors, dyadic product, determinant and cup torsors"
+        },
+        "assumptions": [
+          "EXT-ZHENG-PERIOD-ORBIT"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-COORDINATES",
+        "premises": [
+          "EXT-ZHENG-TORUS-MONODROMY",
+          "EXT-ZHENG-GRIFFITHS-RESIDUE"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-COORDINATES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "locator": "ZP2, Euler and box equations, reflection, normalized vanishing sphere and Vandermonde inversion"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-VALUES",
+        "premises": [
+          "ARITH-ZHENG-PERIOD-FIELDS",
+          "ARITH-ZHENG-PERIOD-COORDINATES"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-VALUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "locator": "ZP3, isotropic projections, differential of the triangular projection and enlarged Fermat comparison"
+        },
+        "assumptions": [
+          "EXT-ZHENG-PERIOD-ORBIT"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -852277,6 +852463,15 @@
               "nodes": [
                 "EXT-HECKE-SERRE-SUPERSINGULAR-CARTAN",
                 "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "§4.4 Théorème 3, p. 299, non-CM dyadic projection on the conductor-431 curve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SERRE-NONCM-ADELIC-OPEN-IMAGE",
+                "ARITH-ZHENG-PERIOD-FIELDS"
               ]
             }
           ],
@@ -922757,10 +922952,20 @@
                 "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
               ],
               "application_locator": "Section 5.3 and Theorem 7.3, the compatible presentation and fixed-fiber dyadic orbit hypotheses"
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "Theorem 7.3, pp. 41–42 and §§5.3, 8.1, assumed for the joint sum and its Fermat enlargement",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-PERIOD-ORBIT",
+                "ARITH-ZHENG-PERIOD-FIELDS",
+                "ARITH-ZHENG-PERIOD-VALUES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected the hypotheses and asserted orbit conclusion in the version with PDF SHA-256 8c873b401b704751da9df4a5edc7367231c7da4816bf3593f349388534adb1e2. The theorem is cited as comparison and supplies no proof input here."
+          "verification_basis": "Inspected the hypotheses and asserted orbit conclusion in the version with PDF SHA-256 8c873b401b704751da9df4a5edc7367231c7da4816bf3593f349388534adb1e2. The elliptic triangle use is context only. For the Zheng application the presentation and orbit argument were read, with the underlying comparison estimates still assumed."
         },
         {
           "id": "REF-EIT-FISCHLER-RIVOAL-MIXED-GEVREY",
@@ -952601,6 +952806,14 @@
                 "EXT-ZHENG-MIXED-CHOW",
                 "ARITH-ZHENG-MIXED-CYCLES"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "§2.2, torus model (2.2) and spectra (2.3)",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-COORDINATES"
+              ]
             }
           ]
         },
@@ -953765,6 +953978,15 @@
                 "EXT-ZHENG-TORUS-MONODROMY",
                 "ARITH-ZHENG-MIXED-INERTIA"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "Theorems 1.1–1.2 and §3.1, spectra and pseudoreflection for the primitive local systems as in ZM2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-TORUS-MONODROMY",
+                "ARITH-ZHENG-PERIOD-COORDINATES"
+              ]
             }
           ]
         },
@@ -953855,6 +954077,50 @@
           "verification": "source_read",
           "verification_basis": "Checked the pairing of strict groups and vanishing for W(2) over rings of 2-integers.",
           "local_sources": []
+        },
+        {
+          "id": "REF-ZHENG-CARLSON-GRIFFITHS",
+          "title": "Infinitesimal variations of Hodge structure and the global Torelli problem",
+          "citation": "J. A. Carlson and P. A. Griffiths, Journées de géométrie algébrique d’Angers 1979 (1980), 51–76.",
+          "urls": [
+            "https://publications.ias.edu/sites/default/files/infinitesimalvariations_0.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the setup for smooth hypersurfaces, tube factor, pole order and Jacobian criterion. PDF SHA-256 176227c8b1205c2c90e887c77fa803c945ebb824c36d5a5288695c00a04e538f.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "§3a, pp. 5–6 (i)–(iii), residue, tube and filtration",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-GRIFFITHS-RESIDUE",
+                "ARITH-ZHENG-PERIOD-COORDINATES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ZHENG-DESAI-K3-PERIODS",
+          "title": "Algebraic Relations Among Periods of K3 Surfaces",
+          "citation": "A. Desai, Hexagon 2612.01676v1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01676v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the orbit criterion, scalar endomorphism case, cone, ratio computation and second cohomology hypotheses. PDF SHA-256 0122adb15f61739073daa41fc4f225b55e14cafdf4d92849210c967f7e2479ba.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "Remark 2.7, Theorems 6.1–6.2, Remark 6.3, Theorems 7.1 and 8.4, comparison with individual second cohomology",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-FIELDS",
+                "ARITH-ZHENG-PERIOD-VALUES"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1314946,6 +1315212,74 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "role": "proof",
+          "claims": [
+            "ARITH-ZHENG-PERIOD-FIELDS",
+            "ARITH-ZHENG-PERIOD-COORDINATES",
+            "ARITH-ZHENG-PERIOD-VALUES"
+          ],
+          "dependencies": [
+            "ARITH-ZHENG-MIXED-GROUPS",
+            "EXT-ZHENG-PERIOD-ORBIT",
+            "EXT-ZHENG-GRIFFITHS-RESIDUE",
+            "EXT-ZHENG-TORUS-MONODROMY",
+            "EXT-SERRE-NONCM-ADELIC-OPEN-IMAGE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-ZHENG-PERIODS"
+          ],
+          "explanation": "Joint period fields and explicit series under the orbit input. Geometric determination of all shifts and constants in the two scalar equations.",
+          "statements": [
+            {
+              "locator": "Theorem ZP1 (full fields, conditional on O).",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem ZP1 (full fields, conditional on O).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-FIELDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ZP2 (period coordinates).",
+              "kind": "proposition",
+              "line": 96,
+              "title": "Proposition ZP2 (period coordinates).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-COORDINATES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem ZP3 (explicit independence, conditional on O).",
+              "kind": "theorem",
+              "line": 108,
+              "title": "Theorem ZP3 (explicit independence, conditional on O).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/verify_zheng_periods.py",
+          "sha256": "e41011cfe006926c8621543d6fc4f8b423b3458eab0ea9a46b127e66676de2b2",
+          "role": "evidence",
+          "claims": [
+            "ARITH-ZHENG-PERIOD-FIELDS",
+            "ARITH-ZHENG-PERIOD-COORDINATES",
+            "ARITH-ZHENG-PERIOD-VALUES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-ZHENG-PERIODS"
+          ],
+          "explanation": "Finite rational checks of the Euler vectors, cancelled lists, two series intervals and non-CM test. No numerical inference of independence.",
+          "statements": []
         }
       ]
     },

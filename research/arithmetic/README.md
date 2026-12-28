@@ -3370,8 +3370,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Graph pencils for mixed ramified Kummer targets | Internal result | proved | [Source](HECKE_KUMMER_UNIFORM.md) |
 | Watkins for S3 image at dyadic defects three and six | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Cyclic cubic image at semistable two or cubic inertia and their twists | Internal result | proved | [Source](HECKE_WATKINS_CYCLIC.md) |
+| Joint periods of the mixed Zheng family with the conductor-431 curve under the orbit bound | Internal result | conditional | [Source](ZHENG_PERIODS.md) |
+| Normalized hypergeometric comparison matrices for both Zheng pencils | Internal result | proved | [Source](ZHENG_PERIODS.md) |
+| Explicit period ratios and independent hypergeometric values under the orbit bound | Internal result | conditional | [Source](ZHENG_PERIODS.md) |
 
-**Computed obligations:** 300 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 301 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3629,6 +3632,7 @@ Scope limits:
 - The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 - With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH.
 - At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
+- Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.
 
 Tracked obligations (computed states):
 
@@ -3857,5 +3861,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) — VERIFY-ARITH-SERRE-FROBENIUS
 - **verification / open:** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](ZHENG_MIXED.md) — VERIFY-ARITH-ZHENG-MIXED
 - **verification / open:** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](HECKE_KUMMER_UNIFORM.md) — VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM
+- **verification / open:** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](ZHENG_PERIODS.md) — VERIFY-ARITH-ZHENG-PERIODS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

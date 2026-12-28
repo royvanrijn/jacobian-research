@@ -4638,7 +4638,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 300 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 301 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8004,6 +8004,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Graph pencils for mixed ramified Kummer targets](arithmetic/HECKE_KUMMER_UNIFORM.md) | proved | proved | At 61 and 8689 the simultaneous ramified regions include every pair of types except possibly the two opposite finite–origin and origin–close combinations. Neither graph orientation admits a common last even multiplication there at minimal parameters. At large good primes with rational finite two-torsion, ordinary affine disks with unit ordinates on both unit twists suffice locally for the two mixed ramified types. This does not supply the ordinary disks. |
 | [Watkins for S3 image at dyadic defects three and six](arithmetic/HECKE_WATKINS_TAME_TWO.md) | proved | proved | For E/Q with S3 two-division image and potentially good dyadic inertia of order 3 or 6, v2(m_E)≥s(E)+β−1 with β from (9) on E. At order three the four residual cases all have c−γ=2 and ε=0. |
 | [Cyclic cubic image at semistable two or cubic inertia and their twists](arithmetic/HECKE_WATKINS_CYCLIC.md) | proved | proved | For E/Q with cyclic cubic K=Q(E[2]) and a twist at 2 that is semistable or has inertia of order three, v2(m_E)≥s(E)+ℓ−1 for ℓ ramified primes of K. No class-rank or unit-signature hypothesis. Includes ℓ=1, σ=1, h_K=2. |
+| [Joint periods of the mixed Zheng family with the conductor-431 curve under the orbit bound](arithmetic/ZHENG_PERIODS.md) | proved | conditional | Assuming OpenAI Theorem 7.3, for r distinct primes in ZM2 the full comparison field of the paired quartics and cubic fourfolds over the algebraic numbers has transcendence degree 441r+1 with the common Tate period, or 441r+4 with E=[1,−1,1,−9,−8]. The twisted primitive field alone has transcendence degree 441r. |
+| [Normalized hypergeometric comparison matrices for both Zheng pencils](arithmetic/ZHENG_PERIODS.md) | proved | proved | For each algebraic 0<t<1, (1)–(2) give the full twisted primitive comparison up to algebraic bases. The top residue and its first N−1 derivatives give the columns. Formula (6) gives the vanishing cycle translates up to one common algebraic factor. This calculation does not require the period-orbit assumption. |
+| [Explicit period ratios and independent hypergeometric values under the orbit bound](arithmetic/ZHENG_PERIODS.md) | proved | conditional | Assuming OpenAI Theorem 7.3 for the indicated systems, each ratio prescription gives 39r independent numbers for r distinct ZM2 pairs. The triangular derivative list gives a basis of transcendence of size 441r for the twisted field. The unscaled shifted hypergeometric values are independent even over all positive rational Gamma values by adjoining Fermat curves. |
 
 Tracked obligations (computed states):
 
@@ -8232,6 +8235,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) — VERIFY-ARITH-SERRE-FROBENIUS
 - **verification / open:** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md) — VERIFY-ARITH-ZHENG-MIXED
 - **verification / open:** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md) — VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM
+- **verification / open:** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md) — VERIFY-ARITH-ZHENG-PERIODS
 
 ## Combinatorics
 
